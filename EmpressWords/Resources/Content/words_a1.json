@@ -1,0 +1,1022 @@
+[
+{
+"id": "a1-apple",
+"w": "apple",
+"ipa": "ˈæp.əl",
+"pos": "n",
+"lvl": "A1",
+"def": "A round fruit with red or green skin.",
+"ex": "I eat an apple every morning.",
+"m": {
+"tr": "elma",
+"es": "manzana",
+"pt": "maçã",
+"de": "Apfel",
+"ru": "яблоко",
+"uk": "яблуко"
+}
+},
+{
+"id": "a1-book",
+"w": "book",
+"ipa": "bʊk",
+"pos": "n",
+"lvl": "A1",
+"def": "Pages with writing that you read.",
+"ex": "This book is very interesting.",
+"m": {
+"tr": "kitap",
+"es": "libro",
+"pt": "livro",
+"de": "Buch",
+"ru": "книга",
+"uk": "книга"
+}
+},
+{
+"id": "a1-house",
+"w": "house",
+"ipa": "haʊs",
+"pos": "n",
+"lvl": "A1",
+"def": "A building where people live.",
+"ex": "They live in a big house.",
+"m": {
+"tr": "ev",
+"es": "casa",
+"pt": "casa",
+"de": "Haus",
+"ru": "дом",
+"uk": "будинок"
+}
+},
+{
+"id": "a1-water",
+"w": "water",
+"ipa": "ˈwɔː.tər",
+"pos": "n",
+"lvl": "A1",
+"def": "The clear liquid that you drink.",
+"ex": "Can I have a glass of water?",
+"m": {
+"tr": "su",
+"es": "agua",
+"pt": "água",
+"de": "Wasser",
+"ru": "вода",
+"uk": "вода"
+}
+},
+{
+"id": "a1-friend",
+"w": "friend",
+"ipa": "frend",
+"pos": "n",
+"lvl": "A1",
+"def": "A person you know and like.",
+"ex": "She is my best friend.",
+"m": {
+"tr": "arkadaş",
+"es": "amigo",
+"pt": "amigo",
+"de": "Freund",
+"ru": "друг",
+"uk": "друг"
+}
+},
+{
+"id": "a1-family",
+"w": "family",
+"ipa": "ˈfæm.əl.i",
+"pos": "n",
+"lvl": "A1",
+"def": "Parents, children and other relatives.",
+"ex": "My family is very big.",
+"m": {
+"tr": "aile",
+"es": "familia",
+"pt": "família",
+"de": "Familie",
+"ru": "семья",
+"uk": "сім'я"
+}
+},
+{
+"id": "a1-happy",
+"w": "happy",
+"ipa": "ˈhæp.i",
+"pos": "adj",
+"lvl": "A1",
+"def": "Feeling good and pleased.",
+"ex": "I am happy today.",
+"m": {
+"tr": "mutlu",
+"es": "feliz",
+"pt": "feliz",
+"de": "glücklich",
+"ru": "счастливый",
+"uk": "щасливий"
+}
+},
+{
+"id": "a1-eat",
+"w": "eat",
+"ipa": "iːt",
+"pos": "v",
+"lvl": "A1",
+"def": "To put food in your mouth and swallow it.",
+"ex": "We eat dinner at seven.",
+"m": {
+"tr": "yemek",
+"es": "comer",
+"pt": "comer",
+"de": "essen",
+"ru": "есть",
+"uk": "їсти"
+}
+},
+{
+"id": "a1-drink",
+"w": "drink",
+"ipa": "drɪŋk",
+"pos": "v",
+"lvl": "A1",
+"def": "To take liquid into your mouth and swallow it.",
+"ex": "I drink coffee in the morning.",
+"m": {
+"tr": "içmek",
+"es": "beber",
+"pt": "beber",
+"de": "trinken",
+"ru": "пить",
+"uk": "пити"
+}
+},
+{
+"id": "a1-sleep",
+"w": "sleep",
+"ipa": "sliːp",
+"pos": "v",
+"lvl": "A1",
+"def": "To rest with your eyes closed.",
+"ex": "I sleep eight hours a night.",
+"m": {
+"tr": "uyumak",
+"es": "dormir",
+"pt": "dormir",
+"de": "schlafen",
+"ru": "спать",
+"uk": "спати"
+}
+},
+{
+"id": "a1-work",
+"w": "work",
+"ipa": "wɜːk",
+"pos": "v",
+"lvl": "A1",
+"def": "To do a job to earn money.",
+"ex": "My father works in a bank.",
+"m": {
+"tr": "çalışmak",
+"es": "trabajar",
+"pt": "trabalhar",
+"de": "arbeiten",
+"ru": "работать",
+"uk": "працювати"
+}
+},
+{
+"id": "a1-school",
+"w": "school",
+"ipa": "skuːl",
+"pos": "n",
+"lvl": "A1",
+"def": "A place where children learn.",
+"ex": "The children go to school by bus.",
+"m": {
+"tr": "okul",
+"es": "escuela",
+"pt": "escola",
+"de": "Schule",
+"ru": "школа",
+"uk": "школа"
+}
+},
+{
+"id": "a1-teacher",
+"w": "teacher",
+"ipa": "ˈtiː.tʃər",
+"pos": "n",
+"lvl": "A1",
+"def": "A person who teaches.",
+"ex": "Our teacher is very kind.",
+"m": {
+"tr": "öğretmen",
+"es": "profesor",
+"pt": "professor",
+"de": "Lehrer",
+"ru": "учитель",
+"uk": "вчитель"
+}
+},
+{
+"id": "a1-morning",
+"w": "morning",
+"ipa": "ˈmɔː.nɪŋ",
+"pos": "n",
+"lvl": "A1",
+"def": "The early part of the day.",
+"ex": "I go running in the morning.",
+"m": {
+"tr": "sabah",
+"es": "mañana",
+"pt": "manhã",
+"de": "Morgen",
+"ru": "утро",
+"uk": "ранок"
+}
+},
+{
+"id": "a1-night",
+"w": "night",
+"ipa": "naɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "The dark part of the day.",
+"ex": "The city is quiet at night.",
+"m": {
+"tr": "gece",
+"es": "noche",
+"pt": "noite",
+"de": "Nacht",
+"ru": "ночь",
+"uk": "ніч"
+}
+},
+{
+"id": "a1-big",
+"w": "big",
+"ipa": "bɪɡ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Large in size.",
+"ex": "That is a big dog.",
+"m": {
+"tr": "büyük",
+"es": "grande",
+"pt": "grande",
+"de": "groß",
+"ru": "большой",
+"uk": "великий"
+}
+},
+{
+"id": "a1-small",
+"w": "small",
+"ipa": "smɔːl",
+"pos": "adj",
+"lvl": "A1",
+"def": "Little in size.",
+"ex": "They have a small garden.",
+"m": {
+"tr": "küçük",
+"es": "pequeño",
+"pt": "pequeno",
+"de": "klein",
+"ru": "маленький",
+"uk": "маленький"
+}
+},
+{
+"id": "a1-hot",
+"w": "hot",
+"ipa": "hɒt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Very warm.",
+"ex": "It is very hot in summer.",
+"m": {
+"tr": "sıcak",
+"es": "caliente",
+"pt": "quente",
+"de": "heiß",
+"ru": "горячий, жаркий",
+"uk": "гарячий, спекотний"
+}
+},
+{
+"id": "a1-cold",
+"w": "cold",
+"ipa": "kəʊld",
+"pos": "adj",
+"lvl": "A1",
+"def": "Having a low temperature.",
+"ex": "The water is too cold.",
+"m": {
+"tr": "soğuk",
+"es": "frío",
+"pt": "frio",
+"de": "kalt",
+"ru": "холодный",
+"uk": "холодний"
+}
+},
+{
+"id": "a1-open",
+"w": "open",
+"ipa": "ˈəʊ.pən",
+"pos": "v",
+"lvl": "A1",
+"def": "To move something so it is not closed.",
+"ex": "Please open the window.",
+"m": {
+"tr": "açmak",
+"es": "abrir",
+"pt": "abrir",
+"de": "öffnen",
+"ru": "открывать",
+"uk": "відкривати"
+}
+},
+{
+"id": "a1-close",
+"w": "close",
+"ipa": "kləʊz",
+"pos": "v",
+"lvl": "A1",
+"def": "To shut something.",
+"ex": "Close the door, please.",
+"m": {
+"tr": "kapatmak",
+"es": "cerrar",
+"pt": "fechar",
+"de": "schließen",
+"ru": "закрывать",
+"uk": "закривати"
+}
+},
+{
+"id": "a1-car",
+"w": "car",
+"ipa": "kɑːr",
+"pos": "n",
+"lvl": "A1",
+"def": "A vehicle with four wheels.",
+"ex": "He drives a red car.",
+"m": {
+"tr": "araba",
+"es": "coche",
+"pt": "carro",
+"de": "Auto",
+"ru": "машина",
+"uk": "машина"
+}
+},
+{
+"id": "a1-city",
+"w": "city",
+"ipa": "ˈsɪt.i",
+"pos": "n",
+"lvl": "A1",
+"def": "A large town.",
+"ex": "Istanbul is a big city.",
+"m": {
+"tr": "şehir",
+"es": "ciudad",
+"pt": "cidade",
+"de": "Stadt",
+"ru": "город",
+"uk": "місто"
+}
+},
+{
+"id": "a1-money",
+"w": "money",
+"ipa": "ˈmʌn.i",
+"pos": "n",
+"lvl": "A1",
+"def": "Coins and paper you use to buy things.",
+"ex": "I don't have much money.",
+"m": {
+"tr": "para",
+"es": "dinero",
+"pt": "dinheiro",
+"de": "Geld",
+"ru": "деньги",
+"uk": "гроші"
+}
+},
+{
+"id": "a1-time",
+"w": "time",
+"ipa": "taɪm",
+"pos": "n",
+"lvl": "A1",
+"def": "Minutes, hours and days.",
+"ex": "What time is it?",
+"m": {
+"tr": "zaman, saat",
+"es": "tiempo, hora",
+"pt": "tempo, hora",
+"de": "Zeit",
+"ru": "время",
+"uk": "час"
+}
+},
+{
+"id": "a1-day",
+"w": "day",
+"ipa": "deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "A period of 24 hours.",
+"ex": "Have a nice day!",
+"m": {
+"tr": "gün",
+"es": "día",
+"pt": "dia",
+"de": "Tag",
+"ru": "день",
+"uk": "день"
+}
+},
+{
+"id": "a1-week",
+"w": "week",
+"ipa": "wiːk",
+"pos": "n",
+"lvl": "A1",
+"def": "Seven days.",
+"ex": "I go to the gym three times a week.",
+"m": {
+"tr": "hafta",
+"es": "semana",
+"pt": "semana",
+"de": "Woche",
+"ru": "неделя",
+"uk": "тиждень"
+}
+},
+{
+"id": "a1-year",
+"w": "year",
+"ipa": "jɪər",
+"pos": "n",
+"lvl": "A1",
+"def": "Twelve months.",
+"ex": "She is ten years old.",
+"m": {
+"tr": "yıl",
+"es": "año",
+"pt": "ano",
+"de": "Jahr",
+"ru": "год",
+"uk": "рік"
+}
+},
+{
+"id": "a1-mother",
+"w": "mother",
+"ipa": "ˈmʌð.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "Your female parent.",
+"ex": "My mother is a doctor.",
+"m": {
+"tr": "anne",
+"es": "madre",
+"pt": "mãe",
+"de": "Mutter",
+"ru": "мать",
+"uk": "мати"
+}
+},
+{
+"id": "a1-father",
+"w": "father",
+"ipa": "ˈfɑː.ðər",
+"pos": "n",
+"lvl": "A1",
+"def": "Your male parent.",
+"ex": "My father cooks on Sundays.",
+"m": {
+"tr": "baba",
+"es": "padre",
+"pt": "pai",
+"de": "Vater",
+"ru": "отец",
+"uk": "батько"
+}
+},
+{
+"id": "a1-child",
+"w": "child",
+"ipa": "tʃaɪld",
+"pos": "n",
+"lvl": "A1",
+"def": "A young boy or girl.",
+"ex": "The child is playing in the park.",
+"m": {
+"tr": "çocuk",
+"es": "niño",
+"pt": "criança",
+"de": "Kind",
+"ru": "ребёнок",
+"uk": "дитина"
+}
+},
+{
+"id": "a1-name",
+"w": "name",
+"ipa": "neɪm",
+"pos": "n",
+"lvl": "A1",
+"def": "What a person or thing is called.",
+"ex": "What is your name?",
+"m": {
+"tr": "isim, ad",
+"es": "nombre",
+"pt": "nome",
+"de": "Name",
+"ru": "имя",
+"uk": "ім'я"
+}
+},
+{
+"id": "a1-phone",
+"w": "phone",
+"ipa": "fəʊn",
+"pos": "n",
+"lvl": "A1",
+"def": "A device you use to call people.",
+"ex": "My phone is on the table.",
+"m": {
+"tr": "telefon",
+"es": "teléfono",
+"pt": "telefone",
+"de": "Telefon",
+"ru": "телефон",
+"uk": "телефон"
+}
+},
+{
+"id": "a1-love",
+"w": "love",
+"ipa": "lʌv",
+"pos": "v",
+"lvl": "A1",
+"def": "To like someone or something very much.",
+"ex": "I love my family.",
+"m": {
+"tr": "sevmek",
+"es": "amar",
+"pt": "amar",
+"de": "lieben",
+"ru": "любить",
+"uk": "любити"
+}
+},
+{
+"id": "a1-go",
+"w": "go",
+"ipa": "ɡəʊ",
+"pos": "v",
+"lvl": "A1",
+"def": "To move to another place.",
+"ex": "We go to the beach every summer.",
+"m": {
+"tr": "gitmek",
+"es": "ir",
+"pt": "ir",
+"de": "gehen",
+"ru": "идти",
+"uk": "йти"
+}
+},
+{
+"id": "a1-come",
+"w": "come",
+"ipa": "kʌm",
+"pos": "v",
+"lvl": "A1",
+"def": "To move towards the speaker.",
+"ex": "Come here, please.",
+"m": {
+"tr": "gelmek",
+"es": "venir",
+"pt": "vir",
+"de": "kommen",
+"ru": "приходить",
+"uk": "приходити"
+}
+},
+{
+"id": "a1-see",
+"w": "see",
+"ipa": "siː",
+"pos": "v",
+"lvl": "A1",
+"def": "To notice with your eyes.",
+"ex": "I can see the sea from my room.",
+"m": {
+"tr": "görmek",
+"es": "ver",
+"pt": "ver",
+"de": "sehen",
+"ru": "видеть",
+"uk": "бачити"
+}
+},
+{
+"id": "a1-read",
+"w": "read",
+"ipa": "riːd",
+"pos": "v",
+"lvl": "A1",
+"def": "To look at words and understand them.",
+"ex": "I read the news every day.",
+"m": {
+"tr": "okumak",
+"es": "leer",
+"pt": "ler",
+"de": "lesen",
+"ru": "читать",
+"uk": "читати"
+}
+},
+{
+"id": "a1-write",
+"w": "write",
+"ipa": "raɪt",
+"pos": "v",
+"lvl": "A1",
+"def": "To put words on paper or a screen.",
+"ex": "Please write your name here.",
+"m": {
+"tr": "yazmak",
+"es": "escribir",
+"pt": "escrever",
+"de": "schreiben",
+"ru": "писать",
+"uk": "писати"
+}
+},
+{
+"id": "a1-speak",
+"w": "speak",
+"ipa": "spiːk",
+"pos": "v",
+"lvl": "A1",
+"def": "To say words.",
+"ex": "Do you speak English?",
+"m": {
+"tr": "konuşmak",
+"es": "hablar",
+"pt": "falar",
+"de": "sprechen",
+"ru": "говорить",
+"uk": "говорити"
+}
+},
+{
+"id": "a1-listen",
+"w": "listen",
+"ipa": "ˈlɪs.ən",
+"pos": "v",
+"lvl": "A1",
+"def": "To pay attention to a sound.",
+"ex": "Listen to the teacher.",
+"m": {
+"tr": "dinlemek",
+"es": "escuchar",
+"pt": "escutar",
+"de": "zuhören",
+"ru": "слушать",
+"uk": "слухати"
+}
+},
+{
+"id": "a1-food",
+"w": "food",
+"ipa": "fuːd",
+"pos": "n",
+"lvl": "A1",
+"def": "Things that people eat.",
+"ex": "The food here is delicious.",
+"m": {
+"tr": "yiyecek",
+"es": "comida",
+"pt": "comida",
+"de": "Lebensmittel, Essen",
+"ru": "еда",
+"uk": "їжа"
+}
+},
+{
+"id": "a1-bread",
+"w": "bread",
+"ipa": "bred",
+"pos": "n",
+"lvl": "A1",
+"def": "A food made from flour and baked.",
+"ex": "I buy fresh bread every day.",
+"m": {
+"tr": "ekmek",
+"es": "pan",
+"pt": "pão",
+"de": "Brot",
+"ru": "хлеб",
+"uk": "хліб"
+}
+},
+{
+"id": "a1-coffee",
+"w": "coffee",
+"ipa": "ˈkɒf.i",
+"pos": "n",
+"lvl": "A1",
+"def": "A hot brown drink.",
+"ex": "Would you like a coffee?",
+"m": {
+"tr": "kahve",
+"es": "café",
+"pt": "café",
+"de": "Kaffee",
+"ru": "кофе",
+"uk": "кава"
+}
+},
+{
+"id": "a1-door",
+"w": "door",
+"ipa": "dɔːr",
+"pos": "n",
+"lvl": "A1",
+"def": "You open it to go into a room.",
+"ex": "Someone is at the door.",
+"m": {
+"tr": "kapı",
+"es": "puerta",
+"pt": "porta",
+"de": "Tür",
+"ru": "дверь",
+"uk": "двері"
+}
+},
+{
+"id": "a1-window",
+"w": "window",
+"ipa": "ˈwɪn.dəʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "Glass in a wall that lets in light.",
+"ex": "Can you close the window?",
+"m": {
+"tr": "pencere",
+"es": "ventana",
+"pt": "janela",
+"de": "Fenster",
+"ru": "окно",
+"uk": "вікно"
+}
+},
+{
+"id": "a1-table",
+"w": "table",
+"ipa": "ˈteɪ.bəl",
+"pos": "n",
+"lvl": "A1",
+"def": "Furniture with a flat top and legs.",
+"ex": "The keys are on the table.",
+"m": {
+"tr": "masa",
+"es": "mesa",
+"pt": "mesa",
+"de": "Tisch",
+"ru": "стол",
+"uk": "стіл"
+}
+},
+{
+"id": "a1-chair",
+"w": "chair",
+"ipa": "tʃeər",
+"pos": "n",
+"lvl": "A1",
+"def": "A seat for one person.",
+"ex": "Please sit on this chair.",
+"m": {
+"tr": "sandalye",
+"es": "silla",
+"pt": "cadeira",
+"de": "Stuhl",
+"ru": "стул",
+"uk": "стілець"
+}
+},
+{
+"id": "a1-kitchen",
+"w": "kitchen",
+"ipa": "ˈkɪtʃ.ən",
+"pos": "n",
+"lvl": "A1",
+"def": "The room where you cook.",
+"ex": "Mum is in the kitchen.",
+"m": {
+"tr": "mutfak",
+"es": "cocina",
+"pt": "cozinha",
+"de": "Küche",
+"ru": "кухня",
+"uk": "кухня"
+}
+},
+{
+"id": "a1-street",
+"w": "street",
+"ipa": "striːt",
+"pos": "n",
+"lvl": "A1",
+"def": "A road in a town.",
+"ex": "I live on a quiet street.",
+"m": {
+"tr": "sokak",
+"es": "calle",
+"pt": "rua",
+"de": "Straße",
+"ru": "улица",
+"uk": "вулиця"
+}
+},
+{
+"id": "a1-shop",
+"w": "shop",
+"ipa": "ʃɒp",
+"pos": "n",
+"lvl": "A1",
+"def": "A place where you buy things.",
+"ex": "The shop opens at nine.",
+"m": {
+"tr": "dükkân, mağaza",
+"es": "tienda",
+"pt": "loja",
+"de": "Geschäft",
+"ru": "магазин",
+"uk": "магазин"
+}
+},
+{
+"id": "a1-cheap",
+"w": "cheap",
+"ipa": "tʃiːp",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not costing much money.",
+"ex": "This shirt was very cheap.",
+"m": {
+"tr": "ucuz",
+"es": "barato",
+"pt": "barato",
+"de": "billig",
+"ru": "дешёвый",
+"uk": "дешевий"
+}
+},
+{
+"id": "a1-expensive",
+"w": "expensive",
+"ipa": "ɪkˈspen.sɪv",
+"pos": "adj",
+"lvl": "A1",
+"def": "Costing a lot of money.",
+"ex": "Hotels in London are expensive.",
+"m": {
+"tr": "pahalı",
+"es": "caro",
+"pt": "caro",
+"de": "teuer",
+"ru": "дорогой",
+"uk": "дорогий"
+}
+},
+{
+"id": "a1-beautiful",
+"w": "beautiful",
+"ipa": "ˈbjuː.tɪ.fəl",
+"pos": "adj",
+"lvl": "A1",
+"def": "Very nice to look at.",
+"ex": "What a beautiful view!",
+"m": {
+"tr": "güzel",
+"es": "hermoso",
+"pt": "bonito",
+"de": "schön",
+"ru": "красивый",
+"uk": "красивий"
+}
+},
+{
+"id": "a1-new",
+"w": "new",
+"ipa": "njuː",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not old; made or bought recently.",
+"ex": "I have a new job.",
+"m": {
+"tr": "yeni",
+"es": "nuevo",
+"pt": "novo",
+"de": "neu",
+"ru": "новый",
+"uk": "новий"
+}
+},
+{
+"id": "a1-old",
+"w": "old",
+"ipa": "əʊld",
+"pos": "adj",
+"lvl": "A1",
+"def": "Having lived or existed for a long time.",
+"ex": "This is a very old church.",
+"m": {
+"tr": "eski, yaşlı",
+"es": "viejo",
+"pt": "velho",
+"de": "alt",
+"ru": "старый",
+"uk": "старий"
+}
+},
+{
+"id": "a1-good",
+"w": "good",
+"ipa": "ɡʊd",
+"pos": "adj",
+"lvl": "A1",
+"def": "Of high quality; nice.",
+"ex": "That was a good film.",
+"m": {
+"tr": "iyi",
+"es": "bueno",
+"pt": "bom",
+"de": "gut",
+"ru": "хороший",
+"uk": "добрий"
+}
+},
+{
+"id": "a1-bad",
+"w": "bad",
+"ipa": "bæd",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not good.",
+"ex": "The weather is bad today.",
+"m": {
+"tr": "kötü",
+"es": "malo",
+"pt": "ruim",
+"de": "schlecht",
+"ru": "плохой",
+"uk": "поганий"
+}
+},
+{
+"id": "a1-fast",
+"w": "fast",
+"ipa": "fɑːst",
+"pos": "adj",
+"lvl": "A1",
+"def": "Moving quickly.",
+"ex": "This train is very fast.",
+"m": {
+"tr": "hızlı",
+"es": "rápido",
+"pt": "rápido",
+"de": "schnell",
+"ru": "быстрый",
+"uk": "швидкий"
+}
+},
+{
+"id": "a1-slow",
+"w": "slow",
+"ipa": "sləʊ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not fast.",
+"ex": "The internet is slow today.",
+"m": {
+"tr": "yavaş",
+"es": "lento",
+"pt": "lento",
+"de": "langsam",
+"ru": "медленный",
+"uk": "повільний"
+}
+}
+]

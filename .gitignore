@@ -1,0 +1,14 @@
+*.xcodeproj/
+DerivedData/
+build/
+*.xcresult
+*.ipa
+*.xcarchive
+ExportOptions.plist
+xcuserdata/
+.DS_Store
+__pycache__/
+# Never commit signing material or API keys
+*.p8
+*.p12
+*.mobileprovision

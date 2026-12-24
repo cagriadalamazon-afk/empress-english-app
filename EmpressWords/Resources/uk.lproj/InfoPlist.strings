@@ -1,0 +1,2 @@
+"NSMicrophoneUsageDescription" = "Empress Words слухає, як ти вимовляєш слово, щоб перевірити вимову.";
+"NSSpeechRecognitionUsageDescription" = "Empress Words перетворює вимовлене слово на текст, щоб перевірити вимову.";

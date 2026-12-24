@@ -1,0 +1,1022 @@
+[
+{
+"id": "a2-travel",
+"w": "travel",
+"ipa": "ˈtræv.əl",
+"pos": "v",
+"lvl": "A2",
+"def": "To go from one place to another, often far.",
+"ex": "I love to travel by train.",
+"m": {
+"tr": "seyahat etmek",
+"es": "viajar",
+"pt": "viajar",
+"de": "reisen",
+"ru": "путешествовать",
+"uk": "подорожувати"
+}
+},
+{
+"id": "a2-weather",
+"w": "weather",
+"ipa": "ˈweð.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "The temperature, rain, wind and sun outside.",
+"ex": "The weather is lovely today.",
+"m": {
+"tr": "hava durumu",
+"es": "tiempo",
+"pt": "tempo, clima",
+"de": "Wetter",
+"ru": "погода",
+"uk": "погода"
+}
+},
+{
+"id": "a2-holiday",
+"w": "holiday",
+"ipa": "ˈhɒl.ə.deɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "Time when you don't work or go to school.",
+"ex": "We are going on holiday in July.",
+"m": {
+"tr": "tatil",
+"es": "vacaciones",
+"pt": "férias",
+"de": "Urlaub",
+"ru": "отпуск",
+"uk": "відпустка"
+}
+},
+{
+"id": "a2-ticket",
+"w": "ticket",
+"ipa": "ˈtɪk.ɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A paper that lets you travel or enter.",
+"ex": "I bought two tickets for the concert.",
+"m": {
+"tr": "bilet",
+"es": "billete, entrada",
+"pt": "ingresso, passagem",
+"de": "Fahrkarte, Ticket",
+"ru": "билет",
+"uk": "квиток"
+}
+},
+{
+"id": "a2-airport",
+"w": "airport",
+"ipa": "ˈeə.pɔːt",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where planes land and take off.",
+"ex": "We arrived at the airport early.",
+"m": {
+"tr": "havalimanı",
+"es": "aeropuerto",
+"pt": "aeroporto",
+"de": "Flughafen",
+"ru": "аэропорт",
+"uk": "аеропорт"
+}
+},
+{
+"id": "a2-hotel",
+"w": "hotel",
+"ipa": "həʊˈtel",
+"pos": "n",
+"lvl": "A2",
+"def": "A building where you pay to stay.",
+"ex": "Our hotel is near the beach.",
+"m": {
+"tr": "otel",
+"es": "hotel",
+"pt": "hotel",
+"de": "Hotel",
+"ru": "гостиница",
+"uk": "готель"
+}
+},
+{
+"id": "a2-doctor",
+"w": "doctor",
+"ipa": "ˈdɒk.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who treats sick people.",
+"ex": "You should see a doctor.",
+"m": {
+"tr": "doktor",
+"es": "médico",
+"pt": "médico",
+"de": "Arzt",
+"ru": "врач",
+"uk": "лікар"
+}
+},
+{
+"id": "a2-hospital",
+"w": "hospital",
+"ipa": "ˈhɒs.pɪ.təl",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where sick people get treatment.",
+"ex": "He is in hospital with a broken leg.",
+"m": {
+"tr": "hastane",
+"es": "hospital",
+"pt": "hospital",
+"de": "Krankenhaus",
+"ru": "больница",
+"uk": "лікарня"
+}
+},
+{
+"id": "a2-healthy",
+"w": "healthy",
+"ipa": "ˈhel.θi",
+"pos": "adj",
+"lvl": "A2",
+"def": "Strong and not ill; good for your body.",
+"ex": "Fruit is healthy food.",
+"m": {
+"tr": "sağlıklı",
+"es": "saludable",
+"pt": "saudável",
+"de": "gesund",
+"ru": "здоровый",
+"uk": "здоровий"
+}
+},
+{
+"id": "a2-hungry",
+"w": "hungry",
+"ipa": "ˈhʌŋ.ɡri",
+"pos": "adj",
+"lvl": "A2",
+"def": "Wanting to eat.",
+"ex": "I'm hungry. Let's have lunch.",
+"m": {
+"tr": "aç",
+"es": "hambriento",
+"pt": "com fome",
+"de": "hungrig",
+"ru": "голодный",
+"uk": "голодний"
+}
+},
+{
+"id": "a2-tired",
+"w": "tired",
+"ipa": "taɪəd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Needing rest or sleep.",
+"ex": "I'm very tired after work.",
+"m": {
+"tr": "yorgun",
+"es": "cansado",
+"pt": "cansado",
+"de": "müde",
+"ru": "уставший",
+"uk": "втомлений"
+}
+},
+{
+"id": "a2-busy",
+"w": "busy",
+"ipa": "ˈbɪz.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "Having a lot to do.",
+"ex": "Sorry, I'm busy right now.",
+"m": {
+"tr": "meşgul, yoğun",
+"es": "ocupado",
+"pt": "ocupado",
+"de": "beschäftigt",
+"ru": "занятой",
+"uk": "зайнятий"
+}
+},
+{
+"id": "a2-quiet",
+"w": "quiet",
+"ipa": "ˈkwaɪ.ət",
+"pos": "adj",
+"lvl": "A2",
+"def": "Making little or no noise.",
+"ex": "The library is very quiet.",
+"m": {
+"tr": "sessiz",
+"es": "silencioso",
+"pt": "silencioso",
+"de": "ruhig, leise",
+"ru": "тихий",
+"uk": "тихий"
+}
+},
+{
+"id": "a2-angry",
+"w": "angry",
+"ipa": "ˈæŋ.ɡri",
+"pos": "adj",
+"lvl": "A2",
+"def": "Feeling strong annoyance.",
+"ex": "My boss was angry about the mistake.",
+"m": {
+"tr": "kızgın",
+"es": "enfadado",
+"pt": "bravo, irritado",
+"de": "wütend",
+"ru": "сердитый",
+"uk": "сердитий"
+}
+},
+{
+"id": "a2-worried",
+"w": "worried",
+"ipa": "ˈwʌr.id",
+"pos": "adj",
+"lvl": "A2",
+"def": "Thinking about problems that might happen.",
+"ex": "She is worried about her exam.",
+"m": {
+"tr": "endişeli",
+"es": "preocupado",
+"pt": "preocupado",
+"de": "besorgt",
+"ru": "обеспокоенный",
+"uk": "стурбований"
+}
+},
+{
+"id": "a2-early",
+"w": "early",
+"ipa": "ˈɜː.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Before the usual or planned time.",
+"ex": "I get up early on Mondays.",
+"m": {
+"tr": "erken",
+"es": "temprano",
+"pt": "cedo",
+"de": "früh",
+"ru": "рано",
+"uk": "рано"
+}
+},
+{
+"id": "a2-late",
+"w": "late",
+"ipa": "leɪt",
+"pos": "adv",
+"lvl": "A2",
+"def": "After the usual or planned time.",
+"ex": "The bus came late again.",
+"m": {
+"tr": "geç",
+"es": "tarde",
+"pt": "tarde",
+"de": "spät",
+"ru": "поздно",
+"uk": "пізно"
+}
+},
+{
+"id": "a2-always",
+"w": "always",
+"ipa": "ˈɔːl.weɪz",
+"pos": "adv",
+"lvl": "A2",
+"def": "Every time.",
+"ex": "He always drinks tea at four.",
+"m": {
+"tr": "her zaman",
+"es": "siempre",
+"pt": "sempre",
+"de": "immer",
+"ru": "всегда",
+"uk": "завжди"
+}
+},
+{
+"id": "a2-never",
+"w": "never",
+"ipa": "ˈnev.ər",
+"pos": "adv",
+"lvl": "A2",
+"def": "Not at any time.",
+"ex": "I never eat meat.",
+"m": {
+"tr": "asla, hiç",
+"es": "nunca",
+"pt": "nunca",
+"de": "nie",
+"ru": "никогда",
+"uk": "ніколи"
+}
+},
+{
+"id": "a2-sometimes",
+"w": "sometimes",
+"ipa": "ˈsʌm.taɪmz",
+"pos": "adv",
+"lvl": "A2",
+"def": "On some occasions, not always.",
+"ex": "Sometimes I walk to work.",
+"m": {
+"tr": "bazen",
+"es": "a veces",
+"pt": "às vezes",
+"de": "manchmal",
+"ru": "иногда",
+"uk": "іноді"
+}
+},
+{
+"id": "a2-usually",
+"w": "usually",
+"ipa": "ˈjuː.ʒu.ə.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In most cases.",
+"ex": "I usually have breakfast at eight.",
+"m": {
+"tr": "genellikle",
+"es": "normalmente",
+"pt": "geralmente",
+"de": "normalerweise",
+"ru": "обычно",
+"uk": "зазвичай"
+}
+},
+{
+"id": "a2-often",
+"w": "often",
+"ipa": "ˈɒf.ən",
+"pos": "adv",
+"lvl": "A2",
+"def": "Many times.",
+"ex": "I often visit my parents.",
+"m": {
+"tr": "sık sık",
+"es": "a menudo",
+"pt": "frequentemente",
+"de": "oft",
+"ru": "часто",
+"uk": "часто"
+}
+},
+{
+"id": "a2-remember",
+"w": "remember",
+"ipa": "rɪˈmem.bər",
+"pos": "v",
+"lvl": "A2",
+"def": "To keep something in your mind.",
+"ex": "Do you remember my name?",
+"m": {
+"tr": "hatırlamak",
+"es": "recordar",
+"pt": "lembrar",
+"de": "sich erinnern",
+"ru": "помнить",
+"uk": "пам'ятати"
+}
+},
+{
+"id": "a2-forget",
+"w": "forget",
+"ipa": "fəˈɡet",
+"pos": "v",
+"lvl": "A2",
+"def": "To not remember.",
+"ex": "Don't forget your keys!",
+"m": {
+"tr": "unutmak",
+"es": "olvidar",
+"pt": "esquecer",
+"de": "vergessen",
+"ru": "забывать",
+"uk": "забувати"
+}
+},
+{
+"id": "a2-choose",
+"w": "choose",
+"ipa": "tʃuːz",
+"pos": "v",
+"lvl": "A2",
+"def": "To pick one from several things.",
+"ex": "Choose a colour you like.",
+"m": {
+"tr": "seçmek",
+"es": "elegir",
+"pt": "escolher",
+"de": "wählen",
+"ru": "выбирать",
+"uk": "обирати"
+}
+},
+{
+"id": "a2-decide",
+"w": "decide",
+"ipa": "dɪˈsaɪd",
+"pos": "v",
+"lvl": "A2",
+"def": "To make a choice after thinking.",
+"ex": "We decided to stay at home.",
+"m": {
+"tr": "karar vermek",
+"es": "decidir",
+"pt": "decidir",
+"de": "entscheiden",
+"ru": "решать",
+"uk": "вирішувати"
+}
+},
+{
+"id": "a2-explain",
+"w": "explain",
+"ipa": "ɪkˈspleɪn",
+"pos": "v",
+"lvl": "A2",
+"def": "To make something clear and easy to understand.",
+"ex": "Can you explain this word?",
+"m": {
+"tr": "açıklamak",
+"es": "explicar",
+"pt": "explicar",
+"de": "erklären",
+"ru": "объяснять",
+"uk": "пояснювати"
+}
+},
+{
+"id": "a2-carry",
+"w": "carry",
+"ipa": "ˈkær.i",
+"pos": "v",
+"lvl": "A2",
+"def": "To hold something while you move.",
+"ex": "Can you help me carry this box?",
+"m": {
+"tr": "taşımak",
+"es": "llevar, cargar",
+"pt": "carregar",
+"de": "tragen",
+"ru": "нести",
+"uk": "нести"
+}
+},
+{
+"id": "a2-borrow",
+"w": "borrow",
+"ipa": "ˈbɒr.əʊ",
+"pos": "v",
+"lvl": "A2",
+"def": "To take something and give it back later.",
+"ex": "Can I borrow your pen?",
+"m": {
+"tr": "ödünç almak",
+"es": "pedir prestado",
+"pt": "pegar emprestado",
+"de": "ausleihen",
+"ru": "брать взаймы",
+"uk": "позичати у когось"
+}
+},
+{
+"id": "a2-lend",
+"w": "lend",
+"ipa": "lend",
+"pos": "v",
+"lvl": "A2",
+"def": "To give something to someone for a short time.",
+"ex": "Can you lend me ten dollars?",
+"m": {
+"tr": "ödünç vermek",
+"es": "prestar",
+"pt": "emprestar",
+"de": "leihen",
+"ru": "одалживать",
+"uk": "позичати комусь"
+}
+},
+{
+"id": "a2-invite",
+"w": "invite",
+"ipa": "ɪnˈvaɪt",
+"pos": "v",
+"lvl": "A2",
+"def": "To ask someone to come to an event.",
+"ex": "They invited us to their wedding.",
+"m": {
+"tr": "davet etmek",
+"es": "invitar",
+"pt": "convidar",
+"de": "einladen",
+"ru": "приглашать",
+"uk": "запрошувати"
+}
+},
+{
+"id": "a2-visit",
+"w": "visit",
+"ipa": "ˈvɪz.ɪt",
+"pos": "v",
+"lvl": "A2",
+"def": "To go to see a person or place.",
+"ex": "We visit my grandmother every Sunday.",
+"m": {
+"tr": "ziyaret etmek",
+"es": "visitar",
+"pt": "visitar",
+"de": "besuchen",
+"ru": "навещать",
+"uk": "відвідувати"
+}
+},
+{
+"id": "a2-wait",
+"w": "wait",
+"ipa": "weɪt",
+"pos": "v",
+"lvl": "A2",
+"def": "To stay until something happens.",
+"ex": "Please wait here for a minute.",
+"m": {
+"tr": "beklemek",
+"es": "esperar",
+"pt": "esperar",
+"de": "warten",
+"ru": "ждать",
+"uk": "чекати"
+}
+},
+{
+"id": "a2-arrive",
+"w": "arrive",
+"ipa": "əˈraɪv",
+"pos": "v",
+"lvl": "A2",
+"def": "To reach a place.",
+"ex": "The train arrives at six.",
+"m": {
+"tr": "varmak",
+"es": "llegar",
+"pt": "chegar",
+"de": "ankommen",
+"ru": "прибывать",
+"uk": "прибувати"
+}
+},
+{
+"id": "a2-leave",
+"w": "leave",
+"ipa": "liːv",
+"pos": "v",
+"lvl": "A2",
+"def": "To go away from a place.",
+"ex": "I leave home at eight.",
+"m": {
+"tr": "ayrılmak, çıkmak",
+"es": "salir",
+"pt": "sair",
+"de": "verlassen",
+"ru": "уходить, уезжать",
+"uk": "йти, виїжджати"
+}
+},
+{
+"id": "a2-return",
+"w": "return",
+"ipa": "rɪˈtɜːn",
+"pos": "v",
+"lvl": "A2",
+"def": "To come or go back.",
+"ex": "She returned from Paris yesterday.",
+"m": {
+"tr": "geri dönmek",
+"es": "regresar",
+"pt": "voltar",
+"de": "zurückkehren",
+"ru": "возвращаться",
+"uk": "повертатися"
+}
+},
+{
+"id": "a2-spend",
+"w": "spend",
+"ipa": "spend",
+"pos": "v",
+"lvl": "A2",
+"def": "To use money or time.",
+"ex": "I spend too much money on clothes.",
+"m": {
+"tr": "harcamak, geçirmek",
+"es": "gastar, pasar",
+"pt": "gastar, passar",
+"de": "ausgeben, verbringen",
+"ru": "тратить, проводить",
+"uk": "витрачати, проводити"
+}
+},
+{
+"id": "a2-save",
+"w": "save",
+"ipa": "seɪv",
+"pos": "v",
+"lvl": "A2",
+"def": "To keep money to use later.",
+"ex": "I'm saving for a new car.",
+"m": {
+"tr": "biriktirmek",
+"es": "ahorrar",
+"pt": "economizar",
+"de": "sparen",
+"ru": "копить",
+"uk": "заощаджувати"
+}
+},
+{
+"id": "a2-pay",
+"w": "pay",
+"ipa": "peɪ",
+"pos": "v",
+"lvl": "A2",
+"def": "To give money for something.",
+"ex": "Can I pay by card?",
+"m": {
+"tr": "ödemek",
+"es": "pagar",
+"pt": "pagar",
+"de": "bezahlen",
+"ru": "платить",
+"uk": "платити"
+}
+},
+{
+"id": "a2-cost",
+"w": "cost",
+"ipa": "kɒst",
+"pos": "v",
+"lvl": "A2",
+"def": "To have a price.",
+"ex": "How much does this cost?",
+"m": {
+"tr": "tutmak, mal olmak",
+"es": "costar",
+"pt": "custar",
+"de": "kosten",
+"ru": "стоить",
+"uk": "коштувати"
+}
+},
+{
+"id": "a2-weight",
+"w": "weight",
+"ipa": "weɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "How heavy someone or something is.",
+"ex": "What is your weight?",
+"m": {
+"tr": "ağırlık, kilo",
+"es": "peso",
+"pt": "peso",
+"de": "Gewicht",
+"ru": "вес",
+"uk": "вага"
+}
+},
+{
+"id": "a2-height",
+"w": "height",
+"ipa": "haɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "How tall someone or something is.",
+"ex": "The height of the door is two metres.",
+"m": {
+"tr": "boy, yükseklik",
+"es": "altura",
+"pt": "altura",
+"de": "Höhe, Größe",
+"ru": "рост, высота",
+"uk": "зріст, висота"
+}
+},
+{
+"id": "a2-neighbour",
+"w": "neighbour",
+"ipa": "ˈneɪ.bər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who lives near you.",
+"ex": "Our neighbours are very friendly.",
+"m": {
+"tr": "komşu",
+"es": "vecino",
+"pt": "vizinho",
+"de": "Nachbar",
+"ru": "сосед",
+"uk": "сусід"
+}
+},
+{
+"id": "a2-boss",
+"w": "boss",
+"ipa": "bɒs",
+"pos": "n",
+"lvl": "A2",
+"def": "The person in charge of you at work.",
+"ex": "My boss gave me a day off.",
+"m": {
+"tr": "patron",
+"es": "jefe",
+"pt": "chefe",
+"de": "Chef",
+"ru": "начальник",
+"uk": "начальник"
+}
+},
+{
+"id": "a2-colleague",
+"w": "colleague",
+"ipa": "ˈkɒl.iːɡ",
+"pos": "n",
+"lvl": "A2",
+"def": "A person you work with.",
+"ex": "I had lunch with a colleague.",
+"m": {
+"tr": "iş arkadaşı",
+"es": "compañero de trabajo",
+"pt": "colega de trabalho",
+"de": "Kollege",
+"ru": "коллега",
+"uk": "колега"
+}
+},
+{
+"id": "a2-meeting",
+"w": "meeting",
+"ipa": "ˈmiː.tɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "When people come together to talk.",
+"ex": "The meeting starts at ten.",
+"m": {
+"tr": "toplantı",
+"es": "reunión",
+"pt": "reunião",
+"de": "Besprechung",
+"ru": "встреча, собрание",
+"uk": "нарада"
+}
+},
+{
+"id": "a2-appointment",
+"w": "appointment",
+"ipa": "əˈpɔɪnt.mənt",
+"pos": "n",
+"lvl": "A2",
+"def": "A fixed time to meet someone.",
+"ex": "I have a dentist appointment at three.",
+"m": {
+"tr": "randevu",
+"es": "cita",
+"pt": "consulta marcada",
+"de": "Termin",
+"ru": "запись на приём",
+"uk": "прийом, запис"
+}
+},
+{
+"id": "a2-interview",
+"w": "interview",
+"ipa": "ˈɪn.tə.vjuː",
+"pos": "n",
+"lvl": "A2",
+"def": "A formal meeting to see if someone is right for a job.",
+"ex": "I have a job interview tomorrow.",
+"m": {
+"tr": "mülakat, iş görüşmesi",
+"es": "entrevista",
+"pt": "entrevista",
+"de": "Vorstellungsgespräch",
+"ru": "собеседование",
+"uk": "співбесіда"
+}
+},
+{
+"id": "a2-salary",
+"w": "salary",
+"ipa": "ˈsæl.ər.i",
+"pos": "n",
+"lvl": "A2",
+"def": "The money you get every month for your job.",
+"ex": "She has a good salary.",
+"m": {
+"tr": "maaş",
+"es": "sueldo",
+"pt": "salário",
+"de": "Gehalt",
+"ru": "зарплата",
+"uk": "зарплата"
+}
+},
+{
+"id": "a2-job",
+"w": "job",
+"ipa": "dʒɒb",
+"pos": "n",
+"lvl": "A2",
+"def": "The work you do to earn money.",
+"ex": "He's looking for a new job.",
+"m": {
+"tr": "iş",
+"es": "trabajo",
+"pt": "emprego",
+"de": "Job, Stelle",
+"ru": "работа",
+"uk": "робота"
+}
+},
+{
+"id": "a2-advice",
+"w": "advice",
+"ipa": "ədˈvaɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "An opinion about what someone should do.",
+"ex": "Can I give you some advice?",
+"m": {
+"tr": "tavsiye",
+"es": "consejo",
+"pt": "conselho",
+"de": "Rat",
+"ru": "совет",
+"uk": "порада"
+}
+},
+{
+"id": "a2-problem",
+"w": "problem",
+"ipa": "ˈprɒb.ləm",
+"pos": "n",
+"lvl": "A2",
+"def": "Something that is difficult to deal with.",
+"ex": "We have a problem with the car.",
+"m": {
+"tr": "sorun",
+"es": "problema",
+"pt": "problema",
+"de": "Problem",
+"ru": "проблема",
+"uk": "проблема"
+}
+},
+{
+"id": "a2-answer",
+"w": "answer",
+"ipa": "ˈɑːn.sər",
+"pos": "n",
+"lvl": "A2",
+"def": "What you say or write when someone asks you something.",
+"ex": "I don't know the answer.",
+"m": {
+"tr": "cevap",
+"es": "respuesta",
+"pt": "resposta",
+"de": "Antwort",
+"ru": "ответ",
+"uk": "відповідь"
+}
+},
+{
+"id": "a2-question",
+"w": "question",
+"ipa": "ˈkwes.tʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "Words that ask for information.",
+"ex": "Can I ask you a question?",
+"m": {
+"tr": "soru",
+"es": "pregunta",
+"pt": "pergunta",
+"de": "Frage",
+"ru": "вопрос",
+"uk": "питання"
+}
+},
+{
+"id": "a2-mistake",
+"w": "mistake",
+"ipa": "mɪˈsteɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "Something that is wrong.",
+"ex": "I made a mistake in my email.",
+"m": {
+"tr": "hata",
+"es": "error",
+"pt": "erro",
+"de": "Fehler",
+"ru": "ошибка",
+"uk": "помилка"
+}
+},
+{
+"id": "a2-practice",
+"w": "practice",
+"ipa": "ˈpræk.tɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "Doing something many times to get better.",
+"ex": "Speaking needs a lot of practice.",
+"m": {
+"tr": "pratik, alıştırma",
+"es": "práctica",
+"pt": "prática",
+"de": "Übung",
+"ru": "практика",
+"uk": "практика"
+}
+},
+{
+"id": "a2-improve",
+"w": "improve",
+"ipa": "ɪmˈpruːv",
+"pos": "v",
+"lvl": "A2",
+"def": "To get better or make something better.",
+"ex": "I want to improve my English.",
+"m": {
+"tr": "geliştirmek",
+"es": "mejorar",
+"pt": "melhorar",
+"de": "verbessern",
+"ru": "улучшать",
+"uk": "покращувати"
+}
+},
+{
+"id": "a2-rent",
+"w": "rent",
+"ipa": "rent",
+"pos": "n",
+"lvl": "A2",
+"def": "Money you pay to live in a place.",
+"ex": "The rent is due on the first of the month.",
+"m": {
+"tr": "kira",
+"es": "alquiler",
+"pt": "aluguel",
+"de": "Miete",
+"ru": "арендная плата",
+"uk": "орендна плата"
+}
+},
+{
+"id": "a2-furniture",
+"w": "furniture",
+"ipa": "ˈfɜː.nɪ.tʃər",
+"pos": "n",
+"lvl": "A2",
+"def": "Tables, chairs, beds and similar things.",
+"ex": "We bought new furniture for the living room.",
+"m": {
+"tr": "mobilya",
+"es": "muebles",
+"pt": "móveis",
+"de": "Möbel",
+"ru": "мебель",
+"uk": "меблі"
+}
+},
+{
+"id": "a2-bill",
+"w": "bill",
+"ipa": "bɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "A paper that shows how much you must pay.",
+"ex": "Can we have the bill, please?",
+"m": {
+"tr": "hesap, fatura",
+"es": "cuenta",
+"pt": "conta",
+"de": "Rechnung",
+"ru": "счёт",
+"uk": "рахунок"
+}
+}
+]

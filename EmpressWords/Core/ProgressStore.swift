@@ -1,0 +1,135 @@
+import Foundation
+
+/// A practice stage: 30 words in CEFR order. Stages 1–2 are free.
+struct Stage: Identifiable, Hashable {
+    let number: Int
+    let words: [Word]
+    var id: Int { number }
+    static let size = 30
+    static let freeCount = 2
+
+    static func all(from words: [Word] = WordBank.all) -> [Stage] {
+        let sorted = words.sorted { $0.lvl < $1.lvl }
+        return stride(from: 0, to: sorted.count, by: size).enumerated().map { index, start in
+            Stage(number: index + 1, words: Array(sorted[start..<min(start + size, sorted.count)]))
+        }
+    }
+
+    var level: WordLevel { words.first?.lvl ?? .a1 }
+}
+
+/// Learner progress, saved on the device only.
+@MainActor
+final class ProgressStore: ObservableObject {
+    private enum Key {
+        static let onboarded = "ee.onboarded", level = "ee.level", saved = "ee.saved", mistakes = "ee.mistakes"
+        static let passed = "ee.passedStages", known = "ee.known", dayStreak = "ee.dayStreak"
+        static let lastDay = "ee.lastActiveDay", bestSpeak = "ee.bestSpeak", reminderOn = "ee.reminderOn"
+        static let reminderHour = "ee.reminderHour", slowVoice = "ee.slowVoice", testerUnlock = "ee.testerUnlock"
+        static let spoken = "ee.spoken"
+    }
+
+    @Published var hasOnboarded: Bool { didSet { defaults.set(hasOnboarded, forKey: Key.onboarded) } }
+    /// Starting level from the placement test; the Home deck starts here.
+    @Published var level: WordLevel { didSet { defaults.set(level.rawValue, forKey: Key.level) } }
+    @Published private(set) var savedWords: [String] { didSet { defaults.set(savedWords, forKey: Key.saved) } }
+    @Published private(set) var mistakes: [String] { didSet { defaults.set(mistakes, forKey: Key.mistakes) } }
+    @Published private(set) var passedStages: Set<Int> { didSet { defaults.set(Array(passedStages), forKey: Key.passed) } }
+    @Published private(set) var knownWords: Set<String> { didSet { defaults.set(Array(knownWords), forKey: Key.known) } }
+    @Published private(set) var spokenWords: Set<String> { didSet { defaults.set(Array(spokenWords), forKey: Key.spoken) } }
+    @Published private(set) var dayStreak: Int { didSet { defaults.set(dayStreak, forKey: Key.dayStreak) } }
+    @Published private(set) var bestSpeakStreak: Int { didSet { defaults.set(bestSpeakStreak, forKey: Key.bestSpeak) } }
+    @Published var reminderOn: Bool { didSet { defaults.set(reminderOn, forKey: Key.reminderOn) } }
+    @Published var reminderHour: Int { didSet { defaults.set(reminderHour, forKey: Key.reminderHour) } }
+    @Published var slowVoice: Bool { didSet { defaults.set(slowVoice, forKey: Key.slowVoice) } }
+    /// TestFlight-only switch that unlocks everything without a purchase.
+    @Published var testerUnlock: Bool { didSet { defaults.set(testerUnlock, forKey: Key.testerUnlock) } }
+
+    private var lastActiveDay: String? { didSet { defaults.set(lastActiveDay, forKey: Key.lastDay) } }
+    private let defaults: UserDefaults
+
+    init(defaults: UserDefaults = .standard) {
+        self.defaults = defaults
+        hasOnboarded = defaults.bool(forKey: Key.onboarded)
+        level = WordLevel(rawValue: defaults.string(forKey: Key.level) ?? "") ?? .a1
+        savedWords = defaults.stringArray(forKey: Key.saved) ?? []
+        mistakes = defaults.stringArray(forKey: Key.mistakes) ?? []
+        passedStages = Set((defaults.array(forKey: Key.passed) as? [Int]) ?? [])
+        knownWords = Set(defaults.stringArray(forKey: Key.known) ?? [])
+        spokenWords = Set(defaults.stringArray(forKey: Key.spoken) ?? [])
+        dayStreak = defaults.integer(forKey: Key.dayStreak)
+        bestSpeakStreak = defaults.integer(forKey: Key.bestSpeak)
+        reminderOn = defaults.object(forKey: Key.reminderOn) as? Bool ?? false
+        reminderHour = defaults.object(forKey: Key.reminderHour) as? Int ?? 20
+        slowVoice = defaults.bool(forKey: Key.slowVoice)
+        testerUnlock = defaults.bool(forKey: Key.testerUnlock)
+        lastActiveDay = defaults.string(forKey: Key.lastDay)
+    }
+
+    // MARK: Deck
+
+    func isSaved(_ word: Word) -> Bool { savedWords.contains(word.id) }
+
+    func toggleSaved(_ word: Word) {
+        if let index = savedWords.firstIndex(of: word.id) { savedWords.remove(at: index) }
+        else { savedWords.insert(word.id, at: 0) }
+    }
+
+    var savedDeck: [Word] { savedWords.compactMap(WordBank.word(id:)) }
+    var mistakeDeck: [Word] { mistakes.compactMap(WordBank.word(id:)) }
+
+    // MARK: Results
+
+    /// Records a quiz or speaking result. A right answer clears the word from Mistakes.
+    func record(_ word: Word, correct: Bool) {
+        markActiveToday()
+        if correct {
+            knownWords.insert(word.id)
+            mistakes.removeAll { $0 == word.id }
+        } else if !mistakes.contains(word.id) {
+            mistakes.insert(word.id, at: 0)
+        }
+    }
+
+    func recordSpoken(_ word: Word) {
+        spokenWords.insert(word.id)
+        markActiveToday()
+    }
+
+    func passStage(_ stage: Stage) { passedStages.insert(stage.number) }
+
+    func isStageUnlocked(_ stage: Stage) -> Bool {
+        stage.number == 1 || passedStages.contains(stage.number - 1) || passedStages.contains(stage.number)
+    }
+
+    func updateBestSpeak(_ streak: Int) {
+        if streak > bestSpeakStreak { bestSpeakStreak = streak }
+    }
+
+    // MARK: Daily streak
+
+    static func dayKey(_ date: Date, calendar: Calendar = .current) -> String {
+        let c = calendar.dateComponents([.year, .month, .day], from: date)
+        return String(format: "%04d-%02d-%02d", c.year ?? 0, c.month ?? 0, c.day ?? 0)
+    }
+
+    func markActiveToday(now: Date = Date(), calendar: Calendar = .current) {
+        let today = Self.dayKey(now, calendar: calendar)
+        guard lastActiveDay != today else { return }
+        let yesterday = calendar.date(byAdding: .day, value: -1, to: now).map { Self.dayKey($0, calendar: calendar) }
+        dayStreak = (lastActiveDay == yesterday) ? dayStreak + 1 : 1
+        lastActiveDay = today
+    }
+
+    /// The streak shown today: it resets to 0 if the learner missed yesterday.
+    func visibleDayStreak(now: Date = Date(), calendar: Calendar = .current) -> Int {
+        let today = Self.dayKey(now, calendar: calendar)
+        let yesterday = calendar.date(byAdding: .day, value: -1, to: now).map { Self.dayKey($0, calendar: calendar) }
+        return (lastActiveDay == today || lastActiveDay == yesterday) ? dayStreak : 0
+    }
+
+    func resetProgress() {
+        savedWords = []; mistakes = []; passedStages = []; knownWords = []; spokenWords = []
+        dayStreak = 0; bestSpeakStreak = 0; lastActiveDay = nil
+    }
+}

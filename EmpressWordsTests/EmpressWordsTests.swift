@@ -1,0 +1,143 @@
+import XCTest
+@testable import EmpressWords
+
+final class WordContentTests: XCTestCase {
+    func testAllLevelsLoad() {
+        XCTAssertEqual(WordBank.all.count, 300)
+        for level in WordLevel.allCases {
+            XCTAssertEqual(WordBank.words(levels: level...level).count, 60, "\(level)")
+        }
+    }
+
+    func testEveryWordHasEveryMeaning() {
+        for word in WordBank.all {
+            for language in NativeLanguage.allCases where language.hasMeanings {
+                XCTAssertFalse((word.m[language.rawValue] ?? "").isEmpty, "\(word.id) \(language)")
+            }
+            XCTAssertEqual(word.meaning(in: .en), word.def)
+        }
+    }
+
+    func testRotatingWordIsStableWithinAnHourAndChanges() {
+        let start = Date(timeIntervalSince1970: 1_800_000_000)
+        let a = WordBank.rotatingWord(at: start, levels: .a2 ... .a2)
+        let b = WordBank.rotatingWord(at: start.addingTimeInterval(1_200), levels: .a2 ... .a2)
+        XCTAssertEqual(a, b)
+        XCTAssertEqual(a?.lvl, .a2)
+        let words = Set((0..<24).compactMap { WordBank.rotatingWord(at: start.addingTimeInterval(Double($0) * 3600), levels: .a2 ... .a2) })
+        XCTAssertGreaterThan(words.count, 12)
+    }
+
+    func testStages() {
+        let stages = Stage.all()
+        XCTAssertEqual(stages.count, 10)
+        XCTAssertTrue(stages.allSatisfy { $0.words.count == Stage.size })
+        XCTAssertEqual(stages.first?.level, .a1)
+        XCTAssertEqual(stages.last?.level, .c1)
+    }
+}
+
+final class QuizTests: XCTestCase {
+    func testQuestionsHaveFourDistinctOptionsWithTheAnswer() {
+        var rng = SystemRandomNumberGenerator()
+        for word in WordBank.all {
+            for language in NativeLanguage.allCases {
+                for kind in [QuizQuestion.Kind.meaning, .word] {
+                    let q = QuizQuestion.make(for: word, kind: kind, language: language, using: &rng)
+                    XCTAssertEqual(q.options.count, 4, word.id)
+                    XCTAssertEqual(Set(q.options.map { $0.lowercased() }).count, 4, "\(word.id) \(language)")
+                    let answer = kind == .meaning ? word.meaning(in: language) : word.w
+                    XCTAssertEqual(q.options[q.correctIndex], answer)
+                }
+            }
+        }
+    }
+
+    func testPlacementTestAndLevels() {
+        let test = QuizQuestion.placementTest(language: .tr)
+        XCTAssertEqual(test.map(\.word.lvl), [.a2, .b1, .b2, .c1, .c1])
+        XCTAssertEqual(Set(test.map(\.word.id)).count, 5)
+        XCTAssertEqual(OnboardingFlow.placement(correct: 0), .a1)
+        XCTAssertEqual(OnboardingFlow.placement(correct: 2), .a2)
+        XCTAssertEqual(OnboardingFlow.placement(correct: 3), .b1)
+        XCTAssertEqual(OnboardingFlow.placement(correct: 5), .c1)
+    }
+}
+
+final class PronunciationTests: XCTestCase {
+    func testMatches() {
+        XCTAssertTrue(PronunciationCheck.matches(target: "apple", heard: "Apple"))
+        XCTAssertTrue(PronunciationCheck.matches(target: "apple", heard: "an apple"))
+        XCTAssertTrue(PronunciationCheck.matches(target: "ubiquitous", heard: "ubiquitus"))
+        XCTAssertFalse(PronunciationCheck.matches(target: "apple", heard: "table"))
+        XCTAssertFalse(PronunciationCheck.matches(target: "apple", heard: ""))
+        XCTAssertTrue(PronunciationCheck.matches(target: "café", heard: "cafe"))
+    }
+}
+
+@MainActor
+final class ProgressTests: XCTestCase {
+    private func makeStore() -> ProgressStore {
+        let defaults = UserDefaults(suiteName: "test.\(UUID().uuidString)")!
+        return ProgressStore(defaults: defaults)
+    }
+
+    func testDayStreak() {
+        let store = makeStore()
+        let calendar = Calendar(identifier: .gregorian)
+        let day1 = Date(timeIntervalSince1970: 1_800_000_000)
+        store.markActiveToday(now: day1, calendar: calendar)
+        store.markActiveToday(now: day1.addingTimeInterval(3600), calendar: calendar)
+        XCTAssertEqual(store.dayStreak, 1)
+        store.markActiveToday(now: day1.addingTimeInterval(86_400), calendar: calendar)
+        XCTAssertEqual(store.dayStreak, 2)
+        XCTAssertEqual(store.visibleDayStreak(now: day1.addingTimeInterval(86_400 * 4), calendar: calendar), 0)
+        store.markActiveToday(now: day1.addingTimeInterval(86_400 * 4), calendar: calendar)
+        XCTAssertEqual(store.dayStreak, 1)
+    }
+
+    func testMistakesClearOnRightAnswer() {
+        let store = makeStore()
+        let word = WordBank.all[0]
+        store.record(word, correct: false)
+        XCTAssertEqual(store.mistakes, [word.id])
+        store.record(word, correct: true)
+        XCTAssertTrue(store.mistakes.isEmpty)
+        XCTAssertTrue(store.knownWords.contains(word.id))
+    }
+
+    func testStageUnlocking() {
+        let store = makeStore()
+        let stages = Stage.all()
+        XCTAssertTrue(store.isStageUnlocked(stages[0]))
+        XCTAssertFalse(store.isStageUnlocked(stages[1]))
+        store.passStage(stages[0])
+        XCTAssertTrue(store.isStageUnlocked(stages[1]))
+    }
+}
+
+@MainActor
+final class LocalizationTests: XCTestCase {
+    func testEveryLanguageHasEveryKey() throws {
+        let english = try keys(for: "en")
+        XCTAssertGreaterThan(english.count, 100)
+        for language in NativeLanguage.allCases {
+            XCTAssertEqual(try keys(for: language.rawValue), english, language.rawValue)
+        }
+    }
+
+    func testLanguageStoreFormats() {
+        let store = LanguageStore(defaults: UserDefaults(suiteName: "test.\(UUID().uuidString)")!)
+        store.select(.tr)
+        XCTAssertEqual(store.t("practice.stage", 3), "Seviye 3")
+        store.select(.en)
+        XCTAssertEqual(store.t("quiz.score", 8, 10), "8 / 10 correct")
+    }
+
+    private func keys(for language: String) throws -> Set<String> {
+        let path = try XCTUnwrap(Bundle.main.path(forResource: "Localizable", ofType: "strings", inDirectory: nil,
+                                                  forLocalization: language))
+        let dict = try XCTUnwrap(NSDictionary(contentsOfFile: path) as? [String: String])
+        return Set(dict.keys)
+    }
+}

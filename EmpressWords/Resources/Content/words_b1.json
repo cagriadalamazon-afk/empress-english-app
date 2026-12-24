@@ -1,0 +1,1022 @@
+[
+{
+"id": "b1-achieve",
+"w": "achieve",
+"ipa": "əˈtʃiːv",
+"pos": "v",
+"lvl": "B1",
+"def": "To succeed in doing something after effort.",
+"ex": "She achieved her goal of running a marathon.",
+"m": {
+"tr": "başarmak",
+"es": "lograr",
+"pt": "alcançar",
+"de": "erreichen",
+"ru": "достигать",
+"uk": "досягати"
+}
+},
+{
+"id": "b1-afford",
+"w": "afford",
+"ipa": "əˈfɔːd",
+"pos": "v",
+"lvl": "B1",
+"def": "To have enough money for something.",
+"ex": "We can't afford a new house.",
+"m": {
+"tr": "gücü yetmek",
+"es": "permitirse",
+"pt": "ter condições de pagar",
+"de": "sich leisten",
+"ru": "позволить себе",
+"uk": "дозволити собі"
+}
+},
+{
+"id": "b1-agree",
+"w": "agree",
+"ipa": "əˈɡriː",
+"pos": "v",
+"lvl": "B1",
+"def": "To have the same opinion.",
+"ex": "I agree with you.",
+"m": {
+"tr": "aynı fikirde olmak",
+"es": "estar de acuerdo",
+"pt": "concordar",
+"de": "zustimmen",
+"ru": "соглашаться",
+"uk": "погоджуватися"
+}
+},
+{
+"id": "b1-allow",
+"w": "allow",
+"ipa": "əˈlaʊ",
+"pos": "v",
+"lvl": "B1",
+"def": "To let someone do something.",
+"ex": "Smoking is not allowed here.",
+"m": {
+"tr": "izin vermek",
+"es": "permitir",
+"pt": "permitir",
+"de": "erlauben",
+"ru": "разрешать",
+"uk": "дозволяти"
+}
+},
+{
+"id": "b1-apply",
+"w": "apply",
+"ipa": "əˈplaɪ",
+"pos": "v",
+"lvl": "B1",
+"def": "To ask formally for a job or place.",
+"ex": "I applied for a job at the bank.",
+"m": {
+"tr": "başvurmak",
+"es": "solicitar",
+"pt": "candidatar-se",
+"de": "sich bewerben",
+"ru": "подавать заявку",
+"uk": "подавати заявку"
+}
+},
+{
+"id": "b1-argue",
+"w": "argue",
+"ipa": "ˈɑːɡ.juː",
+"pos": "v",
+"lvl": "B1",
+"def": "To speak angrily with someone who disagrees.",
+"ex": "My brothers argue all the time.",
+"m": {
+"tr": "tartışmak",
+"es": "discutir",
+"pt": "discutir",
+"de": "streiten",
+"ru": "спорить",
+"uk": "сперечатися"
+}
+},
+{
+"id": "b1-avoid",
+"w": "avoid",
+"ipa": "əˈvɔɪd",
+"pos": "v",
+"lvl": "B1",
+"def": "To stay away from something.",
+"ex": "Try to avoid sugar.",
+"m": {
+"tr": "kaçınmak",
+"es": "evitar",
+"pt": "evitar",
+"de": "vermeiden",
+"ru": "избегать",
+"uk": "уникати"
+}
+},
+{
+"id": "b1-behave",
+"w": "behave",
+"ipa": "bɪˈheɪv",
+"pos": "v",
+"lvl": "B1",
+"def": "To act in a certain way.",
+"ex": "The children behaved well at the party.",
+"m": {
+"tr": "davranmak",
+"es": "comportarse",
+"pt": "comportar-se",
+"de": "sich benehmen",
+"ru": "вести себя",
+"uk": "поводитися"
+}
+},
+{
+"id": "b1-believe",
+"w": "believe",
+"ipa": "bɪˈliːv",
+"pos": "v",
+"lvl": "B1",
+"def": "To think that something is true.",
+"ex": "I believe you.",
+"m": {
+"tr": "inanmak",
+"es": "creer",
+"pt": "acreditar",
+"de": "glauben",
+"ru": "верить",
+"uk": "вірити"
+}
+},
+{
+"id": "b1-compare",
+"w": "compare",
+"ipa": "kəmˈpeər",
+"pos": "v",
+"lvl": "B1",
+"def": "To look at how things are similar or different.",
+"ex": "Compare the prices before you buy.",
+"m": {
+"tr": "karşılaştırmak",
+"es": "comparar",
+"pt": "comparar",
+"de": "vergleichen",
+"ru": "сравнивать",
+"uk": "порівнювати"
+}
+},
+{
+"id": "b1-complain",
+"w": "complain",
+"ipa": "kəmˈpleɪn",
+"pos": "v",
+"lvl": "B1",
+"def": "To say you are not happy about something.",
+"ex": "He complained about the noise.",
+"m": {
+"tr": "şikâyet etmek",
+"es": "quejarse",
+"pt": "reclamar",
+"de": "sich beschweren",
+"ru": "жаловаться",
+"uk": "скаржитися"
+}
+},
+{
+"id": "b1-convince",
+"w": "convince",
+"ipa": "kənˈvɪns",
+"pos": "v",
+"lvl": "B1",
+"def": "To make someone believe something is true.",
+"ex": "She convinced me that she was right.",
+"m": {
+"tr": "inandırmak",
+"es": "convencer",
+"pt": "convencer",
+"de": "überzeugen",
+"ru": "убеждать",
+"uk": "переконувати"
+}
+},
+{
+"id": "b1-deserve",
+"w": "deserve",
+"ipa": "dɪˈzɜːv",
+"pos": "v",
+"lvl": "B1",
+"def": "To earn something because of what you did.",
+"ex": "You deserve a holiday.",
+"m": {
+"tr": "hak etmek",
+"es": "merecer",
+"pt": "merecer",
+"de": "verdienen",
+"ru": "заслуживать",
+"uk": "заслуговувати"
+}
+},
+{
+"id": "b1-develop",
+"w": "develop",
+"ipa": "dɪˈvel.əp",
+"pos": "v",
+"lvl": "B1",
+"def": "To grow or make something grow.",
+"ex": "The company developed a new app.",
+"m": {
+"tr": "geliştirmek",
+"es": "desarrollar",
+"pt": "desenvolver",
+"de": "entwickeln",
+"ru": "развивать",
+"uk": "розвивати"
+}
+},
+{
+"id": "b1-encourage",
+"w": "encourage",
+"ipa": "ɪnˈkʌr.ɪdʒ",
+"pos": "v",
+"lvl": "B1",
+"def": "To give someone confidence to do something.",
+"ex": "My teacher encouraged me to speak more.",
+"m": {
+"tr": "cesaretlendirmek",
+"es": "animar",
+"pt": "incentivar",
+"de": "ermutigen",
+"ru": "подбадривать",
+"uk": "заохочувати"
+}
+},
+{
+"id": "b1-expect",
+"w": "expect",
+"ipa": "ɪkˈspekt",
+"pos": "v",
+"lvl": "B1",
+"def": "To think something will happen.",
+"ex": "I expect the package tomorrow.",
+"m": {
+"tr": "ummak, beklemek",
+"es": "esperar que",
+"pt": "esperar que",
+"de": "erwarten",
+"ru": "ожидать",
+"uk": "очікувати"
+}
+},
+{
+"id": "b1-imagine",
+"w": "imagine",
+"ipa": "ɪˈmædʒ.ɪn",
+"pos": "v",
+"lvl": "B1",
+"def": "To make a picture of something in your mind.",
+"ex": "Imagine you are on a beach.",
+"m": {
+"tr": "hayal etmek",
+"es": "imaginar",
+"pt": "imaginar",
+"de": "sich vorstellen",
+"ru": "представлять",
+"uk": "уявляти"
+}
+},
+{
+"id": "b1-include",
+"w": "include",
+"ipa": "ɪnˈkluːd",
+"pos": "v",
+"lvl": "B1",
+"def": "To have something as part of a group.",
+"ex": "The price includes breakfast.",
+"m": {
+"tr": "içermek",
+"es": "incluir",
+"pt": "incluir",
+"de": "einschließen",
+"ru": "включать",
+"uk": "включати"
+}
+},
+{
+"id": "b1-manage",
+"w": "manage",
+"ipa": "ˈmæn.ɪdʒ",
+"pos": "v",
+"lvl": "B1",
+"def": "To be in charge of people or work.",
+"ex": "She manages a team of ten people.",
+"m": {
+"tr": "yönetmek",
+"es": "dirigir, gestionar",
+"pt": "administrar, gerenciar",
+"de": "leiten",
+"ru": "управлять",
+"uk": "керувати"
+}
+},
+{
+"id": "b1-mention",
+"w": "mention",
+"ipa": "ˈmen.ʃən",
+"pos": "v",
+"lvl": "B1",
+"def": "To speak about something briefly.",
+"ex": "He didn't mention the price.",
+"m": {
+"tr": "bahsetmek",
+"es": "mencionar",
+"pt": "mencionar",
+"de": "erwähnen",
+"ru": "упоминать",
+"uk": "згадувати"
+}
+},
+{
+"id": "b1-offer",
+"w": "offer",
+"ipa": "ˈɒf.ər",
+"pos": "v",
+"lvl": "B1",
+"def": "To ask if someone wants something.",
+"ex": "They offered me a job.",
+"m": {
+"tr": "teklif etmek",
+"es": "ofrecer",
+"pt": "oferecer",
+"de": "anbieten",
+"ru": "предлагать",
+"uk": "пропонувати"
+}
+},
+{
+"id": "b1-prefer",
+"w": "prefer",
+"ipa": "prɪˈfɜːr",
+"pos": "v",
+"lvl": "B1",
+"def": "To like one thing more than another.",
+"ex": "I prefer tea to coffee.",
+"m": {
+"tr": "tercih etmek",
+"es": "preferir",
+"pt": "preferir",
+"de": "bevorzugen",
+"ru": "предпочитать",
+"uk": "віддавати перевагу"
+}
+},
+{
+"id": "b1-prevent",
+"w": "prevent",
+"ipa": "prɪˈvent",
+"pos": "v",
+"lvl": "B1",
+"def": "To stop something from happening.",
+"ex": "Wash your hands to prevent illness.",
+"m": {
+"tr": "önlemek",
+"es": "prevenir",
+"pt": "prevenir",
+"de": "verhindern",
+"ru": "предотвращать",
+"uk": "запобігати"
+}
+},
+{
+"id": "b1-recommend",
+"w": "recommend",
+"ipa": "ˌrek.əˈmend",
+"pos": "v",
+"lvl": "B1",
+"def": "To say that something is good.",
+"ex": "Can you recommend a good restaurant?",
+"m": {
+"tr": "tavsiye etmek",
+"es": "recomendar",
+"pt": "recomendar",
+"de": "empfehlen",
+"ru": "рекомендовать",
+"uk": "рекомендувати"
+}
+},
+{
+"id": "b1-refuse",
+"w": "refuse",
+"ipa": "rɪˈfjuːz",
+"pos": "v",
+"lvl": "B1",
+"def": "To say no to something.",
+"ex": "He refused to help us.",
+"m": {
+"tr": "reddetmek",
+"es": "negarse",
+"pt": "recusar",
+"de": "sich weigern",
+"ru": "отказываться",
+"uk": "відмовлятися"
+}
+},
+{
+"id": "b1-require",
+"w": "require",
+"ipa": "rɪˈkwaɪər",
+"pos": "v",
+"lvl": "B1",
+"def": "To need something.",
+"ex": "This job requires good English.",
+"m": {
+"tr": "gerektirmek",
+"es": "requerir",
+"pt": "exigir",
+"de": "erfordern",
+"ru": "требовать",
+"uk": "вимагати"
+}
+},
+{
+"id": "b1-suggest",
+"w": "suggest",
+"ipa": "səˈdʒest",
+"pos": "v",
+"lvl": "B1",
+"def": "To give an idea for someone to think about.",
+"ex": "I suggest we leave early.",
+"m": {
+"tr": "önermek",
+"es": "sugerir",
+"pt": "sugerir",
+"de": "vorschlagen",
+"ru": "советовать, предлагать идею",
+"uk": "радити, пропонувати ідею"
+}
+},
+{
+"id": "b1-support",
+"w": "support",
+"ipa": "səˈpɔːt",
+"pos": "v",
+"lvl": "B1",
+"def": "To help someone, often in a difficult time.",
+"ex": "My family always supports me.",
+"m": {
+"tr": "desteklemek",
+"es": "apoyar",
+"pt": "apoiar",
+"de": "unterstützen",
+"ru": "поддерживать",
+"uk": "підтримувати"
+}
+},
+{
+"id": "b1-survive",
+"w": "survive",
+"ipa": "səˈvaɪv",
+"pos": "v",
+"lvl": "B1",
+"def": "To stay alive after something dangerous.",
+"ex": "Everyone survived the accident.",
+"m": {
+"tr": "hayatta kalmak",
+"es": "sobrevivir",
+"pt": "sobreviver",
+"de": "überleben",
+"ru": "выживать",
+"uk": "виживати"
+}
+},
+{
+"id": "b1-warn",
+"w": "warn",
+"ipa": "wɔːn",
+"pos": "v",
+"lvl": "B1",
+"def": "To tell someone about a possible danger.",
+"ex": "They warned us about the storm.",
+"m": {
+"tr": "uyarmak",
+"es": "advertir",
+"pt": "avisar",
+"de": "warnen",
+"ru": "предупреждать",
+"uk": "попереджати"
+}
+},
+{
+"id": "b1-advantage",
+"w": "advantage",
+"ipa": "ədˈvɑːn.tɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "Something that helps you be more successful.",
+"ex": "Speaking two languages is a big advantage.",
+"m": {
+"tr": "avantaj",
+"es": "ventaja",
+"pt": "vantagem",
+"de": "Vorteil",
+"ru": "преимущество",
+"uk": "перевага"
+}
+},
+{
+"id": "b1-opportunity",
+"w": "opportunity",
+"ipa": "ˌɒp.əˈtʃuː.nə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "A chance to do something.",
+"ex": "This job is a great opportunity.",
+"m": {
+"tr": "fırsat",
+"es": "oportunidad",
+"pt": "oportunidade",
+"de": "Gelegenheit",
+"ru": "возможность",
+"uk": "можливість"
+}
+},
+{
+"id": "b1-experience",
+"w": "experience",
+"ipa": "ɪkˈspɪə.ri.əns",
+"pos": "n",
+"lvl": "B1",
+"def": "Knowledge or skill you get from doing something.",
+"ex": "She has ten years of experience.",
+"m": {
+"tr": "deneyim",
+"es": "experiencia",
+"pt": "experiência",
+"de": "Erfahrung",
+"ru": "опыт",
+"uk": "досвід"
+}
+},
+{
+"id": "b1-environment",
+"w": "environment",
+"ipa": "ɪnˈvaɪ.rən.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "The air, water and land around us.",
+"ex": "We must protect the environment.",
+"m": {
+"tr": "çevre",
+"es": "medio ambiente",
+"pt": "meio ambiente",
+"de": "Umwelt",
+"ru": "окружающая среда",
+"uk": "довкілля"
+}
+},
+{
+"id": "b1-knowledge",
+"w": "knowledge",
+"ipa": "ˈnɒl.ɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "What you know and understand.",
+"ex": "He has a good knowledge of history.",
+"m": {
+"tr": "bilgi",
+"es": "conocimiento",
+"pt": "conhecimento",
+"de": "Wissen",
+"ru": "знание",
+"uk": "знання"
+}
+},
+{
+"id": "b1-relationship",
+"w": "relationship",
+"ipa": "rɪˈleɪ.ʃən.ʃɪp",
+"pos": "n",
+"lvl": "B1",
+"def": "The way two people or groups are connected.",
+"ex": "They have a good relationship.",
+"m": {
+"tr": "ilişki",
+"es": "relación",
+"pt": "relacionamento",
+"de": "Beziehung",
+"ru": "отношения",
+"uk": "стосунки"
+}
+},
+{
+"id": "b1-decision",
+"w": "decision",
+"ipa": "dɪˈsɪʒ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A choice you make after thinking.",
+"ex": "It was a difficult decision.",
+"m": {
+"tr": "karar",
+"es": "decisión",
+"pt": "decisão",
+"de": "Entscheidung",
+"ru": "решение",
+"uk": "рішення"
+}
+},
+{
+"id": "b1-effort",
+"w": "effort",
+"ipa": "ˈef.ət",
+"pos": "n",
+"lvl": "B1",
+"def": "Physical or mental energy used to do something.",
+"ex": "Learning a language takes effort.",
+"m": {
+"tr": "çaba",
+"es": "esfuerzo",
+"pt": "esforço",
+"de": "Anstrengung",
+"ru": "усилие",
+"uk": "зусилля"
+}
+},
+{
+"id": "b1-goal",
+"w": "goal",
+"ipa": "ɡəʊl",
+"pos": "n",
+"lvl": "B1",
+"def": "Something you want to achieve.",
+"ex": "My goal is to speak English fluently.",
+"m": {
+"tr": "hedef",
+"es": "meta",
+"pt": "meta",
+"de": "Ziel",
+"ru": "цель",
+"uk": "мета"
+}
+},
+{
+"id": "b1-habit",
+"w": "habit",
+"ipa": "ˈhæb.ɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "Something you do often, almost without thinking.",
+"ex": "Reading before bed is a good habit.",
+"m": {
+"tr": "alışkanlık",
+"es": "hábito",
+"pt": "hábito",
+"de": "Gewohnheit",
+"ru": "привычка",
+"uk": "звичка"
+}
+},
+{
+"id": "b1-attitude",
+"w": "attitude",
+"ipa": "ˈæt.ɪ.tʃuːd",
+"pos": "n",
+"lvl": "B1",
+"def": "How you think or feel about something.",
+"ex": "She has a positive attitude.",
+"m": {
+"tr": "tutum",
+"es": "actitud",
+"pt": "atitude",
+"de": "Einstellung",
+"ru": "отношение",
+"uk": "ставлення"
+}
+},
+{
+"id": "b1-behaviour",
+"w": "behaviour",
+"ipa": "bɪˈheɪ.vjər",
+"pos": "n",
+"lvl": "B1",
+"def": "The way someone acts.",
+"ex": "His behaviour was very rude.",
+"m": {
+"tr": "davranış",
+"es": "comportamiento",
+"pt": "comportamento",
+"de": "Verhalten",
+"ru": "поведение",
+"uk": "поведінка"
+}
+},
+{
+"id": "b1-challenge",
+"w": "challenge",
+"ipa": "ˈtʃæl.ɪndʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "Something difficult that tests your ability.",
+"ex": "Moving to a new country is a big challenge.",
+"m": {
+"tr": "zorluk",
+"es": "desafío",
+"pt": "desafio",
+"de": "Herausforderung",
+"ru": "испытание, вызов",
+"uk": "виклик"
+}
+},
+{
+"id": "b1-confidence",
+"w": "confidence",
+"ipa": "ˈkɒn.fɪ.dəns",
+"pos": "n",
+"lvl": "B1",
+"def": "The feeling that you can do something well.",
+"ex": "Practice gives you confidence.",
+"m": {
+"tr": "özgüven",
+"es": "confianza",
+"pt": "confiança",
+"de": "Selbstvertrauen",
+"ru": "уверенность",
+"uk": "впевненість"
+}
+},
+{
+"id": "b1-responsibility",
+"w": "responsibility",
+"ipa": "rɪˌspɒn.səˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "A duty to take care of something.",
+"ex": "It's my responsibility to lock the door.",
+"m": {
+"tr": "sorumluluk",
+"es": "responsabilidad",
+"pt": "responsabilidade",
+"de": "Verantwortung",
+"ru": "ответственность",
+"uk": "відповідальність"
+}
+},
+{
+"id": "b1-skill",
+"w": "skill",
+"ipa": "skɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "The ability to do something well.",
+"ex": "Cooking is a useful skill.",
+"m": {
+"tr": "beceri",
+"es": "habilidad",
+"pt": "habilidade",
+"de": "Fähigkeit",
+"ru": "навык",
+"uk": "навичка"
+}
+},
+{
+"id": "b1-opinion",
+"w": "opinion",
+"ipa": "əˈpɪn.jən",
+"pos": "n",
+"lvl": "B1",
+"def": "What you think about something.",
+"ex": "In my opinion, the film was too long.",
+"m": {
+"tr": "görüş",
+"es": "opinión",
+"pt": "opinião",
+"de": "Meinung",
+"ru": "мнение",
+"uk": "думка"
+}
+},
+{
+"id": "b1-reason",
+"w": "reason",
+"ipa": "ˈriː.zən",
+"pos": "n",
+"lvl": "B1",
+"def": "Why something happens.",
+"ex": "What's the reason for the delay?",
+"m": {
+"tr": "sebep",
+"es": "razón",
+"pt": "motivo",
+"de": "Grund",
+"ru": "причина",
+"uk": "причина"
+}
+},
+{
+"id": "b1-success",
+"w": "success",
+"ipa": "səkˈses",
+"pos": "n",
+"lvl": "B1",
+"def": "Getting what you wanted.",
+"ex": "The party was a big success.",
+"m": {
+"tr": "başarı",
+"es": "éxito",
+"pt": "sucesso",
+"de": "Erfolg",
+"ru": "успех",
+"uk": "успіх"
+}
+},
+{
+"id": "b1-solution",
+"w": "solution",
+"ipa": "səˈluː.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A way to solve a problem.",
+"ex": "We need to find a solution.",
+"m": {
+"tr": "çözüm",
+"es": "solución",
+"pt": "solução",
+"de": "Lösung",
+"ru": "решение проблемы",
+"uk": "розв'язання"
+}
+},
+{
+"id": "b1-available",
+"w": "available",
+"ipa": "əˈveɪ.lə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Free to use, buy or talk to.",
+"ex": "Is this seat available?",
+"m": {
+"tr": "müsait",
+"es": "disponible",
+"pt": "disponível",
+"de": "verfügbar",
+"ru": "свободный, доступный",
+"uk": "вільний, доступний"
+}
+},
+{
+"id": "b1-confident",
+"w": "confident",
+"ipa": "ˈkɒn.fɪ.dənt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Sure that you can do something well.",
+"ex": "I feel confident about the exam.",
+"m": {
+"tr": "kendinden emin",
+"es": "seguro de sí mismo",
+"pt": "confiante",
+"de": "selbstbewusst",
+"ru": "уверенный",
+"uk": "впевнений"
+}
+},
+{
+"id": "b1-curious",
+"w": "curious",
+"ipa": "ˈkjʊə.ri.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Wanting to know or learn about something.",
+"ex": "Children are curious about everything.",
+"m": {
+"tr": "meraklı",
+"es": "curioso",
+"pt": "curioso",
+"de": "neugierig",
+"ru": "любопытный",
+"uk": "допитливий"
+}
+},
+{
+"id": "b1-embarrassed",
+"w": "embarrassed",
+"ipa": "ɪmˈbær.əst",
+"pos": "adj",
+"lvl": "B1",
+"def": "Feeling shy or ashamed in front of others.",
+"ex": "I was embarrassed when I forgot his name.",
+"m": {
+"tr": "mahcup",
+"es": "avergonzado",
+"pt": "envergonhado",
+"de": "verlegen",
+"ru": "смущённый",
+"uk": "збентежений"
+}
+},
+{
+"id": "b1-familiar",
+"w": "familiar",
+"ipa": "fəˈmɪl.i.ər",
+"pos": "adj",
+"lvl": "B1",
+"def": "Known to you from before.",
+"ex": "Her face looks familiar.",
+"m": {
+"tr": "tanıdık",
+"es": "conocido",
+"pt": "conhecido",
+"de": "bekannt",
+"ru": "знакомый",
+"uk": "знайомий"
+}
+},
+{
+"id": "b1-independent",
+"w": "independent",
+"ipa": "ˌɪn.dɪˈpen.dənt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not needing help from others.",
+"ex": "She is very independent.",
+"m": {
+"tr": "bağımsız",
+"es": "independiente",
+"pt": "independente",
+"de": "unabhängig",
+"ru": "независимый",
+"uk": "незалежний"
+}
+},
+{
+"id": "b1-necessary",
+"w": "necessary",
+"ipa": "ˈnes.ə.ser.i",
+"pos": "adj",
+"lvl": "B1",
+"def": "Needed.",
+"ex": "Is it necessary to book a table?",
+"m": {
+"tr": "gerekli",
+"es": "necesario",
+"pt": "necessário",
+"de": "notwendig",
+"ru": "необходимый",
+"uk": "необхідний"
+}
+},
+{
+"id": "b1-obvious",
+"w": "obvious",
+"ipa": "ˈɒb.vi.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Easy to see or understand.",
+"ex": "The answer is obvious.",
+"m": {
+"tr": "apaçık, belli",
+"es": "obvio",
+"pt": "óbvio",
+"de": "offensichtlich",
+"ru": "очевидный",
+"uk": "очевидний"
+}
+},
+{
+"id": "b1-polite",
+"w": "polite",
+"ipa": "pəˈlaɪt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Behaving in a kind and respectful way.",
+"ex": "Please be polite to customers.",
+"m": {
+"tr": "kibar",
+"es": "educado",
+"pt": "educado",
+"de": "höflich",
+"ru": "вежливый",
+"uk": "ввічливий"
+}
+},
+{
+"id": "b1-reliable",
+"w": "reliable",
+"ipa": "rɪˈlaɪ.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Able to be trusted.",
+"ex": "He is a reliable worker.",
+"m": {
+"tr": "güvenilir",
+"es": "fiable",
+"pt": "confiável",
+"de": "zuverlässig",
+"ru": "надёжный",
+"uk": "надійний"
+}
+}
+]

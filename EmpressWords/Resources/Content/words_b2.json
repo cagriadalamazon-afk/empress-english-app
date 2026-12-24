@@ -1,0 +1,1022 @@
+[
+{
+"id": "b2-accomplish",
+"w": "accomplish",
+"ipa": "əˈkʌm.plɪʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To finish something successfully.",
+"ex": "We accomplished a lot this week.",
+"m": {
+"tr": "tamamlamak, başarıyla bitirmek",
+"es": "cumplir, realizar",
+"pt": "realizar, concluir",
+"de": "vollbringen",
+"ru": "выполнять, осуществлять",
+"uk": "здійснювати"
+}
+},
+{
+"id": "b2-acknowledge",
+"w": "acknowledge",
+"ipa": "əkˈnɒl.ɪdʒ",
+"pos": "v",
+"lvl": "B2",
+"def": "To accept that something is true.",
+"ex": "He acknowledged his mistake.",
+"m": {
+"tr": "kabul etmek",
+"es": "reconocer",
+"pt": "reconhecer",
+"de": "zugeben",
+"ru": "признавать",
+"uk": "визнавати"
+}
+},
+{
+"id": "b2-anticipate",
+"w": "anticipate",
+"ipa": "ænˈtɪs.ɪ.peɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To expect something and prepare for it.",
+"ex": "We anticipate a busy weekend.",
+"m": {
+"tr": "öngörmek",
+"es": "prever",
+"pt": "prever",
+"de": "vorhersehen",
+"ru": "предвидеть",
+"uk": "передбачати"
+}
+},
+{
+"id": "b2-assume",
+"w": "assume",
+"ipa": "əˈsjuːm",
+"pos": "v",
+"lvl": "B2",
+"def": "To think something is true without proof.",
+"ex": "I assume you're hungry.",
+"m": {
+"tr": "varsaymak",
+"es": "suponer",
+"pt": "supor",
+"de": "annehmen",
+"ru": "предполагать",
+"uk": "припускати"
+}
+},
+{
+"id": "b2-collaborate",
+"w": "collaborate",
+"ipa": "kəˈlæb.ə.reɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To work together with others.",
+"ex": "The two teams collaborated on the project.",
+"m": {
+"tr": "iş birliği yapmak",
+"es": "colaborar",
+"pt": "colaborar",
+"de": "zusammenarbeiten",
+"ru": "сотрудничать",
+"uk": "співпрацювати"
+}
+},
+{
+"id": "b2-consider",
+"w": "consider",
+"ipa": "kənˈsɪd.ər",
+"pos": "v",
+"lvl": "B2",
+"def": "To think carefully about something.",
+"ex": "We are considering a move to Spain.",
+"m": {
+"tr": "göz önünde bulundurmak",
+"es": "considerar",
+"pt": "considerar",
+"de": "in Betracht ziehen",
+"ru": "рассматривать",
+"uk": "розглядати"
+}
+},
+{
+"id": "b2-contribute",
+"w": "contribute",
+"ipa": "kənˈtrɪb.juːt",
+"pos": "v",
+"lvl": "B2",
+"def": "To give something to help a result.",
+"ex": "Everyone contributed to the gift.",
+"m": {
+"tr": "katkıda bulunmak",
+"es": "contribuir",
+"pt": "contribuir",
+"de": "beitragen",
+"ru": "вносить вклад",
+"uk": "робити внесок"
+}
+},
+{
+"id": "b2-emphasize",
+"w": "emphasize",
+"ipa": "ˈem.fə.saɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To show that something is very important.",
+"ex": "The teacher emphasized the main points.",
+"m": {
+"tr": "vurgulamak",
+"es": "enfatizar",
+"pt": "enfatizar",
+"de": "betonen",
+"ru": "подчёркивать",
+"uk": "підкреслювати"
+}
+},
+{
+"id": "b2-enhance",
+"w": "enhance",
+"ipa": "ɪnˈhɑːns",
+"pos": "v",
+"lvl": "B2",
+"def": "To make something better or stronger.",
+"ex": "Good lighting enhances the room.",
+"m": {
+"tr": "artırmak, güzelleştirmek",
+"es": "realzar",
+"pt": "realçar",
+"de": "aufwerten",
+"ru": "усиливать, украшать",
+"uk": "посилювати"
+}
+},
+{
+"id": "b2-establish",
+"w": "establish",
+"ipa": "ɪˈstæb.lɪʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To start or create something that lasts.",
+"ex": "The company was established in 1990.",
+"m": {
+"tr": "kurmak",
+"es": "fundar",
+"pt": "fundar",
+"de": "gründen",
+"ru": "основывать",
+"uk": "засновувати"
+}
+},
+{
+"id": "b2-evaluate",
+"w": "evaluate",
+"ipa": "ɪˈvæl.ju.eɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To judge how good something is.",
+"ex": "We need to evaluate the results.",
+"m": {
+"tr": "değerlendirmek",
+"es": "evaluar",
+"pt": "avaliar",
+"de": "bewerten",
+"ru": "оценивать",
+"uk": "оцінювати"
+}
+},
+{
+"id": "b2-guarantee",
+"w": "guarantee",
+"ipa": "ˌɡær.ənˈtiː",
+"pos": "v",
+"lvl": "B2",
+"def": "To promise that something will happen.",
+"ex": "We guarantee delivery within two days.",
+"m": {
+"tr": "garanti etmek",
+"es": "garantizar",
+"pt": "garantir",
+"de": "garantieren",
+"ru": "гарантировать",
+"uk": "гарантувати"
+}
+},
+{
+"id": "b2-hesitate",
+"w": "hesitate",
+"ipa": "ˈhez.ɪ.teɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To pause before you do or say something.",
+"ex": "Don't hesitate to ask questions.",
+"m": {
+"tr": "tereddüt etmek",
+"es": "dudar",
+"pt": "hesitar",
+"de": "zögern",
+"ru": "не решаться",
+"uk": "вагатися"
+}
+},
+{
+"id": "b2-implement",
+"w": "implement",
+"ipa": "ˈɪm.plɪ.ment",
+"pos": "v",
+"lvl": "B2",
+"def": "To start using a plan or system.",
+"ex": "The school implemented new rules.",
+"m": {
+"tr": "uygulamaya koymak",
+"es": "implementar",
+"pt": "implementar",
+"de": "umsetzen",
+"ru": "внедрять",
+"uk": "впроваджувати"
+}
+},
+{
+"id": "b2-negotiate",
+"w": "negotiate",
+"ipa": "nəˈɡəʊ.ʃi.eɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To discuss to reach an agreement.",
+"ex": "We negotiated a better price.",
+"m": {
+"tr": "pazarlık etmek",
+"es": "negociar",
+"pt": "negociar",
+"de": "verhandeln",
+"ru": "вести переговоры",
+"uk": "вести переговори"
+}
+},
+{
+"id": "b2-overcome",
+"w": "overcome",
+"ipa": "ˌəʊ.vəˈkʌm",
+"pos": "v",
+"lvl": "B2",
+"def": "To succeed in dealing with a problem.",
+"ex": "She overcame her fear of flying.",
+"m": {
+"tr": "üstesinden gelmek",
+"es": "superar",
+"pt": "superar",
+"de": "überwinden",
+"ru": "преодолевать",
+"uk": "долати"
+}
+},
+{
+"id": "b2-persuade",
+"w": "persuade",
+"ipa": "pəˈsweɪd",
+"pos": "v",
+"lvl": "B2",
+"def": "To make someone agree to do something.",
+"ex": "I persuaded him to stay.",
+"m": {
+"tr": "ikna etmek",
+"es": "persuadir",
+"pt": "persuadir",
+"de": "überreden",
+"ru": "уговаривать",
+"uk": "умовляти"
+}
+},
+{
+"id": "b2-postpone",
+"w": "postpone",
+"ipa": "pəʊstˈpəʊn",
+"pos": "v",
+"lvl": "B2",
+"def": "To move an event to a later time.",
+"ex": "The match was postponed because of rain.",
+"m": {
+"tr": "ertelemek",
+"es": "aplazar",
+"pt": "adiar",
+"de": "verschieben",
+"ru": "откладать",
+"uk": "відкладати"
+}
+},
+{
+"id": "b2-pursue",
+"w": "pursue",
+"ipa": "pəˈsjuː",
+"pos": "v",
+"lvl": "B2",
+"def": "To try to achieve something over time.",
+"ex": "She wants to pursue a career in law.",
+"m": {
+"tr": "peşinden gitmek",
+"es": "perseguir",
+"pt": "seguir",
+"de": "verfolgen",
+"ru": "стремиться к",
+"uk": "прагнути до"
+}
+},
+{
+"id": "b2-reinforce",
+"w": "reinforce",
+"ipa": "ˌriː.ɪnˈfɔːs",
+"pos": "v",
+"lvl": "B2",
+"def": "To make something stronger.",
+"ex": "Practice reinforces what you learn.",
+"m": {
+"tr": "pekiştirmek",
+"es": "reforzar",
+"pt": "reforçar",
+"de": "verstärken",
+"ru": "укреплять",
+"uk": "зміцнювати"
+}
+},
+{
+"id": "b2-approach",
+"w": "approach",
+"ipa": "əˈprəʊtʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "A way of dealing with something.",
+"ex": "We need a new approach to this problem.",
+"m": {
+"tr": "yaklaşım",
+"es": "enfoque",
+"pt": "abordagem",
+"de": "Ansatz",
+"ru": "подход",
+"uk": "підхід"
+}
+},
+{
+"id": "b2-assumption",
+"w": "assumption",
+"ipa": "əˈsʌmp.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Something you think is true without proof.",
+"ex": "That's a dangerous assumption.",
+"m": {
+"tr": "varsayım",
+"es": "suposición",
+"pt": "suposição",
+"de": "Annahme",
+"ru": "предположение",
+"uk": "припущення"
+}
+},
+{
+"id": "b2-consequence",
+"w": "consequence",
+"ipa": "ˈkɒn.sɪ.kwəns",
+"pos": "n",
+"lvl": "B2",
+"def": "A result of an action.",
+"ex": "Every choice has consequences.",
+"m": {
+"tr": "sonuç, netice",
+"es": "consecuencia",
+"pt": "consequência",
+"de": "Folge",
+"ru": "последствие",
+"uk": "наслідок"
+}
+},
+{
+"id": "b2-controversy",
+"w": "controversy",
+"ipa": "ˈkɒn.trə.vɜː.si",
+"pos": "n",
+"lvl": "B2",
+"def": "Public disagreement about something.",
+"ex": "The new law caused a lot of controversy.",
+"m": {
+"tr": "tartışma, anlaşmazlık",
+"es": "polémica",
+"pt": "controvérsia",
+"de": "Kontroverse",
+"ru": "полемика",
+"uk": "суперечка"
+}
+},
+{
+"id": "b2-deadline",
+"w": "deadline",
+"ipa": "ˈded.laɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "The time by which something must be done.",
+"ex": "The deadline is Friday at noon.",
+"m": {
+"tr": "son teslim tarihi",
+"es": "fecha límite",
+"pt": "prazo",
+"de": "Frist",
+"ru": "крайний срок",
+"uk": "кінцевий термін"
+}
+},
+{
+"id": "b2-efficiency",
+"w": "efficiency",
+"ipa": "ɪˈfɪʃ.ən.si",
+"pos": "n",
+"lvl": "B2",
+"def": "Doing something well without wasting time or energy.",
+"ex": "The new system improved efficiency.",
+"m": {
+"tr": "verimlilik",
+"es": "eficiencia",
+"pt": "eficiência",
+"de": "Effizienz",
+"ru": "эффективность",
+"uk": "ефективність"
+}
+},
+{
+"id": "b2-evidence",
+"w": "evidence",
+"ipa": "ˈev.ɪ.dəns",
+"pos": "n",
+"lvl": "B2",
+"def": "Facts that show something is true.",
+"ex": "There is no evidence that he did it.",
+"m": {
+"tr": "kanıt",
+"es": "pruebas",
+"pt": "evidência",
+"de": "Beweis",
+"ru": "доказательство",
+"uk": "доказ"
+}
+},
+{
+"id": "b2-feedback",
+"w": "feedback",
+"ipa": "ˈfiːd.bæk",
+"pos": "n",
+"lvl": "B2",
+"def": "Comments about how well you did something.",
+"ex": "Thanks for your feedback on my essay.",
+"m": {
+"tr": "geri bildirim",
+"es": "comentarios",
+"pt": "feedback",
+"de": "Rückmeldung",
+"ru": "обратная связь",
+"uk": "зворотний зв'язок"
+}
+},
+{
+"id": "b2-insight",
+"w": "insight",
+"ipa": "ˈɪn.saɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A clear, deep understanding of something.",
+"ex": "The book gives great insight into Japanese culture.",
+"m": {
+"tr": "içgörü",
+"es": "comprensión",
+"pt": "percepção",
+"de": "Einblick",
+"ru": "понимание",
+"uk": "розуміння"
+}
+},
+{
+"id": "b2-outcome",
+"w": "outcome",
+"ipa": "ˈaʊt.kʌm",
+"pos": "n",
+"lvl": "B2",
+"def": "The final result.",
+"ex": "We are waiting for the outcome of the vote.",
+"m": {
+"tr": "sonuç",
+"es": "resultado",
+"pt": "resultado",
+"de": "Ergebnis",
+"ru": "исход",
+"uk": "результат"
+}
+},
+{
+"id": "b2-priority",
+"w": "priority",
+"ipa": "praɪˈɒr.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that is more important than other things.",
+"ex": "My family is my top priority.",
+"m": {
+"tr": "öncelik",
+"es": "prioridad",
+"pt": "prioridade",
+"de": "Priorität",
+"ru": "приоритет",
+"uk": "пріоритет"
+}
+},
+{
+"id": "b2-perspective",
+"w": "perspective",
+"ipa": "pəˈspek.tɪv",
+"pos": "n",
+"lvl": "B2",
+"def": "A way of thinking about something.",
+"ex": "Travel gives you a new perspective.",
+"m": {
+"tr": "bakış açısı",
+"es": "perspectiva",
+"pt": "perspectiva",
+"de": "Perspektive",
+"ru": "точка зрения",
+"uk": "погляд"
+}
+},
+{
+"id": "b2-procedure",
+"w": "procedure",
+"ipa": "prəˈsiː.dʒər",
+"pos": "n",
+"lvl": "B2",
+"def": "The official way of doing something.",
+"ex": "Follow the safety procedure.",
+"m": {
+"tr": "prosedür",
+"es": "procedimiento",
+"pt": "procedimento",
+"de": "Verfahren",
+"ru": "процедура",
+"uk": "процедура"
+}
+},
+{
+"id": "b2-requirement",
+"w": "requirement",
+"ipa": "rɪˈkwaɪə.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that is needed.",
+"ex": "A degree is a requirement for this job.",
+"m": {
+"tr": "şart, gereklilik",
+"es": "requisito",
+"pt": "requisito",
+"de": "Anforderung",
+"ru": "требование",
+"uk": "вимога"
+}
+},
+{
+"id": "b2-strategy",
+"w": "strategy",
+"ipa": "ˈstræt.ə.dʒi",
+"pos": "n",
+"lvl": "B2",
+"def": "A plan to achieve a goal.",
+"ex": "We need a better marketing strategy.",
+"m": {
+"tr": "strateji",
+"es": "estrategia",
+"pt": "estratégia",
+"de": "Strategie",
+"ru": "стратегия",
+"uk": "стратегія"
+}
+},
+{
+"id": "b2-tendency",
+"w": "tendency",
+"ipa": "ˈten.dən.si",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that a person or thing usually does.",
+"ex": "He has a tendency to talk too much.",
+"m": {
+"tr": "eğilim",
+"es": "tendencia",
+"pt": "tendência",
+"de": "Neigung",
+"ru": "склонность",
+"uk": "схильність"
+}
+},
+{
+"id": "b2-adequate",
+"w": "adequate",
+"ipa": "ˈæd.ə.kwət",
+"pos": "adj",
+"lvl": "B2",
+"def": "Good enough, but not very good.",
+"ex": "The hotel room was adequate.",
+"m": {
+"tr": "yeterli düzeyde, idare eder",
+"es": "aceptable",
+"pt": "razoável",
+"de": "angemessen",
+"ru": "приемлемый",
+"uk": "прийнятний"
+}
+},
+{
+"id": "b2-ambitious",
+"w": "ambitious",
+"ipa": "æmˈbɪʃ.əs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Wanting very much to be successful.",
+"ex": "She is young and ambitious.",
+"m": {
+"tr": "hırslı",
+"es": "ambicioso",
+"pt": "ambicioso",
+"de": "ehrgeizig",
+"ru": "амбициозный",
+"uk": "амбітний"
+}
+},
+{
+"id": "b2-apparent",
+"w": "apparent",
+"ipa": "əˈpær.ənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Easy to see or understand.",
+"ex": "For no apparent reason, he left.",
+"m": {
+"tr": "görünür, belirgin",
+"es": "aparente",
+"pt": "aparente",
+"de": "ersichtlich",
+"ru": "явный",
+"uk": "видимий"
+}
+},
+{
+"id": "b2-considerable",
+"w": "considerable",
+"ipa": "kənˈsɪd.ər.ə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Large in size or amount.",
+"ex": "It cost a considerable amount of money.",
+"m": {
+"tr": "hatırı sayılır",
+"es": "considerable",
+"pt": "considerável",
+"de": "beträchtlich",
+"ru": "значительный",
+"uk": "значний"
+}
+},
+{
+"id": "b2-crucial",
+"w": "crucial",
+"ipa": "ˈkruː.ʃəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Extremely important.",
+"ex": "Sleep is crucial for your health.",
+"m": {
+"tr": "hayati önemde",
+"es": "crucial",
+"pt": "crucial",
+"de": "entscheidend",
+"ru": "крайне важный",
+"uk": "вирішальний"
+}
+},
+{
+"id": "b2-efficient",
+"w": "efficient",
+"ipa": "ɪˈfɪʃ.ənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Working well without wasting time or energy.",
+"ex": "This car is very fuel efficient.",
+"m": {
+"tr": "verimli",
+"es": "eficiente",
+"pt": "eficiente",
+"de": "effizient",
+"ru": "эффективный",
+"uk": "ефективний"
+}
+},
+{
+"id": "b2-essential",
+"w": "essential",
+"ipa": "ɪˈsen.ʃəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Necessary and very important.",
+"ex": "Water is essential for life.",
+"m": {
+"tr": "olmazsa olmaz",
+"es": "esencial",
+"pt": "essencial",
+"de": "unerlässlich",
+"ru": "насущный, необходимый",
+"uk": "життєво необхідний"
+}
+},
+{
+"id": "b2-flexible",
+"w": "flexible",
+"ipa": "ˈflek.sə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Able to change easily.",
+"ex": "I have flexible working hours.",
+"m": {
+"tr": "esnek",
+"es": "flexible",
+"pt": "flexível",
+"de": "flexibel",
+"ru": "гибкий",
+"uk": "гнучкий"
+}
+},
+{
+"id": "b2-genuine",
+"w": "genuine",
+"ipa": "ˈdʒen.ju.ɪn",
+"pos": "adj",
+"lvl": "B2",
+"def": "Real and true, not fake.",
+"ex": "Is this a genuine leather bag?",
+"m": {
+"tr": "hakiki, gerçek",
+"es": "auténtico",
+"pt": "genuíno",
+"de": "echt",
+"ru": "подлинный",
+"uk": "справжній"
+}
+},
+{
+"id": "b2-inevitable",
+"w": "inevitable",
+"ipa": "ɪˈnev.ɪ.tə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Certain to happen.",
+"ex": "Change is inevitable.",
+"m": {
+"tr": "kaçınılmaz",
+"es": "inevitable",
+"pt": "inevitável",
+"de": "unvermeidlich",
+"ru": "неизбежный",
+"uk": "неминучий"
+}
+},
+{
+"id": "b2-persistent",
+"w": "persistent",
+"ipa": "pəˈsɪs.tənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Continuing to try even when it is hard.",
+"ex": "Be persistent and you will succeed.",
+"m": {
+"tr": "azimli",
+"es": "persistente",
+"pt": "persistente",
+"de": "beharrlich",
+"ru": "настойчивый",
+"uk": "наполегливий"
+}
+},
+{
+"id": "b2-reluctant",
+"w": "reluctant",
+"ipa": "rɪˈlʌk.tənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not wanting to do something.",
+"ex": "He was reluctant to help.",
+"m": {
+"tr": "isteksiz",
+"es": "reacio",
+"pt": "relutante",
+"de": "widerwillig",
+"ru": "неохотный",
+"uk": "неохочий"
+}
+},
+{
+"id": "b2-significant",
+"w": "significant",
+"ipa": "sɪɡˈnɪf.ɪ.kənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Important or large enough to notice.",
+"ex": "There was a significant change in prices.",
+"m": {
+"tr": "kayda değer",
+"es": "significativo",
+"pt": "significativo",
+"de": "bedeutend",
+"ru": "существенный",
+"uk": "суттєвий"
+}
+},
+{
+"id": "b2-sufficient",
+"w": "sufficient",
+"ipa": "səˈfɪʃ.ənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Enough for a purpose.",
+"ex": "We have sufficient time to finish.",
+"m": {
+"tr": "yeterli",
+"es": "suficiente",
+"pt": "suficiente",
+"de": "ausreichend",
+"ru": "достаточный",
+"uk": "достатній"
+}
+},
+{
+"id": "b2-thorough",
+"w": "thorough",
+"ipa": "ˈθʌr.ə",
+"pos": "adj",
+"lvl": "B2",
+"def": "Careful and complete.",
+"ex": "The doctor did a thorough check.",
+"m": {
+"tr": "eksiksiz, titiz",
+"es": "minucioso",
+"pt": "minucioso",
+"de": "gründlich",
+"ru": "тщательный",
+"uk": "ретельний"
+}
+},
+{
+"id": "b2-versatile",
+"w": "versatile",
+"ipa": "ˈvɜː.sə.taɪl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Able to do many different things.",
+"ex": "She is a versatile actress.",
+"m": {
+"tr": "çok yönlü",
+"es": "versátil",
+"pt": "versátil",
+"de": "vielseitig",
+"ru": "разносторонний",
+"uk": "різнобічний"
+}
+},
+{
+"id": "b2-eventually",
+"w": "eventually",
+"ipa": "ɪˈven.tʃu.ə.li",
+"pos": "adv",
+"lvl": "B2",
+"def": "In the end, after a long time.",
+"ex": "We eventually found the hotel.",
+"m": {
+"tr": "sonunda",
+"es": "al final",
+"pt": "finalmente",
+"de": "schließlich",
+"ru": "в конце концов",
+"uk": "зрештою"
+}
+},
+{
+"id": "b2-frankly",
+"w": "frankly",
+"ipa": "ˈfræŋ.kli",
+"pos": "adv",
+"lvl": "B2",
+"def": "Honestly and directly.",
+"ex": "Frankly, I don't like the plan.",
+"m": {
+"tr": "açıkçası",
+"es": "francamente",
+"pt": "francamente",
+"de": "ehrlich gesagt",
+"ru": "откровенно говоря",
+"uk": "відверто кажучи"
+}
+},
+{
+"id": "b2-gradually",
+"w": "gradually",
+"ipa": "ˈɡrædʒ.u.ə.li",
+"pos": "adv",
+"lvl": "B2",
+"def": "Slowly, over a period of time.",
+"ex": "My English is gradually improving.",
+"m": {
+"tr": "yavaş yavaş",
+"es": "poco a poco",
+"pt": "aos poucos",
+"de": "allmählich",
+"ru": "постепенно",
+"uk": "поступово"
+}
+},
+{
+"id": "b2-nevertheless",
+"w": "nevertheless",
+"ipa": "ˌnev.ə.ðəˈles",
+"pos": "adv",
+"lvl": "B2",
+"def": "Despite what was just said.",
+"ex": "It was raining; nevertheless, we went out.",
+"m": {
+"tr": "yine de",
+"es": "sin embargo",
+"pt": "no entanto",
+"de": "dennoch",
+"ru": "тем не менее",
+"uk": "проте"
+}
+},
+{
+"id": "b2-roughly",
+"w": "roughly",
+"ipa": "ˈrʌf.li",
+"pos": "adv",
+"lvl": "B2",
+"def": "Approximately; not exactly.",
+"ex": "The trip takes roughly two hours.",
+"m": {
+"tr": "yaklaşık olarak",
+"es": "aproximadamente",
+"pt": "aproximadamente",
+"de": "ungefähr",
+"ru": "примерно",
+"uk": "приблизно"
+}
+},
+{
+"id": "b2-whereas",
+"w": "whereas",
+"ipa": "weərˈæz",
+"pos": "conj",
+"lvl": "B2",
+"def": "Used to compare two different facts.",
+"ex": "I like tea, whereas my wife prefers coffee.",
+"m": {
+"tr": "oysa",
+"es": "mientras que",
+"pt": "ao passo que",
+"de": "wohingegen",
+"ru": "тогда как",
+"uk": "тоді як"
+}
+},
+{
+"id": "b2-apparently",
+"w": "apparently",
+"ipa": "əˈpær.ənt.li",
+"pos": "adv",
+"lvl": "B2",
+"def": "Based on what you have heard.",
+"ex": "Apparently, the shop is closed today.",
+"m": {
+"tr": "görünüşe göre",
+"es": "al parecer",
+"pt": "pelo visto",
+"de": "anscheinend",
+"ru": "по-видимому",
+"uk": "судячи з усього"
+}
+},
+{
+"id": "b2-consequently",
+"w": "consequently",
+"ipa": "ˈkɒn.sɪ.kwənt.li",
+"pos": "adv",
+"lvl": "B2",
+"def": "As a result.",
+"ex": "He missed the bus and consequently was late.",
+"m": {
+"tr": "sonuç olarak",
+"es": "por consiguiente",
+"pt": "consequentemente",
+"de": "folglich",
+"ru": "следовательно",
+"uk": "отже"
+}
+}
+]

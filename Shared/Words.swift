@@ -1,0 +1,106 @@
+import Foundation
+
+/// The learner's own language. Words are always English; meanings are shown in this language.
+enum NativeLanguage: String, CaseIterable, Identifiable, Codable, Sendable {
+    case tr, es, pt, de, ru, uk, en
+
+    var id: String { rawValue }
+
+    /// Shown in the picker in the language itself.
+    var nativeName: String {
+        switch self {
+        case .tr: return "Türkçe"
+        case .es: return "Español"
+        case .pt: return "Português"
+        case .de: return "Deutsch"
+        case .ru: return "Русский"
+        case .uk: return "Українська"
+        case .en: return "English"
+        }
+    }
+
+    var locale: Locale { Locale(identifier: rawValue) }
+    var hasMeanings: Bool { self != .en }
+}
+
+/// CEFR level of a word.
+enum WordLevel: String, CaseIterable, Identifiable, Codable, Comparable, Sendable {
+    case a1 = "A1", a2 = "A2", b1 = "B1", b2 = "B2", c1 = "C1"
+
+    var id: String { rawValue }
+    var rank: Int { Self.allCases.firstIndex(of: self) ?? 0 }
+    static func < (lhs: WordLevel, rhs: WordLevel) -> Bool { lhs.rank < rhs.rank }
+}
+
+struct Word: Codable, Identifiable, Hashable, Sendable {
+    let id: String
+    /// The English word or short phrase.
+    let w: String
+    let ipa: String
+    /// Part of speech: n, v, adj, adv, phr, prep, conj.
+    let pos: String
+    let lvl: WordLevel
+    /// Simple English definition.
+    let def: String
+    /// English example sentence that contains the word.
+    let ex: String
+    /// Meaning in each native language, keyed by NativeLanguage raw value.
+    let m: [String: String]
+
+    var text: String { w }
+
+    /// Meaning in the learner's language, or the English definition for English-only learners.
+    func meaning(in language: NativeLanguage) -> String {
+        guard language.hasMeanings, let value = m[language.rawValue], !value.isEmpty else { return def }
+        return value
+    }
+}
+
+/// All words, loaded once from the bundled words_*.json files (one file per level).
+enum WordBank {
+    static let all: [Word] = load(bundle: .main)
+
+    static func load(bundle: Bundle) -> [Word] {
+        var words: [Word] = []
+        for level in WordLevel.allCases {
+            let name = "words_\(level.rawValue.lowercased())"
+            guard let url = bundle.url(forResource: name, withExtension: "json"),
+                  let data = try? Data(contentsOf: url),
+                  let decoded = try? JSONDecoder().decode([Word].self, from: data) else { continue }
+            words.append(contentsOf: decoded)
+        }
+        return words
+    }
+
+    static func words(levels: ClosedRange<WordLevel>, from source: [Word] = all) -> [Word] {
+        source.filter { levels.contains($0.lvl) }
+    }
+
+    static func word(id: String) -> Word? { all.first { $0.id == id } }
+
+    /// A word that changes every `hours` hours and is the same on every device for that slot.
+    /// The widget and the app use the same rule, so the widget word matches "Word of the hour".
+    static func rotatingWord(at date: Date, levels: ClosedRange<WordLevel>, hours: Int = 1,
+                             from source: [Word] = all) -> Word? {
+        let pool = words(levels: levels, from: source)
+        guard !pool.isEmpty else { return nil }
+        let slot = Int(date.timeIntervalSince1970) / (3600 * max(1, hours))
+        // Fixed multiplier spreads neighbouring slots across the list instead of walking it in order.
+        let index = (slot &* 7919) % pool.count
+        return pool[(index + pool.count) % pool.count]
+    }
+
+    /// Part of speech labels are shown in English in every language.
+    static func posLabel(_ pos: String) -> String {
+        switch pos {
+        case "n": return "noun"
+        case "v": return "verb"
+        case "adj": return "adjective"
+        case "adv": return "adverb"
+        case "phr": return "phrase"
+        case "prep": return "preposition"
+        case "conj": return "conjunction"
+        default: return pos
+        }
+    }
+}

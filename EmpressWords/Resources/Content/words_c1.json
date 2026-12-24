@@ -1,0 +1,1022 @@
+[
+{
+"id": "c1-ubiquitous",
+"w": "ubiquitous",
+"ipa": "juːˈbɪk.wɪ.təs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Found everywhere.",
+"ex": "Smartphones are ubiquitous today.",
+"m": {
+"tr": "her yerde bulunan",
+"es": "omnipresente",
+"pt": "onipresente",
+"de": "allgegenwärtig",
+"ru": "вездесущий",
+"uk": "всюдисущий"
+}
+},
+{
+"id": "c1-ostensibly",
+"w": "ostensibly",
+"ipa": "ɒˈsten.sə.bli",
+"pos": "adv",
+"lvl": "C1",
+"def": "In a way that seems true but may not be.",
+"ex": "He left early, ostensibly to catch a train.",
+"m": {
+"tr": "görünüşte",
+"es": "supuestamente",
+"pt": "supostamente",
+"de": "angeblich",
+"ru": "якобы",
+"uk": "нібито"
+}
+},
+{
+"id": "c1-tenacious",
+"w": "tenacious",
+"ipa": "təˈneɪ.ʃəs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not giving up easily.",
+"ex": "She is a tenacious negotiator.",
+"m": {
+"tr": "inatçı, yılmaz",
+"es": "tenaz",
+"pt": "tenaz",
+"de": "hartnäckig",
+"ru": "упорный",
+"uk": "завзятий"
+}
+},
+{
+"id": "c1-meticulous",
+"w": "meticulous",
+"ipa": "məˈtɪk.jə.ləs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very careful about every detail.",
+"ex": "He keeps meticulous records.",
+"m": {
+"tr": "aşırı titiz",
+"es": "meticuloso",
+"pt": "meticuloso",
+"de": "akribisch",
+"ru": "скрупулёзный",
+"uk": "скрупульозний"
+}
+},
+{
+"id": "c1-ambiguous",
+"w": "ambiguous",
+"ipa": "æmˈbɪɡ.ju.əs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Having more than one possible meaning.",
+"ex": "The instructions were ambiguous.",
+"m": {
+"tr": "muğlak",
+"es": "ambiguo",
+"pt": "ambíguo",
+"de": "mehrdeutig",
+"ru": "двусмысленный",
+"uk": "неоднозначний"
+}
+},
+{
+"id": "c1-arbitrary",
+"w": "arbitrary",
+"ipa": "ˈɑː.bɪ.trər.i",
+"pos": "adj",
+"lvl": "C1",
+"def": "Based on chance, not on reason.",
+"ex": "The rules seem arbitrary.",
+"m": {
+"tr": "keyfi",
+"es": "arbitrario",
+"pt": "arbitrário",
+"de": "willkürlich",
+"ru": "произвольный",
+"uk": "довільний"
+}
+},
+{
+"id": "c1-coherent",
+"w": "coherent",
+"ipa": "kəʊˈhɪə.rənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Clear and logical.",
+"ex": "She gave a coherent explanation.",
+"m": {
+"tr": "tutarlı",
+"es": "coherente",
+"pt": "coerente",
+"de": "schlüssig",
+"ru": "связный",
+"uk": "зв'язний"
+}
+},
+{
+"id": "c1-comprehensive",
+"w": "comprehensive",
+"ipa": "ˌkɒm.prɪˈhen.sɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Including everything.",
+"ex": "We offer a comprehensive guide to the city.",
+"m": {
+"tr": "kapsamlı",
+"es": "exhaustivo",
+"pt": "abrangente",
+"de": "umfassend",
+"ru": "всеобъемлющий",
+"uk": "всебічний"
+}
+},
+{
+"id": "c1-conspicuous",
+"w": "conspicuous",
+"ipa": "kənˈspɪk.ju.əs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very easy to notice.",
+"ex": "He felt conspicuous in his bright suit.",
+"m": {
+"tr": "göze batan",
+"es": "llamativo",
+"pt": "chamativo",
+"de": "auffällig",
+"ru": "бросающийся в глаза",
+"uk": "помітний"
+}
+},
+{
+"id": "c1-contemplate",
+"w": "contemplate",
+"ipa": "ˈkɒn.təm.pleɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To think about something for a long time.",
+"ex": "She is contemplating a career change.",
+"m": {
+"tr": "düşünüp taşınmak",
+"es": "contemplar",
+"pt": "cogitar",
+"de": "erwägen",
+"ru": "обдумывать",
+"uk": "обмірковувати"
+}
+},
+{
+"id": "c1-discrepancy",
+"w": "discrepancy",
+"ipa": "dɪˈskrep.ən.si",
+"pos": "n",
+"lvl": "C1",
+"def": "A difference between things that should be the same.",
+"ex": "There's a discrepancy between the two reports.",
+"m": {
+"tr": "tutarsızlık",
+"es": "discrepancia",
+"pt": "discrepância",
+"de": "Abweichung",
+"ru": "расхождение",
+"uk": "розбіжність"
+}
+},
+{
+"id": "c1-elaborate",
+"w": "elaborate",
+"ipa": "ɪˈlæb.ər.ət",
+"pos": "adj",
+"lvl": "C1",
+"def": "Detailed and complicated.",
+"ex": "They made elaborate plans for the wedding.",
+"m": {
+"tr": "ayrıntılı, özenli",
+"es": "elaborado",
+"pt": "elaborado",
+"de": "aufwendig",
+"ru": "тщательно продуманный",
+"uk": "ретельно продуманий"
+}
+},
+{
+"id": "c1-eloquent",
+"w": "eloquent",
+"ipa": "ˈel.ə.kwənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Speaking or writing clearly and well.",
+"ex": "She gave an eloquent speech.",
+"m": {
+"tr": "etkili konuşan",
+"es": "elocuente",
+"pt": "eloquente",
+"de": "redegewandt",
+"ru": "красноречивый",
+"uk": "красномовний"
+}
+},
+{
+"id": "c1-empirical",
+"w": "empirical",
+"ipa": "ɪmˈpɪr.ɪ.kəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Based on experience or experiments.",
+"ex": "We need empirical evidence.",
+"m": {
+"tr": "deneysel",
+"es": "empírico",
+"pt": "empírico",
+"de": "empirisch",
+"ru": "эмпирический",
+"uk": "емпіричний"
+}
+},
+{
+"id": "c1-exacerbate",
+"w": "exacerbate",
+"ipa": "ɪɡˈzæs.ə.beɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To make a bad situation worse.",
+"ex": "Stress can exacerbate the pain.",
+"m": {
+"tr": "daha da kötüleştirmek",
+"es": "agravar",
+"pt": "agravar",
+"de": "verschlimmern",
+"ru": "усугублять",
+"uk": "загострювати"
+}
+},
+{
+"id": "c1-feasible",
+"w": "feasible",
+"ipa": "ˈfiː.zə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Possible to do.",
+"ex": "Is the plan feasible?",
+"m": {
+"tr": "yapılabilir",
+"es": "factible",
+"pt": "factível",
+"de": "machbar",
+"ru": "осуществимый",
+"uk": "здійсненний"
+}
+},
+{
+"id": "c1-formidable",
+"w": "formidable",
+"ipa": "ˈfɔː.mɪ.də.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Strong and difficult to deal with.",
+"ex": "They are a formidable team.",
+"m": {
+"tr": "zorlu, çetin",
+"es": "temible",
+"pt": "temível",
+"de": "gewaltig",
+"ru": "грозный",
+"uk": "грізний"
+}
+},
+{
+"id": "c1-fluctuate",
+"w": "fluctuate",
+"ipa": "ˈflʌk.tʃu.eɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To change often, up and down.",
+"ex": "Prices fluctuate during the year.",
+"m": {
+"tr": "dalgalanmak",
+"es": "fluctuar",
+"pt": "oscilar",
+"de": "schwanken",
+"ru": "колебаться",
+"uk": "коливатися"
+}
+},
+{
+"id": "c1-hinder",
+"w": "hinder",
+"ipa": "ˈhɪn.dər",
+"pos": "v",
+"lvl": "C1",
+"def": "To make something slower or more difficult.",
+"ex": "Bad weather hindered the search.",
+"m": {
+"tr": "engellemek",
+"es": "dificultar",
+"pt": "dificultar",
+"de": "behindern",
+"ru": "препятствовать",
+"uk": "заважати"
+}
+},
+{
+"id": "c1-imminent",
+"w": "imminent",
+"ipa": "ˈɪm.ɪ.nənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "About to happen very soon.",
+"ex": "A storm is imminent.",
+"m": {
+"tr": "eli kulağında, yakın",
+"es": "inminente",
+"pt": "iminente",
+"de": "unmittelbar bevorstehend",
+"ru": "надвигающийся",
+"uk": "що насувається"
+}
+},
+{
+"id": "c1-impeccable",
+"w": "impeccable",
+"ipa": "ɪmˈpek.ə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Perfect, with no mistakes.",
+"ex": "His English is impeccable.",
+"m": {
+"tr": "kusursuz",
+"es": "impecable",
+"pt": "impecável",
+"de": "tadellos",
+"ru": "безупречный",
+"uk": "бездоганний"
+}
+},
+{
+"id": "c1-implicit",
+"w": "implicit",
+"ipa": "ɪmˈplɪs.ɪt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Suggested but not said directly.",
+"ex": "There was an implicit threat in his words.",
+"m": {
+"tr": "üstü kapalı",
+"es": "implícito",
+"pt": "implícito",
+"de": "unausgesprochen",
+"ru": "подразумеваемый",
+"uk": "неявний"
+}
+},
+{
+"id": "c1-inherent",
+"w": "inherent",
+"ipa": "ɪnˈher.ənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Being a basic part of something.",
+"ex": "There are risks inherent in any business.",
+"m": {
+"tr": "doğasında olan",
+"es": "inherente",
+"pt": "inerente",
+"de": "innewohnend",
+"ru": "присущий",
+"uk": "притаманний"
+}
+},
+{
+"id": "c1-intricate",
+"w": "intricate",
+"ipa": "ˈɪn.trɪ.kət",
+"pos": "adj",
+"lvl": "C1",
+"def": "Having many small parts; complicated.",
+"ex": "The carpet has an intricate pattern.",
+"m": {
+"tr": "girift",
+"es": "intrincado",
+"pt": "intrincado",
+"de": "verschlungen",
+"ru": "замысловатый",
+"uk": "вигадливий"
+}
+},
+{
+"id": "c1-jeopardize",
+"w": "jeopardize",
+"ipa": "ˈdʒep.ə.daɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To put something in danger.",
+"ex": "Don't jeopardize your career.",
+"m": {
+"tr": "tehlikeye atmak",
+"es": "poner en peligro",
+"pt": "pôr em risco",
+"de": "gefährden",
+"ru": "ставить под угрозу",
+"uk": "ставити під загрозу"
+}
+},
+{
+"id": "c1-lucrative",
+"w": "lucrative",
+"ipa": "ˈluː.krə.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Making a lot of money.",
+"ex": "It's a lucrative business.",
+"m": {
+"tr": "kazançlı",
+"es": "lucrativo",
+"pt": "lucrativo",
+"de": "lukrativ",
+"ru": "прибыльный",
+"uk": "прибутковий"
+}
+},
+{
+"id": "c1-mitigate",
+"w": "mitigate",
+"ipa": "ˈmɪt.ɪ.ɡeɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To make something less harmful.",
+"ex": "Trees help mitigate flooding.",
+"m": {
+"tr": "etkisini azaltmak",
+"es": "mitigar",
+"pt": "atenuar",
+"de": "mildern",
+"ru": "смягчать",
+"uk": "пом'якшувати"
+}
+},
+{
+"id": "c1-nuance",
+"w": "nuance",
+"ipa": "ˈnjuː.ɑːns",
+"pos": "n",
+"lvl": "C1",
+"def": "A very small difference in meaning or feeling.",
+"ex": "Translators must notice every nuance.",
+"m": {
+"tr": "nüans, ince ayrım",
+"es": "matiz",
+"pt": "nuance",
+"de": "Nuance",
+"ru": "нюанс",
+"uk": "нюанс"
+}
+},
+{
+"id": "c1-obsolete",
+"w": "obsolete",
+"ipa": "ˌɒb.səlˈiːt",
+"pos": "adj",
+"lvl": "C1",
+"def": "No longer used because something newer exists.",
+"ex": "Fax machines are almost obsolete.",
+"m": {
+"tr": "modası geçmiş",
+"es": "obsoleto",
+"pt": "obsoleto",
+"de": "veraltet",
+"ru": "устаревший",
+"uk": "застарілий"
+}
+},
+{
+"id": "c1-paramount",
+"w": "paramount",
+"ipa": "ˈpær.ə.maʊnt",
+"pos": "adj",
+"lvl": "C1",
+"def": "More important than anything else.",
+"ex": "Safety is paramount.",
+"m": {
+"tr": "her şeyden önemli",
+"es": "primordial",
+"pt": "primordial",
+"de": "von größter Bedeutung",
+"ru": "первостепенный",
+"uk": "першорядний"
+}
+},
+{
+"id": "c1-plausible",
+"w": "plausible",
+"ipa": "ˈplɔː.zə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Seeming likely to be true.",
+"ex": "That's a plausible explanation.",
+"m": {
+"tr": "akla yatkın",
+"es": "verosímil",
+"pt": "plausível",
+"de": "plausibel",
+"ru": "правдоподобный",
+"uk": "правдоподібний"
+}
+},
+{
+"id": "c1-pragmatic",
+"w": "pragmatic",
+"ipa": "præɡˈmæt.ɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Dealing with problems in a practical way.",
+"ex": "We need a pragmatic solution.",
+"m": {
+"tr": "pragmatik",
+"es": "pragmático",
+"pt": "pragmático",
+"de": "pragmatisch",
+"ru": "прагматичный",
+"uk": "прагматичний"
+}
+},
+{
+"id": "c1-prevalent",
+"w": "prevalent",
+"ipa": "ˈprev.əl.ənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Common in a place or time.",
+"ex": "The illness is prevalent in winter.",
+"m": {
+"tr": "yaygın",
+"es": "extendido",
+"pt": "predominante",
+"de": "weit verbreitet",
+"ru": "распространённый",
+"uk": "поширений"
+}
+},
+{
+"id": "c1-profound",
+"w": "profound",
+"ipa": "prəˈfaʊnd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very great or deep.",
+"ex": "The book had a profound effect on me.",
+"m": {
+"tr": "derin",
+"es": "profundo",
+"pt": "profundo",
+"de": "tiefgreifend",
+"ru": "глубокий",
+"uk": "глибокий"
+}
+},
+{
+"id": "c1-prolific",
+"w": "prolific",
+"ipa": "prəˈlɪf.ɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Producing a lot of work.",
+"ex": "She is a prolific writer.",
+"m": {
+"tr": "üretken",
+"es": "prolífico",
+"pt": "prolífico",
+"de": "produktiv",
+"ru": "плодовитый",
+"uk": "плідний"
+}
+},
+{
+"id": "c1-rigorous",
+"w": "rigorous",
+"ipa": "ˈrɪɡ.ər.əs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very careful and strict.",
+"ex": "The tests are rigorous.",
+"m": {
+"tr": "sıkı, katı",
+"es": "riguroso",
+"pt": "rigoroso",
+"de": "streng",
+"ru": "строгий",
+"uk": "суворий"
+}
+},
+{
+"id": "c1-scrutiny",
+"w": "scrutiny",
+"ipa": "ˈskruː.tɪ.ni",
+"pos": "n",
+"lvl": "C1",
+"def": "Careful and detailed examination.",
+"ex": "The plan is under close scrutiny.",
+"m": {
+"tr": "sıkı inceleme",
+"es": "escrutinio",
+"pt": "escrutínio",
+"de": "genaue Prüfung",
+"ru": "пристальное внимание",
+"uk": "прискіплива увага"
+}
+},
+{
+"id": "c1-skeptical",
+"w": "skeptical",
+"ipa": "ˈskep.tɪ.kəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Doubting that something is true.",
+"ex": "I'm skeptical about his promises.",
+"m": {
+"tr": "şüpheci",
+"es": "escéptico",
+"pt": "cético",
+"de": "skeptisch",
+"ru": "скептический",
+"uk": "скептичний"
+}
+},
+{
+"id": "c1-spontaneous",
+"w": "spontaneous",
+"ipa": "spɒnˈteɪ.ni.əs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Happening naturally, without planning.",
+"ex": "We took a spontaneous trip to the coast.",
+"m": {
+"tr": "plansız, kendiliğinden",
+"es": "espontáneo",
+"pt": "espontâneo",
+"de": "spontan",
+"ru": "спонтанный",
+"uk": "спонтанний"
+}
+},
+{
+"id": "c1-substantial",
+"w": "substantial",
+"ipa": "səbˈstæn.ʃəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Large in amount or value.",
+"ex": "She received a substantial pay rise.",
+"m": {
+"tr": "büyük miktarda",
+"es": "sustancial",
+"pt": "substancial",
+"de": "erheblich",
+"ru": "солидный, крупный",
+"uk": "чималий"
+}
+},
+{
+"id": "c1-subtle",
+"w": "subtle",
+"ipa": "ˈsʌt.əl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not obvious; small but important.",
+"ex": "There's a subtle difference between the two.",
+"m": {
+"tr": "ince, belli belirsiz",
+"es": "sutil",
+"pt": "sutil",
+"de": "subtil",
+"ru": "едва уловимый",
+"uk": "ледь помітний"
+}
+},
+{
+"id": "c1-superficial",
+"w": "superficial",
+"ipa": "ˌsuː.pəˈfɪʃ.əl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Only on the surface; not deep.",
+"ex": "He has only a superficial knowledge of the subject.",
+"m": {
+"tr": "yüzeysel",
+"es": "superficial",
+"pt": "superficial",
+"de": "oberflächlich",
+"ru": "поверхностный",
+"uk": "поверхневий"
+}
+},
+{
+"id": "c1-sustainable",
+"w": "sustainable",
+"ipa": "səˈsteɪ.nə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Able to continue without harming the environment.",
+"ex": "We need sustainable energy.",
+"m": {
+"tr": "sürdürülebilir",
+"es": "sostenible",
+"pt": "sustentável",
+"de": "nachhaltig",
+"ru": "устойчивый",
+"uk": "сталий"
+}
+},
+{
+"id": "c1-tangible",
+"w": "tangible",
+"ipa": "ˈtæn.dʒə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Real and able to be seen or touched.",
+"ex": "We need tangible results.",
+"m": {
+"tr": "somut",
+"es": "tangible",
+"pt": "tangível",
+"de": "greifbar",
+"ru": "ощутимый",
+"uk": "відчутний"
+}
+},
+{
+"id": "c1-tedious",
+"w": "tedious",
+"ipa": "ˈtiː.di.əs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Boring and too long.",
+"ex": "Filling in forms is tedious.",
+"m": {
+"tr": "sıkıcı",
+"es": "tedioso",
+"pt": "tedioso",
+"de": "mühsam",
+"ru": "нудный",
+"uk": "нудний"
+}
+},
+{
+"id": "c1-undermine",
+"w": "undermine",
+"ipa": "ˌʌn.dəˈmaɪn",
+"pos": "v",
+"lvl": "C1",
+"def": "To make something weaker slowly.",
+"ex": "Criticism can undermine confidence.",
+"m": {
+"tr": "baltalamak",
+"es": "socavar",
+"pt": "minar",
+"de": "untergraben",
+"ru": "подрывать",
+"uk": "підривати"
+}
+},
+{
+"id": "c1-unprecedented",
+"w": "unprecedented",
+"ipa": "ʌnˈpres.ɪ.den.tɪd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Never having happened before.",
+"ex": "The company had unprecedented success.",
+"m": {
+"tr": "eşi görülmemiş",
+"es": "sin precedentes",
+"pt": "sem precedentes",
+"de": "beispiellos",
+"ru": "беспрецедентный",
+"uk": "безпрецедентний"
+}
+},
+{
+"id": "c1-viable",
+"w": "viable",
+"ipa": "ˈvaɪ.ə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Able to work successfully.",
+"ex": "Is this business viable?",
+"m": {
+"tr": "işleyebilir, yaşayabilir",
+"es": "viable",
+"pt": "viável",
+"de": "tragfähig",
+"ru": "жизнеспособный",
+"uk": "життєздатний"
+}
+},
+{
+"id": "c1-vulnerable",
+"w": "vulnerable",
+"ipa": "ˈvʌl.nər.ə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Easy to hurt or attack.",
+"ex": "Old people are vulnerable to the cold.",
+"m": {
+"tr": "savunmasız",
+"es": "vulnerable",
+"pt": "vulnerável",
+"de": "verletzlich",
+"ru": "уязвимый",
+"uk": "вразливий"
+}
+},
+{
+"id": "c1-alleviate",
+"w": "alleviate",
+"ipa": "əˈliː.vi.eɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To make pain or a problem less severe.",
+"ex": "This medicine will alleviate the pain.",
+"m": {
+"tr": "dindirmek",
+"es": "aliviar",
+"pt": "aliviar",
+"de": "lindern",
+"ru": "облегчать",
+"uk": "полегшувати"
+}
+},
+{
+"id": "c1-ascertain",
+"w": "ascertain",
+"ipa": "ˌæs.əˈteɪn",
+"pos": "v",
+"lvl": "C1",
+"def": "To find out the truth about something.",
+"ex": "Police are trying to ascertain the cause of the fire.",
+"m": {
+"tr": "tespit etmek",
+"es": "averiguar",
+"pt": "apurar",
+"de": "feststellen",
+"ru": "выяснять",
+"uk": "з'ясовувати"
+}
+},
+{
+"id": "c1-compelling",
+"w": "compelling",
+"ipa": "kəmˈpel.ɪŋ",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very interesting or convincing.",
+"ex": "She made a compelling argument.",
+"m": {
+"tr": "ikna edici",
+"es": "convincente",
+"pt": "convincente",
+"de": "überzeugend",
+"ru": "убедительный",
+"uk": "переконливий"
+}
+},
+{
+"id": "c1-complacent",
+"w": "complacent",
+"ipa": "kəmˈpleɪ.sənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Too satisfied, so you stop trying.",
+"ex": "Don't get complacent after one good result.",
+"m": {
+"tr": "rehavete kapılmış",
+"es": "confiado en exceso",
+"pt": "acomodado",
+"de": "selbstzufrieden",
+"ru": "самодовольный",
+"uk": "самовдоволений"
+}
+},
+{
+"id": "c1-deteriorate",
+"w": "deteriorate",
+"ipa": "dɪˈtɪə.ri.ə.reɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To become worse.",
+"ex": "His health deteriorated quickly.",
+"m": {
+"tr": "kötüleşmek",
+"es": "deteriorarse",
+"pt": "deteriorar-se",
+"de": "sich verschlechtern",
+"ru": "ухудшаться",
+"uk": "погіршуватися"
+}
+},
+{
+"id": "c1-diligent",
+"w": "diligent",
+"ipa": "ˈdɪl.ɪ.dʒənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Working hard and carefully.",
+"ex": "She is a diligent student.",
+"m": {
+"tr": "çalışkan",
+"es": "diligente",
+"pt": "diligente",
+"de": "fleißig",
+"ru": "усердный",
+"uk": "старанний"
+}
+},
+{
+"id": "c1-endeavour",
+"w": "endeavour",
+"ipa": "ɪnˈdev.ər",
+"pos": "n",
+"lvl": "C1",
+"def": "A serious attempt to do something.",
+"ex": "Good luck in your new endeavour.",
+"m": {
+"tr": "girişim",
+"es": "empeño",
+"pt": "empreendimento",
+"de": "Vorhaben",
+"ru": "начинание",
+"uk": "починання"
+}
+},
+{
+"id": "c1-inadvertently",
+"w": "inadvertently",
+"ipa": "ˌɪn.ədˈvɜː.tənt.li",
+"pos": "adv",
+"lvl": "C1",
+"def": "Without meaning to.",
+"ex": "I inadvertently deleted the file.",
+"m": {
+"tr": "istemeden",
+"es": "sin querer",
+"pt": "sem querer",
+"de": "versehentlich",
+"ru": "нечаянно",
+"uk": "ненавмисно"
+}
+},
+{
+"id": "c1-resilient",
+"w": "resilient",
+"ipa": "rɪˈzɪl.jənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Able to recover quickly from difficulties.",
+"ex": "Children are often very resilient.",
+"m": {
+"tr": "çabuk toparlanan",
+"es": "resiliente",
+"pt": "resiliente",
+"de": "widerstandsfähig",
+"ru": "стойкий",
+"uk": "стійкий"
+}
+},
+{
+"id": "c1-candid",
+"w": "candid",
+"ipa": "ˈkæn.dɪd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Honest and direct.",
+"ex": "Thank you for your candid opinion.",
+"m": {
+"tr": "açık sözlü",
+"es": "franco",
+"pt": "franco",
+"de": "offen",
+"ru": "откровенный",
+"uk": "відвертий"
+}
+},
+{
+"id": "c1-redundant",
+"w": "redundant",
+"ipa": "rɪˈdʌn.dənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not needed any more.",
+"ex": "Delete the redundant words in this sentence.",
+"m": {
+"tr": "gereksiz",
+"es": "superfluo",
+"pt": "supérfluo",
+"de": "überflüssig",
+"ru": "излишний",
+"uk": "зайвий"
+}
+}
+]

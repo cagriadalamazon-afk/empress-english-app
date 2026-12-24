@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Builds EmpressWords/Resources/Content/words_<level>.json from scripts/words/<level>.psv.
+
+Each .psv line: word|ipa|pos|definition|example|tr|es|pt|de|ru|uk
+Run: python3 scripts/build_words.py
+"""
+import json, os, re, sys
+
+LANGS = ["tr", "es", "pt", "de", "ru", "uk"]
+LEVELS = ["a1", "a2", "b1", "b2", "c1"]
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "scripts", "words")
+OUT = os.path.join(ROOT, "EmpressWords", "Resources", "Content")
+
+def slug(word):
+    return re.sub(r"[^a-z0-9]+", "-", word.lower()).strip("-")
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    total = 0
+    for level in LEVELS:
+        words = []
+        with open(os.path.join(SRC, f"{level}.psv"), encoding="utf-8") as f:
+            for n, line in enumerate(f, 1):
+                line = line.strip()
+                if not line or line.startswith("#"):
+                    continue
+                parts = [p.strip() for p in line.split("|")]
+                if len(parts) != 5 + len(LANGS):
+                    sys.exit(f"{level}.psv line {n}: expected {5 + len(LANGS)} fields, got {len(parts)}")
+                w, ipa, pos, definition, example = parts[:5]
+                words.append({
+                    "id": f"{level}-{slug(w)}", "w": w, "ipa": ipa, "pos": pos,
+                    "lvl": level.upper(), "def": definition, "ex": example,
+                    "m": dict(zip(LANGS, parts[5:])),
+                })
+        with open(os.path.join(OUT, f"words_{level}.json"), "w", encoding="utf-8") as f:
+            json.dump(words, f, ensure_ascii=False, indent=0)
+            f.write("\n")
+        total += len(words)
+        print(f"{level}: {len(words)} words")
+    print(f"total: {total}")
+
+if __name__ == "__main__":
+    main()
