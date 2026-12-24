@@ -70,6 +70,9 @@ final class SpeechRecognizer: ObservableObject {
 
     @Published private(set) var transcript = ""
     @Published private(set) var isRecording = false
+    /// Average word confidence of the final result (0–1); 0 until a final result arrives.
+    @Published private(set) var confidence: Float = 0
+    @Published private(set) var hasFinalResult = false
     @Published var problem: Problem?
 
     private let recognizer = SFSpeechRecognizer(locale: Locale(identifier: "en-US"))
@@ -95,6 +98,8 @@ final class SpeechRecognizer: ObservableObject {
         guard let recognizer, recognizer.isAvailable else { problem = .unavailable; return }
         stop()
         transcript = ""
+        confidence = 0
+        hasFinalResult = false
         problem = nil
 
         do {
@@ -102,8 +107,10 @@ final class SpeechRecognizer: ObservableObject {
             try AVAudioSession.sharedInstance().setActive(true, options: .notifyOthersOnDeactivation)
             let request = SFSpeechAudioBufferRecognitionRequest()
             request.shouldReportPartialResults = true
-            request.taskHint = .search
-            request.contextualStrings = [phrase]
+            // No contextual hint: hinting the target word makes the recognizer "hear" it
+            // even when it is mispronounced.
+            request.taskHint = .dictation
+            request.addsPunctuation = false
             self.request = request
 
             let input = audioEngine.inputNode
@@ -119,10 +126,19 @@ final class SpeechRecognizer: ObservableObject {
             task = recognizer.recognitionTask(with: request) { [weak self] result, error in
                 let text = result?.bestTranscription.formattedString
                 let isFinal = result?.isFinal ?? false
+                let segments = result?.bestTranscription.segments ?? []
+                let average = segments.isEmpty ? 0 : segments.map(\.confidence).reduce(0, +) / Float(segments.count)
                 Task { @MainActor in
                     guard let self else { return }
                     if let text { self.transcript = text }
-                    if error != nil || isFinal { self.stop() }
+                    if isFinal {
+                        self.confidence = average
+                        self.hasFinalResult = true
+                    }
+                    if error != nil || isFinal {
+                        if error != nil { self.hasFinalResult = true }
+                        self.stop()
+                    }
                 }
             }
             autoStop = Task { [weak self] in
@@ -139,6 +155,8 @@ final class SpeechRecognizer: ObservableObject {
     func reset() {
         stop()
         transcript = ""
+        confidence = 0
+        hasFinalResult = false
         problem = nil
     }
 
@@ -166,15 +184,25 @@ enum PronunciationCheck {
         return String(kept).split(separator: " ").joined(separator: " ")
     }
 
-    /// True when the transcript contains the target, or a word close enough to it.
-    static func matches(target: String, heard: String) -> Bool {
+    /// Lowest recognizer confidence we accept. Below this the word was unclear, so we ask again.
+    static let minimumConfidence: Float = 0.55
+
+    /// True only when the recognizer heard the exact word (or phrase) clearly.
+    /// Speech recognition guesses real words, so this is kept strict: near-misses fail.
+    static func matches(target: String, heard: String, confidence: Float? = nil) -> Bool {
         let t = normalize(target)
         let h = normalize(heard)
         guard !t.isEmpty, !h.isEmpty else { return false }
-        if h == t || h.contains(t) { return true }
-        if t.contains(" ") { return similarity(t, h) >= 0.8 }
+        if let confidence, confidence > 0, confidence < minimumConfidence { return false }
         let tokens = h.split(separator: " ").map(String.init)
-        return tokens.contains { similarity(t, $0) >= 0.8 }
+        if t.contains(" ") {
+            // A phrase must appear word for word.
+            return " \(h) ".contains(" \(t) ")
+        }
+        if tokens.contains(t) { return true }
+        // Only long words may differ by one letter (recognizer spelling, e.g. "judgement").
+        guard t.count >= 9 else { return false }
+        return tokens.contains { abs($0.count - t.count) <= 1 && similarity(t, $0) >= 0.9 }
     }
 
     /// 1 minus the edit distance divided by the longer length.

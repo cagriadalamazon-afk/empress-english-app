@@ -68,10 +68,22 @@ final class PronunciationTests: XCTestCase {
     func testMatches() {
         XCTAssertTrue(PronunciationCheck.matches(target: "apple", heard: "Apple"))
         XCTAssertTrue(PronunciationCheck.matches(target: "apple", heard: "an apple"))
-        XCTAssertTrue(PronunciationCheck.matches(target: "ubiquitous", heard: "ubiquitus"))
+        XCTAssertTrue(PronunciationCheck.matches(target: "café", heard: "cafe"))
         XCTAssertFalse(PronunciationCheck.matches(target: "apple", heard: "table"))
         XCTAssertFalse(PronunciationCheck.matches(target: "apple", heard: ""))
-        XCTAssertTrue(PronunciationCheck.matches(target: "café", heard: "cafe"))
+        // Near-misses on short words fail.
+        XCTAssertFalse(PronunciationCheck.matches(target: "bread", heard: "bred"))
+        XCTAssertFalse(PronunciationCheck.matches(target: "ship", heard: "sheep"))
+        XCTAssertFalse(PronunciationCheck.matches(target: "apple", heard: "apples"))
+        // Long words tolerate one letter of recognizer spelling.
+        XCTAssertTrue(PronunciationCheck.matches(target: "ubiquitous", heard: "ubiquitus"))
+        XCTAssertFalse(PronunciationCheck.matches(target: "ubiquitous", heard: "ubiquity"))
+        // Phrases must match word for word.
+        XCTAssertTrue(PronunciationCheck.matches(target: "hammer down", heard: "put the hammer down"))
+        XCTAssertFalse(PronunciationCheck.matches(target: "hammer down", heard: "hammered down"))
+        // Unclear audio fails even when the text matches.
+        XCTAssertFalse(PronunciationCheck.matches(target: "apple", heard: "apple", confidence: 0.3))
+        XCTAssertTrue(PronunciationCheck.matches(target: "apple", heard: "apple", confidence: 0.9))
     }
 }
 

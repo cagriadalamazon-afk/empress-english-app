@@ -232,10 +232,14 @@ struct SayItPanel: View {
         let target = word
         // A final transcript can arrive a moment after the microphone stops.
         Task {
-            try? await Task.sleep(for: .milliseconds(500))
+            // Wait for the final result (it carries the confidence), at most about 1.5 seconds.
+            for _ in 0..<15 where !recognizer.hasFinalResult {
+                try? await Task.sleep(for: .milliseconds(100))
+            }
             guard awaitingResult, !recognizer.isRecording, target.id == word.id else { return }
             awaitingResult = false
-            let ok = PronunciationCheck.matches(target: word.w, heard: recognizer.transcript)
+            let ok = PronunciationCheck.matches(target: word.w, heard: recognizer.transcript,
+                                                confidence: recognizer.hasFinalResult ? recognizer.confidence : nil)
             result = ok
             if ok { progress.recordSpoken(word) } else { voice.say(word.w, slow: true) }
             onResult(ok)
