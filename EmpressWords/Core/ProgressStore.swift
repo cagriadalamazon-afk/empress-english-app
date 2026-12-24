@@ -62,7 +62,12 @@ final class ProgressStore: ObservableObject {
         reminderOn = defaults.object(forKey: Key.reminderOn) as? Bool ?? false
         reminderHour = defaults.object(forKey: Key.reminderHour) as? Int ?? 20
         slowVoice = defaults.bool(forKey: Key.slowVoice)
-        testerUnlock = defaults.bool(forKey: Key.testerUnlock)
+        #if DEBUG || TESTER_TOOLS
+        // TestFlight builds start with everything unlocked; Settings → Tester can turn it off to test the paywall.
+        testerUnlock = defaults.object(forKey: Key.testerUnlock) as? Bool ?? true
+        #else
+        testerUnlock = false
+        #endif
         lastActiveDay = defaults.string(forKey: Key.lastDay)
     }
 
