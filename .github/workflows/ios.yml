@@ -84,7 +84,7 @@ jobs:
     if: >-
       always() && github.event_name == 'workflow_dispatch' && inputs.upload_to_testflight &&
       needs.content.result == 'success' && needs.build-and-test.result != 'failure'
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     timeout-minutes: 60
     env:
       TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
