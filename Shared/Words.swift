@@ -27,10 +27,20 @@ extension NativeLanguage {
     /// Best guess at the learner's language from the device: the first supported (non-English)
     /// preferred language, then the region, then English.
     static var deviceGuess: NativeLanguage {
-        for identifier in Locale.preferredLanguages {
+        let preferred = Locale.preferredLanguages.compactMap { identifier -> NativeLanguage? in
             let code = Locale(identifier: identifier).language.languageCode?.identifier ?? ""
-            if let language = NativeLanguage(rawValue: code), language.hasMeanings { return language }
+            guard let language = NativeLanguage(rawValue: code), language.hasMeanings else { return nil }
+            return language
         }
+        let fromRegion = regionLanguage
+        // A phone set up in Türkiye with Turkish anywhere in its language list → Turkish,
+        // even if another learned language (e.g. Russian) is listed first.
+        if let fromRegion, preferred.contains(fromRegion) { return fromRegion }
+        if let first = preferred.first { return first }
+        return fromRegion ?? .en
+    }
+
+    private static var regionLanguage: NativeLanguage? {
         switch Locale.current.region?.identifier ?? "" {
         case "TR", "CY": return .tr
         case "ES", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO", "HN", "PY", "SV", "NI", "CR", "PA", "UY": return .es
@@ -38,9 +48,8 @@ extension NativeLanguage {
         case "DE", "AT", "CH", "LI": return .de
         case "RU", "BY", "KZ", "KG": return .ru
         case "UA": return .uk
-        default: break
+        default: return nil
         }
-        return .en
     }
 }
 
