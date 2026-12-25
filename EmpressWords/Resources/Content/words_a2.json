@@ -9880,5 +9880,248 @@
 },
 "e": "🧰",
 "c": "pharmacy"
+},
+{
+"id": "a2-water-bill",
+"w": "water bill",
+"ipa": "ˈwɔ.tər ˌbɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "The bill for the water you use.",
+"ex": "Our water bill is higher in summer.",
+"m": {
+"tr": "su faturası",
+"es": "factura del agua",
+"pt": "conta de água",
+"de": "Wasserrechnung",
+"ru": "счёт за воду",
+"uk": "рахунок за воду"
+},
+"d": {
+"tr": "Kullandığın su için gelen fatura.",
+"es": "La factura del agua que usas.",
+"pt": "A conta da água que você usa.",
+"de": "Die Rechnung für das verbrauchte Wasser.",
+"ru": "Счёт за израсходованную воду.",
+"uk": "Рахунок за використану воду."
+},
+"e": "🚰",
+"c": "bills"
+},
+{
+"id": "a2-phone-bill",
+"w": "phone bill",
+"ipa": "ˈfoʊn ˌbɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "The bill for your phone calls and data.",
+"ex": "My phone bill was very high this month.",
+"m": {
+"tr": "telefon faturası",
+"es": "factura del teléfono",
+"pt": "conta de telefone",
+"de": "Telefonrechnung",
+"ru": "счёт за телефон",
+"uk": "рахунок за телефон"
+},
+"d": {
+"tr": "Telefon görüşmelerin ve internetin için gelen fatura.",
+"es": "La factura de tus llamadas y datos.",
+"pt": "A conta das suas ligações e dados.",
+"de": "Die Rechnung für Anrufe und Daten.",
+"ru": "Счёт за звонки и интернет.",
+"uk": "Рахунок за дзвінки й інтернет."
+},
+"e": "📱",
+"c": "bills"
+},
+{
+"id": "a2-pay-online",
+"w": "pay online",
+"ipa": "ˌpeɪ ɑnˈlaɪn",
+"pos": "phr",
+"lvl": "A2",
+"def": "To pay using the internet.",
+"ex": "You can pay online with your card.",
+"m": {
+"tr": "internetten ödemek",
+"es": "pagar en línea",
+"pt": "pagar online",
+"de": "online bezahlen",
+"ru": "оплатить онлайн",
+"uk": "оплатити онлайн"
+},
+"d": {
+"tr": "İnternet üzerinden ödeme yapmak.",
+"es": "Pagar por internet.",
+"pt": "Pagar pela internet.",
+"de": "Über das Internet bezahlen.",
+"ru": "Оплатить через интернет.",
+"uk": "Оплатити через інтернет."
+},
+"e": "💻",
+"c": "bills"
+},
+{
+"id": "a2-monthly",
+"w": "monthly",
+"ipa": "ˈmʌnθ.li",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happening once every month.",
+"ex": "The monthly rent is 15,000 lira.",
+"m": {
+"tr": "aylık",
+"es": "mensual",
+"pt": "mensal",
+"de": "monatlich",
+"ru": "ежемесячный",
+"uk": "щомісячний"
+},
+"d": {
+"tr": "Her ay bir kez olan.",
+"es": "Que pasa una vez al mes.",
+"pt": "Que acontece uma vez por mês.",
+"de": "Einmal im Monat.",
+"ru": "Происходящий раз в месяц.",
+"uk": "Який відбувається раз на місяць."
+},
+"e": "🗓️",
+"c": "bills"
+},
+{
+"id": "a2-driving-licence",
+"w": "driving licence",
+"ipa": "ˈdraɪ.vɪŋ ˌlaɪ.səns",
+"pos": "n",
+"lvl": "A2",
+"def": "An official card that shows you can drive.",
+"ex": "Can I see your driving licence, please?",
+"m": {
+"tr": "ehliyet",
+"es": "carné de conducir",
+"pt": "carteira de motorista",
+"de": "Führerschein",
+"ru": "водительские права",
+"uk": "посвідчення водія"
+},
+"d": {
+"tr": "Araba kullanabileceğini gösteren resmî kart.",
+"es": "Tarjeta oficial que muestra que puedes conducir.",
+"pt": "Cartão oficial que mostra que você pode dirigir.",
+"de": "Offizielle Karte, die zeigt, dass man fahren darf.",
+"ru": "Официальный документ, разрешающий водить.",
+"uk": "Офіційний документ, що дозволяє водити."
+},
+"e": "🪪",
+"c": "license"
+},
+{
+"id": "a2-brake",
+"w": "brake",
+"ipa": "breɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of a car you push with your foot to stop.",
+"ex": "Press the brake gently.",
+"m": {
+"tr": "fren",
+"es": "freno",
+"pt": "freio",
+"de": "Bremse",
+"ru": "тормоз",
+"uk": "гальмо"
+},
+"d": {
+"tr": "Durmak için ayağınla bastığın araba parçası.",
+"es": "La parte del coche que pisas para parar.",
+"pt": "A parte do carro que você pisa para parar.",
+"de": "Das Pedal, mit dem man das Auto anhält.",
+"ru": "Педаль, которой останавливают машину.",
+"uk": "Педаль, якою зупиняють машину."
+},
+"e": "🛑",
+"c": "license"
+},
+{
+"id": "a2-steering-wheel",
+"w": "steering wheel",
+"ipa": "ˈstɪr.ɪŋ ˌwil",
+"pos": "n",
+"lvl": "A2",
+"def": "The round thing you turn to drive a car.",
+"ex": "Keep both hands on the steering wheel.",
+"m": {
+"tr": "direksiyon",
+"es": "volante",
+"pt": "volante",
+"de": "Lenkrad",
+"ru": "руль",
+"uk": "кермо"
+},
+"d": {
+"tr": "Araba sürmek için çevirdiğin yuvarlak parça.",
+"es": "Lo redondo que giras para conducir.",
+"pt": "A peça redonda que você gira para dirigir.",
+"de": "Das runde Teil, mit dem man lenkt.",
+"ru": "Круглая деталь, которой управляют машиной.",
+"uk": "Кругла деталь, якою керують машиною."
+},
+"e": "🛞",
+"c": "license"
+},
+{
+"id": "a2-credit-card",
+"w": "credit card",
+"ipa": "ˈkred.ɪt ˌkɑrd",
+"pos": "n",
+"lvl": "A2",
+"def": "A card you use to buy things now and pay later.",
+"ex": "Can I pay by credit card?",
+"m": {
+"tr": "kredi kartı",
+"es": "tarjeta de crédito",
+"pt": "cartão de crédito",
+"de": "Kreditkarte",
+"ru": "кредитная карта",
+"uk": "кредитна картка"
+},
+"d": {
+"tr": "Bir şeyi şimdi alıp sonra ödemek için kullandığın kart.",
+"es": "Tarjeta para comprar ahora y pagar después.",
+"pt": "Cartão para comprar agora e pagar depois.",
+"de": "Karte, mit der man jetzt kauft und später zahlt.",
+"ru": "Карта, чтобы купить сейчас, а заплатить потом.",
+"uk": "Картка, щоб купити зараз, а заплатити потім."
+},
+"e": "💳",
+"c": "bank"
+},
+{
+"id": "a2-debit-card",
+"w": "debit card",
+"ipa": "ˈdeb.ɪt ˌkɑrd",
+"pos": "n",
+"lvl": "A2",
+"def": "A card that takes money straight from your bank account.",
+"ex": "I use my debit card for shopping.",
+"m": {
+"tr": "banka kartı",
+"es": "tarjeta de débito",
+"pt": "cartão de débito",
+"de": "Debitkarte",
+"ru": "дебетовая карта",
+"uk": "дебетова картка"
+},
+"d": {
+"tr": "Parayı doğrudan banka hesabından çeken kart.",
+"es": "Tarjeta que saca el dinero directamente de tu cuenta.",
+"pt": "Cartão que tira o dinheiro direto da sua conta.",
+"de": "Karte, die Geld direkt vom Konto abbucht.",
+"ru": "Карта, списывающая деньги прямо со счёта.",
+"uk": "Картка, що списує гроші прямо з рахунку."
+},
+"e": "💳",
+"c": "bank"
 }
 ]

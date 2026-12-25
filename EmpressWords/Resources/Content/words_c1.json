@@ -3481,5 +3481,113 @@
 },
 "e": "↪️",
 "c": "communication"
+},
+{
+"id": "c1-eviction",
+"w": "eviction",
+"ipa": "ɪˈvɪk.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "Forcing someone to leave their home by law.",
+"ex": "They received an eviction notice.",
+"m": {
+"tr": "tahliye (evden çıkarılma)",
+"es": "desahucio",
+"pt": "despejo",
+"de": "Zwangsräumung",
+"ru": "выселение",
+"uk": "виселення"
+},
+"d": {
+"tr": "Birini yasa yoluyla evinden çıkmaya zorlamak.",
+"es": "Obligar a alguien por ley a dejar su casa.",
+"pt": "Forçar alguém por lei a deixar sua casa.",
+"de": "Jemanden per Gesetz aus seiner Wohnung zwingen.",
+"ru": "Принудительное выселение по закону.",
+"uk": "Примусове виселення за законом."
+},
+"e": "🚪",
+"c": "apartment"
+},
+{
+"id": "c1-sublet",
+"w": "sublet",
+"ipa": "sʌbˈlet",
+"pos": "v",
+"lvl": "C1",
+"def": "To rent your rented home to another person.",
+"ex": "You can't sublet the flat without permission.",
+"m": {
+"tr": "alt kiraya vermek",
+"es": "subarrendar",
+"pt": "sublocar",
+"de": "untervermieten",
+"ru": "сдавать в субаренду",
+"uk": "здавати в суборенду"
+},
+"d": {
+"tr": "Kiraladığın evi başka birine kiraya vermek.",
+"es": "Alquilar a otra persona la casa que tú alquilas.",
+"pt": "Alugar para outra pessoa a casa que você aluga.",
+"de": "Eine gemietete Wohnung weitervermieten.",
+"ru": "Сдавать арендованное жильё другому.",
+"uk": "Здавати орендоване житло іншому."
+},
+"e": "🔁",
+"c": "apartment"
+},
+{
+"id": "c1-standing-charge",
+"w": "standing charge",
+"ipa": "ˈstæn.dɪŋ ˌtʃɑrdʒ",
+"pos": "n",
+"lvl": "C1",
+"def": "A fixed amount you pay for a service, whatever you use.",
+"ex": "The standing charge is added to every bill.",
+"m": {
+"tr": "sabit ücret",
+"es": "cargo fijo",
+"pt": "tarifa fixa",
+"de": "Grundgebühr",
+"ru": "абонентская плата",
+"uk": "абонентська плата"
+},
+"d": {
+"tr": "Ne kadar kullanırsan kullan bir hizmet için ödediğin sabit miktar.",
+"es": "Cantidad fija que pagas por un servicio, uses lo que uses.",
+"pt": "Valor fixo pago por um serviço, independentemente do uso.",
+"de": "Fester Betrag für einen Dienst, egal wie viel man nutzt.",
+"ru": "Фиксированная плата за услугу независимо от расхода.",
+"uk": "Фіксована плата за послугу незалежно від витрат."
+},
+"e": "➕",
+"c": "bills"
+},
+{
+"id": "c1-arrears",
+"w": "arrears",
+"ipa": "əˈrɪrz",
+"pos": "n",
+"lvl": "C1",
+"def": "Money that you owe because you did not pay on time.",
+"ex": "They are three months in arrears with the rent.",
+"m": {
+"tr": "ödenmemiş borç, birikmiş borç",
+"es": "atrasos",
+"pt": "pagamentos atrasados",
+"de": "Zahlungsrückstand",
+"ru": "задолженность",
+"uk": "заборгованість"
+},
+"d": {
+"tr": "Zamanında ödemediğin için borçlu olduğun para.",
+"es": "Dinero que debes por no pagar a tiempo.",
+"pt": "Dinheiro que você deve por não pagar em dia.",
+"de": "Geld, das man schuldet, weil man nicht pünktlich zahlte.",
+"ru": "Деньги, которые должен из-за неуплаты вовремя.",
+"uk": "Гроші, які винен через несвоєчасну оплату."
+},
+"e": "📉",
+"c": "bills"
 }
 ]

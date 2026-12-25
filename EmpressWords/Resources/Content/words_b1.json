@@ -7477,5 +7477,734 @@
 },
 "e": "👃",
 "c": "pharmacy"
+},
+{
+"id": "b1-tenant",
+"w": "tenant",
+"ipa": "ˈten.ənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who pays rent to live in a place.",
+"ex": "The tenants complained about the heating.",
+"m": {
+"tr": "kiracı",
+"es": "inquilino",
+"pt": "inquilino",
+"de": "Mieter",
+"ru": "арендатор, жилец",
+"uk": "орендар, мешканець"
+},
+"d": {
+"tr": "Bir yerde yaşamak için kira ödeyen kişi.",
+"es": "Persona que paga alquiler para vivir en un sitio.",
+"pt": "Pessoa que paga aluguel para morar num lugar.",
+"de": "Person, die Miete zahlt, um irgendwo zu wohnen.",
+"ru": "Человек, который платит за аренду жилья.",
+"uk": "Людина, яка платить за оренду житла."
+},
+"e": "🧑‍💼",
+"c": "apartment"
+},
+{
+"id": "b1-flatmate",
+"w": "flatmate",
+"ipa": "ˈflæt.meɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person you share a flat with.",
+"ex": "My flatmate cooks every Sunday.",
+"m": {
+"tr": "ev arkadaşı",
+"es": "compañero de piso",
+"pt": "colega de apartamento",
+"de": "Mitbewohner",
+"ru": "сосед по квартире",
+"uk": "сусід по квартирі"
+},
+"d": {
+"tr": "Dairesini paylaştığın kişi.",
+"es": "Persona con la que compartes piso.",
+"pt": "Pessoa com quem você divide o apartamento.",
+"de": "Person, mit der man eine Wohnung teilt.",
+"ru": "Человек, с которым делишь квартиру.",
+"uk": "Людина, з якою ділиш квартиру."
+},
+"e": "🧑‍🤝‍🧑",
+"c": "apartment"
+},
+{
+"id": "b1-boiler",
+"w": "boiler",
+"ipa": "ˈbɔɪ.lər",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine that heats water for a home.",
+"ex": "The boiler broke and we have no hot water.",
+"m": {
+"tr": "kombi",
+"es": "caldera",
+"pt": "aquecedor (caldeira)",
+"de": "Heizkessel",
+"ru": "бойлер, котёл",
+"uk": "бойлер, котел"
+},
+"d": {
+"tr": "Ev için suyu ısıtan makine.",
+"es": "Máquina que calienta el agua de la casa.",
+"pt": "Máquina que aquece a água da casa.",
+"de": "Gerät, das das Wasser im Haus erhitzt.",
+"ru": "Прибор, который греет воду в доме.",
+"uk": "Прилад, що гріє воду в домі."
+},
+"e": "🔥",
+"c": "apartment"
+},
+{
+"id": "b1-smoke-detector",
+"w": "smoke detector",
+"ipa": "ˈsmoʊk dɪˌtek.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A small device that makes a loud noise if there is smoke.",
+"ex": "Test your smoke detector every month.",
+"m": {
+"tr": "duman dedektörü",
+"es": "detector de humo",
+"pt": "detector de fumaça",
+"de": "Rauchmelder",
+"ru": "датчик дыма",
+"uk": "датчик диму"
+},
+"d": {
+"tr": "Duman olursa yüksek ses çıkaran küçük alet.",
+"es": "Aparato pequeño que suena fuerte si hay humo.",
+"pt": "Pequeno aparelho que apita alto se houver fumaça.",
+"de": "Kleines Gerät, das bei Rauch laut piept.",
+"ru": "Маленький прибор, громко пищащий при дыме.",
+"uk": "Маленький прилад, що гучно пищить від диму."
+},
+"e": "🚨",
+"c": "apartment"
+},
+{
+"id": "b1-cockroach",
+"w": "cockroach",
+"ipa": "ˈkɑk.roʊtʃ",
+"pos": "n",
+"lvl": "B1",
+"def": "A large brown insect that lives in dirty places.",
+"ex": "We saw a cockroach in the kitchen.",
+"m": {
+"tr": "hamamböceği",
+"es": "cucaracha",
+"pt": "barata",
+"de": "Kakerlake",
+"ru": "таракан",
+"uk": "тарган"
+},
+"d": {
+"tr": "Kirli yerlerde yaşayan büyük kahverengi böcek.",
+"es": "Insecto marrón grande que vive en sitios sucios.",
+"pt": "Inseto marrom grande que vive em lugares sujos.",
+"de": "Großes braunes Insekt an schmutzigen Orten.",
+"ru": "Большое коричневое насекомое в грязных местах.",
+"uk": "Велика коричнева комаха в брудних місцях."
+},
+"e": "🪳",
+"c": "apartment"
+},
+{
+"id": "b1-noisy-neighbours",
+"w": "noisy neighbours",
+"ipa": "ˌnɔɪ.zi ˈneɪ.bərz",
+"pos": "n",
+"lvl": "B1",
+"def": "People living near you who make a lot of noise.",
+"ex": "Our noisy neighbours play music all night.",
+"m": {
+"tr": "gürültücü komşular",
+"es": "vecinos ruidosos",
+"pt": "vizinhos barulhentos",
+"de": "laute Nachbarn",
+"ru": "шумные соседи",
+"uk": "галасливі сусіди"
+},
+"d": {
+"tr": "Yakınında oturan ve çok gürültü yapan kişiler.",
+"es": "Gente que vive cerca y hace mucho ruido.",
+"pt": "Pessoas que moram perto e fazem muito barulho.",
+"de": "Menschen in der Nähe, die viel Lärm machen.",
+"ru": "Люди рядом, которые сильно шумят.",
+"uk": "Люди поруч, які сильно галасують."
+},
+"e": "🔊",
+"c": "apartment"
+},
+{
+"id": "b1-invoice",
+"w": "invoice",
+"ipa": "ˈɪn.vɔɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "A document asking someone to pay for goods or work.",
+"ex": "I'll send you the invoice by email.",
+"m": {
+"tr": "fatura (iş için)",
+"es": "factura (comercial)",
+"pt": "nota fiscal",
+"de": "Rechnung (geschäftlich)",
+"ru": "счёт-фактура",
+"uk": "рахунок-фактура"
+},
+"d": {
+"tr": "Mal ya da iş için ödeme isteyen belge.",
+"es": "Documento que pide pagar por productos o trabajo.",
+"pt": "Documento que cobra por produtos ou serviços.",
+"de": "Dokument, das Zahlung für Waren oder Arbeit verlangt.",
+"ru": "Документ с требованием оплатить товар или работу.",
+"uk": "Документ із вимогою оплатити товар чи роботу."
+},
+"e": "🧾",
+"c": "bills"
+},
+{
+"id": "b1-account-holder",
+"w": "account holder",
+"ipa": "əˈkaʊnt ˌhoʊl.dər",
+"pos": "n",
+"lvl": "B1",
+"def": "The person whose name is on an account.",
+"ex": "Only the account holder can make changes.",
+"m": {
+"tr": "hesap sahibi",
+"es": "titular de la cuenta",
+"pt": "titular da conta",
+"de": "Kontoinhaber",
+"ru": "владелец счёта",
+"uk": "власник рахунку"
+},
+"d": {
+"tr": "Hesabın üzerinde adı olan kişi.",
+"es": "La persona a cuyo nombre está la cuenta.",
+"pt": "A pessoa em cujo nome está a conta.",
+"de": "Die Person, auf deren Namen das Konto läuft.",
+"ru": "Человек, на чьё имя открыт счёт.",
+"uk": "Людина, на чиє ім'я відкрито рахунок."
+},
+"e": "👤",
+"c": "bills"
+},
+{
+"id": "b1-statement",
+"w": "statement",
+"ipa": "ˈsteɪt.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A document that lists your payments for a period.",
+"ex": "Check your statement for mistakes.",
+"m": {
+"tr": "hesap özeti",
+"es": "extracto",
+"pt": "extrato",
+"de": "Kontoauszug",
+"ru": "выписка",
+"uk": "виписка"
+},
+"d": {
+"tr": "Bir dönemdeki ödemelerini listeleyen belge.",
+"es": "Documento con tus pagos de un periodo.",
+"pt": "Documento que lista seus pagamentos de um período.",
+"de": "Dokument mit den Zahlungen eines Zeitraums.",
+"ru": "Документ со списком платежей за период.",
+"uk": "Документ зі списком платежів за період."
+},
+"e": "📃",
+"c": "bills"
+},
+{
+"id": "b1-meter-reading",
+"w": "meter reading",
+"ipa": "ˈmi.tər ˌri.dɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "The numbers on a meter that show how much you used.",
+"ex": "Send us your meter reading every month.",
+"m": {
+"tr": "sayaç okuması",
+"es": "lectura del contador",
+"pt": "leitura do medidor",
+"de": "Zählerstand",
+"ru": "показания счётчика",
+"uk": "показання лічильника"
+},
+"d": {
+"tr": "Ne kadar kullandığını gösteren sayaçtaki rakamlar.",
+"es": "Los números del contador que muestran tu consumo.",
+"pt": "Os números do medidor que mostram quanto você usou.",
+"de": "Die Zahlen am Zähler, die den Verbrauch zeigen.",
+"ru": "Цифры на счётчике, показывающие расход.",
+"uk": "Цифри на лічильнику, що показують витрату."
+},
+"e": "📟",
+"c": "bills"
+},
+{
+"id": "b1-budget",
+"w": "budget",
+"ipa": "ˈbʌdʒ.ɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A plan of how much money you will spend.",
+"ex": "We need to stay within our budget.",
+"m": {
+"tr": "bütçe",
+"es": "presupuesto",
+"pt": "orçamento",
+"de": "Budget",
+"ru": "бюджет",
+"uk": "бюджет"
+},
+"d": {
+"tr": "Ne kadar para harcayacağının planı.",
+"es": "Plan de cuánto dinero vas a gastar.",
+"pt": "Plano de quanto dinheiro você vai gastar.",
+"de": "Plan, wie viel Geld man ausgeben wird.",
+"ru": "План, сколько денег будет потрачено.",
+"uk": "План, скільки грошей буде витрачено."
+},
+"e": "📒",
+"c": "bills"
+},
+{
+"id": "b1-broadband",
+"w": "broadband",
+"ipa": "ˈbrɔd.bænd",
+"pos": "n",
+"lvl": "B1",
+"def": "A fast internet connection at home.",
+"ex": "The broadband is very slow today.",
+"m": {
+"tr": "geniş bant internet",
+"es": "banda ancha",
+"pt": "banda larga",
+"de": "Breitband-Internet",
+"ru": "широкополосный интернет",
+"uk": "широкосмуговий інтернет"
+},
+"d": {
+"tr": "Evde hızlı internet bağlantısı.",
+"es": "Conexión rápida a internet en casa.",
+"pt": "Conexão rápida de internet em casa.",
+"de": "Schnelle Internetverbindung zu Hause.",
+"ru": "Быстрый домашний интернет.",
+"uk": "Швидкий домашній інтернет."
+},
+"e": "🌐",
+"c": "bills"
+},
+{
+"id": "b1-accelerator",
+"w": "accelerator",
+"ipa": "əkˈsel.ə.reɪ.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "The part of a car you push with your foot to go faster.",
+"ex": "Don't press the accelerator too hard.",
+"m": {
+"tr": "gaz pedalı",
+"es": "acelerador",
+"pt": "acelerador",
+"de": "Gaspedal",
+"ru": "педаль газа",
+"uk": "педаль газу"
+},
+"d": {
+"tr": "Daha hızlı gitmek için ayağınla bastığın parça.",
+"es": "El pedal que pisas para ir más rápido.",
+"pt": "O pedal que você pisa para ir mais rápido.",
+"de": "Das Pedal, mit dem man schneller fährt.",
+"ru": "Педаль, нажав которую едут быстрее.",
+"uk": "Педаль, натиснувши яку їдуть швидше."
+},
+"e": "🦶",
+"c": "license"
+},
+{
+"id": "b1-gear",
+"w": "gear",
+"ipa": "ɡɪr",
+"pos": "n",
+"lvl": "B1",
+"def": "One of the positions that control the speed of a car's engine.",
+"ex": "Change into second gear.",
+"m": {
+"tr": "vites",
+"es": "marcha",
+"pt": "marcha",
+"de": "Gang",
+"ru": "передача (скорость)",
+"uk": "передача (швидкість)"
+},
+"d": {
+"tr": "Arabanın motor hızını kontrol eden konumlardan biri.",
+"es": "Una de las posiciones que controlan la velocidad del motor.",
+"pt": "Uma das posições que controlam a velocidade do motor.",
+"de": "Eine der Stufen, die die Motordrehzahl steuern.",
+"ru": "Одна из позиций, регулирующих скорость двигателя.",
+"uk": "Одна з позицій, що регулюють швидкість двигуна."
+},
+"e": "⚙️",
+"c": "license"
+},
+{
+"id": "b1-clutch",
+"w": "clutch",
+"ipa": "klʌtʃ",
+"pos": "n",
+"lvl": "B1",
+"def": "The pedal you push when you change gear.",
+"ex": "Push the clutch down before you change gear.",
+"m": {
+"tr": "debriyaj",
+"es": "embrague",
+"pt": "embreagem",
+"de": "Kupplung",
+"ru": "сцепление",
+"uk": "зчеплення"
+},
+"d": {
+"tr": "Vites değiştirirken bastığın pedal.",
+"es": "El pedal que pisas al cambiar de marcha.",
+"pt": "O pedal que você pisa ao trocar de marcha.",
+"de": "Das Pedal, das man beim Schalten tritt.",
+"ru": "Педаль, которую нажимают при смене передачи.",
+"uk": "Педаль, яку натискають під час зміни передачі."
+},
+"e": "🦶",
+"c": "license"
+},
+{
+"id": "b1-indicator",
+"w": "indicator",
+"ipa": "ˈɪn.dɪ.keɪ.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A flashing light that shows which way a car will turn.",
+"ex": "Use your indicator before you turn.",
+"m": {
+"tr": "sinyal lambası",
+"es": "intermitente",
+"pt": "seta",
+"de": "Blinker",
+"ru": "поворотник",
+"uk": "поворотник"
+},
+"d": {
+"tr": "Arabanın hangi yöne döneceğini gösteren yanıp sönen ışık.",
+"es": "Luz que parpadea para indicar hacia dónde gira el coche.",
+"pt": "Luz que pisca para mostrar para onde o carro vai virar.",
+"de": "Blinkendes Licht, das die Abbiegerichtung zeigt.",
+"ru": "Мигающий свет, показывающий поворот.",
+"uk": "Блимаюче світло, що показує поворот."
+},
+"e": "💡",
+"c": "license"
+},
+{
+"id": "b1-rear-view-mirror",
+"w": "rear-view mirror",
+"ipa": "ˌrɪr.vju ˈmɪr.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "The mirror in a car that shows what is behind you.",
+"ex": "Check your rear-view mirror often.",
+"m": {
+"tr": "dikiz aynası",
+"es": "retrovisor",
+"pt": "retrovisor",
+"de": "Rückspiegel",
+"ru": "зеркало заднего вида",
+"uk": "дзеркало заднього виду"
+},
+"d": {
+"tr": "Arabada arkanda ne olduğunu gösteren ayna.",
+"es": "El espejo del coche que muestra lo que hay detrás.",
+"pt": "O espelho do carro que mostra o que está atrás.",
+"de": "Der Spiegel, der zeigt, was hinter dem Auto ist.",
+"ru": "Зеркало, показывающее то, что сзади.",
+"uk": "Дзеркало, що показує те, що позаду."
+},
+"e": "🪞",
+"c": "license"
+},
+{
+"id": "b1-practical-test",
+"w": "practical test",
+"ipa": "ˈpræk.tɪ.kəl ˌtest",
+"pos": "n",
+"lvl": "B1",
+"def": "The part of the driving test where you drive with an examiner.",
+"ex": "I failed my practical test twice.",
+"m": {
+"tr": "uygulamalı sınav",
+"es": "examen práctico",
+"pt": "prova prática",
+"de": "praktische Prüfung",
+"ru": "практический экзамен",
+"uk": "практичний іспит"
+},
+"d": {
+"tr": "Bir sınav görevlisiyle araba kullandığın sınav bölümü.",
+"es": "La parte del examen en la que conduces con un examinador.",
+"pt": "A parte do exame em que você dirige com um examinador.",
+"de": "Teil der Prüfung, bei dem man mit einem Prüfer fährt.",
+"ru": "Часть экзамена, где водишь с экзаменатором.",
+"uk": "Частина іспиту, де водиш з екзаменатором."
+},
+"e": "🚗",
+"c": "license"
+},
+{
+"id": "b1-eyesight-test",
+"w": "eyesight test",
+"ipa": "ˈaɪ.saɪt ˌtest",
+"pos": "n",
+"lvl": "B1",
+"def": "A check to see how well you can see.",
+"ex": "You must pass an eyesight test first.",
+"m": {
+"tr": "göz muayenesi",
+"es": "examen de la vista",
+"pt": "exame de vista",
+"de": "Sehtest",
+"ru": "проверка зрения",
+"uk": "перевірка зору"
+},
+"d": {
+"tr": "Ne kadar iyi gördüğünü ölçen kontrol.",
+"es": "Prueba para ver lo bien que ves.",
+"pt": "Teste para ver o quanto você enxerga bem.",
+"de": "Prüfung, wie gut man sieht.",
+"ru": "Проверка того, насколько хорошо ты видишь.",
+"uk": "Перевірка того, наскільки добре ти бачиш."
+},
+"e": "👓",
+"c": "license"
+},
+{
+"id": "b1-emergency-stop",
+"w": "emergency stop",
+"ipa": "ɪˈmɜr.dʒən.si ˌstɑp",
+"pos": "n",
+"lvl": "B1",
+"def": "Stopping a car very quickly to avoid danger.",
+"ex": "The examiner asked me to do an emergency stop.",
+"m": {
+"tr": "ani duruş",
+"es": "frenada de emergencia",
+"pt": "parada de emergência",
+"de": "Notbremsung",
+"ru": "экстренное торможение",
+"uk": "екстрене гальмування"
+},
+"d": {
+"tr": "Tehlikeden kaçınmak için arabayı çok hızlı durdurmak.",
+"es": "Parar el coche muy rápido para evitar un peligro.",
+"pt": "Parar o carro muito rápido para evitar perigo.",
+"de": "Das Auto sehr schnell anhalten, um Gefahr zu vermeiden.",
+"ru": "Очень быстрая остановка, чтобы избежать опасности.",
+"uk": "Дуже швидка зупинка, щоб уникнути небезпеки."
+},
+"e": "⛔",
+"c": "license"
+},
+{
+"id": "b1-savings-account",
+"w": "savings account",
+"ipa": "ˈseɪ.vɪŋz əˌkaʊnt",
+"pos": "n",
+"lvl": "B1",
+"def": "A bank account where you keep money you are saving.",
+"ex": "I put 10% of my salary in a savings account.",
+"m": {
+"tr": "tasarruf hesabı",
+"es": "cuenta de ahorros",
+"pt": "conta poupança",
+"de": "Sparkonto",
+"ru": "сберегательный счёт",
+"uk": "ощадний рахунок"
+},
+"d": {
+"tr": "Biriktirdiğin parayı tuttuğun banka hesabı.",
+"es": "Cuenta donde guardas el dinero que ahorras.",
+"pt": "Conta onde você guarda o dinheiro que economiza.",
+"de": "Konto für Geld, das man spart.",
+"ru": "Счёт для накоплений.",
+"uk": "Рахунок для заощаджень."
+},
+"e": "🐖",
+"c": "bank"
+},
+{
+"id": "b1-online-banking",
+"w": "online banking",
+"ipa": "ˌɑn.laɪn ˈbæŋ.kɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Using the internet to manage your bank account.",
+"ex": "I pay all my bills with online banking.",
+"m": {
+"tr": "internet bankacılığı",
+"es": "banca en línea",
+"pt": "internet banking",
+"de": "Onlinebanking",
+"ru": "интернет-банкинг",
+"uk": "інтернет-банкінг"
+},
+"d": {
+"tr": "Banka hesabını internetten yönetmek.",
+"es": "Usar internet para manejar tu cuenta bancaria.",
+"pt": "Usar a internet para cuidar da conta bancária.",
+"de": "Das Bankkonto über das Internet verwalten.",
+"ru": "Управление счётом через интернет.",
+"uk": "Керування рахунком через інтернет."
+},
+"e": "📲",
+"c": "bank"
+},
+{
+"id": "b1-interest",
+"w": "interest",
+"ipa": "ˈɪn.trəst",
+"pos": "n",
+"lvl": "B1",
+"def": "Extra money a bank pays you or you pay a bank.",
+"ex": "The bank pays 3% interest on savings.",
+"m": {
+"tr": "faiz",
+"es": "interés",
+"pt": "juros",
+"de": "Zinsen",
+"ru": "проценты (банковские)",
+"uk": "відсотки (банківські)"
+},
+"d": {
+"tr": "Bankanın sana ya da senin bankaya ödediğin ek para.",
+"es": "Dinero extra que te paga el banco o que tú pagas al banco.",
+"pt": "Dinheiro extra que o banco paga a você ou você paga ao banco.",
+"de": "Extra Geld, das die Bank zahlt oder man der Bank zahlt.",
+"ru": "Дополнительные деньги, которые платит банк или ты банку.",
+"uk": "Додаткові гроші, які платить банк або ти банку."
+},
+"e": "📈",
+"c": "bank"
+},
+{
+"id": "b1-exchange-rate",
+"w": "exchange rate",
+"ipa": "ɪksˈtʃeɪndʒ ˌreɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "How much of one currency you get for another.",
+"ex": "What's the exchange rate for euros today?",
+"m": {
+"tr": "döviz kuru",
+"es": "tipo de cambio",
+"pt": "taxa de câmbio",
+"de": "Wechselkurs",
+"ru": "обменный курс",
+"uk": "обмінний курс"
+},
+"d": {
+"tr": "Bir para birimine karşılık diğerinden ne kadar aldığın.",
+"es": "Cuánto de una moneda recibes por otra.",
+"pt": "Quanto de uma moeda você recebe por outra.",
+"de": "Wie viel man von einer Währung für eine andere bekommt.",
+"ru": "Сколько одной валюты дают за другую.",
+"uk": "Скільки однієї валюти дають за іншу."
+},
+"e": "💱",
+"c": "bank"
+},
+{
+"id": "b1-currency",
+"w": "currency",
+"ipa": "ˈkɜr.ən.si",
+"pos": "n",
+"lvl": "B1",
+"def": "The money used in a country.",
+"ex": "The currency in Turkey is the lira.",
+"m": {
+"tr": "para birimi",
+"es": "moneda (divisa)",
+"pt": "moeda (divisa)",
+"de": "Währung",
+"ru": "валюта",
+"uk": "валюта"
+},
+"d": {
+"tr": "Bir ülkede kullanılan para.",
+"es": "El dinero que se usa en un país.",
+"pt": "O dinheiro usado num país.",
+"de": "Das Geld, das in einem Land benutzt wird.",
+"ru": "Деньги, используемые в стране.",
+"uk": "Гроші, що використовуються в країні."
+},
+"e": "💶",
+"c": "bank"
+},
+{
+"id": "b1-branch",
+"w": "branch",
+"ipa": "bræntʃ",
+"pos": "n",
+"lvl": "B1",
+"def": "One of the offices of a bank in a town.",
+"ex": "The branch near my house closed.",
+"m": {
+"tr": "şube",
+"es": "sucursal",
+"pt": "agência",
+"de": "Filiale",
+"ru": "отделение (банка)",
+"uk": "відділення (банку)"
+},
+"d": {
+"tr": "Bir bankanın şehirdeki ofislerinden biri.",
+"es": "Una de las oficinas de un banco en la ciudad.",
+"pt": "Uma das agências de um banco na cidade.",
+"de": "Eine der Bankfilialen in einer Stadt.",
+"ru": "Одно из отделений банка в городе.",
+"uk": "Одне з відділень банку в місті."
+},
+"e": "🏢",
+"c": "bank"
+},
+{
+"id": "b1-fee",
+"w": "fee",
+"ipa": "fi",
+"pos": "n",
+"lvl": "B1",
+"def": "Money you pay for a service.",
+"ex": "There is a small fee for cash withdrawals abroad.",
+"m": {
+"tr": "ücret",
+"es": "comisión, tarifa",
+"pt": "taxa",
+"de": "Gebühr",
+"ru": "плата, комиссия",
+"uk": "плата, комісія"
+},
+"d": {
+"tr": "Bir hizmet için ödediğin para.",
+"es": "Dinero que pagas por un servicio.",
+"pt": "Dinheiro que você paga por um serviço.",
+"de": "Geld, das man für eine Dienstleistung zahlt.",
+"ru": "Деньги, которые платишь за услугу.",
+"uk": "Гроші, які платиш за послугу."
+},
+"e": "🪙",
+"c": "bank"
 }
 ]
