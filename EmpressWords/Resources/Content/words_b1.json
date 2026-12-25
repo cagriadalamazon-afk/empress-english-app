@@ -3562,5 +3562,248 @@
 },
 "e": "🚩",
 "c": "onlineSafety"
+},
+{
+"id": "b1-give-up",
+"w": "give up",
+"ipa": "ˌɡɪv ˈʌp",
+"pos": "pv",
+"lvl": "B1",
+"def": "To stop doing or trying something.",
+"ex": "Don't give up, you can do it!",
+"m": {
+"tr": "vazgeçmek, bırakmak",
+"es": "rendirse, dejar",
+"pt": "desistir",
+"de": "aufgeben",
+"ru": "сдаваться, бросать",
+"uk": "здаватися, кидати"
+},
+"d": {
+"tr": "Bir şeyi yapmayı ya da denemeyi bırakmak.",
+"es": "Dejar de hacer o intentar algo.",
+"pt": "Parar de fazer ou tentar algo.",
+"de": "Aufhören, etwas zu tun oder zu versuchen.",
+"ru": "Перестать что-то делать или пытаться.",
+"uk": "Перестати щось робити чи намагатися."
+},
+"e": "🏳️",
+"c": "ideas"
+},
+{
+"id": "b1-find-out",
+"w": "find out",
+"ipa": "ˌfaɪnd ˈaʊt",
+"pos": "pv",
+"lvl": "B1",
+"def": "To learn information you didn't know.",
+"ex": "I want to find out the truth.",
+"m": {
+"tr": "öğrenmek, ortaya çıkarmak",
+"es": "averiguar, enterarse",
+"pt": "descobrir",
+"de": "herausfinden",
+"ru": "узнавать",
+"uk": "дізнаватися"
+},
+"d": {
+"tr": "Bilmediğin bir bilgiyi öğrenmek.",
+"es": "Saber algo que no sabías.",
+"pt": "Ficar sabendo de algo que você não sabia.",
+"de": "Etwas erfahren, das man nicht wusste.",
+"ru": "Узнать то, чего не знал.",
+"uk": "Дізнатися те, чого не знав."
+},
+"e": "🕵️",
+"c": "ideas"
+},
+{
+"id": "b1-look-after",
+"w": "look after",
+"ipa": "ˌlʊk ˈɑːf.tər",
+"pos": "pv",
+"lvl": "B1",
+"def": "To take care of someone or something.",
+"ex": "My mother looks after my son on Mondays.",
+"m": {
+"tr": "bakmak, ilgilenmek",
+"es": "cuidar",
+"pt": "cuidar de",
+"de": "sich kümmern um",
+"ru": "присматривать",
+"uk": "доглядати"
+},
+"d": {
+"tr": "Birine ya da bir şeye bakmak, ilgilenmek.",
+"es": "Cuidar de alguien o algo.",
+"pt": "Cuidar de alguém ou algo.",
+"de": "Sich um jemanden oder etwas kümmern.",
+"ru": "Заботиться о ком-то или чём-то.",
+"uk": "Дбати про когось чи щось."
+},
+"e": "🤱",
+"c": "ideas"
+},
+{
+"id": "b1-run-out-of",
+"w": "run out of",
+"ipa": "ˌrʌn ˈaʊt əv",
+"pos": "pv",
+"lvl": "B1",
+"def": "To have no more of something left.",
+"ex": "We've run out of milk.",
+"m": {
+"tr": "tükenmek, bitmek",
+"es": "quedarse sin",
+"pt": "ficar sem",
+"de": "ausgehen (Vorrat)",
+"ru": "закончиться (о запасе)",
+"uk": "закінчитися (про запас)"
+},
+"d": {
+"tr": "Bir şeyden hiç kalmamak.",
+"es": "No tener más de algo.",
+"pt": "Não ter mais de algo.",
+"de": "Von etwas nichts mehr haben.",
+"ru": "Не иметь больше чего-то.",
+"uk": "Не мати більше чогось."
+},
+"e": "🪫",
+"c": "ideas"
+},
+{
+"id": "b1-turn-down",
+"w": "turn down",
+"ipa": "ˌtɜːn ˈdaʊn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To say no to an offer.",
+"ex": "She turned down the job offer.",
+"m": {
+"tr": "geri çevirmek",
+"es": "rechazar",
+"pt": "recusar (uma oferta)",
+"de": "ablehnen",
+"ru": "отклонять",
+"uk": "відхиляти"
+},
+"d": {
+"tr": "Bir teklife hayır demek.",
+"es": "Decir que no a una oferta.",
+"pt": "Dizer não a uma oferta.",
+"de": "Zu einem Angebot Nein sagen.",
+"ru": "Сказать «нет» на предложение.",
+"uk": "Сказати «ні» на пропозицію."
+},
+"e": "🙅",
+"c": "ideas"
+},
+{
+"id": "b1-look-forward-to",
+"w": "look forward to",
+"ipa": "ˌlʊk ˈfɔː.wəd tuː",
+"pos": "pv",
+"lvl": "B1",
+"def": "To feel happy about something that will happen.",
+"ex": "I'm looking forward to the holiday.",
+"m": {
+"tr": "dört gözle beklemek",
+"es": "tener ganas de",
+"pt": "estar ansioso por",
+"de": "sich freuen auf",
+"ru": "с нетерпением ждать",
+"uk": "з нетерпінням чекати"
+},
+"d": {
+"tr": "Olacak bir şey için mutlu ve heyecanlı olmak.",
+"es": "Estar contento por algo que va a pasar.",
+"pt": "Estar feliz por algo que vai acontecer.",
+"de": "Sich auf etwas Kommendes freuen.",
+"ru": "Радоваться тому, что скоро произойдёт.",
+"uk": "Радіти тому, що скоро станеться."
+},
+"e": "🤩",
+"c": "ideas"
+},
+{
+"id": "b1-fill-in",
+"w": "fill in",
+"ipa": "ˌfɪl ˈɪn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To write the information needed on a form.",
+"ex": "Please fill in this form.",
+"m": {
+"tr": "doldurmak (form)",
+"es": "rellenar",
+"pt": "preencher",
+"de": "ausfüllen",
+"ru": "заполнять",
+"uk": "заповнювати"
+},
+"d": {
+"tr": "Bir formda istenen bilgileri yazmak.",
+"es": "Escribir los datos que pide un formulario.",
+"pt": "Escrever as informações pedidas num formulário.",
+"de": "Die nötigen Angaben in ein Formular schreiben.",
+"ru": "Вписать нужные данные в бланк.",
+"uk": "Вписати потрібні дані в бланк."
+},
+"e": "🖊️",
+"c": "ideas"
+},
+{
+"id": "b1-carry-on",
+"w": "carry on",
+"ipa": "ˌkær.i ˈɒn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To continue doing something.",
+"ex": "Carry on, I'm listening.",
+"m": {
+"tr": "devam etmek",
+"es": "seguir",
+"pt": "continuar",
+"de": "weitermachen",
+"ru": "продолжать",
+"uk": "продовжувати"
+},
+"d": {
+"tr": "Bir şeyi yapmayı sürdürmek.",
+"es": "Seguir haciendo algo.",
+"pt": "Continuar fazendo algo.",
+"de": "Mit etwas weitermachen.",
+"ru": "Продолжать делать что-то.",
+"uk": "Продовжувати щось робити."
+},
+"e": "➡️",
+"c": "ideas"
+},
+{
+"id": "b1-get-along",
+"w": "get along",
+"ipa": "ˌɡet əˈlɒŋ",
+"pos": "pv",
+"lvl": "B1",
+"def": "To have a friendly relationship with someone.",
+"ex": "I get along well with my colleagues.",
+"m": {
+"tr": "iyi geçinmek",
+"es": "llevarse bien",
+"pt": "dar-se bem",
+"de": "sich verstehen",
+"ru": "ладить",
+"uk": "ладнати"
+},
+"d": {
+"tr": "Biriyle dostça bir ilişkisi olmak.",
+"es": "Tener una relación amistosa con alguien.",
+"pt": "Ter uma relação amigável com alguém.",
+"de": "Ein freundliches Verhältnis zu jemandem haben.",
+"ru": "Иметь дружеские отношения с кем-то.",
+"uk": "Мати дружні стосунки з кимось."
+},
+"e": "🤝",
+"c": "ideas"
 }
 ]

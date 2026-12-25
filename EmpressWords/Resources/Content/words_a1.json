@@ -5560,5 +5560,275 @@
 },
 "e": "👴",
 "c": "family"
+},
+{
+"id": "a1-tall",
+"w": "tall",
+"ipa": "tɔːl",
+"pos": "adj",
+"lvl": "A1",
+"def": "Higher than most people or things.",
+"ex": "My brother is very tall.",
+"m": {
+"tr": "uzun boylu",
+"es": "alto",
+"pt": "alto",
+"de": "groß (Person)",
+"ru": "высокий",
+"uk": "високий"
+},
+"d": {
+"tr": "Çoğu insandan ya da şeyden daha yüksek.",
+"es": "Más alto que la mayoría de las personas o cosas.",
+"pt": "Mais alto que a maioria das pessoas ou coisas.",
+"de": "Höher als die meisten Menschen oder Dinge.",
+"ru": "Выше большинства людей или вещей.",
+"uk": "Вищий за більшість людей чи речей."
+},
+"e": "🦒",
+"c": "people"
+},
+{
+"id": "a1-short",
+"w": "short",
+"ipa": "ʃɔːt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not long or not tall.",
+"ex": "She has short hair.",
+"m": {
+"tr": "kısa",
+"es": "corto, bajo",
+"pt": "curto, baixo",
+"de": "kurz, klein",
+"ru": "короткий, невысокий",
+"uk": "короткий, невисокий"
+},
+"d": {
+"tr": "Uzun olmayan.",
+"es": "Que no es largo ni alto.",
+"pt": "Que não é comprido nem alto.",
+"de": "Nicht lang oder nicht groß.",
+"ru": "Не длинный или не высокий.",
+"uk": "Не довгий або не високий."
+},
+"e": "📏",
+"c": "people"
+},
+{
+"id": "a1-long",
+"w": "long",
+"ipa": "lɒŋ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Measuring a lot from one end to the other.",
+"ex": "It's a long road.",
+"m": {
+"tr": "uzun",
+"es": "largo",
+"pt": "comprido",
+"de": "lang",
+"ru": "длинный",
+"uk": "довгий"
+},
+"d": {
+"tr": "Bir ucundan diğerine çok uzanan.",
+"es": "Que mide mucho de un extremo al otro.",
+"pt": "Que mede muito de uma ponta à outra.",
+"de": "Von einem Ende zum anderen viel messend.",
+"ru": "Большой по длине.",
+"uk": "Великий за довжиною."
+},
+"e": "🐍",
+"c": "everyday"
+},
+{
+"id": "a1-young",
+"w": "young",
+"ipa": "jʌŋ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not old; having lived a short time.",
+"ex": "My parents are still young.",
+"m": {
+"tr": "genç",
+"es": "joven",
+"pt": "jovem",
+"de": "jung",
+"ru": "молодой",
+"uk": "молодий"
+},
+"d": {
+"tr": "Yaşlı olmayan; kısa süredir yaşayan.",
+"es": "No viejo; que ha vivido poco tiempo.",
+"pt": "Não velho; que viveu pouco tempo.",
+"de": "Nicht alt; erst kurz am Leben.",
+"ru": "Не старый; проживший мало времени.",
+"uk": "Не старий; який прожив мало часу."
+},
+"e": "👶",
+"c": "people"
+},
+{
+"id": "a1-easy",
+"w": "easy",
+"ipa": "ˈiː.zi",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not difficult.",
+"ex": "This exercise is easy.",
+"m": {
+"tr": "kolay",
+"es": "fácil",
+"pt": "fácil",
+"de": "leicht, einfach",
+"ru": "лёгкий, простой",
+"uk": "легкий, простий"
+},
+"d": {
+"tr": "Zor olmayan.",
+"es": "Que no es difícil.",
+"pt": "Que não é difícil.",
+"de": "Nicht schwierig.",
+"ru": "Не трудный.",
+"uk": "Не складний."
+},
+"e": "😎",
+"c": "everyday"
+},
+{
+"id": "a1-difficult",
+"w": "difficult",
+"ipa": "ˈdɪf.ɪ.kəlt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not easy; needing a lot of effort.",
+"ex": "English grammar can be difficult.",
+"m": {
+"tr": "zor",
+"es": "difícil",
+"pt": "difícil",
+"de": "schwierig",
+"ru": "трудный",
+"uk": "важкий, складний"
+},
+"d": {
+"tr": "Kolay olmayan; çok çaba isteyen.",
+"es": "No fácil; que necesita mucho esfuerzo.",
+"pt": "Não fácil; que exige muito esforço.",
+"de": "Nicht leicht; braucht viel Mühe.",
+"ru": "Нелёгкий; требующий больших усилий.",
+"uk": "Нелегкий; що потребує великих зусиль."
+},
+"e": "🧗",
+"c": "everyday"
+},
+{
+"id": "a1-full",
+"w": "full",
+"ipa": "fʊl",
+"pos": "adj",
+"lvl": "A1",
+"def": "With no more space inside.",
+"ex": "The bus is full.",
+"m": {
+"tr": "dolu",
+"es": "lleno",
+"pt": "cheio",
+"de": "voll",
+"ru": "полный",
+"uk": "повний"
+},
+"d": {
+"tr": "İçinde başka yer kalmamış.",
+"es": "Sin más espacio dentro.",
+"pt": "Sem mais espaço dentro.",
+"de": "Ohne weiteren Platz darin.",
+"ru": "Без свободного места внутри.",
+"uk": "Без вільного місця всередині."
+},
+"e": "🈵",
+"c": "everyday"
+},
+{
+"id": "a1-empty",
+"w": "empty",
+"ipa": "ˈemp.ti",
+"pos": "adj",
+"lvl": "A1",
+"def": "With nothing inside.",
+"ex": "The fridge is empty.",
+"m": {
+"tr": "boş",
+"es": "vacío",
+"pt": "vazio",
+"de": "leer",
+"ru": "пустой",
+"uk": "порожній"
+},
+"d": {
+"tr": "İçinde hiçbir şey olmayan.",
+"es": "Sin nada dentro.",
+"pt": "Sem nada dentro.",
+"de": "Ohne etwas darin.",
+"ru": "Без ничего внутри.",
+"uk": "Без нічого всередині."
+},
+"e": "🫙",
+"c": "everyday"
+},
+{
+"id": "a1-strong",
+"w": "strong",
+"ipa": "strɒŋ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Having a lot of power in your body.",
+"ex": "He is strong enough to carry the box.",
+"m": {
+"tr": "güçlü",
+"es": "fuerte",
+"pt": "forte",
+"de": "stark",
+"ru": "сильный",
+"uk": "сильний"
+},
+"d": {
+"tr": "Vücudunda çok güç olan.",
+"es": "Que tiene mucha fuerza en el cuerpo.",
+"pt": "Que tem muita força no corpo.",
+"de": "Mit viel Kraft im Körper.",
+"ru": "Обладающий большой физической силой.",
+"uk": "Який має велику фізичну силу."
+},
+"e": "💪",
+"c": "everyday"
+},
+{
+"id": "a1-funny",
+"w": "funny",
+"ipa": "ˈfʌn.i",
+"pos": "adj",
+"lvl": "A1",
+"def": "Making you laugh.",
+"ex": "That film was so funny.",
+"m": {
+"tr": "komik",
+"es": "gracioso",
+"pt": "engraçado",
+"de": "lustig",
+"ru": "смешной",
+"uk": "смішний"
+},
+"d": {
+"tr": "Seni güldüren.",
+"es": "Que te hace reír.",
+"pt": "Que faz você rir.",
+"de": "Etwas, das dich zum Lachen bringt.",
+"ru": "Вызывающий смех.",
+"uk": "Що викликає сміх."
+},
+"e": "😂",
+"c": "people"
 }
 ]

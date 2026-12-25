@@ -6532,5 +6532,545 @@
 },
 "e": "🍱",
 "c": "atSchool"
+},
+{
+"id": "a2-dirty",
+"w": "dirty",
+"ipa": "ˈdɜː.ti",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not clean.",
+"ex": "Your shoes are dirty.",
+"m": {
+"tr": "kirli",
+"es": "sucio",
+"pt": "sujo",
+"de": "schmutzig",
+"ru": "грязный",
+"uk": "брудний"
+},
+"d": {
+"tr": "Temiz olmayan.",
+"es": "Que no está limpio.",
+"pt": "Que não está limpo.",
+"de": "Nicht sauber.",
+"ru": "Не чистый.",
+"uk": "Не чистий."
+},
+"e": "🐷",
+"c": "everyday"
+},
+{
+"id": "a2-heavy",
+"w": "heavy",
+"ipa": "ˈhev.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "Weighing a lot.",
+"ex": "This suitcase is too heavy.",
+"m": {
+"tr": "ağır",
+"es": "pesado",
+"pt": "pesado",
+"de": "schwer (Gewicht)",
+"ru": "тяжёлый",
+"uk": "важкий (вагою)"
+},
+"d": {
+"tr": "Çok ağırlığı olan.",
+"es": "Que pesa mucho.",
+"pt": "Que pesa muito.",
+"de": "Viel wiegend.",
+"ru": "Много весящий.",
+"uk": "Який багато важить."
+},
+"e": "🏋️",
+"c": "everyday"
+},
+{
+"id": "a2-rich",
+"w": "rich",
+"ipa": "rɪtʃ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Having a lot of money.",
+"ex": "He is a rich businessman.",
+"m": {
+"tr": "zengin",
+"es": "rico",
+"pt": "rico",
+"de": "reich",
+"ru": "богатый",
+"uk": "багатий"
+},
+"d": {
+"tr": "Çok parası olan.",
+"es": "Que tiene mucho dinero.",
+"pt": "Que tem muito dinheiro.",
+"de": "Mit viel Geld.",
+"ru": "Имеющий много денег.",
+"uk": "Який має багато грошей."
+},
+"e": "🤑",
+"c": "everyday"
+},
+{
+"id": "a2-poor",
+"w": "poor",
+"ipa": "pɔːr",
+"pos": "adj",
+"lvl": "A2",
+"def": "Having very little money.",
+"ex": "They were poor when they were young.",
+"m": {
+"tr": "fakir",
+"es": "pobre",
+"pt": "pobre",
+"de": "arm",
+"ru": "бедный",
+"uk": "бідний"
+},
+"d": {
+"tr": "Çok az parası olan.",
+"es": "Que tiene muy poco dinero.",
+"pt": "Que tem muito pouco dinheiro.",
+"de": "Mit sehr wenig Geld.",
+"ru": "Имеющий очень мало денег.",
+"uk": "Який має дуже мало грошей."
+},
+"e": "🪙",
+"c": "everyday"
+},
+{
+"id": "a2-safe",
+"w": "safe",
+"ipa": "seɪf",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not in danger.",
+"ex": "This area is very safe at night.",
+"m": {
+"tr": "güvenli",
+"es": "seguro",
+"pt": "seguro",
+"de": "sicher",
+"ru": "безопасный",
+"uk": "безпечний"
+},
+"d": {
+"tr": "Tehlikede olmayan.",
+"es": "Que no está en peligro.",
+"pt": "Que não está em perigo.",
+"de": "Nicht in Gefahr.",
+"ru": "Не находящийся в опасности.",
+"uk": "Який не в небезпеці."
+},
+"e": "🛡️",
+"c": "everyday"
+},
+{
+"id": "a2-dangerous",
+"w": "dangerous",
+"ipa": "ˈdeɪn.dʒər.əs",
+"pos": "adj",
+"lvl": "A2",
+"def": "Able to hurt you.",
+"ex": "It's dangerous to swim here.",
+"m": {
+"tr": "tehlikeli",
+"es": "peligroso",
+"pt": "perigoso",
+"de": "gefährlich",
+"ru": "опасный",
+"uk": "небезпечний"
+},
+"d": {
+"tr": "Sana zarar verebilecek.",
+"es": "Que te puede hacer daño.",
+"pt": "Que pode te machucar.",
+"de": "Etwas, das dir schaden kann.",
+"ru": "Способный причинить вред.",
+"uk": "Здатний завдати шкоди."
+},
+"e": "☠️",
+"c": "everyday"
+},
+{
+"id": "a2-friendly",
+"w": "friendly",
+"ipa": "ˈfrend.li",
+"pos": "adj",
+"lvl": "A2",
+"def": "Kind and nice to other people.",
+"ex": "Our neighbours are very friendly.",
+"m": {
+"tr": "cana yakın",
+"es": "simpático",
+"pt": "simpático",
+"de": "freundlich",
+"ru": "дружелюбный",
+"uk": "доброзичливий"
+},
+"d": {
+"tr": "Başkalarına karşı nazik ve hoş.",
+"es": "Amable y agradable con los demás.",
+"pt": "Gentil e agradável com os outros.",
+"de": "Nett und freundlich zu anderen.",
+"ru": "Приятный и доброжелательный с другими.",
+"uk": "Приємний і привітний з іншими."
+},
+"e": "🤗",
+"c": "people"
+},
+{
+"id": "a2-kind",
+"w": "kind",
+"ipa": "kaɪnd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Caring and helpful to others.",
+"ex": "It was kind of you to help me.",
+"m": {
+"tr": "iyi kalpli",
+"es": "amable",
+"pt": "gentil",
+"de": "nett, gütig",
+"ru": "добрый",
+"uk": "добрий"
+},
+"d": {
+"tr": "Başkalarını önemseyen ve yardımsever.",
+"es": "Que se preocupa por los demás y ayuda.",
+"pt": "Que se importa com os outros e ajuda.",
+"de": "Fürsorglich und hilfsbereit.",
+"ru": "Заботливый и готовый помочь.",
+"uk": "Турботливий і готовий допомогти."
+},
+"e": "💛",
+"c": "people"
+},
+{
+"id": "a2-lazy",
+"w": "lazy",
+"ipa": "ˈleɪ.zi",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not wanting to work or do anything.",
+"ex": "I feel lazy on Sundays.",
+"m": {
+"tr": "tembel",
+"es": "perezoso",
+"pt": "preguiçoso",
+"de": "faul",
+"ru": "ленивый",
+"uk": "лінивий"
+},
+"d": {
+"tr": "Çalışmak ya da bir şey yapmak istemeyen.",
+"es": "Que no quiere trabajar ni hacer nada.",
+"pt": "Que não quer trabalhar nem fazer nada.",
+"de": "Keine Lust, zu arbeiten oder etwas zu tun.",
+"ru": "Не желающий работать или что-то делать.",
+"uk": "Той, хто не хоче працювати чи щось робити."
+},
+"e": "🦥",
+"c": "people"
+},
+{
+"id": "a2-interesting",
+"w": "interesting",
+"ipa": "ˈɪn.trəs.tɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Making you want to know more.",
+"ex": "This book is really interesting.",
+"m": {
+"tr": "ilginç",
+"es": "interesante",
+"pt": "interessante",
+"de": "interessant",
+"ru": "интересный",
+"uk": "цікавий"
+},
+"d": {
+"tr": "Daha fazlasını bilmek istemene neden olan.",
+"es": "Que hace que quieras saber más.",
+"pt": "Que faz você querer saber mais.",
+"de": "Etwas, das Lust macht, mehr zu wissen.",
+"ru": "Вызывающий желание узнать больше.",
+"uk": "Що викликає бажання дізнатися більше."
+},
+"e": "🤔",
+"c": "everyday"
+},
+{
+"id": "a2-turn-on",
+"w": "turn on",
+"ipa": "ˌtɜːn ˈɒn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To make a machine or light start working.",
+"ex": "Turn on the light, please.",
+"m": {
+"tr": "açmak (cihaz)",
+"es": "encender",
+"pt": "ligar (aparelho)",
+"de": "einschalten",
+"ru": "включать",
+"uk": "вмикати"
+},
+"d": {
+"tr": "Bir makinenin ya da ışığın çalışmaya başlamasını sağlamak.",
+"es": "Hacer que una máquina o luz empiece a funcionar.",
+"pt": "Fazer uma máquina ou luz começar a funcionar.",
+"de": "Eine Maschine oder ein Licht anmachen.",
+"ru": "Заставить прибор или свет заработать.",
+"uk": "Змусити прилад чи світло запрацювати."
+},
+"e": "💡",
+"c": "home"
+},
+{
+"id": "a2-turn-off",
+"w": "turn off",
+"ipa": "ˌtɜːn ˈɒf",
+"pos": "pv",
+"lvl": "A2",
+"def": "To make a machine or light stop working.",
+"ex": "Turn off your phone in the cinema.",
+"m": {
+"tr": "kapatmak (cihaz)",
+"es": "apagar",
+"pt": "desligar",
+"de": "ausschalten",
+"ru": "выключать",
+"uk": "вимикати"
+},
+"d": {
+"tr": "Bir makinenin ya da ışığın durmasını sağlamak.",
+"es": "Hacer que una máquina o luz deje de funcionar.",
+"pt": "Fazer uma máquina ou luz parar de funcionar.",
+"de": "Eine Maschine oder ein Licht ausmachen.",
+"ru": "Остановить работу прибора или света.",
+"uk": "Зупинити роботу приладу чи світла."
+},
+"e": "🔌",
+"c": "home"
+},
+{
+"id": "a2-put-on",
+"w": "put on",
+"ipa": "ˌpʊt ˈɒn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To start wearing a piece of clothing.",
+"ex": "Put on your coat, it's cold.",
+"m": {
+"tr": "giymek, takmak",
+"es": "ponerse (ropa)",
+"pt": "vestir, colocar (roupa)",
+"de": "anziehen (Kleidung)",
+"ru": "надевать",
+"uk": "надягати"
+},
+"d": {
+"tr": "Bir giysiyi giymeye başlamak.",
+"es": "Empezar a llevar una prenda.",
+"pt": "Começar a usar uma peça de roupa.",
+"de": "Ein Kleidungsstück anziehen.",
+"ru": "Надеть предмет одежды.",
+"uk": "Надягти предмет одягу."
+},
+"e": "🧥",
+"c": "clothes"
+},
+{
+"id": "a2-take-off",
+"w": "take off",
+"ipa": "ˌteɪk ˈɒf",
+"pos": "pv",
+"lvl": "A2",
+"def": "To remove a piece of clothing.",
+"ex": "Take off your shoes at the door.",
+"m": {
+"tr": "çıkarmak (giysi)",
+"es": "quitarse (ropa)",
+"pt": "tirar (roupa)",
+"de": "ausziehen (Kleidung)",
+"ru": "снимать (одежду)",
+"uk": "знімати (одяг)"
+},
+"d": {
+"tr": "Bir giysiyi üstünden çıkarmak.",
+"es": "Quitarte una prenda.",
+"pt": "Tirar uma peça de roupa.",
+"de": "Ein Kleidungsstück ausziehen.",
+"ru": "Снять предмет одежды.",
+"uk": "Зняти предмет одягу."
+},
+"e": "👟",
+"c": "clothes"
+},
+{
+"id": "a2-look-for",
+"w": "look for",
+"ipa": "ˈlʊk fɔːr",
+"pos": "pv",
+"lvl": "A2",
+"def": "To try to find something.",
+"ex": "I'm looking for my keys.",
+"m": {
+"tr": "aramak (bulmaya çalışmak)",
+"es": "buscar",
+"pt": "procurar",
+"de": "suchen",
+"ru": "искать",
+"uk": "шукати"
+},
+"d": {
+"tr": "Bir şeyi bulmaya çalışmak.",
+"es": "Intentar encontrar algo.",
+"pt": "Tentar encontrar algo.",
+"de": "Versuchen, etwas zu finden.",
+"ru": "Пытаться найти что-то.",
+"uk": "Намагатися щось знайти."
+},
+"e": "🔍",
+"c": "everyday"
+},
+{
+"id": "a2-sit-down",
+"w": "sit down",
+"ipa": "ˌsɪt ˈdaʊn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To move your body so you are sitting.",
+"ex": "Please sit down.",
+"m": {
+"tr": "oturmak",
+"es": "sentarse",
+"pt": "sentar-se",
+"de": "sich setzen",
+"ru": "садиться",
+"uk": "сідати"
+},
+"d": {
+"tr": "Oturur pozisyona geçmek.",
+"es": "Ponerte en posición sentada.",
+"pt": "Passar à posição sentada.",
+"de": "Sich hinsetzen.",
+"ru": "Принять сидячее положение.",
+"uk": "Прийняти сидяче положення."
+},
+"e": "🪑",
+"c": "everyday"
+},
+{
+"id": "a2-stand-up",
+"w": "stand up",
+"ipa": "ˌstænd ˈʌp",
+"pos": "pv",
+"lvl": "A2",
+"def": "To move your body so you are standing.",
+"ex": "Stand up when the teacher comes in.",
+"m": {
+"tr": "ayağa kalkmak",
+"es": "ponerse de pie",
+"pt": "levantar-se (ficar de pé)",
+"de": "aufstehen (vom Sitzen)",
+"ru": "вставать (на ноги)",
+"uk": "підводитися"
+},
+"d": {
+"tr": "Ayakta durur pozisyona geçmek.",
+"es": "Ponerte en posición de pie.",
+"pt": "Passar à posição de pé.",
+"de": "Sich hinstellen.",
+"ru": "Встать на ноги.",
+"uk": "Стати на ноги."
+},
+"e": "🧍",
+"c": "everyday"
+},
+{
+"id": "a2-come-back",
+"w": "come back",
+"ipa": "ˌkʌm ˈbæk",
+"pos": "pv",
+"lvl": "A2",
+"def": "To return to a place.",
+"ex": "When will you come back?",
+"m": {
+"tr": "geri gelmek",
+"es": "volver",
+"pt": "voltar (para cá)",
+"de": "zurückkommen",
+"ru": "вернуться (сюда)",
+"uk": "повернутися (сюди)"
+},
+"d": {
+"tr": "Bir yere geri dönmek.",
+"es": "Regresar a un lugar.",
+"pt": "Voltar a um lugar.",
+"de": "An einen Ort zurückkehren.",
+"ru": "Вернуться в какое-то место.",
+"uk": "Повернутися в якесь місце."
+},
+"e": "🔙",
+"c": "everyday"
+},
+{
+"id": "a2-go-out",
+"w": "go out",
+"ipa": "ˌɡəʊ ˈaʊt",
+"pos": "pv",
+"lvl": "A2",
+"def": "To leave your home to do something fun.",
+"ex": "Let's go out tonight.",
+"m": {
+"tr": "dışarı çıkmak (eğlenmek)",
+"es": "salir (a divertirse)",
+"pt": "sair (para se divertir)",
+"de": "ausgehen",
+"ru": "выходить (развлечься)",
+"uk": "виходити (розважитися)"
+},
+"d": {
+"tr": "Eğlenmek için evinden çıkmak.",
+"es": "Salir de casa para divertirte.",
+"pt": "Sair de casa para se divertir.",
+"de": "Das Haus verlassen, um Spaß zu haben.",
+"ru": "Выйти из дома, чтобы развлечься.",
+"uk": "Вийти з дому, щоб розважитися."
+},
+"e": "🎉",
+"c": "everyday"
+},
+{
+"id": "a2-pick-up",
+"w": "pick up",
+"ipa": "ˌpɪk ˈʌp",
+"pos": "pv",
+"lvl": "A2",
+"def": "To lift something, or to collect someone in a car.",
+"ex": "Can you pick me up at the station?",
+"m": {
+"tr": "almak (yerden ya da arabayla)",
+"es": "recoger",
+"pt": "buscar, apanhar",
+"de": "abholen, aufheben",
+"ru": "подбирать, забирать",
+"uk": "підбирати, забирати"
+},
+"d": {
+"tr": "Bir şeyi kaldırmak ya da birini arabayla almak.",
+"es": "Levantar algo o recoger a alguien en coche.",
+"pt": "Levantar algo ou buscar alguém de carro.",
+"de": "Etwas aufheben oder jemanden mit dem Auto abholen.",
+"ru": "Поднять что-то или забрать кого-то на машине.",
+"uk": "Підняти щось або забрати когось машиною."
+},
+"e": "🚘",
+"c": "everyday"
 }
 ]

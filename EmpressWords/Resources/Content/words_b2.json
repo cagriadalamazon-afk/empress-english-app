@@ -1834,5 +1834,275 @@
 },
 "e": "🧾",
 "c": "college"
+},
+{
+"id": "b2-put-off",
+"w": "put off",
+"ipa": "ˌpʊt ˈɒf",
+"pos": "pv",
+"lvl": "B2",
+"def": "To decide to do something later.",
+"ex": "Don't put off your homework.",
+"m": {
+"tr": "sonraya bırakmak",
+"es": "dejar para más tarde",
+"pt": "deixar para depois",
+"de": "hinauszögern",
+"ru": "откладать на потом",
+"uk": "відкладати на потім"
+},
+"d": {
+"tr": "Bir şeyi daha sonra yapmaya karar vermek.",
+"es": "Decidir hacer algo más tarde.",
+"pt": "Decidir fazer algo mais tarde.",
+"de": "Beschließen, etwas später zu tun.",
+"ru": "Решить сделать что-то позже.",
+"uk": "Вирішити зробити щось пізніше."
+},
+"e": "⏸️",
+"c": "ideas"
+},
+{
+"id": "b2-come-up-with",
+"w": "come up with",
+"ipa": "ˌkʌm ˈʌp wɪð",
+"pos": "pv",
+"lvl": "B2",
+"def": "To think of an idea or plan.",
+"ex": "Can you come up with a better idea?",
+"m": {
+"tr": "bulmak (fikir)",
+"es": "ocurrírsele",
+"pt": "ter (uma ideia)",
+"de": "sich ausdenken",
+"ru": "придумывать",
+"uk": "вигадувати"
+},
+"d": {
+"tr": "Bir fikir ya da plan düşünüp bulmak.",
+"es": "Pensar en una idea o un plan.",
+"pt": "Pensar numa ideia ou plano.",
+"de": "Sich eine Idee oder einen Plan ausdenken.",
+"ru": "Придумать идею или план.",
+"uk": "Вигадати ідею чи план."
+},
+"e": "💡",
+"c": "ideas"
+},
+{
+"id": "b2-figure-out",
+"w": "figure out",
+"ipa": "ˌfɪɡ.ər ˈaʊt",
+"pos": "pv",
+"lvl": "B2",
+"def": "To understand or solve something after thinking.",
+"ex": "I can't figure out this puzzle.",
+"m": {
+"tr": "çözmek, anlamak",
+"es": "descifrar",
+"pt": "descobrir, entender",
+"de": "herausbekommen",
+"ru": "разобраться",
+"uk": "розібратися"
+},
+"d": {
+"tr": "Düşündükten sonra bir şeyi anlamak ya da çözmek.",
+"es": "Entender o resolver algo tras pensarlo.",
+"pt": "Entender ou resolver algo depois de pensar.",
+"de": "Etwas nach Nachdenken verstehen oder lösen.",
+"ru": "Понять или решить что-то, подумав.",
+"uk": "Зрозуміти чи розв'язати щось, подумавши."
+},
+"e": "🧩",
+"c": "ideas"
+},
+{
+"id": "b2-bring-up",
+"w": "bring up",
+"ipa": "ˌbrɪŋ ˈʌp",
+"pos": "pv",
+"lvl": "B2",
+"def": "To start talking about a subject.",
+"ex": "Don't bring up politics at dinner.",
+"m": {
+"tr": "gündeme getirmek",
+"es": "sacar (un tema)",
+"pt": "mencionar",
+"de": "ansprechen",
+"ru": "поднимать (тему)",
+"uk": "порушувати (тему)"
+},
+"d": {
+"tr": "Bir konu hakkında konuşmaya başlamak.",
+"es": "Empezar a hablar de un tema.",
+"pt": "Começar a falar de um assunto.",
+"de": "Anfangen, über ein Thema zu sprechen.",
+"ru": "Начать говорить на какую-то тему.",
+"uk": "Почати говорити на якусь тему."
+},
+"e": "🗣️",
+"c": "ideas"
+},
+{
+"id": "b2-point-out",
+"w": "point out",
+"ipa": "ˌpɔɪnt ˈaʊt",
+"pos": "pv",
+"lvl": "B2",
+"def": "To tell someone a fact they had not noticed.",
+"ex": "He pointed out a mistake in my report.",
+"m": {
+"tr": "dikkat çekmek",
+"es": "señalar",
+"pt": "apontar",
+"de": "hinweisen",
+"ru": "указывать на",
+"uk": "вказувати на"
+},
+"d": {
+"tr": "Birine fark etmediği bir gerçeği söylemek.",
+"es": "Decirle a alguien un hecho que no había notado.",
+"pt": "Dizer a alguém um fato que ele não tinha notado.",
+"de": "Jemandem eine Tatsache zeigen, die er nicht bemerkt hat.",
+"ru": "Сообщить кому-то факт, которого он не заметил.",
+"uk": "Повідомити комусь факт, якого він не помітив."
+},
+"e": "👉",
+"c": "ideas"
+},
+{
+"id": "b2-take-over",
+"w": "take over",
+"ipa": "ˌteɪk ˈəʊ.vər",
+"pos": "pv",
+"lvl": "B2",
+"def": "To take control of something.",
+"ex": "A big company wants to take over our firm.",
+"m": {
+"tr": "devralmak",
+"es": "hacerse cargo de",
+"pt": "assumir o controle",
+"de": "übernehmen",
+"ru": "брать на себя управление",
+"uk": "перебирати керування"
+},
+"d": {
+"tr": "Bir şeyin kontrolünü ele almak.",
+"es": "Tomar el control de algo.",
+"pt": "Assumir o controle de algo.",
+"de": "Die Kontrolle über etwas übernehmen.",
+"ru": "Взять что-то под свой контроль.",
+"uk": "Взяти щось під свій контроль."
+},
+"e": "🎛️",
+"c": "ideas"
+},
+{
+"id": "b2-break-down",
+"w": "break down",
+"ipa": "ˌbreɪk ˈdaʊn",
+"pos": "pv",
+"lvl": "B2",
+"def": "When a machine or car stops working.",
+"ex": "Old cars often break down.",
+"m": {
+"tr": "bozulmak (araç, makine)",
+"es": "averiarse",
+"pt": "quebrar, enguiçar",
+"de": "eine Panne haben",
+"ru": "ломаться (о машине)",
+"uk": "ламатися (про машину)"
+},
+"d": {
+"tr": "Bir makinenin ya da arabanın çalışmayı durdurması.",
+"es": "Cuando una máquina o coche deja de funcionar.",
+"pt": "Quando uma máquina ou carro para de funcionar.",
+"de": "Wenn eine Maschine oder ein Auto nicht mehr funktioniert.",
+"ru": "Когда машина или механизм перестаёт работать.",
+"uk": "Коли машина чи механізм перестає працювати."
+},
+"e": "🛠️",
+"c": "ideas"
+},
+{
+"id": "b2-get-over",
+"w": "get over",
+"ipa": "ˌɡet ˈəʊ.vər",
+"pos": "pv",
+"lvl": "B2",
+"def": "To feel better after an illness or a sad event.",
+"ex": "It took her months to get over the flu.",
+"m": {
+"tr": "atlatmak",
+"es": "recuperarse de",
+"pt": "recuperar-se de",
+"de": "hinwegkommen über",
+"ru": "оправиться",
+"uk": "оговтатися"
+},
+"d": {
+"tr": "Bir hastalıktan ya da üzücü bir olaydan sonra iyileşmek.",
+"es": "Sentirte mejor tras una enfermedad o algo triste.",
+"pt": "Sentir-se melhor depois de uma doença ou algo triste.",
+"de": "Sich nach einer Krankheit oder etwas Traurigem erholen.",
+"ru": "Прийти в себя после болезни или грустного события.",
+"uk": "Оговтатися після хвороби чи сумної події."
+},
+"e": "🌈",
+"c": "ideas"
+},
+{
+"id": "b2-go-through",
+"w": "go through",
+"ipa": "ˌɡəʊ ˈθruː",
+"pos": "pv",
+"lvl": "B2",
+"def": "To experience a difficult time.",
+"ex": "Many families go through hard times.",
+"m": {
+"tr": "yaşamak (zor dönem)",
+"es": "pasar por",
+"pt": "passar por",
+"de": "durchmachen",
+"ru": "переживать (трудности)",
+"uk": "переживати (труднощі)"
+},
+"d": {
+"tr": "Zor bir dönem yaşamak.",
+"es": "Vivir un momento difícil.",
+"pt": "Viver um momento difícil.",
+"de": "Eine schwere Zeit erleben.",
+"ru": "Переживать трудный период.",
+"uk": "Переживати важкий період."
+},
+"e": "🌧️",
+"c": "ideas"
+},
+{
+"id": "b2-turn-out",
+"w": "turn out",
+"ipa": "ˌtɜːn ˈaʊt",
+"pos": "pv",
+"lvl": "B2",
+"def": "To happen in a way you did not expect.",
+"ex": "The party will turn out great, I promise.",
+"m": {
+"tr": "sonuçlanmak, çıkmak",
+"es": "resultar",
+"pt": "acabar sendo",
+"de": "sich herausstellen",
+"ru": "оказаться",
+"uk": "виявитися"
+},
+"d": {
+"tr": "Beklemediğin bir şekilde sonuçlanmak.",
+"es": "Pasar de una forma que no esperabas.",
+"pt": "Acontecer de um jeito que você não esperava.",
+"de": "Auf unerwartete Weise geschehen.",
+"ru": "Произойти не так, как ожидал.",
+"uk": "Статися не так, як очікував."
+},
+"e": "🎁",
+"c": "ideas"
 }
 ]
