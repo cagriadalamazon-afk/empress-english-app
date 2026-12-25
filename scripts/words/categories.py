@@ -1,5 +1,13 @@
 # Topic categories (first match wins). Words not listed fall back to "everyday" (A1–A2) or "ideas" (B1–C1).
 CATEGORIES = {
+ "personal": ['first name', 'surname', 'date of birth', 'address', 'phone number', 'nationality', 'signature', 'marital status'],
+ "doctor": ['symptom', 'check-up', 'prescription', 'blood pressure', 'allergy', 'health insurance', 'waiting room', 'examine'],
+ "schoolNurse": ['stomachache', 'sore throat', 'plaster', 'ice pack', 'dizzy', 'feel sick', 'bruise', "nurse's office"],
+ "pharmacy": ['pharmacist', 'pill', 'dose', 'side effect', 'over the counter', 'painkiller', 'cough syrup', 'refill'],
+ "emergency": ['emergency', 'ambulance', 'fire', 'accident', 'injured', 'bleeding', 'first aid', 'emergency exit'],
+ "apartment": ['landlord', 'leak', 'heating', 'blocked', 'repair', 'mould', 'power cut', 'locked out'],
+ "bills": ['utilities', 'electricity', 'meter', 'due date', 'late fee', 'overdue', 'direct debit', 'subscription'],
+ "trafficSafety": ['speed limit', 'pedestrian crossing', 'traffic light', 'seat belt', 'helmet', 'give way', 'one-way street', 'no parking'],
  "numbers": ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'twenty', 'hundred', 'thousand'],
  "calendar": ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December', 'day', 'week', 'year', 'today', 'tomorrow', 'yesterday'],
  "colours": ['red', 'blue', 'green', 'yellow', 'black', 'white', 'brown', 'pink', 'purple', 'grey'],

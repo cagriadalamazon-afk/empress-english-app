@@ -143,6 +143,7 @@ enum WordBank {
         case "adj": return "adjective"
         case "adv": return "adverb"
         case "phr": return "phrase"
+        case "pv": return "phrasal verb"
         case "prep": return "preposition"
         case "conj": return "conjunction"
         default: return pos
@@ -155,6 +156,19 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
     case family, routine, home, furniture, food, clothes, shopping, weather, animals, hobbies, sports, feelings,
          transport, travel, city, jobs, work, school, health, body, numbers, calendar, colours, time, people, nature,
          everyday, ideas
+    // Everyday English (life-skills situations)
+    case personal, doctor, schoolNurse, pharmacy, emergency, apartment, bills, trafficSafety,
+         license, publicTransport, bank, townServices, atSchool, support, onlineSafety, college
+
+    var section: WordSection {
+        switch self {
+        case .personal, .doctor, .schoolNurse, .pharmacy, .emergency, .apartment, .bills, .trafficSafety,
+             .license, .publicTransport, .bank, .townServices, .atSchool, .support, .onlineSafety, .college:
+            return .everyday
+        default:
+            return .topics
+        }
+    }
 
     var id: String { rawValue }
 
@@ -173,6 +187,22 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .routine: "🌅"
         case .hobbies: "🎸"
         case .transport: "🚌"
+        case .personal: "🪪"
+        case .doctor: "🩺"
+        case .schoolNurse: "🩹"
+        case .pharmacy: "💊"
+        case .emergency: "🚨"
+        case .apartment: "🔧"
+        case .bills: "🧾"
+        case .trafficSafety: "🚦"
+        case .license: "🚗"
+        case .publicTransport: "🚇"
+        case .bank: "🏦"
+        case .townServices: "🏛️"
+        case .atSchool: "🏫"
+        case .support: "🤝"
+        case .onlineSafety: "🔒"
+        case .college: "🎓"
         case .home: "🏠"
         case .food: "🍽️"
         case .shopping: "🛍️"
@@ -193,4 +223,41 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
 
     /// Localized name key (cat.family, …).
     var key: String { "cat.\(rawValue)" }
+}
+
+/// The four main parts of the word list.
+enum WordSection: String, CaseIterable, Identifiable, Sendable {
+    case topics, everyday, adjectives, phrasal
+
+    var id: String { rawValue }
+    var emoji: String {
+        switch self {
+        case .topics: "🗂️"
+        case .everyday: "🏙️"
+        case .adjectives: "🎨"
+        case .phrasal: "🧩"
+        }
+    }
+    var key: String { "section.\(rawValue)" }
+
+    /// Whether this section is split into subsections (category chips).
+    var hasCategories: Bool { self == .topics || self == .everyday }
+
+    func contains(_ word: Word) -> Bool {
+        switch self {
+        case .topics: word.category.section == .topics
+        case .everyday: word.category.section == .everyday
+        case .adjectives: word.pos == "adj"
+        case .phrasal: word.pos == "pv"
+        }
+    }
+}
+
+extension WordBank {
+    /// Words of one level in a section, optionally narrowed to one subsection.
+    static func words(level: WordLevel, section: WordSection, category: WordCategory?) -> [Word] {
+        words(levels: level...level).filter { word in
+            section.contains(word) && (category == nil || word.category == category)
+        }
+    }
 }

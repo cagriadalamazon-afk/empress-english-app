@@ -1618,5 +1618,869 @@
 },
 "e": "🛟",
 "c": "people"
+},
+{
+"id": "b1-symptom",
+"w": "symptom",
+"ipa": "ˈsɪmp.təm",
+"pos": "n",
+"lvl": "B1",
+"def": "A sign that you are ill, like a cough or fever.",
+"ex": "What are your symptoms?",
+"m": {
+"tr": "belirti",
+"es": "síntoma",
+"pt": "sintoma",
+"de": "Symptom",
+"ru": "симптом",
+"uk": "симптом"
+},
+"d": {
+"tr": "Öksürük ya da ateş gibi hasta olduğunu gösteren işaret.",
+"es": "Señal de que estás enfermo, como tos o fiebre.",
+"pt": "Sinal de que você está doente, como tosse ou febre.",
+"de": "Zeichen, dass man krank ist, wie Husten oder Fieber.",
+"ru": "Признак болезни, например кашель или жар.",
+"uk": "Ознака хвороби, наприклад кашель чи жар."
+},
+"e": "🤒",
+"c": "doctor"
+},
+{
+"id": "b1-check-up",
+"w": "check-up",
+"ipa": "ˈtʃek.ʌp",
+"pos": "n",
+"lvl": "B1",
+"def": "A general medical examination to see if you are healthy.",
+"ex": "I go for a check-up once a year.",
+"m": {
+"tr": "kontrol muayenesi",
+"es": "chequeo",
+"pt": "check-up, exame de rotina",
+"de": "Vorsorgeuntersuchung",
+"ru": "медосмотр",
+"uk": "медогляд"
+},
+"d": {
+"tr": "Sağlıklı olup olmadığını görmek için yapılan genel muayene.",
+"es": "Revisión médica general para ver si estás sano.",
+"pt": "Exame médico geral para ver se você está saudável.",
+"de": "Allgemeine Untersuchung, ob man gesund ist.",
+"ru": "Общий осмотр, чтобы проверить здоровье.",
+"uk": "Загальний огляд, щоб перевірити здоров'я."
+},
+"e": "🩺",
+"c": "doctor"
+},
+{
+"id": "b1-prescription",
+"w": "prescription",
+"ipa": "prɪˈskrɪp.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A doctor's paper that lets you get a medicine.",
+"ex": "You need a prescription for this medicine.",
+"m": {
+"tr": "reçete",
+"es": "receta médica",
+"pt": "receita médica",
+"de": "Rezept (ärztlich)",
+"ru": "рецепт врача",
+"uk": "рецепт лікаря"
+},
+"d": {
+"tr": "Bir ilacı almanı sağlayan doktor kâğıdı.",
+"es": "Papel del médico que te permite conseguir un medicamento.",
+"pt": "Papel do médico que permite comprar um remédio.",
+"de": "Papier vom Arzt, mit dem man ein Medikament bekommt.",
+"ru": "Бумага от врача, по которой можно получить лекарство.",
+"uk": "Папірець від лікаря, за яким можна отримати ліки."
+},
+"e": "📄",
+"c": "doctor"
+},
+{
+"id": "b1-blood-pressure",
+"w": "blood pressure",
+"ipa": "ˈblʌd ˌpreʃ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "How strongly your blood pushes through your body.",
+"ex": "The nurse checked my blood pressure.",
+"m": {
+"tr": "tansiyon",
+"es": "presión arterial",
+"pt": "pressão arterial",
+"de": "Blutdruck",
+"ru": "давление (кровяное)",
+"uk": "тиск (кров'яний)"
+},
+"d": {
+"tr": "Kanının vücudunda ne kadar güçlü dolaştığı.",
+"es": "La fuerza con que la sangre pasa por el cuerpo.",
+"pt": "A força com que o sangue passa pelo corpo.",
+"de": "Wie stark das Blut durch den Körper drückt.",
+"ru": "Насколько сильно кровь давит в сосудах.",
+"uk": "Наскільки сильно кров тисне в судинах."
+},
+"e": "🩺",
+"c": "doctor"
+},
+{
+"id": "b1-allergy",
+"w": "allergy",
+"ipa": "ˈæl.ə.dʒi",
+"pos": "n",
+"lvl": "B1",
+"def": "When your body reacts badly to something, like food or pollen.",
+"ex": "I have an allergy to nuts.",
+"m": {
+"tr": "alerji",
+"es": "alergia",
+"pt": "alergia",
+"de": "Allergie",
+"ru": "аллергия",
+"uk": "алергія"
+},
+"d": {
+"tr": "Vücudunun yiyecek ya da polen gibi bir şeye kötü tepki vermesi.",
+"es": "Cuando el cuerpo reacciona mal a algo, como comida o polen.",
+"pt": "Quando o corpo reage mal a algo, como comida ou pólen.",
+"de": "Wenn der Körper schlecht auf etwas reagiert, z. B. Essen oder Pollen.",
+"ru": "Когда организм плохо реагирует на что-то, например еду или пыльцу.",
+"uk": "Коли організм погано реагує на щось, наприклад їжу чи пилок."
+},
+"e": "🤧",
+"c": "doctor"
+},
+{
+"id": "b1-health-insurance",
+"w": "health insurance",
+"ipa": "ˈhelθ ɪnˌʃʊə.rəns",
+"pos": "n",
+"lvl": "B1",
+"def": "A plan that pays for your doctor and hospital costs.",
+"ex": "Do you have health insurance?",
+"m": {
+"tr": "sağlık sigortası",
+"es": "seguro médico",
+"pt": "plano de saúde",
+"de": "Krankenversicherung",
+"ru": "медицинская страховка",
+"uk": "медичне страхування"
+},
+"d": {
+"tr": "Doktor ve hastane masraflarını ödeyen plan.",
+"es": "Plan que paga los gastos de médico y hospital.",
+"pt": "Plano que paga os custos de médico e hospital.",
+"de": "Versicherung, die Arzt- und Krankenhauskosten zahlt.",
+"ru": "Программа, которая оплачивает врача и больницу.",
+"uk": "Програма, що оплачує лікаря й лікарню."
+},
+"e": "🛡️",
+"c": "doctor"
+},
+{
+"id": "b1-waiting-room",
+"w": "waiting room",
+"ipa": "ˈweɪ.tɪŋ ˌruːm",
+"pos": "n",
+"lvl": "B1",
+"def": "A room where you sit before you see the doctor.",
+"ex": "Please sit in the waiting room.",
+"m": {
+"tr": "bekleme salonu",
+"es": "sala de espera",
+"pt": "sala de espera",
+"de": "Wartezimmer",
+"ru": "приёмная, зал ожидания",
+"uk": "приймальня, зала очікування"
+},
+"d": {
+"tr": "Doktoru görmeden önce oturduğun oda.",
+"es": "Sala donde te sientas antes de ver al médico.",
+"pt": "Sala onde você senta antes de ver o médico.",
+"de": "Raum, in dem man sitzt, bevor man zum Arzt geht.",
+"ru": "Комната, где сидят перед приёмом у врача.",
+"uk": "Кімната, де сидять перед прийомом у лікаря."
+},
+"e": "🪑",
+"c": "doctor"
+},
+{
+"id": "b1-examine",
+"w": "examine",
+"ipa": "ɪɡˈzæm.ɪn",
+"pos": "v",
+"lvl": "B1",
+"def": "To look at someone carefully to find out what is wrong.",
+"ex": "The doctor will examine you now.",
+"m": {
+"tr": "muayene etmek",
+"es": "examinar",
+"pt": "examinar",
+"de": "untersuchen",
+"ru": "осматривать",
+"uk": "оглядати"
+},
+"d": {
+"tr": "Neyin yanlış olduğunu anlamak için birine dikkatlice bakmak.",
+"es": "Mirar a alguien con atención para saber qué le pasa.",
+"pt": "Olhar alguém com cuidado para saber o que há de errado.",
+"de": "Jemanden genau ansehen, um herauszufinden, was fehlt.",
+"ru": "Внимательно осматривать, чтобы понять, что не так.",
+"uk": "Уважно оглядати, щоб зрозуміти, що не так."
+},
+"e": "🔍",
+"c": "doctor"
+},
+{
+"id": "b1-pharmacist",
+"w": "pharmacist",
+"ipa": "ˈfɑː.mə.sɪst",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to prepare and sell medicines.",
+"ex": "Ask the pharmacist about side effects.",
+"m": {
+"tr": "eczacı",
+"es": "farmacéutico",
+"pt": "farmacêutico",
+"de": "Apotheker",
+"ru": "фармацевт",
+"uk": "фармацевт"
+},
+"d": {
+"tr": "İşi ilaç hazırlamak ve satmak olan kişi.",
+"es": "Persona que prepara y vende medicamentos.",
+"pt": "Pessoa que prepara e vende remédios.",
+"de": "Person, die Medikamente vorbereitet und verkauft.",
+"ru": "Человек, который готовит и продаёт лекарства.",
+"uk": "Людина, яка готує й продає ліки."
+},
+"e": "👩‍⚕️",
+"c": "pharmacy"
+},
+{
+"id": "b1-pill",
+"w": "pill",
+"ipa": "pɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "A small round piece of medicine you swallow.",
+"ex": "Take one pill after each meal.",
+"m": {
+"tr": "hap",
+"es": "pastilla",
+"pt": "comprimido",
+"de": "Tablette",
+"ru": "таблетка",
+"uk": "таблетка"
+},
+"d": {
+"tr": "Yuttuğun küçük, yuvarlak ilaç.",
+"es": "Pequeña pieza redonda de medicina que tragas.",
+"pt": "Pequena peça redonda de remédio que você engole.",
+"de": "Kleines rundes Medikament zum Schlucken.",
+"ru": "Маленькое круглое лекарство, которое глотают.",
+"uk": "Маленькі круглі ліки, які ковтають."
+},
+"e": "💊",
+"c": "pharmacy"
+},
+{
+"id": "b1-dose",
+"w": "dose",
+"ipa": "dəʊs",
+"pos": "n",
+"lvl": "B1",
+"def": "The amount of medicine you take at one time.",
+"ex": "Don't take more than the dose on the box.",
+"m": {
+"tr": "doz",
+"es": "dosis",
+"pt": "dose",
+"de": "Dosis",
+"ru": "доза",
+"uk": "доза"
+},
+"d": {
+"tr": "Bir seferde aldığın ilaç miktarı.",
+"es": "La cantidad de medicina que tomas de una vez.",
+"pt": "A quantidade de remédio que você toma de uma vez.",
+"de": "Die Menge Medizin, die man auf einmal nimmt.",
+"ru": "Количество лекарства за один приём.",
+"uk": "Кількість ліків за один прийом."
+},
+"e": "🥄",
+"c": "pharmacy"
+},
+{
+"id": "b1-side-effect",
+"w": "side effect",
+"ipa": "ˈsaɪd ɪˌfekt",
+"pos": "n",
+"lvl": "B1",
+"def": "An unwanted result of taking a medicine.",
+"ex": "A side effect of this medicine is feeling sleepy.",
+"m": {
+"tr": "yan etki",
+"es": "efecto secundario",
+"pt": "efeito colateral",
+"de": "Nebenwirkung",
+"ru": "побочный эффект",
+"uk": "побічна дія"
+},
+"d": {
+"tr": "Bir ilacı almanın istenmeyen sonucu.",
+"es": "Resultado no deseado de tomar un medicamento.",
+"pt": "Resultado indesejado de tomar um remédio.",
+"de": "Unerwünschte Folge eines Medikaments.",
+"ru": "Нежелательное действие лекарства.",
+"uk": "Небажана дія ліків."
+},
+"e": "⚠️",
+"c": "pharmacy"
+},
+{
+"id": "b1-over-the-counter",
+"w": "over the counter",
+"ipa": "ˌəʊ.və ðə ˈkaʊn.tər",
+"pos": "phr",
+"lvl": "B1",
+"def": "Sold without a doctor's prescription.",
+"ex": "You can buy this medicine over the counter.",
+"m": {
+"tr": "reçetesiz satılan",
+"es": "sin receta",
+"pt": "sem receita",
+"de": "rezeptfrei",
+"ru": "без рецепта",
+"uk": "без рецепта"
+},
+"d": {
+"tr": "Doktor reçetesi olmadan satılan.",
+"es": "Que se vende sin receta del médico.",
+"pt": "Vendido sem receita médica.",
+"de": "Ohne ärztliches Rezept verkauft.",
+"ru": "Продаётся без рецепта врача.",
+"uk": "Продається без рецепта лікаря."
+},
+"e": "🏪",
+"c": "pharmacy"
+},
+{
+"id": "b1-painkiller",
+"w": "painkiller",
+"ipa": "ˈpeɪnˌkɪl.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A medicine that stops or reduces pain.",
+"ex": "Take a painkiller for your headache.",
+"m": {
+"tr": "ağrı kesici",
+"es": "analgésico",
+"pt": "analgésico",
+"de": "Schmerzmittel",
+"ru": "обезболивающее",
+"uk": "знеболювальне"
+},
+"d": {
+"tr": "Ağrıyı durduran ya da azaltan ilaç.",
+"es": "Medicamento que quita o reduce el dolor.",
+"pt": "Remédio que tira ou reduz a dor.",
+"de": "Medikament, das Schmerzen stoppt oder lindert.",
+"ru": "Лекарство, которое снимает или уменьшает боль.",
+"uk": "Ліки, що знімають чи зменшують біль."
+},
+"e": "💊",
+"c": "pharmacy"
+},
+{
+"id": "b1-cough-syrup",
+"w": "cough syrup",
+"ipa": "ˈkɒf ˌsɪr.əp",
+"pos": "n",
+"lvl": "B1",
+"def": "A thick liquid medicine for a cough.",
+"ex": "Take a spoon of cough syrup before bed.",
+"m": {
+"tr": "öksürük şurubu",
+"es": "jarabe para la tos",
+"pt": "xarope para tosse",
+"de": "Hustensaft",
+"ru": "сироп от кашля",
+"uk": "сироп від кашлю"
+},
+"d": {
+"tr": "Öksürük için koyu sıvı ilaç.",
+"es": "Medicina líquida y espesa para la tos.",
+"pt": "Remédio líquido e grosso para tosse.",
+"de": "Dickflüssiges Medikament gegen Husten.",
+"ru": "Густое жидкое лекарство от кашля.",
+"uk": "Густі рідкі ліки від кашлю."
+},
+"e": "🧴",
+"c": "pharmacy"
+},
+{
+"id": "b1-refill",
+"w": "refill",
+"ipa": "ˌriːˈfɪl",
+"pos": "v",
+"lvl": "B1",
+"def": "To get more of the same medicine again.",
+"ex": "I need to refill my prescription.",
+"m": {
+"tr": "ilacı yeniletmek",
+"es": "renovar (receta)",
+"pt": "renovar (receita)",
+"de": "nachfüllen (Rezept)",
+"ru": "получить повторно (лекарство)",
+"uk": "отримати повторно (ліки)"
+},
+"d": {
+"tr": "Aynı ilaçtan tekrar almak.",
+"es": "Conseguir otra vez más del mismo medicamento.",
+"pt": "Conseguir de novo mais do mesmo remédio.",
+"de": "Noch einmal mehr vom selben Medikament bekommen.",
+"ru": "Снова получить то же лекарство.",
+"uk": "Знову отримати ті самі ліки."
+},
+"e": "🔄",
+"c": "pharmacy"
+},
+{
+"id": "b1-landlord",
+"w": "landlord",
+"ipa": "ˈlænd.lɔːd",
+"pos": "n",
+"lvl": "B1",
+"def": "The person you pay rent to.",
+"ex": "Call the landlord about the broken window.",
+"m": {
+"tr": "ev sahibi",
+"es": "casero",
+"pt": "senhorio",
+"de": "Vermieter",
+"ru": "арендодатель",
+"uk": "орендодавець"
+},
+"d": {
+"tr": "Kira ödediğin kişi.",
+"es": "La persona a la que pagas el alquiler.",
+"pt": "A pessoa a quem você paga o aluguel.",
+"de": "Die Person, der man Miete zahlt.",
+"ru": "Человек, которому платишь за аренду.",
+"uk": "Людина, якій платиш за оренду."
+},
+"e": "🔑",
+"c": "apartment"
+},
+{
+"id": "b1-leak",
+"w": "leak",
+"ipa": "liːk",
+"pos": "n",
+"lvl": "B1",
+"def": "A hole that lets water or gas come out.",
+"ex": "There's a leak under the sink.",
+"m": {
+"tr": "sızıntı",
+"es": "fuga, gotera",
+"pt": "vazamento",
+"de": "Leck",
+"ru": "протечка",
+"uk": "протікання"
+},
+"d": {
+"tr": "Su ya da gazın dışarı çıkmasına izin veren delik.",
+"es": "Agujero por el que sale agua o gas.",
+"pt": "Buraco por onde sai água ou gás.",
+"de": "Loch, durch das Wasser oder Gas austritt.",
+"ru": "Дыра, через которую вытекает вода или газ.",
+"uk": "Діра, крізь яку витікає вода чи газ."
+},
+"e": "💧",
+"c": "apartment"
+},
+{
+"id": "b1-heating",
+"w": "heating",
+"ipa": "ˈhiː.tɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "The system that keeps a building warm.",
+"ex": "The heating isn't working and it's freezing.",
+"m": {
+"tr": "ısıtma, kalorifer",
+"es": "calefacción",
+"pt": "aquecimento",
+"de": "Heizung",
+"ru": "отопление",
+"uk": "опалення"
+},
+"d": {
+"tr": "Bir binayı sıcak tutan sistem.",
+"es": "El sistema que mantiene caliente un edificio.",
+"pt": "O sistema que mantém um prédio quente.",
+"de": "Das System, das ein Gebäude warm hält.",
+"ru": "Система, которая обогревает здание.",
+"uk": "Система, що обігріває будівлю."
+},
+"e": "♨️",
+"c": "apartment"
+},
+{
+"id": "b1-blocked",
+"w": "blocked",
+"ipa": "blɒkt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Closed so that water cannot go through.",
+"ex": "The kitchen sink is blocked.",
+"m": {
+"tr": "tıkalı",
+"es": "atascado",
+"pt": "entupido",
+"de": "verstopft",
+"ru": "засорённый",
+"uk": "засмічений"
+},
+"d": {
+"tr": "Suyun geçemeyeceği şekilde kapanmış.",
+"es": "Cerrado de modo que el agua no puede pasar.",
+"pt": "Fechado de modo que a água não passa.",
+"de": "So verschlossen, dass kein Wasser durchkommt.",
+"ru": "Закрытый так, что вода не проходит.",
+"uk": "Закритий так, що вода не проходить."
+},
+"e": "🚰",
+"c": "apartment"
+},
+{
+"id": "b1-repair",
+"w": "repair",
+"ipa": "rɪˈpeər",
+"pos": "v",
+"lvl": "B1",
+"def": "To fix something that is broken.",
+"ex": "When can you repair the shower?",
+"m": {
+"tr": "tamir etmek",
+"es": "reparar",
+"pt": "consertar",
+"de": "reparieren",
+"ru": "ремонтировать",
+"uk": "ремонтувати"
+},
+"d": {
+"tr": "Bozuk bir şeyi düzeltmek.",
+"es": "Arreglar algo que está roto.",
+"pt": "Consertar algo que está quebrado.",
+"de": "Etwas Kaputtes wieder in Ordnung bringen.",
+"ru": "Чинить что-то сломанное.",
+"uk": "Лагодити щось зламане."
+},
+"e": "🔧",
+"c": "apartment"
+},
+{
+"id": "b1-mould",
+"w": "mould",
+"ipa": "məʊld",
+"pos": "n",
+"lvl": "B1",
+"def": "Black or green stuff that grows on wet walls.",
+"ex": "There's mould in the bathroom.",
+"m": {
+"tr": "küf",
+"es": "moho",
+"pt": "mofo",
+"de": "Schimmel",
+"ru": "плесень",
+"uk": "пліснява"
+},
+"d": {
+"tr": "Nemli duvarlarda büyüyen siyah ya da yeşil madde.",
+"es": "Sustancia negra o verde que crece en paredes húmedas.",
+"pt": "Coisa preta ou verde que cresce em paredes úmidas.",
+"de": "Schwarzes oder grünes Zeug, das an feuchten Wänden wächst.",
+"ru": "Чёрный или зелёный налёт на сырых стенах.",
+"uk": "Чорний чи зелений наліт на вологих стінах."
+},
+"e": "🦠",
+"c": "apartment"
+},
+{
+"id": "b1-power-cut",
+"w": "power cut",
+"ipa": "ˈpaʊə ˌkʌt",
+"pos": "n",
+"lvl": "B1",
+"def": "A time when there is no electricity.",
+"ex": "We had a power cut last night.",
+"m": {
+"tr": "elektrik kesintisi",
+"es": "apagón",
+"pt": "queda de energia",
+"de": "Stromausfall",
+"ru": "отключение электричества",
+"uk": "відключення світла"
+},
+"d": {
+"tr": "Elektriğin olmadığı süre.",
+"es": "Tiempo en que no hay electricidad.",
+"pt": "Período sem eletricidade.",
+"de": "Zeit, in der es keinen Strom gibt.",
+"ru": "Время, когда нет электричества.",
+"uk": "Час, коли немає електрики."
+},
+"e": "🔌",
+"c": "apartment"
+},
+{
+"id": "b1-locked-out",
+"w": "locked out",
+"ipa": "ˌlɒkt ˈaʊt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Unable to get into your home because you don't have the key.",
+"ex": "I'm locked out of my flat.",
+"m": {
+"tr": "kapıda kalmış",
+"es": "quedarse fuera sin llave",
+"pt": "trancado do lado de fora",
+"de": "ausgesperrt",
+"ru": "не может попасть домой",
+"uk": "не може потрапити додому"
+},
+"d": {
+"tr": "Anahtarın olmadığı için evine giremeyen.",
+"es": "Que no puede entrar en casa porque no tiene la llave.",
+"pt": "Que não consegue entrar em casa por não ter a chave.",
+"de": "Nicht in die Wohnung kommen, weil man keinen Schlüssel hat.",
+"ru": "Не может войти домой, потому что нет ключа.",
+"uk": "Не може зайти додому, бо немає ключа."
+},
+"e": "🔐",
+"c": "apartment"
+},
+{
+"id": "b1-utilities",
+"w": "utilities",
+"ipa": "juːˈtɪl.ə.tiz",
+"pos": "n",
+"lvl": "B1",
+"def": "Services like electricity, gas and water in a home.",
+"ex": "Is the rent with utilities?",
+"m": {
+"tr": "faturalar (elektrik, su, gaz)",
+"es": "suministros",
+"pt": "contas de consumo",
+"de": "Nebenkosten",
+"ru": "коммунальные услуги",
+"uk": "комунальні послуги"
+},
+"d": {
+"tr": "Evdeki elektrik, gaz ve su gibi hizmetler.",
+"es": "Servicios de la casa como luz, gas y agua.",
+"pt": "Serviços da casa como luz, gás e água.",
+"de": "Dienste wie Strom, Gas und Wasser in einer Wohnung.",
+"ru": "Услуги в доме: электричество, газ и вода.",
+"uk": "Послуги в домі: електрика, газ і вода."
+},
+"e": "💡",
+"c": "bills"
+},
+{
+"id": "b1-electricity",
+"w": "electricity",
+"ipa": "ˌel.ɪkˈtrɪs.ə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "The power that makes lights and machines work.",
+"ex": "Our electricity bill is high this month.",
+"m": {
+"tr": "elektrik",
+"es": "electricidad",
+"pt": "eletricidade",
+"de": "Strom",
+"ru": "электричество",
+"uk": "електрика"
+},
+"d": {
+"tr": "Işıkları ve makineleri çalıştıran enerji.",
+"es": "La energía que hace funcionar luces y máquinas.",
+"pt": "A energia que faz luzes e máquinas funcionarem.",
+"de": "Die Energie, die Licht und Maschinen antreibt.",
+"ru": "Энергия, на которой работают лампы и машины.",
+"uk": "Енергія, на якій працюють лампи й машини."
+},
+"e": "⚡",
+"c": "bills"
+},
+{
+"id": "b1-meter",
+"w": "meter",
+"ipa": "ˈmiː.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine that measures how much electricity, gas or water you use.",
+"ex": "Someone came to read the gas meter.",
+"m": {
+"tr": "sayaç",
+"es": "contador",
+"pt": "medidor",
+"de": "Zähler",
+"ru": "счётчик",
+"uk": "лічильник"
+},
+"d": {
+"tr": "Ne kadar elektrik, gaz ya da su kullandığını ölçen alet.",
+"es": "Aparato que mide cuánta luz, gas o agua usas.",
+"pt": "Aparelho que mede quanta luz, gás ou água você usa.",
+"de": "Gerät, das misst, wie viel Strom, Gas oder Wasser man verbraucht.",
+"ru": "Прибор, который считает, сколько ты тратишь света, газа или воды.",
+"uk": "Прилад, що рахує, скільки ти витрачаєш світла, газу чи води."
+},
+"e": "📟",
+"c": "bills"
+},
+{
+"id": "b1-due-date",
+"w": "due date",
+"ipa": "ˈdjuː ˌdeɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "The last day you can pay a bill.",
+"ex": "The due date for this bill is Friday.",
+"m": {
+"tr": "son ödeme tarihi",
+"es": "fecha de vencimiento",
+"pt": "data de vencimento",
+"de": "Fälligkeitsdatum",
+"ru": "срок оплаты",
+"uk": "термін оплати"
+},
+"d": {
+"tr": "Bir faturayı ödeyebileceğin son gün.",
+"es": "El último día para pagar una factura.",
+"pt": "O último dia para pagar uma conta.",
+"de": "Der letzte Tag, an dem man eine Rechnung zahlen kann.",
+"ru": "Последний день, когда можно оплатить счёт.",
+"uk": "Останній день, коли можна сплатити рахунок."
+},
+"e": "📅",
+"c": "bills"
+},
+{
+"id": "b1-late-fee",
+"w": "late fee",
+"ipa": "ˈleɪt ˌfiː",
+"pos": "n",
+"lvl": "B1",
+"def": "Extra money you pay when you pay a bill late.",
+"ex": "If you pay late, there is a late fee.",
+"m": {
+"tr": "gecikme ücreti",
+"es": "recargo por demora",
+"pt": "multa por atraso",
+"de": "Säumnisgebühr",
+"ru": "пеня за просрочку",
+"uk": "пеня за прострочення"
+},
+"d": {
+"tr": "Faturayı geç ödediğinde ödediğin ek para.",
+"es": "Dinero extra que pagas si pagas tarde.",
+"pt": "Dinheiro extra que você paga quando atrasa.",
+"de": "Extra Geld, wenn man zu spät zahlt.",
+"ru": "Доплата за то, что заплатил поздно.",
+"uk": "Доплата за те, що заплатив пізно."
+},
+"e": "⏰",
+"c": "bills"
+},
+{
+"id": "b1-overdue",
+"w": "overdue",
+"ipa": "ˌəʊ.vəˈdjuː",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not paid by the time it should be.",
+"ex": "This bill is two weeks overdue.",
+"m": {
+"tr": "vadesi geçmiş",
+"es": "vencido, atrasado",
+"pt": "atrasado, vencido",
+"de": "überfällig",
+"ru": "просроченный",
+"uk": "прострочений"
+},
+"d": {
+"tr": "Ödenmesi gereken zamanda ödenmemiş.",
+"es": "Que no se pagó a tiempo.",
+"pt": "Que não foi pago a tempo.",
+"de": "Nicht rechtzeitig bezahlt.",
+"ru": "Не оплаченный вовремя.",
+"uk": "Не сплачений вчасно."
+},
+"e": "❗",
+"c": "bills"
+},
+{
+"id": "b1-direct-debit",
+"w": "direct debit",
+"ipa": "daɪˌrekt ˈdeb.ɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "When your bank pays a bill for you automatically every month.",
+"ex": "I pay my phone bill by direct debit.",
+"m": {
+"tr": "otomatik ödeme talimatı",
+"es": "domiciliación bancaria",
+"pt": "débito automático",
+"de": "Lastschrift",
+"ru": "автоплатёж",
+"uk": "автоплатіж"
+},
+"d": {
+"tr": "Bankanın bir faturayı her ay senin yerine otomatik ödemesi.",
+"es": "Cuando tu banco paga una factura automáticamente cada mes.",
+"pt": "Quando o banco paga uma conta automaticamente todo mês.",
+"de": "Wenn die Bank eine Rechnung jeden Monat automatisch zahlt.",
+"ru": "Когда банк сам оплачивает счёт каждый месяц.",
+"uk": "Коли банк сам оплачує рахунок щомісяця."
+},
+"e": "🏦",
+"c": "bills"
+},
+{
+"id": "b1-subscription",
+"w": "subscription",
+"ipa": "səbˈskrɪp.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Money you pay regularly to get a service.",
+"ex": "I cancelled my music subscription.",
+"m": {
+"tr": "abonelik",
+"es": "suscripción",
+"pt": "assinatura (serviço)",
+"de": "Abonnement",
+"ru": "подписка",
+"uk": "підписка"
+},
+"d": {
+"tr": "Bir hizmeti almak için düzenli ödediğin para.",
+"es": "Dinero que pagas con regularidad por un servicio.",
+"pt": "Dinheiro que você paga regularmente por um serviço.",
+"de": "Geld, das man regelmäßig für einen Dienst zahlt.",
+"ru": "Деньги, которые регулярно платишь за услугу.",
+"uk": "Гроші, які регулярно платиш за послугу."
+},
+"e": "📺",
+"c": "bills"
 }
 ]

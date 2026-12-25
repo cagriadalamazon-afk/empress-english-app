@@ -41,24 +41,32 @@ struct PictureCardsView: View {
     @EnvironmentObject private var voice: Voice
 
     @State private var level: WordLevel = .a1
+    @State private var section: WordSection = .topics
     @State private var category: WordCategory?
     @State private var index = 0
     @State private var flipped = false
     @State private var didSetUp = false
 
-    private var deck: [Word] {
-        let words = WordBank.words(levels: level...level)
-        guard let category else { return words }
-        return words.filter { $0.category == category }
-    }
+    private var deck: [Word] { WordBank.words(level: level, section: section, category: category) }
     private var locked: Bool { !FreeTier.allows(level) && !store.isPremium(progress) }
 
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
+                SectionChips(selection: $section)
+                    .onChange(of: section) { _, _ in
+                        category = nil
+                        // Jump to the first level that has words in this section (e.g. Everyday English starts at A2).
+                        if deck.isEmpty, let first = WordLevel.allCases.first(where: {
+                            !WordBank.words(level: $0, section: section, category: nil).isEmpty
+                        }) { level = first }
+                        index = 0; flipped = false
+                    }
                 levelPicker
-                CategoryChips(level: level, selection: $category)
-                    .onChange(of: category) { _, _ in index = 0; flipped = false }
+                if section.hasCategories {
+                    CategoryChips(level: level, section: section, selection: $category)
+                        .onChange(of: category) { _, _ in index = 0; flipped = false }
+                }
                 if locked {
                     LockedCard(message: language.t("home.locked", level.rawValue))
                 } else if let word = deck[safe: index] {
@@ -75,6 +83,8 @@ struct PictureCardsView: View {
                         SayItPanel(word: word)
                         navButton("chevron.right") { move(1) }
                     }
+                } else {
+                    EmptyLevelNote()
                 }
             }
             .padding(20)

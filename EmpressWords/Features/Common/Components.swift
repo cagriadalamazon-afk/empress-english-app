@@ -274,17 +274,46 @@ struct LockedCard: View {
     }
 }
 
-/// Horizontal topic filter: "All" plus every category that has words in the given level.
+/// Main section picker: Topics · Everyday English · Adjectives · Phrasal verbs.
+struct SectionChips: View {
+    @EnvironmentObject private var language: LanguageStore
+    @Binding var selection: WordSection
+
+    var body: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                ForEach(WordSection.allCases) { section in
+                    Button { selection = section } label: {
+                        HStack(spacing: 6) {
+                            Text(section.emoji)
+                            Text(language.t(section.key)).font(.subheadline.weight(.bold))
+                        }
+                        .padding(.horizontal, 14).padding(.vertical, 9)
+                        .foregroundStyle(selection == section ? Theme.background : Theme.cream)
+                        .background(selection == section ? Theme.magenta : Theme.surfaceHigh, in: Capsule())
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .padding(.horizontal, 1)
+        }
+    }
+}
+
+/// Horizontal subsection filter: "All" plus every category of the section that has words in the level.
 struct CategoryChips: View {
     @EnvironmentObject private var language: LanguageStore
     let level: WordLevel
+    var section: WordSection = .topics
     @Binding var selection: WordCategory?
 
-    private var words: [Word] { WordBank.words(levels: level...level) }
+    private var words: [Word] { WordBank.words(level: level, section: section, category: nil) }
 
     private var available: [WordCategory] {
         let words = words
-        return WordCategory.allCases.filter { category in words.contains { $0.category == category } }
+        return WordCategory.allCases.filter { category in
+            category.section == section && words.contains { $0.category == category }
+        }
     }
 
     private func count(_ category: WordCategory) -> Int { words.filter { $0.category == category }.count }
@@ -301,9 +330,12 @@ struct CategoryChips: View {
             }
             .padding(.horizontal, 1)
         }
-        .onChange(of: level) { _, _ in
-            if let selection, !available.contains(selection) { self.selection = nil }
-        }
+        .onChange(of: level) { _, _ in resetIfMissing() }
+        .onChange(of: section) { _, _ in resetIfMissing() }
+    }
+
+    private func resetIfMissing() {
+        if let selection, !available.contains(selection) { self.selection = nil }
     }
 
     private func chip(title: String, emoji: String, count: Int, selected: Bool, action: @escaping () -> Void) -> some View {
@@ -318,5 +350,17 @@ struct CategoryChips: View {
             .background(selected ? Theme.amber : Theme.surfaceHigh, in: Capsule())
         }
         .buttonStyle(.plain)
+    }
+}
+
+/// Shown when a section has no words at the chosen level.
+struct EmptyLevelNote: View {
+    @EnvironmentObject private var language: LanguageStore
+    var body: some View {
+        VStack(spacing: 10) {
+            Text("🔍").font(.system(size: 48))
+            Text(language.t("section.emptyLevel")).multilineTextAlignment(.center).foregroundStyle(Theme.cream)
+        }
+        .frame(maxWidth: .infinity).cardStyle()
     }
 }

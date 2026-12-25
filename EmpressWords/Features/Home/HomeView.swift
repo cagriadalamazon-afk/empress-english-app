@@ -9,24 +9,32 @@ struct HomeView: View {
     @EnvironmentObject private var voice: Voice
 
     @State private var level: WordLevel = .a1
+    @State private var section: WordSection = .topics
     @State private var category: WordCategory?
     @State private var index = 0
     @State private var didSetUp = false
     @GestureState private var dragX: CGFloat = 0
 
-    private var deck: [Word] {
-        let words = WordBank.words(levels: level...level)
-        guard let category else { return words }
-        return words.filter { $0.category == category }
-    }
+    private var deck: [Word] { WordBank.words(level: level, section: section, category: category) }
     private var locked: Bool { !FreeTier.allows(level) && !store.isPremium(progress) }
 
     var body: some View {
         ScrollView {
             VStack(spacing: 18) {
+                SectionChips(selection: $section)
+                    .onChange(of: section) { _, _ in
+                        category = nil
+                        // Jump to the first level that has words in this section (e.g. Everyday English starts at A2).
+                        if deck.isEmpty, let first = WordLevel.allCases.first(where: {
+                            !WordBank.words(level: $0, section: section, category: nil).isEmpty
+                        }) { level = first }
+                        index = hourIndex ?? 0
+                    }
                 levelPicker
-                CategoryChips(level: level, selection: $category)
-                    .onChange(of: category) { _, _ in index = hourIndex ?? 0 }
+                if section.hasCategories {
+                    CategoryChips(level: level, section: section, selection: $category)
+                        .onChange(of: category) { _, _ in index = hourIndex ?? 0 }
+                }
                 if let word = deck[safe: index] {
                     HStack {
                         Text(index == hourIndex ? language.t("home.wordOfHour") : language.t("home.card", index + 1, deck.count))
@@ -53,6 +61,8 @@ struct HomeView: View {
                             arrow("chevron.right") { move(1) }
                         }
                     }
+                } else {
+                    EmptyLevelNote()
                 }
             }
             .padding(20)
@@ -140,9 +150,12 @@ struct HomeView: View {
 
     private func focusFromWidget() {
         guard let id = router.focusWordID, let word = WordBank.word(id: id) else { return }
-        level = word.lvl
-        index = deck.firstIndex(of: word) ?? 0
         router.focusWordID = nil
+        section = word.category.section
+        category = nil
+        level = word.lvl
+        // After the section/level change handlers have run, point at the word.
+        DispatchQueue.main.async { index = deck.firstIndex(of: word) ?? 0 }
     }
 }
 

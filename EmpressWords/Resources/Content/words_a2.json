@@ -5236,5 +5236,869 @@
 },
 "e": "👪",
 "c": "family"
+},
+{
+"id": "a2-first-name",
+"w": "first name",
+"ipa": "ˈfɜːst neɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "The name your parents gave you, before your family name.",
+"ex": "Please write your first name here.",
+"m": {
+"tr": "ad, isim",
+"es": "nombre de pila",
+"pt": "primeiro nome",
+"de": "Vorname",
+"ru": "имя",
+"uk": "ім'я"
+},
+"d": {
+"tr": "Soyadından önce gelen, ailenin sana verdiği isim.",
+"es": "El nombre que te dieron tus padres, antes del apellido.",
+"pt": "O nome que seus pais te deram, antes do sobrenome.",
+"de": "Der Name, den deine Eltern dir gaben, vor dem Familiennamen.",
+"ru": "Имя, которое дали родители, перед фамилией.",
+"uk": "Ім'я, яке дали батьки, перед прізвищем."
+},
+"e": "🪪",
+"c": "personal"
+},
+{
+"id": "a2-surname",
+"w": "surname",
+"ipa": "ˈsɜː.neɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "Your family name.",
+"ex": "What is your surname?",
+"m": {
+"tr": "soyadı",
+"es": "apellido",
+"pt": "sobrenome",
+"de": "Nachname",
+"ru": "фамилия",
+"uk": "прізвище"
+},
+"d": {
+"tr": "Ailenin adı.",
+"es": "El nombre de tu familia.",
+"pt": "O nome da sua família.",
+"de": "Der Name deiner Familie.",
+"ru": "Имя твоей семьи.",
+"uk": "Родинне ім'я."
+},
+"e": "🪪",
+"c": "personal"
+},
+{
+"id": "a2-date-of-birth",
+"w": "date of birth",
+"ipa": "ˌdeɪt əv ˈbɜːθ",
+"pos": "n",
+"lvl": "A2",
+"def": "The day, month and year you were born.",
+"ex": "Write your date of birth on the form.",
+"m": {
+"tr": "doğum tarihi",
+"es": "fecha de nacimiento",
+"pt": "data de nascimento",
+"de": "Geburtsdatum",
+"ru": "дата рождения",
+"uk": "дата народження"
+},
+"d": {
+"tr": "Doğduğun gün, ay ve yıl.",
+"es": "El día, mes y año en que naciste.",
+"pt": "O dia, mês e ano em que você nasceu.",
+"de": "Tag, Monat und Jahr deiner Geburt.",
+"ru": "День, месяц и год, когда ты родился.",
+"uk": "День, місяць і рік, коли ти народився."
+},
+"e": "🎂",
+"c": "personal"
+},
+{
+"id": "a2-address",
+"w": "address",
+"ipa": "əˈdres",
+"pos": "n",
+"lvl": "A2",
+"def": "The number, street and town where you live.",
+"ex": "What is your home address?",
+"m": {
+"tr": "adres",
+"es": "dirección",
+"pt": "endereço",
+"de": "Adresse",
+"ru": "адрес",
+"uk": "адреса"
+},
+"d": {
+"tr": "Oturduğun yerin numarası, sokağı ve şehri.",
+"es": "El número, la calle y la ciudad donde vives.",
+"pt": "O número, a rua e a cidade onde você mora.",
+"de": "Nummer, Straße und Ort, wo du wohnst.",
+"ru": "Номер, улица и город, где ты живёшь.",
+"uk": "Номер, вулиця й місто, де ти живеш."
+},
+"e": "📮",
+"c": "personal"
+},
+{
+"id": "a2-phone-number",
+"w": "phone number",
+"ipa": "ˈfəʊn ˌnʌm.bər",
+"pos": "n",
+"lvl": "A2",
+"def": "The numbers you dial to call someone.",
+"ex": "Can I have your phone number?",
+"m": {
+"tr": "telefon numarası",
+"es": "número de teléfono",
+"pt": "número de telefone",
+"de": "Telefonnummer",
+"ru": "номер телефона",
+"uk": "номер телефону"
+},
+"d": {
+"tr": "Birini aramak için tuşladığın rakamlar.",
+"es": "Los números que marcas para llamar a alguien.",
+"pt": "Os números que você disca para ligar para alguém.",
+"de": "Die Ziffern, die man wählt, um jemanden anzurufen.",
+"ru": "Цифры, которые набирают, чтобы позвонить.",
+"uk": "Цифри, які набирають, щоб зателефонувати."
+},
+"e": "📞",
+"c": "personal"
+},
+{
+"id": "a2-nationality",
+"w": "nationality",
+"ipa": "ˌnæʃ.ənˈæl.ə.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "The country you are a citizen of.",
+"ex": "My nationality is Turkish.",
+"m": {
+"tr": "uyruk, milliyet",
+"es": "nacionalidad",
+"pt": "nacionalidade",
+"de": "Staatsangehörigkeit",
+"ru": "гражданство",
+"uk": "громадянство"
+},
+"d": {
+"tr": "Vatandaşı olduğun ülke.",
+"es": "El país del que eres ciudadano.",
+"pt": "O país de que você é cidadão.",
+"de": "Das Land, dessen Bürger man ist.",
+"ru": "Страна, гражданином которой ты являешься.",
+"uk": "Країна, громадянином якої ти є."
+},
+"e": "🌍",
+"c": "personal"
+},
+{
+"id": "a2-signature",
+"w": "signature",
+"ipa": "ˈsɪɡ.nə.tʃər",
+"pos": "n",
+"lvl": "A2",
+"def": "Your name written in your own special way.",
+"ex": "Put your signature at the bottom.",
+"m": {
+"tr": "imza",
+"es": "firma",
+"pt": "assinatura",
+"de": "Unterschrift",
+"ru": "подпись",
+"uk": "підпис"
+},
+"d": {
+"tr": "Adının kendine özel şekilde yazılmış hali.",
+"es": "Tu nombre escrito a tu manera especial.",
+"pt": "Seu nome escrito do seu jeito especial.",
+"de": "Dein Name auf deine besondere Art geschrieben.",
+"ru": "Твоё имя, написанное по-особому.",
+"uk": "Твоє ім'я, написане по-особливому."
+},
+"e": "✍️",
+"c": "personal"
+},
+{
+"id": "a2-marital-status",
+"w": "marital status",
+"ipa": "ˈmær.ɪ.təl ˌsteɪ.təs",
+"pos": "n",
+"lvl": "A2",
+"def": "Whether you are single, married or divorced.",
+"ex": "The form asks for your marital status.",
+"m": {
+"tr": "medeni durum",
+"es": "estado civil",
+"pt": "estado civil",
+"de": "Familienstand",
+"ru": "семейное положение",
+"uk": "сімейний стан"
+},
+"d": {
+"tr": "Bekâr, evli ya da boşanmış olup olmadığın.",
+"es": "Si estás soltero, casado o divorciado.",
+"pt": "Se você é solteiro, casado ou divorciado.",
+"de": "Ob man ledig, verheiratet oder geschieden ist.",
+"ru": "Холост, женат или разведён.",
+"uk": "Неодружений, одружений чи розлучений."
+},
+"e": "💍",
+"c": "personal"
+},
+{
+"id": "a2-stomachache",
+"w": "stomachache",
+"ipa": "ˈstʌm.ək.eɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A pain in your stomach.",
+"ex": "I have a stomachache after lunch.",
+"m": {
+"tr": "karın ağrısı",
+"es": "dolor de barriga",
+"pt": "dor de barriga",
+"de": "Bauchschmerzen",
+"ru": "боль в животе",
+"uk": "біль у животі"
+},
+"d": {
+"tr": "Karnında hissettiğin ağrı.",
+"es": "Dolor en la barriga.",
+"pt": "Dor na barriga.",
+"de": "Schmerz im Bauch.",
+"ru": "Неприятное чувство боли в животе.",
+"uk": "Неприємне відчуття болю в животі."
+},
+"e": "🤢",
+"c": "schoolNurse"
+},
+{
+"id": "a2-sore-throat",
+"w": "sore throat",
+"ipa": "ˌsɔː ˈθrəʊt",
+"pos": "n",
+"lvl": "A2",
+"def": "A pain in your throat, often when you have a cold.",
+"ex": "I have a sore throat and can't speak.",
+"m": {
+"tr": "boğaz ağrısı",
+"es": "dolor de garganta",
+"pt": "dor de garganta",
+"de": "Halsschmerzen",
+"ru": "боль в горле",
+"uk": "біль у горлі"
+},
+"d": {
+"tr": "Çoğu zaman soğuk algınlığında boğazında olan ağrı.",
+"es": "Dolor de garganta, a menudo con un resfriado.",
+"pt": "Dor na garganta, muitas vezes com resfriado.",
+"de": "Schmerz im Hals, oft bei einer Erkältung.",
+"ru": "Боль в горле, часто при простуде.",
+"uk": "Біль у горлі, часто під час застуди."
+},
+"e": "😷",
+"c": "schoolNurse"
+},
+{
+"id": "a2-plaster",
+"w": "plaster",
+"ipa": "ˈplɑː.stər",
+"pos": "n",
+"lvl": "A2",
+"def": "A small sticky piece of material you put over a cut.",
+"ex": "The nurse put a plaster on my knee.",
+"m": {
+"tr": "yara bandı",
+"es": "tirita",
+"pt": "curativo adesivo",
+"de": "Pflaster",
+"ru": "пластырь",
+"uk": "пластир"
+},
+"d": {
+"tr": "Bir kesiğin üstüne yapıştırdığın küçük bant.",
+"es": "Trozo pequeño adhesivo que pones sobre un corte.",
+"pt": "Pedaço adesivo que você põe sobre um corte.",
+"de": "Kleines Klebeteil, das man auf eine Wunde klebt.",
+"ru": "Маленькая липкая полоска, которую клеят на порез.",
+"uk": "Маленька липка смужка, яку клеять на поріз."
+},
+"e": "🩹",
+"c": "schoolNurse"
+},
+{
+"id": "a2-ice-pack",
+"w": "ice pack",
+"ipa": "ˈaɪs ˌpæk",
+"pos": "n",
+"lvl": "A2",
+"def": "A cold bag you put on a part of your body that hurts.",
+"ex": "Put an ice pack on your ankle.",
+"m": {
+"tr": "buz torbası",
+"es": "bolsa de hielo",
+"pt": "bolsa de gelo",
+"de": "Kühlpack",
+"ru": "пакет со льдом",
+"uk": "пакет із льодом"
+},
+"d": {
+"tr": "Acıyan yere koyduğun soğuk torba.",
+"es": "Bolsa fría que pones donde te duele.",
+"pt": "Bolsa fria que você põe onde dói.",
+"de": "Kalter Beutel für eine schmerzende Stelle.",
+"ru": "Холодный пакет, который прикладывают к больному месту.",
+"uk": "Холодний пакет, який прикладають до болючого місця."
+},
+"e": "🧊",
+"c": "schoolNurse"
+},
+{
+"id": "a2-dizzy",
+"w": "dizzy",
+"ipa": "ˈdɪz.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "Feeling that everything is turning and you might fall.",
+"ex": "I feel dizzy when I stand up.",
+"m": {
+"tr": "başı dönen",
+"es": "mareado",
+"pt": "tonto, com tontura",
+"de": "schwindelig",
+"ru": "чувствующий головокружение",
+"uk": "запаморочений"
+},
+"d": {
+"tr": "Her şey dönüyormuş ve düşecekmişsin gibi hisseden.",
+"es": "Sentir que todo da vueltas y que te puedes caer.",
+"pt": "Sentir que tudo gira e que você pode cair.",
+"de": "Das Gefühl, dass sich alles dreht und man fallen könnte.",
+"ru": "Ощущение, что всё кружится и можно упасть.",
+"uk": "Відчуття, що все крутиться і можна впасти."
+},
+"e": "😵‍💫",
+"c": "schoolNurse"
+},
+{
+"id": "a2-feel-sick",
+"w": "feel sick",
+"ipa": "fiːl sɪk",
+"pos": "phr",
+"lvl": "A2",
+"def": "To feel that you might vomit.",
+"ex": "I feel sick on the bus.",
+"m": {
+"tr": "midesi bulanmak",
+"es": "tener náuseas",
+"pt": "estar enjoado",
+"de": "übel sein",
+"ru": "тошнить",
+"uk": "нудити"
+},
+"d": {
+"tr": "Kusacakmış gibi hissetmek.",
+"es": "Sentir que vas a vomitar.",
+"pt": "Sentir que vai vomitar.",
+"de": "Das Gefühl haben, sich übergeben zu müssen.",
+"ru": "Чувствовать, что может стошнить.",
+"uk": "Відчувати, що може знудити."
+},
+"e": "🤮",
+"c": "schoolNurse"
+},
+{
+"id": "a2-bruise",
+"w": "bruise",
+"ipa": "bruːz",
+"pos": "n",
+"lvl": "A2",
+"def": "A dark mark on your skin after you hit something.",
+"ex": "He has a big bruise on his arm.",
+"m": {
+"tr": "morluk",
+"es": "moretón",
+"pt": "hematoma, roxo",
+"de": "blauer Fleck",
+"ru": "синяк",
+"uk": "синець"
+},
+"d": {
+"tr": "Bir yere çarptıktan sonra derinde oluşan koyu leke.",
+"es": "Mancha oscura en la piel después de un golpe.",
+"pt": "Mancha escura na pele depois de uma batida.",
+"de": "Dunkler Fleck auf der Haut nach einem Stoß.",
+"ru": "Тёмное пятно на коже после удара.",
+"uk": "Темна пляма на шкірі після удару."
+},
+"e": "🟣",
+"c": "schoolNurse"
+},
+{
+"id": "a2-nurse-s-office",
+"w": "nurse's office",
+"ipa": "ˈnɜː.sɪz ˌɒf.ɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "The room in a school where the nurse helps sick students.",
+"ex": "Go to the nurse's office if you feel ill.",
+"m": {
+"tr": "revir",
+"es": "enfermería (escolar)",
+"pt": "enfermaria (da escola)",
+"de": "Krankenzimmer (Schule)",
+"ru": "медпункт",
+"uk": "медпункт"
+},
+"d": {
+"tr": "Okulda hemşirenin hasta öğrencilere baktığı oda.",
+"es": "Sala de la escuela donde la enfermera atiende a alumnos enfermos.",
+"pt": "Sala da escola onde a enfermeira atende alunos doentes.",
+"de": "Raum in der Schule, wo die Krankenschwester kranken Schülern hilft.",
+"ru": "Кабинет в школе, где медсестра помогает больным ученикам.",
+"uk": "Кабінет у школі, де медсестра допомагає хворим учням."
+},
+"e": "🏥",
+"c": "schoolNurse"
+},
+{
+"id": "a2-emergency",
+"w": "emergency",
+"ipa": "ɪˈmɜː.dʒən.si",
+"pos": "n",
+"lvl": "A2",
+"def": "A sudden dangerous situation where you need help fast.",
+"ex": "In an emergency, call 112.",
+"m": {
+"tr": "acil durum",
+"es": "emergencia",
+"pt": "emergência",
+"de": "Notfall",
+"ru": "чрезвычайная ситуация",
+"uk": "надзвичайна ситуація"
+},
+"d": {
+"tr": "Hızlı yardım gereken ani ve tehlikeli durum.",
+"es": "Situación repentina y peligrosa en la que necesitas ayuda rápida.",
+"pt": "Situação repentina e perigosa em que você precisa de ajuda rápida.",
+"de": "Plötzliche gefährliche Lage, in der man schnell Hilfe braucht.",
+"ru": "Внезапная опасная ситуация, когда нужна срочная помощь.",
+"uk": "Раптова небезпечна ситуація, коли потрібна термінова допомога."
+},
+"e": "🚨",
+"c": "emergency"
+},
+{
+"id": "a2-ambulance",
+"w": "ambulance",
+"ipa": "ˈæm.bjə.ləns",
+"pos": "n",
+"lvl": "A2",
+"def": "A vehicle that takes sick or hurt people to hospital.",
+"ex": "Call an ambulance!",
+"m": {
+"tr": "ambulans",
+"es": "ambulancia",
+"pt": "ambulância",
+"de": "Krankenwagen",
+"ru": "скорая помощь",
+"uk": "швидка допомога"
+},
+"d": {
+"tr": "Hasta ya da yaralıları hastaneye götüren araç.",
+"es": "Vehículo que lleva a enfermos o heridos al hospital.",
+"pt": "Veículo que leva doentes ou feridos ao hospital.",
+"de": "Fahrzeug, das Kranke oder Verletzte ins Krankenhaus bringt.",
+"ru": "Машина, которая везёт больных или раненых в больницу.",
+"uk": "Машина, яка везе хворих чи поранених до лікарні."
+},
+"e": "🚑",
+"c": "emergency"
+},
+{
+"id": "a2-fire",
+"w": "fire",
+"ipa": "faɪər",
+"pos": "n",
+"lvl": "A2",
+"def": "Flames and heat that burn something.",
+"ex": "There is a fire in the kitchen!",
+"m": {
+"tr": "yangın",
+"es": "incendio",
+"pt": "incêndio",
+"de": "Feuer, Brand",
+"ru": "пожар",
+"uk": "пожежа"
+},
+"d": {
+"tr": "Bir şeyi yakan alev ve ısı.",
+"es": "Llamas y calor que queman algo.",
+"pt": "Chamas e calor que queimam algo.",
+"de": "Flammen und Hitze, die etwas verbrennen.",
+"ru": "Пламя и жар, которые что-то сжигают.",
+"uk": "Полум'я й жар, що щось спалюють."
+},
+"e": "🔥",
+"c": "emergency"
+},
+{
+"id": "a2-accident",
+"w": "accident",
+"ipa": "ˈæk.sɪ.dənt",
+"pos": "n",
+"lvl": "A2",
+"def": "Something bad that happens by chance, like a car crash.",
+"ex": "There was an accident on the motorway.",
+"m": {
+"tr": "kaza",
+"es": "accidente",
+"pt": "acidente",
+"de": "Unfall",
+"ru": "авария, несчастный случай",
+"uk": "аварія, нещасний випадок"
+},
+"d": {
+"tr": "Araba kazası gibi tesadüfen olan kötü olay.",
+"es": "Algo malo que pasa por casualidad, como un choque.",
+"pt": "Algo ruim que acontece por acaso, como uma batida.",
+"de": "Etwas Schlimmes, das zufällig passiert, wie ein Autounfall.",
+"ru": "Что-то плохое, что случается неожиданно, например авария.",
+"uk": "Щось погане, що стається несподівано, наприклад аварія."
+},
+"e": "💥",
+"c": "emergency"
+},
+{
+"id": "a2-injured",
+"w": "injured",
+"ipa": "ˈɪn.dʒəd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Hurt in an accident.",
+"ex": "Two people were injured in the crash.",
+"m": {
+"tr": "yaralı",
+"es": "herido",
+"pt": "ferido",
+"de": "verletzt",
+"ru": "раненый",
+"uk": "поранений"
+},
+"d": {
+"tr": "Bir kazada yaralanmış.",
+"es": "Herido en un accidente.",
+"pt": "Ferido num acidente.",
+"de": "Bei einem Unfall verletzt.",
+"ru": "Получивший травму в аварии.",
+"uk": "Той, хто отримав травму в аварії."
+},
+"e": "🤕",
+"c": "emergency"
+},
+{
+"id": "a2-bleeding",
+"w": "bleeding",
+"ipa": "ˈbliː.dɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Blood coming out of your body.",
+"ex": "Press here to stop the bleeding.",
+"m": {
+"tr": "kanama",
+"es": "sangrado",
+"pt": "sangramento",
+"de": "Blutung",
+"ru": "кровотечение",
+"uk": "кровотеча"
+},
+"d": {
+"tr": "Vücudundan kan gelmesi.",
+"es": "Sangre que sale del cuerpo.",
+"pt": "Sangue saindo do corpo.",
+"de": "Blut, das aus dem Körper kommt.",
+"ru": "Кровь, вытекающая из тела.",
+"uk": "Кров, що витікає з тіла."
+},
+"e": "🩸",
+"c": "emergency"
+},
+{
+"id": "a2-first-aid",
+"w": "first aid",
+"ipa": "ˌfɜːst ˈeɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "Simple help you give an injured person before a doctor comes.",
+"ex": "Every teacher learns first aid.",
+"m": {
+"tr": "ilk yardım",
+"es": "primeros auxilios",
+"pt": "primeiros socorros",
+"de": "Erste Hilfe",
+"ru": "первая помощь",
+"uk": "перша допомога"
+},
+"d": {
+"tr": "Doktor gelmeden önce yaralıya yapılan basit yardım.",
+"es": "Ayuda simple a un herido antes de que llegue el médico.",
+"pt": "Ajuda simples a um ferido antes de o médico chegar.",
+"de": "Einfache Hilfe für Verletzte, bevor ein Arzt kommt.",
+"ru": "Простая помощь раненому до приезда врача.",
+"uk": "Проста допомога пораненому до приїзду лікаря."
+},
+"e": "⛑️",
+"c": "emergency"
+},
+{
+"id": "a2-emergency-exit",
+"w": "emergency exit",
+"ipa": "ɪˈmɜː.dʒən.si ˌek.sɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A door you use to get out of a building fast in danger.",
+"ex": "The emergency exit is at the back.",
+"m": {
+"tr": "acil çıkış",
+"es": "salida de emergencia",
+"pt": "saída de emergência",
+"de": "Notausgang",
+"ru": "запасной выход",
+"uk": "аварійний вихід"
+},
+"d": {
+"tr": "Tehlikede binadan hızla çıkmak için kullanılan kapı.",
+"es": "Puerta para salir rápido de un edificio en peligro.",
+"pt": "Porta para sair rápido de um prédio em perigo.",
+"de": "Tür, um bei Gefahr schnell aus einem Gebäude zu kommen.",
+"ru": "Дверь, чтобы быстро выйти из здания при опасности.",
+"uk": "Двері, щоб швидко вийти з будівлі в разі небезпеки."
+},
+"e": "🚪",
+"c": "emergency"
+},
+{
+"id": "a2-speed-limit",
+"w": "speed limit",
+"ipa": "ˈspiːd ˌlɪm.ɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "The fastest you are allowed to drive on a road.",
+"ex": "The speed limit here is 50.",
+"m": {
+"tr": "hız sınırı",
+"es": "límite de velocidad",
+"pt": "limite de velocidade",
+"de": "Tempolimit",
+"ru": "ограничение скорости",
+"uk": "обмеження швидкості"
+},
+"d": {
+"tr": "Bir yolda izin verilen en yüksek hız.",
+"es": "La velocidad máxima permitida en una carretera.",
+"pt": "A velocidade máxima permitida numa estrada.",
+"de": "Die höchste erlaubte Geschwindigkeit auf einer Straße.",
+"ru": "Максимальная разрешённая скорость на дороге.",
+"uk": "Максимальна дозволена швидкість на дорозі."
+},
+"e": "🚸",
+"c": "trafficSafety"
+},
+{
+"id": "a2-pedestrian-crossing",
+"w": "pedestrian crossing",
+"ipa": "pəˌdes.tri.ən ˈkrɒs.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "A marked place where people can cross the road.",
+"ex": "Always cross at the pedestrian crossing.",
+"m": {
+"tr": "yaya geçidi",
+"es": "paso de peatones",
+"pt": "faixa de pedestres",
+"de": "Zebrastreifen",
+"ru": "пешеходный переход",
+"uk": "пішохідний перехід"
+},
+"d": {
+"tr": "Yayaların yolun karşısına geçtiği işaretli yer.",
+"es": "Lugar marcado para cruzar la calle a pie.",
+"pt": "Lugar marcado para atravessar a rua a pé.",
+"de": "Markierte Stelle, an der man die Straße überqueren kann.",
+"ru": "Размеченное место, где люди переходят дорогу.",
+"uk": "Розмічене місце, де люди переходять дорогу."
+},
+"e": "🚶",
+"c": "trafficSafety"
+},
+{
+"id": "a2-traffic-light",
+"w": "traffic light",
+"ipa": "ˈtræf.ɪk ˌlaɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "Red, yellow and green lights that control cars.",
+"ex": "Stop when the traffic light is red.",
+"m": {
+"tr": "trafik ışığı",
+"es": "semáforo",
+"pt": "semáforo",
+"de": "Ampel",
+"ru": "светофор",
+"uk": "світлофор"
+},
+"d": {
+"tr": "Arabaları yöneten kırmızı, sarı ve yeşil ışıklar.",
+"es": "Luces roja, amarilla y verde que controlan a los coches.",
+"pt": "Luzes vermelha, amarela e verde que controlam os carros.",
+"de": "Rote, gelbe und grüne Lichter, die den Verkehr regeln.",
+"ru": "Красный, жёлтый и зелёный свет, управляющий машинами.",
+"uk": "Червоне, жовте й зелене світло, що керує машинами."
+},
+"e": "🚦",
+"c": "trafficSafety"
+},
+{
+"id": "a2-seat-belt",
+"w": "seat belt",
+"ipa": "ˈsiːt ˌbelt",
+"pos": "n",
+"lvl": "A2",
+"def": "A belt in a car that holds you in your seat.",
+"ex": "Put on your seat belt.",
+"m": {
+"tr": "emniyet kemeri",
+"es": "cinturón de seguridad",
+"pt": "cinto de segurança",
+"de": "Sicherheitsgurt",
+"ru": "ремень безопасности",
+"uk": "ремінь безпеки"
+},
+"d": {
+"tr": "Arabada seni koltukta tutan kemer.",
+"es": "Cinturón del coche que te sujeta al asiento.",
+"pt": "Cinto do carro que te prende no banco.",
+"de": "Gurt im Auto, der dich im Sitz hält.",
+"ru": "Ремень в машине, который держит тебя в кресле.",
+"uk": "Ремінь у машині, що тримає тебе в кріслі."
+},
+"e": "🚗",
+"c": "trafficSafety"
+},
+{
+"id": "a2-helmet",
+"w": "helmet",
+"ipa": "ˈhel.mət",
+"pos": "n",
+"lvl": "A2",
+"def": "A hard hat that protects your head.",
+"ex": "Always wear a helmet on your bike.",
+"m": {
+"tr": "kask",
+"es": "casco",
+"pt": "capacete",
+"de": "Helm",
+"ru": "шлем",
+"uk": "шолом"
+},
+"d": {
+"tr": "Başını koruyan sert şapka.",
+"es": "Gorro duro que protege la cabeza.",
+"pt": "Chapéu duro que protege a cabeça.",
+"de": "Harter Hut, der den Kopf schützt.",
+"ru": "Твёрдый головной убор, защищающий голову.",
+"uk": "Твердий головний убір, що захищає голову."
+},
+"e": "⛑️",
+"c": "trafficSafety"
+},
+{
+"id": "a2-give-way",
+"w": "give way",
+"ipa": "ɡɪv ˈweɪ",
+"pos": "phr",
+"lvl": "A2",
+"def": "To let other cars go first.",
+"ex": "Give way to cars on the right.",
+"m": {
+"tr": "yol vermek",
+"es": "ceder el paso",
+"pt": "dar preferência",
+"de": "Vorfahrt gewähren",
+"ru": "уступать дорогу",
+"uk": "поступатися дорогою"
+},
+"d": {
+"tr": "Diğer arabaların önce geçmesine izin vermek.",
+"es": "Dejar que otros coches pasen primero.",
+"pt": "Deixar outros carros passarem primeiro.",
+"de": "Andere Autos zuerst fahren lassen.",
+"ru": "Пропускать другие машины вперёд.",
+"uk": "Пропускати інші машини вперед."
+},
+"e": "🔻",
+"c": "trafficSafety"
+},
+{
+"id": "a2-one-way-street",
+"w": "one-way street",
+"ipa": "ˌwʌn.weɪ ˈstriːt",
+"pos": "n",
+"lvl": "A2",
+"def": "A street where cars can go in only one direction.",
+"ex": "You can't turn here, it's a one-way street.",
+"m": {
+"tr": "tek yönlü yol",
+"es": "calle de sentido único",
+"pt": "rua de mão única",
+"de": "Einbahnstraße",
+"ru": "улица с односторонним движением",
+"uk": "вулиця з одностороннім рухом"
+},
+"d": {
+"tr": "Arabaların tek yönde gidebildiği sokak.",
+"es": "Calle por la que los coches van en un solo sentido.",
+"pt": "Rua em que os carros vão num só sentido.",
+"de": "Straße, auf der Autos nur in eine Richtung fahren dürfen.",
+"ru": "Улица, где машины едут только в одну сторону.",
+"uk": "Вулиця, де машини їдуть лише в один бік."
+},
+"e": "⬆️",
+"c": "trafficSafety"
+},
+{
+"id": "a2-no-parking",
+"w": "no parking",
+"ipa": "nəʊ ˈpɑː.kɪŋ",
+"pos": "phr",
+"lvl": "A2",
+"def": "A sign that says you must not leave your car here.",
+"ex": "You can't stop here, it says no parking.",
+"m": {
+"tr": "park yapılmaz",
+"es": "prohibido aparcar",
+"pt": "proibido estacionar",
+"de": "Parkverbot",
+"ru": "стоянка запрещена",
+"uk": "стоянку заборонено"
+},
+"d": {
+"tr": "Arabanı burada bırakmaman gerektiğini söyleyen tabela.",
+"es": "Señal que dice que no puedes dejar el coche aquí.",
+"pt": "Placa que diz que você não pode deixar o carro aqui.",
+"de": "Schild, das sagt, dass man hier nicht parken darf.",
+"ru": "Знак, что здесь нельзя оставлять машину.",
+"uk": "Знак, що тут не можна залишати машину."
+},
+"e": "🚫",
+"c": "trafficSafety"
 }
 ]
