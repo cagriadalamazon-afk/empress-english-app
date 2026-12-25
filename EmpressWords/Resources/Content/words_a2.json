@@ -8611,5 +8611,707 @@
 },
 "e": "🖐️",
 "c": "body"
+},
+{
+"id": "a2-age",
+"w": "age",
+"ipa": "eɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "How old you are.",
+"ex": "Please write your age on the form.",
+"m": {
+"tr": "yaş",
+"es": "edad",
+"pt": "idade",
+"de": "Alter",
+"ru": "возраст",
+"uk": "вік"
+},
+"d": {
+"tr": "Kaç yaşında olduğun.",
+"es": "Los años que tienes.",
+"pt": "Quantos anos você tem.",
+"de": "Wie alt man ist.",
+"ru": "Сколько тебе лет.",
+"uk": "Скільки тобі років."
+},
+"e": "🎂",
+"c": "personal"
+},
+{
+"id": "a2-gender",
+"w": "gender",
+"ipa": "ˈdʒen.dər",
+"pos": "n",
+"lvl": "A2",
+"def": "Being male or female, as written on a form.",
+"ex": "The form asks for your gender.",
+"m": {
+"tr": "cinsiyet",
+"es": "sexo, género",
+"pt": "gênero",
+"de": "Geschlecht",
+"ru": "пол",
+"uk": "стать"
+},
+"d": {
+"tr": "Formda yazdığı gibi kadın ya da erkek olmak.",
+"es": "Ser hombre o mujer, como se pone en un formulario.",
+"pt": "Ser homem ou mulher, como se escreve num formulário.",
+"de": "Männlich oder weiblich, wie im Formular.",
+"ru": "Мужской или женский, как пишут в анкете.",
+"uk": "Чоловіча чи жіноча, як пишуть в анкеті."
+},
+"e": "⚧️",
+"c": "personal"
+},
+{
+"id": "a2-middle-name",
+"w": "middle name",
+"ipa": "ˈmɪd.əl ˌneɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "A name between your first name and your family name.",
+"ex": "My middle name is Ali.",
+"m": {
+"tr": "göbek adı, ikinci ad",
+"es": "segundo nombre",
+"pt": "nome do meio",
+"de": "zweiter Vorname",
+"ru": "второе имя",
+"uk": "друге ім'я"
+},
+"d": {
+"tr": "Adınla soyadın arasındaki isim.",
+"es": "Nombre entre el nombre de pila y el apellido.",
+"pt": "Nome entre o primeiro nome e o sobrenome.",
+"de": "Name zwischen Vor- und Nachname.",
+"ru": "Имя между личным именем и фамилией.",
+"uk": "Ім'я між особистим ім'ям і прізвищем."
+},
+"e": "🔤",
+"c": "personal"
+},
+{
+"id": "a2-email-address",
+"w": "email address",
+"ipa": "ˈi.meɪl əˌdres",
+"pos": "n",
+"lvl": "A2",
+"def": "The address you use to get emails.",
+"ex": "What's your email address?",
+"m": {
+"tr": "e-posta adresi",
+"es": "dirección de correo",
+"pt": "endereço de e-mail",
+"de": "E-Mail-Adresse",
+"ru": "адрес электронной почты",
+"uk": "адреса електронної пошти"
+},
+"d": {
+"tr": "E-posta almak için kullandığın adres.",
+"es": "La dirección que usas para recibir correos.",
+"pt": "O endereço que você usa para receber e-mails.",
+"de": "Die Adresse, an die man E-Mails bekommt.",
+"ru": "Адрес, на который приходят письма.",
+"uk": "Адреса, на яку надходять листи."
+},
+"e": "📧",
+"c": "personal"
+},
+{
+"id": "a2-postcode",
+"w": "postcode",
+"ipa": "ˈpoʊst.koʊd",
+"pos": "n",
+"lvl": "A2",
+"def": "Letters and numbers added to an address to help deliver post.",
+"ex": "Don't forget the postcode.",
+"m": {
+"tr": "posta kodu",
+"es": "código postal",
+"pt": "CEP",
+"de": "Postleitzahl",
+"ru": "почтовый индекс",
+"uk": "поштовий індекс"
+},
+"d": {
+"tr": "Postanın ulaşması için adrese eklenen harf ve rakamlar.",
+"es": "Letras y números de la dirección para el correo.",
+"pt": "Letras e números do endereço para o correio.",
+"de": "Buchstaben und Zahlen in der Adresse für die Post.",
+"ru": "Буквы и цифры в адресе для почты.",
+"uk": "Літери й цифри в адресі для пошти."
+},
+"e": "📮",
+"c": "personal"
+},
+{
+"id": "a2-catch-a-cold",
+"w": "catch a cold",
+"ipa": "ˌkætʃ ə ˈkoʊld",
+"pos": "phr",
+"lvl": "A2",
+"def": "To become ill with a cold.",
+"ex": "Wear a coat or you'll catch a cold.",
+"m": {
+"tr": "soğuk algınlığına yakalanmak",
+"es": "resfriarse",
+"pt": "pegar um resfriado",
+"de": "sich erkälten",
+"ru": "простудиться",
+"uk": "застудитися"
+},
+"d": {
+"tr": "Soğuk algınlığı hastalığına yakalanmak.",
+"es": "Enfermar de un resfriado.",
+"pt": "Ficar doente com um resfriado.",
+"de": "Eine Erkältung bekommen.",
+"ru": "Заболеть простудой.",
+"uk": "Захворіти на застуду."
+},
+"e": "🤧",
+"c": "schoolNurse"
+},
+{
+"id": "a2-runny-nose",
+"w": "runny nose",
+"ipa": "ˌrʌn.i ˈnoʊz",
+"pos": "n",
+"lvl": "A2",
+"def": "When liquid keeps coming out of your nose.",
+"ex": "I have a runny nose and a cough.",
+"m": {
+"tr": "burun akıntısı",
+"es": "moqueo",
+"pt": "nariz escorrendo",
+"de": "laufende Nase",
+"ru": "насморк",
+"uk": "нежить"
+},
+"d": {
+"tr": "Burnundan sürekli sıvı gelmesi.",
+"es": "Cuando sale líquido de la nariz todo el tiempo.",
+"pt": "Quando sai líquido do nariz o tempo todo.",
+"de": "Wenn ständig Flüssigkeit aus der Nase läuft.",
+"ru": "Когда из носа постоянно течёт.",
+"uk": "Коли з носа постійно тече."
+},
+"e": "🤧",
+"c": "schoolNurse"
+},
+{
+"id": "a2-earache",
+"w": "earache",
+"ipa": "ˈɪr.eɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A pain inside your ear.",
+"ex": "The little boy has earache.",
+"m": {
+"tr": "kulak ağrısı",
+"es": "dolor de oído",
+"pt": "dor de ouvido",
+"de": "Ohrenschmerzen",
+"ru": "боль в ухе",
+"uk": "біль у вусі"
+},
+"d": {
+"tr": "Kulağının içinde hissettiğin ağrı.",
+"es": "Dolor dentro del oído.",
+"pt": "Dor dentro do ouvido.",
+"de": "Schmerz im Ohr.",
+"ru": "Неприятное ощущение боли внутри уха.",
+"uk": "Неприємне відчуття болю всередині вуха."
+},
+"e": "👂",
+"c": "schoolNurse"
+},
+{
+"id": "a2-toothache",
+"w": "toothache",
+"ipa": "ˈtuθ.eɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A pain in a tooth.",
+"ex": "I have a toothache, I need a dentist.",
+"m": {
+"tr": "diş ağrısı",
+"es": "dolor de muelas",
+"pt": "dor de dente",
+"de": "Zahnschmerzen",
+"ru": "зубная боль",
+"uk": "зубний біль"
+},
+"d": {
+"tr": "Bir dişte hissettiğin ağrı.",
+"es": "Dolor en un diente.",
+"pt": "Dor num dente.",
+"de": "Schmerz in einem Zahn.",
+"ru": "Неприятное ощущение боли в зубе.",
+"uk": "Неприємне відчуття болю в зубі."
+},
+"e": "🦷",
+"c": "schoolNurse"
+},
+{
+"id": "a2-sneeze",
+"w": "sneeze",
+"ipa": "sniz",
+"pos": "v",
+"lvl": "A2",
+"def": "To blow air out of your nose suddenly and loudly.",
+"ex": "Dust makes me sneeze.",
+"m": {
+"tr": "hapşırmak",
+"es": "estornudar",
+"pt": "espirrar",
+"de": "niesen",
+"ru": "чихать",
+"uk": "чхати"
+},
+"d": {
+"tr": "Burnundan aniden ve sesli hava çıkarmak.",
+"es": "Echar aire por la nariz de golpe y con ruido.",
+"pt": "Soltar ar pelo nariz de repente e com barulho.",
+"de": "Plötzlich und laut Luft aus der Nase stoßen.",
+"ru": "Внезапно и громко выдыхать воздух носом.",
+"uk": "Раптово й гучно видихати повітря носом."
+},
+"e": "🤧",
+"c": "schoolNurse"
+},
+{
+"id": "a2-lie-down",
+"w": "lie down",
+"ipa": "ˌlaɪ ˈdaʊn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To put your body flat on a bed or the floor.",
+"ex": "Lie down for a few minutes.",
+"m": {
+"tr": "uzanmak",
+"es": "tumbarse",
+"pt": "deitar-se",
+"de": "sich hinlegen",
+"ru": "прилечь",
+"uk": "прилягти"
+},
+"d": {
+"tr": "Vücudunu yatağa ya da yere düz koymak.",
+"es": "Poner el cuerpo plano sobre la cama o el suelo.",
+"pt": "Colocar o corpo deitado na cama ou no chão.",
+"de": "Den Körper flach aufs Bett oder den Boden legen.",
+"ru": "Лечь на кровать или пол.",
+"uk": "Лягти на ліжко чи підлогу."
+},
+"e": "🛌",
+"c": "schoolNurse"
+},
+{
+"id": "a2-scratch",
+"w": "scratch",
+"ipa": "skrætʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "A small cut on the skin.",
+"ex": "It's only a scratch, don't worry.",
+"m": {
+"tr": "sıyrık, çizik",
+"es": "arañazo",
+"pt": "arranhão",
+"de": "Kratzer",
+"ru": "царапина",
+"uk": "подряпина"
+},
+"d": {
+"tr": "Ciltteki küçük kesik.",
+"es": "Pequeño corte en la piel.",
+"pt": "Pequeno corte na pele.",
+"de": "Kleiner Schnitt auf der Haut.",
+"ru": "Небольшой порез на коже.",
+"uk": "Невеликий поріз на шкірі."
+},
+"e": "🩹",
+"c": "schoolNurse"
+},
+{
+"id": "a2-cut",
+"w": "cut",
+"ipa": "kʌt",
+"pos": "n",
+"lvl": "A2",
+"def": "An opening in the skin made by something sharp.",
+"ex": "He has a cut on his finger.",
+"m": {
+"tr": "kesik",
+"es": "corte",
+"pt": "corte",
+"de": "Schnittwunde",
+"ru": "порез",
+"uk": "поріз"
+},
+"d": {
+"tr": "Keskin bir şeyin deride açtığı yara.",
+"es": "Herida en la piel hecha por algo afilado.",
+"pt": "Ferida na pele feita por algo afiado.",
+"de": "Öffnung in der Haut durch etwas Scharfes.",
+"ru": "Рана на коже от чего-то острого.",
+"uk": "Рана на шкірі від чогось гострого."
+},
+"e": "🔪",
+"c": "schoolNurse"
+},
+{
+"id": "a2-danger",
+"w": "danger",
+"ipa": "ˈdeɪn.dʒər",
+"pos": "n",
+"lvl": "A2",
+"def": "The chance that something bad will happen to you.",
+"ex": "Danger! Do not enter.",
+"m": {
+"tr": "tehlike",
+"es": "peligro",
+"pt": "perigo",
+"de": "Gefahr",
+"ru": "опасность",
+"uk": "небезпека"
+},
+"d": {
+"tr": "Başına kötü bir şey gelme ihtimali.",
+"es": "La posibilidad de que te pase algo malo.",
+"pt": "A chance de algo ruim acontecer com você.",
+"de": "Die Möglichkeit, dass einem etwas Schlimmes passiert.",
+"ru": "Возможность, что с тобой случится плохое.",
+"uk": "Можливість, що з тобою станеться погане."
+},
+"e": "⚠️",
+"c": "emergency"
+},
+{
+"id": "a2-police-station",
+"w": "police station",
+"ipa": "pəˈlis ˌsteɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "The building where the police work.",
+"ex": "We reported the theft at the police station.",
+"m": {
+"tr": "karakol",
+"es": "comisaría",
+"pt": "delegacia",
+"de": "Polizeiwache",
+"ru": "полицейский участок",
+"uk": "поліцейська дільниця"
+},
+"d": {
+"tr": "Polisin çalıştığı bina.",
+"es": "El edificio donde trabaja la policía.",
+"pt": "O prédio onde a polícia trabalha.",
+"de": "Das Gebäude, in dem die Polizei arbeitet.",
+"ru": "Здание, где работает полиция.",
+"uk": "Будівля, де працює поліція."
+},
+"e": "🚓",
+"c": "emergency"
+},
+{
+"id": "a2-fire-engine",
+"w": "fire engine",
+"ipa": "ˈfaɪr ˌen.dʒɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A big red truck used by firefighters.",
+"ex": "Three fire engines came to the building.",
+"m": {
+"tr": "itfaiye aracı",
+"es": "camión de bomberos",
+"pt": "caminhão de bombeiros",
+"de": "Feuerwehrauto",
+"ru": "пожарная машина",
+"uk": "пожежна машина"
+},
+"d": {
+"tr": "İtfaiyecilerin kullandığı büyük kırmızı araç.",
+"es": "Camión rojo grande de los bomberos.",
+"pt": "Caminhão vermelho grande dos bombeiros.",
+"de": "Großes rotes Auto der Feuerwehr.",
+"ru": "Большая красная машина пожарных.",
+"uk": "Велика червона машина пожежників."
+},
+"e": "🚒",
+"c": "emergency"
+},
+{
+"id": "a2-smoke",
+"w": "smoke",
+"ipa": "smoʊk",
+"pos": "n",
+"lvl": "A2",
+"def": "The grey or black gas that comes from something burning.",
+"ex": "I can smell smoke!",
+"m": {
+"tr": "duman",
+"es": "humo",
+"pt": "fumaça",
+"de": "Rauch",
+"ru": "дым",
+"uk": "дим"
+},
+"d": {
+"tr": "Yanan bir şeyden çıkan gri ya da siyah gaz.",
+"es": "El gas gris o negro que sale de algo que arde.",
+"pt": "O gás cinza ou preto que sai de algo queimando.",
+"de": "Das graue oder schwarze Gas von etwas Brennendem.",
+"ru": "Серый или чёрный газ от горящего.",
+"uk": "Сірий чи чорний газ від того, що горить."
+},
+"e": "💨",
+"c": "emergency"
+},
+{
+"id": "a2-hurt",
+"w": "hurt",
+"ipa": "hɜrt",
+"pos": "v",
+"lvl": "A2",
+"def": "To cause pain or to feel pain.",
+"ex": "My leg hurts.",
+"m": {
+"tr": "acımak, incitmek",
+"es": "doler, herir",
+"pt": "doer, machucar",
+"de": "wehtun, verletzen",
+"ru": "болеть, причинять боль",
+"uk": "боліти, завдавати болю"
+},
+"d": {
+"tr": "Acı vermek ya da acı hissetmek.",
+"es": "Causar dolor o sentir dolor.",
+"pt": "Causar dor ou sentir dor.",
+"de": "Schmerzen verursachen oder fühlen.",
+"ru": "Причинять или чувствовать боль.",
+"uk": "Завдавати чи відчувати біль."
+},
+"e": "🤕",
+"c": "emergency"
+},
+{
+"id": "a2-fire-alarm",
+"w": "fire alarm",
+"ipa": "ˈfaɪr əˌlɑrm",
+"pos": "n",
+"lvl": "A2",
+"def": "A bell that rings loudly when there is a fire.",
+"ex": "The fire alarm went off at school.",
+"m": {
+"tr": "yangın alarmı",
+"es": "alarma de incendios",
+"pt": "alarme de incêndio",
+"de": "Feueralarm",
+"ru": "пожарная сигнализация",
+"uk": "пожежна сигналізація"
+},
+"d": {
+"tr": "Yangın olduğunda yüksek sesle çalan zil.",
+"es": "Timbre que suena fuerte cuando hay fuego.",
+"pt": "Campainha que toca alto quando há incêndio.",
+"de": "Glocke, die bei Feuer laut klingelt.",
+"ru": "Звонок, громко звенящий при пожаре.",
+"uk": "Дзвінок, що гучно дзвонить під час пожежі."
+},
+"e": "🔔",
+"c": "emergency"
+},
+{
+"id": "a2-call-for-help",
+"w": "call for help",
+"ipa": "ˌkɔl fər ˈhelp",
+"pos": "phr",
+"lvl": "A2",
+"def": "To shout or phone to ask people to help you.",
+"ex": "If you are in danger, call for help.",
+"m": {
+"tr": "yardım istemek",
+"es": "pedir ayuda",
+"pt": "pedir socorro",
+"de": "um Hilfe rufen",
+"ru": "звать на помощь",
+"uk": "кликати на допомогу"
+},
+"d": {
+"tr": "İnsanlardan yardım istemek için bağırmak ya da aramak.",
+"es": "Gritar o llamar para pedir ayuda.",
+"pt": "Gritar ou ligar para pedir ajuda.",
+"de": "Rufen oder anrufen, um Hilfe zu bekommen.",
+"ru": "Кричать или звонить, чтобы позвать на помощь.",
+"uk": "Кричати чи телефонувати, щоб покликати на допомогу."
+},
+"e": "📢",
+"c": "emergency"
+},
+{
+"id": "a2-stop-sign",
+"w": "stop sign",
+"ipa": "ˈstɑp ˌsaɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A red road sign that tells drivers to stop.",
+"ex": "Always stop completely at a stop sign.",
+"m": {
+"tr": "dur işareti",
+"es": "señal de stop",
+"pt": "placa de pare",
+"de": "Stoppschild",
+"ru": "знак «Стоп»",
+"uk": "знак «Стоп»"
+},
+"d": {
+"tr": "Sürücülere durmalarını söyleyen kırmızı trafik işareti.",
+"es": "Señal roja que dice a los conductores que paren.",
+"pt": "Placa vermelha que manda os motoristas pararem.",
+"de": "Rotes Schild, das Fahrern sagt, dass sie halten müssen.",
+"ru": "Красный знак, требующий остановиться.",
+"uk": "Червоний знак, що вимагає зупинитися."
+},
+"e": "🛑",
+"c": "trafficSafety"
+},
+{
+"id": "a2-road-sign",
+"w": "road sign",
+"ipa": "ˈroʊd ˌsaɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A sign next to a road that gives information to drivers.",
+"ex": "Learn the road signs for your test.",
+"m": {
+"tr": "trafik işareti",
+"es": "señal de tráfico",
+"pt": "placa de trânsito",
+"de": "Verkehrsschild",
+"ru": "дорожный знак",
+"uk": "дорожній знак"
+},
+"d": {
+"tr": "Sürücülere bilgi veren, yol kenarındaki işaret.",
+"es": "Señal junto a la carretera que informa a los conductores.",
+"pt": "Placa na beira da estrada que informa os motoristas.",
+"de": "Schild an der Straße mit Informationen für Fahrer.",
+"ru": "Знак у дороги с информацией для водителей.",
+"uk": "Знак біля дороги з інформацією для водіїв."
+},
+"e": "🪧",
+"c": "trafficSafety"
+},
+{
+"id": "a2-turn-left",
+"w": "turn left",
+"ipa": "ˌtɜrn ˈleft",
+"pos": "phr",
+"lvl": "A2",
+"def": "To go to the left.",
+"ex": "Turn left at the traffic lights.",
+"m": {
+"tr": "sola dönmek",
+"es": "girar a la izquierda",
+"pt": "virar à esquerda",
+"de": "links abbiegen",
+"ru": "повернуть налево",
+"uk": "повернути ліворуч"
+},
+"d": {
+"tr": "Sol tarafa gitmek.",
+"es": "Ir hacia la izquierda.",
+"pt": "Ir para a esquerda.",
+"de": "Nach links fahren.",
+"ru": "Поехать налево.",
+"uk": "Поїхати ліворуч."
+},
+"e": "⬅️",
+"c": "trafficSafety"
+},
+{
+"id": "a2-turn-right",
+"w": "turn right",
+"ipa": "ˌtɜrn ˈraɪt",
+"pos": "phr",
+"lvl": "A2",
+"def": "To go to the right.",
+"ex": "Turn right after the bank.",
+"m": {
+"tr": "sağa dönmek",
+"es": "girar a la derecha",
+"pt": "virar à direita",
+"de": "rechts abbiegen",
+"ru": "повернуть направо",
+"uk": "повернути праворуч"
+},
+"d": {
+"tr": "Sağ tarafa gitmek.",
+"es": "Ir hacia la derecha.",
+"pt": "Ir para a direita.",
+"de": "Nach rechts fahren.",
+"ru": "Поехать направо.",
+"uk": "Поїхати праворуч."
+},
+"e": "➡️",
+"c": "trafficSafety"
+},
+{
+"id": "a2-careful",
+"w": "careful",
+"ipa": "ˈker.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Thinking about what you do so that nothing bad happens.",
+"ex": "Be careful when you cross the road.",
+"m": {
+"tr": "dikkatli",
+"es": "cuidadoso",
+"pt": "cuidadoso",
+"de": "vorsichtig",
+"ru": "осторожный",
+"uk": "обережний"
+},
+"d": {
+"tr": "Kötü bir şey olmasın diye ne yaptığını düşünen.",
+"es": "Que piensa en lo que hace para que no pase nada malo.",
+"pt": "Que pensa no que faz para nada de ruim acontecer.",
+"de": "Bedacht, damit nichts Schlimmes passiert.",
+"ru": "Думающий о том, что делает, чтобы не случилось плохого.",
+"uk": "Який думає про те, що робить, щоб не сталося поганого."
+},
+"e": "👀",
+"c": "trafficSafety"
+},
+{
+"id": "a2-traffic-jam",
+"w": "traffic jam",
+"ipa": "ˈtræf.ɪk ˌdʒæm",
+"pos": "n",
+"lvl": "A2",
+"def": "A long line of cars that cannot move.",
+"ex": "We were stuck in a traffic jam for an hour.",
+"m": {
+"tr": "trafik sıkışıklığı, kuyruk",
+"es": "atasco",
+"pt": "engarrafamento",
+"de": "Stau",
+"ru": "пробка",
+"uk": "затор"
+},
+"d": {
+"tr": "Hareket edemeyen uzun araba kuyruğu.",
+"es": "Fila larga de coches que no se mueven.",
+"pt": "Fila longa de carros parados.",
+"de": "Lange Autoschlange, die nicht weiterkommt.",
+"ru": "Длинная очередь машин, которые стоят.",
+"uk": "Довга черга машин, що стоять."
+},
+"e": "🚗",
+"c": "trafficSafety"
 }
 ]

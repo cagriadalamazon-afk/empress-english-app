@@ -5911,5 +5911,761 @@
 },
 "e": "💸",
 "c": "shopping"
+},
+{
+"id": "b1-occupation",
+"w": "occupation",
+"ipa": "ˌɑk.jəˈpeɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Your job, as written on a form.",
+"ex": "Occupation: teacher.",
+"m": {
+"tr": "meslek",
+"es": "profesión",
+"pt": "profissão",
+"de": "Beruf",
+"ru": "род занятий",
+"uk": "рід занять"
+},
+"d": {
+"tr": "Formda yazıldığı şekliyle işin.",
+"es": "Tu trabajo, como se pone en un formulario.",
+"pt": "Seu trabalho, como se escreve num formulário.",
+"de": "Dein Beruf, wie im Formular.",
+"ru": "Твоя работа, как пишут в анкете.",
+"uk": "Твоя робота, як пишуть в анкеті."
+},
+"e": "💼",
+"c": "personal"
+},
+{
+"id": "b1-place-of-birth",
+"w": "place of birth",
+"ipa": "ˌpleɪs əv ˈbɜrθ",
+"pos": "n",
+"lvl": "B1",
+"def": "The town or country where you were born.",
+"ex": "My place of birth is Izmir.",
+"m": {
+"tr": "doğum yeri",
+"es": "lugar de nacimiento",
+"pt": "local de nascimento",
+"de": "Geburtsort",
+"ru": "место рождения",
+"uk": "місце народження"
+},
+"d": {
+"tr": "Doğduğun şehir ya da ülke.",
+"es": "La ciudad o el país donde naciste.",
+"pt": "A cidade ou o país onde você nasceu.",
+"de": "Stadt oder Land, wo man geboren ist.",
+"ru": "Город или страна, где ты родился.",
+"uk": "Місто чи країна, де ти народився."
+},
+"e": "🗺️",
+"c": "personal"
+},
+{
+"id": "b1-id-card",
+"w": "ID card",
+"ipa": "ˌaɪˈdi ˌkɑrd",
+"pos": "n",
+"lvl": "B1",
+"def": "An official card that shows who you are.",
+"ex": "Show your ID card at the door.",
+"m": {
+"tr": "kimlik kartı",
+"es": "documento de identidad",
+"pt": "carteira de identidade",
+"de": "Personalausweis",
+"ru": "удостоверение личности",
+"uk": "посвідчення особи"
+},
+"d": {
+"tr": "Kim olduğunu gösteren resmî kart.",
+"es": "Tarjeta oficial que muestra quién eres.",
+"pt": "Cartão oficial que mostra quem você é.",
+"de": "Offizielle Karte, die zeigt, wer man ist.",
+"ru": "Официальная карта, подтверждающая личность.",
+"uk": "Офіційна картка, що підтверджує особу."
+},
+"e": "🪪",
+"c": "personal"
+},
+{
+"id": "b1-contact-details",
+"w": "contact details",
+"ipa": "ˈkɑn.tækt ˌdi.teɪlz",
+"pos": "n",
+"lvl": "B1",
+"def": "Your phone number, email and address.",
+"ex": "Please leave your contact details.",
+"m": {
+"tr": "iletişim bilgileri",
+"es": "datos de contacto",
+"pt": "dados de contato",
+"de": "Kontaktdaten",
+"ru": "контактные данные",
+"uk": "контактні дані"
+},
+"d": {
+"tr": "Telefon numaran, e-postan ve adresin.",
+"es": "Tu teléfono, correo y dirección.",
+"pt": "Seu telefone, e-mail e endereço.",
+"de": "Telefonnummer, E-Mail und Adresse.",
+"ru": "Твой телефон, почта и адрес.",
+"uk": "Твій телефон, пошта й адреса."
+},
+"e": "📇",
+"c": "personal"
+},
+{
+"id": "b1-emergency-contact",
+"w": "emergency contact",
+"ipa": "ɪˈmɜr.dʒən.si ˌkɑn.tækt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person to call if something bad happens to you.",
+"ex": "My wife is my emergency contact.",
+"m": {
+"tr": "acil durumda aranacak kişi",
+"es": "contacto de emergencia",
+"pt": "contato de emergência",
+"de": "Notfallkontakt",
+"ru": "контакт для экстренной связи",
+"uk": "контакт для екстреного зв'язку"
+},
+"d": {
+"tr": "Başına kötü bir şey gelirse aranacak kişi.",
+"es": "Persona a quien llamar si te pasa algo malo.",
+"pt": "Pessoa a ser chamada se algo ruim acontecer com você.",
+"de": "Person, die man im Notfall anruft.",
+"ru": "Человек, которому позвонят в экстренной ситуации.",
+"uk": "Людина, якій зателефонують у разі біди."
+},
+"e": "☎️",
+"c": "personal"
+},
+{
+"id": "b1-initials",
+"w": "initials",
+"ipa": "ɪˈnɪʃ.əlz",
+"pos": "n",
+"lvl": "B1",
+"def": "The first letters of your names.",
+"ex": "Write your initials in the box.",
+"m": {
+"tr": "baş harfler",
+"es": "iniciales",
+"pt": "iniciais",
+"de": "Initialen",
+"ru": "инициалы",
+"uk": "ініціали"
+},
+"d": {
+"tr": "İsimlerinin ilk harfleri.",
+"es": "Las primeras letras de tus nombres.",
+"pt": "As primeiras letras dos seus nomes.",
+"de": "Die Anfangsbuchstaben deiner Namen.",
+"ru": "Первые буквы твоих имён.",
+"uk": "Перші літери твоїх імен."
+},
+"e": "🅰️",
+"c": "personal"
+},
+{
+"id": "b1-expiry-date",
+"w": "expiry date",
+"ipa": "ɪkˈspaɪr.i ˌdeɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "The last day a card or document can be used.",
+"ex": "Check the expiry date on your passport.",
+"m": {
+"tr": "son kullanma tarihi",
+"es": "fecha de caducidad",
+"pt": "data de validade",
+"de": "Ablaufdatum",
+"ru": "срок действия",
+"uk": "термін дії"
+},
+"d": {
+"tr": "Bir kartın ya da belgenin kullanılabileceği son gün.",
+"es": "El último día en que se puede usar un documento.",
+"pt": "O último dia em que um documento pode ser usado.",
+"de": "Der letzte Tag, an dem ein Dokument gilt.",
+"ru": "Последний день, когда документ действителен.",
+"uk": "Останній день, коли документ дійсний."
+},
+"e": "📆",
+"c": "personal"
+},
+{
+"id": "b1-rash",
+"w": "rash",
+"ipa": "ræʃ",
+"pos": "n",
+"lvl": "B1",
+"def": "Red spots on your skin.",
+"ex": "She has a rash on her arm.",
+"m": {
+"tr": "kızarıklık, döküntü",
+"es": "sarpullido",
+"pt": "erupção na pele",
+"de": "Ausschlag",
+"ru": "сыпь",
+"uk": "висип"
+},
+"d": {
+"tr": "Cildindeki kırmızı lekeler.",
+"es": "Manchas rojas en la piel.",
+"pt": "Manchas vermelhas na pele.",
+"de": "Rote Flecken auf der Haut.",
+"ru": "Красные пятна на коже.",
+"uk": "Червоні плями на шкірі."
+},
+"e": "🔴",
+"c": "schoolNurse"
+},
+{
+"id": "b1-thermometer",
+"w": "thermometer",
+"ipa": "θərˈmɑm.ə.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A thing that measures your temperature.",
+"ex": "The nurse put a thermometer in my mouth.",
+"m": {
+"tr": "termometre",
+"es": "termómetro",
+"pt": "termômetro",
+"de": "Thermometer",
+"ru": "термометр",
+"uk": "термометр"
+},
+"d": {
+"tr": "Ateşini ölçen alet.",
+"es": "Aparato que mide la temperatura.",
+"pt": "Aparelho que mede a temperatura.",
+"de": "Gerät, das die Temperatur misst.",
+"ru": "Прибор для измерения температуры.",
+"uk": "Прилад для вимірювання температури."
+},
+"e": "🌡️",
+"c": "schoolNurse"
+},
+{
+"id": "b1-vomit",
+"w": "vomit",
+"ipa": "ˈvɑm.ɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "When food comes back up from your stomach and out of your mouth.",
+"ex": "He vomited after lunch.",
+"m": {
+"tr": "kusmak",
+"es": "vomitar",
+"pt": "vomitar",
+"de": "sich übergeben",
+"ru": "рвать (тошнить)",
+"uk": "блювати"
+},
+"d": {
+"tr": "Yemeğin midenden geri gelip ağzından çıkması.",
+"es": "Cuando la comida sale del estómago por la boca.",
+"pt": "Quando a comida volta do estômago pela boca.",
+"de": "Wenn Essen aus dem Magen wieder herauskommt.",
+"ru": "Когда еда выходит из желудка через рот.",
+"uk": "Коли їжа виходить зі шлунка через рот."
+},
+"e": "🤮",
+"c": "schoolNurse"
+},
+{
+"id": "b1-nosebleed",
+"w": "nosebleed",
+"ipa": "ˈnoʊz.blid",
+"pos": "n",
+"lvl": "B1",
+"def": "When blood comes out of your nose.",
+"ex": "Tilt your head forward if you have a nosebleed.",
+"m": {
+"tr": "burun kanaması",
+"es": "hemorragia nasal",
+"pt": "sangramento nasal",
+"de": "Nasenbluten",
+"ru": "носовое кровотечение",
+"uk": "носова кровотеча"
+},
+"d": {
+"tr": "Burnundan kan gelmesi.",
+"es": "Cuando sale sangre de la nariz.",
+"pt": "Quando sai sangue do nariz.",
+"de": "Wenn Blut aus der Nase kommt.",
+"ru": "Когда из носа идёт кровь.",
+"uk": "Коли з носа йде кров."
+},
+"e": "🩸",
+"c": "schoolNurse"
+},
+{
+"id": "b1-blister",
+"w": "blister",
+"ipa": "ˈblɪs.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A small bubble on your skin, often from new shoes.",
+"ex": "My new shoes gave me a blister.",
+"m": {
+"tr": "su toplaması",
+"es": "ampolla",
+"pt": "bolha",
+"de": "Blase (Haut)",
+"ru": "мозоль, волдырь",
+"uk": "пухир"
+},
+"d": {
+"tr": "Ciltte genelde yeni ayakkabıdan oluşan küçük kabarcık.",
+"es": "Pequeña burbuja en la piel, a menudo por zapatos nuevos.",
+"pt": "Pequena bolha na pele, muitas vezes por sapato novo.",
+"de": "Kleine Blase auf der Haut, oft von neuen Schuhen.",
+"ru": "Пузырь на коже, часто от новой обуви.",
+"uk": "Пухир на шкірі, часто від нового взуття."
+},
+"e": "🦶",
+"c": "schoolNurse"
+},
+{
+"id": "b1-sick-note",
+"w": "sick note",
+"ipa": "ˈsɪk ˌnoʊt",
+"pos": "n",
+"lvl": "B1",
+"def": "A letter that says you were ill and could not come.",
+"ex": "Bring a sick note from your parents.",
+"m": {
+"tr": "hastalık mazeret notu",
+"es": "justificante médico",
+"pt": "atestado médico",
+"de": "Krankmeldung",
+"ru": "справка о болезни",
+"uk": "довідка про хворобу"
+},
+"d": {
+"tr": "Hasta olduğun için gelemediğini söyleyen yazı.",
+"es": "Nota que dice que estabas enfermo y no pudiste ir.",
+"pt": "Bilhete dizendo que você estava doente e não pôde ir.",
+"de": "Schreiben, dass man krank war und nicht kommen konnte.",
+"ru": "Записка о том, что ты болел и не мог прийти.",
+"uk": "Записка про те, що ти хворів і не міг прийти."
+},
+"e": "📝",
+"c": "schoolNurse"
+},
+{
+"id": "b1-rescue",
+"w": "rescue",
+"ipa": "ˈres.kju",
+"pos": "v",
+"lvl": "B1",
+"def": "To save someone from danger.",
+"ex": "The firefighters rescued a child.",
+"m": {
+"tr": "kurtarmak",
+"es": "rescatar",
+"pt": "resgatar",
+"de": "retten",
+"ru": "спасать",
+"uk": "рятувати"
+},
+"d": {
+"tr": "Birini tehlikeden kurtarmak.",
+"es": "Salvar a alguien de un peligro.",
+"pt": "Salvar alguém de um perigo.",
+"de": "Jemanden aus einer Gefahr retten.",
+"ru": "Спасать кого-то от опасности.",
+"uk": "Рятувати когось від небезпеки."
+},
+"e": "🛟",
+"c": "emergency"
+},
+{
+"id": "b1-unconscious",
+"w": "unconscious",
+"ipa": "ʌnˈkɑn.ʃəs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not awake and not able to see, feel or think.",
+"ex": "He was unconscious after the fall.",
+"m": {
+"tr": "baygın",
+"es": "inconsciente",
+"pt": "inconsciente",
+"de": "bewusstlos",
+"ru": "без сознания",
+"uk": "непритомний"
+},
+"d": {
+"tr": "Uyanık olmayan; göremeyen, hissedemeyen, düşünemeyen.",
+"es": "Que no está despierto ni puede ver, sentir o pensar.",
+"pt": "Que não está acordado nem pode ver, sentir ou pensar.",
+"de": "Nicht wach, kann nicht sehen, fühlen oder denken.",
+"ru": "Не в сознании, не видит, не чувствует.",
+"uk": "Без свідомості, не бачить, не відчуває."
+},
+"e": "😵",
+"c": "emergency"
+},
+{
+"id": "b1-fire-extinguisher",
+"w": "fire extinguisher",
+"ipa": "ˈfaɪr ɪkˌstɪŋ.ɡwɪ.ʃər",
+"pos": "n",
+"lvl": "B1",
+"def": "A red container that sprays something to stop a fire.",
+"ex": "There's a fire extinguisher in the kitchen.",
+"m": {
+"tr": "yangın söndürücü",
+"es": "extintor",
+"pt": "extintor de incêndio",
+"de": "Feuerlöscher",
+"ru": "огнетушитель",
+"uk": "вогнегасник"
+},
+"d": {
+"tr": "Yangını söndürmek için püskürten kırmızı tüp.",
+"es": "Recipiente rojo que echa algo para apagar el fuego.",
+"pt": "Recipiente vermelho que espirra algo para apagar o fogo.",
+"de": "Roter Behälter, der etwas sprüht, um Feuer zu löschen.",
+"ru": "Красный баллон для тушения огня.",
+"uk": "Червоний балон для гасіння вогню."
+},
+"e": "🧯",
+"c": "emergency"
+},
+{
+"id": "b1-burn",
+"w": "burn",
+"ipa": "bɜrn",
+"pos": "n",
+"lvl": "B1",
+"def": "An injury from fire or something hot.",
+"ex": "Put cold water on the burn.",
+"m": {
+"tr": "yanık",
+"es": "quemadura",
+"pt": "queimadura",
+"de": "Verbrennung",
+"ru": "ожог",
+"uk": "опік"
+},
+"d": {
+"tr": "Ateşten ya da sıcak bir şeyden olan yara.",
+"es": "Herida por fuego o algo caliente.",
+"pt": "Ferida causada por fogo ou algo quente.",
+"de": "Verletzung durch Feuer oder etwas Heißes.",
+"ru": "Травма от огня или горячего.",
+"uk": "Травма від вогню чи гарячого."
+},
+"e": "🔥",
+"c": "emergency"
+},
+{
+"id": "b1-choke",
+"w": "choke",
+"ipa": "tʃoʊk",
+"pos": "v",
+"lvl": "B1",
+"def": "To be unable to breathe because something is stuck in your throat.",
+"ex": "The baby is choking on a toy!",
+"m": {
+"tr": "boğulmak (bir şey kaçınca)",
+"es": "atragantarse",
+"pt": "engasgar",
+"de": "sich verschlucken",
+"ru": "подавиться",
+"uk": "вдавитися"
+},
+"d": {
+"tr": "Boğazına bir şey takıldığı için nefes alamamak.",
+"es": "No poder respirar por algo en la garganta.",
+"pt": "Não conseguir respirar por algo na garganta.",
+"de": "Nicht atmen können, weil etwas im Hals steckt.",
+"ru": "Не мочь дышать из-за застрявшего в горле.",
+"uk": "Не могти дихати через те, що застрягло в горлі."
+},
+"e": "😮‍💨",
+"c": "emergency"
+},
+{
+"id": "b1-paramedic",
+"w": "paramedic",
+"ipa": "ˌper.əˈmed.ɪk",
+"pos": "n",
+"lvl": "B1",
+"def": "A person trained to give emergency medical help.",
+"ex": "The paramedics arrived in five minutes.",
+"m": {
+"tr": "sağlık görevlisi (ambulans)",
+"es": "paramédico",
+"pt": "paramédico",
+"de": "Rettungssanitäter",
+"ru": "фельдшер скорой помощи",
+"uk": "фельдшер швидкої допомоги"
+},
+"d": {
+"tr": "Acil tıbbi yardım vermek için eğitilmiş kişi.",
+"es": "Persona formada para dar ayuda médica urgente.",
+"pt": "Pessoa treinada para dar socorro médico urgente.",
+"de": "Person, die für Notfallhilfe ausgebildet ist.",
+"ru": "Человек, обученный оказывать экстренную помощь.",
+"uk": "Людина, навчена надавати екстрену допомогу."
+},
+"e": "🧑‍⚕️",
+"c": "emergency"
+},
+{
+"id": "b1-emergency-services",
+"w": "emergency services",
+"ipa": "ɪˈmɜr.dʒən.si ˌsɜr.vɪ.sɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "The police, fire service and ambulance.",
+"ex": "Call the emergency services on 112.",
+"m": {
+"tr": "acil servisler",
+"es": "servicios de emergencia",
+"pt": "serviços de emergência",
+"de": "Rettungsdienste",
+"ru": "экстренные службы",
+"uk": "екстрені служби"
+},
+"d": {
+"tr": "Polis, itfaiye ve ambulans.",
+"es": "La policía, los bomberos y la ambulancia.",
+"pt": "A polícia, os bombeiros e a ambulância.",
+"de": "Polizei, Feuerwehr und Rettungsdienst.",
+"ru": "Полиция, пожарные и скорая.",
+"uk": "Поліція, пожежники й швидка."
+},
+"e": "🚨",
+"c": "emergency"
+},
+{
+"id": "b1-speed-camera",
+"w": "speed camera",
+"ipa": "ˈspid ˌkæm.rə",
+"pos": "n",
+"lvl": "B1",
+"def": "A camera that takes photos of cars going too fast.",
+"ex": "Slow down, there's a speed camera.",
+"m": {
+"tr": "hız kamerası",
+"es": "radar de velocidad",
+"pt": "radar de velocidade",
+"de": "Blitzer",
+"ru": "камера контроля скорости",
+"uk": "камера контролю швидкості"
+},
+"d": {
+"tr": "Çok hızlı giden arabaların fotoğrafını çeken kamera.",
+"es": "Cámara que fotografía coches que van muy rápido.",
+"pt": "Câmera que fotografa carros em alta velocidade.",
+"de": "Kamera, die zu schnelle Autos fotografiert.",
+"ru": "Камера, фотографирующая машины, превышающие скорость.",
+"uk": "Камера, що фотографує машини, які перевищують швидкість."
+},
+"e": "📸",
+"c": "trafficSafety"
+},
+{
+"id": "b1-fine",
+"w": "fine",
+"ipa": "faɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "Money you must pay because you broke a rule.",
+"ex": "He got a fine for parking there.",
+"m": {
+"tr": "para cezası",
+"es": "multa",
+"pt": "multa",
+"de": "Bußgeld",
+"ru": "штраф",
+"uk": "штраф"
+},
+"d": {
+"tr": "Bir kuralı çiğnediğin için ödemen gereken para.",
+"es": "Dinero que pagas por romper una norma.",
+"pt": "Dinheiro que você paga por quebrar uma regra.",
+"de": "Geld, das man für einen Regelverstoß zahlen muss.",
+"ru": "Деньги, которые платишь за нарушение правил.",
+"uk": "Гроші, які платиш за порушення правил."
+},
+"e": "💶",
+"c": "trafficSafety"
+},
+{
+"id": "b1-u-turn",
+"w": "U-turn",
+"ipa": "ˈju.tɜrn",
+"pos": "n",
+"lvl": "B1",
+"def": "Turning a car to go back the way you came.",
+"ex": "You can't make a U-turn here.",
+"m": {
+"tr": "U dönüşü",
+"es": "cambio de sentido",
+"pt": "retorno",
+"de": "Wende",
+"ru": "разворот",
+"uk": "розворот"
+},
+"d": {
+"tr": "Geldiğin yöne dönmek için arabayı çevirmek.",
+"es": "Girar el coche para volver por donde viniste.",
+"pt": "Virar o carro para voltar por onde veio.",
+"de": "Das Auto wenden, um zurückzufahren.",
+"ru": "Разворот, чтобы ехать обратно.",
+"uk": "Розворот, щоб їхати назад."
+},
+"e": "↩️",
+"c": "trafficSafety"
+},
+{
+"id": "b1-junction",
+"w": "junction",
+"ipa": "ˈdʒʌŋk.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A place where two or more roads meet.",
+"ex": "Turn left at the next junction.",
+"m": {
+"tr": "kavşak",
+"es": "cruce",
+"pt": "cruzamento",
+"de": "Kreuzung",
+"ru": "перекрёсток",
+"uk": "перехрестя"
+},
+"d": {
+"tr": "İki ya da daha fazla yolun buluştuğu yer.",
+"es": "Lugar donde se juntan dos o más carreteras.",
+"pt": "Lugar onde duas ou mais estradas se encontram.",
+"de": "Ort, an dem sich Straßen treffen.",
+"ru": "Место, где сходятся дороги.",
+"uk": "Місце, де сходяться дороги."
+},
+"e": "✖️",
+"c": "trafficSafety"
+},
+{
+"id": "b1-lane",
+"w": "lane",
+"ipa": "leɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "One part of a road, marked with lines, for one line of cars.",
+"ex": "Stay in the right lane.",
+"m": {
+"tr": "şerit",
+"es": "carril",
+"pt": "faixa (da pista)",
+"de": "Fahrspur",
+"ru": "полоса движения",
+"uk": "смуга руху"
+},
+"d": {
+"tr": "Tek sıra araba için çizgilerle ayrılmış yol bölümü.",
+"es": "Parte de la carretera marcada para una fila de coches.",
+"pt": "Parte da estrada marcada para uma fila de carros.",
+"de": "Markierter Teil der Straße für eine Autoreihe.",
+"ru": "Часть дороги для одного ряда машин.",
+"uk": "Частина дороги для одного ряду машин."
+},
+"e": "🛣️",
+"c": "trafficSafety"
+},
+{
+"id": "b1-overtake",
+"w": "overtake",
+"ipa": "ˌoʊ.vərˈteɪk",
+"pos": "v",
+"lvl": "B1",
+"def": "To go past a slower car.",
+"ex": "Don't overtake on a bend.",
+"m": {
+"tr": "sollamak",
+"es": "adelantar",
+"pt": "ultrapassar",
+"de": "überholen",
+"ru": "обгонять",
+"uk": "обганяти"
+},
+"d": {
+"tr": "Daha yavaş bir arabanın önüne geçmek.",
+"es": "Pasar a un coche más lento.",
+"pt": "Passar um carro mais lento.",
+"de": "An einem langsameren Auto vorbeifahren.",
+"ru": "Объезжать более медленную машину.",
+"uk": "Об'їжджати повільнішу машину."
+},
+"e": "🏎️",
+"c": "trafficSafety"
+},
+{
+"id": "b1-slippery",
+"w": "slippery",
+"ipa": "ˈslɪp.ər.i",
+"pos": "adj",
+"lvl": "B1",
+"def": "Wet or icy, so you can fall or slide.",
+"ex": "The road is slippery after the rain.",
+"m": {
+"tr": "kaygan",
+"es": "resbaladizo",
+"pt": "escorregadio",
+"de": "rutschig",
+"ru": "скользкий",
+"uk": "слизький"
+},
+"d": {
+"tr": "Islak ya da buzlu olduğu için düşebileceğin veya kayabileceğin.",
+"es": "Mojado o helado, así que puedes caer o resbalar.",
+"pt": "Molhado ou gelado, então você pode cair ou escorregar.",
+"de": "Nass oder glatt, sodass man rutschen kann.",
+"ru": "Мокрый или обледенелый, можно поскользнуться.",
+"uk": "Мокрий чи обледенілий, можна посковзнутися."
+},
+"e": "🧊",
+"c": "trafficSafety"
+},
+{
+"id": "b1-roadworks",
+"w": "roadworks",
+"ipa": "ˈroʊd.wɜrks",
+"pos": "n",
+"lvl": "B1",
+"def": "Repairs being done to a road.",
+"ex": "There are roadworks on the bridge.",
+"m": {
+"tr": "yol çalışması",
+"es": "obras en la carretera",
+"pt": "obras na estrada",
+"de": "Baustelle (Straße)",
+"ru": "дорожные работы",
+"uk": "дорожні роботи"
+},
+"d": {
+"tr": "Bir yolda yapılan onarımlar.",
+"es": "Reparaciones que se hacen en una carretera.",
+"pt": "Consertos sendo feitos numa estrada.",
+"de": "Reparaturen an einer Straße.",
+"ru": "Ремонт дороги.",
+"uk": "Ремонт дороги."
+},
+"e": "🚧",
+"c": "trafficSafety"
 }
 ]

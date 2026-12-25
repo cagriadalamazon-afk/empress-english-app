@@ -2995,5 +2995,383 @@
 },
 "e": "🏨",
 "c": "travel"
+},
+{
+"id": "b2-citizenship",
+"w": "citizenship",
+"ipa": "ˈsɪt.ə.zən.ʃɪp",
+"pos": "n",
+"lvl": "B2",
+"def": "Being an official member of a country.",
+"ex": "She has dual citizenship.",
+"m": {
+"tr": "vatandaşlık",
+"es": "ciudadanía",
+"pt": "cidadania",
+"de": "Staatsbürgerschaft",
+"ru": "гражданство (статус)",
+"uk": "громадянство (статус)"
+},
+"d": {
+"tr": "Bir ülkenin resmî vatandaşı olmak.",
+"es": "Ser miembro oficial de un país.",
+"pt": "Ser membro oficial de um país.",
+"de": "Offizielles Mitglied eines Landes sein.",
+"ru": "Официальная принадлежность к стране.",
+"uk": "Офіційна належність до країни."
+},
+"e": "🏳️",
+"c": "personal"
+},
+{
+"id": "b2-maiden-name",
+"w": "maiden name",
+"ipa": "ˈmeɪ.dən ˌneɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "A woman's family name before she married.",
+"ex": "Her maiden name was Yılmaz.",
+"m": {
+"tr": "kızlık soyadı",
+"es": "apellido de soltera",
+"pt": "nome de solteira",
+"de": "Mädchenname",
+"ru": "девичья фамилия",
+"uk": "дівоче прізвище"
+},
+"d": {
+"tr": "Bir kadının evlenmeden önceki soyadı.",
+"es": "El apellido de una mujer antes de casarse.",
+"pt": "O sobrenome de uma mulher antes de casar.",
+"de": "Familienname einer Frau vor der Heirat.",
+"ru": "Фамилия женщины до замужества.",
+"uk": "Прізвище жінки до шлюбу."
+},
+"e": "👰",
+"c": "personal"
+},
+{
+"id": "b2-applicant",
+"w": "applicant",
+"ipa": "ˈæp.lɪ.kənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who asks officially for a job, place or document.",
+"ex": "All applicants must bring a photo.",
+"m": {
+"tr": "başvuru sahibi",
+"es": "solicitante",
+"pt": "candidato",
+"de": "Antragsteller",
+"ru": "заявитель",
+"uk": "заявник"
+},
+"d": {
+"tr": "Bir iş, yer ya da belge için resmî başvuru yapan kişi.",
+"es": "Persona que solicita oficialmente un trabajo o documento.",
+"pt": "Pessoa que pede oficialmente um emprego ou documento.",
+"de": "Person, die offiziell etwas beantragt.",
+"ru": "Человек, официально подающий заявку.",
+"uk": "Людина, яка офіційно подає заявку."
+},
+"e": "🙋",
+"c": "personal"
+},
+{
+"id": "b2-date-of-issue",
+"w": "date of issue",
+"ipa": "ˌdeɪt əv ˈɪʃ.u",
+"pos": "n",
+"lvl": "B2",
+"def": "The day a document was given to you.",
+"ex": "The date of issue is on the back of the card.",
+"m": {
+"tr": "veriliş tarihi",
+"es": "fecha de expedición",
+"pt": "data de emissão",
+"de": "Ausstellungsdatum",
+"ru": "дата выдачи",
+"uk": "дата видачі"
+},
+"d": {
+"tr": "Bir belgenin sana verildiği gün.",
+"es": "El día en que te dieron un documento.",
+"pt": "O dia em que o documento foi emitido.",
+"de": "Der Tag, an dem ein Dokument ausgestellt wurde.",
+"ru": "День, когда выдали документ.",
+"uk": "День, коли видали документ."
+},
+"e": "🗓️",
+"c": "personal"
+},
+{
+"id": "b2-permanent-address",
+"w": "permanent address",
+"ipa": "ˌpɜr.mə.nənt əˈdres",
+"pos": "n",
+"lvl": "B2",
+"def": "The address where you usually live.",
+"ex": "Please give your permanent address, not the hotel.",
+"m": {
+"tr": "daimi adres",
+"es": "domicilio habitual",
+"pt": "endereço fixo",
+"de": "ständiger Wohnsitz",
+"ru": "постоянный адрес",
+"uk": "постійна адреса"
+},
+"d": {
+"tr": "Genelde yaşadığın adres.",
+"es": "La dirección donde vives normalmente.",
+"pt": "O endereço onde você mora normalmente.",
+"de": "Die Adresse, wo man normalerweise wohnt.",
+"ru": "Адрес, где ты обычно живёшь.",
+"uk": "Адреса, де ти зазвичай живеш."
+},
+"e": "🏠",
+"c": "personal"
+},
+{
+"id": "b2-sprain",
+"w": "sprain",
+"ipa": "spreɪn",
+"pos": "v",
+"lvl": "B2",
+"def": "To hurt a joint by twisting it suddenly.",
+"ex": "She sprained her ankle in PE.",
+"m": {
+"tr": "burkmak",
+"es": "torcerse",
+"pt": "torcer",
+"de": "verstauchen",
+"ru": "растянуть (связку)",
+"uk": "розтягнути (зв'язку)"
+},
+"d": {
+"tr": "Bir eklemi aniden bükerek incitmek.",
+"es": "Hacerse daño en una articulación al torcerla.",
+"pt": "Machucar uma articulação ao torcê-la.",
+"de": "Ein Gelenk durch plötzliches Verdrehen verletzen.",
+"ru": "Повредить сустав, резко подвернув его.",
+"uk": "Пошкодити суглоб, різко підвернувши його."
+},
+"e": "🦶",
+"c": "schoolNurse"
+},
+{
+"id": "b2-inhaler",
+"w": "inhaler",
+"ipa": "ɪnˈheɪ.lər",
+"pos": "n",
+"lvl": "B2",
+"def": "A small device that sends medicine into your lungs.",
+"ex": "Do you have your inhaler with you?",
+"m": {
+"tr": "astım spreyi",
+"es": "inhalador",
+"pt": "bombinha (inalador)",
+"de": "Inhalator",
+"ru": "ингалятор",
+"uk": "інгалятор"
+},
+"d": {
+"tr": "İlacı akciğerlerine gönderen küçük alet.",
+"es": "Aparato pequeño que lleva medicina a los pulmones.",
+"pt": "Pequeno aparelho que leva remédio aos pulmões.",
+"de": "Kleines Gerät, das Medizin in die Lunge bringt.",
+"ru": "Небольшой прибор, доставляющий лекарство в лёгкие.",
+"uk": "Невеликий прилад, що доставляє ліки в легені."
+},
+"e": "💨",
+"c": "schoolNurse"
+},
+{
+"id": "b2-asthma",
+"w": "asthma",
+"ipa": "ˈæz.mə",
+"pos": "n",
+"lvl": "B2",
+"def": "An illness that makes breathing difficult.",
+"ex": "He has asthma, so he can't run far.",
+"m": {
+"tr": "astım",
+"es": "asma",
+"pt": "asma",
+"de": "Asthma",
+"ru": "астма",
+"uk": "астма"
+},
+"d": {
+"tr": "Nefes almayı zorlaştıran hastalık.",
+"es": "Enfermedad que hace difícil respirar.",
+"pt": "Doença que dificulta a respiração.",
+"de": "Krankheit, die das Atmen schwer macht.",
+"ru": "Болезнь, при которой трудно дышать.",
+"uk": "Хвороба, за якої важко дихати."
+},
+"e": "🫁",
+"c": "schoolNurse"
+},
+{
+"id": "b2-evacuate",
+"w": "evacuate",
+"ipa": "ɪˈvæk.ju.eɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To move people out of a dangerous place.",
+"ex": "They evacuated the building after the alarm.",
+"m": {
+"tr": "tahliye etmek",
+"es": "evacuar",
+"pt": "evacuar",
+"de": "evakuieren",
+"ru": "эвакуировать",
+"uk": "евакуювати"
+},
+"d": {
+"tr": "İnsanları tehlikeli bir yerden çıkarmak.",
+"es": "Sacar a la gente de un lugar peligroso.",
+"pt": "Tirar pessoas de um lugar perigoso.",
+"de": "Menschen aus einem gefährlichen Ort bringen.",
+"ru": "Выводить людей из опасного места.",
+"uk": "Виводити людей із небезпечного місця."
+},
+"e": "🏃‍♂️",
+"c": "emergency"
+},
+{
+"id": "b2-cpr",
+"w": "CPR",
+"ipa": "ˌsi.piˈɑr",
+"pos": "n",
+"lvl": "B2",
+"def": "Pressing on someone's chest to keep them alive when their heart stops.",
+"ex": "She learned CPR in a first aid course.",
+"m": {
+"tr": "kalp masajı",
+"es": "reanimación (RCP)",
+"pt": "RCP, massagem cardíaca",
+"de": "Herz-Lungen-Wiederbelebung",
+"ru": "сердечно-лёгочная реанимация",
+"uk": "серцево-легенева реанімація"
+},
+"d": {
+"tr": "Kalbi duran birini hayatta tutmak için göğsüne bastırmak.",
+"es": "Presionar el pecho de alguien para mantenerlo vivo.",
+"pt": "Pressionar o peito de alguém para mantê-lo vivo.",
+"de": "Auf die Brust drücken, um jemanden am Leben zu halten.",
+"ru": "Нажатия на грудь, чтобы поддержать жизнь.",
+"uk": "Натискання на груди, щоб підтримати життя."
+},
+"e": "❤️‍🩹",
+"c": "emergency"
+},
+{
+"id": "b2-witness",
+"w": "witness",
+"ipa": "ˈwɪt.nəs",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who sees a crime or accident happen.",
+"ex": "The police spoke to two witnesses.",
+"m": {
+"tr": "tanık",
+"es": "testigo",
+"pt": "testemunha",
+"de": "Zeuge",
+"ru": "свидетель",
+"uk": "свідок"
+},
+"d": {
+"tr": "Bir suçu ya da kazayı gören kişi.",
+"es": "Persona que ve un delito o accidente.",
+"pt": "Pessoa que vê um crime ou acidente.",
+"de": "Person, die ein Verbrechen oder einen Unfall sieht.",
+"ru": "Человек, видевший преступление или аварию.",
+"uk": "Людина, яка бачила злочин чи аварію."
+},
+"e": "👀",
+"c": "emergency"
+},
+{
+"id": "b2-visibility",
+"w": "visibility",
+"ipa": "ˌvɪz.əˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "How far you can see, for example in fog.",
+"ex": "Visibility is poor because of the fog.",
+"m": {
+"tr": "görüş mesafesi",
+"es": "visibilidad",
+"pt": "visibilidade",
+"de": "Sicht",
+"ru": "видимость",
+"uk": "видимість"
+},
+"d": {
+"tr": "Örneğin siste ne kadar uzağı görebildiğin.",
+"es": "Lo lejos que puedes ver, por ejemplo con niebla.",
+"pt": "O quanto você consegue ver, por exemplo com neblina.",
+"de": "Wie weit man sehen kann, z. B. im Nebel.",
+"ru": "Насколько далеко видно, например в тумане.",
+"uk": "Наскільки далеко видно, наприклад у тумані."
+},
+"e": "🌫️",
+"c": "trafficSafety"
+},
+{
+"id": "b2-speeding",
+"w": "speeding",
+"ipa": "ˈspi.dɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Driving faster than the speed limit.",
+"ex": "He was stopped for speeding.",
+"m": {
+"tr": "hız sınırını aşma",
+"es": "exceso de velocidad",
+"pt": "excesso de velocidade",
+"de": "zu schnelles Fahren",
+"ru": "превышение скорости",
+"uk": "перевищення швидкості"
+},
+"d": {
+"tr": "Hız sınırından daha hızlı sürmek.",
+"es": "Conducir más rápido que el límite.",
+"pt": "Dirigir acima do limite de velocidade.",
+"de": "Schneller fahren als erlaubt.",
+"ru": "Езда быстрее разрешённой скорости.",
+"uk": "Їзда швидше за дозволену швидкість."
+},
+"e": "🚨",
+"c": "trafficSafety"
+},
+{
+"id": "b2-drink-driving",
+"w": "drink-driving",
+"ipa": "ˌdrɪŋk ˈdraɪ.vɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Driving after drinking alcohol.",
+"ex": "Drink-driving is very dangerous.",
+"m": {
+"tr": "alkollü araç kullanma",
+"es": "conducir bebido",
+"pt": "dirigir alcoolizado",
+"de": "Trunkenheit am Steuer",
+"ru": "вождение в нетрезвом виде",
+"uk": "водіння в нетверезому стані"
+},
+"d": {
+"tr": "Alkol aldıktan sonra araç kullanmak.",
+"es": "Conducir después de beber alcohol.",
+"pt": "Dirigir depois de beber álcool.",
+"de": "Autofahren nach Alkohol.",
+"ru": "Вождение после употребления алкоголя.",
+"uk": "Водіння після вживання алкоголю."
+},
+"e": "🍺",
+"c": "trafficSafety"
 }
 ]
