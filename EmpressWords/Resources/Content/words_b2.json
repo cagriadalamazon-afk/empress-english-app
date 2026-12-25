@@ -1618,5 +1618,221 @@
 },
 "e": "➡️",
 "c": "ideas"
+},
+{
+"id": "b2-application-form",
+"w": "application form",
+"ipa": "ˌæp.lɪˈkeɪ.ʃən ˌfɔːm",
+"pos": "n",
+"lvl": "B2",
+"def": "A paper or web page you fill in to ask for a place or job.",
+"ex": "Fill in the application form online.",
+"m": {
+"tr": "başvuru formu",
+"es": "formulario de solicitud",
+"pt": "formulário de inscrição",
+"de": "Antragsformular",
+"ru": "анкета, заявление",
+"uk": "анкета, заява"
+},
+"d": {
+"tr": "Bir yer ya da iş istemek için doldurduğun kâğıt veya sayfa.",
+"es": "Papel o web que rellenas para pedir una plaza o un trabajo.",
+"pt": "Papel ou página que você preenche para pedir uma vaga ou emprego.",
+"de": "Papier oder Webseite, die man ausfüllt, um sich zu bewerben.",
+"ru": "Бумага или страница, которую заполняют, чтобы подать заявку.",
+"uk": "Папір чи сторінка, яку заповнюють, щоб подати заявку."
+},
+"e": "📝",
+"c": "college"
+},
+{
+"id": "b2-personal-statement",
+"w": "personal statement",
+"ipa": "ˌpɜː.sən.əl ˈsteɪt.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A text about yourself that you write when you apply to a college.",
+"ex": "My personal statement is about my love of science.",
+"m": {
+"tr": "niyet mektubu",
+"es": "carta de motivación",
+"pt": "carta de motivação",
+"de": "Motivationsschreiben",
+"ru": "мотивационное письмо",
+"uk": "мотиваційний лист"
+},
+"d": {
+"tr": "Üniversiteye başvururken kendin hakkında yazdığın metin.",
+"es": "Texto sobre ti que escribes al solicitar plaza en la universidad.",
+"pt": "Texto sobre você que se escreve ao se candidatar à faculdade.",
+"de": "Text über dich selbst für eine Bewerbung an der Uni.",
+"ru": "Текст о себе при поступлении в вуз.",
+"uk": "Текст про себе під час вступу до вишу."
+},
+"e": "📃",
+"c": "college"
+},
+{
+"id": "b2-scholarship",
+"w": "scholarship",
+"ipa": "ˈskɒl.ə.ʃɪp",
+"pos": "n",
+"lvl": "B2",
+"def": "Money given to a student to pay for their studies.",
+"ex": "She won a scholarship to study in Canada.",
+"m": {
+"tr": "burs",
+"es": "beca",
+"pt": "bolsa de estudos",
+"de": "Stipendium",
+"ru": "стипендия",
+"uk": "стипендія"
+},
+"d": {
+"tr": "Bir öğrenciye okul masrafları için verilen para.",
+"es": "Dinero que se da a un estudiante para pagar sus estudios.",
+"pt": "Dinheiro dado a um aluno para pagar os estudos.",
+"de": "Geld für einen Studenten, um das Studium zu bezahlen.",
+"ru": "Деньги, которые дают студенту на учёбу.",
+"uk": "Гроші, які дають студентові на навчання."
+},
+"e": "🎓",
+"c": "college"
+},
+{
+"id": "b2-tuition-fees",
+"w": "tuition fees",
+"ipa": "tʃuˈɪʃ.ən ˌfiːz",
+"pos": "n",
+"lvl": "B2",
+"def": "The money you pay to study at a college or university.",
+"ex": "Tuition fees are very high in some countries.",
+"m": {
+"tr": "öğrenim ücreti",
+"es": "matrícula, tasas académicas",
+"pt": "mensalidade (faculdade)",
+"de": "Studiengebühren",
+"ru": "плата за обучение",
+"uk": "плата за навчання"
+},
+"d": {
+"tr": "Üniversitede okumak için ödediğin para.",
+"es": "El dinero que pagas por estudiar en la universidad.",
+"pt": "O dinheiro que você paga para estudar na faculdade.",
+"de": "Das Geld, das man für das Studium zahlt.",
+"ru": "Деньги, которые платят за учёбу в вузе.",
+"uk": "Гроші, які платять за навчання у виші."
+},
+"e": "💰",
+"c": "college"
+},
+{
+"id": "b2-degree",
+"w": "degree",
+"ipa": "dɪˈɡriː",
+"pos": "n",
+"lvl": "B2",
+"def": "The qualification you get when you finish university.",
+"ex": "He has a degree in economics.",
+"m": {
+"tr": "üniversite diploması",
+"es": "título universitario",
+"pt": "diploma universitário",
+"de": "Studienabschluss",
+"ru": "высшее образование, диплом",
+"uk": "вища освіта, диплом"
+},
+"d": {
+"tr": "Üniversiteyi bitirince aldığın yeterlilik.",
+"es": "El título que obtienes al terminar la universidad.",
+"pt": "A qualificação que você recebe ao terminar a faculdade.",
+"de": "Der Abschluss, den man am Ende des Studiums bekommt.",
+"ru": "Квалификация, которую получают по окончании вуза.",
+"uk": "Кваліфікація, яку отримують після закінчення вишу."
+},
+"e": "📜",
+"c": "college"
+},
+{
+"id": "b2-major",
+"w": "major",
+"ipa": "ˈmeɪ.dʒər",
+"pos": "n",
+"lvl": "B2",
+"def": "The main subject you study at college.",
+"ex": "My major is computer science.",
+"m": {
+"tr": "ana dal, bölüm",
+"es": "especialidad",
+"pt": "curso principal",
+"de": "Hauptfach",
+"ru": "профильная специальность",
+"uk": "основна спеціальність"
+},
+"d": {
+"tr": "Üniversitede okuduğun ana ders.",
+"es": "La asignatura principal que estudias en la universidad.",
+"pt": "A matéria principal que você estuda na faculdade.",
+"de": "Das Hauptfach, das man an der Uni studiert.",
+"ru": "Основной предмет, который изучаешь в вузе.",
+"uk": "Основний предмет, який вивчаєш у виші."
+},
+"e": "📘",
+"c": "college"
+},
+{
+"id": "b2-admission",
+"w": "admission",
+"ipa": "ədˈmɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Being accepted by a college or university.",
+"ex": "Admission to this university is very competitive.",
+"m": {
+"tr": "kabul (okula)",
+"es": "admisión",
+"pt": "admissão",
+"de": "Zulassung",
+"ru": "зачисление",
+"uk": "зарахування"
+},
+"d": {
+"tr": "Bir okula ya da üniversiteye kabul edilmek.",
+"es": "Ser aceptado por una universidad.",
+"pt": "Ser aceito por uma faculdade.",
+"de": "An einer Hochschule angenommen werden.",
+"ru": "Быть принятым в вуз.",
+"uk": "Бути прийнятим до вишу."
+},
+"e": "📬",
+"c": "college"
+},
+{
+"id": "b2-transcript",
+"w": "transcript",
+"ipa": "ˈtræn.skrɪpt",
+"pos": "n",
+"lvl": "B2",
+"def": "An official list of all your school marks.",
+"ex": "Send your high school transcript with the application.",
+"m": {
+"tr": "not dökümü, transkript",
+"es": "expediente académico",
+"pt": "histórico escolar",
+"de": "Notenauszug",
+"ru": "выписка оценок",
+"uk": "виписка оцінок"
+},
+"d": {
+"tr": "Bütün okul notlarının resmî listesi.",
+"es": "Lista oficial de todas tus notas.",
+"pt": "Lista oficial de todas as suas notas.",
+"de": "Offizielle Liste aller Schulnoten.",
+"ru": "Официальный список всех твоих оценок.",
+"uk": "Офіційний список усіх твоїх оцінок."
+},
+"e": "🧾",
+"c": "college"
 }
 ]

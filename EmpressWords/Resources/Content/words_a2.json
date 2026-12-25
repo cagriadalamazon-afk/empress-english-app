@@ -6100,5 +6100,437 @@
 },
 "e": "🚫",
 "c": "trafficSafety"
+},
+{
+"id": "a2-bus-stop",
+"w": "bus stop",
+"ipa": "ˈbʌs ˌstɒp",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where a bus stops to let people on and off.",
+"ex": "Wait for me at the bus stop.",
+"m": {
+"tr": "otobüs durağı",
+"es": "parada de autobús",
+"pt": "ponto de ônibus",
+"de": "Bushaltestelle",
+"ru": "автобусная остановка",
+"uk": "автобусна зупинка"
+},
+"d": {
+"tr": "Otobüsün insanları indirip bindirmek için durduğu yer.",
+"es": "Lugar donde para el autobús para que la gente suba y baje.",
+"pt": "Lugar onde o ônibus para para as pessoas subirem e descerem.",
+"de": "Ort, an dem der Bus hält, damit Leute ein- und aussteigen.",
+"ru": "Место, где автобус останавливается, чтобы люди сели и вышли.",
+"uk": "Місце, де автобус зупиняється, щоб люди сіли й вийшли."
+},
+"e": "🚏",
+"c": "publicTransport"
+},
+{
+"id": "a2-platform",
+"w": "platform",
+"ipa": "ˈplæt.fɔːm",
+"pos": "n",
+"lvl": "A2",
+"def": "The place at a station where you get on a train.",
+"ex": "The train leaves from platform 4.",
+"m": {
+"tr": "peron",
+"es": "andén",
+"pt": "plataforma",
+"de": "Bahnsteig",
+"ru": "платформа",
+"uk": "платформа"
+},
+"d": {
+"tr": "İstasyonda trene bindiğin yer.",
+"es": "El lugar de la estación donde subes al tren.",
+"pt": "O lugar da estação onde você entra no trem.",
+"de": "Der Ort am Bahnhof, an dem man in den Zug steigt.",
+"ru": "Место на вокзале, где садятся в поезд.",
+"uk": "Місце на вокзалі, де сідають у потяг."
+},
+"e": "🚉",
+"c": "publicTransport"
+},
+{
+"id": "a2-fare",
+"w": "fare",
+"ipa": "feər",
+"pos": "n",
+"lvl": "A2",
+"def": "The money you pay for a bus, train or taxi.",
+"ex": "The bus fare is 20 lira.",
+"m": {
+"tr": "bilet ücreti",
+"es": "tarifa, billete",
+"pt": "tarifa",
+"de": "Fahrpreis",
+"ru": "стоимость проезда",
+"uk": "вартість проїзду"
+},
+"d": {
+"tr": "Otobüs, tren ya da taksi için ödediğin para.",
+"es": "El dinero que pagas por el autobús, tren o taxi.",
+"pt": "O dinheiro que você paga pelo ônibus, trem ou táxi.",
+"de": "Das Geld, das man für Bus, Zug oder Taxi zahlt.",
+"ru": "Деньги, которые платишь за автобус, поезд или такси.",
+"uk": "Гроші, які платиш за автобус, потяг чи таксі."
+},
+"e": "🎟️",
+"c": "publicTransport"
+},
+{
+"id": "a2-return-ticket",
+"w": "return ticket",
+"ipa": "rɪˌtɜːn ˈtɪk.ɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A ticket to go somewhere and come back.",
+"ex": "A return ticket to Ankara, please.",
+"m": {
+"tr": "gidiş-dönüş bileti",
+"es": "billete de ida y vuelta",
+"pt": "passagem de ida e volta",
+"de": "Rückfahrkarte",
+"ru": "билет туда и обратно",
+"uk": "квиток туди й назад"
+},
+"d": {
+"tr": "Bir yere gidip geri dönmek için bilet.",
+"es": "Billete para ir a un lugar y volver.",
+"pt": "Passagem para ir a um lugar e voltar.",
+"de": "Fahrkarte für Hin- und Rückfahrt.",
+"ru": "Билет, чтобы поехать куда-то и вернуться.",
+"uk": "Квиток, щоб поїхати кудись і повернутися."
+},
+"e": "🔁",
+"c": "publicTransport"
+},
+{
+"id": "a2-travel-card",
+"w": "travel card",
+"ipa": "ˈtræv.əl ˌkɑːd",
+"pos": "n",
+"lvl": "A2",
+"def": "A card you use to pay for buses and trains.",
+"ex": "Top up your travel card at the machine.",
+"m": {
+"tr": "ulaşım kartı",
+"es": "tarjeta de transporte",
+"pt": "cartão de transporte",
+"de": "Fahrkarte (Zeitkarte)",
+"ru": "проездной",
+"uk": "проїзний"
+},
+"d": {
+"tr": "Otobüs ve tren ücretini ödemek için kullandığın kart.",
+"es": "Tarjeta para pagar autobuses y trenes.",
+"pt": "Cartão para pagar ônibus e trens.",
+"de": "Karte, mit der man Busse und Bahnen bezahlt.",
+"ru": "Карта для оплаты автобусов и поездов.",
+"uk": "Картка для оплати автобусів і потягів."
+},
+"e": "💳",
+"c": "publicTransport"
+},
+{
+"id": "a2-get-on",
+"w": "get on",
+"ipa": "ɡet ˈɒn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To go into a bus, train or plane.",
+"ex": "Get on the bus at the front door.",
+"m": {
+"tr": "binmek (araca)",
+"es": "subir (al autobús)",
+"pt": "entrar (no ônibus)",
+"de": "einsteigen",
+"ru": "садиться (в транспорт)",
+"uk": "сідати (в транспорт)"
+},
+"d": {
+"tr": "Otobüse, trene ya da uçağa girmek.",
+"es": "Entrar en un autobús, tren o avión.",
+"pt": "Entrar num ônibus, trem ou avião.",
+"de": "In einen Bus, Zug oder ein Flugzeug steigen.",
+"ru": "Войти в автобус, поезд или самолёт.",
+"uk": "Зайти в автобус, потяг чи літак."
+},
+"e": "🚌",
+"c": "publicTransport"
+},
+{
+"id": "a2-get-off",
+"w": "get off",
+"ipa": "ɡet ˈɒf",
+"pos": "pv",
+"lvl": "A2",
+"def": "To leave a bus, train or plane.",
+"ex": "Get off at the next stop.",
+"m": {
+"tr": "inmek (araçtan)",
+"es": "bajar (del autobús)",
+"pt": "descer (do ônibus)",
+"de": "aussteigen",
+"ru": "выходить (из транспорта)",
+"uk": "виходити (з транспорту)"
+},
+"d": {
+"tr": "Otobüsten, trenden ya da uçaktan çıkmak.",
+"es": "Salir de un autobús, tren o avión.",
+"pt": "Sair de um ônibus, trem ou avião.",
+"de": "Aus einem Bus, Zug oder Flugzeug aussteigen.",
+"ru": "Выйти из автобуса, поезда или самолёта.",
+"uk": "Вийти з автобуса, потяга чи літака."
+},
+"e": "🚶",
+"c": "publicTransport"
+},
+{
+"id": "a2-delay",
+"w": "delay",
+"ipa": "dɪˈleɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "A time when something is later than planned.",
+"ex": "There is a 20-minute delay on the metro.",
+"m": {
+"tr": "gecikme, rötar",
+"es": "retraso",
+"pt": "atraso",
+"de": "Verspätung",
+"ru": "задержка",
+"uk": "затримка"
+},
+"d": {
+"tr": "Bir şeyin planlanandan geç olduğu süre.",
+"es": "Tiempo en que algo llega más tarde de lo previsto.",
+"pt": "Tempo em que algo chega mais tarde que o planejado.",
+"de": "Zeit, um die etwas später ist als geplant.",
+"ru": "Время, на которое что-то опаздывает.",
+"uk": "Час, на який щось запізнюється."
+},
+"e": "⏳",
+"c": "publicTransport"
+},
+{
+"id": "a2-principal",
+"w": "principal",
+"ipa": "ˈprɪn.sə.pəl",
+"pos": "n",
+"lvl": "A2",
+"def": "The head of a school.",
+"ex": "The principal wants to see your parents.",
+"m": {
+"tr": "okul müdürü",
+"es": "director (de escuela)",
+"pt": "diretor (de escola)",
+"de": "Schulleiter",
+"ru": "директор школы",
+"uk": "директор школи"
+},
+"d": {
+"tr": "Bir okulun başındaki kişi.",
+"es": "La persona que dirige una escuela.",
+"pt": "A pessoa que dirige uma escola.",
+"de": "Die Person, die eine Schule leitet.",
+"ru": "Человек, который руководит школой.",
+"uk": "Людина, яка керує школою."
+},
+"e": "👩‍💼",
+"c": "atSchool"
+},
+{
+"id": "a2-classroom",
+"w": "classroom",
+"ipa": "ˈklɑːs.ruːm",
+"pos": "n",
+"lvl": "A2",
+"def": "A room where students have lessons.",
+"ex": "Our classroom is on the second floor.",
+"m": {
+"tr": "sınıf (oda)",
+"es": "aula (sala)",
+"pt": "sala de aula",
+"de": "Klassenzimmer",
+"ru": "классная комната",
+"uk": "клас (кімната)"
+},
+"d": {
+"tr": "Öğrencilerin ders gördüğü oda.",
+"es": "Sala donde los alumnos tienen clase.",
+"pt": "Sala onde os alunos têm aula.",
+"de": "Raum, in dem Schüler Unterricht haben.",
+"ru": "Комната, где у учеников уроки.",
+"uk": "Кімната, де в учнів уроки."
+},
+"e": "🏫",
+"c": "atSchool"
+},
+{
+"id": "a2-break-time",
+"w": "break time",
+"ipa": "ˈbreɪk ˌtaɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "The short free time between lessons.",
+"ex": "We play football at break time.",
+"m": {
+"tr": "teneffüs",
+"es": "recreo",
+"pt": "recreio",
+"de": "Pause (Schule)",
+"ru": "перемена",
+"uk": "перерва"
+},
+"d": {
+"tr": "Dersler arasındaki kısa serbest zaman.",
+"es": "El tiempo libre corto entre clases.",
+"pt": "O tempo livre curto entre as aulas.",
+"de": "Die kurze freie Zeit zwischen den Stunden.",
+"ru": "Короткое свободное время между уроками.",
+"uk": "Короткий вільний час між уроками."
+},
+"e": "🛝",
+"c": "atSchool"
+},
+{
+"id": "a2-uniform",
+"w": "uniform",
+"ipa": "ˈjuː.nɪ.fɔːm",
+"pos": "n",
+"lvl": "A2",
+"def": "Special clothes that all students or workers wear.",
+"ex": "Students wear a blue uniform.",
+"m": {
+"tr": "üniforma, forma",
+"es": "uniforme",
+"pt": "uniforme",
+"de": "Uniform",
+"ru": "форма (одежда)",
+"uk": "форма (одяг)"
+},
+"d": {
+"tr": "Tüm öğrencilerin ya da çalışanların giydiği özel giysi.",
+"es": "Ropa especial que llevan todos los alumnos o trabajadores.",
+"pt": "Roupa especial que todos os alunos ou trabalhadores usam.",
+"de": "Besondere Kleidung, die alle Schüler oder Mitarbeiter tragen.",
+"ru": "Особая одежда, которую носят все ученики или работники.",
+"uk": "Особливий одяг, який носять усі учні чи працівники."
+},
+"e": "👔",
+"c": "atSchool"
+},
+{
+"id": "a2-report-card",
+"w": "report card",
+"ipa": "rɪˈpɔːt ˌkɑːd",
+"pos": "n",
+"lvl": "A2",
+"def": "A paper with a student's marks.",
+"ex": "My report card has all A's.",
+"m": {
+"tr": "karne",
+"es": "boletín de notas",
+"pt": "boletim escolar",
+"de": "Zeugnis",
+"ru": "табель успеваемости",
+"uk": "табель успішності"
+},
+"d": {
+"tr": "Bir öğrencinin notlarının yazılı olduğu kâğıt.",
+"es": "Papel con las notas de un alumno.",
+"pt": "Papel com as notas de um aluno.",
+"de": "Papier mit den Noten eines Schülers.",
+"ru": "Бумага с оценками ученика.",
+"uk": "Папір з оцінками учня."
+},
+"e": "📊",
+"c": "atSchool"
+},
+{
+"id": "a2-absent",
+"w": "absent",
+"ipa": "ˈæb.sənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not at school or work.",
+"ex": "Ali was absent yesterday.",
+"m": {
+"tr": "devamsız, gelmemiş",
+"es": "ausente",
+"pt": "ausente",
+"de": "abwesend",
+"ru": "отсутствующий",
+"uk": "відсутній"
+},
+"d": {
+"tr": "Okulda ya da işte olmayan.",
+"es": "Que no está en la escuela o el trabajo.",
+"pt": "Que não está na escola ou no trabalho.",
+"de": "Nicht in der Schule oder bei der Arbeit.",
+"ru": "Не находящийся в школе или на работе.",
+"uk": "Той, кого немає в школі чи на роботі."
+},
+"e": "🚫",
+"c": "atSchool"
+},
+{
+"id": "a2-parent-teacher-meeting",
+"w": "parent-teacher meeting",
+"ipa": "ˌpeə.rənt ˈtiː.tʃər ˌmiː.tɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "A meeting where parents and teachers talk about a student.",
+"ex": "The parent-teacher meeting is on Thursday.",
+"m": {
+"tr": "veli toplantısı",
+"es": "reunión de padres",
+"pt": "reunião de pais",
+"de": "Elternabend",
+"ru": "родительское собрание",
+"uk": "батьківські збори"
+},
+"d": {
+"tr": "Velilerle öğretmenlerin bir öğrenci hakkında konuştuğu toplantı.",
+"es": "Reunión donde padres y profesores hablan de un alumno.",
+"pt": "Reunião onde pais e professores falam sobre um aluno.",
+"de": "Treffen, bei dem Eltern und Lehrer über ein Kind sprechen.",
+"ru": "Встреча, где родители и учителя говорят об ученике.",
+"uk": "Зустріч, де батьки й учителі говорять про учня."
+},
+"e": "👨‍👩‍👦",
+"c": "atSchool"
+},
+{
+"id": "a2-canteen",
+"w": "canteen",
+"ipa": "kænˈtiːn",
+"pos": "n",
+"lvl": "A2",
+"def": "A place in a school or office where you can buy food.",
+"ex": "We eat lunch in the canteen.",
+"m": {
+"tr": "yemekhane, kantin",
+"es": "comedor",
+"pt": "cantina",
+"de": "Kantine",
+"ru": "столовая",
+"uk": "їдальня"
+},
+"d": {
+"tr": "Okulda ya da ofiste yemek alabileceğin yer.",
+"es": "Lugar de la escuela u oficina donde compras comida.",
+"pt": "Lugar na escola ou escritório onde você compra comida.",
+"de": "Ort in Schule oder Büro, an dem man Essen kaufen kann.",
+"ru": "Место в школе или офисе, где можно купить еду.",
+"uk": "Місце в школі чи офісі, де можна купити їжу."
+},
+"e": "🍱",
+"c": "atSchool"
 }
 ]

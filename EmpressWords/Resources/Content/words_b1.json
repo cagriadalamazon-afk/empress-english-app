@@ -2482,5 +2482,1085 @@
 },
 "e": "📺",
 "c": "bills"
+},
+{
+"id": "b1-driving-test",
+"w": "driving test",
+"ipa": "ˈdraɪ.vɪŋ ˌtest",
+"pos": "n",
+"lvl": "B1",
+"def": "The test you take to get a driving licence.",
+"ex": "I passed my driving test the first time!",
+"m": {
+"tr": "direksiyon sınavı",
+"es": "examen práctico de conducir",
+"pt": "exame prático de direção",
+"de": "Fahrprüfung",
+"ru": "экзамен по вождению",
+"uk": "іспит з водіння"
+},
+"d": {
+"tr": "Ehliyet almak için girdiğin sınav.",
+"es": "El examen que haces para sacar el carné de conducir.",
+"pt": "A prova que você faz para tirar a carteira de motorista.",
+"de": "Die Prüfung, die man für den Führerschein macht.",
+"ru": "Экзамен, который сдают, чтобы получить права.",
+"uk": "Іспит, який складають, щоб отримати права."
+},
+"e": "🚗",
+"c": "license"
+},
+{
+"id": "b1-learner-s-permit",
+"w": "learner's permit",
+"ipa": "ˈlɜː.nəz ˌpɜː.mɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A paper that lets you practise driving with a teacher.",
+"ex": "You need a learner's permit before driving lessons.",
+"m": {
+"tr": "öğrenci sürücü izni",
+"es": "permiso de aprendizaje",
+"pt": "licença de aprendiz",
+"de": "Lernführerschein",
+"ru": "ученическое разрешение на вождение",
+"uk": "учнівський дозвіл на водіння"
+},
+"d": {
+"tr": "Bir öğretmenle araba kullanmayı denemene izin veren belge.",
+"es": "Papel que te deja practicar la conducción con un profesor.",
+"pt": "Documento que permite praticar direção com um instrutor.",
+"de": "Papier, mit dem man mit einem Lehrer Fahren üben darf.",
+"ru": "Документ, который позволяет учиться водить с инструктором.",
+"uk": "Документ, що дозволяє вчитися водити з інструктором."
+},
+"e": "🔰",
+"c": "license"
+},
+{
+"id": "b1-driving-lesson",
+"w": "driving lesson",
+"ipa": "ˈdraɪ.vɪŋ ˌles.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A lesson where you learn to drive.",
+"ex": "I have a driving lesson every Saturday.",
+"m": {
+"tr": "direksiyon dersi",
+"es": "clase de conducir",
+"pt": "aula de direção",
+"de": "Fahrstunde",
+"ru": "урок вождения",
+"uk": "урок водіння"
+},
+"d": {
+"tr": "Araba kullanmayı öğrendiğin ders.",
+"es": "Clase en la que aprendes a conducir.",
+"pt": "Aula em que você aprende a dirigir.",
+"de": "Stunde, in der man Autofahren lernt.",
+"ru": "Урок, на котором учатся водить.",
+"uk": "Урок, на якому вчаться водити."
+},
+"e": "🧑‍🏫",
+"c": "license"
+},
+{
+"id": "b1-theory-test",
+"w": "theory test",
+"ipa": "ˈθɪə.ri ˌtest",
+"pos": "n",
+"lvl": "B1",
+"def": "A written test about road rules.",
+"ex": "Study the road signs for the theory test.",
+"m": {
+"tr": "teorik sınav",
+"es": "examen teórico",
+"pt": "prova teórica",
+"de": "Theorieprüfung",
+"ru": "теоретический экзамен",
+"uk": "теоретичний іспит"
+},
+"d": {
+"tr": "Trafik kuralları hakkında yazılı sınav.",
+"es": "Examen escrito sobre las normas de tráfico.",
+"pt": "Prova escrita sobre as regras de trânsito.",
+"de": "Schriftliche Prüfung über Verkehrsregeln.",
+"ru": "Письменный экзамен по правилам дорожного движения.",
+"uk": "Письмовий іспит із правил дорожнього руху."
+},
+"e": "📝",
+"c": "license"
+},
+{
+"id": "b1-driving-instructor",
+"w": "driving instructor",
+"ipa": "ˈdraɪ.vɪŋ ɪnˌstrʌk.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who teaches people to drive.",
+"ex": "My driving instructor is very patient.",
+"m": {
+"tr": "direksiyon hocası",
+"es": "profesor de autoescuela",
+"pt": "instrutor de direção",
+"de": "Fahrlehrer",
+"ru": "инструктор по вождению",
+"uk": "інструктор з водіння"
+},
+"d": {
+"tr": "İnsanlara araba kullanmayı öğreten kişi.",
+"es": "Persona que enseña a conducir.",
+"pt": "Pessoa que ensina a dirigir.",
+"de": "Person, die anderen das Autofahren beibringt.",
+"ru": "Человек, который учит водить машину.",
+"uk": "Людина, яка вчить водити машину."
+},
+"e": "👨‍🏫",
+"c": "license"
+},
+{
+"id": "b1-parallel-parking",
+"w": "parallel parking",
+"ipa": "ˌpær.ə.lel ˈpɑː.kɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Parking your car in a line with other cars next to the road.",
+"ex": "Parallel parking is the hardest part of the test.",
+"m": {
+"tr": "paralel park",
+"es": "aparcamiento en línea",
+"pt": "baliza",
+"de": "Einparken (längs)",
+"ru": "параллельная парковка",
+"uk": "паралельне паркування"
+},
+"d": {
+"tr": "Arabanı yolun kenarında diğer arabalarla aynı sıraya park etmek.",
+"es": "Aparcar el coche en fila con otros junto a la acera.",
+"pt": "Estacionar o carro alinhado com outros na beira da rua.",
+"de": "Das Auto in einer Reihe mit anderen am Straßenrand parken.",
+"ru": "Парковка в ряд с другими машинами у края дороги.",
+"uk": "Паркування в ряд з іншими машинами біля краю дороги."
+},
+"e": "🅿️",
+"c": "license"
+},
+{
+"id": "b1-reverse",
+"w": "reverse",
+"ipa": "rɪˈvɜːs",
+"pos": "v",
+"lvl": "B1",
+"def": "To drive a car backwards.",
+"ex": "Look behind you when you reverse.",
+"m": {
+"tr": "geri gitmek (araçla)",
+"es": "dar marcha atrás",
+"pt": "dar ré",
+"de": "rückwärts fahren",
+"ru": "сдавать назад",
+"uk": "здавати назад"
+},
+"d": {
+"tr": "Arabayı geriye doğru sürmek.",
+"es": "Conducir un coche hacia atrás.",
+"pt": "Dirigir um carro para trás.",
+"de": "Ein Auto rückwärts fahren.",
+"ru": "Вести машину задним ходом.",
+"uk": "Вести машину заднім ходом."
+},
+"e": "⏪",
+"c": "license"
+},
+{
+"id": "b1-pass-a-test",
+"w": "pass a test",
+"ipa": "ˌpɑːs ə ˈtest",
+"pos": "phr",
+"lvl": "B1",
+"def": "To be successful in a test.",
+"ex": "You need 80% to pass the test.",
+"m": {
+"tr": "sınavı geçmek",
+"es": "aprobar un examen",
+"pt": "passar numa prova",
+"de": "eine Prüfung bestehen",
+"ru": "сдать экзамен",
+"uk": "скласти іспит"
+},
+"d": {
+"tr": "Bir sınavda başarılı olmak.",
+"es": "Tener éxito en un examen.",
+"pt": "Ter sucesso numa prova.",
+"de": "In einer Prüfung erfolgreich sein.",
+"ru": "Успешно пройти экзамен.",
+"uk": "Успішно пройти іспит."
+},
+"e": "✅",
+"c": "license"
+},
+{
+"id": "b1-bank-account",
+"w": "bank account",
+"ipa": "ˈbæŋk əˌkaʊnt",
+"pos": "n",
+"lvl": "B1",
+"def": "An arrangement where a bank keeps your money for you.",
+"ex": "I opened a bank account today.",
+"m": {
+"tr": "banka hesabı",
+"es": "cuenta bancaria",
+"pt": "conta bancária",
+"de": "Bankkonto",
+"ru": "банковский счёт",
+"uk": "банківський рахунок"
+},
+"d": {
+"tr": "Bankanın paranı senin için sakladığı düzenleme.",
+"es": "Acuerdo por el que un banco guarda tu dinero.",
+"pt": "Acordo em que um banco guarda seu dinheiro.",
+"de": "Vereinbarung, bei der eine Bank dein Geld aufbewahrt.",
+"ru": "Договорённость, что банк хранит твои деньги.",
+"uk": "Домовленість, що банк зберігає твої гроші."
+},
+"e": "🏦",
+"c": "bank"
+},
+{
+"id": "b1-deposit",
+"w": "deposit",
+"ipa": "dɪˈpɒz.ɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "To put money into a bank account.",
+"ex": "I deposit my salary every month.",
+"m": {
+"tr": "para yatırmak",
+"es": "ingresar dinero",
+"pt": "depositar",
+"de": "einzahlen",
+"ru": "вносить (деньги)",
+"uk": "вносити (гроші)"
+},
+"d": {
+"tr": "Banka hesabına para koymak.",
+"es": "Poner dinero en una cuenta bancaria.",
+"pt": "Colocar dinheiro numa conta bancária.",
+"de": "Geld auf ein Bankkonto bringen.",
+"ru": "Класть деньги на банковский счёт.",
+"uk": "Класти гроші на банківський рахунок."
+},
+"e": "📥",
+"c": "bank"
+},
+{
+"id": "b1-withdraw",
+"w": "withdraw",
+"ipa": "wɪðˈdrɔː",
+"pos": "v",
+"lvl": "B1",
+"def": "To take money out of a bank account.",
+"ex": "I want to withdraw 500 lira.",
+"m": {
+"tr": "para çekmek",
+"es": "retirar dinero",
+"pt": "sacar dinheiro",
+"de": "abheben",
+"ru": "снимать (деньги)",
+"uk": "знімати (гроші)"
+},
+"d": {
+"tr": "Banka hesabından para almak.",
+"es": "Sacar dinero de una cuenta bancaria.",
+"pt": "Tirar dinheiro de uma conta bancária.",
+"de": "Geld von einem Bankkonto nehmen.",
+"ru": "Брать деньги с банковского счёта.",
+"uk": "Брати гроші з банківського рахунку."
+},
+"e": "📤",
+"c": "bank"
+},
+{
+"id": "b1-cash-machine",
+"w": "cash machine",
+"ipa": "ˈkæʃ məˌʃiːn",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine in the street where you get money with your card.",
+"ex": "Is there a cash machine near here?",
+"m": {
+"tr": "bankamatik, ATM",
+"es": "cajero automático",
+"pt": "caixa eletrônico",
+"de": "Geldautomat",
+"ru": "банкомат",
+"uk": "банкомат"
+},
+"d": {
+"tr": "Kartınla para aldığın sokaktaki makine.",
+"es": "Máquina en la calle donde sacas dinero con la tarjeta.",
+"pt": "Máquina na rua onde você saca dinheiro com o cartão.",
+"de": "Automat auf der Straße, an dem man mit Karte Geld bekommt.",
+"ru": "Уличный автомат, где по карте получают деньги.",
+"uk": "Вуличний автомат, де за карткою отримують гроші."
+},
+"e": "🏧",
+"c": "bank"
+},
+{
+"id": "b1-pin",
+"w": "PIN",
+"ipa": "pɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A secret number you use with your bank card.",
+"ex": "Never tell anyone your PIN.",
+"m": {
+"tr": "şifre (kart)",
+"es": "PIN",
+"pt": "senha do cartão",
+"de": "PIN",
+"ru": "ПИН-код",
+"uk": "ПІН-код"
+},
+"d": {
+"tr": "Banka kartınla kullandığın gizli numara.",
+"es": "Número secreto que usas con tu tarjeta bancaria.",
+"pt": "Número secreto que você usa com o cartão do banco.",
+"de": "Geheime Nummer für die Bankkarte.",
+"ru": "Секретный номер для банковской карты.",
+"uk": "Секретний номер для банківської картки."
+},
+"e": "🔢",
+"c": "bank"
+},
+{
+"id": "b1-balance",
+"w": "balance",
+"ipa": "ˈbæl.əns",
+"pos": "n",
+"lvl": "B1",
+"def": "The amount of money in your bank account.",
+"ex": "Check your balance on the app.",
+"m": {
+"tr": "bakiye",
+"es": "saldo",
+"pt": "saldo",
+"de": "Kontostand",
+"ru": "баланс счёта",
+"uk": "баланс рахунку"
+},
+"d": {
+"tr": "Banka hesabındaki para miktarı.",
+"es": "La cantidad de dinero en tu cuenta.",
+"pt": "A quantidade de dinheiro na sua conta.",
+"de": "Wie viel Geld auf dem Konto ist.",
+"ru": "Сколько денег на твоём счёте.",
+"uk": "Скільки грошей на твоєму рахунку."
+},
+"e": "⚖️",
+"c": "bank"
+},
+{
+"id": "b1-transfer",
+"w": "transfer",
+"ipa": "trænsˈfɜːr",
+"pos": "v",
+"lvl": "B1",
+"def": "To send money from one account to another.",
+"ex": "I'll transfer the rent to your account.",
+"m": {
+"tr": "havale etmek",
+"es": "transferir",
+"pt": "transferir",
+"de": "überweisen",
+"ru": "переводить (деньги)",
+"uk": "переказувати (гроші)"
+},
+"d": {
+"tr": "Bir hesaptan diğerine para göndermek.",
+"es": "Enviar dinero de una cuenta a otra.",
+"pt": "Enviar dinheiro de uma conta para outra.",
+"de": "Geld von einem Konto auf ein anderes schicken.",
+"ru": "Отправлять деньги с одного счёта на другой.",
+"uk": "Надсилати гроші з одного рахунку на інший."
+},
+"e": "💸",
+"c": "bank"
+},
+{
+"id": "b1-loan",
+"w": "loan",
+"ipa": "ləʊn",
+"pos": "n",
+"lvl": "B1",
+"def": "Money that a bank lends you and you pay back later.",
+"ex": "They got a loan to buy a house.",
+"m": {
+"tr": "kredi, borç",
+"es": "préstamo",
+"pt": "empréstimo",
+"de": "Kredit",
+"ru": "кредит, заём",
+"uk": "кредит, позика"
+},
+"d": {
+"tr": "Bankanın sana verdiği ve sonra geri ödediğin para.",
+"es": "Dinero que te presta el banco y que devuelves después.",
+"pt": "Dinheiro que o banco te empresta e você devolve depois.",
+"de": "Geld, das die Bank dir leiht und das du später zurückzahlst.",
+"ru": "Деньги, которые банк даёт в долг, а ты потом возвращаешь.",
+"uk": "Гроші, які банк дає в борг, а ти згодом повертаєш."
+},
+"e": "🤝",
+"c": "bank"
+},
+{
+"id": "b1-town-hall",
+"w": "town hall",
+"ipa": "ˌtaʊn ˈhɔːl",
+"pos": "n",
+"lvl": "B1",
+"def": "The building where the local government works.",
+"ex": "You can get the form at the town hall.",
+"m": {
+"tr": "belediye binası",
+"es": "ayuntamiento",
+"pt": "prefeitura",
+"de": "Rathaus",
+"ru": "мэрия",
+"uk": "міськрада"
+},
+"d": {
+"tr": "Yerel yönetimin çalıştığı bina.",
+"es": "El edificio donde trabaja el gobierno local.",
+"pt": "O prédio onde trabalha o governo local.",
+"de": "Das Gebäude, in dem die Stadtverwaltung arbeitet.",
+"ru": "Здание, где работает местная власть.",
+"uk": "Будівля, де працює місцева влада."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b1-recycling",
+"w": "recycling",
+"ipa": "ˌriːˈsaɪ.klɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Using old paper, glass and plastic again.",
+"ex": "Put bottles in the recycling bin.",
+"m": {
+"tr": "geri dönüşüm",
+"es": "reciclaje",
+"pt": "reciclagem",
+"de": "Recycling",
+"ru": "переработка отходов",
+"uk": "переробка відходів"
+},
+"d": {
+"tr": "Eski kâğıt, cam ve plastiği yeniden kullanmak.",
+"es": "Usar otra vez papel, vidrio y plástico viejos.",
+"pt": "Usar de novo papel, vidro e plástico velhos.",
+"de": "Altes Papier, Glas und Plastik wiederverwenden.",
+"ru": "Повторное использование старой бумаги, стекла и пластика.",
+"uk": "Повторне використання старого паперу, скла й пластику."
+},
+"e": "♻️",
+"c": "townServices"
+},
+{
+"id": "b1-rubbish-collection",
+"w": "rubbish collection",
+"ipa": "ˈrʌb.ɪʃ kəˌlek.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "When the town takes away your rubbish.",
+"ex": "Rubbish collection is on Tuesday mornings.",
+"m": {
+"tr": "çöp toplama",
+"es": "recogida de basura",
+"pt": "coleta de lixo",
+"de": "Müllabfuhr",
+"ru": "вывоз мусора",
+"uk": "вивезення сміття"
+},
+"d": {
+"tr": "Belediyenin çöpünü alıp götürmesi.",
+"es": "Cuando el ayuntamiento se lleva tu basura.",
+"pt": "Quando a prefeitura recolhe seu lixo.",
+"de": "Wenn die Stadt deinen Müll abholt.",
+"ru": "Когда город забирает твой мусор.",
+"uk": "Коли місто забирає твоє сміття."
+},
+"e": "🗑️",
+"c": "townServices"
+},
+{
+"id": "b1-library-card",
+"w": "library card",
+"ipa": "ˈlaɪ.brər.i ˌkɑːd",
+"pos": "n",
+"lvl": "B1",
+"def": "A card that lets you borrow books from a library.",
+"ex": "You need a library card to borrow books.",
+"m": {
+"tr": "kütüphane kartı",
+"es": "carné de biblioteca",
+"pt": "cartão da biblioteca",
+"de": "Bibliotheksausweis",
+"ru": "читательский билет",
+"uk": "читацький квиток"
+},
+"d": {
+"tr": "Kütüphaneden kitap ödünç almanı sağlayan kart.",
+"es": "Tarjeta para tomar libros prestados en la biblioteca.",
+"pt": "Cartão para pegar livros emprestados na biblioteca.",
+"de": "Karte, mit der man Bücher in der Bibliothek ausleihen kann.",
+"ru": "Карта, по которой берут книги в библиотеке.",
+"uk": "Картка, за якою беруть книжки в бібліотеці."
+},
+"e": "📇",
+"c": "townServices"
+},
+{
+"id": "b1-parking-permit",
+"w": "parking permit",
+"ipa": "ˈpɑː.kɪŋ ˌpɜː.mɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A paper that lets you park in a certain area.",
+"ex": "Residents need a parking permit.",
+"m": {
+"tr": "park izni",
+"es": "permiso de aparcamiento",
+"pt": "autorização de estacionamento",
+"de": "Parkausweis",
+"ru": "разрешение на парковку",
+"uk": "дозвіл на паркування"
+},
+"d": {
+"tr": "Belirli bir bölgeye park etmene izin veren belge.",
+"es": "Papel que te deja aparcar en una zona concreta.",
+"pt": "Documento que permite estacionar numa certa área.",
+"de": "Papier, das Parken in einem bestimmten Gebiet erlaubt.",
+"ru": "Документ, разрешающий парковку в определённом районе.",
+"uk": "Документ, що дозволяє паркуватися в певному районі."
+},
+"e": "🅿️",
+"c": "townServices"
+},
+{
+"id": "b1-council",
+"w": "council",
+"ipa": "ˈkaʊn.səl",
+"pos": "n",
+"lvl": "B1",
+"def": "The group of people who run a town or city.",
+"ex": "The council is building a new park.",
+"m": {
+"tr": "belediye meclisi",
+"es": "consejo municipal",
+"pt": "câmara municipal",
+"de": "Gemeinderat",
+"ru": "городской совет",
+"uk": "міська рада"
+},
+"d": {
+"tr": "Bir kasabayı ya da şehri yöneten grup.",
+"es": "El grupo de personas que gobierna un pueblo o ciudad.",
+"pt": "O grupo de pessoas que administra uma cidade.",
+"de": "Die Gruppe von Menschen, die eine Stadt verwaltet.",
+"ru": "Группа людей, которые управляют городом.",
+"uk": "Група людей, які керують містом."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b1-community-centre",
+"w": "community centre",
+"ipa": "kəˈmjuː.nə.ti ˌsen.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A building where local people meet and take classes.",
+"ex": "There are free English classes at the community centre.",
+"m": {
+"tr": "halk merkezi",
+"es": "centro comunitario",
+"pt": "centro comunitário",
+"de": "Gemeindezentrum",
+"ru": "культурный центр района",
+"uk": "громадський центр"
+},
+"d": {
+"tr": "Mahalle halkının buluştuğu ve kurs aldığı bina.",
+"es": "Edificio donde la gente del barrio se reúne y toma clases.",
+"pt": "Prédio onde os moradores se encontram e fazem cursos.",
+"de": "Gebäude, in dem sich Leute aus der Gegend treffen und Kurse besuchen.",
+"ru": "Здание, где местные жители встречаются и ходят на занятия.",
+"uk": "Будівля, де місцеві мешканці зустрічаються й відвідують заняття."
+},
+"e": "🏘️",
+"c": "townServices"
+},
+{
+"id": "b1-register",
+"w": "register",
+"ipa": "ˈredʒ.ɪ.stər",
+"pos": "v",
+"lvl": "B1",
+"def": "To put your name on an official list.",
+"ex": "You must register with a local doctor.",
+"m": {
+"tr": "kayıt olmak",
+"es": "inscribirse",
+"pt": "registrar-se",
+"de": "sich anmelden",
+"ru": "регистрироваться",
+"uk": "реєструватися"
+},
+"d": {
+"tr": "Adını resmî bir listeye yazdırmak.",
+"es": "Poner tu nombre en una lista oficial.",
+"pt": "Colocar seu nome numa lista oficial.",
+"de": "Seinen Namen in eine offizielle Liste eintragen.",
+"ru": "Вносить своё имя в официальный список.",
+"uk": "Вносити своє ім'я до офіційного списку."
+},
+"e": "🗒️",
+"c": "townServices"
+},
+{
+"id": "b1-counsellor",
+"w": "counsellor",
+"ipa": "ˈkaʊn.səl.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to listen and give advice about problems.",
+"ex": "The school counsellor helped me a lot.",
+"m": {
+"tr": "danışman, rehber öğretmen",
+"es": "orientador, consejero",
+"pt": "conselheiro",
+"de": "Berater",
+"ru": "психолог-консультант",
+"uk": "психолог-консультант"
+},
+"d": {
+"tr": "İşi sorunlar hakkında dinlemek ve tavsiye vermek olan kişi.",
+"es": "Persona que escucha y aconseja sobre problemas.",
+"pt": "Pessoa que escuta e aconselha sobre problemas.",
+"de": "Person, die zuhört und bei Problemen berät.",
+"ru": "Человек, который выслушивает и советует при проблемах.",
+"uk": "Людина, яка вислуховує й радить у разі проблем."
+},
+"e": "🗣️",
+"c": "support"
+},
+{
+"id": "b1-social-worker",
+"w": "social worker",
+"ipa": "ˈsəʊ.ʃəl ˌwɜː.kər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to help families with problems.",
+"ex": "A social worker visited the family.",
+"m": {
+"tr": "sosyal hizmet uzmanı",
+"es": "trabajador social",
+"pt": "assistente social",
+"de": "Sozialarbeiter",
+"ru": "социальный работник",
+"uk": "соціальний працівник"
+},
+"d": {
+"tr": "İşi sorunlu ailelere yardım etmek olan kişi.",
+"es": "Persona que ayuda a familias con problemas.",
+"pt": "Pessoa que ajuda famílias com problemas.",
+"de": "Person, die Familien mit Problemen hilft.",
+"ru": "Человек, который помогает семьям с проблемами.",
+"uk": "Людина, яка допомагає родинам із проблемами."
+},
+"e": "🤝",
+"c": "support"
+},
+{
+"id": "b1-helpline",
+"w": "helpline",
+"ipa": "ˈhelp.laɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A phone number you can call for help or advice.",
+"ex": "Call the helpline if you need to talk.",
+"m": {
+"tr": "yardım hattı",
+"es": "línea de ayuda",
+"pt": "linha de apoio",
+"de": "Hilfetelefon",
+"ru": "горячая линия",
+"uk": "гаряча лінія"
+},
+"d": {
+"tr": "Yardım ya da tavsiye için arayabileceğin telefon numarası.",
+"es": "Número al que llamas para pedir ayuda o consejo.",
+"pt": "Número para ligar e pedir ajuda ou conselho.",
+"de": "Telefonnummer für Hilfe oder Rat.",
+"ru": "Номер, по которому звонят за помощью или советом.",
+"uk": "Номер, за яким телефонують по допомогу чи пораду."
+},
+"e": "☎️",
+"c": "support"
+},
+{
+"id": "b1-interpreter",
+"w": "interpreter",
+"ipa": "ɪnˈtɜː.prɪ.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who changes spoken words into another language.",
+"ex": "The hospital gave us an interpreter.",
+"m": {
+"tr": "tercüman",
+"es": "intérprete",
+"pt": "intérprete",
+"de": "Dolmetscher",
+"ru": "устный переводчик",
+"uk": "усний перекладач"
+},
+"d": {
+"tr": "Konuşulanları başka bir dile çeviren kişi.",
+"es": "Persona que pasa lo que se dice a otro idioma.",
+"pt": "Pessoa que passa o que se fala para outra língua.",
+"de": "Person, die Gesprochenes in eine andere Sprache überträgt.",
+"ru": "Человек, который переводит речь на другой язык.",
+"uk": "Людина, яка перекладає мовлення іншою мовою."
+},
+"e": "🗨️",
+"c": "support"
+},
+{
+"id": "b1-volunteer",
+"w": "volunteer",
+"ipa": "ˌvɒl.ənˈtɪər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who works without pay to help others.",
+"ex": "She is a volunteer at the animal shelter.",
+"m": {
+"tr": "gönüllü",
+"es": "voluntario",
+"pt": "voluntário",
+"de": "Freiwilliger",
+"ru": "волонтёр",
+"uk": "волонтер"
+},
+"d": {
+"tr": "Başkalarına yardım etmek için para almadan çalışan kişi.",
+"es": "Persona que trabaja sin cobrar para ayudar a otros.",
+"pt": "Pessoa que trabalha sem pagamento para ajudar os outros.",
+"de": "Person, die ohne Bezahlung anderen hilft.",
+"ru": "Человек, который бесплатно помогает другим.",
+"uk": "Людина, яка безкоштовно допомагає іншим."
+},
+"e": "🙋",
+"c": "support"
+},
+{
+"id": "b1-charity",
+"w": "charity",
+"ipa": "ˈtʃær.ə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "An organisation that collects money to help people.",
+"ex": "We give old clothes to charity.",
+"m": {
+"tr": "hayır kurumu",
+"es": "organización benéfica",
+"pt": "instituição de caridade",
+"de": "Wohltätigkeitsorganisation",
+"ru": "благотворительная организация",
+"uk": "благодійна організація"
+},
+"d": {
+"tr": "İnsanlara yardım etmek için para toplayan kuruluş.",
+"es": "Organización que recoge dinero para ayudar a la gente.",
+"pt": "Organização que arrecada dinheiro para ajudar pessoas.",
+"de": "Organisation, die Geld sammelt, um Menschen zu helfen.",
+"ru": "Организация, которая собирает деньги, чтобы помогать людям.",
+"uk": "Організація, яка збирає гроші, щоб допомагати людям."
+},
+"e": "❤️",
+"c": "support"
+},
+{
+"id": "b1-food-bank",
+"w": "food bank",
+"ipa": "ˈfuːd ˌbæŋk",
+"pos": "n",
+"lvl": "B1",
+"def": "A place that gives free food to people who need it.",
+"ex": "The food bank opens on Mondays.",
+"m": {
+"tr": "gıda bankası",
+"es": "banco de alimentos",
+"pt": "banco de alimentos",
+"de": "Tafel",
+"ru": "продовольственный банк",
+"uk": "продовольчий банк"
+},
+"d": {
+"tr": "İhtiyacı olanlara ücretsiz yiyecek veren yer.",
+"es": "Lugar que da comida gratis a quien la necesita.",
+"pt": "Lugar que dá comida grátis a quem precisa.",
+"de": "Ort, der Bedürftigen kostenlos Essen gibt.",
+"ru": "Место, где нуждающимся бесплатно дают еду.",
+"uk": "Місце, де нужденним безкоштовно дають їжу."
+},
+"e": "🥫",
+"c": "support"
+},
+{
+"id": "b1-benefits",
+"w": "benefits",
+"ipa": "ˈben.ɪ.fɪts",
+"pos": "n",
+"lvl": "B1",
+"def": "Money from the government for people who need help.",
+"ex": "He gets benefits because he can't work.",
+"m": {
+"tr": "sosyal yardım",
+"es": "ayudas sociales",
+"pt": "benefícios sociais",
+"de": "Sozialleistungen",
+"ru": "социальные пособия",
+"uk": "соціальні виплати"
+},
+"d": {
+"tr": "Devletin yardıma ihtiyacı olanlara verdiği para.",
+"es": "Dinero del gobierno para quien necesita ayuda.",
+"pt": "Dinheiro do governo para quem precisa de ajuda.",
+"de": "Geld vom Staat für Menschen, die Hilfe brauchen.",
+"ru": "Деньги от государства для тех, кому нужна помощь.",
+"uk": "Гроші від держави для тих, кому потрібна допомога."
+},
+"e": "💷",
+"c": "support"
+},
+{
+"id": "b1-password",
+"w": "password",
+"ipa": "ˈpɑːs.wɜːd",
+"pos": "n",
+"lvl": "B1",
+"def": "A secret word you use to get into an account.",
+"ex": "Use a strong password.",
+"m": {
+"tr": "şifre, parola",
+"es": "contraseña",
+"pt": "senha",
+"de": "Passwort",
+"ru": "пароль",
+"uk": "пароль"
+},
+"d": {
+"tr": "Bir hesaba girmek için kullandığın gizli kelime.",
+"es": "Palabra secreta para entrar en una cuenta.",
+"pt": "Palavra secreta para entrar numa conta.",
+"de": "Geheimes Wort, um in ein Konto zu kommen.",
+"ru": "Секретное слово для входа в аккаунт.",
+"uk": "Секретне слово для входу в акаунт."
+},
+"e": "🔑",
+"c": "onlineSafety"
+},
+{
+"id": "b1-username",
+"w": "username",
+"ipa": "ˈjuː.zə.neɪm",
+"pos": "n",
+"lvl": "B1",
+"def": "The name you use to log in to a website.",
+"ex": "Enter your username and password.",
+"m": {
+"tr": "kullanıcı adı",
+"es": "nombre de usuario",
+"pt": "nome de usuário",
+"de": "Benutzername",
+"ru": "имя пользователя",
+"uk": "ім'я користувача"
+},
+"d": {
+"tr": "Bir siteye girmek için kullandığın ad.",
+"es": "El nombre que usas para entrar en una web.",
+"pt": "O nome que você usa para entrar num site.",
+"de": "Der Name, mit dem man sich auf einer Website anmeldet.",
+"ru": "Имя, которым входишь на сайт.",
+"uk": "Ім'я, яким входиш на сайт."
+},
+"e": "👤",
+"c": "onlineSafety"
+},
+{
+"id": "b1-privacy",
+"w": "privacy",
+"ipa": "ˈprɪv.ə.si",
+"pos": "n",
+"lvl": "B1",
+"def": "Keeping your personal life and information to yourself.",
+"ex": "Check your privacy settings.",
+"m": {
+"tr": "gizlilik",
+"es": "privacidad",
+"pt": "privacidade",
+"de": "Privatsphäre",
+"ru": "конфиденциальность",
+"uk": "конфіденційність"
+},
+"d": {
+"tr": "Özel hayatını ve bilgilerini kendine saklamak.",
+"es": "Guardar para ti tu vida y tus datos.",
+"pt": "Manter sua vida e seus dados para você.",
+"de": "Das eigene Leben und eigene Daten für sich behalten.",
+"ru": "Возможность держать личную жизнь и данные при себе.",
+"uk": "Можливість тримати особисте життя й дані при собі."
+},
+"e": "🕶️",
+"c": "onlineSafety"
+},
+{
+"id": "b1-scam",
+"w": "scam",
+"ipa": "skæm",
+"pos": "n",
+"lvl": "B1",
+"def": "A dishonest trick to get your money.",
+"ex": "That email is a scam, don't click the link.",
+"m": {
+"tr": "dolandırıcılık",
+"es": "estafa",
+"pt": "golpe",
+"de": "Betrug",
+"ru": "мошенничество",
+"uk": "шахрайство"
+},
+"d": {
+"tr": "Paranı almak için yapılan sahtekârca hile.",
+"es": "Engaño deshonesto para quitarte dinero.",
+"pt": "Truque desonesto para pegar seu dinheiro.",
+"de": "Unehrlicher Trick, um an dein Geld zu kommen.",
+"ru": "Нечестный трюк, чтобы забрать твои деньги.",
+"uk": "Нечесний трюк, щоб забрати твої гроші."
+},
+"e": "🎣",
+"c": "onlineSafety"
+},
+{
+"id": "b1-personal-data",
+"w": "personal data",
+"ipa": "ˌpɜː.sən.əl ˈdeɪ.tə",
+"pos": "n",
+"lvl": "B1",
+"def": "Information about you, like your name and address.",
+"ex": "Don't share personal data with strangers.",
+"m": {
+"tr": "kişisel veri",
+"es": "datos personales",
+"pt": "dados pessoais",
+"de": "persönliche Daten",
+"ru": "персональные данные",
+"uk": "персональні дані"
+},
+"d": {
+"tr": "Adın ve adresin gibi senin hakkındaki bilgiler.",
+"es": "Información sobre ti, como tu nombre y dirección.",
+"pt": "Informações sobre você, como nome e endereço.",
+"de": "Informationen über dich, wie Name und Adresse.",
+"ru": "Информация о тебе, например имя и адрес.",
+"uk": "Інформація про тебе, наприклад ім'я та адреса."
+},
+"e": "🗂️",
+"c": "onlineSafety"
+},
+{
+"id": "b1-log-in",
+"w": "log in",
+"ipa": "ˌlɒɡ ˈɪn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To enter your username and password to use a website.",
+"ex": "I can't log in to my account.",
+"m": {
+"tr": "giriş yapmak",
+"es": "iniciar sesión",
+"pt": "entrar (na conta)",
+"de": "sich einloggen",
+"ru": "войти в аккаунт",
+"uk": "увійти в акаунт"
+},
+"d": {
+"tr": "Bir siteyi kullanmak için kullanıcı adı ve şifreni girmek.",
+"es": "Escribir tu usuario y contraseña para usar una web.",
+"pt": "Digitar seu usuário e senha para usar um site.",
+"de": "Benutzername und Passwort eingeben, um eine Website zu nutzen.",
+"ru": "Ввести имя пользователя и пароль, чтобы пользоваться сайтом.",
+"uk": "Ввести ім'я користувача й пароль, щоб користуватися сайтом."
+},
+"e": "🔓",
+"c": "onlineSafety"
+},
+{
+"id": "b1-cyberbullying",
+"w": "cyberbullying",
+"ipa": "ˈsaɪ.bəˌbʊl.i.ɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Being cruel to someone on the internet.",
+"ex": "Tell a teacher about cyberbullying.",
+"m": {
+"tr": "siber zorbalık",
+"es": "ciberacoso",
+"pt": "cyberbullying",
+"de": "Cybermobbing",
+"ru": "кибербуллинг",
+"uk": "кібербулінг"
+},
+"d": {
+"tr": "İnternette birine acımasızca davranmak.",
+"es": "Ser cruel con alguien en internet.",
+"pt": "Ser cruel com alguém na internet.",
+"de": "Jemanden im Internet gemein behandeln.",
+"ru": "Жестокое обращение с кем-то в интернете.",
+"uk": "Жорстоке поводження з кимось в інтернеті."
+},
+"e": "📵",
+"c": "onlineSafety"
+},
+{
+"id": "b1-report",
+"w": "report",
+"ipa": "rɪˈpɔːt",
+"pos": "v",
+"lvl": "B1",
+"def": "To tell someone in charge about a problem.",
+"ex": "You can report the account to the app.",
+"m": {
+"tr": "bildirmek, ihbar etmek",
+"es": "denunciar",
+"pt": "denunciar",
+"de": "melden",
+"ru": "сообщать (о нарушении)",
+"uk": "повідомляти (про порушення)"
+},
+"d": {
+"tr": "Bir sorunu sorumlu birine söylemek.",
+"es": "Contar un problema a quien está a cargo.",
+"pt": "Contar um problema a quem é responsável.",
+"de": "Einer verantwortlichen Person ein Problem mitteilen.",
+"ru": "Сообщить о проблеме ответственному человеку.",
+"uk": "Повідомити про проблему відповідальну людину."
+},
+"e": "🚩",
+"c": "onlineSafety"
 }
 ]
