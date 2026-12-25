@@ -4345,5 +4345,572 @@
 },
 "e": "🔢",
 "c": "bank"
+},
+{
+"id": "b2-residence-permit",
+"w": "residence permit",
+"ipa": "ˈrez.ɪ.dəns ˌpɜr.mɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "An official document that lets you live in a country.",
+"ex": "She applied for a residence permit.",
+"m": {
+"tr": "oturma izni",
+"es": "permiso de residencia",
+"pt": "autorização de residência",
+"de": "Aufenthaltserlaubnis",
+"ru": "вид на жительство",
+"uk": "посвідка на проживання"
+},
+"d": {
+"tr": "Bir ülkede yaşamana izin veren resmî belge.",
+"es": "Documento oficial que te permite vivir en un país.",
+"pt": "Documento oficial que permite morar num país.",
+"de": "Offizielles Dokument, das das Wohnen in einem Land erlaubt.",
+"ru": "Официальный документ, разрешающий жить в стране.",
+"uk": "Офіційний документ, що дозволяє жити в країні."
+},
+"e": "🪪",
+"c": "townServices"
+},
+{
+"id": "b2-local-authority",
+"w": "local authority",
+"ipa": "ˌloʊ.kəl əˈθɔr.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "The organisation that runs services in an area.",
+"ex": "Contact the local authority about school places.",
+"m": {
+"tr": "yerel yönetim",
+"es": "autoridad local",
+"pt": "autoridade local",
+"de": "Kommunalbehörde",
+"ru": "местные органы власти",
+"uk": "місцева влада"
+},
+"d": {
+"tr": "Bir bölgedeki hizmetleri yürüten kuruluş.",
+"es": "La organización que gestiona los servicios de una zona.",
+"pt": "A organização que administra os serviços de uma área.",
+"de": "Behörde, die die Dienste in einem Gebiet leitet.",
+"ru": "Организация, управляющая услугами в районе.",
+"uk": "Організація, що керує послугами в районі."
+},
+"e": "🏢",
+"c": "townServices"
+},
+{
+"id": "b2-pothole",
+"w": "pothole",
+"ipa": "ˈpɑt.hoʊl",
+"pos": "n",
+"lvl": "B2",
+"def": "A hole in the surface of a road.",
+"ex": "My car hit a pothole.",
+"m": {
+"tr": "çukur (yolda)",
+"es": "bache",
+"pt": "buraco (na rua)",
+"de": "Schlagloch",
+"ru": "выбоина",
+"uk": "вибоїна"
+},
+"d": {
+"tr": "Yolun yüzeyindeki çukur.",
+"es": "Agujero en la superficie de la carretera.",
+"pt": "Buraco na superfície da estrada.",
+"de": "Loch in der Straßenoberfläche.",
+"ru": "Яма на поверхности дороги.",
+"uk": "Яма на поверхні дороги."
+},
+"e": "🕳️",
+"c": "townServices"
+},
+{
+"id": "b2-registry-office",
+"w": "registry office",
+"ipa": "ˈredʒ.ɪ.stri ˌɔ.fɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "An office where births, marriages and deaths are recorded.",
+"ex": "They got married at the registry office.",
+"m": {
+"tr": "nüfus müdürlüğü, nikâh dairesi",
+"es": "registro civil",
+"pt": "cartório",
+"de": "Standesamt",
+"ru": "загс",
+"uk": "РАЦС"
+},
+"d": {
+"tr": "Doğum, evlilik ve ölümlerin kaydedildiği daire.",
+"es": "Oficina donde se registran nacimientos, bodas y muertes.",
+"pt": "Cartório onde se registram nascimentos e casamentos.",
+"de": "Amt, das Geburten, Ehen und Todesfälle einträgt.",
+"ru": "Учреждение, где регистрируют рождения и браки.",
+"uk": "Установа, де реєструють народження й шлюби."
+},
+"e": "💒",
+"c": "townServices"
+},
+{
+"id": "b2-polling-station",
+"w": "polling station",
+"ipa": "ˈpoʊ.lɪŋ ˌsteɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "The place where people go to vote.",
+"ex": "The polling station is in the school.",
+"m": {
+"tr": "oy verme yeri, sandık",
+"es": "colegio electoral",
+"pt": "seção eleitoral",
+"de": "Wahllokal",
+"ru": "избирательный участок",
+"uk": "виборча дільниця"
+},
+"d": {
+"tr": "İnsanların oy vermeye gittiği yer.",
+"es": "El lugar donde la gente va a votar.",
+"pt": "O lugar onde as pessoas vão votar.",
+"de": "Der Ort, an dem man wählen geht.",
+"ru": "Место, куда люди приходят голосовать.",
+"uk": "Місце, куди люди приходять голосувати."
+},
+"e": "🗳️",
+"c": "townServices"
+},
+{
+"id": "b2-legal-aid",
+"w": "legal aid",
+"ipa": "ˌli.ɡəl ˈeɪd",
+"pos": "n",
+"lvl": "B2",
+"def": "Free help from a lawyer for people with little money.",
+"ex": "She got legal aid for her case.",
+"m": {
+"tr": "adli yardım",
+"es": "asistencia jurídica gratuita",
+"pt": "assistência jurídica gratuita",
+"de": "Prozesskostenhilfe",
+"ru": "бесплатная юридическая помощь",
+"uk": "безоплатна правова допомога"
+},
+"d": {
+"tr": "Az parası olanlara avukattan ücretsiz yardım.",
+"es": "Ayuda gratis de un abogado para quien tiene poco dinero.",
+"pt": "Ajuda grátis de advogado para quem tem pouco dinheiro.",
+"de": "Kostenlose Anwaltshilfe für Menschen mit wenig Geld.",
+"ru": "Бесплатная помощь юриста для малоимущих.",
+"uk": "Безоплатна допомога юриста для малозабезпечених."
+},
+"e": "⚖️",
+"c": "support"
+},
+{
+"id": "b2-disability",
+"w": "disability",
+"ipa": "ˌdɪs.əˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "A condition that makes some things harder to do.",
+"ex": "The building has access for people with disabilities.",
+"m": {
+"tr": "engellilik",
+"es": "discapacidad",
+"pt": "deficiência",
+"de": "Behinderung",
+"ru": "инвалидность",
+"uk": "інвалідність"
+},
+"d": {
+"tr": "Bazı şeyleri yapmayı zorlaştıran durum.",
+"es": "Condición que hace más difíciles algunas cosas.",
+"pt": "Condição que torna algumas coisas mais difíceis.",
+"de": "Zustand, der manche Dinge schwerer macht.",
+"ru": "Состояние, затрудняющее некоторые действия.",
+"uk": "Стан, що ускладнює деякі дії."
+},
+"e": "♿",
+"c": "support"
+},
+{
+"id": "b2-refugee",
+"w": "refugee",
+"ipa": "ˌref.juˈdʒi",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who has left their country because of war or danger.",
+"ex": "The city welcomed many refugees.",
+"m": {
+"tr": "mülteci",
+"es": "refugiado",
+"pt": "refugiado",
+"de": "Flüchtling",
+"ru": "беженец",
+"uk": "біженець"
+},
+"d": {
+"tr": "Savaş ya da tehlike yüzünden ülkesini terk eden kişi.",
+"es": "Persona que dejó su país por guerra o peligro.",
+"pt": "Pessoa que deixou seu país por guerra ou perigo.",
+"de": "Person, die wegen Krieg oder Gefahr ihr Land verlassen hat.",
+"ru": "Человек, покинувший страну из-за войны или опасности.",
+"uk": "Людина, що покинула країну через війну чи небезпеку."
+},
+"e": "🧳",
+"c": "support"
+},
+{
+"id": "b2-unemployment",
+"w": "unemployment",
+"ipa": "ˌʌn.ɪmˈplɔɪ.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "Not having a job.",
+"ex": "Unemployment is high in this region.",
+"m": {
+"tr": "işsizlik",
+"es": "desempleo",
+"pt": "desemprego",
+"de": "Arbeitslosigkeit",
+"ru": "безработица",
+"uk": "безробіття"
+},
+"d": {
+"tr": "İşi olmamak.",
+"es": "No tener trabajo.",
+"pt": "Não ter emprego.",
+"de": "Keine Arbeit haben.",
+"ru": "Отсутствие работы.",
+"uk": "Відсутність роботи."
+},
+"e": "📉",
+"c": "support"
+},
+{
+"id": "b2-mental-health",
+"w": "mental health",
+"ipa": "ˌmen.təl ˈhelθ",
+"pos": "n",
+"lvl": "B2",
+"def": "How healthy your mind and feelings are.",
+"ex": "Talking to friends is good for your mental health.",
+"m": {
+"tr": "ruh sağlığı",
+"es": "salud mental",
+"pt": "saúde mental",
+"de": "psychische Gesundheit",
+"ru": "психическое здоровье",
+"uk": "психічне здоров'я"
+},
+"d": {
+"tr": "Zihninin ve duygularının ne kadar sağlıklı olduğu.",
+"es": "Lo sanos que están tu mente y tus emociones.",
+"pt": "O quanto sua mente e emoções estão saudáveis.",
+"de": "Wie gesund Geist und Gefühle sind.",
+"ru": "Насколько здоровы ум и эмоции.",
+"uk": "Наскільки здорові розум та емоції."
+},
+"e": "🧠",
+"c": "support"
+},
+{
+"id": "b2-confidential",
+"w": "confidential",
+"ipa": "ˌkɑn.fəˈden.ʃəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Private and secret, not shared with others.",
+"ex": "Everything you tell us is confidential.",
+"m": {
+"tr": "gizli (kişisel)",
+"es": "confidencial",
+"pt": "confidencial",
+"de": "vertraulich",
+"ru": "конфиденциальный",
+"uk": "конфіденційний"
+},
+"d": {
+"tr": "Özel ve gizli, başkalarıyla paylaşılmayan.",
+"es": "Privado y secreto, no se comparte.",
+"pt": "Privado e secreto, não compartilhado.",
+"de": "Privat und geheim, nicht weitergegeben.",
+"ru": "Личный и секретный, не передаётся другим.",
+"uk": "Особистий і таємний, не передається іншим."
+},
+"e": "🤫",
+"c": "support"
+},
+{
+"id": "b2-firewall",
+"w": "firewall",
+"ipa": "ˈfaɪr.wɔl",
+"pos": "n",
+"lvl": "B2",
+"def": "A system that stops dangerous connections to a computer.",
+"ex": "The firewall blocked the attack.",
+"m": {
+"tr": "güvenlik duvarı",
+"es": "cortafuegos",
+"pt": "firewall",
+"de": "Firewall",
+"ru": "файрвол, брандмауэр",
+"uk": "файрвол, брандмауер"
+},
+"d": {
+"tr": "Bilgisayara tehlikeli bağlantıları engelleyen sistem.",
+"es": "Sistema que bloquea conexiones peligrosas al ordenador.",
+"pt": "Sistema que bloqueia conexões perigosas ao computador.",
+"de": "System, das gefährliche Verbindungen zum Computer stoppt.",
+"ru": "Система, блокирующая опасные подключения.",
+"uk": "Система, що блокує небезпечні підключення."
+},
+"e": "🧱",
+"c": "onlineSafety"
+},
+{
+"id": "b2-malware",
+"w": "malware",
+"ipa": "ˈmæl.wer",
+"pos": "n",
+"lvl": "B2",
+"def": "Software made to damage a computer or steal information.",
+"ex": "The fake app contained malware.",
+"m": {
+"tr": "kötü amaçlı yazılım",
+"es": "software malicioso",
+"pt": "malware",
+"de": "Schadsoftware",
+"ru": "вредоносная программа",
+"uk": "шкідлива програма"
+},
+"d": {
+"tr": "Bilgisayara zarar vermek ya da bilgi çalmak için yapılmış yazılım.",
+"es": "Programa hecho para dañar o robar información.",
+"pt": "Programa feito para danificar ou roubar informações.",
+"de": "Software, die schaden oder Daten stehlen soll.",
+"ru": "Программа для вреда или кражи данных.",
+"uk": "Програма для шкоди чи крадіжки даних."
+},
+"e": "☠️",
+"c": "onlineSafety"
+},
+{
+"id": "b2-undergraduate",
+"w": "undergraduate",
+"ipa": "ˌʌn.dərˈɡrædʒ.u.ət",
+"pos": "n",
+"lvl": "B2",
+"def": "A university student studying for a first degree.",
+"ex": "Undergraduates usually study for three or four years.",
+"m": {
+"tr": "lisans öğrencisi",
+"es": "estudiante de grado",
+"pt": "aluno de graduação",
+"de": "Bachelorstudent",
+"ru": "студент бакалавриата",
+"uk": "студент бакалаврату"
+},
+"d": {
+"tr": "İlk derecesi için okuyan üniversite öğrencisi.",
+"es": "Estudiante universitario que hace su primer título.",
+"pt": "Aluno universitário que faz o primeiro diploma.",
+"de": "Student im ersten Studium.",
+"ru": "Студент, получающий первую степень.",
+"uk": "Студент, що здобуває перший ступінь."
+},
+"e": "🧑‍🎓",
+"c": "college"
+},
+{
+"id": "b2-campus",
+"w": "campus",
+"ipa": "ˈkæm.pəs",
+"pos": "n",
+"lvl": "B2",
+"def": "The land and buildings of a university.",
+"ex": "The library is in the middle of the campus.",
+"m": {
+"tr": "kampüs",
+"es": "campus",
+"pt": "campus",
+"de": "Campus",
+"ru": "кампус",
+"uk": "кампус"
+},
+"d": {
+"tr": "Bir üniversitenin arazisi ve binaları.",
+"es": "Los terrenos y edificios de una universidad.",
+"pt": "O terreno e os prédios de uma universidade.",
+"de": "Gelände und Gebäude einer Universität.",
+"ru": "Территория и здания университета.",
+"uk": "Територія й будівлі університету."
+},
+"e": "🏫",
+"c": "college"
+},
+{
+"id": "b2-lecturer",
+"w": "lecturer",
+"ipa": "ˈlek.tʃər.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A teacher at a university.",
+"ex": "Our lecturer explains things very clearly.",
+"m": {
+"tr": "öğretim görevlisi",
+"es": "profesor universitario",
+"pt": "professor universitário",
+"de": "Dozent",
+"ru": "преподаватель вуза",
+"uk": "викладач вишу"
+},
+"d": {
+"tr": "Üniversitede öğretmen.",
+"es": "Profesor de universidad.",
+"pt": "Professor de universidade.",
+"de": "Lehrkraft an einer Universität.",
+"ru": "Преподаватель в университете.",
+"uk": "Викладач в університеті."
+},
+"e": "👨‍🏫",
+"c": "college"
+},
+{
+"id": "b2-entrance-exam",
+"w": "entrance exam",
+"ipa": "ˈen.trəns ɪɡˌzæm",
+"pos": "n",
+"lvl": "B2",
+"def": "An exam you must pass to get into a school or university.",
+"ex": "The university entrance exam is in June.",
+"m": {
+"tr": "giriş sınavı",
+"es": "examen de acceso",
+"pt": "vestibular",
+"de": "Aufnahmeprüfung",
+"ru": "вступительный экзамен",
+"uk": "вступний іспит"
+},
+"d": {
+"tr": "Bir okula ya da üniversiteye girmek için geçmen gereken sınav.",
+"es": "Examen para entrar en una escuela o universidad.",
+"pt": "Prova para entrar numa escola ou faculdade.",
+"de": "Prüfung, um an eine Schule oder Uni zu kommen.",
+"ru": "Экзамен для поступления в школу или вуз.",
+"uk": "Іспит для вступу до школи чи вишу."
+},
+"e": "📝",
+"c": "college"
+},
+{
+"id": "b2-student-loan",
+"w": "student loan",
+"ipa": "ˌstu.dənt ˈloʊn",
+"pos": "n",
+"lvl": "B2",
+"def": "Money you borrow to pay for university.",
+"ex": "I'm still paying back my student loan.",
+"m": {
+"tr": "öğrenim kredisi",
+"es": "préstamo estudiantil",
+"pt": "financiamento estudantil",
+"de": "Studienkredit",
+"ru": "студенческий кредит",
+"uk": "студентський кредит"
+},
+"d": {
+"tr": "Üniversite masrafları için borç aldığın para.",
+"es": "Dinero que pides prestado para pagar la universidad.",
+"pt": "Dinheiro emprestado para pagar a faculdade.",
+"de": "Geld, das man für das Studium leiht.",
+"ru": "Деньги в долг на оплату учёбы.",
+"uk": "Гроші в борг на оплату навчання."
+},
+"e": "💳",
+"c": "college"
+},
+{
+"id": "b2-faculty",
+"w": "faculty",
+"ipa": "ˈfæk.əl.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "A group of related departments in a university.",
+"ex": "She studies in the Faculty of Law.",
+"m": {
+"tr": "fakülte",
+"es": "facultad",
+"pt": "faculdade (departamento)",
+"de": "Fakultät",
+"ru": "факультет",
+"uk": "факультет"
+},
+"d": {
+"tr": "Üniversitede ilgili bölümlerden oluşan grup.",
+"es": "Grupo de departamentos de una universidad.",
+"pt": "Grupo de departamentos de uma universidade.",
+"de": "Gruppe verwandter Institute einer Universität.",
+"ru": "Группа родственных кафедр вуза.",
+"uk": "Група споріднених кафедр вишу."
+},
+"e": "🏛️",
+"c": "college"
+},
+{
+"id": "b2-reference-letter",
+"w": "reference letter",
+"ipa": "ˈref.ər.əns ˌlet.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A letter from a teacher or boss saying good things about you.",
+"ex": "My teacher wrote me a reference letter.",
+"m": {
+"tr": "referans mektubu",
+"es": "carta de recomendación",
+"pt": "carta de recomendação",
+"de": "Empfehlungsschreiben",
+"ru": "рекомендательное письмо",
+"uk": "рекомендаційний лист"
+},
+"d": {
+"tr": "Öğretmeninden ya da patronundan senin hakkında iyi şeyler söyleyen mektup.",
+"es": "Carta de un profesor o jefe que habla bien de ti.",
+"pt": "Carta de um professor ou chefe falando bem de você.",
+"de": "Brief eines Lehrers oder Chefs mit Lob über dich.",
+"ru": "Письмо учителя или начальника с хорошим отзывом.",
+"uk": "Лист учителя чи керівника з добрим відгуком."
+},
+"e": "✉️",
+"c": "college"
+},
+{
+"id": "b2-enrol",
+"w": "enrol",
+"ipa": "ɪnˈroʊl",
+"pos": "v",
+"lvl": "B2",
+"def": "To officially join a course or school.",
+"ex": "You must enrol before 1 September.",
+"m": {
+"tr": "kaydolmak",
+"es": "matricularse",
+"pt": "matricular-se",
+"de": "sich einschreiben",
+"ru": "зачисляться, записываться",
+"uk": "зараховуватися, записуватися"
+},
+"d": {
+"tr": "Bir kursa ya da okula resmî olarak katılmak.",
+"es": "Inscribirse oficialmente en un curso o escuela.",
+"pt": "Inscrever-se oficialmente num curso ou escola.",
+"de": "Sich offiziell für einen Kurs oder eine Schule anmelden.",
+"ru": "Официально записаться на курс или в школу.",
+"uk": "Офіційно записатися на курс чи до школи."
+},
+"e": "🖊️",
+"c": "college"
 }
 ]

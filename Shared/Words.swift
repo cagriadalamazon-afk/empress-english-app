@@ -155,7 +155,7 @@ enum WordBank {
 enum WordCategory: String, CaseIterable, Identifiable, Sendable {
     case family, routine, home, furniture, food, clothes, shopping, weather, animals, hobbies, sports, feelings,
          transport, travel, city, jobs, work, school, health, body, numbers, calendar, colours, time, people, nature,
-         everyday, ideas
+         communication, thinking, goals, problems, describing, everyday, ideas
     // Everyday English (life-skills situations)
     case personal, doctor, schoolNurse, pharmacy, emergency, apartment, bills, trafficSafety,
          license, publicTransport, bank, townServices, atSchool, support, onlineSafety, college
@@ -218,6 +218,11 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .nature: "🌳"
         case .everyday: "🔁"
         case .ideas: "💡"
+        case .communication: "💬"
+        case .thinking: "🤔"
+        case .goals: "🎯"
+        case .problems: "🧩"
+        case .describing: "🔍"
         }
     }
 

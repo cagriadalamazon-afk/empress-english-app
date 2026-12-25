@@ -10,6 +10,8 @@
 "cat.clothes" = "Giyim";
 "cat.college" = "Üniversiteye başvuru";
 "cat.colours" = "Renkler";
+"cat.communication" = "İletişim";
+"cat.describing" = "Tarif etme";
 "cat.doctor" = "Doktor randevusu";
 "cat.emergency" = "Acil durum dili";
 "cat.everyday" = "Günlük kelimeler";
@@ -17,6 +19,7 @@
 "cat.feelings" = "Duygular";
 "cat.food" = "Yemek";
 "cat.furniture" = "Mobilya";
+"cat.goals" = "Hedefler ve başarı";
 "cat.health" = "Sağlık ve doktor";
 "cat.hobbies" = "Hobiler ve ilgi alanları";
 "cat.home" = "Evim";
@@ -29,6 +32,7 @@
 "cat.people" = "İnsanlar ve karakter";
 "cat.personal" = "Kişisel bilgiler";
 "cat.pharmacy" = "Eczanede";
+"cat.problems" = "Sorunlar ve çözümler";
 "cat.publicTransport" = "Toplu taşıma";
 "cat.routine" = "Günlük rutin";
 "cat.school" = "Okul";
@@ -36,6 +40,7 @@
 "cat.shopping" = "Alışveriş ve para";
 "cat.sports" = "Spor";
 "cat.support" = "Destek ve hizmetler";
+"cat.thinking" = "Düşünce ve fikir";
 "cat.time" = "Zaman ve sıklık";
 "cat.townServices" = "Belediye hizmetleri";
 "cat.trafficSafety" = "Trafik işaretleri ve güvenlik";

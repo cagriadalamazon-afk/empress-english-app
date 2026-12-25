@@ -10123,5 +10123,329 @@
 },
 "e": "💳",
 "c": "bank"
+},
+{
+"id": "a2-post-office",
+"w": "post office",
+"ipa": "ˈpoʊst ˌɔ.fɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where you send letters and parcels.",
+"ex": "I need to go to the post office to send this.",
+"m": {
+"tr": "postane",
+"es": "oficina de correos",
+"pt": "agência dos correios",
+"de": "Postamt",
+"ru": "почта (отделение)",
+"uk": "пошта (відділення)"
+},
+"d": {
+"tr": "Mektup ve paket gönderdiğin yer.",
+"es": "Lugar donde envías cartas y paquetes.",
+"pt": "Lugar onde você envia cartas e pacotes.",
+"de": "Ort, an dem man Briefe und Pakete schickt.",
+"ru": "Место, откуда отправляют письма и посылки.",
+"uk": "Місце, звідки надсилають листи й посилки."
+},
+"e": "🏤",
+"c": "townServices"
+},
+{
+"id": "a2-bin",
+"w": "bin",
+"ipa": "bɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A container for rubbish.",
+"ex": "Put the bottle in the bin.",
+"m": {
+"tr": "çöp kutusu",
+"es": "cubo de basura",
+"pt": "lixeira",
+"de": "Mülleimer",
+"ru": "мусорное ведро",
+"uk": "смітник"
+},
+"d": {
+"tr": "Çöp için kap.",
+"es": "Recipiente para la basura.",
+"pt": "Recipiente para lixo.",
+"de": "Behälter für Müll.",
+"ru": "Ёмкость для мусора.",
+"uk": "Ємність для сміття."
+},
+"e": "🗑️",
+"c": "townServices"
+},
+{
+"id": "a2-public-toilet",
+"w": "public toilet",
+"ipa": "ˌpʌb.lɪk ˈtɔɪ.lət",
+"pos": "n",
+"lvl": "A2",
+"def": "A toilet in a public place that anyone can use.",
+"ex": "Is there a public toilet near here?",
+"m": {
+"tr": "umumi tuvalet",
+"es": "aseos públicos",
+"pt": "banheiro público",
+"de": "öffentliche Toilette",
+"ru": "общественный туалет",
+"uk": "громадський туалет"
+},
+"d": {
+"tr": "Herkesin kullanabildiği, halka açık yerdeki tuvalet.",
+"es": "Baño en un lugar público que cualquiera puede usar.",
+"pt": "Banheiro num lugar público que qualquer um pode usar.",
+"de": "Toilette an einem öffentlichen Ort für alle.",
+"ru": "Туалет в общественном месте для всех.",
+"uk": "Туалет у громадському місці для всіх."
+},
+"e": "🚻",
+"c": "townServices"
+},
+{
+"id": "a2-sports-centre",
+"w": "sports centre",
+"ipa": "ˈspɔrts ˌsen.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A building where you can do different sports.",
+"ex": "The sports centre has a big gym.",
+"m": {
+"tr": "spor merkezi",
+"es": "polideportivo",
+"pt": "centro esportivo",
+"de": "Sportzentrum",
+"ru": "спортивный центр",
+"uk": "спортивний центр"
+},
+"d": {
+"tr": "Farklı sporlar yapabileceğin bina.",
+"es": "Edificio donde puedes hacer distintos deportes.",
+"pt": "Prédio onde você pode praticar vários esportes.",
+"de": "Gebäude, in dem man verschiedene Sportarten macht.",
+"ru": "Здание, где можно заниматься разными видами спорта.",
+"uk": "Будівля, де можна займатися різними видами спорту."
+},
+"e": "🏸",
+"c": "townServices"
+},
+{
+"id": "a2-swimming-pool",
+"w": "swimming pool",
+"ipa": "ˈswɪm.ɪŋ ˌpul",
+"pos": "n",
+"lvl": "A2",
+"def": "A large hole filled with water for swimming.",
+"ex": "The town has a new swimming pool.",
+"m": {
+"tr": "yüzme havuzu",
+"es": "piscina",
+"pt": "piscina",
+"de": "Schwimmbad",
+"ru": "бассейн",
+"uk": "басейн"
+},
+"d": {
+"tr": "Yüzmek için suyla dolu büyük havuz.",
+"es": "Gran hueco lleno de agua para nadar.",
+"pt": "Grande tanque cheio de água para nadar.",
+"de": "Großes Becken mit Wasser zum Schwimmen.",
+"ru": "Большой резервуар с водой для плавания.",
+"uk": "Великий резервуар із водою для плавання."
+},
+"e": "🏊",
+"c": "townServices"
+},
+{
+"id": "a2-street-light",
+"w": "street light",
+"ipa": "ˈstrit ˌlaɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A tall light that lights a street at night.",
+"ex": "The street light outside my house is broken.",
+"m": {
+"tr": "sokak lambası",
+"es": "farola",
+"pt": "poste de luz",
+"de": "Straßenlaterne",
+"ru": "уличный фонарь",
+"uk": "вуличний ліхтар"
+},
+"d": {
+"tr": "Geceleri sokağı aydınlatan uzun lamba.",
+"es": "Luz alta que ilumina la calle de noche.",
+"pt": "Luz alta que ilumina a rua à noite.",
+"de": "Hohe Lampe, die nachts die Straße beleuchtet.",
+"ru": "Высокий фонарь, освещающий улицу ночью.",
+"uk": "Високий ліхтар, що освітлює вулицю вночі."
+},
+"e": "💡",
+"c": "townServices"
+},
+{
+"id": "a2-translator",
+"w": "translator",
+"ipa": "trænsˈleɪ.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who changes writing from one language into another.",
+"ex": "She works as a translator.",
+"m": {
+"tr": "çevirmen",
+"es": "traductor",
+"pt": "tradutor",
+"de": "Übersetzer",
+"ru": "переводчик (письменный)",
+"uk": "перекладач (письмовий)"
+},
+"d": {
+"tr": "Yazıları bir dilden diğerine çeviren kişi.",
+"es": "Persona que pasa textos de un idioma a otro.",
+"pt": "Pessoa que passa textos de uma língua para outra.",
+"de": "Person, die Texte in eine andere Sprache überträgt.",
+"ru": "Человек, переводящий тексты на другой язык.",
+"uk": "Людина, що перекладає тексти іншою мовою."
+},
+"e": "🌐",
+"c": "support"
+},
+{
+"id": "a2-website",
+"w": "website",
+"ipa": "ˈweb.saɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A group of pages on the internet.",
+"ex": "Check the website for more information.",
+"m": {
+"tr": "web sitesi",
+"es": "sitio web",
+"pt": "site",
+"de": "Website",
+"ru": "сайт",
+"uk": "сайт"
+},
+"d": {
+"tr": "İnternetteki sayfalar grubu.",
+"es": "Grupo de páginas en internet.",
+"pt": "Conjunto de páginas na internet.",
+"de": "Gruppe von Seiten im Internet.",
+"ru": "Группа страниц в интернете.",
+"uk": "Група сторінок в інтернеті."
+},
+"e": "🌐",
+"c": "onlineSafety"
+},
+{
+"id": "a2-app",
+"w": "app",
+"ipa": "æp",
+"pos": "n",
+"lvl": "A2",
+"def": "A program you use on a phone or tablet.",
+"ex": "Download the app to buy tickets.",
+"m": {
+"tr": "uygulama",
+"es": "aplicación",
+"pt": "aplicativo",
+"de": "App",
+"ru": "приложение",
+"uk": "застосунок"
+},
+"d": {
+"tr": "Telefonda ya da tablette kullandığın program.",
+"es": "Programa que usas en el móvil o la tableta.",
+"pt": "Programa que você usa no celular ou tablet.",
+"de": "Programm auf Handy oder Tablet.",
+"ru": "Программа на телефоне или планшете.",
+"uk": "Програма на телефоні чи планшеті."
+},
+"e": "📱",
+"c": "onlineSafety"
+},
+{
+"id": "a2-download",
+"w": "download",
+"ipa": "ˈdaʊn.loʊd",
+"pos": "v",
+"lvl": "A2",
+"def": "To copy something from the internet onto your phone or computer.",
+"ex": "Only download apps from the official store.",
+"m": {
+"tr": "indirmek",
+"es": "descargar",
+"pt": "baixar",
+"de": "herunterladen",
+"ru": "скачивать",
+"uk": "завантажувати"
+},
+"d": {
+"tr": "İnternetten bir şeyi telefonuna ya da bilgisayarına kopyalamak.",
+"es": "Copiar algo de internet al móvil u ordenador.",
+"pt": "Copiar algo da internet para o celular ou computador.",
+"de": "Etwas aus dem Internet auf Handy oder Computer kopieren.",
+"ru": "Копировать что-то из интернета на устройство.",
+"uk": "Копіювати щось з інтернету на пристрій."
+},
+"e": "⬇️",
+"c": "onlineSafety"
+},
+{
+"id": "a2-click",
+"w": "click",
+"ipa": "klɪk",
+"pos": "v",
+"lvl": "A2",
+"def": "To press a button or link on a screen.",
+"ex": "Don't click on links in strange emails.",
+"m": {
+"tr": "tıklamak",
+"es": "hacer clic",
+"pt": "clicar",
+"de": "klicken",
+"ru": "нажимать (кликать)",
+"uk": "натискати (клацати)"
+},
+"d": {
+"tr": "Ekranda bir düğmeye ya da bağlantıya basmak.",
+"es": "Pulsar un botón o enlace en la pantalla.",
+"pt": "Apertar um botão ou link na tela.",
+"de": "Auf einen Knopf oder Link drücken.",
+"ru": "Нажимать на кнопку или ссылку.",
+"uk": "Натискати на кнопку чи посилання."
+},
+"e": "🖱️",
+"c": "onlineSafety"
+},
+{
+"id": "a2-share",
+"w": "share",
+"ipa": "ʃer",
+"pos": "v",
+"lvl": "A2",
+"def": "To show or send something online to other people.",
+"ex": "Think before you share photos online.",
+"m": {
+"tr": "paylaşmak",
+"es": "compartir",
+"pt": "compartilhar",
+"de": "teilen",
+"ru": "делиться",
+"uk": "ділитися"
+},
+"d": {
+"tr": "Bir şeyi internette başkalarına göstermek ya da göndermek.",
+"es": "Mostrar o enviar algo en internet a otros.",
+"pt": "Mostrar ou enviar algo online para outras pessoas.",
+"de": "Etwas online anderen zeigen oder schicken.",
+"ru": "Показывать или отправлять что-то другим онлайн.",
+"uk": "Показувати чи надсилати щось іншим онлайн."
+},
+"e": "📤",
+"c": "onlineSafety"
 }
 ]

@@ -3589,5 +3589,140 @@
 },
 "e": "📉",
 "c": "bills"
+},
+{
+"id": "c1-welfare",
+"w": "welfare",
+"ipa": "ˈwel.fer",
+"pos": "n",
+"lvl": "C1",
+"def": "Help from the government for people in need.",
+"ex": "The welfare system supports poor families.",
+"m": {
+"tr": "sosyal refah, sosyal yardım sistemi",
+"es": "bienestar social",
+"pt": "assistência social",
+"de": "Sozialhilfe",
+"ru": "социальное обеспечение",
+"uk": "соціальне забезпечення"
+},
+"d": {
+"tr": "Devletin ihtiyacı olanlara yaptığı yardım.",
+"es": "Ayuda del Estado a las personas que la necesitan.",
+"pt": "Ajuda do governo para quem precisa.",
+"de": "Hilfe vom Staat für Bedürftige.",
+"ru": "Помощь государства нуждающимся.",
+"uk": "Допомога держави тим, хто потребує."
+},
+"e": "🤲",
+"c": "support"
+},
+{
+"id": "c1-prerequisite",
+"w": "prerequisite",
+"ipa": "priˈrek.wə.zɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "Something you must have or do before you can do something else.",
+"ex": "Basic maths is a prerequisite for this course.",
+"m": {
+"tr": "ön koşul",
+"es": "requisito previo",
+"pt": "pré-requisito",
+"de": "Voraussetzung",
+"ru": "обязательное предварительное условие",
+"uk": "обов'язкова попередня умова"
+},
+"d": {
+"tr": "Başka bir şeyi yapabilmek için önce sahip olman gereken şey.",
+"es": "Algo que necesitas antes de poder hacer otra cosa.",
+"pt": "Algo que você precisa ter antes de fazer outra coisa.",
+"de": "Etwas, das man vorher haben oder tun muss.",
+"ru": "То, что нужно иметь или сделать заранее.",
+"uk": "Те, що треба мати чи зробити заздалегідь."
+},
+"e": "🔑",
+"c": "college"
+},
+{
+"id": "c1-bursary",
+"w": "bursary",
+"ipa": "ˈbɜr.sər.i",
+"pos": "n",
+"lvl": "C1",
+"def": "Money given to a student who needs help paying for studies.",
+"ex": "She received a bursary from the university.",
+"m": {
+"tr": "maddi destek bursu",
+"es": "ayuda al estudio",
+"pt": "auxílio estudantil",
+"de": "Studienbeihilfe",
+"ru": "материальная помощь студенту",
+"uk": "матеріальна допомога студенту"
+},
+"d": {
+"tr": "Okul masraflarında yardıma ihtiyacı olan öğrenciye verilen para.",
+"es": "Dinero para un estudiante que necesita ayuda con sus estudios.",
+"pt": "Dinheiro dado a um aluno que precisa de ajuda com os estudos.",
+"de": "Geld für Studenten, die Hilfe brauchen.",
+"ru": "Деньги студенту, которому трудно оплатить учёбу.",
+"uk": "Гроші студенту, якому важко оплатити навчання."
+},
+"e": "💰",
+"c": "college"
+},
+{
+"id": "c1-alumni",
+"w": "alumni",
+"ipa": "əˈlʌm.naɪ",
+"pos": "n",
+"lvl": "C1",
+"def": "People who studied at a school or university in the past.",
+"ex": "Many famous people are alumni of this university.",
+"m": {
+"tr": "mezunlar",
+"es": "antiguos alumnos",
+"pt": "ex-alunos",
+"de": "Absolventen",
+"ru": "выпускники",
+"uk": "випускники"
+},
+"d": {
+"tr": "Geçmişte bir okulda ya da üniversitede okumuş kişiler.",
+"es": "Personas que estudiaron en una escuela o universidad.",
+"pt": "Pessoas que estudaram numa escola ou faculdade.",
+"de": "Menschen, die früher an einer Schule oder Uni waren.",
+"ru": "Люди, окончившие школу или вуз.",
+"uk": "Люди, що закінчили школу чи виш."
+},
+"e": "🎓",
+"c": "college"
+},
+{
+"id": "c1-accredited",
+"w": "accredited",
+"ipa": "əˈkred.ɪ.tɪd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Officially approved as good enough.",
+"ex": "Make sure the college is accredited.",
+"m": {
+"tr": "akredite, resmî olarak tanınmış",
+"es": "acreditado",
+"pt": "credenciado",
+"de": "akkreditiert",
+"ru": "аккредитованный",
+"uk": "акредитований"
+},
+"d": {
+"tr": "Yeterince iyi olduğu resmî olarak onaylanmış.",
+"es": "Aprobado oficialmente como suficientemente bueno.",
+"pt": "Aprovado oficialmente como bom o suficiente.",
+"de": "Offiziell als gut genug anerkannt.",
+"ru": "Официально признанный достаточно хорошим.",
+"uk": "Офіційно визнаний достатньо добрим."
+},
+"e": "✔️",
+"c": "college"
 }
 ]

@@ -10,6 +10,8 @@
 "cat.clothes" = "Одяг";
 "cat.college" = "Вступ до вишу";
 "cat.colours" = "Кольори";
+"cat.communication" = "Спілкування";
+"cat.describing" = "Опис";
 "cat.doctor" = "Прийом у лікаря";
 "cat.emergency" = "Екстрені ситуації";
 "cat.everyday" = "Повсякденні слова";
@@ -17,6 +19,7 @@
 "cat.feelings" = "Почуття";
 "cat.food" = "Їжа";
 "cat.furniture" = "Меблі";
+"cat.goals" = "Цілі й успіх";
 "cat.health" = "Здоров'я й лікар";
 "cat.hobbies" = "Хобі й інтереси";
 "cat.home" = "Мій дім";
@@ -29,6 +32,7 @@
 "cat.people" = "Люди й характер";
 "cat.personal" = "Особисті дані";
 "cat.pharmacy" = "В аптеці";
+"cat.problems" = "Проблеми й рішення";
 "cat.publicTransport" = "Громадський транспорт";
 "cat.routine" = "Розпорядок дня";
 "cat.school" = "Навчання";
@@ -36,6 +40,7 @@
 "cat.shopping" = "Покупки й гроші";
 "cat.sports" = "Спорт";
 "cat.support" = "Допомога й послуги";
+"cat.thinking" = "Думки й погляди";
 "cat.time" = "Час і частота";
 "cat.townServices" = "Міські служби";
 "cat.trafficSafety" = "Дорожні знаки й безпека";

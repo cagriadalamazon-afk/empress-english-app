@@ -8206,5 +8206,626 @@
 },
 "e": "🪙",
 "c": "bank"
+},
+{
+"id": "b1-passport-office",
+"w": "passport office",
+"ipa": "ˈpæs.pɔrt ˌɔ.fɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "An office where you apply for a passport.",
+"ex": "I have an appointment at the passport office.",
+"m": {
+"tr": "pasaport şubesi",
+"es": "oficina de pasaportes",
+"pt": "escritório de passaportes",
+"de": "Passamt",
+"ru": "паспортный стол",
+"uk": "паспортний стіл"
+},
+"d": {
+"tr": "Pasaport için başvurduğun ofis.",
+"es": "Oficina donde pides el pasaporte.",
+"pt": "Escritório onde você pede o passaporte.",
+"de": "Amt, bei dem man einen Pass beantragt.",
+"ru": "Учреждение, где оформляют загранпаспорт.",
+"uk": "Установа, де оформлюють закордонний паспорт."
+},
+"e": "🛂",
+"c": "townServices"
+},
+{
+"id": "b1-noise-complaint",
+"w": "noise complaint",
+"ipa": "ˈnɔɪz kəmˌpleɪnt",
+"pos": "n",
+"lvl": "B1",
+"def": "Telling the authorities that someone is too loud.",
+"ex": "We made a noise complaint about the bar.",
+"m": {
+"tr": "gürültü şikâyeti",
+"es": "queja por ruido",
+"pt": "reclamação de barulho",
+"de": "Lärmbeschwerde",
+"ru": "жалоба на шум",
+"uk": "скарга на шум"
+},
+"d": {
+"tr": "Yetkililere birinin çok gürültü yaptığını bildirmek.",
+"es": "Decir a las autoridades que alguien hace mucho ruido.",
+"pt": "Dizer às autoridades que alguém faz barulho demais.",
+"de": "Den Behörden melden, dass jemand zu laut ist.",
+"ru": "Сообщение властям, что кто-то сильно шумит.",
+"uk": "Повідомлення владі, що хтось сильно шумить."
+},
+"e": "📢",
+"c": "townServices"
+},
+{
+"id": "b1-opening-hours",
+"w": "opening hours",
+"ipa": "ˈoʊ.pə.nɪŋ ˌaʊ.ərz",
+"pos": "n",
+"lvl": "B1",
+"def": "The times when a place is open.",
+"ex": "Check the opening hours before you go.",
+"m": {
+"tr": "çalışma saatleri",
+"es": "horario de apertura",
+"pt": "horário de funcionamento",
+"de": "Öffnungszeiten",
+"ru": "часы работы",
+"uk": "години роботи"
+},
+"d": {
+"tr": "Bir yerin açık olduğu saatler.",
+"es": "Las horas en que un sitio está abierto.",
+"pt": "Os horários em que um lugar está aberto.",
+"de": "Die Zeiten, zu denen ein Ort geöffnet ist.",
+"ru": "Время, когда место открыто.",
+"uk": "Час, коли місце відкрите."
+},
+"e": "🕘",
+"c": "townServices"
+},
+{
+"id": "b1-public-services",
+"w": "public services",
+"ipa": "ˌpʌb.lɪk ˈsɜr.vɪ.sɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "Services the government provides, like schools and hospitals.",
+"ex": "Taxes pay for public services.",
+"m": {
+"tr": "kamu hizmetleri",
+"es": "servicios públicos",
+"pt": "serviços públicos",
+"de": "öffentliche Dienste",
+"ru": "государственные услуги",
+"uk": "державні послуги"
+},
+"d": {
+"tr": "Devletin sağladığı okul ve hastane gibi hizmetler.",
+"es": "Servicios del Estado, como escuelas y hospitales.",
+"pt": "Serviços do governo, como escolas e hospitais.",
+"de": "Leistungen des Staates, wie Schulen und Krankenhäuser.",
+"ru": "Услуги государства, например школы и больницы.",
+"uk": "Послуги держави, наприклад школи й лікарні."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b1-queue",
+"w": "queue",
+"ipa": "kju",
+"pos": "n",
+"lvl": "B1",
+"def": "A line of people waiting for something.",
+"ex": "There was a long queue at the bank.",
+"m": {
+"tr": "kuyruk, sıra",
+"es": "cola, fila",
+"pt": "fila",
+"de": "Warteschlange",
+"ru": "очередь",
+"uk": "черга"
+},
+"d": {
+"tr": "Bir şeyi bekleyen insan sırası.",
+"es": "Fila de personas que esperan algo.",
+"pt": "Fila de pessoas esperando algo.",
+"de": "Reihe von Menschen, die auf etwas warten.",
+"ru": "Ряд людей, ожидающих чего-то.",
+"uk": "Ряд людей, що чекають чогось."
+},
+"e": "🧍‍♂️",
+"c": "townServices"
+},
+{
+"id": "b1-support-group",
+"w": "support group",
+"ipa": "səˈpɔrt ˌɡrup",
+"pos": "n",
+"lvl": "B1",
+"def": "A group of people with the same problem who help each other.",
+"ex": "She joined a support group for new parents.",
+"m": {
+"tr": "destek grubu",
+"es": "grupo de apoyo",
+"pt": "grupo de apoio",
+"de": "Selbsthilfegruppe",
+"ru": "группа поддержки",
+"uk": "група підтримки"
+},
+"d": {
+"tr": "Aynı sorunu yaşayan ve birbirine yardım eden insanlar.",
+"es": "Grupo de gente con el mismo problema que se ayuda.",
+"pt": "Grupo de pessoas com o mesmo problema que se ajudam.",
+"de": "Gruppe mit demselben Problem, die sich hilft.",
+"ru": "Группа людей с одной проблемой, помогающих друг другу.",
+"uk": "Група людей з однією проблемою, що допомагають одне одному."
+},
+"e": "🫂",
+"c": "support"
+},
+{
+"id": "b1-advice-centre",
+"w": "advice centre",
+"ipa": "ədˈvaɪs ˌsen.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A place where you can get free help with problems.",
+"ex": "The advice centre helped me with my rent.",
+"m": {
+"tr": "danışma merkezi",
+"es": "centro de asesoramiento",
+"pt": "centro de orientação",
+"de": "Beratungsstelle",
+"ru": "консультационный центр",
+"uk": "консультаційний центр"
+},
+"d": {
+"tr": "Sorunlar için ücretsiz yardım alabileceğin yer.",
+"es": "Lugar donde te ayudan gratis con problemas.",
+"pt": "Lugar onde você recebe ajuda grátis com problemas.",
+"de": "Ort, an dem man kostenlos Hilfe bekommt.",
+"ru": "Место, где бесплатно помогают с проблемами.",
+"uk": "Місце, де безкоштовно допомагають із проблемами."
+},
+"e": "ℹ️",
+"c": "support"
+},
+{
+"id": "b1-carer",
+"w": "carer",
+"ipa": "ˈker.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who looks after someone who is ill or old.",
+"ex": "He is a carer for his mother.",
+"m": {
+"tr": "bakıcı",
+"es": "cuidador",
+"pt": "cuidador",
+"de": "Pflegeperson",
+"ru": "сиделка, опекун",
+"uk": "доглядальник"
+},
+"d": {
+"tr": "Hasta ya da yaşlı birine bakan kişi.",
+"es": "Persona que cuida de alguien enfermo o mayor.",
+"pt": "Pessoa que cuida de alguém doente ou idoso.",
+"de": "Person, die einen Kranken oder Alten pflegt.",
+"ru": "Человек, ухаживающий за больным или пожилым.",
+"uk": "Людина, яка доглядає хворого чи літнього."
+},
+"e": "🧑‍🦽",
+"c": "support"
+},
+{
+"id": "b1-elderly",
+"w": "elderly",
+"ipa": "ˈel.dər.li",
+"pos": "adj",
+"lvl": "B1",
+"def": "Old (a polite word).",
+"ex": "We help elderly people with shopping.",
+"m": {
+"tr": "yaşlı",
+"es": "anciano",
+"pt": "idoso",
+"de": "älter, betagt",
+"ru": "пожилой",
+"uk": "літній"
+},
+"d": {
+"tr": "Yaşlı (kibar bir kelime).",
+"es": "Mayor (palabra educada).",
+"pt": "Idoso (palavra educada).",
+"de": "Alt (höfliches Wort).",
+"ru": "Старый (вежливое слово).",
+"uk": "Старий (ввічливе слово)."
+},
+"e": "👵",
+"c": "support"
+},
+{
+"id": "b1-homeless",
+"w": "homeless",
+"ipa": "ˈhoʊm.ləs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Having no home.",
+"ex": "The charity helps homeless people.",
+"m": {
+"tr": "evsiz",
+"es": "sin hogar",
+"pt": "sem-teto",
+"de": "obdachlos",
+"ru": "бездомный",
+"uk": "безхатній"
+},
+"d": {
+"tr": "Evi olmayan.",
+"es": "Que no tiene casa.",
+"pt": "Que não tem casa.",
+"de": "Ohne Zuhause.",
+"ru": "Не имеющий дома.",
+"uk": "Який не має дому."
+},
+"e": "🛌",
+"c": "support"
+},
+{
+"id": "b1-shelter",
+"w": "shelter",
+"ipa": "ˈʃel.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A place where people or animals can stay safely.",
+"ex": "The shelter gives beds to homeless people.",
+"m": {
+"tr": "barınak",
+"es": "refugio, albergue",
+"pt": "abrigo",
+"de": "Unterkunft, Heim",
+"ru": "приют",
+"uk": "притулок"
+},
+"d": {
+"tr": "İnsanların ya da hayvanların güvenle kalabildiği yer.",
+"es": "Sitio donde personas o animales pueden quedarse seguros.",
+"pt": "Lugar onde pessoas ou animais ficam em segurança.",
+"de": "Ort, an dem Menschen oder Tiere sicher bleiben.",
+"ru": "Место, где люди или животные в безопасности.",
+"uk": "Місце, де люди чи тварини в безпеці."
+},
+"e": "🏠",
+"c": "support"
+},
+{
+"id": "b1-social-services",
+"w": "social services",
+"ipa": "ˌsoʊ.ʃəl ˈsɜr.vɪ.sɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "Government services that help people with problems.",
+"ex": "Social services can help families in need.",
+"m": {
+"tr": "sosyal hizmetler",
+"es": "servicios sociales",
+"pt": "serviços sociais",
+"de": "Sozialamt",
+"ru": "социальные службы",
+"uk": "соціальні служби"
+},
+"d": {
+"tr": "Sorunu olan insanlara yardım eden devlet hizmetleri.",
+"es": "Servicios del Estado que ayudan a gente con problemas.",
+"pt": "Serviços do governo que ajudam pessoas com problemas.",
+"de": "Staatliche Dienste für Menschen mit Problemen.",
+"ru": "Государственные службы помощи людям.",
+"uk": "Державні служби допомоги людям."
+},
+"e": "🧑‍🤝‍🧑",
+"c": "support"
+},
+{
+"id": "b1-free-of-charge",
+"w": "free of charge",
+"ipa": "ˌfri əv ˈtʃɑrdʒ",
+"pos": "phr",
+"lvl": "B1",
+"def": "Without having to pay.",
+"ex": "The service is free of charge.",
+"m": {
+"tr": "ücretsiz",
+"es": "gratuito",
+"pt": "gratuito",
+"de": "kostenlos",
+"ru": "бесплатно",
+"uk": "безкоштовно"
+},
+"d": {
+"tr": "Ödeme yapmadan.",
+"es": "Sin tener que pagar.",
+"pt": "Sem precisar pagar.",
+"de": "Ohne zu bezahlen.",
+"ru": "Без оплаты.",
+"uk": "Без оплати."
+},
+"e": "🆓",
+"c": "support"
+},
+{
+"id": "b1-virus",
+"w": "virus",
+"ipa": "ˈvaɪ.rəs",
+"pos": "n",
+"lvl": "B1",
+"def": "A hidden program that damages a computer.",
+"ex": "My laptop has a virus.",
+"m": {
+"tr": "virüs (bilgisayar)",
+"es": "virus informático",
+"pt": "vírus de computador",
+"de": "Computervirus",
+"ru": "компьютерный вирус",
+"uk": "комп'ютерний вірус"
+},
+"d": {
+"tr": "Bilgisayara zarar veren gizli program.",
+"es": "Programa oculto que daña el ordenador.",
+"pt": "Programa escondido que danifica o computador.",
+"de": "Verstecktes Programm, das den Computer beschädigt.",
+"ru": "Скрытая программа, вредящая компьютеру.",
+"uk": "Прихована програма, що шкодить комп'ютеру."
+},
+"e": "🐛",
+"c": "onlineSafety"
+},
+{
+"id": "b1-settings",
+"w": "settings",
+"ipa": "ˈset.ɪŋz",
+"pos": "n",
+"lvl": "B1",
+"def": "The choices that control how a phone or app works.",
+"ex": "Change the settings to make your profile private.",
+"m": {
+"tr": "ayarlar",
+"es": "ajustes",
+"pt": "configurações",
+"de": "Einstellungen",
+"ru": "настройки",
+"uk": "налаштування"
+},
+"d": {
+"tr": "Bir telefonun ya da uygulamanın nasıl çalışacağını belirleyen seçenekler.",
+"es": "Opciones que controlan cómo funciona un móvil o app.",
+"pt": "Opções que controlam como um celular ou app funciona.",
+"de": "Optionen, wie ein Handy oder eine App funktioniert.",
+"ru": "Параметры работы телефона или приложения.",
+"uk": "Параметри роботи телефона чи застосунку."
+},
+"e": "⚙️",
+"c": "onlineSafety"
+},
+{
+"id": "b1-update",
+"w": "update",
+"ipa": "ʌpˈdeɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "To install the newest version of a program.",
+"ex": "Update your phone to stay safe.",
+"m": {
+"tr": "güncellemek",
+"es": "actualizar",
+"pt": "atualizar",
+"de": "aktualisieren",
+"ru": "обновлять",
+"uk": "оновлювати"
+},
+"d": {
+"tr": "Bir programın en yeni sürümünü yüklemek.",
+"es": "Instalar la versión más nueva de un programa.",
+"pt": "Instalar a versão mais nova de um programa.",
+"de": "Die neueste Version eines Programms installieren.",
+"ru": "Устанавливать новую версию программы.",
+"uk": "Встановлювати нову версію програми."
+},
+"e": "🔄",
+"c": "onlineSafety"
+},
+{
+"id": "b1-stranger",
+"w": "stranger",
+"ipa": "ˈstreɪn.dʒər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person you do not know.",
+"ex": "Never meet a stranger from the internet alone.",
+"m": {
+"tr": "yabancı (tanımadığın kişi)",
+"es": "desconocido",
+"pt": "estranho",
+"de": "Fremder",
+"ru": "незнакомец",
+"uk": "незнайомець"
+},
+"d": {
+"tr": "Tanımadığın kişi.",
+"es": "Persona que no conoces.",
+"pt": "Pessoa que você não conhece.",
+"de": "Person, die man nicht kennt.",
+"ru": "Человек, которого ты не знаешь.",
+"uk": "Людина, яку ти не знаєш."
+},
+"e": "👤",
+"c": "onlineSafety"
+},
+{
+"id": "b1-block",
+"w": "block",
+"ipa": "blɑk",
+"pos": "v",
+"lvl": "B1",
+"def": "To stop someone from contacting you online.",
+"ex": "If someone is rude, block them.",
+"m": {
+"tr": "engellemek",
+"es": "bloquear",
+"pt": "bloquear",
+"de": "blockieren",
+"ru": "блокировать",
+"uk": "блокувати"
+},
+"d": {
+"tr": "Birinin seninle internetten iletişim kurmasını engellemek.",
+"es": "Impedir que alguien te contacte en internet.",
+"pt": "Impedir alguém de entrar em contato com você online.",
+"de": "Verhindern, dass jemand dich online kontaktiert.",
+"ru": "Запретить кому-то связываться с тобой онлайн.",
+"uk": "Заборонити комусь зв'язуватися з тобою онлайн."
+},
+"e": "⛔",
+"c": "onlineSafety"
+},
+{
+"id": "b1-screenshot",
+"w": "screenshot",
+"ipa": "ˈskrin.ʃɑt",
+"pos": "n",
+"lvl": "B1",
+"def": "A picture of what is on your screen.",
+"ex": "Take a screenshot of the message as proof.",
+"m": {
+"tr": "ekran görüntüsü",
+"es": "captura de pantalla",
+"pt": "captura de tela",
+"de": "Screenshot",
+"ru": "скриншот",
+"uk": "знімок екрана"
+},
+"d": {
+"tr": "Ekranında olanın resmi.",
+"es": "Imagen de lo que hay en tu pantalla.",
+"pt": "Imagem do que está na sua tela.",
+"de": "Bild von dem, was auf dem Bildschirm ist.",
+"ru": "Снимок того, что на экране.",
+"uk": "Знімок того, що на екрані."
+},
+"e": "📸",
+"c": "onlineSafety"
+},
+{
+"id": "b1-strong-password",
+"w": "strong password",
+"ipa": "ˌstrɔŋ ˈpæs.wɜrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A long password with letters, numbers and symbols.",
+"ex": "Use a strong password for your bank app.",
+"m": {
+"tr": "güçlü şifre",
+"es": "contraseña segura",
+"pt": "senha forte",
+"de": "sicheres Passwort",
+"ru": "надёжный пароль",
+"uk": "надійний пароль"
+},
+"d": {
+"tr": "Harf, rakam ve sembollerden oluşan uzun şifre.",
+"es": "Contraseña larga con letras, números y símbolos.",
+"pt": "Senha longa com letras, números e símbolos.",
+"de": "Langes Passwort mit Buchstaben, Zahlen und Zeichen.",
+"ru": "Длинный пароль из букв, цифр и символов.",
+"uk": "Довгий пароль із літер, цифр і символів."
+},
+"e": "🔐",
+"c": "onlineSafety"
+},
+{
+"id": "b1-course",
+"w": "course",
+"ipa": "kɔrs",
+"pos": "n",
+"lvl": "B1",
+"def": "A set of classes about a subject.",
+"ex": "She is doing a course in marketing.",
+"m": {
+"tr": "kurs, bölüm",
+"es": "curso",
+"pt": "curso",
+"de": "Kurs, Studiengang",
+"ru": "курс (обучения)",
+"uk": "курс (навчання)"
+},
+"d": {
+"tr": "Bir konu hakkında bir dizi ders.",
+"es": "Conjunto de clases sobre un tema.",
+"pt": "Conjunto de aulas sobre um assunto.",
+"de": "Reihe von Kursen zu einem Thema.",
+"ru": "Серия занятий по предмету.",
+"uk": "Серія занять із предмета."
+},
+"e": "📚",
+"c": "college"
+},
+{
+"id": "b1-certificate",
+"w": "certificate",
+"ipa": "sərˈtɪf.ɪ.kət",
+"pos": "n",
+"lvl": "B1",
+"def": "An official paper that shows you passed a course.",
+"ex": "I got a certificate at the end of the course.",
+"m": {
+"tr": "sertifika",
+"es": "certificado",
+"pt": "certificado",
+"de": "Zertifikat",
+"ru": "сертификат",
+"uk": "сертифікат"
+},
+"d": {
+"tr": "Bir kursu bitirdiğini gösteren resmî belge.",
+"es": "Papel oficial que muestra que aprobaste un curso.",
+"pt": "Papel oficial que mostra que você passou num curso.",
+"de": "Offizielles Papier, das den Abschluss eines Kurses zeigt.",
+"ru": "Официальный документ об окончании курса.",
+"uk": "Офіційний документ про закінчення курсу."
+},
+"e": "📜",
+"c": "college"
+},
+{
+"id": "b1-open-day",
+"w": "open day",
+"ipa": "ˈoʊ.pən ˌdeɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "A day when people can visit a university to see it.",
+"ex": "We went to the university open day.",
+"m": {
+"tr": "tanıtım günü",
+"es": "jornada de puertas abiertas",
+"pt": "dia de portas abertas",
+"de": "Tag der offenen Tür",
+"ru": "день открытых дверей",
+"uk": "день відкритих дверей"
+},
+"d": {
+"tr": "İnsanların üniversiteyi gezip görebildiği gün.",
+"es": "Día en que puedes visitar una universidad.",
+"pt": "Dia em que se pode visitar uma faculdade.",
+"de": "Tag, an dem man eine Uni besuchen kann.",
+"ru": "День, когда можно посетить вуз.",
+"uk": "День, коли можна відвідати виш."
+},
+"e": "🚪",
+"c": "college"
 }
 ]

@@ -10,6 +10,8 @@
 "cat.clothes" = "Ropa";
 "cat.college" = "Solicitar plaza en la universidad";
 "cat.colours" = "Colores";
+"cat.communication" = "Comunicación";
+"cat.describing" = "Describir cosas";
 "cat.doctor" = "Cita con el médico";
 "cat.emergency" = "Lenguaje de emergencia";
 "cat.everyday" = "Palabras del día a día";
@@ -17,6 +19,7 @@
 "cat.feelings" = "Sentimientos";
 "cat.food" = "Comida";
 "cat.furniture" = "Muebles";
+"cat.goals" = "Metas y éxito";
 "cat.health" = "Salud y médico";
 "cat.hobbies" = "Aficiones e intereses";
 "cat.home" = "Mi casa";
@@ -29,6 +32,7 @@
 "cat.people" = "Personas y carácter";
 "cat.personal" = "Datos personales";
 "cat.pharmacy" = "En la farmacia";
+"cat.problems" = "Problemas y soluciones";
 "cat.publicTransport" = "Transporte público";
 "cat.routine" = "Rutina diaria";
 "cat.school" = "Escuela";
@@ -36,6 +40,7 @@
 "cat.shopping" = "Compras y dinero";
 "cat.sports" = "Deportes";
 "cat.support" = "Apoyo y servicios";
+"cat.thinking" = "Pensar y opinar";
 "cat.time" = "Tiempo y frecuencia";
 "cat.townServices" = "Servicios municipales";
 "cat.trafficSafety" = "Señales de tráfico y seguridad";

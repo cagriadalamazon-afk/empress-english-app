@@ -10,6 +10,8 @@
 "cat.clothes" = "Clothing";
 "cat.college" = "Applying to college";
 "cat.colours" = "Colours";
+"cat.communication" = "Communication";
+"cat.describing" = "Describing things";
 "cat.doctor" = "Doctor's appointment";
 "cat.emergency" = "Emergency language";
 "cat.everyday" = "Everyday words";
@@ -17,6 +19,7 @@
 "cat.feelings" = "Feelings";
 "cat.food" = "Food";
 "cat.furniture" = "Furniture";
+"cat.goals" = "Goals & success";
 "cat.health" = "Health & doctor";
 "cat.hobbies" = "Hobbies & interests";
 "cat.home" = "My home";
@@ -29,6 +32,7 @@
 "cat.people" = "People & character";
 "cat.personal" = "Personal information";
 "cat.pharmacy" = "At the pharmacy";
+"cat.problems" = "Problems & solutions";
 "cat.publicTransport" = "Public transportation";
 "cat.routine" = "Daily routine";
 "cat.school" = "School";
@@ -36,6 +40,7 @@
 "cat.shopping" = "Shopping & money";
 "cat.sports" = "Sports";
 "cat.support" = "Support and services";
+"cat.thinking" = "Thinking & opinions";
 "cat.time" = "Time & frequency";
 "cat.townServices" = "Using town services";
 "cat.trafficSafety" = "Traffic signs and safety";
