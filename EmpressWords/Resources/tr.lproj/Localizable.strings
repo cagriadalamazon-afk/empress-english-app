@@ -87,6 +87,8 @@
 "settings.reminderOn" = "Günlük hatırlatma";
 "settings.reset" = "İlerlememi sıfırla";
 "settings.resetConfirm" = "Bu işlem kaydettiğin kelimeleri, hatalarını ve serilerini siler.";
+"settings.sounds" = "Sesler";
+"settings.soundsOn" = "Doğru/yanlış cevap sesi";
 "settings.support" = "Yardım ve destek";
 "settings.title" = "Ayarlar";
 "speak.best" = "En iyi seri";

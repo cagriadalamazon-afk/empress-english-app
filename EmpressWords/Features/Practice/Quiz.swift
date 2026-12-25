@@ -137,7 +137,14 @@ struct QuestionView: View {
 
     private func choose(_ index: Int) {
         picked = index
-        if question.kind != .listen { voice.say(question.word.w) }
+        Feedback.play(correct: index == question.correctIndex)
+        guard question.kind != .listen else { return }
+        let id = question.id
+        Task { @MainActor in
+            // Let the chime play first, then say the word.
+            try? await Task.sleep(for: .milliseconds(450))
+            if question.id == id { voice.say(question.word.w) }
+        }
     }
 
     private func background(for index: Int) -> Color {

@@ -241,7 +241,14 @@ struct SayItPanel: View {
             let ok = PronunciationCheck.matches(target: word.w, heard: recognizer.transcript,
                                                 confidence: recognizer.hasFinalResult ? recognizer.confidence : nil)
             result = ok
-            if ok { progress.recordSpoken(word) } else { voice.say(word.w, slow: true) }
+            Feedback.play(correct: ok)
+            if ok {
+                progress.recordSpoken(word)
+            } else {
+                // Let the "wrong" tone finish, then say the word slowly.
+                try? await Task.sleep(for: .milliseconds(550))
+                if target.id == word.id, !recognizer.isRecording { voice.say(word.w, slow: true) }
+            }
             onResult(ok)
         }
     }

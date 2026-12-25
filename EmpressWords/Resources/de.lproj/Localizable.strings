@@ -87,6 +87,8 @@
 "settings.reminderOn" = "Tägliche Erinnerung";
 "settings.reset" = "Fortschritt zurücksetzen";
 "settings.resetConfirm" = "Das löscht gemerkte Wörter, Fehler und Serien.";
+"settings.sounds" = "Töne";
+"settings.soundsOn" = "Ton bei richtig/falsch";
 "settings.support" = "Hilfe und Support";
 "settings.title" = "Einstellungen";
 "speak.best" = "Beste Serie";

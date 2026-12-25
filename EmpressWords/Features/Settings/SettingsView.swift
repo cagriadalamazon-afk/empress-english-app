@@ -33,6 +33,9 @@ struct SettingsView: View {
                                 in: 6...23)
                     }
                 }
+                Section(language.t("settings.sounds")) {
+                    Toggle(language.t("settings.soundsOn"), isOn: $progress.soundEffects)
+                }
                 Section(language.t("settings.premium")) {
                     if store.isPremium(progress) {
                         Label(language.t("settings.premiumActive"), systemImage: "crown.fill").foregroundStyle(Theme.amber)

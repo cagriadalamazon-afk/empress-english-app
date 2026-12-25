@@ -87,6 +87,8 @@
 "settings.reminderOn" = "Daily reminder";
 "settings.reset" = "Reset my progress";
 "settings.resetConfirm" = "This deletes your saved words, mistakes and streaks.";
+"settings.sounds" = "Sounds";
+"settings.soundsOn" = "Right/wrong answer sounds";
 "settings.support" = "Help and support";
 "settings.title" = "Settings";
 "speak.best" = "Best streak";

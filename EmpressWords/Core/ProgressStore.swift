@@ -42,6 +42,8 @@ final class ProgressStore: ObservableObject {
     @Published var reminderOn: Bool { didSet { defaults.set(reminderOn, forKey: Key.reminderOn) } }
     @Published var reminderHour: Int { didSet { defaults.set(reminderHour, forKey: Key.reminderHour) } }
     @Published var slowVoice: Bool { didSet { defaults.set(slowVoice, forKey: Key.slowVoice) } }
+    /// Chime on right/wrong answers (read by Feedback).
+    @Published var soundEffects: Bool { didSet { defaults.set(soundEffects, forKey: Feedback.soundsKey) } }
     /// TestFlight-only switch that unlocks everything without a purchase.
     @Published var testerUnlock: Bool { didSet { defaults.set(testerUnlock, forKey: Key.testerUnlock) } }
 
@@ -62,6 +64,7 @@ final class ProgressStore: ObservableObject {
         reminderOn = defaults.object(forKey: Key.reminderOn) as? Bool ?? false
         reminderHour = defaults.object(forKey: Key.reminderHour) as? Int ?? 20
         slowVoice = defaults.bool(forKey: Key.slowVoice)
+        soundEffects = defaults.object(forKey: Feedback.soundsKey) as? Bool ?? true
         #if DEBUG || TESTER_TOOLS
         // TestFlight builds start with everything unlocked; Settings → Tester can turn it off to test the paywall.
         testerUnlock = defaults.object(forKey: Key.testerUnlock) as? Bool ?? true

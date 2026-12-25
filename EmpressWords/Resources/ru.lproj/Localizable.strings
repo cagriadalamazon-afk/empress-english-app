@@ -87,6 +87,8 @@
 "settings.reminderOn" = "Ежедневное напоминание";
 "settings.reset" = "Сбросить прогресс";
 "settings.resetConfirm" = "Будут удалены сохранённые слова, ошибки и серии.";
+"settings.sounds" = "Звуки";
+"settings.soundsOn" = "Звук верного/неверного ответа";
 "settings.support" = "Помощь и поддержка";
 "settings.title" = "Настройки";
 "speak.best" = "Лучшая серия";

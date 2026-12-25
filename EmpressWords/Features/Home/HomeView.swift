@@ -38,7 +38,9 @@ struct HomeView: View {
                     } else {
                         HStack(spacing: 14) {
                             arrow("chevron.left") { move(-1) }
-                            SayItPanel(word: word)
+                            SayItPanel(word: word) { ok in
+                                if ok { advance(after: word) }
+                            }
                             arrow("chevron.right") { move(1) }
                         }
                     }
@@ -100,6 +102,15 @@ struct HomeView: View {
     private func move(_ step: Int) {
         guard !deck.isEmpty else { return }
         withAnimation(.easeInOut(duration: 0.2)) { index = (index + step + deck.count) % deck.count }
+    }
+
+    /// After a correct answer, show the next word automatically (unless the user already moved).
+    private func advance(after word: Word) {
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(1300))
+            guard deck[safe: index]?.id == word.id else { return }
+            move(1)
+        }
     }
 
     private func setUp() {

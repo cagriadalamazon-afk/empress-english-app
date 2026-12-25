@@ -87,6 +87,8 @@
 "settings.reminderOn" = "Recordatorio diario";
 "settings.reset" = "Restablecer mi progreso";
 "settings.resetConfirm" = "Esto borra tus palabras guardadas, errores y rachas.";
+"settings.sounds" = "Sonidos";
+"settings.soundsOn" = "Sonido de acierto/error";
 "settings.support" = "Ayuda y soporte";
 "settings.title" = "Ajustes";
 "speak.best" = "Mejor racha";
