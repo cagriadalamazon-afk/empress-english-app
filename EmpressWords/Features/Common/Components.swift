@@ -300,19 +300,23 @@ struct SectionChips: View {
     }
 }
 
-/// Horizontal subsection filter: "All" plus every category of the section that has words in the level.
+/// Horizontal subsection filter: "All" plus every category of the section with enough words in the levels.
 struct CategoryChips: View {
     @EnvironmentObject private var language: LanguageStore
-    let level: WordLevel
+    let levels: ClosedRange<WordLevel>
     var section: WordSection = .topics
     @Binding var selection: WordCategory?
 
-    private var words: [Word] { WordBank.words(level: level, section: section, category: nil) }
+    /// A single level hides topics with only a word or two there; "All levels" shows every topic.
+    private var minimum: Int { levels.lowerBound == levels.upperBound ? 5 : 1 }
+
+    private var words: [Word] { WordBank.words(levels: levels, section: section, category: nil) }
 
     private var available: [WordCategory] {
         let words = words
+        let minimum = minimum
         return WordCategory.allCases.filter { category in
-            category.section == section && words.contains { $0.category == category }
+            category.section == section && words.filter { $0.category == category }.count >= minimum
         }
     }
 
@@ -330,7 +334,7 @@ struct CategoryChips: View {
             }
             .padding(.horizontal, 1)
         }
-        .onChange(of: level) { _, _ in resetIfMissing() }
+        .onChange(of: levels) { _, _ in resetIfMissing() }
         .onChange(of: section) { _, _ in resetIfMissing() }
     }
 

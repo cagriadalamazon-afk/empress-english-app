@@ -2,7 +2,7 @@
 {
 "id": "c1-ubiquitous",
 "w": "ubiquitous",
-"ipa": "juːˈbɪk.wɪ.təs",
+"ipa": "juˈbɪk.wɪ.təs",
 "pos": "adj",
 "lvl": "C1",
 "def": "Found everywhere.",
@@ -24,12 +24,12 @@
 "uk": "Що трапляється всюди."
 },
 "e": "🌐",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-ostensibly",
 "w": "ostensibly",
-"ipa": "ɒˈsten.sə.bli",
+"ipa": "ɑˈsten.sə.bli",
 "pos": "adv",
 "lvl": "C1",
 "def": "In a way that seems true but may not be.",
@@ -51,7 +51,7 @@
 "uk": "Ніби то, але, можливо, не насправді."
 },
 "e": "🎭",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-tenacious",
@@ -132,12 +132,12 @@
 "uk": "Що має більше ніж одне можливе значення."
 },
 "e": "🌀",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-arbitrary",
 "w": "arbitrary",
-"ipa": "ˈɑː.bɪ.trər.i",
+"ipa": "ˈɑr.bɪ.trər.i",
 "pos": "adj",
 "lvl": "C1",
 "def": "Based on chance, not on reason.",
@@ -159,12 +159,12 @@
 "uk": "Заснований на випадковості, а не на логіці."
 },
 "e": "🎲",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-coherent",
 "w": "coherent",
-"ipa": "kəʊˈhɪə.rənt",
+"ipa": "koʊˈhɪr.rənt",
 "pos": "adj",
 "lvl": "C1",
 "def": "Clear and logical.",
@@ -186,12 +186,12 @@
 "uk": "Ясний і логічний."
 },
 "e": "🧵",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-comprehensive",
 "w": "comprehensive",
-"ipa": "ˌkɒm.prɪˈhen.sɪv",
+"ipa": "ˌkɑm.prɪˈhen.sɪv",
 "pos": "adj",
 "lvl": "C1",
 "def": "Including everything.",
@@ -213,7 +213,7 @@
 "uk": "Що охоплює все."
 },
 "e": "🗂️",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-conspicuous",
@@ -240,12 +240,12 @@
 "uk": "Дуже помітний."
 },
 "e": "🦩",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-contemplate",
 "w": "contemplate",
-"ipa": "ˈkɒn.təm.pleɪt",
+"ipa": "ˈkɑn.təm.pleɪt",
 "pos": "v",
 "lvl": "C1",
 "def": "To think about something for a long time.",
@@ -267,7 +267,7 @@
 "uk": "Довго розмірковувати про щось."
 },
 "e": "🧘",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-discrepancy",
@@ -294,7 +294,7 @@
 "uk": "Розбіжність між тим, що мало б збігатися."
 },
 "e": "⚠️",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-elaborate",
@@ -321,7 +321,7 @@
 "uk": "Детальний і складний."
 },
 "e": "🎨",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-eloquent",
@@ -375,7 +375,7 @@
 "uk": "Заснований на досвіді чи експериментах."
 },
 "e": "🧪",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-exacerbate",
@@ -402,12 +402,12 @@
 "uk": "Зробити погану ситуацію ще гіршою."
 },
 "e": "📛",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-feasible",
 "w": "feasible",
-"ipa": "ˈfiː.zə.bəl",
+"ipa": "ˈfi.zə.bəl",
 "pos": "adj",
 "lvl": "C1",
 "def": "Possible to do.",
@@ -429,12 +429,12 @@
 "uk": "Такий, що його реально зробити."
 },
 "e": "✔️",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-formidable",
 "w": "formidable",
-"ipa": "ˈfɔː.mɪ.də.bəl",
+"ipa": "ˈfɔr.mɪ.də.bəl",
 "pos": "adj",
 "lvl": "C1",
 "def": "Strong and difficult to deal with.",
@@ -456,7 +456,7 @@
 "uk": "Сильний і з яким важко впоратися."
 },
 "e": "🦍",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-fluctuate",
@@ -483,7 +483,7 @@
 "uk": "Часто змінюватися то вгору, то вниз."
 },
 "e": "📈",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-hinder",
@@ -510,7 +510,7 @@
 "uk": "Уповільнювати або ускладнювати щось."
 },
 "e": "🚧",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-imminent",
@@ -564,7 +564,7 @@
 "uk": "Бездоганний, без помилок."
 },
 "e": "💎",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-implicit",
@@ -591,7 +591,7 @@
 "uk": "Що мається на увазі, але не сказано прямо."
 },
 "e": "🤐",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-inherent",
@@ -618,7 +618,7 @@
 "uk": "Що є основною частиною чогось."
 },
 "e": "🧬",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-intricate",
@@ -645,7 +645,7 @@
 "uk": "Із багатьма дрібними частинами; складний."
 },
 "e": "🕸️",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-jeopardize",
@@ -672,12 +672,12 @@
 "uk": "Наражати щось на небезпеку."
 },
 "e": "💣",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-lucrative",
 "w": "lucrative",
-"ipa": "ˈluː.krə.tɪv",
+"ipa": "ˈlu.krə.tɪv",
 "pos": "adj",
 "lvl": "C1",
 "def": "Making a lot of money.",
@@ -726,12 +726,12 @@
 "uk": "Зробити щось менш шкідливим."
 },
 "e": "🩹",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-nuance",
 "w": "nuance",
-"ipa": "ˈnjuː.ɑːns",
+"ipa": "ˈnu.æns",
 "pos": "n",
 "lvl": "C1",
 "def": "A very small difference in meaning or feeling.",
@@ -753,12 +753,12 @@
 "uk": "Дуже тонка відмінність у значенні чи почутті."
 },
 "e": "🎚️",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-obsolete",
 "w": "obsolete",
-"ipa": "ˌɒb.səlˈiːt",
+"ipa": "ˌɑb.səlˈit",
 "pos": "adj",
 "lvl": "C1",
 "def": "No longer used because something newer exists.",
@@ -780,7 +780,7 @@
 "uk": "Більше не вживаний, бо є новіше."
 },
 "e": "📼",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-paramount",
@@ -807,12 +807,12 @@
 "uk": "Важливіший за все інше."
 },
 "e": "👑",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-plausible",
 "w": "plausible",
-"ipa": "ˈplɔː.zə.bəl",
+"ipa": "ˈplɔ.zə.bəl",
 "pos": "adj",
 "lvl": "C1",
 "def": "Seeming likely to be true.",
@@ -834,7 +834,7 @@
 "uk": "Що здається правдоподібним."
 },
 "e": "🙂",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-pragmatic",
@@ -861,7 +861,7 @@
 "uk": "Той, хто розв'язує проблеми практично."
 },
 "e": "🔧",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-prevalent",
@@ -888,7 +888,7 @@
 "uk": "Поширений у певному місці чи часі."
 },
 "e": "📶",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-profound",
@@ -915,7 +915,7 @@
 "uk": "Дуже великий або глибокий."
 },
 "e": "🌊",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-prolific",
@@ -969,12 +969,12 @@
 "uk": "Дуже ретельний і суворий."
 },
 "e": "📐",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-scrutiny",
 "w": "scrutiny",
-"ipa": "ˈskruː.tɪ.ni",
+"ipa": "ˈskru.tɪ.ni",
 "pos": "n",
 "lvl": "C1",
 "def": "Careful and detailed examination.",
@@ -996,7 +996,7 @@
 "uk": "Ретельна й детальна перевірка."
 },
 "e": "🕵️",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-skeptical",
@@ -1028,7 +1028,7 @@
 {
 "id": "c1-spontaneous",
 "w": "spontaneous",
-"ipa": "spɒnˈteɪ.ni.əs",
+"ipa": "spɑnˈteɪ.ni.əs",
 "pos": "adj",
 "lvl": "C1",
 "def": "Happening naturally, without planning.",
@@ -1050,7 +1050,7 @@
 "uk": "Що стається само собою, без плану."
 },
 "e": "🎉",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-substantial",
@@ -1077,7 +1077,7 @@
 "uk": "Великий за кількістю чи цінністю."
 },
 "e": "🏔️",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-subtle",
@@ -1104,12 +1104,12 @@
 "uk": "Неочевидний; маленький, але важливий."
 },
 "e": "🪶",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-superficial",
 "w": "superficial",
-"ipa": "ˌsuː.pəˈfɪʃ.əl",
+"ipa": "ˌsu.pəˈfɪʃ.əl",
 "pos": "adj",
 "lvl": "C1",
 "def": "Only on the surface; not deep.",
@@ -1131,7 +1131,7 @@
 "uk": "Лише на поверхні; неглибокий."
 },
 "e": "🫧",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-sustainable",
@@ -1185,12 +1185,12 @@
 "uk": "Реальний, який можна побачити чи торкнутися."
 },
 "e": "✋",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-tedious",
 "w": "tedious",
-"ipa": "ˈtiː.di.əs",
+"ipa": "ˈti.di.əs",
 "pos": "adj",
 "lvl": "C1",
 "def": "Boring and too long.",
@@ -1212,7 +1212,7 @@
 "uk": "Нудний і надто довгий."
 },
 "e": "😩",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-undermine",
@@ -1239,7 +1239,7 @@
 "uk": "Поступово послаблювати щось."
 },
 "e": "⛏️",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-unprecedented",
@@ -1266,7 +1266,7 @@
 "uk": "Що ніколи раніше не траплялося."
 },
 "e": "🆕",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-viable",
@@ -1293,7 +1293,7 @@
 "uk": "Здатний успішно працювати."
 },
 "e": "🌿",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-vulnerable",
@@ -1325,7 +1325,7 @@
 {
 "id": "c1-alleviate",
 "w": "alleviate",
-"ipa": "əˈliː.vi.eɪt",
+"ipa": "əˈli.vi.eɪt",
 "pos": "v",
 "lvl": "C1",
 "def": "To make pain or a problem less severe.",
@@ -1374,7 +1374,7 @@
 "uk": "З'ясувати правду про щось."
 },
 "e": "🔍",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-compelling",
@@ -1401,7 +1401,7 @@
 "uk": "Дуже цікавий або переконливий."
 },
 "e": "🧲",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-complacent",
@@ -1433,7 +1433,7 @@
 {
 "id": "c1-deteriorate",
 "w": "deteriorate",
-"ipa": "dɪˈtɪə.ri.ə.reɪt",
+"ipa": "dɪˈtɪr.ri.ə.reɪt",
 "pos": "v",
 "lvl": "C1",
 "def": "To become worse.",
@@ -1455,7 +1455,7 @@
 "uk": "З часом ставати гіршим."
 },
 "e": "🥀",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-diligent",
@@ -1509,12 +1509,12 @@
 "uk": "Серйозна спроба щось зробити."
 },
 "e": "🧗",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "c1-inadvertently",
 "w": "inadvertently",
-"ipa": "ˌɪn.ədˈvɜː.tənt.li",
+"ipa": "ˌɪn.ədˈvɜr.tənt.li",
 "pos": "adv",
 "lvl": "C1",
 "def": "Without meaning to.",
@@ -1536,7 +1536,7 @@
 "uk": "Ненавмисно, випадково."
 },
 "e": "😅",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-resilient",
@@ -1617,12 +1617,12 @@
 "uk": "Більше не потрібний."
 },
 "e": "🗑️",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "c1-brush-up-on",
 "w": "brush up on",
-"ipa": "ˌbrʌʃ ˈʌp ɒn",
+"ipa": "ˌbrʌʃ ˈʌp ɑn",
 "pos": "pv",
 "lvl": "C1",
 "def": "To practise and improve a skill you have not used for a while.",
@@ -1644,12 +1644,12 @@
 "uk": "Підтягнути навичку, якою давно не користувався."
 },
 "e": "📚",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "c1-come-across",
 "w": "come across",
-"ipa": "ˌkʌm əˈkrɒs",
+"ipa": "ˌkʌm əˈkrɑs",
 "pos": "pv",
 "lvl": "C1",
 "def": "To find or meet something by chance.",
@@ -1671,12 +1671,12 @@
 "uk": "Випадково знайти щось або зустріти когось."
 },
 "e": "🔎",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-fall-through",
 "w": "fall through",
-"ipa": "ˌfɔːl ˈθruː",
+"ipa": "ˌfɔl ˈθru",
 "pos": "pv",
 "lvl": "C1",
 "def": "When a plan fails and does not happen.",
@@ -1698,7 +1698,7 @@
 "uk": "Коли план провалюється й не здійснюється."
 },
 "e": "🕳️",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-iron-out",
@@ -1725,7 +1725,7 @@
 "uk": "Розв'язати дрібні проблеми в чомусь."
 },
 "e": "🧺",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-phase-out",
@@ -1752,12 +1752,12 @@
 "uk": "Поступово припиняти використовувати щось."
 },
 "e": "📉",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "c1-rule-out",
 "w": "rule out",
-"ipa": "ˌruːl ˈaʊt",
+"ipa": "ˌrul ˈaʊt",
 "pos": "pv",
 "lvl": "C1",
 "def": "To decide that something is not possible.",
@@ -1779,7 +1779,7 @@
 "uk": "Вирішити, що щось неможливо."
 },
 "e": "❌",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-back-down",
@@ -1806,7 +1806,7 @@
 "uk": "Відмовитися від вимоги під тиском інших."
 },
 "e": "🏳️",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-carry-out",
@@ -1833,12 +1833,12 @@
 "uk": "Виконати завдання чи план."
 },
 "e": "✅",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "c1-catch-up-on",
 "w": "catch up on",
-"ipa": "ˌkætʃ ˈʌp ɒn",
+"ipa": "ˌkætʃ ˈʌp ɑn",
 "pos": "pv",
 "lvl": "C1",
 "def": "To do something you didn't have time to do earlier.",
@@ -1860,12 +1860,12 @@
 "uk": "Зробити те, на що раніше не вистачило часу."
 },
 "e": "🏃",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "c1-cut-back-on",
 "w": "cut back on",
-"ipa": "ˌkʌt ˈbæk ɒn",
+"ipa": "ˌkʌt ˈbæk ɑn",
 "pos": "pv",
 "lvl": "C1",
 "def": "To use or spend less of something.",
@@ -1887,12 +1887,12 @@
 "uk": "Менше використовувати чи витрачати щось."
 },
 "e": "✂️",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "c1-drop-out",
 "w": "drop out",
-"ipa": "ˌdrɒp ˈaʊt",
+"ipa": "ˌdrɑp ˈaʊt",
 "pos": "pv",
 "lvl": "C1",
 "def": "To leave a school or course before it ends.",
@@ -1914,7 +1914,7 @@
 "uk": "Піти зі школи чи курсу до закінчення."
 },
 "e": "🚪",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "c1-get-away-with",
@@ -1941,12 +1941,12 @@
 "uk": "Зробити щось погане й не бути покараним."
 },
 "e": "😏",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-look-into",
 "w": "look into",
-"ipa": "ˌlʊk ˈɪn.tuː",
+"ipa": "ˌlʊk ˈɪn.tu",
 "pos": "pv",
 "lvl": "C1",
 "def": "To try to find out the facts about a problem.",
@@ -1968,12 +1968,12 @@
 "uk": "Намагатися з'ясувати факти про проблему."
 },
 "e": "🔍",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "c1-make-up-for",
 "w": "make up for",
-"ipa": "ˌmeɪk ˈʌp fɔːr",
+"ipa": "ˌmeɪk ˈʌp fɔr",
 "pos": "pv",
 "lvl": "C1",
 "def": "To do something good so that a bad thing is less bad.",
@@ -1995,7 +1995,7 @@
 "uk": "Зробити щось добре, щоб згладити погане."
 },
 "e": "💐",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "c1-put-up-with",
@@ -2022,12 +2022,12 @@
 "uk": "Терпіти неприємне, не скаржачись."
 },
 "e": "😤",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "c1-mortgage",
 "w": "mortgage",
-"ipa": "ˈmɔː.ɡɪdʒ",
+"ipa": "ˈmɔr.ɡɪdʒ",
 "pos": "n",
 "lvl": "C1",
 "def": "A long loan from a bank to buy a home.",
@@ -2054,7 +2054,7 @@
 {
 "id": "c1-tenancy-agreement",
 "w": "tenancy agreement",
-"ipa": "ˈten.ən.si əˌɡriː.mənt",
+"ipa": "ˈten.ən.si əˌɡri.mənt",
 "pos": "n",
 "lvl": "C1",
 "def": "A contract between a tenant and a landlord.",
@@ -2081,7 +2081,7 @@
 {
 "id": "c1-security-deposit",
 "w": "security deposit",
-"ipa": "sɪˈkjʊə.rə.ti dɪˌpɒz.ɪt",
+"ipa": "sɪˈkjʊr.rə.ti dɪˌpɑz.ɪt",
 "pos": "n",
 "lvl": "C1",
 "def": "Money you give a landlord that you get back if you cause no damage.",
@@ -2108,7 +2108,7 @@
 {
 "id": "c1-referral",
 "w": "referral",
-"ipa": "rɪˈfɜː.rəl",
+"ipa": "rɪˈfɜr.rəl",
 "pos": "n",
 "lvl": "C1",
 "def": "When your doctor sends you to a specialist.",
@@ -2135,7 +2135,7 @@
 {
 "id": "c1-diagnosis",
 "w": "diagnosis",
-"ipa": "ˌdaɪ.əɡˈnəʊ.sɪs",
+"ipa": "ˌdaɪ.əɡˈnoʊ.sɪs",
 "pos": "n",
 "lvl": "C1",
 "def": "The doctor's decision about what illness you have.",
@@ -2189,7 +2189,7 @@
 {
 "id": "c1-overdraft",
 "w": "overdraft",
-"ipa": "ˈəʊ.və.drɑːft",
+"ipa": "ˈoʊ.və.dræft",
 "pos": "n",
 "lvl": "C1",
 "def": "Money you take from your bank account when there is no money left in it.",
@@ -2243,7 +2243,7 @@
 {
 "id": "c1-tax-return",
 "w": "tax return",
-"ipa": "ˈtæks rɪˌtɜːn",
+"ipa": "ˈtæks rɪˌtɜrn",
 "pos": "n",
 "lvl": "C1",
 "def": "A form you fill in to tell the government how much you earned.",
@@ -2324,7 +2324,7 @@
 {
 "id": "c1-terms-and-conditions",
 "w": "terms and conditions",
-"ipa": "ˌtɜːmz ən kənˈdɪʃ.ənz",
+"ipa": "ˌtɜrmz ən kənˈdɪʃ.ənz",
 "pos": "n",
 "lvl": "C1",
 "def": "The rules you agree to when you use a service.",
@@ -2405,7 +2405,7 @@
 {
 "id": "c1-postgraduate",
 "w": "postgraduate",
-"ipa": "ˌpəʊstˈɡrædʒ.u.ət",
+"ipa": "ˌpoʊstˈɡrædʒ.u.ət",
 "pos": "n",
 "lvl": "C1",
 "def": "A student studying for a second degree after university.",
@@ -2459,7 +2459,7 @@
 {
 "id": "c1-chronic",
 "w": "chronic",
-"ipa": "ˈkrɒn.ɪk",
+"ipa": "ˈkrɑn.ɪk",
 "pos": "adj",
 "lvl": "C1",
 "def": "Lasting for a long time, often an illness.",
@@ -2486,7 +2486,7 @@
 {
 "id": "c1-insomnia",
 "w": "insomnia",
-"ipa": "ɪnˈsɒm.ni.ə",
+"ipa": "ɪnˈsɑm.ni.ə",
 "pos": "n",
 "lvl": "C1",
 "def": "Being unable to sleep.",
@@ -2567,7 +2567,7 @@
 {
 "id": "c1-workload",
 "w": "workload",
-"ipa": "ˈwɜːk.ləʊd",
+"ipa": "ˈwɜrk.loʊd",
 "pos": "n",
 "lvl": "C1",
 "def": "The amount of work a person has to do.",
@@ -2594,7 +2594,7 @@
 {
 "id": "c1-recruitment",
 "w": "recruitment",
-"ipa": "rɪˈkruːt.mənt",
+"ipa": "rɪˈkrut.mənt",
 "pos": "n",
 "lvl": "C1",
 "def": "Finding new people to work for a company.",
@@ -2621,7 +2621,7 @@
 {
 "id": "c1-freelance",
 "w": "freelance",
-"ipa": "ˈfriː.lɑːns",
+"ipa": "ˈfri.læns",
 "pos": "adj",
 "lvl": "C1",
 "def": "Working for different companies, not employed by one.",
@@ -2675,7 +2675,7 @@
 {
 "id": "c1-layover",
 "w": "layover",
-"ipa": "ˈleɪˌəʊ.vər",
+"ipa": "ˈleɪˌoʊ.vər",
 "pos": "n",
 "lvl": "C1",
 "def": "A short stop between two flights.",
@@ -2729,7 +2729,7 @@
 {
 "id": "c1-overwhelmed",
 "w": "overwhelmed",
-"ipa": "ˌəʊ.vəˈwelmd",
+"ipa": "ˌoʊ.vəˈwelmd",
 "pos": "adj",
 "lvl": "C1",
 "def": "Feeling that something is too much to deal with.",
@@ -2918,7 +2918,7 @@
 {
 "id": "c1-splurge",
 "w": "splurge",
-"ipa": "splɜːdʒ",
+"ipa": "splɜrdʒ",
 "pos": "v",
 "lvl": "C1",
 "def": "To spend a lot of money on something you enjoy.",
@@ -2999,7 +2999,7 @@
 {
 "id": "c1-conscientious",
 "w": "conscientious",
-"ipa": "ˌkɒn.ʃiˈen.ʃəs",
+"ipa": "ˌkɑn.ʃiˈen.ʃəs",
 "pos": "adj",
 "lvl": "C1",
 "def": "Careful to do your work well and correctly.",
@@ -3080,7 +3080,7 @@
 {
 "id": "c1-biodiversity",
 "w": "biodiversity",
-"ipa": "ˌbaɪ.əʊ.daɪˈvɜː.sə.ti",
+"ipa": "ˌbaɪ.oʊ.daɪˈvɜr.sə.ti",
 "pos": "n",
 "lvl": "C1",
 "def": "The variety of plants and animals in a place.",
@@ -3107,7 +3107,7 @@
 {
 "id": "c1-humidity",
 "w": "humidity",
-"ipa": "hjuːˈmɪd.ə.ti",
+"ipa": "hjuˈmɪd.ə.ti",
 "pos": "n",
 "lvl": "C1",
 "def": "The amount of water in the air.",
@@ -3134,7 +3134,7 @@
 {
 "id": "c1-heatwave",
 "w": "heatwave",
-"ipa": "ˈhiːt.weɪv",
+"ipa": "ˈhit.weɪv",
 "pos": "n",
 "lvl": "C1",
 "def": "A period of very hot weather.",

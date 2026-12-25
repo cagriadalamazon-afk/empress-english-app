@@ -9,14 +9,17 @@ struct HomeView: View {
     @EnvironmentObject private var voice: Voice
 
     @State private var level: WordLevel = .a1
+    /// "All levels": every level at once (Everyday English starts this way).
+    @State private var allLevels = false
+    private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... WordLevel.c1 : level...level }
     @State private var section: WordSection = .topics
     @State private var category: WordCategory?
     @State private var index = 0
     @State private var didSetUp = false
     @GestureState private var dragX: CGFloat = 0
 
-    private var deck: [Word] { WordBank.words(level: level, section: section, category: category) }
-    private var locked: Bool { !FreeTier.allows(level) && !store.isPremium(progress) }
+    private var deck: [Word] { WordBank.words(levels: levels, section: section, category: category) }
+    private func isLocked(_ word: Word) -> Bool { !FreeTier.allows(word.lvl) && !store.isPremium(progress) }
 
     var body: some View {
         ScrollView {
@@ -24,6 +27,7 @@ struct HomeView: View {
                 SectionChips(selection: $section)
                     .onChange(of: section) { _, _ in
                         category = nil
+                        allLevels = section == .everyday
                         // Jump to the first level that has words in this section (e.g. Everyday English starts at A2).
                         if deck.isEmpty, let first = WordLevel.allCases.first(where: {
                             !WordBank.words(level: $0, section: section, category: nil).isEmpty
@@ -32,7 +36,7 @@ struct HomeView: View {
                     }
                 levelPicker
                 if section.hasCategories {
-                    CategoryChips(level: level, section: section, selection: $category)
+                    CategoryChips(levels: levels, section: section, selection: $category)
                         .onChange(of: category) { _, _ in index = hourIndex ?? 0 }
                 }
                 if let word = deck[safe: index] {
@@ -50,8 +54,8 @@ struct HomeView: View {
                         .offset(x: dragX)
                         .gesture(swipe)
                         .task(id: word.id) { await autoPlay(word) }
-                    if locked {
-                        LockedCard(message: language.t("home.locked", level.rawValue))
+                    if isLocked(word) {
+                        LockedCard(message: language.t("home.locked", word.lvl.rawValue))
                     } else {
                         HStack(spacing: 14) {
                             arrow("chevron.left") { move(-1) }
@@ -76,14 +80,24 @@ struct HomeView: View {
     }
 
     private var hourIndex: Int? {
-        guard let word = WordBank.rotatingWord(at: Date(), levels: level...level) else { return nil }
+        guard let word = WordBank.rotatingWord(at: Date(), levels: levels) else { return nil }
         return deck.firstIndex(of: word)
     }
 
     private var levelPicker: some View {
-        HStack(spacing: 8) {
+        HStack(spacing: 6) {
+            Button {
+                allLevels = true
+                index = hourIndex ?? 0
+            } label: {
+                Text(language.t("cat.all")).font(.subheadline.weight(.bold)).lineLimit(1).minimumScaleFactor(0.7)
+                    .frame(maxWidth: .infinity, minHeight: 38)
+                    .foregroundStyle(allLevels ? Theme.background : Theme.cream)
+                    .background(allLevels ? Theme.amber : Theme.surfaceHigh, in: Capsule())
+            }
             ForEach(WordLevel.allCases) { item in
                 Button {
+                    allLevels = false
                     level = item
                     index = hourIndex ?? 0
                 } label: {
@@ -94,8 +108,8 @@ struct HomeView: View {
                         Text(item.rawValue).font(.subheadline.weight(.bold))
                     }
                     .frame(maxWidth: .infinity, minHeight: 38)
-                    .foregroundStyle(level == item ? Theme.background : Theme.cream)
-                    .background(level == item ? Theme.amber : Theme.surfaceHigh, in: Capsule())
+                    .foregroundStyle(!allLevels && level == item ? Theme.background : Theme.cream)
+                    .background(!allLevels && level == item ? Theme.amber : Theme.surfaceHigh, in: Capsule())
                 }
             }
         }
@@ -113,7 +127,6 @@ struct HomeView: View {
         DragGesture(minimumDistance: 30)
             .updating($dragX) { value, state, _ in state = value.translation.width / 3 }
             .onEnded { value in
-                guard !locked else { return }
                 if value.translation.width < -60 { move(1) } else if value.translation.width > 60 { move(-1) }
             }
     }
@@ -153,6 +166,7 @@ struct HomeView: View {
         router.focusWordID = nil
         section = word.category.section
         category = nil
+        allLevels = false
         level = word.lvl
         // After the section/level change handlers have run, point at the word.
         DispatchQueue.main.async { index = deck.firstIndex(of: word) ?? 0 }

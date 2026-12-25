@@ -83,7 +83,7 @@
 {
 "id": "a1-water",
 "w": "water",
-"ipa": "ˈwɔː.tər",
+"ipa": "ˈwɔ.tər",
 "pos": "n",
 "lvl": "A1",
 "def": "The clear liquid that you drink.",
@@ -191,7 +191,7 @@
 {
 "id": "a1-eat",
 "w": "eat",
-"ipa": "iːt",
+"ipa": "it",
 "pos": "v",
 "lvl": "A1",
 "def": "To put food in your mouth and swallow it.",
@@ -245,7 +245,7 @@
 {
 "id": "a1-sleep",
 "w": "sleep",
-"ipa": "sliːp",
+"ipa": "slip",
 "pos": "v",
 "lvl": "A1",
 "def": "To rest with your eyes closed.",
@@ -272,7 +272,7 @@
 {
 "id": "a1-work",
 "w": "work",
-"ipa": "wɜːk",
+"ipa": "wɜrk",
 "pos": "v",
 "lvl": "A1",
 "def": "To do a job to earn money.",
@@ -299,7 +299,7 @@
 {
 "id": "a1-school",
 "w": "school",
-"ipa": "skuːl",
+"ipa": "skul",
 "pos": "n",
 "lvl": "A1",
 "def": "A place where children learn.",
@@ -326,7 +326,7 @@
 {
 "id": "a1-teacher",
 "w": "teacher",
-"ipa": "ˈtiː.tʃər",
+"ipa": "ˈti.tʃər",
 "pos": "n",
 "lvl": "A1",
 "def": "A person who teaches.",
@@ -353,7 +353,7 @@
 {
 "id": "a1-morning",
 "w": "morning",
-"ipa": "ˈmɔː.nɪŋ",
+"ipa": "ˈmɔr.nɪŋ",
 "pos": "n",
 "lvl": "A1",
 "def": "The early part of the day.",
@@ -434,7 +434,7 @@
 {
 "id": "a1-small",
 "w": "small",
-"ipa": "smɔːl",
+"ipa": "smɔl",
 "pos": "adj",
 "lvl": "A1",
 "def": "Little in size.",
@@ -461,7 +461,7 @@
 {
 "id": "a1-hot",
 "w": "hot",
-"ipa": "hɒt",
+"ipa": "hɑt",
 "pos": "adj",
 "lvl": "A1",
 "def": "Very warm.",
@@ -488,7 +488,7 @@
 {
 "id": "a1-cold",
 "w": "cold",
-"ipa": "kəʊld",
+"ipa": "koʊld",
 "pos": "adj",
 "lvl": "A1",
 "def": "Having a low temperature.",
@@ -515,7 +515,7 @@
 {
 "id": "a1-open",
 "w": "open",
-"ipa": "ˈəʊ.pən",
+"ipa": "ˈoʊ.pən",
 "pos": "v",
 "lvl": "A1",
 "def": "To move something so it is not closed.",
@@ -542,7 +542,7 @@
 {
 "id": "a1-close",
 "w": "close",
-"ipa": "kləʊz",
+"ipa": "kloʊz",
 "pos": "v",
 "lvl": "A1",
 "def": "To shut something.",
@@ -569,7 +569,7 @@
 {
 "id": "a1-car",
 "w": "car",
-"ipa": "kɑːr",
+"ipa": "kɑr",
 "pos": "n",
 "lvl": "A1",
 "def": "A vehicle with four wheels.",
@@ -704,7 +704,7 @@
 {
 "id": "a1-week",
 "w": "week",
-"ipa": "wiːk",
+"ipa": "wik",
 "pos": "n",
 "lvl": "A1",
 "def": "Seven days.",
@@ -731,7 +731,7 @@
 {
 "id": "a1-year",
 "w": "year",
-"ipa": "jɪər",
+"ipa": "jɪr",
 "pos": "n",
 "lvl": "A1",
 "def": "Twelve months.",
@@ -785,7 +785,7 @@
 {
 "id": "a1-father",
 "w": "father",
-"ipa": "ˈfɑː.ðər",
+"ipa": "ˈfɑ.ðər",
 "pos": "n",
 "lvl": "A1",
 "def": "Your male parent.",
@@ -866,7 +866,7 @@
 {
 "id": "a1-phone",
 "w": "phone",
-"ipa": "fəʊn",
+"ipa": "foʊn",
 "pos": "n",
 "lvl": "A1",
 "def": "A device you use to call people.",
@@ -920,7 +920,7 @@
 {
 "id": "a1-go",
 "w": "go",
-"ipa": "ɡəʊ",
+"ipa": "ɡoʊ",
 "pos": "v",
 "lvl": "A1",
 "def": "To move to another place.",
@@ -974,7 +974,7 @@
 {
 "id": "a1-see",
 "w": "see",
-"ipa": "siː",
+"ipa": "si",
 "pos": "v",
 "lvl": "A1",
 "def": "To notice with your eyes.",
@@ -1001,7 +1001,7 @@
 {
 "id": "a1-read",
 "w": "read",
-"ipa": "riːd",
+"ipa": "rid",
 "pos": "v",
 "lvl": "A1",
 "def": "To look at words and understand them.",
@@ -1055,7 +1055,7 @@
 {
 "id": "a1-speak",
 "w": "speak",
-"ipa": "spiːk",
+"ipa": "spik",
 "pos": "v",
 "lvl": "A1",
 "def": "To say words.",
@@ -1109,7 +1109,7 @@
 {
 "id": "a1-food",
 "w": "food",
-"ipa": "fuːd",
+"ipa": "fud",
 "pos": "n",
 "lvl": "A1",
 "def": "Things that people eat.",
@@ -1163,7 +1163,7 @@
 {
 "id": "a1-coffee",
 "w": "coffee",
-"ipa": "ˈkɒf.i",
+"ipa": "ˈkɑf.i",
 "pos": "n",
 "lvl": "A1",
 "def": "A hot brown drink.",
@@ -1190,7 +1190,7 @@
 {
 "id": "a1-door",
 "w": "door",
-"ipa": "dɔːr",
+"ipa": "dɔr",
 "pos": "n",
 "lvl": "A1",
 "def": "You open it to go into a room.",
@@ -1217,7 +1217,7 @@
 {
 "id": "a1-window",
 "w": "window",
-"ipa": "ˈwɪn.dəʊ",
+"ipa": "ˈwɪn.doʊ",
 "pos": "n",
 "lvl": "A1",
 "def": "Glass in a wall that lets in light.",
@@ -1271,7 +1271,7 @@
 {
 "id": "a1-chair",
 "w": "chair",
-"ipa": "tʃeər",
+"ipa": "tʃer",
 "pos": "n",
 "lvl": "A1",
 "def": "A seat for one person.",
@@ -1325,7 +1325,7 @@
 {
 "id": "a1-street",
 "w": "street",
-"ipa": "striːt",
+"ipa": "strit",
 "pos": "n",
 "lvl": "A1",
 "def": "A road in a town.",
@@ -1352,7 +1352,7 @@
 {
 "id": "a1-shop",
 "w": "shop",
-"ipa": "ʃɒp",
+"ipa": "ʃɑp",
 "pos": "n",
 "lvl": "A1",
 "def": "A place where you buy things.",
@@ -1379,7 +1379,7 @@
 {
 "id": "a1-cheap",
 "w": "cheap",
-"ipa": "tʃiːp",
+"ipa": "tʃip",
 "pos": "adj",
 "lvl": "A1",
 "def": "Not costing much money.",
@@ -1433,7 +1433,7 @@
 {
 "id": "a1-beautiful",
 "w": "beautiful",
-"ipa": "ˈbjuː.tɪ.fəl",
+"ipa": "ˈbju.tɪ.fəl",
 "pos": "adj",
 "lvl": "A1",
 "def": "Very nice to look at.",
@@ -1460,7 +1460,7 @@
 {
 "id": "a1-new",
 "w": "new",
-"ipa": "njuː",
+"ipa": "nu",
 "pos": "adj",
 "lvl": "A1",
 "def": "Not old; made or bought recently.",
@@ -1487,7 +1487,7 @@
 {
 "id": "a1-old",
 "w": "old",
-"ipa": "əʊld",
+"ipa": "oʊld",
 "pos": "adj",
 "lvl": "A1",
 "def": "Having lived or existed for a long time.",
@@ -1568,7 +1568,7 @@
 {
 "id": "a1-fast",
 "w": "fast",
-"ipa": "fɑːst",
+"ipa": "fæst",
 "pos": "adj",
 "lvl": "A1",
 "def": "Moving quickly.",
@@ -1595,7 +1595,7 @@
 {
 "id": "a1-slow",
 "w": "slow",
-"ipa": "sləʊ",
+"ipa": "sloʊ",
 "pos": "adj",
 "lvl": "A1",
 "def": "Not fast.",
@@ -1703,7 +1703,7 @@
 {
 "id": "a1-daughter",
 "w": "daughter",
-"ipa": "ˈdɔː.tər",
+"ipa": "ˈdɔ.tər",
 "pos": "n",
 "lvl": "A1",
 "def": "Your female child.",
@@ -1865,7 +1865,7 @@
 {
 "id": "a1-bathroom",
 "w": "bathroom",
-"ipa": "ˈbɑːθ.ruːm",
+"ipa": "ˈbæθ.rum",
 "pos": "n",
 "lvl": "A1",
 "def": "The room with a shower or bath and a toilet.",
@@ -1892,7 +1892,7 @@
 {
 "id": "a1-room",
 "w": "room",
-"ipa": "ruːm",
+"ipa": "rum",
 "pos": "n",
 "lvl": "A1",
 "def": "One of the separate spaces inside a building.",
@@ -1919,7 +1919,7 @@
 {
 "id": "a1-garden",
 "w": "garden",
-"ipa": "ˈɡɑː.dən",
+"ipa": "ˈɡɑr.dən",
 "pos": "n",
 "lvl": "A1",
 "def": "Land next to a house where flowers or vegetables grow.",
@@ -1946,7 +1946,7 @@
 {
 "id": "a1-key",
 "w": "key",
-"ipa": "kiː",
+"ipa": "ki",
 "pos": "n",
 "lvl": "A1",
 "def": "A small metal thing that opens a lock.",
@@ -2108,7 +2108,7 @@
 {
 "id": "a1-cheese",
 "w": "cheese",
-"ipa": "tʃiːz",
+"ipa": "tʃiz",
 "pos": "n",
 "lvl": "A1",
 "def": "A food made from milk.",
@@ -2135,7 +2135,7 @@
 {
 "id": "a1-orange",
 "w": "orange",
-"ipa": "ˈɒr.ɪndʒ",
+"ipa": "ˈɑr.ɪndʒ",
 "pos": "n",
 "lvl": "A1",
 "def": "A round, sweet fruit with a thick skin.",
@@ -2162,7 +2162,7 @@
 {
 "id": "a1-banana",
 "w": "banana",
-"ipa": "bəˈnɑː.nə",
+"ipa": "bəˈnɑ.nə",
 "pos": "n",
 "lvl": "A1",
 "def": "A long yellow fruit.",
@@ -2189,7 +2189,7 @@
 {
 "id": "a1-tea",
 "w": "tea",
-"ipa": "tiː",
+"ipa": "ti",
 "pos": "n",
 "lvl": "A1",
 "def": "A hot drink made with leaves and water.",
@@ -2324,7 +2324,7 @@
 {
 "id": "a1-shoes",
 "w": "shoes",
-"ipa": "ʃuːz",
+"ipa": "ʃuz",
 "pos": "n",
 "lvl": "A1",
 "def": "Things you wear on your feet.",
@@ -2351,7 +2351,7 @@
 {
 "id": "a1-shirt",
 "w": "shirt",
-"ipa": "ʃɜːt",
+"ipa": "ʃɜrt",
 "pos": "n",
 "lvl": "A1",
 "def": "A piece of clothing for the top of your body.",
@@ -2432,7 +2432,7 @@
 {
 "id": "a1-snow",
 "w": "snow",
-"ipa": "snəʊ",
+"ipa": "snoʊ",
 "pos": "n",
 "lvl": "A1",
 "def": "Soft white ice that falls from the sky.",
@@ -2756,7 +2756,7 @@
 {
 "id": "a1-park",
 "w": "park",
-"ipa": "pɑːk",
+"ipa": "pɑrk",
 "pos": "n",
 "lvl": "A1",
 "def": "A large green public place with grass and trees.",
@@ -2810,7 +2810,7 @@
 {
 "id": "a1-restaurant",
 "w": "restaurant",
-"ipa": "ˈres.tər.ɒnt",
+"ipa": "ˈres.tər.ɑnt",
 "pos": "n",
 "lvl": "A1",
 "def": "A place where you pay to eat a meal.",
@@ -2891,7 +2891,7 @@
 {
 "id": "a1-class",
 "w": "class",
-"ipa": "klɑːs",
+"ipa": "klæs",
 "pos": "n",
 "lvl": "A1",
 "def": "A group of students who learn together, or a lesson.",
@@ -2918,7 +2918,7 @@
 {
 "id": "a1-student",
 "w": "student",
-"ipa": "ˈstjuː.dənt",
+"ipa": "ˈstu.dənt",
 "pos": "n",
 "lvl": "A1",
 "def": "A person who studies at a school or university.",
@@ -2945,7 +2945,7 @@
 {
 "id": "a1-homework",
 "w": "homework",
-"ipa": "ˈhəʊm.wɜːk",
+"ipa": "ˈhoʊm.wɜrk",
 "pos": "n",
 "lvl": "A1",
 "def": "School work that you do at home.",
@@ -3053,7 +3053,7 @@
 {
 "id": "a1-tomorrow",
 "w": "tomorrow",
-"ipa": "təˈmɒr.əʊ",
+"ipa": "təˈmɑr.oʊ",
 "pos": "adv",
 "lvl": "A1",
 "def": "On the day after today.",
@@ -3107,7 +3107,7 @@
 {
 "id": "a1-tree",
 "w": "tree",
-"ipa": "triː",
+"ipa": "tri",
 "pos": "n",
 "lvl": "A1",
 "def": "A tall plant with a wooden trunk and leaves.",
@@ -3161,7 +3161,7 @@
 {
 "id": "a1-dog",
 "w": "dog",
-"ipa": "dɒɡ",
+"ipa": "dɑɡ",
 "pos": "n",
 "lvl": "A1",
 "def": "An animal people often keep as a pet; it barks.",
@@ -3215,7 +3215,7 @@
 {
 "id": "a1-sea",
 "w": "sea",
-"ipa": "siː",
+"ipa": "si",
 "pos": "n",
 "lvl": "A1",
 "def": "The large area of salty water.",
@@ -3269,7 +3269,7 @@
 {
 "id": "a1-two",
 "w": "two",
-"ipa": "tuː",
+"ipa": "tu",
 "pos": "n",
 "lvl": "A1",
 "def": "The number 2.",
@@ -3296,7 +3296,7 @@
 {
 "id": "a1-three",
 "w": "three",
-"ipa": "θriː",
+"ipa": "θri",
 "pos": "n",
 "lvl": "A1",
 "def": "The number 3.",
@@ -3323,7 +3323,7 @@
 {
 "id": "a1-four",
 "w": "four",
-"ipa": "fɔːr",
+"ipa": "fɔr",
 "pos": "n",
 "lvl": "A1",
 "def": "The number 4.",
@@ -3620,7 +3620,7 @@
 {
 "id": "a1-tuesday",
 "w": "Tuesday",
-"ipa": "ˈtʃuːz.deɪ",
+"ipa": "ˈtʃuz.deɪ",
 "pos": "n",
 "lvl": "A1",
 "def": "The day after Monday.",
@@ -3674,7 +3674,7 @@
 {
 "id": "a1-thursday",
 "w": "Thursday",
-"ipa": "ˈθɜːz.deɪ",
+"ipa": "ˈθɜrz.deɪ",
 "pos": "n",
 "lvl": "A1",
 "def": "The day after Wednesday.",
@@ -3836,7 +3836,7 @@
 {
 "id": "a1-march",
 "w": "March",
-"ipa": "mɑːtʃ",
+"ipa": "mɑrtʃ",
 "pos": "n",
 "lvl": "A1",
 "def": "The third month of the year.",
@@ -3917,7 +3917,7 @@
 {
 "id": "a1-june",
 "w": "June",
-"ipa": "dʒuːn",
+"ipa": "dʒun",
 "pos": "n",
 "lvl": "A1",
 "def": "The sixth month of the year.",
@@ -3971,7 +3971,7 @@
 {
 "id": "a1-august",
 "w": "August",
-"ipa": "ˈɔː.ɡəst",
+"ipa": "ˈɔ.ɡəst",
 "pos": "n",
 "lvl": "A1",
 "def": "The eighth month of the year.",
@@ -4025,7 +4025,7 @@
 {
 "id": "a1-october",
 "w": "October",
-"ipa": "ɒkˈtəʊ.bər",
+"ipa": "ɑkˈtoʊ.bər",
 "pos": "n",
 "lvl": "A1",
 "def": "The tenth month of the year.",
@@ -4052,7 +4052,7 @@
 {
 "id": "a1-november",
 "w": "November",
-"ipa": "nəʊˈvem.bər",
+"ipa": "noʊˈvem.bər",
 "pos": "n",
 "lvl": "A1",
 "def": "The eleventh month of the year.",
@@ -4133,7 +4133,7 @@
 {
 "id": "a1-blue",
 "w": "blue",
-"ipa": "bluː",
+"ipa": "blu",
 "pos": "adj",
 "lvl": "A1",
 "def": "The colour of the sky on a sunny day.",
@@ -4160,7 +4160,7 @@
 {
 "id": "a1-green",
 "w": "green",
-"ipa": "ɡriːn",
+"ipa": "ɡrin",
 "pos": "adj",
 "lvl": "A1",
 "def": "The colour of grass.",
@@ -4187,7 +4187,7 @@
 {
 "id": "a1-yellow",
 "w": "yellow",
-"ipa": "ˈjel.əʊ",
+"ipa": "ˈjel.oʊ",
 "pos": "adj",
 "lvl": "A1",
 "def": "The colour of a lemon.",
@@ -4322,7 +4322,7 @@
 {
 "id": "a1-purple",
 "w": "purple",
-"ipa": "ˈpɜː.pəl",
+"ipa": "ˈpɜr.pəl",
 "pos": "adj",
 "lvl": "A1",
 "def": "A colour made of red and blue.",
@@ -4403,7 +4403,7 @@
 {
 "id": "a1-arm",
 "w": "arm",
-"ipa": "ɑːm",
+"ipa": "ɑrm",
 "pos": "n",
 "lvl": "A1",
 "def": "The long part of your body between your shoulder and hand.",
@@ -4511,7 +4511,7 @@
 {
 "id": "a1-nose",
 "w": "nose",
-"ipa": "nəʊz",
+"ipa": "noʊz",
 "pos": "n",
 "lvl": "A1",
 "def": "The part of your face you smell with.",
@@ -4538,7 +4538,7 @@
 {
 "id": "a1-ear",
 "w": "ear",
-"ipa": "ɪər",
+"ipa": "ɪr",
 "pos": "n",
 "lvl": "A1",
 "def": "The part of your head you hear with.",
@@ -4565,7 +4565,7 @@
 {
 "id": "a1-hair",
 "w": "hair",
-"ipa": "heər",
+"ipa": "her",
 "pos": "n",
 "lvl": "A1",
 "def": "What grows on your head.",
@@ -4592,7 +4592,7 @@
 {
 "id": "a1-teeth",
 "w": "teeth",
-"ipa": "tiːθ",
+"ipa": "tiθ",
 "pos": "n",
 "lvl": "A1",
 "def": "The hard white things in your mouth for biting.",
@@ -4727,7 +4727,7 @@
 {
 "id": "a1-socks",
 "w": "socks",
-"ipa": "sɒks",
+"ipa": "sɑks",
 "pos": "n",
 "lvl": "A1",
 "def": "Soft clothing you wear on your feet under shoes.",
@@ -4754,7 +4754,7 @@
 {
 "id": "a1-horse",
 "w": "horse",
-"ipa": "hɔːs",
+"ipa": "hɔrs",
 "pos": "n",
 "lvl": "A1",
 "def": "A large animal people ride.",
@@ -4808,7 +4808,7 @@
 {
 "id": "a1-bird",
 "w": "bird",
-"ipa": "bɜːd",
+"ipa": "bɜrd",
 "pos": "n",
 "lvl": "A1",
 "def": "An animal with wings and feathers that can usually fly.",
@@ -5024,7 +5024,7 @@
 {
 "id": "a1-go-to-bed",
 "w": "go to bed",
-"ipa": "ɡəʊ tə bed",
+"ipa": "ɡoʊ tə bed",
 "pos": "phr",
 "lvl": "A1",
 "def": "To lie down in bed to sleep.",
@@ -5051,7 +5051,7 @@
 {
 "id": "a1-music",
 "w": "music",
-"ipa": "ˈmjuː.zɪk",
+"ipa": "ˈmju.zɪk",
 "pos": "n",
 "lvl": "A1",
 "def": "Sounds that are played or sung in a nice way.",
@@ -5078,7 +5078,7 @@
 {
 "id": "a1-dance",
 "w": "dance",
-"ipa": "dɑːns",
+"ipa": "dæns",
 "pos": "v",
 "lvl": "A1",
 "def": "To move your body to music.",
@@ -5213,7 +5213,7 @@
 {
 "id": "a1-boat",
 "w": "boat",
-"ipa": "bəʊt",
+"ipa": "boʊt",
 "pos": "n",
 "lvl": "A1",
 "def": "A small vehicle that travels on water.",
@@ -5240,7 +5240,7 @@
 {
 "id": "a1-walk",
 "w": "walk",
-"ipa": "wɔːk",
+"ipa": "wɔk",
 "pos": "v",
 "lvl": "A1",
 "def": "To move on your feet at a normal speed.",
@@ -5348,7 +5348,7 @@
 {
 "id": "a1-autumn",
 "w": "autumn",
-"ipa": "ˈɔː.təm",
+"ipa": "ˈɔ.təm",
 "pos": "n",
 "lvl": "A1",
 "def": "The season after summer, when leaves fall.",
@@ -5429,7 +5429,7 @@
 {
 "id": "a1-wall",
 "w": "wall",
-"ipa": "wɔːl",
+"ipa": "wɔl",
 "pos": "n",
 "lvl": "A1",
 "def": "One of the sides of a room or building.",
@@ -5456,7 +5456,7 @@
 {
 "id": "a1-boots",
 "w": "boots",
-"ipa": "buːts",
+"ipa": "buts",
 "pos": "n",
 "lvl": "A1",
 "def": "Strong shoes that cover your foot and part of your leg.",
@@ -5483,7 +5483,7 @@
 {
 "id": "a1-ball",
 "w": "ball",
-"ipa": "bɔːl",
+"ipa": "bɔl",
 "pos": "n",
 "lvl": "A1",
 "def": "A round thing you throw, kick or hit in games.",
@@ -5537,7 +5537,7 @@
 {
 "id": "a1-grandfather",
 "w": "grandfather",
-"ipa": "ˈɡræn.fɑː.ðər",
+"ipa": "ˈɡræn.fɑ.ðər",
 "pos": "n",
 "lvl": "A1",
 "def": "The father of your mother or father.",
@@ -5564,7 +5564,7 @@
 {
 "id": "a1-tall",
 "w": "tall",
-"ipa": "tɔːl",
+"ipa": "tɔl",
 "pos": "adj",
 "lvl": "A1",
 "def": "Higher than most people or things.",
@@ -5591,7 +5591,7 @@
 {
 "id": "a1-short",
 "w": "short",
-"ipa": "ʃɔːt",
+"ipa": "ʃɔrt",
 "pos": "adj",
 "lvl": "A1",
 "def": "Not long or not tall.",
@@ -5618,7 +5618,7 @@
 {
 "id": "a1-long",
 "w": "long",
-"ipa": "lɒŋ",
+"ipa": "lɑŋ",
 "pos": "adj",
 "lvl": "A1",
 "def": "Measuring a lot from one end to the other.",
@@ -5672,7 +5672,7 @@
 {
 "id": "a1-easy",
 "w": "easy",
-"ipa": "ˈiː.zi",
+"ipa": "ˈi.zi",
 "pos": "adj",
 "lvl": "A1",
 "def": "Not difficult.",
@@ -5780,7 +5780,7 @@
 {
 "id": "a1-strong",
 "w": "strong",
-"ipa": "strɒŋ",
+"ipa": "strɑŋ",
 "pos": "adj",
 "lvl": "A1",
 "def": "Having a lot of power in your body.",

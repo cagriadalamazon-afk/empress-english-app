@@ -50,21 +50,17 @@ final class Voice: NSObject, ObservableObject {
         isSpeaking = false
     }
 
-    /// The most natural installed English voice. The word list uses British spelling and IPA,
-    /// so a British voice wins when quality is equal (premium > enhanced > default).
+    /// The most natural installed American English voice (premium > enhanced > default).
     static let bestVoice: AVSpeechSynthesisVoice? = {
-        let voices = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "en-GB" || $0.language == "en-US" }
+        let voices = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "en-US" }
         func rank(_ v: AVSpeechSynthesisVoice) -> Int {
-            let quality: Int
             switch v.quality {
-            case .premium: quality = 3
-            case .enhanced: quality = 2
-            default: quality = 0
+            case .premium: return 3
+            case .enhanced: return 2
+            default: return 0
             }
-            return quality * 2 + (v.language == "en-GB" ? 1 : 0)
         }
-        return voices.max { rank($0) < rank($1) }
-            ?? AVSpeechSynthesisVoice(language: "en-GB") ?? AVSpeechSynthesisVoice(language: "en-US")
+        return voices.max { rank($0) < rank($1) } ?? AVSpeechSynthesisVoice(language: "en-US")
     }()
 }
 

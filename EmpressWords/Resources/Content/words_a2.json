@@ -56,7 +56,7 @@
 {
 "id": "a2-holiday",
 "w": "holiday",
-"ipa": "ˈhɒl.ə.deɪ",
+"ipa": "ˈhɑl.ə.deɪ",
 "pos": "n",
 "lvl": "A2",
 "def": "Time when you don't work or go to school.",
@@ -110,7 +110,7 @@
 {
 "id": "a2-airport",
 "w": "airport",
-"ipa": "ˈeə.pɔːt",
+"ipa": "ˈer.pɔrt",
 "pos": "n",
 "lvl": "A2",
 "def": "A place where planes land and take off.",
@@ -137,7 +137,7 @@
 {
 "id": "a2-hotel",
 "w": "hotel",
-"ipa": "həʊˈtel",
+"ipa": "hoʊˈtel",
 "pos": "n",
 "lvl": "A2",
 "def": "A building where you pay to stay.",
@@ -164,7 +164,7 @@
 {
 "id": "a2-doctor",
 "w": "doctor",
-"ipa": "ˈdɒk.tər",
+"ipa": "ˈdɑk.tər",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who treats sick people.",
@@ -191,7 +191,7 @@
 {
 "id": "a2-hospital",
 "w": "hospital",
-"ipa": "ˈhɒs.pɪ.təl",
+"ipa": "ˈhɑs.pɪ.təl",
 "pos": "n",
 "lvl": "A2",
 "def": "A place where sick people get treatment.",
@@ -272,7 +272,7 @@
 {
 "id": "a2-tired",
 "w": "tired",
-"ipa": "taɪəd",
+"ipa": "taɪrd",
 "pos": "adj",
 "lvl": "A2",
 "def": "Needing rest or sleep.",
@@ -407,7 +407,7 @@
 {
 "id": "a2-early",
 "w": "early",
-"ipa": "ˈɜː.li",
+"ipa": "ˈɜr.li",
 "pos": "adv",
 "lvl": "A2",
 "def": "Before the usual or planned time.",
@@ -461,7 +461,7 @@
 {
 "id": "a2-always",
 "w": "always",
-"ipa": "ˈɔːl.weɪz",
+"ipa": "ˈɔl.weɪz",
 "pos": "adv",
 "lvl": "A2",
 "def": "Every time.",
@@ -542,7 +542,7 @@
 {
 "id": "a2-usually",
 "w": "usually",
-"ipa": "ˈjuː.ʒu.ə.li",
+"ipa": "ˈju.ʒu.ə.li",
 "pos": "adv",
 "lvl": "A2",
 "def": "In most cases.",
@@ -569,7 +569,7 @@
 {
 "id": "a2-often",
 "w": "often",
-"ipa": "ˈɒf.ən",
+"ipa": "ˈɑf.ən",
 "pos": "adv",
 "lvl": "A2",
 "def": "Many times.",
@@ -650,7 +650,7 @@
 {
 "id": "a2-choose",
 "w": "choose",
-"ipa": "tʃuːz",
+"ipa": "tʃuz",
 "pos": "v",
 "lvl": "A2",
 "def": "To pick one from several things.",
@@ -758,7 +758,7 @@
 {
 "id": "a2-borrow",
 "w": "borrow",
-"ipa": "ˈbɒr.əʊ",
+"ipa": "ˈbɑr.oʊ",
 "pos": "v",
 "lvl": "A2",
 "def": "To take something and give it back later.",
@@ -920,7 +920,7 @@
 {
 "id": "a2-leave",
 "w": "leave",
-"ipa": "liːv",
+"ipa": "liv",
 "pos": "v",
 "lvl": "A2",
 "def": "To go away from a place.",
@@ -947,7 +947,7 @@
 {
 "id": "a2-return",
 "w": "return",
-"ipa": "rɪˈtɜːn",
+"ipa": "rɪˈtɜrn",
 "pos": "v",
 "lvl": "A2",
 "def": "To come or go back.",
@@ -1055,7 +1055,7 @@
 {
 "id": "a2-cost",
 "w": "cost",
-"ipa": "kɒst",
+"ipa": "kɑst",
 "pos": "v",
 "lvl": "A2",
 "def": "To have a price.",
@@ -1163,7 +1163,7 @@
 {
 "id": "a2-boss",
 "w": "boss",
-"ipa": "bɒs",
+"ipa": "bɑs",
 "pos": "n",
 "lvl": "A2",
 "def": "The person in charge of you at work.",
@@ -1190,7 +1190,7 @@
 {
 "id": "a2-colleague",
 "w": "colleague",
-"ipa": "ˈkɒl.iːɡ",
+"ipa": "ˈkɑl.iɡ",
 "pos": "n",
 "lvl": "A2",
 "def": "A person you work with.",
@@ -1217,7 +1217,7 @@
 {
 "id": "a2-meeting",
 "w": "meeting",
-"ipa": "ˈmiː.tɪŋ",
+"ipa": "ˈmi.tɪŋ",
 "pos": "n",
 "lvl": "A2",
 "def": "When people come together to talk.",
@@ -1271,7 +1271,7 @@
 {
 "id": "a2-interview",
 "w": "interview",
-"ipa": "ˈɪn.tə.vjuː",
+"ipa": "ˈɪn.tə.vju",
 "pos": "n",
 "lvl": "A2",
 "def": "A formal meeting to see if someone is right for a job.",
@@ -1325,7 +1325,7 @@
 {
 "id": "a2-job",
 "w": "job",
-"ipa": "dʒɒb",
+"ipa": "dʒɑb",
 "pos": "n",
 "lvl": "A2",
 "def": "The work you do to earn money.",
@@ -1379,7 +1379,7 @@
 {
 "id": "a2-problem",
 "w": "problem",
-"ipa": "ˈprɒb.ləm",
+"ipa": "ˈprɑb.ləm",
 "pos": "n",
 "lvl": "A2",
 "def": "Something that is difficult to deal with.",
@@ -1406,7 +1406,7 @@
 {
 "id": "a2-answer",
 "w": "answer",
-"ipa": "ˈɑːn.sər",
+"ipa": "ˈæn.sər",
 "pos": "n",
 "lvl": "A2",
 "def": "What you say or write when someone asks you something.",
@@ -1514,7 +1514,7 @@
 {
 "id": "a2-improve",
 "w": "improve",
-"ipa": "ɪmˈpruːv",
+"ipa": "ɪmˈpruv",
 "pos": "v",
 "lvl": "A2",
 "def": "To get better or make something better.",
@@ -1568,7 +1568,7 @@
 {
 "id": "a2-furniture",
 "w": "furniture",
-"ipa": "ˈfɜː.nɪ.tʃər",
+"ipa": "ˈfɜr.nɪ.tʃər",
 "pos": "n",
 "lvl": "A2",
 "def": "Tables, chairs, beds and similar things.",
@@ -1676,7 +1676,7 @@
 {
 "id": "a2-aunt",
 "w": "aunt",
-"ipa": "ɑːnt",
+"ipa": "ænt",
 "pos": "n",
 "lvl": "A2",
 "def": "The sister of your mother or father.",
@@ -1703,7 +1703,7 @@
 {
 "id": "a2-parents",
 "w": "parents",
-"ipa": "ˈpeə.rənts",
+"ipa": "ˈper.rənts",
 "pos": "n",
 "lvl": "A2",
 "def": "Your mother and father.",
@@ -1784,7 +1784,7 @@
 {
 "id": "a2-clean",
 "w": "clean",
-"ipa": "kliːn",
+"ipa": "klin",
 "pos": "v",
 "lvl": "A2",
 "def": "To remove dirt from something.",
@@ -2000,7 +2000,7 @@
 {
 "id": "a2-fruit",
 "w": "fruit",
-"ipa": "fruːt",
+"ipa": "frut",
 "pos": "n",
 "lvl": "A2",
 "def": "Sweet food that grows on trees and plants.",
@@ -2027,7 +2027,7 @@
 {
 "id": "a2-salt",
 "w": "salt",
-"ipa": "sɔːlt",
+"ipa": "sɔlt",
 "pos": "n",
 "lvl": "A2",
 "def": "White powder that makes food taste salty.",
@@ -2081,7 +2081,7 @@
 {
 "id": "a2-meat",
 "w": "meat",
-"ipa": "miːt",
+"ipa": "mit",
 "pos": "n",
 "lvl": "A2",
 "def": "Food from an animal, like beef or lamb.",
@@ -2108,7 +2108,7 @@
 {
 "id": "a2-dessert",
 "w": "dessert",
-"ipa": "dɪˈzɜːt",
+"ipa": "dɪˈzɜrt",
 "pos": "n",
 "lvl": "A2",
 "def": "Sweet food you eat at the end of a meal.",
@@ -2162,7 +2162,7 @@
 {
 "id": "a2-receipt",
 "w": "receipt",
-"ipa": "rɪˈsiːt",
+"ipa": "rɪˈsit",
 "pos": "n",
 "lvl": "A2",
 "def": "A paper that shows what you paid in a shop.",
@@ -2270,7 +2270,7 @@
 {
 "id": "a2-wallet",
 "w": "wallet",
-"ipa": "ˈwɒl.ɪt",
+"ipa": "ˈwɑl.ɪt",
 "pos": "n",
 "lvl": "A2",
 "def": "A small flat case for money and cards.",
@@ -2432,7 +2432,7 @@
 {
 "id": "a2-storm",
 "w": "storm",
-"ipa": "stɔːm",
+"ipa": "stɔrm",
 "pos": "n",
 "lvl": "A2",
 "def": "Very bad weather with strong wind and rain.",
@@ -2513,7 +2513,7 @@
 {
 "id": "a2-fever",
 "w": "fever",
-"ipa": "ˈfiː.vər",
+"ipa": "ˈfi.vər",
 "pos": "n",
 "lvl": "A2",
 "def": "When your body is hotter than normal because you are ill.",
@@ -2540,7 +2540,7 @@
 {
 "id": "a2-pharmacy",
 "w": "pharmacy",
-"ipa": "ˈfɑː.mə.si",
+"ipa": "ˈfɑr.mə.si",
 "pos": "n",
 "lvl": "A2",
 "def": "A shop that sells medicine.",
@@ -2594,7 +2594,7 @@
 {
 "id": "a2-cough",
 "w": "cough",
-"ipa": "kɒf",
+"ipa": "kɑf",
 "pos": "v",
 "lvl": "A2",
 "def": "To push air out of your throat with a noise.",
@@ -2648,7 +2648,7 @@
 {
 "id": "a2-passport",
 "w": "passport",
-"ipa": "ˈpɑːs.pɔːt",
+"ipa": "ˈpæs.pɔrt",
 "pos": "n",
 "lvl": "A2",
 "def": "An official book you need to travel to other countries.",
@@ -2756,7 +2756,7 @@
 {
 "id": "a2-tourist",
 "w": "tourist",
-"ipa": "ˈtʊə.rɪst",
+"ipa": "ˈtʊr.rɪst",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who visits a place on holiday.",
@@ -2783,7 +2783,7 @@
 {
 "id": "a2-beach",
 "w": "beach",
-"ipa": "biːtʃ",
+"ipa": "bitʃ",
 "pos": "n",
 "lvl": "A2",
 "def": "The sandy land next to the sea.",
@@ -2810,7 +2810,7 @@
 {
 "id": "a2-museum",
 "w": "museum",
-"ipa": "mjuːˈziː.əm",
+"ipa": "mjuˈzi.əm",
 "pos": "n",
 "lvl": "A2",
 "def": "A building where you can see old or important things.",
@@ -2945,7 +2945,7 @@
 {
 "id": "a2-office",
 "w": "office",
-"ipa": "ˈɒf.ɪs",
+"ipa": "ˈɑf.ɪs",
 "pos": "n",
 "lvl": "A2",
 "def": "A room or building where people work at desks.",
@@ -2972,7 +2972,7 @@
 {
 "id": "a2-email",
 "w": "email",
-"ipa": "ˈiː.meɪl",
+"ipa": "ˈi.meɪl",
 "pos": "n",
 "lvl": "A2",
 "def": "A message you send by internet.",
@@ -3080,7 +3080,7 @@
 {
 "id": "a2-university",
 "w": "university",
-"ipa": "ˌjuː.nɪˈvɜː.sə.ti",
+"ipa": "ˌju.nɪˈvɜr.sə.ti",
 "pos": "n",
 "lvl": "A2",
 "def": "A place where people study after school for a degree.",
@@ -3134,7 +3134,7 @@
 {
 "id": "a2-bored",
 "w": "bored",
-"ipa": "bɔːd",
+"ipa": "bɔrd",
 "pos": "adj",
 "lvl": "A2",
 "def": "Not interested; with nothing to do.",
@@ -3161,7 +3161,7 @@
 {
 "id": "a2-nervous",
 "w": "nervous",
-"ipa": "ˈnɜː.vəs",
+"ipa": "ˈnɜr.vəs",
 "pos": "adj",
 "lvl": "A2",
 "def": "A little afraid about something that will happen.",
@@ -3323,7 +3323,7 @@
 {
 "id": "a2-shoulder",
 "w": "shoulder",
-"ipa": "ˈʃəʊl.dər",
+"ipa": "ˈʃoʊl.dər",
 "pos": "n",
 "lvl": "A2",
 "def": "The part of your body between your neck and arm.",
@@ -3350,7 +3350,7 @@
 {
 "id": "a2-sofa",
 "w": "sofa",
-"ipa": "ˈsəʊ.fə",
+"ipa": "ˈsoʊ.fə",
 "pos": "n",
 "lvl": "A2",
 "def": "A long soft seat for two or more people.",
@@ -3431,7 +3431,7 @@
 {
 "id": "a2-wardrobe",
 "w": "wardrobe",
-"ipa": "ˈwɔː.drəʊb",
+"ipa": "ˈwɔr.droʊb",
 "pos": "n",
 "lvl": "A2",
 "def": "A tall cupboard for clothes.",
@@ -3512,7 +3512,7 @@
 {
 "id": "a2-carpet",
 "w": "carpet",
-"ipa": "ˈkɑː.pɪt",
+"ipa": "ˈkɑr.pɪt",
 "pos": "n",
 "lvl": "A2",
 "def": "A thick cloth that covers a floor.",
@@ -3539,7 +3539,7 @@
 {
 "id": "a2-curtain",
 "w": "curtain",
-"ipa": "ˈkɜː.tən",
+"ipa": "ˈkɜr.tən",
 "pos": "n",
 "lvl": "A2",
 "def": "Cloth that hangs at a window.",
@@ -3593,7 +3593,7 @@
 {
 "id": "a2-coat",
 "w": "coat",
-"ipa": "kəʊt",
+"ipa": "koʊt",
 "pos": "n",
 "lvl": "A2",
 "def": "A long warm piece of clothing you wear outside.",
@@ -3620,7 +3620,7 @@
 {
 "id": "a2-skirt",
 "w": "skirt",
-"ipa": "skɜːt",
+"ipa": "skɜrt",
 "pos": "n",
 "lvl": "A2",
 "def": "Clothing for women that hangs from the waist.",
@@ -3647,7 +3647,7 @@
 {
 "id": "a2-jeans",
 "w": "jeans",
-"ipa": "dʒiːnz",
+"ipa": "dʒinz",
 "pos": "n",
 "lvl": "A2",
 "def": "Trousers made of strong blue cotton.",
@@ -3728,7 +3728,7 @@
 {
 "id": "a2-bear",
 "w": "bear",
-"ipa": "beər",
+"ipa": "ber",
 "pos": "n",
 "lvl": "A2",
 "def": "A large, heavy wild animal with thick fur.",
@@ -3755,7 +3755,7 @@
 {
 "id": "a2-sheep",
 "w": "sheep",
-"ipa": "ʃiːp",
+"ipa": "ʃip",
 "pos": "n",
 "lvl": "A2",
 "def": "A farm animal with thick wool.",
@@ -3782,7 +3782,7 @@
 {
 "id": "a2-nurse",
 "w": "nurse",
-"ipa": "nɜːs",
+"ipa": "nɜrs",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who looks after sick people in a hospital.",
@@ -3809,7 +3809,7 @@
 {
 "id": "a2-engineer",
 "w": "engineer",
-"ipa": "ˌen.dʒɪˈnɪər",
+"ipa": "ˌen.dʒɪˈnɪr",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who designs machines, roads or buildings.",
@@ -3890,7 +3890,7 @@
 {
 "id": "a2-farmer",
 "w": "farmer",
-"ipa": "ˈfɑː.mər",
+"ipa": "ˈfɑr.mər",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who grows food or keeps animals on a farm.",
@@ -3971,7 +3971,7 @@
 {
 "id": "a2-police",
 "w": "police",
-"ipa": "pəˈliːs",
+"ipa": "pəˈlis",
 "pos": "n",
 "lvl": "A2",
 "def": "The people whose job is to stop crime.",
@@ -3998,7 +3998,7 @@
 {
 "id": "a2-football",
 "w": "football",
-"ipa": "ˈfʊt.bɔːl",
+"ipa": "ˈfʊt.bɔl",
 "pos": "n",
 "lvl": "A2",
 "def": "A game where two teams kick a ball.",
@@ -4079,7 +4079,7 @@
 {
 "id": "a2-team",
 "w": "team",
-"ipa": "tiːm",
+"ipa": "tim",
 "pos": "n",
 "lvl": "A2",
 "def": "A group of people who play or work together.",
@@ -4187,7 +4187,7 @@
 {
 "id": "a2-alarm",
 "w": "alarm",
-"ipa": "əˈlɑːm",
+"ipa": "əˈlɑrm",
 "pos": "n",
 "lvl": "A2",
 "def": "A clock that makes a noise to wake you up.",
@@ -4214,7 +4214,7 @@
 {
 "id": "a2-routine",
 "w": "routine",
-"ipa": "ruːˈtiːn",
+"ipa": "ruˈtin",
 "pos": "n",
 "lvl": "A2",
 "def": "The things you usually do every day, in the same order.",
@@ -4268,7 +4268,7 @@
 {
 "id": "a2-laundry",
 "w": "laundry",
-"ipa": "ˈlɔːn.dri",
+"ipa": "ˈlɔn.dri",
 "pos": "n",
 "lvl": "A2",
 "def": "Clothes that need washing or have just been washed.",
@@ -4295,7 +4295,7 @@
 {
 "id": "a2-guitar",
 "w": "guitar",
-"ipa": "ɡɪˈtɑːr",
+"ipa": "ɡɪˈtɑr",
 "pos": "n",
 "lvl": "A2",
 "def": "A musical instrument with six strings.",
@@ -4349,7 +4349,7 @@
 {
 "id": "a2-photography",
 "w": "photography",
-"ipa": "fəˈtɒɡ.rə.fi",
+"ipa": "fəˈtɑɡ.rə.fi",
 "pos": "n",
 "lvl": "A2",
 "def": "Taking photos as a hobby or a job.",
@@ -4376,7 +4376,7 @@
 {
 "id": "a2-hobby",
 "w": "hobby",
-"ipa": "ˈhɒb.i",
+"ipa": "ˈhɑb.i",
 "pos": "n",
 "lvl": "A2",
 "def": "Something you like doing in your free time.",
@@ -4457,7 +4457,7 @@
 {
 "id": "a2-motorbike",
 "w": "motorbike",
-"ipa": "ˈməʊ.tə.baɪk",
+"ipa": "ˈmoʊ.tə.baɪk",
 "pos": "n",
 "lvl": "A2",
 "def": "A vehicle with two wheels and an engine.",
@@ -4538,7 +4538,7 @@
 {
 "id": "a2-fog",
 "w": "fog",
-"ipa": "fɒɡ",
+"ipa": "fɑɡ",
 "pos": "n",
 "lvl": "A2",
 "def": "Thick cloud near the ground that is hard to see through.",
@@ -4700,7 +4700,7 @@
 {
 "id": "a2-stairs",
 "w": "stairs",
-"ipa": "steəz",
+"ipa": "sterz",
 "pos": "n",
 "lvl": "A2",
 "def": "Steps that go from one floor to another.",
@@ -4727,7 +4727,7 @@
 {
 "id": "a2-roof",
 "w": "roof",
-"ipa": "ruːf",
+"ipa": "ruf",
 "pos": "n",
 "lvl": "A2",
 "def": "The top cover of a building.",
@@ -4754,7 +4754,7 @@
 {
 "id": "a2-scarf",
 "w": "scarf",
-"ipa": "skɑːf",
+"ipa": "skæf",
 "pos": "n",
 "lvl": "A2",
 "def": "A long piece of cloth you wear around your neck.",
@@ -4835,7 +4835,7 @@
 {
 "id": "a2-souvenir",
 "w": "souvenir",
-"ipa": "ˌsuː.vəˈnɪər",
+"ipa": "ˌsu.vəˈnɪr",
 "pos": "n",
 "lvl": "A2",
 "def": "Something you buy on holiday to remember a place.",
@@ -4889,7 +4889,7 @@
 {
 "id": "a2-sightseeing",
 "w": "sightseeing",
-"ipa": "ˈsaɪtˌsiː.ɪŋ",
+"ipa": "ˈsaɪtˌsi.ɪŋ",
 "pos": "n",
 "lvl": "A2",
 "def": "Visiting famous places as a tourist.",
@@ -4943,7 +4943,7 @@
 {
 "id": "a2-basketball",
 "w": "basketball",
-"ipa": "ˈbɑː.skɪt.bɔːl",
+"ipa": "ˈbæ.skɪt.bɔl",
 "pos": "n",
 "lvl": "A2",
 "def": "A game where players throw a ball into a high net.",
@@ -4997,7 +4997,7 @@
 {
 "id": "a2-coach",
 "w": "coach",
-"ipa": "kəʊtʃ",
+"ipa": "koʊtʃ",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who trains a sports team or player.",
@@ -5024,7 +5024,7 @@
 {
 "id": "a2-lonely",
 "w": "lonely",
-"ipa": "ˈləʊn.li",
+"ipa": "ˈloʊn.li",
 "pos": "adj",
 "lvl": "A2",
 "def": "Sad because you are alone.",
@@ -5051,7 +5051,7 @@
 {
 "id": "a2-calm",
 "w": "calm",
-"ipa": "kɑːm",
+"ipa": "kɑm",
 "pos": "adj",
 "lvl": "A2",
 "def": "Peaceful, not worried or excited.",
@@ -5159,7 +5159,7 @@
 {
 "id": "a2-cashier",
 "w": "cashier",
-"ipa": "kæʃˈɪər",
+"ipa": "kæʃˈɪr",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who takes money in a shop.",
@@ -5240,7 +5240,7 @@
 {
 "id": "a2-first-name",
 "w": "first name",
-"ipa": "ˈfɜːst neɪm",
+"ipa": "ˈfɜrst neɪm",
 "pos": "n",
 "lvl": "A2",
 "def": "The name your parents gave you, before your family name.",
@@ -5267,7 +5267,7 @@
 {
 "id": "a2-surname",
 "w": "surname",
-"ipa": "ˈsɜː.neɪm",
+"ipa": "ˈsɜr.neɪm",
 "pos": "n",
 "lvl": "A2",
 "def": "Your family name.",
@@ -5294,7 +5294,7 @@
 {
 "id": "a2-date-of-birth",
 "w": "date of birth",
-"ipa": "ˌdeɪt əv ˈbɜːθ",
+"ipa": "ˌdeɪt əv ˈbɜrθ",
 "pos": "n",
 "lvl": "A2",
 "def": "The day, month and year you were born.",
@@ -5348,7 +5348,7 @@
 {
 "id": "a2-phone-number",
 "w": "phone number",
-"ipa": "ˈfəʊn ˌnʌm.bər",
+"ipa": "ˈfoʊn ˌnʌm.bər",
 "pos": "n",
 "lvl": "A2",
 "def": "The numbers you dial to call someone.",
@@ -5483,7 +5483,7 @@
 {
 "id": "a2-sore-throat",
 "w": "sore throat",
-"ipa": "ˌsɔː ˈθrəʊt",
+"ipa": "ˌsɔr ˈθroʊt",
 "pos": "n",
 "lvl": "A2",
 "def": "A pain in your throat, often when you have a cold.",
@@ -5510,7 +5510,7 @@
 {
 "id": "a2-plaster",
 "w": "plaster",
-"ipa": "ˈplɑː.stər",
+"ipa": "ˈplæ.stər",
 "pos": "n",
 "lvl": "A2",
 "def": "A small sticky piece of material you put over a cut.",
@@ -5591,7 +5591,7 @@
 {
 "id": "a2-feel-sick",
 "w": "feel sick",
-"ipa": "fiːl sɪk",
+"ipa": "fil sɪk",
 "pos": "phr",
 "lvl": "A2",
 "def": "To feel that you might vomit.",
@@ -5618,7 +5618,7 @@
 {
 "id": "a2-bruise",
 "w": "bruise",
-"ipa": "bruːz",
+"ipa": "bruz",
 "pos": "n",
 "lvl": "A2",
 "def": "A dark mark on your skin after you hit something.",
@@ -5645,7 +5645,7 @@
 {
 "id": "a2-nurse-s-office",
 "w": "nurse's office",
-"ipa": "ˈnɜː.sɪz ˌɒf.ɪs",
+"ipa": "ˈnɜr.sɪz ˌɑf.ɪs",
 "pos": "n",
 "lvl": "A2",
 "def": "The room in a school where the nurse helps sick students.",
@@ -5672,7 +5672,7 @@
 {
 "id": "a2-emergency",
 "w": "emergency",
-"ipa": "ɪˈmɜː.dʒən.si",
+"ipa": "ɪˈmɜr.dʒən.si",
 "pos": "n",
 "lvl": "A2",
 "def": "A sudden dangerous situation where you need help fast.",
@@ -5726,7 +5726,7 @@
 {
 "id": "a2-fire",
 "w": "fire",
-"ipa": "faɪər",
+"ipa": "faɪr",
 "pos": "n",
 "lvl": "A2",
 "def": "Flames and heat that burn something.",
@@ -5807,7 +5807,7 @@
 {
 "id": "a2-bleeding",
 "w": "bleeding",
-"ipa": "ˈbliː.dɪŋ",
+"ipa": "ˈbli.dɪŋ",
 "pos": "n",
 "lvl": "A2",
 "def": "Blood coming out of your body.",
@@ -5834,7 +5834,7 @@
 {
 "id": "a2-first-aid",
 "w": "first aid",
-"ipa": "ˌfɜːst ˈeɪd",
+"ipa": "ˌfɜrst ˈeɪd",
 "pos": "n",
 "lvl": "A2",
 "def": "Simple help you give an injured person before a doctor comes.",
@@ -5861,7 +5861,7 @@
 {
 "id": "a2-emergency-exit",
 "w": "emergency exit",
-"ipa": "ɪˈmɜː.dʒən.si ˌek.sɪt",
+"ipa": "ɪˈmɜr.dʒən.si ˌek.sɪt",
 "pos": "n",
 "lvl": "A2",
 "def": "A door you use to get out of a building fast in danger.",
@@ -5888,7 +5888,7 @@
 {
 "id": "a2-speed-limit",
 "w": "speed limit",
-"ipa": "ˈspiːd ˌlɪm.ɪt",
+"ipa": "ˈspid ˌlɪm.ɪt",
 "pos": "n",
 "lvl": "A2",
 "def": "The fastest you are allowed to drive on a road.",
@@ -5915,7 +5915,7 @@
 {
 "id": "a2-pedestrian-crossing",
 "w": "pedestrian crossing",
-"ipa": "pəˌdes.tri.ən ˈkrɒs.ɪŋ",
+"ipa": "pəˌdes.tri.ən ˈkrɑs.ɪŋ",
 "pos": "n",
 "lvl": "A2",
 "def": "A marked place where people can cross the road.",
@@ -5969,7 +5969,7 @@
 {
 "id": "a2-seat-belt",
 "w": "seat belt",
-"ipa": "ˈsiːt ˌbelt",
+"ipa": "ˈsit ˌbelt",
 "pos": "n",
 "lvl": "A2",
 "def": "A belt in a car that holds you in your seat.",
@@ -6050,7 +6050,7 @@
 {
 "id": "a2-one-way-street",
 "w": "one-way street",
-"ipa": "ˌwʌn.weɪ ˈstriːt",
+"ipa": "ˌwʌn.weɪ ˈstrit",
 "pos": "n",
 "lvl": "A2",
 "def": "A street where cars can go in only one direction.",
@@ -6077,7 +6077,7 @@
 {
 "id": "a2-no-parking",
 "w": "no parking",
-"ipa": "nəʊ ˈpɑː.kɪŋ",
+"ipa": "noʊ ˈpɑr.kɪŋ",
 "pos": "phr",
 "lvl": "A2",
 "def": "A sign that says you must not leave your car here.",
@@ -6104,7 +6104,7 @@
 {
 "id": "a2-bus-stop",
 "w": "bus stop",
-"ipa": "ˈbʌs ˌstɒp",
+"ipa": "ˈbʌs ˌstɑp",
 "pos": "n",
 "lvl": "A2",
 "def": "A place where a bus stops to let people on and off.",
@@ -6131,7 +6131,7 @@
 {
 "id": "a2-platform",
 "w": "platform",
-"ipa": "ˈplæt.fɔːm",
+"ipa": "ˈplæt.fɔrm",
 "pos": "n",
 "lvl": "A2",
 "def": "The place at a station where you get on a train.",
@@ -6158,7 +6158,7 @@
 {
 "id": "a2-fare",
 "w": "fare",
-"ipa": "feər",
+"ipa": "fer",
 "pos": "n",
 "lvl": "A2",
 "def": "The money you pay for a bus, train or taxi.",
@@ -6185,7 +6185,7 @@
 {
 "id": "a2-return-ticket",
 "w": "return ticket",
-"ipa": "rɪˌtɜːn ˈtɪk.ɪt",
+"ipa": "rɪˌtɜrn ˈtɪk.ɪt",
 "pos": "n",
 "lvl": "A2",
 "def": "A ticket to go somewhere and come back.",
@@ -6212,7 +6212,7 @@
 {
 "id": "a2-travel-card",
 "w": "travel card",
-"ipa": "ˈtræv.əl ˌkɑːd",
+"ipa": "ˈtræv.əl ˌkɑrd",
 "pos": "n",
 "lvl": "A2",
 "def": "A card you use to pay for buses and trains.",
@@ -6239,7 +6239,7 @@
 {
 "id": "a2-get-on",
 "w": "get on",
-"ipa": "ɡet ˈɒn",
+"ipa": "ɡet ˈɑn",
 "pos": "pv",
 "lvl": "A2",
 "def": "To go into a bus, train or plane.",
@@ -6266,7 +6266,7 @@
 {
 "id": "a2-get-off",
 "w": "get off",
-"ipa": "ɡet ˈɒf",
+"ipa": "ɡet ˈɑf",
 "pos": "pv",
 "lvl": "A2",
 "def": "To leave a bus, train or plane.",
@@ -6347,7 +6347,7 @@
 {
 "id": "a2-classroom",
 "w": "classroom",
-"ipa": "ˈklɑːs.ruːm",
+"ipa": "ˈklæs.rum",
 "pos": "n",
 "lvl": "A2",
 "def": "A room where students have lessons.",
@@ -6401,7 +6401,7 @@
 {
 "id": "a2-uniform",
 "w": "uniform",
-"ipa": "ˈjuː.nɪ.fɔːm",
+"ipa": "ˈju.nɪ.fɔrm",
 "pos": "n",
 "lvl": "A2",
 "def": "Special clothes that all students or workers wear.",
@@ -6428,7 +6428,7 @@
 {
 "id": "a2-report-card",
 "w": "report card",
-"ipa": "rɪˈpɔːt ˌkɑːd",
+"ipa": "rɪˈpɔrt ˌkɑrd",
 "pos": "n",
 "lvl": "A2",
 "def": "A paper with a student's marks.",
@@ -6482,7 +6482,7 @@
 {
 "id": "a2-parent-teacher-meeting",
 "w": "parent-teacher meeting",
-"ipa": "ˌpeə.rənt ˈtiː.tʃər ˌmiː.tɪŋ",
+"ipa": "ˌper.rənt ˈti.tʃər ˌmi.tɪŋ",
 "pos": "n",
 "lvl": "A2",
 "def": "A meeting where parents and teachers talk about a student.",
@@ -6509,7 +6509,7 @@
 {
 "id": "a2-canteen",
 "w": "canteen",
-"ipa": "kænˈtiːn",
+"ipa": "kænˈtin",
 "pos": "n",
 "lvl": "A2",
 "def": "A place in a school or office where you can buy food.",
@@ -6536,7 +6536,7 @@
 {
 "id": "a2-dirty",
 "w": "dirty",
-"ipa": "ˈdɜː.ti",
+"ipa": "ˈdɜr.ti",
 "pos": "adj",
 "lvl": "A2",
 "def": "Not clean.",
@@ -6617,7 +6617,7 @@
 {
 "id": "a2-poor",
 "w": "poor",
-"ipa": "pɔːr",
+"ipa": "pɔr",
 "pos": "adj",
 "lvl": "A2",
 "def": "Having very little money.",
@@ -6806,7 +6806,7 @@
 {
 "id": "a2-turn-on",
 "w": "turn on",
-"ipa": "ˌtɜːn ˈɒn",
+"ipa": "ˌtɜrn ˈɑn",
 "pos": "pv",
 "lvl": "A2",
 "def": "To make a machine or light start working.",
@@ -6833,7 +6833,7 @@
 {
 "id": "a2-turn-off",
 "w": "turn off",
-"ipa": "ˌtɜːn ˈɒf",
+"ipa": "ˌtɜrn ˈɑf",
 "pos": "pv",
 "lvl": "A2",
 "def": "To make a machine or light stop working.",
@@ -6860,7 +6860,7 @@
 {
 "id": "a2-put-on",
 "w": "put on",
-"ipa": "ˌpʊt ˈɒn",
+"ipa": "ˌpʊt ˈɑn",
 "pos": "pv",
 "lvl": "A2",
 "def": "To start wearing a piece of clothing.",
@@ -6887,7 +6887,7 @@
 {
 "id": "a2-take-off",
 "w": "take off",
-"ipa": "ˌteɪk ˈɒf",
+"ipa": "ˌteɪk ˈɑf",
 "pos": "pv",
 "lvl": "A2",
 "def": "To remove a piece of clothing.",
@@ -6914,7 +6914,7 @@
 {
 "id": "a2-look-for",
 "w": "look for",
-"ipa": "ˈlʊk fɔːr",
+"ipa": "ˈlʊk fɔr",
 "pos": "pv",
 "lvl": "A2",
 "def": "To try to find something.",
@@ -7022,7 +7022,7 @@
 {
 "id": "a2-go-out",
 "w": "go out",
-"ipa": "ˌɡəʊ ˈaʊt",
+"ipa": "ˌɡoʊ ˈaʊt",
 "pos": "pv",
 "lvl": "A2",
 "def": "To leave your home to do something fun.",

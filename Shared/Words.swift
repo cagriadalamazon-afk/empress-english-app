@@ -256,7 +256,12 @@ enum WordSection: String, CaseIterable, Identifiable, Sendable {
 extension WordBank {
     /// Words of one level in a section, optionally narrowed to one subsection.
     static func words(level: WordLevel, section: WordSection, category: WordCategory?) -> [Word] {
-        words(levels: level...level).filter { word in
+        words(levels: level...level, section: section, category: category)
+    }
+
+    /// Words of a range of levels in a section, optionally narrowed to one subsection.
+    static func words(levels: ClosedRange<WordLevel>, section: WordSection, category: WordCategory?) -> [Word] {
+        words(levels: levels).filter { word in
             section.contains(word) && (category == nil || word.category == category)
         }
     }

@@ -24,12 +24,12 @@
 "uk": "Успішно завершити щось."
 },
 "e": "🏁",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-acknowledge",
 "w": "acknowledge",
-"ipa": "əkˈnɒl.ɪdʒ",
+"ipa": "əkˈnɑl.ɪdʒ",
 "pos": "v",
 "lvl": "B2",
 "def": "To accept that something is true.",
@@ -51,7 +51,7 @@
 "uk": "Визнати, що щось правда."
 },
 "e": "🫡",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b2-anticipate",
@@ -78,12 +78,12 @@
 "uk": "Очікувати щось і готуватися до цього."
 },
 "e": "🔭",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-assume",
 "w": "assume",
-"ipa": "əˈsjuːm",
+"ipa": "əˈsum",
 "pos": "v",
 "lvl": "B2",
 "def": "To think something is true without proof.",
@@ -105,7 +105,7 @@
 "uk": "Вважати щось правдою без доказів."
 },
 "e": "🤨",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-collaborate",
@@ -159,12 +159,12 @@
 "uk": "Уважно обдумати щось."
 },
 "e": "🤔",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-contribute",
 "w": "contribute",
-"ipa": "kənˈtrɪb.juːt",
+"ipa": "kənˈtrɪb.jut",
 "pos": "v",
 "lvl": "B2",
 "def": "To give something to help a result.",
@@ -186,7 +186,7 @@
 "uk": "Дати щось, щоб допомогти результату."
 },
 "e": "🧱",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-emphasize",
@@ -213,12 +213,12 @@
 "uk": "Показати, що щось дуже важливе."
 },
 "e": "🖍️",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b2-enhance",
 "w": "enhance",
-"ipa": "ɪnˈhɑːns",
+"ipa": "ɪnˈhæns",
 "pos": "v",
 "lvl": "B2",
 "def": "To make something better or stronger.",
@@ -240,7 +240,7 @@
 "uk": "Зробити щось кращим або сильнішим."
 },
 "e": "🔆",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-establish",
@@ -294,12 +294,12 @@
 "uk": "Оцінити, наскільки щось добре."
 },
 "e": "📊",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-guarantee",
 "w": "guarantee",
-"ipa": "ˌɡær.ənˈtiː",
+"ipa": "ˌɡær.ənˈti",
 "pos": "v",
 "lvl": "B2",
 "def": "To promise that something will happen.",
@@ -321,7 +321,7 @@
 "uk": "Пообіцяти, що щось станеться."
 },
 "e": "🔏",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b2-hesitate",
@@ -348,7 +348,7 @@
 "uk": "Завагатися, перш ніж щось зробити чи сказати."
 },
 "e": "😬",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b2-implement",
@@ -380,7 +380,7 @@
 {
 "id": "b2-negotiate",
 "w": "negotiate",
-"ipa": "nəˈɡəʊ.ʃi.eɪt",
+"ipa": "nəˈɡoʊ.ʃi.eɪt",
 "pos": "v",
 "lvl": "B2",
 "def": "To discuss to reach an agreement.",
@@ -407,7 +407,7 @@
 {
 "id": "b2-overcome",
 "w": "overcome",
-"ipa": "ˌəʊ.vəˈkʌm",
+"ipa": "ˌoʊ.vəˈkʌm",
 "pos": "v",
 "lvl": "B2",
 "def": "To succeed in dealing with a problem.",
@@ -429,7 +429,7 @@
 "uk": "Упоратися з проблемою."
 },
 "e": "🧗",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-persuade",
@@ -456,12 +456,12 @@
 "uk": "Умовити когось щось зробити."
 },
 "e": "🗣️",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b2-postpone",
 "w": "postpone",
-"ipa": "pəʊstˈpəʊn",
+"ipa": "poʊstˈpoʊn",
 "pos": "v",
 "lvl": "B2",
 "def": "To move an event to a later time.",
@@ -488,7 +488,7 @@
 {
 "id": "b2-pursue",
 "w": "pursue",
-"ipa": "pəˈsjuː",
+"ipa": "pəˈsu",
 "pos": "v",
 "lvl": "B2",
 "def": "To try to achieve something over time.",
@@ -510,12 +510,12 @@
 "uk": "Довго прагнути чогось."
 },
 "e": "🏃‍♀️",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-reinforce",
 "w": "reinforce",
-"ipa": "ˌriː.ɪnˈfɔːs",
+"ipa": "ˌri.ɪnˈfɔrs",
 "pos": "v",
 "lvl": "B2",
 "def": "To make something stronger.",
@@ -537,12 +537,12 @@
 "uk": "Зробити щось міцнішим."
 },
 "e": "🔩",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-approach",
 "w": "approach",
-"ipa": "əˈprəʊtʃ",
+"ipa": "əˈproʊtʃ",
 "pos": "n",
 "lvl": "B2",
 "def": "A way of dealing with something.",
@@ -564,7 +564,7 @@
 "uk": "Спосіб підійти до справи."
 },
 "e": "🧭",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-assumption",
@@ -591,12 +591,12 @@
 "uk": "Те, що вважаєш правдою без доказів."
 },
 "e": "💭",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-consequence",
 "w": "consequence",
-"ipa": "ˈkɒn.sɪ.kwəns",
+"ipa": "ˈkɑn.sɪ.kwəns",
 "pos": "n",
 "lvl": "B2",
 "def": "A result of an action.",
@@ -618,12 +618,12 @@
 "uk": "Результат дії."
 },
 "e": "💥",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b2-controversy",
 "w": "controversy",
-"ipa": "ˈkɒn.trə.vɜː.si",
+"ipa": "ˈkɑn.trə.vɜr.si",
 "pos": "n",
 "lvl": "B2",
 "def": "Public disagreement about something.",
@@ -645,7 +645,7 @@
 "uk": "Публічна суперечка про щось."
 },
 "e": "🔥",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b2-deadline",
@@ -726,12 +726,12 @@
 "uk": "Факти, які показують, що це правда."
 },
 "e": "🔍",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-feedback",
 "w": "feedback",
-"ipa": "ˈfiːd.bæk",
+"ipa": "ˈfid.bæk",
 "pos": "n",
 "lvl": "B2",
 "def": "Comments about how well you did something.",
@@ -780,7 +780,7 @@
 "uk": "Ясне й глибоке розуміння чогось."
 },
 "e": "💡",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-outcome",
@@ -807,12 +807,12 @@
 "uk": "Остаточний результат."
 },
 "e": "🏁",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-priority",
 "w": "priority",
-"ipa": "praɪˈɒr.ə.ti",
+"ipa": "praɪˈɑr.ə.ti",
 "pos": "n",
 "lvl": "B2",
 "def": "Something that is more important than other things.",
@@ -861,12 +861,12 @@
 "uk": "Погляд на щось."
 },
 "e": "👓",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-procedure",
 "w": "procedure",
-"ipa": "prəˈsiː.dʒər",
+"ipa": "prəˈsi.dʒər",
 "pos": "n",
 "lvl": "B2",
 "def": "The official way of doing something.",
@@ -893,7 +893,7 @@
 {
 "id": "b2-requirement",
 "w": "requirement",
-"ipa": "rɪˈkwaɪə.mənt",
+"ipa": "rɪˈkwaɪr.mənt",
 "pos": "n",
 "lvl": "B2",
 "def": "Something that is needed.",
@@ -969,7 +969,7 @@
 "uk": "Те, що хтось чи щось зазвичай робить."
 },
 "e": "📉",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-adequate",
@@ -996,7 +996,7 @@
 "uk": "Досить добрий, але не відмінний."
 },
 "e": "👌",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-ambitious",
@@ -1050,7 +1050,7 @@
 "uk": "Легко помітний чи зрозумілий."
 },
 "e": "👁️",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-considerable",
@@ -1077,12 +1077,12 @@
 "uk": "Великий за розміром чи кількістю."
 },
 "e": "📦",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-crucial",
 "w": "crucial",
-"ipa": "ˈkruː.ʃəl",
+"ipa": "ˈkru.ʃəl",
 "pos": "adj",
 "lvl": "B2",
 "def": "Extremely important.",
@@ -1104,7 +1104,7 @@
 "uk": "Надзвичайно важливий."
 },
 "e": "🔑",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-efficient",
@@ -1158,7 +1158,7 @@
 "uk": "Необхідний і дуже важливий."
 },
 "e": "🔋",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-flexible",
@@ -1185,7 +1185,7 @@
 "uk": "Що легко змінюється."
 },
 "e": "🤸",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-genuine",
@@ -1212,7 +1212,7 @@
 "uk": "Справжній, не підроблений."
 },
 "e": "💯",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-inevitable",
@@ -1239,7 +1239,7 @@
 "uk": "Що неодмінно станеться."
 },
 "e": "🌧️",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-persistent",
@@ -1266,7 +1266,7 @@
 "uk": "Той, хто не здається, навіть коли важко."
 },
 "e": "🐜",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-reluctant",
@@ -1320,7 +1320,7 @@
 "uk": "Важливий або помітно великий."
 },
 "e": "📍",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-sufficient",
@@ -1347,7 +1347,7 @@
 "uk": "Достатній для мети."
 },
 "e": "🆗",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-thorough",
@@ -1374,12 +1374,12 @@
 "uk": "Ретельний і повний."
 },
 "e": "🔬",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-versatile",
 "w": "versatile",
-"ipa": "ˈvɜː.sə.taɪl",
+"ipa": "ˈvɜr.sə.taɪl",
 "pos": "adj",
 "lvl": "B2",
 "def": "Able to do many different things.",
@@ -1401,7 +1401,7 @@
 "uk": "Здатний робити багато різного."
 },
 "e": "🧰",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-eventually",
@@ -1455,7 +1455,7 @@
 "uk": "Чесно й прямо."
 },
 "e": "😐",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b2-gradually",
@@ -1509,7 +1509,7 @@
 "uk": "Попри щойно сказане."
 },
 "e": "🤷",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-roughly",
@@ -1536,12 +1536,12 @@
 "uk": "Приблизно; не точно."
 },
 "e": "🤏",
-"c": "ideas"
+"c": "describing"
 },
 {
 "id": "b2-whereas",
 "w": "whereas",
-"ipa": "weərˈæz",
+"ipa": "werˈæz",
 "pos": "conj",
 "lvl": "B2",
 "def": "Used to compare two different facts.",
@@ -1563,7 +1563,7 @@
 "uk": "Уживається для порівняння двох різних фактів."
 },
 "e": "↔️",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-apparently",
@@ -1590,12 +1590,12 @@
 "uk": "Судячи з того, що чув."
 },
 "e": "👂",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-consequently",
 "w": "consequently",
-"ipa": "ˈkɒn.sɪ.kwənt.li",
+"ipa": "ˈkɑn.sɪ.kwənt.li",
 "pos": "adv",
 "lvl": "B2",
 "def": "As a result.",
@@ -1617,12 +1617,12 @@
 "uk": "Як наслідок."
 },
 "e": "➡️",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-application-form",
 "w": "application form",
-"ipa": "ˌæp.lɪˈkeɪ.ʃən ˌfɔːm",
+"ipa": "ˌæp.lɪˈkeɪ.ʃən ˌfɔrm",
 "pos": "n",
 "lvl": "B2",
 "def": "A paper or web page you fill in to ask for a place or job.",
@@ -1649,7 +1649,7 @@
 {
 "id": "b2-personal-statement",
 "w": "personal statement",
-"ipa": "ˌpɜː.sən.əl ˈsteɪt.mənt",
+"ipa": "ˌpɜr.sən.əl ˈsteɪt.mənt",
 "pos": "n",
 "lvl": "B2",
 "def": "A text about yourself that you write when you apply to a college.",
@@ -1676,7 +1676,7 @@
 {
 "id": "b2-scholarship",
 "w": "scholarship",
-"ipa": "ˈskɒl.ə.ʃɪp",
+"ipa": "ˈskɑl.ə.ʃɪp",
 "pos": "n",
 "lvl": "B2",
 "def": "Money given to a student to pay for their studies.",
@@ -1703,7 +1703,7 @@
 {
 "id": "b2-tuition-fees",
 "w": "tuition fees",
-"ipa": "tʃuˈɪʃ.ən ˌfiːz",
+"ipa": "tʃuˈɪʃ.ən ˌfiz",
 "pos": "n",
 "lvl": "B2",
 "def": "The money you pay to study at a college or university.",
@@ -1730,7 +1730,7 @@
 {
 "id": "b2-degree",
 "w": "degree",
-"ipa": "dɪˈɡriː",
+"ipa": "dɪˈɡri",
 "pos": "n",
 "lvl": "B2",
 "def": "The qualification you get when you finish university.",
@@ -1838,7 +1838,7 @@
 {
 "id": "b2-put-off",
 "w": "put off",
-"ipa": "ˌpʊt ˈɒf",
+"ipa": "ˌpʊt ˈɑf",
 "pos": "pv",
 "lvl": "B2",
 "def": "To decide to do something later.",
@@ -1860,7 +1860,7 @@
 "uk": "Вирішити зробити щось пізніше."
 },
 "e": "⏸️",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b2-come-up-with",
@@ -1887,7 +1887,7 @@
 "uk": "Вигадати ідею чи план."
 },
 "e": "💡",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-figure-out",
@@ -1914,7 +1914,7 @@
 "uk": "Зрозуміти чи розв'язати щось, подумавши."
 },
 "e": "🧩",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b2-bring-up",
@@ -1941,7 +1941,7 @@
 "uk": "Почати говорити на якусь тему."
 },
 "e": "🗣️",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b2-point-out",
@@ -1968,12 +1968,12 @@
 "uk": "Повідомити комусь факт, якого він не помітив."
 },
 "e": "👉",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b2-take-over",
 "w": "take over",
-"ipa": "ˌteɪk ˈəʊ.vər",
+"ipa": "ˌteɪk ˈoʊ.vər",
 "pos": "pv",
 "lvl": "B2",
 "def": "To take control of something.",
@@ -1995,7 +1995,7 @@
 "uk": "Взяти щось під свій контроль."
 },
 "e": "🎛️",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b2-break-down",
@@ -2022,12 +2022,12 @@
 "uk": "Коли машина чи механізм перестає працювати."
 },
 "e": "🛠️",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b2-get-over",
 "w": "get over",
-"ipa": "ˌɡet ˈəʊ.vər",
+"ipa": "ˌɡet ˈoʊ.vər",
 "pos": "pv",
 "lvl": "B2",
 "def": "To feel better after an illness or a sad event.",
@@ -2049,12 +2049,12 @@
 "uk": "Оговтатися після хвороби чи сумної події."
 },
 "e": "🌈",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b2-go-through",
 "w": "go through",
-"ipa": "ˌɡəʊ ˈθruː",
+"ipa": "ˌɡoʊ ˈθru",
 "pos": "pv",
 "lvl": "B2",
 "def": "To experience a difficult time.",
@@ -2076,12 +2076,12 @@
 "uk": "Переживати важкий період."
 },
 "e": "🌧️",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b2-turn-out",
 "w": "turn out",
-"ipa": "ˌtɜːn ˈaʊt",
+"ipa": "ˌtɜrn ˈaʊt",
 "pos": "pv",
 "lvl": "B2",
 "def": "To happen in a way you did not expect.",
@@ -2103,6 +2103,6 @@
 "uk": "Статися не так, як очікував."
 },
 "e": "🎁",
-"c": "ideas"
+"c": "goals"
 }
 ]

@@ -41,14 +41,17 @@ struct PictureCardsView: View {
     @EnvironmentObject private var voice: Voice
 
     @State private var level: WordLevel = .a1
+    /// "All levels": every level at once (Everyday English starts this way).
+    @State private var allLevels = false
+    private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... WordLevel.c1 : level...level }
     @State private var section: WordSection = .topics
     @State private var category: WordCategory?
     @State private var index = 0
     @State private var flipped = false
     @State private var didSetUp = false
 
-    private var deck: [Word] { WordBank.words(level: level, section: section, category: category) }
-    private var locked: Bool { !FreeTier.allows(level) && !store.isPremium(progress) }
+    private var deck: [Word] { WordBank.words(levels: levels, section: section, category: category) }
+    private func isLocked(_ word: Word) -> Bool { !FreeTier.allows(word.lvl) && !store.isPremium(progress) }
 
     var body: some View {
         ScrollView {
@@ -56,6 +59,7 @@ struct PictureCardsView: View {
                 SectionChips(selection: $section)
                     .onChange(of: section) { _, _ in
                         category = nil
+                        allLevels = section == .everyday
                         // Jump to the first level that has words in this section (e.g. Everyday English starts at A2).
                         if deck.isEmpty, let first = WordLevel.allCases.first(where: {
                             !WordBank.words(level: $0, section: section, category: nil).isEmpty
@@ -64,11 +68,11 @@ struct PictureCardsView: View {
                     }
                 levelPicker
                 if section.hasCategories {
-                    CategoryChips(level: level, section: section, selection: $category)
+                    CategoryChips(levels: levels, section: section, selection: $category)
                         .onChange(of: category) { _, _ in index = 0; flipped = false }
                 }
-                if locked {
-                    LockedCard(message: language.t("home.locked", level.rawValue))
+                if let word = deck[safe: index], isLocked(word) {
+                    LockedCard(message: language.t("home.locked", word.lvl.rawValue))
                 } else if let word = deck[safe: index] {
                     Text(language.t("home.card", index + 1, deck.count))
                         .font(.subheadline.weight(.semibold)).foregroundStyle(Theme.muted)
@@ -103,15 +107,23 @@ struct PictureCardsView: View {
     }
 
     private var levelPicker: some View {
-        HStack(spacing: 8) {
+        HStack(spacing: 6) {
+            Button {
+                allLevels = true; index = 0; flipped = false
+            } label: {
+                Text(language.t("cat.all")).font(.subheadline.weight(.bold)).lineLimit(1).minimumScaleFactor(0.7)
+                    .frame(maxWidth: .infinity, minHeight: 38)
+                    .foregroundStyle(allLevels ? Theme.background : Theme.cream)
+                    .background(allLevels ? Theme.amber : Theme.surfaceHigh, in: Capsule())
+            }
             ForEach(WordLevel.allCases) { item in
                 Button {
-                    level = item; index = 0; flipped = false
+                    allLevels = false; level = item; index = 0; flipped = false
                 } label: {
                     Text(item.rawValue).font(.subheadline.weight(.bold))
                         .frame(maxWidth: .infinity, minHeight: 38)
-                        .foregroundStyle(level == item ? Theme.background : Theme.cream)
-                        .background(level == item ? Theme.amber : Theme.surfaceHigh, in: Capsule())
+                        .foregroundStyle(!allLevels && level == item ? Theme.background : Theme.cream)
+                        .background(!allLevels && level == item ? Theme.amber : Theme.surfaceHigh, in: Capsule())
                 }
             }
         }

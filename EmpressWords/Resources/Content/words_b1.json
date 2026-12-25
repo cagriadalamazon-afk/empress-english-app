@@ -2,7 +2,7 @@
 {
 "id": "b1-achieve",
 "w": "achieve",
-"ipa": "əˈtʃiːv",
+"ipa": "əˈtʃiv",
 "pos": "v",
 "lvl": "B1",
 "def": "To succeed in doing something after effort.",
@@ -24,12 +24,12 @@
 "uk": "Досягти чогось після зусиль."
 },
 "e": "🏆",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-afford",
 "w": "afford",
-"ipa": "əˈfɔːd",
+"ipa": "əˈfɔrd",
 "pos": "v",
 "lvl": "B1",
 "def": "To have enough money for something.",
@@ -56,7 +56,7 @@
 {
 "id": "b1-agree",
 "w": "agree",
-"ipa": "əˈɡriː",
+"ipa": "əˈɡri",
 "pos": "v",
 "lvl": "B1",
 "def": "To have the same opinion.",
@@ -78,7 +78,7 @@
 "uk": "Мати ту саму думку."
 },
 "e": "👌",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-allow",
@@ -105,7 +105,7 @@
 "uk": "Дозволити комусь щось робити."
 },
 "e": "🟢",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-apply",
@@ -137,7 +137,7 @@
 {
 "id": "b1-argue",
 "w": "argue",
-"ipa": "ˈɑːɡ.juː",
+"ipa": "ˈɑrɡ.ju",
 "pos": "v",
 "lvl": "B1",
 "def": "To speak angrily with someone who disagrees.",
@@ -159,7 +159,7 @@
 "uk": "Сердито сперечатися з тим, хто не згоден."
 },
 "e": "😤",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-avoid",
@@ -186,7 +186,7 @@
 "uk": "Триматися подалі від чогось."
 },
 "e": "🙅",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-behave",
@@ -218,7 +218,7 @@
 {
 "id": "b1-believe",
 "w": "believe",
-"ipa": "bɪˈliːv",
+"ipa": "bɪˈliv",
 "pos": "v",
 "lvl": "B1",
 "def": "To think that something is true.",
@@ -240,12 +240,12 @@
 "uk": "Думати, що щось правда."
 },
 "e": "🙏",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-compare",
 "w": "compare",
-"ipa": "kəmˈpeər",
+"ipa": "kəmˈper",
 "pos": "v",
 "lvl": "B1",
 "def": "To look at how things are similar or different.",
@@ -267,7 +267,7 @@
 "uk": "Дивитися, чим речі схожі чи відрізняються."
 },
 "e": "🆚",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-complain",
@@ -294,7 +294,7 @@
 "uk": "Казати, що ти чимось незадоволений."
 },
 "e": "😒",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-convince",
@@ -321,12 +321,12 @@
 "uk": "Змусити когось повірити, що це правда."
 },
 "e": "🗯️",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-deserve",
 "w": "deserve",
-"ipa": "dɪˈzɜːv",
+"ipa": "dɪˈzɜrv",
 "pos": "v",
 "lvl": "B1",
 "def": "To earn something because of what you did.",
@@ -348,7 +348,7 @@
 "uk": "Заслужити щось своїми вчинками."
 },
 "e": "🥇",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-develop",
@@ -375,7 +375,7 @@
 "uk": "Рости або розвивати щось."
 },
 "e": "🌱",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-encourage",
@@ -402,7 +402,7 @@
 "uk": "Додати комусь упевненості щось зробити."
 },
 "e": "📣",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-expect",
@@ -429,7 +429,7 @@
 "uk": "Думати, що щось станеться."
 },
 "e": "🔮",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-imagine",
@@ -456,12 +456,12 @@
 "uk": "Уявляти щось у голові."
 },
 "e": "💭",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-include",
 "w": "include",
-"ipa": "ɪnˈkluːd",
+"ipa": "ɪnˈklud",
 "pos": "v",
 "lvl": "B1",
 "def": "To have something as part of a group.",
@@ -483,7 +483,7 @@
 "uk": "Містити щось як частину цілого."
 },
 "e": "➕",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-manage",
@@ -537,12 +537,12 @@
 "uk": "Коротко сказати про щось."
 },
 "e": "💬",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-offer",
 "w": "offer",
-"ipa": "ˈɒf.ər",
+"ipa": "ˈɑf.ər",
 "pos": "v",
 "lvl": "B1",
 "def": "To ask if someone wants something.",
@@ -564,12 +564,12 @@
 "uk": "Запитати, чи хоче хтось щось."
 },
 "e": "🎁",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-prefer",
 "w": "prefer",
-"ipa": "prɪˈfɜːr",
+"ipa": "prɪˈfɜr",
 "pos": "v",
 "lvl": "B1",
 "def": "To like one thing more than another.",
@@ -591,7 +591,7 @@
 "uk": "Любити одне більше, ніж інше."
 },
 "e": "💚",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-prevent",
@@ -618,7 +618,7 @@
 "uk": "Не дати чомусь статися."
 },
 "e": "🛡️",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-recommend",
@@ -645,12 +645,12 @@
 "uk": "Сказати, що щось добре."
 },
 "e": "⭐",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-refuse",
 "w": "refuse",
-"ipa": "rɪˈfjuːz",
+"ipa": "rɪˈfjuz",
 "pos": "v",
 "lvl": "B1",
 "def": "To say no to something.",
@@ -672,12 +672,12 @@
 "uk": "Сказати «ні» чомусь."
 },
 "e": "✋",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-require",
 "w": "require",
-"ipa": "rɪˈkwaɪər",
+"ipa": "rɪˈkwaɪr",
 "pos": "v",
 "lvl": "B1",
 "def": "To need something.",
@@ -699,7 +699,7 @@
 "uk": "Потребувати чогось."
 },
 "e": "📌",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-suggest",
@@ -726,12 +726,12 @@
 "uk": "Дати комусь ідею для роздумів."
 },
 "e": "🙋",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-support",
 "w": "support",
-"ipa": "səˈpɔːt",
+"ipa": "səˈpɔrt",
 "pos": "v",
 "lvl": "B1",
 "def": "To help someone, often in a difficult time.",
@@ -753,7 +753,7 @@
 "uk": "Допомагати комусь, часто у важкий час."
 },
 "e": "🫂",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-survive",
@@ -785,7 +785,7 @@
 {
 "id": "b1-warn",
 "w": "warn",
-"ipa": "wɔːn",
+"ipa": "wɔrn",
 "pos": "v",
 "lvl": "B1",
 "def": "To tell someone about a possible danger.",
@@ -807,12 +807,12 @@
 "uk": "Сказати комусь про можливу небезпеку."
 },
 "e": "⚠️",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-advantage",
 "w": "advantage",
-"ipa": "ədˈvɑːn.tɪdʒ",
+"ipa": "ədˈvæn.tɪdʒ",
 "pos": "n",
 "lvl": "B1",
 "def": "Something that helps you be more successful.",
@@ -834,12 +834,12 @@
 "uk": "Те, що допомагає досягти успіху."
 },
 "e": "⬆️",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-opportunity",
 "w": "opportunity",
-"ipa": "ˌɒp.əˈtʃuː.nə.ti",
+"ipa": "ˌɑp.əˈtʃu.nə.ti",
 "pos": "n",
 "lvl": "B1",
 "def": "A chance to do something.",
@@ -861,12 +861,12 @@
 "uk": "Шанс щось зробити."
 },
 "e": "🚪",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-experience",
 "w": "experience",
-"ipa": "ɪkˈspɪə.ri.əns",
+"ipa": "ɪkˈspɪr.ri.əns",
 "pos": "n",
 "lvl": "B1",
 "def": "Knowledge or skill you get from doing something.",
@@ -920,7 +920,7 @@
 {
 "id": "b1-knowledge",
 "w": "knowledge",
-"ipa": "ˈnɒl.ɪdʒ",
+"ipa": "ˈnɑl.ɪdʒ",
 "pos": "n",
 "lvl": "B1",
 "def": "What you know and understand.",
@@ -996,7 +996,7 @@
 "uk": "Вибір, зроблений після роздумів."
 },
 "e": "🔀",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-effort",
@@ -1023,12 +1023,12 @@
 "uk": "Фізична чи розумова сила, витрачена на справу."
 },
 "e": "💪",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-goal",
 "w": "goal",
-"ipa": "ɡəʊl",
+"ipa": "ɡoʊl",
 "pos": "n",
 "lvl": "B1",
 "def": "Something you want to achieve.",
@@ -1050,7 +1050,7 @@
 "uk": "Те, чого хочеш досягти."
 },
 "e": "🎯",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-habit",
@@ -1082,7 +1082,7 @@
 {
 "id": "b1-attitude",
 "w": "attitude",
-"ipa": "ˈæt.ɪ.tʃuːd",
+"ipa": "ˈæt.ɪ.tʃud",
 "pos": "n",
 "lvl": "B1",
 "def": "How you think or feel about something.",
@@ -1158,12 +1158,12 @@
 "uk": "Щось складне, що перевіряє твої сили."
 },
 "e": "⛰️",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-confidence",
 "w": "confidence",
-"ipa": "ˈkɒn.fɪ.dəns",
+"ipa": "ˈkɑn.fɪ.dəns",
 "pos": "n",
 "lvl": "B1",
 "def": "The feeling that you can do something well.",
@@ -1190,7 +1190,7 @@
 {
 "id": "b1-responsibility",
 "w": "responsibility",
-"ipa": "rɪˌspɒn.səˈbɪl.ə.ti",
+"ipa": "rɪˌspɑn.səˈbɪl.ə.ti",
 "pos": "n",
 "lvl": "B1",
 "def": "A duty to take care of something.",
@@ -1266,12 +1266,12 @@
 "uk": "Те, що ти думаєш про щось."
 },
 "e": "🗨️",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-reason",
 "w": "reason",
-"ipa": "ˈriː.zən",
+"ipa": "ˈri.zən",
 "pos": "n",
 "lvl": "B1",
 "def": "Why something happens.",
@@ -1293,7 +1293,7 @@
 "uk": "Чому щось відбувається."
 },
 "e": "🤷",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-success",
@@ -1320,12 +1320,12 @@
 "uk": "Отримати те, чого хотів."
 },
 "e": "🥳",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-solution",
 "w": "solution",
-"ipa": "səˈluː.ʃən",
+"ipa": "səˈlu.ʃən",
 "pos": "n",
 "lvl": "B1",
 "def": "A way to solve a problem.",
@@ -1347,7 +1347,7 @@
 "uk": "Спосіб розв'язати проблему."
 },
 "e": "🧩",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-available",
@@ -1374,12 +1374,12 @@
 "uk": "Вільний, щоб ним скористатися, купити чи поговорити."
 },
 "e": "🟩",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-confident",
 "w": "confident",
-"ipa": "ˈkɒn.fɪ.dənt",
+"ipa": "ˈkɑn.fɪ.dənt",
 "pos": "adj",
 "lvl": "B1",
 "def": "Sure that you can do something well.",
@@ -1406,7 +1406,7 @@
 {
 "id": "b1-curious",
 "w": "curious",
-"ipa": "ˈkjʊə.ri.əs",
+"ipa": "ˈkjʊr.ri.əs",
 "pos": "adj",
 "lvl": "B1",
 "def": "Wanting to know or learn about something.",
@@ -1482,7 +1482,7 @@
 "uk": "Знайомий тобі раніше."
 },
 "e": "👀",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-independent",
@@ -1536,12 +1536,12 @@
 "uk": "Потрібний."
 },
 "e": "❗",
-"c": "ideas"
+"c": "problems"
 },
 {
 "id": "b1-obvious",
 "w": "obvious",
-"ipa": "ˈɒb.vi.əs",
+"ipa": "ˈɑb.vi.əs",
 "pos": "adj",
 "lvl": "B1",
 "def": "Easy to see or understand.",
@@ -1563,7 +1563,7 @@
 "uk": "Легко помітити чи зрозуміти."
 },
 "e": "🔦",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-polite",
@@ -1757,7 +1757,7 @@
 {
 "id": "b1-health-insurance",
 "w": "health insurance",
-"ipa": "ˈhelθ ɪnˌʃʊə.rəns",
+"ipa": "ˈhelθ ɪnˌʃʊr.rəns",
 "pos": "n",
 "lvl": "B1",
 "def": "A plan that pays for your doctor and hospital costs.",
@@ -1784,7 +1784,7 @@
 {
 "id": "b1-waiting-room",
 "w": "waiting room",
-"ipa": "ˈweɪ.tɪŋ ˌruːm",
+"ipa": "ˈweɪ.tɪŋ ˌrum",
 "pos": "n",
 "lvl": "B1",
 "def": "A room where you sit before you see the doctor.",
@@ -1838,7 +1838,7 @@
 {
 "id": "b1-pharmacist",
 "w": "pharmacist",
-"ipa": "ˈfɑː.mə.sɪst",
+"ipa": "ˈfɑr.mə.sɪst",
 "pos": "n",
 "lvl": "B1",
 "def": "A person whose job is to prepare and sell medicines.",
@@ -1892,7 +1892,7 @@
 {
 "id": "b1-dose",
 "w": "dose",
-"ipa": "dəʊs",
+"ipa": "doʊs",
 "pos": "n",
 "lvl": "B1",
 "def": "The amount of medicine you take at one time.",
@@ -1946,7 +1946,7 @@
 {
 "id": "b1-over-the-counter",
 "w": "over the counter",
-"ipa": "ˌəʊ.və ðə ˈkaʊn.tər",
+"ipa": "ˌoʊ.və ðə ˈkaʊn.tər",
 "pos": "phr",
 "lvl": "B1",
 "def": "Sold without a doctor's prescription.",
@@ -2000,7 +2000,7 @@
 {
 "id": "b1-cough-syrup",
 "w": "cough syrup",
-"ipa": "ˈkɒf ˌsɪr.əp",
+"ipa": "ˈkɑf ˌsɪr.əp",
 "pos": "n",
 "lvl": "B1",
 "def": "A thick liquid medicine for a cough.",
@@ -2027,7 +2027,7 @@
 {
 "id": "b1-refill",
 "w": "refill",
-"ipa": "ˌriːˈfɪl",
+"ipa": "ˌriˈfɪl",
 "pos": "v",
 "lvl": "B1",
 "def": "To get more of the same medicine again.",
@@ -2054,7 +2054,7 @@
 {
 "id": "b1-landlord",
 "w": "landlord",
-"ipa": "ˈlænd.lɔːd",
+"ipa": "ˈlænd.lɔrd",
 "pos": "n",
 "lvl": "B1",
 "def": "The person you pay rent to.",
@@ -2081,7 +2081,7 @@
 {
 "id": "b1-leak",
 "w": "leak",
-"ipa": "liːk",
+"ipa": "lik",
 "pos": "n",
 "lvl": "B1",
 "def": "A hole that lets water or gas come out.",
@@ -2108,7 +2108,7 @@
 {
 "id": "b1-heating",
 "w": "heating",
-"ipa": "ˈhiː.tɪŋ",
+"ipa": "ˈhi.tɪŋ",
 "pos": "n",
 "lvl": "B1",
 "def": "The system that keeps a building warm.",
@@ -2135,7 +2135,7 @@
 {
 "id": "b1-blocked",
 "w": "blocked",
-"ipa": "blɒkt",
+"ipa": "blɑkt",
 "pos": "adj",
 "lvl": "B1",
 "def": "Closed so that water cannot go through.",
@@ -2162,7 +2162,7 @@
 {
 "id": "b1-repair",
 "w": "repair",
-"ipa": "rɪˈpeər",
+"ipa": "rɪˈper",
 "pos": "v",
 "lvl": "B1",
 "def": "To fix something that is broken.",
@@ -2189,7 +2189,7 @@
 {
 "id": "b1-mould",
 "w": "mould",
-"ipa": "məʊld",
+"ipa": "moʊld",
 "pos": "n",
 "lvl": "B1",
 "def": "Black or green stuff that grows on wet walls.",
@@ -2216,7 +2216,7 @@
 {
 "id": "b1-power-cut",
 "w": "power cut",
-"ipa": "ˈpaʊə ˌkʌt",
+"ipa": "ˈpaʊr ˌkʌt",
 "pos": "n",
 "lvl": "B1",
 "def": "A time when there is no electricity.",
@@ -2243,7 +2243,7 @@
 {
 "id": "b1-locked-out",
 "w": "locked out",
-"ipa": "ˌlɒkt ˈaʊt",
+"ipa": "ˌlɑkt ˈaʊt",
 "pos": "adj",
 "lvl": "B1",
 "def": "Unable to get into your home because you don't have the key.",
@@ -2270,7 +2270,7 @@
 {
 "id": "b1-utilities",
 "w": "utilities",
-"ipa": "juːˈtɪl.ə.tiz",
+"ipa": "juˈtɪl.ə.tiz",
 "pos": "n",
 "lvl": "B1",
 "def": "Services like electricity, gas and water in a home.",
@@ -2324,7 +2324,7 @@
 {
 "id": "b1-meter",
 "w": "meter",
-"ipa": "ˈmiː.tər",
+"ipa": "ˈmi.tər",
 "pos": "n",
 "lvl": "B1",
 "def": "A machine that measures how much electricity, gas or water you use.",
@@ -2351,7 +2351,7 @@
 {
 "id": "b1-due-date",
 "w": "due date",
-"ipa": "ˈdjuː ˌdeɪt",
+"ipa": "ˈdu ˌdeɪt",
 "pos": "n",
 "lvl": "B1",
 "def": "The last day you can pay a bill.",
@@ -2378,7 +2378,7 @@
 {
 "id": "b1-late-fee",
 "w": "late fee",
-"ipa": "ˈleɪt ˌfiː",
+"ipa": "ˈleɪt ˌfi",
 "pos": "n",
 "lvl": "B1",
 "def": "Extra money you pay when you pay a bill late.",
@@ -2405,7 +2405,7 @@
 {
 "id": "b1-overdue",
 "w": "overdue",
-"ipa": "ˌəʊ.vəˈdjuː",
+"ipa": "ˌoʊ.vəˈdu",
 "pos": "adj",
 "lvl": "B1",
 "def": "Not paid by the time it should be.",
@@ -2513,7 +2513,7 @@
 {
 "id": "b1-learner-s-permit",
 "w": "learner's permit",
-"ipa": "ˈlɜː.nəz ˌpɜː.mɪt",
+"ipa": "ˈlɜr.nəz ˌpɜr.mɪt",
 "pos": "n",
 "lvl": "B1",
 "def": "A paper that lets you practise driving with a teacher.",
@@ -2567,7 +2567,7 @@
 {
 "id": "b1-theory-test",
 "w": "theory test",
-"ipa": "ˈθɪə.ri ˌtest",
+"ipa": "ˈθɪr.ri ˌtest",
 "pos": "n",
 "lvl": "B1",
 "def": "A written test about road rules.",
@@ -2621,7 +2621,7 @@
 {
 "id": "b1-parallel-parking",
 "w": "parallel parking",
-"ipa": "ˌpær.ə.lel ˈpɑː.kɪŋ",
+"ipa": "ˌpær.ə.lel ˈpɑr.kɪŋ",
 "pos": "n",
 "lvl": "B1",
 "def": "Parking your car in a line with other cars next to the road.",
@@ -2648,7 +2648,7 @@
 {
 "id": "b1-reverse",
 "w": "reverse",
-"ipa": "rɪˈvɜːs",
+"ipa": "rɪˈvɜrs",
 "pos": "v",
 "lvl": "B1",
 "def": "To drive a car backwards.",
@@ -2675,7 +2675,7 @@
 {
 "id": "b1-pass-a-test",
 "w": "pass a test",
-"ipa": "ˌpɑːs ə ˈtest",
+"ipa": "ˌpæs ə ˈtest",
 "pos": "phr",
 "lvl": "B1",
 "def": "To be successful in a test.",
@@ -2729,7 +2729,7 @@
 {
 "id": "b1-deposit",
 "w": "deposit",
-"ipa": "dɪˈpɒz.ɪt",
+"ipa": "dɪˈpɑz.ɪt",
 "pos": "v",
 "lvl": "B1",
 "def": "To put money into a bank account.",
@@ -2756,7 +2756,7 @@
 {
 "id": "b1-withdraw",
 "w": "withdraw",
-"ipa": "wɪðˈdrɔː",
+"ipa": "wɪðˈdrɔ",
 "pos": "v",
 "lvl": "B1",
 "def": "To take money out of a bank account.",
@@ -2783,7 +2783,7 @@
 {
 "id": "b1-cash-machine",
 "w": "cash machine",
-"ipa": "ˈkæʃ məˌʃiːn",
+"ipa": "ˈkæʃ məˌʃin",
 "pos": "n",
 "lvl": "B1",
 "def": "A machine in the street where you get money with your card.",
@@ -2864,7 +2864,7 @@
 {
 "id": "b1-transfer",
 "w": "transfer",
-"ipa": "trænsˈfɜːr",
+"ipa": "trænsˈfɜr",
 "pos": "v",
 "lvl": "B1",
 "def": "To send money from one account to another.",
@@ -2891,7 +2891,7 @@
 {
 "id": "b1-loan",
 "w": "loan",
-"ipa": "ləʊn",
+"ipa": "loʊn",
 "pos": "n",
 "lvl": "B1",
 "def": "Money that a bank lends you and you pay back later.",
@@ -2918,7 +2918,7 @@
 {
 "id": "b1-town-hall",
 "w": "town hall",
-"ipa": "ˌtaʊn ˈhɔːl",
+"ipa": "ˌtaʊn ˈhɔl",
 "pos": "n",
 "lvl": "B1",
 "def": "The building where the local government works.",
@@ -2945,7 +2945,7 @@
 {
 "id": "b1-recycling",
 "w": "recycling",
-"ipa": "ˌriːˈsaɪ.klɪŋ",
+"ipa": "ˌriˈsaɪ.klɪŋ",
 "pos": "n",
 "lvl": "B1",
 "def": "Using old paper, glass and plastic again.",
@@ -2999,7 +2999,7 @@
 {
 "id": "b1-library-card",
 "w": "library card",
-"ipa": "ˈlaɪ.brər.i ˌkɑːd",
+"ipa": "ˈlaɪ.brər.i ˌkɑrd",
 "pos": "n",
 "lvl": "B1",
 "def": "A card that lets you borrow books from a library.",
@@ -3026,7 +3026,7 @@
 {
 "id": "b1-parking-permit",
 "w": "parking permit",
-"ipa": "ˈpɑː.kɪŋ ˌpɜː.mɪt",
+"ipa": "ˈpɑr.kɪŋ ˌpɜr.mɪt",
 "pos": "n",
 "lvl": "B1",
 "def": "A paper that lets you park in a certain area.",
@@ -3080,7 +3080,7 @@
 {
 "id": "b1-community-centre",
 "w": "community centre",
-"ipa": "kəˈmjuː.nə.ti ˌsen.tər",
+"ipa": "kəˈmju.nə.ti ˌsen.tər",
 "pos": "n",
 "lvl": "B1",
 "def": "A building where local people meet and take classes.",
@@ -3161,7 +3161,7 @@
 {
 "id": "b1-social-worker",
 "w": "social worker",
-"ipa": "ˈsəʊ.ʃəl ˌwɜː.kər",
+"ipa": "ˈsoʊ.ʃəl ˌwɜr.kər",
 "pos": "n",
 "lvl": "B1",
 "def": "A person whose job is to help families with problems.",
@@ -3215,7 +3215,7 @@
 {
 "id": "b1-interpreter",
 "w": "interpreter",
-"ipa": "ɪnˈtɜː.prɪ.tər",
+"ipa": "ɪnˈtɜr.prɪ.tər",
 "pos": "n",
 "lvl": "B1",
 "def": "A person who changes spoken words into another language.",
@@ -3242,7 +3242,7 @@
 {
 "id": "b1-volunteer",
 "w": "volunteer",
-"ipa": "ˌvɒl.ənˈtɪər",
+"ipa": "ˌvɑl.ənˈtɪr",
 "pos": "n",
 "lvl": "B1",
 "def": "A person who works without pay to help others.",
@@ -3296,7 +3296,7 @@
 {
 "id": "b1-food-bank",
 "w": "food bank",
-"ipa": "ˈfuːd ˌbæŋk",
+"ipa": "ˈfud ˌbæŋk",
 "pos": "n",
 "lvl": "B1",
 "def": "A place that gives free food to people who need it.",
@@ -3350,7 +3350,7 @@
 {
 "id": "b1-password",
 "w": "password",
-"ipa": "ˈpɑːs.wɜːd",
+"ipa": "ˈpæs.wɜrd",
 "pos": "n",
 "lvl": "B1",
 "def": "A secret word you use to get into an account.",
@@ -3377,7 +3377,7 @@
 {
 "id": "b1-username",
 "w": "username",
-"ipa": "ˈjuː.zə.neɪm",
+"ipa": "ˈju.zə.neɪm",
 "pos": "n",
 "lvl": "B1",
 "def": "The name you use to log in to a website.",
@@ -3458,7 +3458,7 @@
 {
 "id": "b1-personal-data",
 "w": "personal data",
-"ipa": "ˌpɜː.sən.əl ˈdeɪ.tə",
+"ipa": "ˌpɜr.sən.əl ˈdeɪ.tə",
 "pos": "n",
 "lvl": "B1",
 "def": "Information about you, like your name and address.",
@@ -3485,7 +3485,7 @@
 {
 "id": "b1-log-in",
 "w": "log in",
-"ipa": "ˌlɒɡ ˈɪn",
+"ipa": "ˌlɑɡ ˈɪn",
 "pos": "pv",
 "lvl": "B1",
 "def": "To enter your username and password to use a website.",
@@ -3539,7 +3539,7 @@
 {
 "id": "b1-report",
 "w": "report",
-"ipa": "rɪˈpɔːt",
+"ipa": "rɪˈpɔrt",
 "pos": "v",
 "lvl": "B1",
 "def": "To tell someone in charge about a problem.",
@@ -3588,7 +3588,7 @@
 "uk": "Перестати щось робити чи намагатися."
 },
 "e": "🏳️",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-find-out",
@@ -3615,12 +3615,12 @@
 "uk": "Дізнатися те, чого не знав."
 },
 "e": "🕵️",
-"c": "ideas"
+"c": "thinking"
 },
 {
 "id": "b1-look-after",
 "w": "look after",
-"ipa": "ˌlʊk ˈɑːf.tər",
+"ipa": "ˌlʊk ˈæf.tər",
 "pos": "pv",
 "lvl": "B1",
 "def": "To take care of someone or something.",
@@ -3642,7 +3642,7 @@
 "uk": "Дбати про когось чи щось."
 },
 "e": "🤱",
-"c": "ideas"
+"c": "people"
 },
 {
 "id": "b1-run-out-of",
@@ -3669,12 +3669,12 @@
 "uk": "Не мати більше чогось."
 },
 "e": "🪫",
-"c": "ideas"
+"c": "shopping"
 },
 {
 "id": "b1-turn-down",
 "w": "turn down",
-"ipa": "ˌtɜːn ˈdaʊn",
+"ipa": "ˌtɜrn ˈdaʊn",
 "pos": "pv",
 "lvl": "B1",
 "def": "To say no to an offer.",
@@ -3696,12 +3696,12 @@
 "uk": "Сказати «ні» на пропозицію."
 },
 "e": "🙅",
-"c": "ideas"
+"c": "communication"
 },
 {
 "id": "b1-look-forward-to",
 "w": "look forward to",
-"ipa": "ˌlʊk ˈfɔː.wəd tuː",
+"ipa": "ˌlʊk ˈfɔr.wəd tu",
 "pos": "pv",
 "lvl": "B1",
 "def": "To feel happy about something that will happen.",
@@ -3723,7 +3723,7 @@
 "uk": "Радіти тому, що скоро станеться."
 },
 "e": "🤩",
-"c": "ideas"
+"c": "goals"
 },
 {
 "id": "b1-fill-in",
@@ -3750,12 +3750,12 @@
 "uk": "Вписати потрібні дані в бланк."
 },
 "e": "🖊️",
-"c": "ideas"
+"c": "school"
 },
 {
 "id": "b1-carry-on",
 "w": "carry on",
-"ipa": "ˌkær.i ˈɒn",
+"ipa": "ˌkær.i ˈɑn",
 "pos": "pv",
 "lvl": "B1",
 "def": "To continue doing something.",
@@ -3777,12 +3777,12 @@
 "uk": "Продовжувати щось робити."
 },
 "e": "➡️",
-"c": "ideas"
+"c": "time"
 },
 {
 "id": "b1-get-along",
 "w": "get along",
-"ipa": "ˌɡet əˈlɒŋ",
+"ipa": "ˌɡet əˈlɑŋ",
 "pos": "pv",
 "lvl": "B1",
 "def": "To have a friendly relationship with someone.",
@@ -3804,6 +3804,6 @@
 "uk": "Мати дружні стосунки з кимось."
 },
 "e": "🤝",
-"c": "ideas"
+"c": "people"
 }
 ]
