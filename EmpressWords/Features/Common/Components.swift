@@ -307,8 +307,10 @@ struct CategoryChips: View {
     var section: WordSection = .topics
     @Binding var selection: WordCategory?
 
-    /// A single level hides topics with only a word or two there; "All levels" shows every topic.
-    private var minimum: Int { levels.lowerBound == levels.upperBound ? 5 : 1 }
+    /// A single level shows only the topics offered at that level, and only once they hold 25+ words.
+    /// "All levels" shows every topic.
+    private var singleLevel: WordLevel? { levels.lowerBound == levels.upperBound ? levels.lowerBound : nil }
+    private var minimum: Int { singleLevel == nil ? 1 : 25 }
 
     private var words: [Word] { WordBank.words(levels: levels, section: section, category: nil) }
 
@@ -316,7 +318,9 @@ struct CategoryChips: View {
         let words = words
         let minimum = minimum
         return WordCategory.allCases.filter { category in
-            category.section == section && words.filter { $0.category == category }.count >= minimum
+            category.section == section
+                && (singleLevel.map { category.offeredLevels.contains($0) } ?? true)
+                && words.filter { $0.category == category }.count >= minimum
         }
     }
 
