@@ -8476,5 +8476,1922 @@
 },
 "e": "👱",
 "c": "colours"
+},
+{
+"id": "a1-mum",
+"w": "mum",
+"ipa": "mʌm",
+"pos": "n",
+"lvl": "A1",
+"def": "An informal word for mother.",
+"ex": "My mum is a teacher.",
+"m": {
+"tr": "anne (samimi)",
+"es": "mamá",
+"pt": "mãe (informal)",
+"de": "Mama",
+"ru": "мама",
+"uk": "мама"
+},
+"d": {
+"tr": "Anne için samimi kelime.",
+"es": "Palabra informal para madre.",
+"pt": "Palavra informal para mãe.",
+"de": "Umgangssprachlich für Mutter.",
+"ru": "Неформальное слово для матери.",
+"uk": "Неформальне слово для матері."
+},
+"e": "👩",
+"c": "family"
+},
+{
+"id": "a1-dad",
+"w": "dad",
+"ipa": "dæd",
+"pos": "n",
+"lvl": "A1",
+"def": "An informal word for father.",
+"ex": "My dad cooks on Sundays.",
+"m": {
+"tr": "baba (samimi)",
+"es": "papá",
+"pt": "pai (informal)",
+"de": "Papa",
+"ru": "папа",
+"uk": "тато"
+},
+"d": {
+"tr": "Baba için samimi kelime.",
+"es": "Palabra informal para padre.",
+"pt": "Palavra informal para pai.",
+"de": "Umgangssprachlich für Vater.",
+"ru": "Неформальное слово для отца.",
+"uk": "Неформальне слово для батька."
+},
+"e": "👨",
+"c": "family"
+},
+{
+"id": "a1-grandparents",
+"w": "grandparents",
+"ipa": "ˈɡræn.per.ənts",
+"pos": "n",
+"lvl": "A1",
+"def": "Your mother's and father's parents.",
+"ex": "We visit our grandparents every summer.",
+"m": {
+"tr": "büyükanne ve büyükbaba",
+"es": "abuelos",
+"pt": "avós",
+"de": "Großeltern",
+"ru": "бабушка и дедушка",
+"uk": "бабуся й дідусь"
+},
+"d": {
+"tr": "Annenin ve babanın anne babası.",
+"es": "Los padres de tu madre y de tu padre.",
+"pt": "Os pais da sua mãe e do seu pai.",
+"de": "Die Eltern von Mutter und Vater.",
+"ru": "Родители мамы и папы.",
+"uk": "Батьки мами й тата."
+},
+"e": "👴",
+"c": "family"
+},
+{
+"id": "a1-boy",
+"w": "boy",
+"ipa": "bɔɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "A male child.",
+"ex": "The boy is playing football.",
+"m": {
+"tr": "oğlan",
+"es": "niño (varón)",
+"pt": "menino",
+"de": "Junge",
+"ru": "мальчик",
+"uk": "хлопчик"
+},
+"d": {
+"tr": "Erkek olan küçük çocuk.",
+"es": "Un niño de sexo masculino.",
+"pt": "Uma criança do sexo masculino.",
+"de": "Ein männliches Kind.",
+"ru": "Ребёнок мужского пола.",
+"uk": "Дитина чоловічої статі."
+},
+"e": "👦",
+"c": "family"
+},
+{
+"id": "a1-girl",
+"w": "girl",
+"ipa": "ɡɜrl",
+"pos": "n",
+"lvl": "A1",
+"def": "A female child.",
+"ex": "The girl has long hair.",
+"m": {
+"tr": "kız çocuk",
+"es": "niña",
+"pt": "menina",
+"de": "Mädchen",
+"ru": "девочка",
+"uk": "дівчинка"
+},
+"d": {
+"tr": "Kız olan küçük çocuk.",
+"es": "Una niña pequeña.",
+"pt": "Uma criança do sexo feminino.",
+"de": "Ein weibliches Kind.",
+"ru": "Ребёнок женского пола.",
+"uk": "Дитина жіночої статі."
+},
+"e": "👧",
+"c": "family"
+},
+{
+"id": "a1-man",
+"w": "man",
+"ipa": "mæn",
+"pos": "n",
+"lvl": "A1",
+"def": "An adult male person.",
+"ex": "A man is waiting at the door.",
+"m": {
+"tr": "adam",
+"es": "hombre",
+"pt": "homem",
+"de": "Mann",
+"ru": "мужчина",
+"uk": "чоловік (дорослий)"
+},
+"d": {
+"tr": "Yetişkin erkek.",
+"es": "Persona adulta de sexo masculino.",
+"pt": "Pessoa adulta do sexo masculino.",
+"de": "Erwachsene männliche Person.",
+"ru": "Взрослый человек мужского пола.",
+"uk": "Доросла людина чоловічої статі."
+},
+"e": "🧔",
+"c": "family"
+},
+{
+"id": "a1-woman",
+"w": "woman",
+"ipa": "ˈwʊm.ən",
+"pos": "n",
+"lvl": "A1",
+"def": "An adult female person.",
+"ex": "That woman is my neighbour's sister.",
+"m": {
+"tr": "kadın",
+"es": "mujer",
+"pt": "mulher",
+"de": "Frau",
+"ru": "женщина",
+"uk": "жінка"
+},
+"d": {
+"tr": "Yetişkin kadın kişi.",
+"es": "Persona adulta de sexo femenino.",
+"pt": "Pessoa adulta do sexo feminino.",
+"de": "Erwachsene weibliche Person.",
+"ru": "Взрослый человек женского пола.",
+"uk": "Доросла людина жіночої статі."
+},
+"e": "👩‍🦰",
+"c": "family"
+},
+{
+"id": "a1-birthday",
+"w": "birthday",
+"ipa": "ˈbɜrθ.deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The day each year when you were born.",
+"ex": "Happy birthday! How old are you?",
+"m": {
+"tr": "doğum günü",
+"es": "cumpleaños",
+"pt": "aniversário",
+"de": "Geburtstag",
+"ru": "день рождения",
+"uk": "день народження"
+},
+"d": {
+"tr": "Her yıl doğduğun gün.",
+"es": "El día de cada año en que naciste.",
+"pt": "O dia de cada ano em que você nasceu.",
+"de": "Der Tag im Jahr, an dem man geboren wurde.",
+"ru": "День в году, когда ты родился.",
+"uk": "День у році, коли ти народився."
+},
+"e": "🎂",
+"c": "family"
+},
+{
+"id": "a1-best-friend",
+"w": "best friend",
+"ipa": "ˌbest ˈfrend",
+"pos": "n",
+"lvl": "A1",
+"def": "The friend you like most.",
+"ex": "Ali is my best friend.",
+"m": {
+"tr": "en iyi arkadaş",
+"es": "mejor amigo",
+"pt": "melhor amigo",
+"de": "bester Freund",
+"ru": "лучший друг",
+"uk": "найкращий друг"
+},
+"d": {
+"tr": "En çok sevdiğin arkadaş.",
+"es": "El amigo que más quieres.",
+"pt": "O amigo de quem você mais gosta.",
+"de": "Der Freund, den man am meisten mag.",
+"ru": "Друг, который нравится больше всех.",
+"uk": "Друг, який подобається найбільше."
+},
+"e": "🤝",
+"c": "family"
+},
+{
+"id": "a1-grandson",
+"w": "grandson",
+"ipa": "ˈɡræn.sʌn",
+"pos": "n",
+"lvl": "A1",
+"def": "The son of your son or daughter.",
+"ex": "Her grandson is five years old.",
+"m": {
+"tr": "erkek torun",
+"es": "nieto",
+"pt": "neto",
+"de": "Enkel",
+"ru": "внук",
+"uk": "онук"
+},
+"d": {
+"tr": "Oğlunun ya da kızının oğlu.",
+"es": "El hijo de tu hijo o hija.",
+"pt": "O filho do seu filho ou filha.",
+"de": "Der Sohn des eigenen Kindes.",
+"ru": "Сын твоего сына или дочери.",
+"uk": "Син твого сина чи доньки."
+},
+"e": "👶",
+"c": "family"
+},
+{
+"id": "a1-granddaughter",
+"w": "granddaughter",
+"ipa": "ˈɡræn.dɔ.tər",
+"pos": "n",
+"lvl": "A1",
+"def": "The daughter of your son or daughter.",
+"ex": "His granddaughter lives in London.",
+"m": {
+"tr": "kız torun",
+"es": "nieta",
+"pt": "neta",
+"de": "Enkelin",
+"ru": "внучка",
+"uk": "онука"
+},
+"d": {
+"tr": "Oğlunun ya da kızının kızı.",
+"es": "La hija de tu hijo o hija.",
+"pt": "A filha do seu filho ou filha.",
+"de": "Die Tochter des eigenen Kindes.",
+"ru": "Дочь твоего сына или дочери.",
+"uk": "Донька твого сина чи доньки."
+},
+"e": "👧",
+"c": "family"
+},
+{
+"id": "a1-kid",
+"w": "kid",
+"ipa": "kɪd",
+"pos": "n",
+"lvl": "A1",
+"def": "An informal word for a child.",
+"ex": "The kids are at school.",
+"m": {
+"tr": "çocuk (samimi)",
+"es": "crío, chaval",
+"pt": "criança (informal)",
+"de": "Kind (umgangssprachlich)",
+"ru": "ребёнок (разг.)",
+"uk": "малюк (розм.)"
+},
+"d": {
+"tr": "Çocuk için samimi kelime.",
+"es": "Palabra informal para niño.",
+"pt": "Palavra informal para criança.",
+"de": "Umgangssprachlich für ein Kind.",
+"ru": "Разговорное слово для ребёнка.",
+"uk": "Розмовне слово для дитини."
+},
+"e": "🧒",
+"c": "family"
+},
+{
+"id": "a1-soup",
+"w": "soup",
+"ipa": "sup",
+"pos": "n",
+"lvl": "A1",
+"def": "A hot liquid food made with vegetables or meat.",
+"ex": "I have soup for lunch.",
+"m": {
+"tr": "çorba",
+"es": "sopa",
+"pt": "sopa",
+"de": "Suppe",
+"ru": "суп",
+"uk": "суп"
+},
+"d": {
+"tr": "Sebze ya da etle yapılan sıcak sıvı yemek.",
+"es": "Comida líquida caliente con verduras o carne.",
+"pt": "Comida líquida quente com legumes ou carne.",
+"de": "Warmes flüssiges Essen mit Gemüse oder Fleisch.",
+"ru": "Горячее жидкое блюдо из овощей или мяса.",
+"uk": "Гаряча рідка страва з овочів чи м'яса."
+},
+"e": "🍲",
+"c": "food"
+},
+{
+"id": "a1-pizza",
+"w": "pizza",
+"ipa": "ˈpit.sə",
+"pos": "n",
+"lvl": "A1",
+"def": "A flat round bread with tomato and cheese on top.",
+"ex": "Let's order a pizza tonight.",
+"m": {
+"tr": "pizza",
+"es": "pizza",
+"pt": "pizza",
+"de": "Pizza",
+"ru": "пицца",
+"uk": "піца"
+},
+"d": {
+"tr": "Üstünde domates ve peynir olan yassı yuvarlak ekmek.",
+"es": "Pan plano y redondo con tomate y queso encima.",
+"pt": "Pão chato e redondo com tomate e queijo por cima.",
+"de": "Flaches rundes Brot mit Tomate und Käse.",
+"ru": "Плоская круглая лепёшка с томатом и сыром.",
+"uk": "Пласкій круглий корж із томатом і сиром."
+},
+"e": "🍕",
+"c": "food"
+},
+{
+"id": "a1-pasta",
+"w": "pasta",
+"ipa": "ˈpɑ.stə",
+"pos": "n",
+"lvl": "A1",
+"def": "Italian food made from flour and water, like spaghetti.",
+"ex": "We eat pasta on Fridays.",
+"m": {
+"tr": "makarna",
+"es": "pasta",
+"pt": "massa",
+"de": "Nudeln",
+"ru": "макароны",
+"uk": "макарони"
+},
+"d": {
+"tr": "Spagetti gibi un ve sudan yapılan İtalyan yemeği.",
+"es": "Comida italiana de harina y agua, como los espaguetis.",
+"pt": "Comida italiana de farinha e água, como espaguete.",
+"de": "Italienisches Essen aus Mehl und Wasser, wie Spaghetti.",
+"ru": "Итальянская еда из муки и воды, как спагетти.",
+"uk": "Італійська їжа з борошна й води, як спагеті."
+},
+"e": "🍝",
+"c": "food"
+},
+{
+"id": "a1-sandwich",
+"w": "sandwich",
+"ipa": "ˈsæn.wɪtʃ",
+"pos": "n",
+"lvl": "A1",
+"def": "Two pieces of bread with food between them.",
+"ex": "I made a cheese sandwich.",
+"m": {
+"tr": "sandviç",
+"es": "sándwich",
+"pt": "sanduíche",
+"de": "Sandwich",
+"ru": "сэндвич",
+"uk": "сендвіч"
+},
+"d": {
+"tr": "Arasında yiyecek olan iki dilim ekmek.",
+"es": "Dos trozos de pan con comida en medio.",
+"pt": "Duas fatias de pão com comida no meio.",
+"de": "Zwei Brotscheiben mit Essen dazwischen.",
+"ru": "Два куска хлеба с начинкой.",
+"uk": "Два шматки хліба з начинкою."
+},
+"e": "🥪",
+"c": "food"
+},
+{
+"id": "a1-cake",
+"w": "cake",
+"ipa": "keɪk",
+"pos": "n",
+"lvl": "A1",
+"def": "A sweet food made from flour, eggs and sugar.",
+"ex": "My mum made a chocolate cake.",
+"m": {
+"tr": "pasta, kek",
+"es": "pastel",
+"pt": "bolo",
+"de": "Kuchen",
+"ru": "торт",
+"uk": "торт"
+},
+"d": {
+"tr": "Un, yumurta ve şekerden yapılan tatlı.",
+"es": "Dulce hecho con harina, huevos y azúcar.",
+"pt": "Doce feito com farinha, ovos e açúcar.",
+"de": "Süßes aus Mehl, Eiern und Zucker.",
+"ru": "Сладкое изделие из муки, яиц и сахара.",
+"uk": "Солодкий виріб із борошна, яєць і цукру."
+},
+"e": "🍰",
+"c": "food"
+},
+{
+"id": "a1-potato",
+"w": "potato",
+"ipa": "pəˈteɪ.toʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "A round vegetable that grows under the ground.",
+"ex": "I like baked potatoes.",
+"m": {
+"tr": "patates",
+"es": "patata",
+"pt": "batata",
+"de": "Kartoffel",
+"ru": "картофель",
+"uk": "картопля"
+},
+"d": {
+"tr": "Toprağın altında yetişen yuvarlak sebze.",
+"es": "Verdura redonda que crece bajo la tierra.",
+"pt": "Legume redondo que cresce debaixo da terra.",
+"de": "Rundes Gemüse, das unter der Erde wächst.",
+"ru": "Круглый овощ, растущий в земле.",
+"uk": "Кругла овоч, що росте в землі."
+},
+"e": "🥔",
+"c": "food"
+},
+{
+"id": "a1-tomato",
+"w": "tomato",
+"ipa": "təˈmeɪ.toʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "A soft red fruit used in salads and sauces.",
+"ex": "Cut the tomato into pieces.",
+"m": {
+"tr": "domates",
+"es": "tomate",
+"pt": "tomate",
+"de": "Tomate",
+"ru": "помидор",
+"uk": "помідор"
+},
+"d": {
+"tr": "Salata ve soslarda kullanılan yumuşak kırmızı meyve.",
+"es": "Fruta roja y blanda que se usa en ensaladas y salsas.",
+"pt": "Fruto vermelho e macio usado em saladas e molhos.",
+"de": "Weiche rote Frucht für Salate und Soßen.",
+"ru": "Мягкий красный плод для салатов и соусов.",
+"uk": "М'який червоний плід для салатів і соусів."
+},
+"e": "🍅",
+"c": "food"
+},
+{
+"id": "a1-carrot",
+"w": "carrot",
+"ipa": "ˈker.ət",
+"pos": "n",
+"lvl": "A1",
+"def": "A long orange vegetable.",
+"ex": "Rabbits love carrots.",
+"m": {
+"tr": "havuç",
+"es": "zanahoria",
+"pt": "cenoura",
+"de": "Karotte",
+"ru": "морковь",
+"uk": "морква"
+},
+"d": {
+"tr": "Uzun turuncu sebze.",
+"es": "Verdura larga de color naranja.",
+"pt": "Legume comprido e laranja.",
+"de": "Langes orangefarbenes Gemüse.",
+"ru": "Длинный оранжевый овощ.",
+"uk": "Довгий помаранчевий овоч."
+},
+"e": "🥕",
+"c": "food"
+},
+{
+"id": "a1-ice-cream",
+"w": "ice cream",
+"ipa": "ˈaɪs ˌkrim",
+"pos": "n",
+"lvl": "A1",
+"def": "A cold sweet food made from milk.",
+"ex": "The children want ice cream.",
+"m": {
+"tr": "dondurma",
+"es": "helado",
+"pt": "sorvete",
+"de": "Eis (Speiseeis)",
+"ru": "мороженое",
+"uk": "морозиво"
+},
+"d": {
+"tr": "Sütten yapılan soğuk tatlı.",
+"es": "Dulce frío hecho con leche.",
+"pt": "Doce gelado feito com leite.",
+"de": "Kalte Süßspeise aus Milch.",
+"ru": "Холодный сладкий продукт из молока.",
+"uk": "Холодний солодкий продукт із молока."
+},
+"e": "🍦",
+"c": "food"
+},
+{
+"id": "a1-juice",
+"w": "juice",
+"ipa": "dʒus",
+"pos": "n",
+"lvl": "A1",
+"def": "A drink made from fruit.",
+"ex": "Would you like some orange juice?",
+"m": {
+"tr": "meyve suyu",
+"es": "zumo",
+"pt": "suco",
+"de": "Saft",
+"ru": "сок",
+"uk": "сік"
+},
+"d": {
+"tr": "Meyveden yapılan içecek.",
+"es": "Bebida hecha de fruta.",
+"pt": "Bebida feita de fruta.",
+"de": "Getränk aus Obst.",
+"ru": "Напиток из фруктов.",
+"uk": "Напій із фруктів."
+},
+"e": "🧃",
+"c": "food"
+},
+{
+"id": "a1-bedroom",
+"w": "bedroom",
+"ipa": "ˈbed.rum",
+"pos": "n",
+"lvl": "A1",
+"def": "The room where you sleep.",
+"ex": "My bedroom is upstairs.",
+"m": {
+"tr": "yatak odası",
+"es": "dormitorio",
+"pt": "quarto",
+"de": "Schlafzimmer",
+"ru": "спальня",
+"uk": "спальня"
+},
+"d": {
+"tr": "Uyuduğun oda.",
+"es": "La habitación donde duermes.",
+"pt": "O cômodo onde você dorme.",
+"de": "Das Zimmer, in dem man schläft.",
+"ru": "Комната, где спят.",
+"uk": "Кімната, де сплять."
+},
+"e": "🛏️",
+"c": "home"
+},
+{
+"id": "a1-living-room",
+"w": "living room",
+"ipa": "ˈlɪv.ɪŋ ˌrum",
+"pos": "n",
+"lvl": "A1",
+"def": "The room where you sit and relax.",
+"ex": "We watch TV in the living room.",
+"m": {
+"tr": "oturma odası",
+"es": "salón",
+"pt": "sala de estar",
+"de": "Wohnzimmer",
+"ru": "гостиная",
+"uk": "вітальня"
+},
+"d": {
+"tr": "Oturup dinlendiğin oda.",
+"es": "La habitación donde te sientas a descansar.",
+"pt": "O cômodo onde você senta e relaxa.",
+"de": "Das Zimmer zum Sitzen und Entspannen.",
+"ru": "Комната для отдыха.",
+"uk": "Кімната для відпочинку."
+},
+"e": "🛋️",
+"c": "home"
+},
+{
+"id": "a1-dining-room",
+"w": "dining room",
+"ipa": "ˈdaɪ.nɪŋ ˌrum",
+"pos": "n",
+"lvl": "A1",
+"def": "The room where you eat meals.",
+"ex": "We have dinner in the dining room.",
+"m": {
+"tr": "yemek odası",
+"es": "comedor",
+"pt": "sala de jantar",
+"de": "Esszimmer",
+"ru": "столовая",
+"uk": "їдальня"
+},
+"d": {
+"tr": "Yemek yediğin oda.",
+"es": "La habitación donde comes.",
+"pt": "O cômodo onde você come.",
+"de": "Das Zimmer, in dem man isst.",
+"ru": "Комната, где едят.",
+"uk": "Кімната, де їдять."
+},
+"e": "🍽️",
+"c": "home"
+},
+{
+"id": "a1-floor",
+"w": "floor",
+"ipa": "flɔr",
+"pos": "n",
+"lvl": "A1",
+"def": "The part of a room you walk on.",
+"ex": "The keys are on the floor.",
+"m": {
+"tr": "yer, zemin",
+"es": "suelo",
+"pt": "chão",
+"de": "Boden",
+"ru": "пол",
+"uk": "підлога"
+},
+"d": {
+"tr": "Odada üzerinde yürüdüğün kısım.",
+"es": "La parte de la habitación por donde caminas.",
+"pt": "A parte do cômodo onde você pisa.",
+"de": "Der Teil des Raumes, auf dem man geht.",
+"ru": "Часть комнаты, по которой ходят.",
+"uk": "Частина кімнати, по якій ходять."
+},
+"e": "🟫",
+"c": "home"
+},
+{
+"id": "a1-bath",
+"w": "bath",
+"ipa": "bæθ",
+"pos": "n",
+"lvl": "A1",
+"def": "A long container you fill with water to wash your body.",
+"ex": "The bath is full of water.",
+"m": {
+"tr": "küvet",
+"es": "bañera",
+"pt": "banheira",
+"de": "Badewanne",
+"ru": "ванна",
+"uk": "ванна"
+},
+"d": {
+"tr": "Vücudunu yıkamak için su doldurduğun uzun kap.",
+"es": "Recipiente largo que llenas de agua para lavarte.",
+"pt": "Recipiente longo que se enche de água para se lavar.",
+"de": "Lange Wanne, die man zum Waschen mit Wasser füllt.",
+"ru": "Большая ёмкость с водой для мытья.",
+"uk": "Велика ємність із водою для миття."
+},
+"e": "🛁",
+"c": "home"
+},
+{
+"id": "a1-toilet",
+"w": "toilet",
+"ipa": "ˈtɔɪ.lət",
+"pos": "n",
+"lvl": "A1",
+"def": "The seat you use to get rid of waste from your body.",
+"ex": "Where is the toilet, please?",
+"m": {
+"tr": "tuvalet",
+"es": "váter, baño",
+"pt": "vaso sanitário",
+"de": "Toilette",
+"ru": "туалет",
+"uk": "туалет"
+},
+"d": {
+"tr": "Tuvalet ihtiyacı için kullandığın oturak.",
+"es": "El asiento que usas para hacer tus necesidades.",
+"pt": "O assento usado para fazer as necessidades.",
+"de": "Der Sitz für die Notdurft.",
+"ru": "Сиденье для естественных нужд.",
+"uk": "Сидіння для природних потреб."
+},
+"e": "🚽",
+"c": "home"
+},
+{
+"id": "a1-sink",
+"w": "sink",
+"ipa": "sɪŋk",
+"pos": "n",
+"lvl": "A1",
+"def": "A bowl with taps where you wash dishes or hands.",
+"ex": "Put the cups in the sink.",
+"m": {
+"tr": "lavabo, evye",
+"es": "fregadero",
+"pt": "pia",
+"de": "Spüle, Waschbecken",
+"ru": "раковина",
+"uk": "раковина"
+},
+"d": {
+"tr": "Bulaşık ya da el yıkadığın musluklu yer.",
+"es": "Pila con grifos para lavar platos o manos.",
+"pt": "Cuba com torneiras para lavar louça ou mãos.",
+"de": "Becken mit Hähnen zum Spülen oder Händewaschen.",
+"ru": "Чаша с кранами для мытья посуды или рук.",
+"uk": "Чаша з кранами для миття посуду чи рук."
+},
+"e": "🚰",
+"c": "home"
+},
+{
+"id": "a1-clock",
+"w": "clock",
+"ipa": "klɑk",
+"pos": "n",
+"lvl": "A1",
+"def": "A thing on a wall that shows the time.",
+"ex": "The clock in the kitchen is slow.",
+"m": {
+"tr": "saat (duvar)",
+"es": "reloj (de pared)",
+"pt": "relógio (de parede)",
+"de": "Uhr (Wanduhr)",
+"ru": "часы (настенные)",
+"uk": "годинник (настінний)"
+},
+"d": {
+"tr": "Duvarda saati gösteren alet.",
+"es": "Aparato en la pared que muestra la hora.",
+"pt": "Aparelho na parede que mostra as horas.",
+"de": "Gerät an der Wand, das die Zeit zeigt.",
+"ru": "Прибор на стене, показывающий время.",
+"uk": "Прилад на стіні, що показує час."
+},
+"e": "🕰️",
+"c": "home"
+},
+{
+"id": "a1-front-door",
+"w": "front door",
+"ipa": "ˌfrʌnt ˈdɔr",
+"pos": "n",
+"lvl": "A1",
+"def": "The main door at the front of a house.",
+"ex": "Someone is knocking at the front door.",
+"m": {
+"tr": "ön kapı",
+"es": "puerta principal",
+"pt": "porta da frente",
+"de": "Haustür",
+"ru": "входная дверь",
+"uk": "вхідні двері"
+},
+"d": {
+"tr": "Evin önündeki ana kapı.",
+"es": "La puerta principal delante de la casa.",
+"pt": "A porta principal na frente da casa.",
+"de": "Die Haupttür vorne am Haus.",
+"ru": "Главная дверь дома.",
+"uk": "Головні двері будинку."
+},
+"e": "🚪",
+"c": "home"
+},
+{
+"id": "a1-hall",
+"w": "hall",
+"ipa": "hɔl",
+"pos": "n",
+"lvl": "A1",
+"def": "The space inside the front door of a house.",
+"ex": "Leave your shoes in the hall.",
+"m": {
+"tr": "hol, antre",
+"es": "recibidor",
+"pt": "hall de entrada",
+"de": "Flur",
+"ru": "прихожая",
+"uk": "передпокій"
+},
+"d": {
+"tr": "Evin ön kapısının içindeki alan.",
+"es": "El espacio junto a la puerta de entrada.",
+"pt": "O espaço logo após a porta de entrada.",
+"de": "Der Raum hinter der Haustür.",
+"ru": "Пространство у входной двери.",
+"uk": "Простір біля вхідних дверей."
+},
+"e": "🧥",
+"c": "home"
+},
+{
+"id": "a1-cooker",
+"w": "cooker",
+"ipa": "ˈkʊk.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "A machine in the kitchen for cooking food.",
+"ex": "The soup is on the cooker.",
+"m": {
+"tr": "fırınlı ocak",
+"es": "cocina (aparato)",
+"pt": "fogão",
+"de": "Herd",
+"ru": "плита",
+"uk": "плита"
+},
+"d": {
+"tr": "Mutfakta yemek pişirmek için alet.",
+"es": "Aparato de la cocina para cocinar.",
+"pt": "Aparelho da cozinha para cozinhar.",
+"de": "Küchengerät zum Kochen.",
+"ru": "Кухонный прибор для готовки.",
+"uk": "Кухонний прилад для готування."
+},
+"e": "🍳",
+"c": "home"
+},
+{
+"id": "a1-washing-machine",
+"w": "washing machine",
+"ipa": "ˈwɑʃ.ɪŋ məˌʃin",
+"pos": "n",
+"lvl": "A1",
+"def": "A machine that washes clothes.",
+"ex": "The washing machine is broken.",
+"m": {
+"tr": "çamaşır makinesi",
+"es": "lavadora",
+"pt": "máquina de lavar",
+"de": "Waschmaschine",
+"ru": "стиральная машина",
+"uk": "пральна машина"
+},
+"d": {
+"tr": "Kıyafetleri yıkayan makine.",
+"es": "Máquina que lava la ropa.",
+"pt": "Máquina que lava a roupa.",
+"de": "Maschine, die Kleidung wäscht.",
+"ru": "Машина, которая стирает одежду.",
+"uk": "Машина, що пере одяг."
+},
+"e": "🧺",
+"c": "home"
+},
+{
+"id": "a1-upstairs",
+"w": "upstairs",
+"ipa": "ˌʌpˈsterz",
+"pos": "adv",
+"lvl": "A1",
+"def": "On or to a higher floor of a building.",
+"ex": "The bathroom is upstairs.",
+"m": {
+"tr": "üst katta",
+"es": "arriba (en el piso de arriba)",
+"pt": "lá em cima, no andar de cima",
+"de": "oben (im oberen Stock)",
+"ru": "наверху (этажом выше)",
+"uk": "нагорі (поверхом вище)"
+},
+"d": {
+"tr": "Binanın üst katında ya da üst katına.",
+"es": "En el piso de arriba o hacia él.",
+"pt": "No andar de cima ou para ele.",
+"de": "Im oder ins obere Stockwerk.",
+"ru": "На верхнем этаже или туда.",
+"uk": "На верхньому поверсі або туди."
+},
+"e": "⬆️",
+"c": "home"
+},
+{
+"id": "a1-downstairs",
+"w": "downstairs",
+"ipa": "ˌdaʊnˈsterz",
+"pos": "adv",
+"lvl": "A1",
+"def": "On or to a lower floor of a building.",
+"ex": "Breakfast is ready, come downstairs!",
+"m": {
+"tr": "alt katta",
+"es": "abajo (en el piso de abajo)",
+"pt": "lá embaixo, no andar de baixo",
+"de": "unten (im unteren Stock)",
+"ru": "внизу (этажом ниже)",
+"uk": "унизу (поверхом нижче)"
+},
+"d": {
+"tr": "Binanın alt katında ya da alt katına.",
+"es": "En el piso de abajo o hacia él.",
+"pt": "No andar de baixo ou para ele.",
+"de": "Im oder ins untere Stockwerk.",
+"ru": "На нижнем этаже или туда.",
+"uk": "На нижньому поверсі або туди."
+},
+"e": "⬇️",
+"c": "home"
+},
+{
+"id": "a1-home",
+"w": "home",
+"ipa": "hoʊm",
+"pos": "n",
+"lvl": "A1",
+"def": "The place where you live.",
+"ex": "I'm going home now.",
+"m": {
+"tr": "ev (yuva)",
+"es": "hogar",
+"pt": "lar",
+"de": "Zuhause",
+"ru": "дом (родной)",
+"uk": "дім (рідний)"
+},
+"d": {
+"tr": "Yaşadığın yer.",
+"es": "El lugar donde vives.",
+"pt": "O lugar onde você mora.",
+"de": "Der Ort, an dem man lebt.",
+"ru": "Место, где живёшь.",
+"uk": "Місце, де живеш."
+},
+"e": "🏡",
+"c": "home"
+},
+{
+"id": "a1-television",
+"w": "television",
+"ipa": "ˈtel.ə.vɪʒ.ən",
+"pos": "n",
+"lvl": "A1",
+"def": "A machine with a screen for watching programmes.",
+"ex": "Turn off the television, please.",
+"m": {
+"tr": "televizyon",
+"es": "televisión",
+"pt": "televisão",
+"de": "Fernseher",
+"ru": "телевизор",
+"uk": "телевізор"
+},
+"d": {
+"tr": "Program izlemek için ekranlı alet.",
+"es": "Aparato con pantalla para ver programas.",
+"pt": "Aparelho com tela para ver programas.",
+"de": "Gerät mit Bildschirm für Sendungen.",
+"ru": "Прибор с экраном для просмотра передач.",
+"uk": "Прилад з екраном для перегляду передач."
+},
+"e": "📺",
+"c": "home"
+},
+{
+"id": "a1-star",
+"w": "star",
+"ipa": "stɑr",
+"pos": "n",
+"lvl": "A1",
+"def": "A small bright light in the sky at night.",
+"ex": "You can see many stars tonight.",
+"m": {
+"tr": "yıldız",
+"es": "estrella",
+"pt": "estrela",
+"de": "Stern",
+"ru": "звезда",
+"uk": "зірка"
+},
+"d": {
+"tr": "Geceleri gökyüzündeki küçük parlak ışık.",
+"es": "Luz pequeña y brillante en el cielo de noche.",
+"pt": "Pequena luz brilhante no céu à noite.",
+"de": "Kleines helles Licht am Nachthimmel.",
+"ru": "Маленький яркий огонёк в ночном небе.",
+"uk": "Маленький яскравий вогник у нічному небі."
+},
+"e": "⭐",
+"c": "nature"
+},
+{
+"id": "a1-rock",
+"w": "rock",
+"ipa": "rɑk",
+"pos": "n",
+"lvl": "A1",
+"def": "A very big hard piece of stone.",
+"ex": "The children climbed the rock.",
+"m": {
+"tr": "kaya",
+"es": "roca",
+"pt": "rocha",
+"de": "Felsen",
+"ru": "скала",
+"uk": "скеля"
+},
+"d": {
+"tr": "Çok büyük sert taş parçası.",
+"es": "Trozo de piedra muy grande y duro.",
+"pt": "Pedaço de pedra muito grande e duro.",
+"de": "Sehr großes hartes Stück Stein.",
+"ru": "Очень большой твёрдый камень.",
+"uk": "Дуже великий твердий камінь."
+},
+"e": "🪨",
+"c": "nature"
+},
+{
+"id": "a1-field",
+"w": "field",
+"ipa": "fild",
+"pos": "n",
+"lvl": "A1",
+"def": "An open area of land with grass or crops.",
+"ex": "The cows are in the field.",
+"m": {
+"tr": "tarla, çayır",
+"es": "campo (terreno)",
+"pt": "campo (terreno)",
+"de": "Feld, Wiese",
+"ru": "поле",
+"uk": "поле"
+},
+"d": {
+"tr": "Çimen ya da ekin olan açık arazi.",
+"es": "Terreno abierto con hierba o cultivos.",
+"pt": "Área aberta com grama ou plantações.",
+"de": "Offenes Land mit Gras oder Feldfrüchten.",
+"ru": "Открытый участок земли с травой или посевами.",
+"uk": "Відкрита ділянка землі з травою чи посівами."
+},
+"e": "🌾",
+"c": "nature"
+},
+{
+"id": "a1-rose",
+"w": "rose",
+"ipa": "roʊz",
+"pos": "n",
+"lvl": "A1",
+"def": "A beautiful flower that often is red and smells nice.",
+"ex": "He gave her a red rose.",
+"m": {
+"tr": "gül",
+"es": "rosa (flor)",
+"pt": "rosa (flor)",
+"de": "Rose",
+"ru": "роза",
+"uk": "троянда"
+},
+"d": {
+"tr": "Genelde kırmızı ve güzel kokan bir çiçek.",
+"es": "Flor bonita, a menudo roja, que huele bien.",
+"pt": "Flor bonita, muitas vezes vermelha, de cheiro bom.",
+"de": "Schöne, oft rote Blume, die gut riecht.",
+"ru": "Красивый цветок, часто красный, с приятным запахом.",
+"uk": "Гарна квітка, часто червона, з приємним запахом."
+},
+"e": "🌹",
+"c": "nature"
+},
+{
+"id": "a1-stone",
+"w": "stone",
+"ipa": "stoʊn",
+"pos": "n",
+"lvl": "A1",
+"def": "A small hard piece of rock.",
+"ex": "He threw a stone into the river.",
+"m": {
+"tr": "taş",
+"es": "piedra",
+"pt": "pedra",
+"de": "Stein",
+"ru": "камень",
+"uk": "камінь"
+},
+"d": {
+"tr": "Küçük sert kaya parçası.",
+"es": "Trozo pequeño y duro de roca.",
+"pt": "Pedaço pequeno e duro de rocha.",
+"de": "Kleines hartes Stück Fels.",
+"ru": "Небольшой твёрдый кусок породы.",
+"uk": "Невеликий твердий шматок породи."
+},
+"e": "🪨",
+"c": "nature"
+},
+{
+"id": "a1-sand",
+"w": "sand",
+"ipa": "sænd",
+"pos": "n",
+"lvl": "A1",
+"def": "Very small pieces of rock on a beach or in a desert.",
+"ex": "The children are playing in the sand.",
+"m": {
+"tr": "kum",
+"es": "arena",
+"pt": "areia",
+"de": "Sand",
+"ru": "песок",
+"uk": "пісок"
+},
+"d": {
+"tr": "Plajda ya da çölde olan çok küçük taş parçaları.",
+"es": "Trocitos muy pequeños de roca en la playa o el desierto.",
+"pt": "Pedacinhos muito pequenos de rocha na praia ou no deserto.",
+"de": "Sehr kleine Steinchen am Strand oder in der Wüste.",
+"ru": "Мелкие частицы камня на пляже или в пустыне.",
+"uk": "Дрібні частинки каменю на пляжі чи в пустелі."
+},
+"e": "🏖️",
+"c": "nature"
+},
+{
+"id": "a1-ocean",
+"w": "ocean",
+"ipa": "ˈoʊ.ʃən",
+"pos": "n",
+"lvl": "A1",
+"def": "A very big sea.",
+"ex": "The Pacific is the biggest ocean.",
+"m": {
+"tr": "okyanus",
+"es": "océano",
+"pt": "oceano",
+"de": "Ozean",
+"ru": "океан",
+"uk": "океан"
+},
+"d": {
+"tr": "Çok büyük deniz.",
+"es": "Mar muy grande.",
+"pt": "Mar muito grande.",
+"de": "Sehr großes Meer.",
+"ru": "Очень большое море.",
+"uk": "Дуже велике море."
+},
+"e": "🌊",
+"c": "nature"
+},
+{
+"id": "a1-plant",
+"w": "plant",
+"ipa": "plænt",
+"pos": "n",
+"lvl": "A1",
+"def": "A living thing that grows in the ground, with leaves.",
+"ex": "Water the plants every day.",
+"m": {
+"tr": "bitki",
+"es": "planta",
+"pt": "planta",
+"de": "Pflanze",
+"ru": "растение",
+"uk": "рослина"
+},
+"d": {
+"tr": "Toprakta büyüyen yapraklı canlı.",
+"es": "Ser vivo con hojas que crece en la tierra.",
+"pt": "Ser vivo com folhas que cresce na terra.",
+"de": "Lebewesen mit Blättern, das im Boden wächst.",
+"ru": "Живое существо с листьями, растущее в земле.",
+"uk": "Жива істота з листям, що росте в землі."
+},
+"e": "🪴",
+"c": "nature"
+},
+{
+"id": "a1-cave",
+"w": "cave",
+"ipa": "keɪv",
+"pos": "n",
+"lvl": "A1",
+"def": "A big hole in a mountain or under the ground.",
+"ex": "Bats live in the cave.",
+"m": {
+"tr": "mağara",
+"es": "cueva",
+"pt": "caverna",
+"de": "Höhle",
+"ru": "пещера",
+"uk": "печера"
+},
+"d": {
+"tr": "Dağda ya da yerin altında büyük oyuk.",
+"es": "Agujero grande en una montaña o bajo tierra.",
+"pt": "Buraco grande numa montanha ou debaixo da terra.",
+"de": "Großes Loch im Berg oder unter der Erde.",
+"ru": "Большая полость в горе или под землёй.",
+"uk": "Велика порожнина в горі чи під землею."
+},
+"e": "🕳️",
+"c": "nature"
+},
+{
+"id": "a1-sunset",
+"w": "sunset",
+"ipa": "ˈsʌn.set",
+"pos": "n",
+"lvl": "A1",
+"def": "The time in the evening when the sun goes down.",
+"ex": "We watched the sunset on the beach.",
+"m": {
+"tr": "gün batımı",
+"es": "puesta de sol",
+"pt": "pôr do sol",
+"de": "Sonnenuntergang",
+"ru": "закат",
+"uk": "захід сонця"
+},
+"d": {
+"tr": "Akşam güneşin battığı zaman.",
+"es": "El momento de la tarde en que se pone el sol.",
+"pt": "O momento da tarde em que o sol se põe.",
+"de": "Die Zeit am Abend, wenn die Sonne untergeht.",
+"ru": "Время вечером, когда садится солнце.",
+"uk": "Час увечері, коли сідає сонце."
+},
+"e": "🌇",
+"c": "nature"
+},
+{
+"id": "a1-sunrise",
+"w": "sunrise",
+"ipa": "ˈsʌn.raɪz",
+"pos": "n",
+"lvl": "A1",
+"def": "The time in the morning when the sun comes up.",
+"ex": "We got up early to see the sunrise.",
+"m": {
+"tr": "gün doğumu",
+"es": "amanecer",
+"pt": "nascer do sol",
+"de": "Sonnenaufgang",
+"ru": "рассвет",
+"uk": "схід сонця"
+},
+"d": {
+"tr": "Sabah güneşin doğduğu zaman.",
+"es": "El momento de la mañana en que sale el sol.",
+"pt": "O momento da manhã em que o sol nasce.",
+"de": "Die Zeit am Morgen, wenn die Sonne aufgeht.",
+"ru": "Время утром, когда встаёт солнце.",
+"uk": "Час уранці, коли сходить сонце."
+},
+"e": "🌅",
+"c": "nature"
+},
+{
+"id": "a1-valley",
+"w": "valley",
+"ipa": "ˈvæl.i",
+"pos": "n",
+"lvl": "A1",
+"def": "Low land between hills or mountains.",
+"ex": "There is a small village in the valley.",
+"m": {
+"tr": "vadi",
+"es": "valle",
+"pt": "vale",
+"de": "Tal",
+"ru": "долина",
+"uk": "долина"
+},
+"d": {
+"tr": "Tepeler ya da dağlar arasındaki alçak arazi.",
+"es": "Tierra baja entre colinas o montañas.",
+"pt": "Terra baixa entre morros ou montanhas.",
+"de": "Niedriges Land zwischen Hügeln oder Bergen.",
+"ru": "Низина между холмами или горами.",
+"uk": "Низина між пагорбами чи горами."
+},
+"e": "🏞️",
+"c": "nature"
+},
+{
+"id": "a1-waterfall",
+"w": "waterfall",
+"ipa": "ˈwɑ.tər.fɔl",
+"pos": "n",
+"lvl": "A1",
+"def": "Water falling down from a high place.",
+"ex": "The waterfall is very loud.",
+"m": {
+"tr": "şelale",
+"es": "cascada",
+"pt": "cachoeira",
+"de": "Wasserfall",
+"ru": "водопад",
+"uk": "водоспад"
+},
+"d": {
+"tr": "Yüksek bir yerden aşağı düşen su.",
+"es": "Agua que cae desde un lugar alto.",
+"pt": "Água que cai de um lugar alto.",
+"de": "Wasser, das von hoch oben herabfällt.",
+"ru": "Вода, падающая с высоты.",
+"uk": "Вода, що падає з висоти."
+},
+"e": "💦",
+"c": "nature"
+},
+{
+"id": "a1-seed",
+"w": "seed",
+"ipa": "sid",
+"pos": "n",
+"lvl": "A1",
+"def": "A small thing a new plant grows from.",
+"ex": "Put the seeds in the ground.",
+"m": {
+"tr": "tohum",
+"es": "semilla",
+"pt": "semente",
+"de": "Samen",
+"ru": "семя",
+"uk": "насінина"
+},
+"d": {
+"tr": "Yeni bir bitkinin büyüdüğü küçük şey.",
+"es": "Cosa pequeña de la que crece una planta nueva.",
+"pt": "Coisa pequena de onde nasce uma planta nova.",
+"de": "Kleines Ding, aus dem eine neue Pflanze wächst.",
+"ru": "Маленькое зёрнышко, из которого растёт растение.",
+"uk": "Маленька зернина, з якої росте рослина."
+},
+"e": "🌱",
+"c": "nature"
+},
+{
+"id": "a1-bush",
+"w": "bush",
+"ipa": "bʊʃ",
+"pos": "n",
+"lvl": "A1",
+"def": "A small low tree with many branches.",
+"ex": "The cat is hiding in the bush.",
+"m": {
+"tr": "çalı",
+"es": "arbusto",
+"pt": "arbusto",
+"de": "Busch",
+"ru": "куст",
+"uk": "кущ"
+},
+"d": {
+"tr": "Çok dallı küçük alçak ağaç.",
+"es": "Árbol pequeño y bajo con muchas ramas.",
+"pt": "Árvore pequena e baixa com muitos galhos.",
+"de": "Kleiner niedriger Baum mit vielen Ästen.",
+"ru": "Небольшое низкое растение со многими ветками.",
+"uk": "Невелика низька рослина з багатьма гілками."
+},
+"e": "🌳",
+"c": "nature"
+},
+{
+"id": "a1-pond",
+"w": "pond",
+"ipa": "pɑnd",
+"pos": "n",
+"lvl": "A1",
+"def": "A small area of still water.",
+"ex": "There are ducks on the pond.",
+"m": {
+"tr": "gölet",
+"es": "estanque",
+"pt": "lagoa pequena",
+"de": "Teich",
+"ru": "пруд",
+"uk": "ставок"
+},
+"d": {
+"tr": "Küçük durgun su alanı.",
+"es": "Zona pequeña de agua quieta.",
+"pt": "Pequena área de água parada.",
+"de": "Kleines stehendes Gewässer.",
+"ru": "Небольшой водоём со стоячей водой.",
+"uk": "Невелика водойма зі стоячою водою."
+},
+"e": "🦆",
+"c": "nature"
+},
+{
+"id": "a1-have-breakfast",
+"w": "have breakfast",
+"ipa": "ˌhæv ˈbrek.fəst",
+"pos": "phr",
+"lvl": "A1",
+"def": "To eat your first meal of the day.",
+"ex": "I have breakfast at seven.",
+"m": {
+"tr": "kahvaltı yapmak",
+"es": "desayunar",
+"pt": "tomar café da manhã",
+"de": "frühstücken",
+"ru": "завтракать",
+"uk": "снідати"
+},
+"d": {
+"tr": "Günün ilk yemeğini yemek.",
+"es": "Tomar la primera comida del día.",
+"pt": "Fazer a primeira refeição do dia.",
+"de": "Die erste Mahlzeit des Tages essen.",
+"ru": "Есть первую еду за день.",
+"uk": "Їсти першу їжу за день."
+},
+"e": "🥣",
+"c": "routine"
+},
+{
+"id": "a1-have-lunch",
+"w": "have lunch",
+"ipa": "ˌhæv ˈlʌntʃ",
+"pos": "phr",
+"lvl": "A1",
+"def": "To eat your meal in the middle of the day.",
+"ex": "We have lunch at one o'clock.",
+"m": {
+"tr": "öğle yemeği yemek",
+"es": "almorzar",
+"pt": "almoçar",
+"de": "zu Mittag essen",
+"ru": "обедать",
+"uk": "обідати"
+},
+"d": {
+"tr": "Günün ortasında yemek yemek.",
+"es": "Comer a mediodía.",
+"pt": "Comer no meio do dia.",
+"de": "Mittags essen.",
+"ru": "Есть в середине дня.",
+"uk": "Їсти посеред дня."
+},
+"e": "🥗",
+"c": "routine"
+},
+{
+"id": "a1-cook-dinner",
+"w": "cook dinner",
+"ipa": "ˌkʊk ˈdɪn.ər",
+"pos": "phr",
+"lvl": "A1",
+"def": "To make the evening meal.",
+"ex": "My husband cooks dinner every day.",
+"m": {
+"tr": "akşam yemeği pişirmek",
+"es": "hacer la cena",
+"pt": "fazer o jantar",
+"de": "das Abendessen kochen",
+"ru": "готовить ужин",
+"uk": "готувати вечерю"
+},
+"d": {
+"tr": "Akşam yemeğini hazırlamak.",
+"es": "Preparar la comida de la noche.",
+"pt": "Preparar a refeição da noite.",
+"de": "Das Abendessen zubereiten.",
+"ru": "Готовить вечернюю еду.",
+"uk": "Готувати вечірню їжу."
+},
+"e": "🍲",
+"c": "routine"
+},
+{
+"id": "a1-brush-your-teeth",
+"w": "brush your teeth",
+"ipa": "ˌbrʌʃ jər ˈtiθ",
+"pos": "phr",
+"lvl": "A1",
+"def": "To clean your teeth with a brush.",
+"ex": "Brush your teeth before bed.",
+"m": {
+"tr": "dişlerini fırçalamak",
+"es": "cepillarse los dientes",
+"pt": "escovar os dentes",
+"de": "sich die Zähne putzen",
+"ru": "чистить зубы",
+"uk": "чистити зуби"
+},
+"d": {
+"tr": "Dişlerini fırçayla temizlemek.",
+"es": "Limpiar los dientes con un cepillo.",
+"pt": "Limpar os dentes com uma escova.",
+"de": "Die Zähne mit einer Bürste säubern.",
+"ru": "Чистить зубы щёткой.",
+"uk": "Чистити зуби щіткою."
+},
+"e": "🪥",
+"c": "routine"
+},
+{
+"id": "a1-wash-your-face",
+"w": "wash your face",
+"ipa": "ˌwɑʃ jər ˈfeɪs",
+"pos": "phr",
+"lvl": "A1",
+"def": "To clean your face with water.",
+"ex": "Wash your face and get dressed.",
+"m": {
+"tr": "yüzünü yıkamak",
+"es": "lavarse la cara",
+"pt": "lavar o rosto",
+"de": "sich das Gesicht waschen",
+"ru": "умываться",
+"uk": "умиватися"
+},
+"d": {
+"tr": "Yüzünü suyla temizlemek.",
+"es": "Limpiar la cara con agua.",
+"pt": "Limpar o rosto com água.",
+"de": "Das Gesicht mit Wasser säubern.",
+"ru": "Мыть лицо водой.",
+"uk": "Мити обличчя водою."
+},
+"e": "🧼",
+"c": "routine"
+},
+{
+"id": "a1-comb",
+"w": "comb",
+"ipa": "koʊm",
+"pos": "v",
+"lvl": "A1",
+"def": "To make your hair tidy with a comb.",
+"ex": "She combs her hair every morning.",
+"m": {
+"tr": "taramak",
+"es": "peinarse",
+"pt": "pentear",
+"de": "kämmen",
+"ru": "расчёсывать",
+"uk": "розчісувати"
+},
+"d": {
+"tr": "Saçını tarakla düzeltmek.",
+"es": "Ordenar el pelo con un peine.",
+"pt": "Arrumar o cabelo com um pente.",
+"de": "Die Haare mit einem Kamm ordnen.",
+"ru": "Приводить волосы в порядок расчёской.",
+"uk": "Упорядковувати волосся гребінцем."
+},
+"e": "🪮",
+"c": "routine"
+},
+{
+"id": "a1-go-to-school",
+"w": "go to school",
+"ipa": "ˌɡoʊ tə ˈskul",
+"pos": "phr",
+"lvl": "A1",
+"def": "To travel to school to study.",
+"ex": "The children go to school by bus.",
+"m": {
+"tr": "okula gitmek",
+"es": "ir al colegio",
+"pt": "ir à escola",
+"de": "zur Schule gehen",
+"ru": "ходить в школу",
+"uk": "ходити до школи"
+},
+"d": {
+"tr": "Okumak için okula gitmek.",
+"es": "Ir a la escuela a estudiar.",
+"pt": "Ir à escola para estudar.",
+"de": "Zum Lernen in die Schule gehen.",
+"ru": "Ходить в школу учиться.",
+"uk": "Ходити до школи вчитися."
+},
+"e": "🎒",
+"c": "routine"
+},
+{
+"id": "a1-go-to-work",
+"w": "go to work",
+"ipa": "ˌɡoʊ tə ˈwɜrk",
+"pos": "phr",
+"lvl": "A1",
+"def": "To travel to your job.",
+"ex": "I go to work at eight.",
+"m": {
+"tr": "işe gitmek",
+"es": "ir a trabajar",
+"pt": "ir trabalhar",
+"de": "zur Arbeit gehen",
+"ru": "ходить на работу",
+"uk": "ходити на роботу"
+},
+"d": {
+"tr": "İşine gitmek.",
+"es": "Ir a tu trabajo.",
+"pt": "Ir para o seu trabalho.",
+"de": "Zu seiner Arbeitsstelle gehen.",
+"ru": "Идти на свою работу.",
+"uk": "Іти на свою роботу."
+},
+"e": "💼",
+"c": "routine"
+},
+{
+"id": "a1-come-home",
+"w": "come home",
+"ipa": "ˌkʌm ˈhoʊm",
+"pos": "phr",
+"lvl": "A1",
+"def": "To return to your house.",
+"ex": "What time do you come home?",
+"m": {
+"tr": "eve gelmek",
+"es": "volver a casa",
+"pt": "voltar para casa",
+"de": "nach Hause kommen",
+"ru": "приходить домой",
+"uk": "приходити додому"
+},
+"d": {
+"tr": "Evine dönmek.",
+"es": "Regresar a tu casa.",
+"pt": "Retornar para sua casa.",
+"de": "In sein Haus zurückkehren.",
+"ru": "Возвращаться к себе домой.",
+"uk": "Повертатися до себе додому."
+},
+"e": "🏠",
+"c": "routine"
+},
+{
+"id": "a1-watch-tv",
+"w": "watch TV",
+"ipa": "ˌwɑtʃ ˌtiˈvi",
+"pos": "phr",
+"lvl": "A1",
+"def": "To look at programmes on television.",
+"ex": "We watch TV after dinner.",
+"m": {
+"tr": "televizyon izlemek",
+"es": "ver la tele",
+"pt": "assistir TV",
+"de": "fernsehen",
+"ru": "смотреть телевизор",
+"uk": "дивитися телевізор"
+},
+"d": {
+"tr": "Televizyonda program izlemek.",
+"es": "Ver programas en la televisión.",
+"pt": "Ver programas na televisão.",
+"de": "Sendungen im Fernsehen ansehen.",
+"ru": "Смотреть передачи по телевизору.",
+"uk": "Дивитися передачі по телевізору."
+},
+"e": "📺",
+"c": "routine"
+},
+{
+"id": "a1-read-a-book",
+"w": "read a book",
+"ipa": "ˌrid ə ˈbʊk",
+"pos": "phr",
+"lvl": "A1",
+"def": "To look at and understand the words in a book.",
+"ex": "I read a book every night.",
+"m": {
+"tr": "kitap okumak",
+"es": "leer un libro",
+"pt": "ler um livro",
+"de": "ein Buch lesen",
+"ru": "читать книгу",
+"uk": "читати книжку"
+},
+"d": {
+"tr": "Bir kitaptaki yazıları okuyup anlamak.",
+"es": "Mirar y entender las palabras de un libro.",
+"pt": "Olhar e entender as palavras de um livro.",
+"de": "Die Wörter in einem Buch ansehen und verstehen.",
+"ru": "Читать и понимать слова книги.",
+"uk": "Читати й розуміти слова книжки."
+},
+"e": "📖",
+"c": "routine"
+},
+{
+"id": "a1-do-homework",
+"w": "do homework",
+"ipa": "ˌdu ˈhoʊm.wɜrk",
+"pos": "phr",
+"lvl": "A1",
+"def": "To do the school work you take home.",
+"ex": "I do homework in the afternoon.",
+"m": {
+"tr": "ödev yapmak",
+"es": "hacer los deberes",
+"pt": "fazer a lição de casa",
+"de": "Hausaufgaben machen",
+"ru": "делать домашнее задание",
+"uk": "робити домашнє завдання"
+},
+"d": {
+"tr": "Eve getirdiğin okul işini yapmak.",
+"es": "Hacer el trabajo del colegio en casa.",
+"pt": "Fazer o trabalho da escola em casa.",
+"de": "Die Schularbeit zu Hause machen.",
+"ru": "Делать школьную работу дома.",
+"uk": "Робити шкільну роботу вдома."
+},
+"e": "📝",
+"c": "routine"
+},
+{
+"id": "a1-listen-to-music",
+"w": "listen to music",
+"ipa": "ˌlɪs.ən tə ˈmju.zɪk",
+"pos": "phr",
+"lvl": "A1",
+"def": "To pay attention to songs or music.",
+"ex": "I listen to music on the bus.",
+"m": {
+"tr": "müzik dinlemek",
+"es": "escuchar música",
+"pt": "ouvir música",
+"de": "Musik hören",
+"ru": "слушать музыку",
+"uk": "слухати музику"
+},
+"d": {
+"tr": "Şarkılara ya da müziğe kulak vermek.",
+"es": "Prestar atención a canciones o música.",
+"pt": "Prestar atenção a canções ou música.",
+"de": "Lieder oder Musik anhören.",
+"ru": "Слушать песни или музыку.",
+"uk": "Слухати пісні чи музику."
+},
+"e": "🎧",
+"c": "routine"
+},
+{
+"id": "a1-have-a-bath",
+"w": "have a bath",
+"ipa": "ˌhæv ə ˈbæθ",
+"pos": "phr",
+"lvl": "A1",
+"def": "To wash your body in a bath.",
+"ex": "I have a bath on Sunday evenings.",
+"m": {
+"tr": "banyo yapmak (küvette)",
+"es": "darse un baño",
+"pt": "tomar banho de banheira",
+"de": "ein Bad nehmen",
+"ru": "принимать ванну",
+"uk": "приймати ванну"
+},
+"d": {
+"tr": "Küvette vücudunu yıkamak.",
+"es": "Lavarse el cuerpo en la bañera.",
+"pt": "Lavar o corpo na banheira.",
+"de": "Sich in der Badewanne waschen.",
+"ru": "Мыться в ванне.",
+"uk": "Митися у ванні."
+},
+"e": "🛀",
+"c": "routine"
+},
+{
+"id": "a1-go-shopping",
+"w": "go shopping",
+"ipa": "ˌɡoʊ ˈʃɑp.ɪŋ",
+"pos": "phr",
+"lvl": "A1",
+"def": "To go to shops to buy things.",
+"ex": "We go shopping on Saturdays.",
+"m": {
+"tr": "alışverişe gitmek",
+"es": "ir de compras",
+"pt": "fazer compras",
+"de": "einkaufen gehen",
+"ru": "ходить по магазинам",
+"uk": "ходити по магазинах"
+},
+"d": {
+"tr": "Bir şeyler almak için dükkânlara gitmek.",
+"es": "Ir a las tiendas a comprar cosas.",
+"pt": "Ir às lojas para comprar coisas.",
+"de": "In Geschäfte gehen, um etwas zu kaufen.",
+"ru": "Ходить в магазины за покупками.",
+"uk": "Ходити в магазини за покупками."
+},
+"e": "🛍️",
+"c": "routine"
+},
+{
+"id": "a1-relax",
+"w": "relax",
+"ipa": "rɪˈlæks",
+"pos": "v",
+"lvl": "A1",
+"def": "To rest and not work or worry.",
+"ex": "On Sundays I relax at home.",
+"m": {
+"tr": "dinlenmek, rahatlamak",
+"es": "relajarse",
+"pt": "relaxar",
+"de": "sich entspannen",
+"ru": "отдыхать, расслабляться",
+"uk": "відпочивати, розслаблятися"
+},
+"d": {
+"tr": "Çalışmadan ve endişelenmeden dinlenmek.",
+"es": "Descansar sin trabajar ni preocuparse.",
+"pt": "Descansar sem trabalhar nem se preocupar.",
+"de": "Ruhen, ohne zu arbeiten oder sich zu sorgen.",
+"ru": "Отдыхать без работы и забот.",
+"uk": "Відпочивати без роботи й турбот."
+},
+"e": "😌",
+"c": "routine"
+},
+{
+"id": "a1-every-day",
+"w": "every day",
+"ipa": "ˌev.ri ˈdeɪ",
+"pos": "phr",
+"lvl": "A1",
+"def": "On all days, without stopping.",
+"ex": "I walk to school every day.",
+"m": {
+"tr": "her gün",
+"es": "todos los días",
+"pt": "todos os dias",
+"de": "jeden Tag",
+"ru": "каждый день",
+"uk": "щодня"
+},
+"d": {
+"tr": "Bütün günlerde, ara vermeden.",
+"es": "Todos los días, sin parar.",
+"pt": "Em todos os dias, sem parar.",
+"de": "An allen Tagen, ohne Pause.",
+"ru": "Во все дни, без перерыва.",
+"uk": "У всі дні, без перерви."
+},
+"e": "🔁",
+"c": "routine"
 }
 ]
