@@ -1,0 +1,75 @@
+# Codemagic build: archive Empress Words and upload it to TestFlight.
+# Signing works like the GitHub workflow: the archive is unsigned and the export step
+# signs it with a cloud-managed distribution certificate via the App Store Connect API key.
+#
+# One-time setup in Codemagic (Team settings → Global variables and secrets):
+#   group "empress_asc" with APPLE_TEAM_ID, ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8 (all marked Secret)
+
+workflows:
+  testflight:
+    name: Empress Words → TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+      groups:
+        - empress_asc
+      vars:
+        # TESTER_TOOLS for TestFlight (Premium unlock switch); set to REVIEW_BUILD for App Review.
+        EXTRA_FLAGS: TESTER_TOOLS
+        # Codemagic counts from 1; GitHub already used build numbers up to 14.
+        BUILD_OFFSET: 100
+    triggering:
+      events: []   # manual start only (Start new build), to save free minutes
+    scripts:
+      - name: Check word and text files
+        script: |
+          python3 -I scripts/check_words.py EmpressWords/Resources/Content
+          python3 -I scripts/gen_strings.py /tmp/strings-check
+
+      - name: Generate project
+        script: |
+          brew install xcodegen || true
+          xcodegen generate
+
+      - name: Write App Store Connect API key
+        script: |
+          for v in APPLE_TEAM_ID ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8; do
+            [ -n "${!v}" ] || { echo "Missing variable $v in group empress_asc"; exit 1; }
+          done
+          mkdir -p "$HOME/asc"
+          KEY_FILE="$HOME/asc/AuthKey_${ASC_KEY_ID}.p8"
+          printf '%s\n' "$ASC_KEY_P8" > "$KEY_FILE"
+          grep -q "BEGIN PRIVATE KEY" "$KEY_FILE" || { echo "ASC_KEY_P8 does not look like a .p8 key"; exit 1; }
+          echo "ASC_KEY_PATH=$KEY_FILE" >> "$CM_ENV"
+
+      - name: Archive (unsigned; signed at export)
+        script: |
+          set -o pipefail
+          BN=$((BUILD_OFFSET + BUILD_NUMBER))
+          echo "Build number: $BN"
+          xcodebuild archive \
+            -project EmpressWords.xcodeproj -scheme EmpressWords -configuration Release \
+            -destination "generic/platform=iOS" -archivePath "$HOME/EmpressWords.xcarchive" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            CURRENT_PROJECT_VERSION="$BN" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS="$EXTRA_FLAGS" | tee archive.log | tail -n 40
+
+      - name: Export & upload to App Store Connect
+        script: |
+          /usr/libexec/PlistBuddy \
+            -c "Add :method string app-store-connect" \
+            -c "Add :destination string upload" \
+            -c "Add :teamID string $APPLE_TEAM_ID" \
+            -c "Add :signingStyle string automatic" \
+            ExportOptions.plist
+          xcodebuild -exportArchive \
+            -archivePath "$HOME/EmpressWords.xcarchive" \
+            -exportOptionsPlist ExportOptions.plist \
+            -exportPath "$HOME/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$ASC_KEY_PATH" -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+    artifacts:
+      - archive.log
