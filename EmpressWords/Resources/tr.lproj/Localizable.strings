@@ -77,6 +77,7 @@
 "say.tryAgain" = "Dinle ve tekrar dene";
 "say.unavailable" = "Konuşma tanıma şu an kullanılamıyor. İnternet bağlantını kontrol et.";
 "settings.about" = "Hakkında";
+"settings.autoPlay" = "Kelimeyi otomatik seslendir";
 "settings.language" = "Dil";
 "settings.level" = "Seviyem";
 "settings.manage" = "Aboneliği yönet";

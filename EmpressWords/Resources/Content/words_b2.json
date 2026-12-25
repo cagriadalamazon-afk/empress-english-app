@@ -14,6 +14,14 @@
 "de": "vollbringen",
 "ru": "выполнять, осуществлять",
 "uk": "здійснювати"
+},
+"d": {
+"tr": "Bir şeyi başarıyla bitirmek.",
+"es": "Terminar algo con éxito.",
+"pt": "Terminar algo com sucesso.",
+"de": "Etwas erfolgreich beenden.",
+"ru": "Успешно закончить что-то.",
+"uk": "Успішно завершити щось."
 }
 },
 {
@@ -31,6 +39,14 @@
 "de": "zugeben",
 "ru": "признавать",
 "uk": "визнавати"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğunu kabul etmek.",
+"es": "Aceptar que algo es verdad.",
+"pt": "Aceitar que algo é verdade.",
+"de": "Zugeben, dass etwas wahr ist.",
+"ru": "Признать, что что-то правда.",
+"uk": "Визнати, що щось правда."
 }
 },
 {
@@ -48,6 +64,14 @@
 "de": "vorhersehen",
 "ru": "предвидеть",
 "uk": "передбачати"
+},
+"d": {
+"tr": "Bir şeyin olacağını tahmin edip ona hazırlanmak.",
+"es": "Esperar algo y prepararse para ello.",
+"pt": "Esperar algo e se preparar para isso.",
+"de": "Etwas erwarten und sich darauf vorbereiten.",
+"ru": "Ожидать что-то и готовиться к этому.",
+"uk": "Очікувати щось і готуватися до цього."
 }
 },
 {
@@ -65,6 +89,14 @@
 "de": "annehmen",
 "ru": "предполагать",
 "uk": "припускати"
+},
+"d": {
+"tr": "Kanıt olmadan bir şeyin doğru olduğunu düşünmek.",
+"es": "Pensar que algo es verdad sin pruebas.",
+"pt": "Achar que algo é verdade sem provas.",
+"de": "Ohne Beweis denken, dass etwas stimmt.",
+"ru": "Считать что-то правдой без доказательств.",
+"uk": "Вважати щось правдою без доказів."
 }
 },
 {
@@ -82,6 +114,14 @@
 "de": "zusammenarbeiten",
 "ru": "сотрудничать",
 "uk": "співпрацювати"
+},
+"d": {
+"tr": "Başkalarıyla birlikte çalışmak.",
+"es": "Trabajar junto con otros.",
+"pt": "Trabalhar junto com outras pessoas.",
+"de": "Mit anderen zusammenarbeiten.",
+"ru": "Работать вместе с другими.",
+"uk": "Працювати разом з іншими."
 }
 },
 {
@@ -99,6 +139,14 @@
 "de": "in Betracht ziehen",
 "ru": "рассматривать",
 "uk": "розглядати"
+},
+"d": {
+"tr": "Bir şey hakkında dikkatlice düşünmek.",
+"es": "Pensar con cuidado en algo.",
+"pt": "Pensar com cuidado em algo.",
+"de": "Sorgfältig über etwas nachdenken.",
+"ru": "Внимательно обдумать что-то.",
+"uk": "Уважно обдумати щось."
 }
 },
 {
@@ -116,6 +164,14 @@
 "de": "beitragen",
 "ru": "вносить вклад",
 "uk": "робити внесок"
+},
+"d": {
+"tr": "Bir sonuca yardımı olsun diye bir şey vermek.",
+"es": "Dar algo para ayudar a un resultado.",
+"pt": "Dar algo para ajudar num resultado.",
+"de": "Etwas geben, um zu einem Ergebnis beizutragen.",
+"ru": "Дать что-то, чтобы помочь результату.",
+"uk": "Дати щось, щоб допомогти результату."
 }
 },
 {
@@ -133,6 +189,14 @@
 "de": "betonen",
 "ru": "подчёркивать",
 "uk": "підкреслювати"
+},
+"d": {
+"tr": "Bir şeyin çok önemli olduğunu göstermek.",
+"es": "Mostrar que algo es muy importante.",
+"pt": "Mostrar que algo é muito importante.",
+"de": "Zeigen, dass etwas sehr wichtig ist.",
+"ru": "Показать, что что-то очень важно.",
+"uk": "Показати, що щось дуже важливе."
 }
 },
 {
@@ -150,6 +214,14 @@
 "de": "aufwerten",
 "ru": "усиливать, украшать",
 "uk": "посилювати"
+},
+"d": {
+"tr": "Bir şeyi daha iyi ya da daha güçlü hale getirmek.",
+"es": "Hacer algo mejor o más fuerte.",
+"pt": "Tornar algo melhor ou mais forte.",
+"de": "Etwas besser oder stärker machen.",
+"ru": "Сделать что-то лучше или сильнее.",
+"uk": "Зробити щось кращим або сильнішим."
 }
 },
 {
@@ -167,6 +239,14 @@
 "de": "gründen",
 "ru": "основывать",
 "uk": "засновувати"
+},
+"d": {
+"tr": "Kalıcı olacak bir şeyi başlatmak ya da kurmak.",
+"es": "Crear o empezar algo que dure.",
+"pt": "Criar ou começar algo que dure.",
+"de": "Etwas Dauerhaftes gründen oder schaffen.",
+"ru": "Создать что-то долговременное.",
+"uk": "Створити щось довготривале."
 }
 },
 {
@@ -184,6 +264,14 @@
 "de": "bewerten",
 "ru": "оценивать",
 "uk": "оцінювати"
+},
+"d": {
+"tr": "Bir şeyin ne kadar iyi olduğuna karar vermek.",
+"es": "Juzgar lo bueno que es algo.",
+"pt": "Julgar o quanto algo é bom.",
+"de": "Beurteilen, wie gut etwas ist.",
+"ru": "Оценить, насколько что-то хорошо.",
+"uk": "Оцінити, наскільки щось добре."
 }
 },
 {
@@ -201,6 +289,14 @@
 "de": "garantieren",
 "ru": "гарантировать",
 "uk": "гарантувати"
+},
+"d": {
+"tr": "Bir şeyin olacağına söz vermek.",
+"es": "Prometer que algo pasará.",
+"pt": "Prometer que algo vai acontecer.",
+"de": "Versprechen, dass etwas passiert.",
+"ru": "Пообещать, что что-то произойдёт.",
+"uk": "Пообіцяти, що щось станеться."
 }
 },
 {
@@ -218,6 +314,14 @@
 "de": "zögern",
 "ru": "не решаться",
 "uk": "вагатися"
+},
+"d": {
+"tr": "Bir şeyi yapmadan ya da söylemeden önce duraksamak.",
+"es": "Dudar un momento antes de hacer o decir algo.",
+"pt": "Hesitar antes de fazer ou dizer algo.",
+"de": "Kurz zögern, bevor man etwas tut oder sagt.",
+"ru": "Помедлить, прежде чем что-то сделать или сказать.",
+"uk": "Завагатися, перш ніж щось зробити чи сказати."
 }
 },
 {
@@ -235,6 +339,14 @@
 "de": "umsetzen",
 "ru": "внедрять",
 "uk": "впроваджувати"
+},
+"d": {
+"tr": "Bir planı ya da sistemi kullanmaya başlamak.",
+"es": "Empezar a usar un plan o sistema.",
+"pt": "Começar a usar um plano ou sistema.",
+"de": "Einen Plan oder ein System umsetzen.",
+"ru": "Начать применять план или систему.",
+"uk": "Почати застосовувати план чи систему."
 }
 },
 {
@@ -252,6 +364,14 @@
 "de": "verhandeln",
 "ru": "вести переговоры",
 "uk": "вести переговори"
+},
+"d": {
+"tr": "Anlaşmaya varmak için görüşmek.",
+"es": "Hablar para llegar a un acuerdo.",
+"pt": "Conversar para chegar a um acordo.",
+"de": "Verhandeln, um sich zu einigen.",
+"ru": "Обсуждать, чтобы договориться.",
+"uk": "Обговорювати, щоб домовитися."
 }
 },
 {
@@ -269,6 +389,14 @@
 "de": "überwinden",
 "ru": "преодолевать",
 "uk": "долати"
+},
+"d": {
+"tr": "Bir sorunla başa çıkmayı başarmak.",
+"es": "Lograr superar un problema.",
+"pt": "Conseguir superar um problema.",
+"de": "Ein Problem erfolgreich bewältigen.",
+"ru": "Справиться с проблемой.",
+"uk": "Упоратися з проблемою."
 }
 },
 {
@@ -286,6 +414,14 @@
 "de": "überreden",
 "ru": "уговаривать",
 "uk": "умовляти"
+},
+"d": {
+"tr": "Birini bir şeyi yapmaya razı etmek.",
+"es": "Hacer que alguien acepte hacer algo.",
+"pt": "Fazer alguém aceitar fazer algo.",
+"de": "Jemanden dazu bringen, etwas zu tun.",
+"ru": "Уговорить кого-то что-то сделать.",
+"uk": "Умовити когось щось зробити."
 }
 },
 {
@@ -303,6 +439,14 @@
 "de": "verschieben",
 "ru": "откладать",
 "uk": "відкладати"
+},
+"d": {
+"tr": "Bir etkinliği daha sonraki bir zamana kaydırmak.",
+"es": "Pasar un evento a más tarde.",
+"pt": "Passar um evento para mais tarde.",
+"de": "Einen Termin auf später verschieben.",
+"ru": "Перенести событие на более позднее время.",
+"uk": "Перенести подію на пізніший час."
 }
 },
 {
@@ -320,6 +464,14 @@
 "de": "verfolgen",
 "ru": "стремиться к",
 "uk": "прагнути до"
+},
+"d": {
+"tr": "Zamanla bir şeye ulaşmaya çalışmak.",
+"es": "Intentar conseguir algo con el tiempo.",
+"pt": "Tentar conquistar algo ao longo do tempo.",
+"de": "Über längere Zeit versuchen, etwas zu erreichen.",
+"ru": "Долго стремиться к чему-то.",
+"uk": "Довго прагнути чогось."
 }
 },
 {
@@ -337,6 +489,14 @@
 "de": "verstärken",
 "ru": "укреплять",
 "uk": "зміцнювати"
+},
+"d": {
+"tr": "Bir şeyi daha güçlü hale getirmek.",
+"es": "Hacer algo más fuerte.",
+"pt": "Tornar algo mais forte.",
+"de": "Etwas stärker machen.",
+"ru": "Сделать что-то крепче.",
+"uk": "Зробити щось міцнішим."
 }
 },
 {
@@ -354,6 +514,14 @@
 "de": "Ansatz",
 "ru": "подход",
 "uk": "підхід"
+},
+"d": {
+"tr": "Bir şeyle başa çıkma yolu.",
+"es": "Una forma de tratar algo.",
+"pt": "Uma forma de lidar com algo.",
+"de": "Eine Art, mit etwas umzugehen.",
+"ru": "Способ подойти к делу.",
+"uk": "Спосіб підійти до справи."
 }
 },
 {
@@ -371,6 +539,14 @@
 "de": "Annahme",
 "ru": "предположение",
 "uk": "припущення"
+},
+"d": {
+"tr": "Kanıt olmadan doğru sandığın şey.",
+"es": "Algo que crees cierto sin pruebas.",
+"pt": "Algo que você acha verdade sem provas.",
+"de": "Etwas, das man ohne Beweis für wahr hält.",
+"ru": "То, что считаешь правдой без доказательств.",
+"uk": "Те, що вважаєш правдою без доказів."
 }
 },
 {
@@ -388,6 +564,14 @@
 "de": "Folge",
 "ru": "последствие",
 "uk": "наслідок"
+},
+"d": {
+"tr": "Bir davranışın sonucu.",
+"es": "El resultado de una acción.",
+"pt": "O resultado de uma ação.",
+"de": "Das Ergebnis einer Handlung.",
+"ru": "Результат действия.",
+"uk": "Результат дії."
 }
 },
 {
@@ -405,6 +589,14 @@
 "de": "Kontroverse",
 "ru": "полемика",
 "uk": "суперечка"
+},
+"d": {
+"tr": "Bir konu hakkında herkesin önündeki anlaşmazlık.",
+"es": "Desacuerdo público sobre algo.",
+"pt": "Desacordo público sobre algo.",
+"de": "Öffentlicher Streit über etwas.",
+"ru": "Публичный спор о чём-то.",
+"uk": "Публічна суперечка про щось."
 }
 },
 {
@@ -422,6 +614,14 @@
 "de": "Frist",
 "ru": "крайний срок",
 "uk": "кінцевий термін"
+},
+"d": {
+"tr": "Bir işin bitmesi gereken son zaman.",
+"es": "La fecha límite para terminar algo.",
+"pt": "O prazo final para terminar algo.",
+"de": "Der Zeitpunkt, bis zu dem etwas fertig sein muss.",
+"ru": "Срок, к которому всё должно быть готово.",
+"uk": "Термін, до якого все має бути готово."
 }
 },
 {
@@ -439,6 +639,14 @@
 "de": "Effizienz",
 "ru": "эффективность",
 "uk": "ефективність"
+},
+"d": {
+"tr": "Zaman ya da enerji harcamadan bir şeyi iyi yapmak.",
+"es": "Hacer algo bien sin perder tiempo ni energía.",
+"pt": "Fazer algo bem sem perder tempo ou energia.",
+"de": "Etwas gut tun, ohne Zeit oder Energie zu verschwenden.",
+"ru": "Умение делать хорошо, не тратя лишнего времени и сил.",
+"uk": "Уміння робити добре, не витрачаючи зайвого часу й сил."
 }
 },
 {
@@ -456,6 +664,14 @@
 "de": "Beweis",
 "ru": "доказательство",
 "uk": "доказ"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğunu gösteren gerçekler.",
+"es": "Hechos que muestran que algo es verdad.",
+"pt": "Fatos que mostram que algo é verdade.",
+"de": "Tatsachen, die zeigen, dass etwas wahr ist.",
+"ru": "Факты, которые показывают, что это правда.",
+"uk": "Факти, які показують, що це правда."
 }
 },
 {
@@ -473,6 +689,14 @@
 "de": "Rückmeldung",
 "ru": "обратная связь",
 "uk": "зворотний зв'язок"
+},
+"d": {
+"tr": "Bir şeyi ne kadar iyi yaptığın hakkındaki yorumlar.",
+"es": "Comentarios sobre lo bien que hiciste algo.",
+"pt": "Comentários sobre como você fez algo.",
+"de": "Rückmeldungen dazu, wie gut man etwas gemacht hat.",
+"ru": "Отзывы о том, насколько хорошо ты что-то сделал.",
+"uk": "Відгуки про те, наскільки добре ти щось зробив."
 }
 },
 {
@@ -490,6 +714,14 @@
 "de": "Einblick",
 "ru": "понимание",
 "uk": "розуміння"
+},
+"d": {
+"tr": "Bir şeyi açık ve derin bir şekilde anlamak.",
+"es": "Comprensión clara y profunda de algo.",
+"pt": "Compreensão clara e profunda de algo.",
+"de": "Ein klares, tiefes Verständnis von etwas.",
+"ru": "Ясное и глубокое понимание чего-то.",
+"uk": "Ясне й глибоке розуміння чогось."
 }
 },
 {
@@ -507,6 +739,14 @@
 "de": "Ergebnis",
 "ru": "исход",
 "uk": "результат"
+},
+"d": {
+"tr": "Nihai sonuç.",
+"es": "El resultado final.",
+"pt": "O resultado final.",
+"de": "Das Endergebnis.",
+"ru": "Итоговый результат.",
+"uk": "Остаточний результат."
 }
 },
 {
@@ -524,6 +764,14 @@
 "de": "Priorität",
 "ru": "приоритет",
 "uk": "пріоритет"
+},
+"d": {
+"tr": "Diğer şeylerden daha önemli olan şey.",
+"es": "Algo más importante que lo demás.",
+"pt": "Algo mais importante que o resto.",
+"de": "Etwas, das wichtiger ist als anderes.",
+"ru": "То, что важнее всего остального.",
+"uk": "Те, що важливіше за все інше."
 }
 },
 {
@@ -541,6 +789,14 @@
 "de": "Perspektive",
 "ru": "точка зрения",
 "uk": "погляд"
+},
+"d": {
+"tr": "Bir şey hakkında düşünme biçimi.",
+"es": "Una forma de ver algo.",
+"pt": "Um jeito de pensar sobre algo.",
+"de": "Eine Sichtweise auf etwas.",
+"ru": "Взгляд на что-то.",
+"uk": "Погляд на щось."
 }
 },
 {
@@ -558,6 +814,14 @@
 "de": "Verfahren",
 "ru": "процедура",
 "uk": "процедура"
+},
+"d": {
+"tr": "Bir şeyi yapmanın resmî yolu.",
+"es": "La forma oficial de hacer algo.",
+"pt": "O jeito oficial de fazer algo.",
+"de": "Der offizielle Ablauf, etwas zu tun.",
+"ru": "Официальный порядок действий.",
+"uk": "Офіційний порядок дій."
 }
 },
 {
@@ -575,6 +839,14 @@
 "de": "Anforderung",
 "ru": "требование",
 "uk": "вимога"
+},
+"d": {
+"tr": "Gerekli olan şey.",
+"es": "Algo que se necesita.",
+"pt": "Algo que é necessário.",
+"de": "Etwas, das nötig ist.",
+"ru": "То, что необходимо.",
+"uk": "Те, що необхідно."
 }
 },
 {
@@ -592,6 +864,14 @@
 "de": "Strategie",
 "ru": "стратегия",
 "uk": "стратегія"
+},
+"d": {
+"tr": "Bir hedefe ulaşmak için yapılan plan.",
+"es": "Un plan para lograr un objetivo.",
+"pt": "Um plano para alcançar um objetivo.",
+"de": "Ein Plan, um ein Ziel zu erreichen.",
+"ru": "План для достижения цели.",
+"uk": "План для досягнення мети."
 }
 },
 {
@@ -609,6 +889,14 @@
 "de": "Neigung",
 "ru": "склонность",
 "uk": "схильність"
+},
+"d": {
+"tr": "Bir kişinin ya da şeyin genelde yaptığı şey.",
+"es": "Lo que alguien o algo suele hacer.",
+"pt": "O que alguém ou algo costuma fazer.",
+"de": "Was jemand oder etwas meistens tut.",
+"ru": "То, что кто-то или что-то обычно делает.",
+"uk": "Те, що хтось чи щось зазвичай робить."
 }
 },
 {
@@ -626,6 +914,14 @@
 "de": "angemessen",
 "ru": "приемлемый",
 "uk": "прийнятний"
+},
+"d": {
+"tr": "Yeterince iyi ama çok iyi değil.",
+"es": "Bastante bueno, pero no muy bueno.",
+"pt": "Bom o bastante, mas não muito bom.",
+"de": "Gut genug, aber nicht sehr gut.",
+"ru": "Достаточно хороший, но не отличный.",
+"uk": "Досить добрий, але не відмінний."
 }
 },
 {
@@ -643,6 +939,14 @@
 "de": "ehrgeizig",
 "ru": "амбициозный",
 "uk": "амбітний"
+},
+"d": {
+"tr": "Başarılı olmayı çok isteyen.",
+"es": "Que quiere mucho tener éxito.",
+"pt": "Que quer muito ter sucesso.",
+"de": "Unbedingt erfolgreich sein wollend.",
+"ru": "Очень желающий добиться успеха.",
+"uk": "Той, хто дуже хоче досягти успіху."
 }
 },
 {
@@ -660,6 +964,14 @@
 "de": "ersichtlich",
 "ru": "явный",
 "uk": "видимий"
+},
+"d": {
+"tr": "Görmesi ya da anlaması kolay olan.",
+"es": "Fácil de ver o entender.",
+"pt": "Fácil de ver ou entender.",
+"de": "Leicht zu sehen oder zu verstehen.",
+"ru": "Легко заметный или понятный.",
+"uk": "Легко помітний чи зрозумілий."
 }
 },
 {
@@ -677,6 +989,14 @@
 "de": "beträchtlich",
 "ru": "значительный",
 "uk": "значний"
+},
+"d": {
+"tr": "Boyutu ya da miktarı büyük olan.",
+"es": "Grande en tamaño o cantidad.",
+"pt": "Grande em tamanho ou quantidade.",
+"de": "Groß in Größe oder Menge.",
+"ru": "Большой по размеру или количеству.",
+"uk": "Великий за розміром чи кількістю."
 }
 },
 {
@@ -694,6 +1014,14 @@
 "de": "entscheidend",
 "ru": "крайне важный",
 "uk": "вирішальний"
+},
+"d": {
+"tr": "Son derece önemli olan.",
+"es": "Extremadamente importante.",
+"pt": "Extremamente importante.",
+"de": "Äußerst wichtig.",
+"ru": "Настолько важный, что от него зависит результат.",
+"uk": "Надзвичайно важливий."
 }
 },
 {
@@ -711,6 +1039,14 @@
 "de": "effizient",
 "ru": "эффективный",
 "uk": "ефективний"
+},
+"d": {
+"tr": "Zaman ya da enerji harcamadan iyi çalışan.",
+"es": "Que funciona bien sin perder tiempo ni energía.",
+"pt": "Que funciona bem sem perder tempo ou energia.",
+"de": "Gut arbeitend, ohne Zeit oder Energie zu verschwenden.",
+"ru": "Работающий хорошо без лишних затрат.",
+"uk": "Що працює добре без зайвих витрат."
 }
 },
 {
@@ -728,6 +1064,14 @@
 "de": "unerlässlich",
 "ru": "насущный, необходимый",
 "uk": "життєво необхідний"
+},
+"d": {
+"tr": "Gerekli ve çok önemli olan.",
+"es": "Necesario y muy importante.",
+"pt": "Necessário e muito importante.",
+"de": "Notwendig und sehr wichtig.",
+"ru": "Необходимый и очень важный.",
+"uk": "Необхідний і дуже важливий."
 }
 },
 {
@@ -745,6 +1089,14 @@
 "de": "flexibel",
 "ru": "гибкий",
 "uk": "гнучкий"
+},
+"d": {
+"tr": "Kolayca değişebilen.",
+"es": "Que puede cambiar fácilmente.",
+"pt": "Que pode mudar facilmente.",
+"de": "Leicht veränderbar.",
+"ru": "Легко меняющийся.",
+"uk": "Що легко змінюється."
 }
 },
 {
@@ -762,6 +1114,14 @@
 "de": "echt",
 "ru": "подлинный",
 "uk": "справжній"
+},
+"d": {
+"tr": "Sahte değil, gerçek ve doğru olan.",
+"es": "Real y verdadero, no falso.",
+"pt": "Real e verdadeiro, não falso.",
+"de": "Echt und wahr, nicht gefälscht.",
+"ru": "Настоящий, не поддельный.",
+"uk": "Справжній, не підроблений."
 }
 },
 {
@@ -779,6 +1139,14 @@
 "de": "unvermeidlich",
 "ru": "неизбежный",
 "uk": "неминучий"
+},
+"d": {
+"tr": "Olacağı kesin olan.",
+"es": "Que va a pasar seguro.",
+"pt": "Que vai acontecer com certeza.",
+"de": "Was sicher passieren wird.",
+"ru": "Который обязательно произойдёт.",
+"uk": "Що неодмінно станеться."
 }
 },
 {
@@ -796,6 +1164,14 @@
 "de": "beharrlich",
 "ru": "настойчивый",
 "uk": "наполегливий"
+},
+"d": {
+"tr": "Zor olsa bile denemeye devam eden.",
+"es": "Que sigue intentándolo aunque sea difícil.",
+"pt": "Que continua tentando mesmo quando é difícil.",
+"de": "Weiter versuchend, auch wenn es schwer ist.",
+"ru": "Продолжающий стараться, даже когда трудно.",
+"uk": "Той, хто не здається, навіть коли важко."
 }
 },
 {
@@ -813,6 +1189,14 @@
 "de": "widerwillig",
 "ru": "неохотный",
 "uk": "неохочий"
+},
+"d": {
+"tr": "Bir şeyi yapmak istemeyen.",
+"es": "Que no quiere hacer algo.",
+"pt": "Que não quer fazer algo.",
+"de": "Etwas nicht tun wollend.",
+"ru": "Не желающий что-то делать.",
+"uk": "Той, хто не хоче щось робити."
 }
 },
 {
@@ -830,6 +1214,14 @@
 "de": "bedeutend",
 "ru": "существенный",
 "uk": "суттєвий"
+},
+"d": {
+"tr": "Önemli ya da fark edilecek kadar büyük olan.",
+"es": "Importante o lo bastante grande para notarse.",
+"pt": "Importante ou grande o bastante para notar.",
+"de": "Wichtig oder groß genug, um aufzufallen.",
+"ru": "Важный или заметно большой.",
+"uk": "Важливий або помітно великий."
 }
 },
 {
@@ -847,6 +1239,14 @@
 "de": "ausreichend",
 "ru": "достаточный",
 "uk": "достатній"
+},
+"d": {
+"tr": "Bir amaç için yeterli olan.",
+"es": "Suficiente para un propósito.",
+"pt": "Suficiente para um objetivo.",
+"de": "Genug für einen Zweck.",
+"ru": "Достаточный для цели.",
+"uk": "Достатній для мети."
 }
 },
 {
@@ -864,6 +1264,14 @@
 "de": "gründlich",
 "ru": "тщательный",
 "uk": "ретельний"
+},
+"d": {
+"tr": "Dikkatli ve eksiksiz.",
+"es": "Cuidadoso y completo.",
+"pt": "Cuidadoso e completo.",
+"de": "Sorgfältig und vollständig.",
+"ru": "Тщательный и полный.",
+"uk": "Ретельний і повний."
 }
 },
 {
@@ -881,6 +1289,14 @@
 "de": "vielseitig",
 "ru": "разносторонний",
 "uk": "різнобічний"
+},
+"d": {
+"tr": "Pek çok farklı şey yapabilen.",
+"es": "Capaz de hacer muchas cosas distintas.",
+"pt": "Capaz de fazer muitas coisas diferentes.",
+"de": "Fähig, viele verschiedene Dinge zu tun.",
+"ru": "Способный делать много разного.",
+"uk": "Здатний робити багато різного."
 }
 },
 {
@@ -898,6 +1314,14 @@
 "de": "schließlich",
 "ru": "в конце концов",
 "uk": "зрештою"
+},
+"d": {
+"tr": "Uzun bir süreden sonra, en sonunda.",
+"es": "Al final, después de mucho tiempo.",
+"pt": "No fim, depois de muito tempo.",
+"de": "Am Ende, nach langer Zeit.",
+"ru": "В конце концов, спустя долгое время.",
+"uk": "Зрештою, через довгий час."
 }
 },
 {
@@ -915,6 +1339,14 @@
 "de": "ehrlich gesagt",
 "ru": "откровенно говоря",
 "uk": "відверто кажучи"
+},
+"d": {
+"tr": "Dürüstçe ve doğrudan.",
+"es": "Con honestidad y de forma directa.",
+"pt": "Com honestidade e de forma direta.",
+"de": "Ehrlich und direkt.",
+"ru": "Честно и прямо.",
+"uk": "Чесно й прямо."
 }
 },
 {
@@ -932,6 +1364,14 @@
 "de": "allmählich",
 "ru": "постепенно",
 "uk": "поступово"
+},
+"d": {
+"tr": "Bir süre içinde yavaş yavaş.",
+"es": "Poco a poco, con el tiempo.",
+"pt": "Aos poucos, com o tempo.",
+"de": "Langsam, nach und nach.",
+"ru": "Медленно, постепенно.",
+"uk": "Повільно, поступово."
 }
 },
 {
@@ -949,6 +1389,14 @@
 "de": "dennoch",
 "ru": "тем не менее",
 "uk": "проте"
+},
+"d": {
+"tr": "Az önce söylenene rağmen.",
+"es": "A pesar de lo que se acaba de decir.",
+"pt": "Apesar do que acabou de ser dito.",
+"de": "Trotz dem, was gerade gesagt wurde.",
+"ru": "Несмотря на только что сказанное.",
+"uk": "Попри щойно сказане."
 }
 },
 {
@@ -966,6 +1414,14 @@
 "de": "ungefähr",
 "ru": "примерно",
 "uk": "приблизно"
+},
+"d": {
+"tr": "Yaklaşık olarak, tam olarak değil.",
+"es": "Aproximadamente; no exactamente.",
+"pt": "Aproximadamente; não exatamente.",
+"de": "Ungefähr; nicht genau.",
+"ru": "Примерно; не точно.",
+"uk": "Приблизно; не точно."
 }
 },
 {
@@ -983,6 +1439,14 @@
 "de": "wohingegen",
 "ru": "тогда как",
 "uk": "тоді як"
+},
+"d": {
+"tr": "İki farklı gerçeği karşılaştırmak için kullanılır.",
+"es": "Se usa para comparar dos hechos distintos.",
+"pt": "Usado para comparar dois fatos diferentes.",
+"de": "Zum Vergleich zweier verschiedener Tatsachen.",
+"ru": "Используется для сравнения двух разных фактов.",
+"uk": "Уживається для порівняння двох різних фактів."
 }
 },
 {
@@ -1000,6 +1464,14 @@
 "de": "anscheinend",
 "ru": "по-видимому",
 "uk": "судячи з усього"
+},
+"d": {
+"tr": "Duyduklarına göre.",
+"es": "Según lo que has oído.",
+"pt": "Pelo que você ouviu.",
+"de": "Nach dem, was man gehört hat.",
+"ru": "Судя по тому, что слышал.",
+"uk": "Судячи з того, що чув."
 }
 },
 {
@@ -1017,6 +1489,14 @@
 "de": "folglich",
 "ru": "следовательно",
 "uk": "отже"
+},
+"d": {
+"tr": "Bunun sonucunda.",
+"es": "Como resultado.",
+"pt": "Como resultado.",
+"de": "Als Folge davon.",
+"ru": "В результате.",
+"uk": "Як наслідок."
 }
 }
 ]

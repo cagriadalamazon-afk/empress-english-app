@@ -14,6 +14,14 @@
 "de": "Apfel",
 "ru": "яблоко",
 "uk": "яблуко"
+},
+"d": {
+"tr": "Kırmızı ya da yeşil kabuklu, yuvarlak bir meyve.",
+"es": "Fruta redonda de piel roja o verde.",
+"pt": "Fruta redonda de casca vermelha ou verde.",
+"de": "Runde Frucht mit roter oder grüner Schale.",
+"ru": "Круглый фрукт с красной или зелёной кожурой.",
+"uk": "Кругле фрукт із червоною або зеленою шкіркою."
 }
 },
 {
@@ -31,6 +39,14 @@
 "de": "Buch",
 "ru": "книга",
 "uk": "книга"
+},
+"d": {
+"tr": "Okumak için yazılı sayfalardan oluşan şey.",
+"es": "Páginas con texto que se leen.",
+"pt": "Páginas com texto que você lê.",
+"de": "Seiten mit Text, die man liest.",
+"ru": "Страницы с текстом, которые читают.",
+"uk": "Сторінки з текстом, які читають."
 }
 },
 {
@@ -48,6 +64,14 @@
 "de": "Haus",
 "ru": "дом",
 "uk": "будинок"
+},
+"d": {
+"tr": "İnsanların içinde yaşadığı bina.",
+"es": "Edificio donde vive la gente.",
+"pt": "Prédio onde as pessoas moram.",
+"de": "Gebäude, in dem Menschen wohnen.",
+"ru": "Здание, в котором живут люди.",
+"uk": "Будівля, у якій живуть люди."
 }
 },
 {
@@ -65,6 +89,14 @@
 "de": "Wasser",
 "ru": "вода",
 "uk": "вода"
+},
+"d": {
+"tr": "İçtiğimiz renksiz, berrak sıvı.",
+"es": "El líquido transparente que bebemos.",
+"pt": "O líquido transparente que bebemos.",
+"de": "Die klare Flüssigkeit, die wir trinken.",
+"ru": "Прозрачная жидкость, которую мы пьём.",
+"uk": "Прозора рідина, яку ми п'ємо."
 }
 },
 {
@@ -82,6 +114,14 @@
 "de": "Freund",
 "ru": "друг",
 "uk": "друг"
+},
+"d": {
+"tr": "Tanıdığın ve sevdiğin kişi.",
+"es": "Persona que conoces y que te cae bien.",
+"pt": "Pessoa que você conhece e de quem gosta.",
+"de": "Person, die man kennt und mag.",
+"ru": "Человек, которого ты знаешь и любишь.",
+"uk": "Людина, яку ти знаєш і любиш."
 }
 },
 {
@@ -99,6 +139,14 @@
 "de": "Familie",
 "ru": "семья",
 "uk": "сім'я"
+},
+"d": {
+"tr": "Anne baba, çocuklar ve diğer akrabalar.",
+"es": "Padres, hijos y otros parientes.",
+"pt": "Pais, filhos e outros parentes.",
+"de": "Eltern, Kinder und andere Verwandte.",
+"ru": "Родители, дети и другие родственники.",
+"uk": "Батьки, діти та інші родичі."
 }
 },
 {
@@ -116,6 +164,14 @@
 "de": "glücklich",
 "ru": "счастливый",
 "uk": "щасливий"
+},
+"d": {
+"tr": "Kendini iyi ve memnun hissetmek.",
+"es": "Sentirse bien y contento.",
+"pt": "Sentir-se bem e contente.",
+"de": "Sich gut und froh fühlen.",
+"ru": "Чувствовать себя хорошо и радостно.",
+"uk": "Почуватися добре й радісно."
 }
 },
 {
@@ -133,6 +189,14 @@
 "de": "essen",
 "ru": "есть",
 "uk": "їсти"
+},
+"d": {
+"tr": "Yiyeceği ağzına alıp yutmak.",
+"es": "Meter comida en la boca y tragarla.",
+"pt": "Pôr comida na boca e engolir.",
+"de": "Essen in den Mund nehmen und schlucken.",
+"ru": "Класть еду в рот и глотать.",
+"uk": "Класти їжу в рот і ковтати."
 }
 },
 {
@@ -150,6 +214,14 @@
 "de": "trinken",
 "ru": "пить",
 "uk": "пити"
+},
+"d": {
+"tr": "Bir sıvıyı ağzına alıp yutmak.",
+"es": "Tomar un líquido y tragarlo.",
+"pt": "Tomar um líquido e engolir.",
+"de": "Eine Flüssigkeit zu sich nehmen.",
+"ru": "Пить жидкость и глотать её.",
+"uk": "Пити рідину й ковтати її."
 }
 },
 {
@@ -167,6 +239,14 @@
 "de": "schlafen",
 "ru": "спать",
 "uk": "спати"
+},
+"d": {
+"tr": "Gözlerin kapalı dinlenmek.",
+"es": "Descansar con los ojos cerrados.",
+"pt": "Descansar com os olhos fechados.",
+"de": "Mit geschlossenen Augen ruhen.",
+"ru": "Отдыхать с закрытыми глазами.",
+"uk": "Відпочивати із заплющеними очима."
 }
 },
 {
@@ -184,6 +264,14 @@
 "de": "arbeiten",
 "ru": "работать",
 "uk": "працювати"
+},
+"d": {
+"tr": "Para kazanmak için bir iş yapmak.",
+"es": "Hacer un trabajo para ganar dinero.",
+"pt": "Fazer um trabalho para ganhar dinheiro.",
+"de": "Eine Arbeit machen, um Geld zu verdienen.",
+"ru": "Делать работу, чтобы заработать деньги.",
+"uk": "Виконувати роботу, щоб заробити гроші."
 }
 },
 {
@@ -201,6 +289,14 @@
 "de": "Schule",
 "ru": "школа",
 "uk": "школа"
+},
+"d": {
+"tr": "Çocukların öğrendiği yer.",
+"es": "Lugar donde aprenden los niños.",
+"pt": "Lugar onde as crianças aprendem.",
+"de": "Ort, an dem Kinder lernen.",
+"ru": "Место, где учатся дети.",
+"uk": "Місце, де навчаються діти."
 }
 },
 {
@@ -218,6 +314,14 @@
 "de": "Lehrer",
 "ru": "учитель",
 "uk": "вчитель"
+},
+"d": {
+"tr": "Ders veren, öğreten kişi.",
+"es": "Persona que enseña.",
+"pt": "Pessoa que ensina.",
+"de": "Person, die unterrichtet.",
+"ru": "Человек, который учит других.",
+"uk": "Людина, яка навчає інших."
 }
 },
 {
@@ -235,6 +339,14 @@
 "de": "Morgen",
 "ru": "утро",
 "uk": "ранок"
+},
+"d": {
+"tr": "Günün ilk, erken saatleri.",
+"es": "La primera parte del día.",
+"pt": "A primeira parte do dia.",
+"de": "Der frühe Teil des Tages.",
+"ru": "Ранняя часть дня.",
+"uk": "Рання частина дня."
 }
 },
 {
@@ -252,6 +364,14 @@
 "de": "Nacht",
 "ru": "ночь",
 "uk": "ніч"
+},
+"d": {
+"tr": "Günün karanlık olan kısmı.",
+"es": "La parte oscura del día.",
+"pt": "A parte escura do dia.",
+"de": "Der dunkle Teil des Tages.",
+"ru": "Тёмная часть суток.",
+"uk": "Темна частина доби."
 }
 },
 {
@@ -269,6 +389,14 @@
 "de": "groß",
 "ru": "большой",
 "uk": "великий"
+},
+"d": {
+"tr": "Boyutu büyük olan.",
+"es": "De gran tamaño.",
+"pt": "De tamanho grande.",
+"de": "Von großer Größe.",
+"ru": "Большого размера.",
+"uk": "Великого розміру."
 }
 },
 {
@@ -286,6 +414,14 @@
 "de": "klein",
 "ru": "маленький",
 "uk": "маленький"
+},
+"d": {
+"tr": "Boyutu küçük olan.",
+"es": "De tamaño pequeño.",
+"pt": "De tamanho pequeno.",
+"de": "Von kleiner Größe.",
+"ru": "Маленького размера.",
+"uk": "Малого розміру."
 }
 },
 {
@@ -303,6 +439,14 @@
 "de": "heiß",
 "ru": "горячий, жаркий",
 "uk": "гарячий, спекотний"
+},
+"d": {
+"tr": "Çok sıcak olan.",
+"es": "Muy caliente.",
+"pt": "Muito quente.",
+"de": "Sehr warm.",
+"ru": "Очень тёплый.",
+"uk": "Дуже теплий."
 }
 },
 {
@@ -320,6 +464,14 @@
 "de": "kalt",
 "ru": "холодный",
 "uk": "холодний"
+},
+"d": {
+"tr": "Sıcaklığı düşük olan.",
+"es": "Con temperatura baja.",
+"pt": "Com temperatura baixa.",
+"de": "Mit niedriger Temperatur.",
+"ru": "С низкой температурой.",
+"uk": "З низькою температурою."
 }
 },
 {
@@ -337,6 +489,14 @@
 "de": "öffnen",
 "ru": "открывать",
 "uk": "відкривати"
+},
+"d": {
+"tr": "Bir şeyi kapalı olmayacak şekilde hareket ettirmek.",
+"es": "Mover algo para que no esté cerrado.",
+"pt": "Mover algo para que não fique fechado.",
+"de": "Etwas bewegen, damit es nicht zu ist.",
+"ru": "Сделать так, чтобы что-то не было закрыто.",
+"uk": "Зробити так, щоб щось не було закрите."
 }
 },
 {
@@ -354,6 +514,14 @@
 "de": "schließen",
 "ru": "закрывать",
 "uk": "закривати"
+},
+"d": {
+"tr": "Bir şeyi kapamak.",
+"es": "Cerrar algo.",
+"pt": "Fechar algo.",
+"de": "Etwas zumachen.",
+"ru": "Закрыть что-то.",
+"uk": "Закрити щось."
 }
 },
 {
@@ -371,6 +539,14 @@
 "de": "Auto",
 "ru": "машина",
 "uk": "машина"
+},
+"d": {
+"tr": "Dört tekerlekli taşıt.",
+"es": "Vehículo de cuatro ruedas.",
+"pt": "Veículo de quatro rodas.",
+"de": "Fahrzeug mit vier Rädern.",
+"ru": "Транспорт с четырьмя колёсами.",
+"uk": "Транспорт із чотирма колесами."
 }
 },
 {
@@ -388,6 +564,14 @@
 "de": "Stadt",
 "ru": "город",
 "uk": "місто"
+},
+"d": {
+"tr": "Büyük yerleşim yeri.",
+"es": "Población grande.",
+"pt": "Cidade grande.",
+"de": "Großer Ort, große Stadt.",
+"ru": "Большой населённый пункт.",
+"uk": "Великий населений пункт."
 }
 },
 {
@@ -405,6 +589,14 @@
 "de": "Geld",
 "ru": "деньги",
 "uk": "гроші"
+},
+"d": {
+"tr": "Bir şey almak için kullandığın bozuk ve kâğıt para.",
+"es": "Monedas y billetes para comprar cosas.",
+"pt": "Moedas e notas para comprar coisas.",
+"de": "Münzen und Scheine zum Bezahlen.",
+"ru": "Монеты и купюры, чтобы покупать вещи.",
+"uk": "Монети й купюри, щоб купувати речі."
 }
 },
 {
@@ -422,6 +614,14 @@
 "de": "Zeit",
 "ru": "время",
 "uk": "час"
+},
+"d": {
+"tr": "Dakikalar, saatler ve günler.",
+"es": "Minutos, horas y días.",
+"pt": "Minutos, horas e dias.",
+"de": "Minuten, Stunden und Tage.",
+"ru": "Минуты, часы и дни.",
+"uk": "Хвилини, години й дні."
 }
 },
 {
@@ -439,6 +639,14 @@
 "de": "Tag",
 "ru": "день",
 "uk": "день"
+},
+"d": {
+"tr": "24 saatlik süre.",
+"es": "Periodo de 24 horas.",
+"pt": "Período de 24 horas.",
+"de": "Zeitraum von 24 Stunden.",
+"ru": "Период в 24 часа.",
+"uk": "Період у 24 години."
 }
 },
 {
@@ -456,6 +664,14 @@
 "de": "Woche",
 "ru": "неделя",
 "uk": "тиждень"
+},
+"d": {
+"tr": "Yedi gün.",
+"es": "Siete días.",
+"pt": "Sete dias.",
+"de": "Sieben Tage.",
+"ru": "Семь дней.",
+"uk": "Сім днів."
 }
 },
 {
@@ -473,6 +689,14 @@
 "de": "Jahr",
 "ru": "год",
 "uk": "рік"
+},
+"d": {
+"tr": "On iki ay.",
+"es": "Doce meses.",
+"pt": "Doze meses.",
+"de": "Zwölf Monate.",
+"ru": "Двенадцать месяцев.",
+"uk": "Дванадцять місяців."
 }
 },
 {
@@ -490,6 +714,14 @@
 "de": "Mutter",
 "ru": "мать",
 "uk": "мати"
+},
+"d": {
+"tr": "Kadın ebeveynin.",
+"es": "Tu progenitora.",
+"pt": "Sua mãe, a progenitora.",
+"de": "Dein weiblicher Elternteil.",
+"ru": "Женщина, которая тебя родила, мама.",
+"uk": "Жінка, яка тебе народила, мама."
 }
 },
 {
@@ -507,6 +739,14 @@
 "de": "Vater",
 "ru": "отец",
 "uk": "батько"
+},
+"d": {
+"tr": "Erkek ebeveynin.",
+"es": "Tu progenitor.",
+"pt": "Seu pai, o progenitor.",
+"de": "Dein männlicher Elternteil.",
+"ru": "Мужчина-родитель, папа.",
+"uk": "Чоловік-батько, тато."
 }
 },
 {
@@ -524,6 +764,14 @@
 "de": "Kind",
 "ru": "ребёнок",
 "uk": "дитина"
+},
+"d": {
+"tr": "Küçük kız ya da erkek.",
+"es": "Niño o niña pequeños.",
+"pt": "Menino ou menina pequenos.",
+"de": "Junges Mädchen oder junger Junge.",
+"ru": "Маленький мальчик или девочка.",
+"uk": "Маленький хлопчик або дівчинка."
 }
 },
 {
@@ -541,6 +789,14 @@
 "de": "Name",
 "ru": "имя",
 "uk": "ім'я"
+},
+"d": {
+"tr": "Bir kişiye ya da şeye verilen ad.",
+"es": "Cómo se llama una persona o cosa.",
+"pt": "Como uma pessoa ou coisa se chama.",
+"de": "Wie eine Person oder Sache heißt.",
+"ru": "Как называют человека или вещь.",
+"uk": "Як називають людину чи річ."
 }
 },
 {
@@ -558,6 +814,14 @@
 "de": "Telefon",
 "ru": "телефон",
 "uk": "телефон"
+},
+"d": {
+"tr": "İnsanları aramak için kullandığın cihaz.",
+"es": "Aparato para llamar a la gente.",
+"pt": "Aparelho para ligar para as pessoas.",
+"de": "Gerät zum Anrufen.",
+"ru": "Устройство, чтобы звонить людям.",
+"uk": "Пристрій, щоб дзвонити людям."
 }
 },
 {
@@ -575,6 +839,14 @@
 "de": "lieben",
 "ru": "любить",
 "uk": "любити"
+},
+"d": {
+"tr": "Birini ya da bir şeyi çok sevmek.",
+"es": "Querer mucho a alguien o algo.",
+"pt": "Gostar muito de alguém ou algo.",
+"de": "Jemanden oder etwas sehr mögen.",
+"ru": "Очень сильно любить кого-то или что-то.",
+"uk": "Дуже сильно любити когось чи щось."
 }
 },
 {
@@ -592,6 +864,14 @@
 "de": "gehen",
 "ru": "идти",
 "uk": "йти"
+},
+"d": {
+"tr": "Başka bir yere hareket etmek.",
+"es": "Moverse a otro lugar.",
+"pt": "Ir para outro lugar.",
+"de": "An einen anderen Ort gehen.",
+"ru": "Двигаться в другое место.",
+"uk": "Рухатися в інше місце."
 }
 },
 {
@@ -609,6 +889,14 @@
 "de": "kommen",
 "ru": "приходить",
 "uk": "приходити"
+},
+"d": {
+"tr": "Konuşan kişiye doğru hareket etmek.",
+"es": "Moverse hacia quien habla.",
+"pt": "Mover-se em direção a quem fala.",
+"de": "Sich zum Sprecher hin bewegen.",
+"ru": "Двигаться к говорящему.",
+"uk": "Рухатися до того, хто говорить."
 }
 },
 {
@@ -626,6 +914,14 @@
 "de": "sehen",
 "ru": "видеть",
 "uk": "бачити"
+},
+"d": {
+"tr": "Gözlerinle fark etmek.",
+"es": "Notar algo con los ojos.",
+"pt": "Perceber algo com os olhos.",
+"de": "Mit den Augen wahrnehmen.",
+"ru": "Замечать глазами.",
+"uk": "Помічати очима."
 }
 },
 {
@@ -643,6 +939,14 @@
 "de": "lesen",
 "ru": "читать",
 "uk": "читати"
+},
+"d": {
+"tr": "Yazıya bakıp anlamak.",
+"es": "Mirar palabras y entenderlas.",
+"pt": "Olhar palavras e entendê-las.",
+"de": "Wörter ansehen und verstehen.",
+"ru": "Смотреть на слова и понимать их.",
+"uk": "Дивитися на слова й розуміти їх."
 }
 },
 {
@@ -660,6 +964,14 @@
 "de": "schreiben",
 "ru": "писать",
 "uk": "писати"
+},
+"d": {
+"tr": "Kâğıda ya da ekrana kelime koymak.",
+"es": "Poner palabras en papel o en pantalla.",
+"pt": "Pôr palavras no papel ou na tela.",
+"de": "Wörter auf Papier oder Bildschirm bringen.",
+"ru": "Писать слова на бумаге или экране.",
+"uk": "Писати слова на папері чи екрані."
 }
 },
 {
@@ -677,6 +989,14 @@
 "de": "sprechen",
 "ru": "говорить",
 "uk": "говорити"
+},
+"d": {
+"tr": "Kelimeleri söylemek, konuşmak.",
+"es": "Decir palabras.",
+"pt": "Dizer palavras.",
+"de": "Wörter sagen.",
+"ru": "Произносить слова.",
+"uk": "Вимовляти слова."
 }
 },
 {
@@ -694,6 +1014,14 @@
 "de": "zuhören",
 "ru": "слушать",
 "uk": "слухати"
+},
+"d": {
+"tr": "Bir sese dikkat etmek.",
+"es": "Prestar atención a un sonido.",
+"pt": "Prestar atenção a um som.",
+"de": "Auf ein Geräusch achten.",
+"ru": "Внимательно слушать звук.",
+"uk": "Уважно слухати звук."
 }
 },
 {
@@ -711,6 +1039,14 @@
 "de": "Lebensmittel, Essen",
 "ru": "еда",
 "uk": "їжа"
+},
+"d": {
+"tr": "İnsanların yediği şeyler.",
+"es": "Lo que come la gente.",
+"pt": "O que as pessoas comem.",
+"de": "Das, was Menschen essen.",
+"ru": "То, что едят люди.",
+"uk": "Те, що їдять люди."
 }
 },
 {
@@ -728,6 +1064,14 @@
 "de": "Brot",
 "ru": "хлеб",
 "uk": "хліб"
+},
+"d": {
+"tr": "Undan yapılıp fırında pişirilen yiyecek.",
+"es": "Alimento de harina horneado.",
+"pt": "Alimento de farinha assado.",
+"de": "Gebackenes Lebensmittel aus Mehl.",
+"ru": "Еда из муки, испечённая в печи.",
+"uk": "Їжа з борошна, спечена в печі."
 }
 },
 {
@@ -745,6 +1089,14 @@
 "de": "Kaffee",
 "ru": "кофе",
 "uk": "кава"
+},
+"d": {
+"tr": "Sıcak, kahverengi bir içecek.",
+"es": "Bebida caliente y marrón.",
+"pt": "Bebida quente e marrom.",
+"de": "Heißes braunes Getränk.",
+"ru": "Горячий коричневый напиток.",
+"uk": "Гарячий коричневий напій."
 }
 },
 {
@@ -762,6 +1114,14 @@
 "de": "Tür",
 "ru": "дверь",
 "uk": "двері"
+},
+"d": {
+"tr": "Bir odaya girmek için açtığın şey.",
+"es": "Lo que abres para entrar en una habitación.",
+"pt": "O que você abre para entrar num cômodo.",
+"de": "Man öffnet sie, um in einen Raum zu gehen.",
+"ru": "То, что открывают, чтобы войти в комнату.",
+"uk": "Те, що відчиняють, щоб увійти в кімнату."
 }
 },
 {
@@ -779,6 +1139,14 @@
 "de": "Fenster",
 "ru": "окно",
 "uk": "вікно"
+},
+"d": {
+"tr": "Duvarda ışık alan cam.",
+"es": "Cristal en la pared que deja entrar luz.",
+"pt": "Vidro na parede que deixa entrar luz.",
+"de": "Glas in der Wand, das Licht hereinlässt.",
+"ru": "Стекло в стене, через которое входит свет.",
+"uk": "Скло в стіні, крізь яке проходить світло."
 }
 },
 {
@@ -796,6 +1164,14 @@
 "de": "Tisch",
 "ru": "стол",
 "uk": "стіл"
+},
+"d": {
+"tr": "Düz üstü ve ayakları olan mobilya.",
+"es": "Mueble con superficie plana y patas.",
+"pt": "Móvel com tampo plano e pernas.",
+"de": "Möbel mit flacher Platte und Beinen.",
+"ru": "Мебель с плоской крышкой и ножками.",
+"uk": "Меблі з рівною стільницею та ніжками."
 }
 },
 {
@@ -813,6 +1189,14 @@
 "de": "Stuhl",
 "ru": "стул",
 "uk": "стілець"
+},
+"d": {
+"tr": "Tek kişilik oturak.",
+"es": "Asiento para una persona.",
+"pt": "Assento para uma pessoa.",
+"de": "Sitz für eine Person.",
+"ru": "Сиденье для одного человека.",
+"uk": "Сидіння для однієї людини."
 }
 },
 {
@@ -830,6 +1214,14 @@
 "de": "Küche",
 "ru": "кухня",
 "uk": "кухня"
+},
+"d": {
+"tr": "Yemek pişirdiğin oda.",
+"es": "Habitación donde cocinas.",
+"pt": "Cômodo onde você cozinha.",
+"de": "Raum, in dem man kocht.",
+"ru": "Комната, где готовят еду.",
+"uk": "Кімната, де готують їжу."
 }
 },
 {
@@ -847,6 +1239,14 @@
 "de": "Straße",
 "ru": "улица",
 "uk": "вулиця"
+},
+"d": {
+"tr": "Şehirdeki yol.",
+"es": "Camino en una ciudad.",
+"pt": "Rua numa cidade.",
+"de": "Weg in einer Stadt.",
+"ru": "Дорога в городе.",
+"uk": "Дорога в місті."
 }
 },
 {
@@ -864,6 +1264,14 @@
 "de": "Geschäft",
 "ru": "магазин",
 "uk": "магазин"
+},
+"d": {
+"tr": "Bir şeyler satın aldığın yer.",
+"es": "Lugar donde compras cosas.",
+"pt": "Lugar onde você compra coisas.",
+"de": "Ort, an dem man Dinge kauft.",
+"ru": "Место, где покупают вещи.",
+"uk": "Місце, де купують речі."
 }
 },
 {
@@ -881,6 +1289,14 @@
 "de": "billig",
 "ru": "дешёвый",
 "uk": "дешевий"
+},
+"d": {
+"tr": "Az para tutan.",
+"es": "Que cuesta poco dinero.",
+"pt": "Que custa pouco dinheiro.",
+"de": "Was wenig Geld kostet.",
+"ru": "Стоящий мало денег.",
+"uk": "Що коштує мало грошей."
 }
 },
 {
@@ -898,6 +1314,14 @@
 "de": "teuer",
 "ru": "дорогой",
 "uk": "дорогий"
+},
+"d": {
+"tr": "Çok para tutan.",
+"es": "Que cuesta mucho dinero.",
+"pt": "Que custa muito dinheiro.",
+"de": "Was viel Geld kostet.",
+"ru": "Стоящий много денег.",
+"uk": "Що коштує багато грошей."
 }
 },
 {
@@ -915,6 +1339,14 @@
 "de": "schön",
 "ru": "красивый",
 "uk": "красивий"
+},
+"d": {
+"tr": "Bakması çok hoş olan.",
+"es": "Muy agradable de mirar.",
+"pt": "Muito agradável de olhar.",
+"de": "Sehr schön anzusehen.",
+"ru": "Очень приятный на вид.",
+"uk": "Дуже приємний на вигляд."
 }
 },
 {
@@ -932,6 +1364,14 @@
 "de": "neu",
 "ru": "новый",
 "uk": "новий"
+},
+"d": {
+"tr": "Eski olmayan; yakın zamanda yapılmış ya da alınmış.",
+"es": "No viejo; hecho o comprado hace poco.",
+"pt": "Não velho; feito ou comprado há pouco.",
+"de": "Nicht alt; vor Kurzem gemacht oder gekauft.",
+"ru": "Не старый; сделан или куплен недавно.",
+"uk": "Не старий; зроблений чи куплений нещодавно."
 }
 },
 {
@@ -949,6 +1389,14 @@
 "de": "alt",
 "ru": "старый",
 "uk": "старий"
+},
+"d": {
+"tr": "Uzun zamandır var olan ya da yaşayan.",
+"es": "Que existe o vive desde hace mucho.",
+"pt": "Que existe ou vive há muito tempo.",
+"de": "Schon lange lebend oder vorhanden.",
+"ru": "Существующий или живущий давно.",
+"uk": "Що існує чи живе давно."
 }
 },
 {
@@ -966,6 +1414,14 @@
 "de": "gut",
 "ru": "хороший",
 "uk": "добрий"
+},
+"d": {
+"tr": "Kaliteli, hoş olan.",
+"es": "De buena calidad; agradable.",
+"pt": "De boa qualidade; agradável.",
+"de": "Von guter Qualität; schön.",
+"ru": "Хорошего качества; приятный.",
+"uk": "Доброї якості; приємний."
 }
 },
 {
@@ -983,6 +1439,14 @@
 "de": "schlecht",
 "ru": "плохой",
 "uk": "поганий"
+},
+"d": {
+"tr": "İyi olmayan.",
+"es": "Que no es bueno.",
+"pt": "Que não é bom.",
+"de": "Nicht gut.",
+"ru": "Не хороший.",
+"uk": "Не добрий."
 }
 },
 {
@@ -1000,6 +1464,14 @@
 "de": "schnell",
 "ru": "быстрый",
 "uk": "швидкий"
+},
+"d": {
+"tr": "Hızlı hareket eden.",
+"es": "Que se mueve rápido.",
+"pt": "Que se move rápido.",
+"de": "Was sich schnell bewegt.",
+"ru": "Движущийся быстро.",
+"uk": "Що рухається швидко."
 }
 },
 {
@@ -1017,6 +1489,14 @@
 "de": "langsam",
 "ru": "медленный",
 "uk": "повільний"
+},
+"d": {
+"tr": "Hızlı olmayan.",
+"es": "Que no es rápido.",
+"pt": "Que não é rápido.",
+"de": "Nicht schnell.",
+"ru": "Не быстрый.",
+"uk": "Не швидкий."
 }
 }
 ]

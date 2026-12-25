@@ -105,8 +105,13 @@ struct QuestionView: View {
                 .background(Theme.bad.opacity(0.15), in: RoundedRectangle(cornerRadius: 16))
             }
         }
-        .onAppear { if question.kind == .listen { voice.say(question.word.w) } }
-        .onChange(of: question.id) { _, _ in if question.kind == .listen { voice.say(question.word.w) } }
+        // Listening questions play the word by themselves; the speaker button only repeats it.
+        .task(id: question.id) {
+            guard question.kind == .listen else { return }
+            try? await Task.sleep(for: .milliseconds(400))
+            guard !Task.isCancelled else { return }
+            voice.say(question.word.w)
+        }
     }
 
     @ViewBuilder private var prompt: some View {

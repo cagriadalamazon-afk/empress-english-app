@@ -77,6 +77,7 @@
 "say.tryAgain" = "Ouça e tente de novo";
 "say.unavailable" = "O reconhecimento de fala não está disponível agora. Verifique sua conexão.";
 "settings.about" = "Sobre";
+"settings.autoPlay" = "Ler as palavras em voz alta";
 "settings.language" = "Idioma";
 "settings.level" = "Meu nível";
 "settings.manage" = "Gerenciar assinatura";

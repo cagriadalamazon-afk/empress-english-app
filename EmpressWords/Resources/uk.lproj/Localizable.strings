@@ -77,6 +77,7 @@
 "say.tryAgain" = "Послухай і спробуй ще раз";
 "say.unavailable" = "Розпізнавання мовлення зараз недоступне. Перевір інтернет.";
 "settings.about" = "Про застосунок";
+"settings.autoPlay" = "Автоматично озвучувати слова";
 "settings.language" = "Мова";
 "settings.level" = "Мій рівень";
 "settings.manage" = "Керувати підпискою";

@@ -34,6 +34,22 @@ def main():
                     "lvl": level.upper(), "def": definition, "ex": example,
                     "m": dict(zip(LANGS, parts[5:])),
                 })
+        defs = {}
+        with open(os.path.join(SRC, "defs", f"{level}.psv"), encoding="utf-8") as f:
+            for n, line in enumerate(f, 1):
+                line = line.strip()
+                if not line or line.startswith("#"):
+                    continue
+                parts = [p.strip() for p in line.split("|")]
+                if len(parts) != 1 + len(LANGS):
+                    sys.exit(f"defs/{level}.psv line {n}: expected {1 + len(LANGS)} fields, got {len(parts)}")
+                defs[parts[0]] = dict(zip(LANGS, parts[1:]))
+        for word in words:
+            if word["w"] not in defs:
+                sys.exit(f"defs/{level}.psv: missing definitions for '{word['w']}'")
+            word["d"] = defs.pop(word["w"])
+        if defs:
+            sys.exit(f"defs/{level}.psv: unknown words {sorted(defs)}")
         with open(os.path.join(OUT, f"words_{level}.json"), "w", encoding="utf-8") as f:
             json.dump(words, f, ensure_ascii=False, indent=0)
             f.write("\n")

@@ -14,6 +14,14 @@
 "de": "erreichen",
 "ru": "достигать",
 "uk": "досягати"
+},
+"d": {
+"tr": "Uğraştıktan sonra bir şeyi başarmak.",
+"es": "Conseguir algo después de esforzarse.",
+"pt": "Conseguir algo depois de se esforçar.",
+"de": "Etwas nach großer Mühe schaffen.",
+"ru": "Добиться чего-то после усилий.",
+"uk": "Досягти чогось після зусиль."
 }
 },
 {
@@ -31,6 +39,14 @@
 "de": "sich leisten",
 "ru": "позволить себе",
 "uk": "дозволити собі"
+},
+"d": {
+"tr": "Bir şeye yetecek kadar parası olmak.",
+"es": "Tener dinero suficiente para algo.",
+"pt": "Ter dinheiro suficiente para algo.",
+"de": "Genug Geld für etwas haben.",
+"ru": "Иметь достаточно денег на что-то.",
+"uk": "Мати достатньо грошей на щось."
 }
 },
 {
@@ -48,6 +64,14 @@
 "de": "zustimmen",
 "ru": "соглашаться",
 "uk": "погоджуватися"
+},
+"d": {
+"tr": "Aynı düşüncede olmak.",
+"es": "Tener la misma opinión.",
+"pt": "Ter a mesma opinião.",
+"de": "Die gleiche Meinung haben.",
+"ru": "Иметь то же мнение.",
+"uk": "Мати ту саму думку."
 }
 },
 {
@@ -65,6 +89,14 @@
 "de": "erlauben",
 "ru": "разрешать",
 "uk": "дозволяти"
+},
+"d": {
+"tr": "Birinin bir şey yapmasına izin vermek.",
+"es": "Dejar que alguien haga algo.",
+"pt": "Deixar alguém fazer algo.",
+"de": "Jemanden etwas tun lassen.",
+"ru": "Разрешить кому-то что-то делать.",
+"uk": "Дозволити комусь щось робити."
 }
 },
 {
@@ -82,6 +114,14 @@
 "de": "sich bewerben",
 "ru": "подавать заявку",
 "uk": "подавати заявку"
+},
+"d": {
+"tr": "Bir iş ya da yer için resmî olarak istekte bulunmak.",
+"es": "Pedir formalmente un trabajo o una plaza.",
+"pt": "Pedir formalmente um emprego ou uma vaga.",
+"de": "Sich offiziell um eine Stelle oder einen Platz bemühen.",
+"ru": "Официально просить работу или место.",
+"uk": "Офіційно просити роботу чи місце."
 }
 },
 {
@@ -99,6 +139,14 @@
 "de": "streiten",
 "ru": "спорить",
 "uk": "сперечатися"
+},
+"d": {
+"tr": "Seninle aynı fikirde olmayan biriyle öfkeyle konuşmak.",
+"es": "Hablar con enfado con alguien que no está de acuerdo.",
+"pt": "Falar com raiva com alguém que discorda.",
+"de": "Wütend mit jemandem sprechen, der anderer Meinung ist.",
+"ru": "Сердито спорить с тем, кто не согласен.",
+"uk": "Сердито сперечатися з тим, хто не згоден."
 }
 },
 {
@@ -116,6 +164,14 @@
 "de": "vermeiden",
 "ru": "избегать",
 "uk": "уникати"
+},
+"d": {
+"tr": "Bir şeyden uzak durmak.",
+"es": "Mantenerse lejos de algo.",
+"pt": "Ficar longe de algo.",
+"de": "Sich von etwas fernhalten.",
+"ru": "Держаться подальше от чего-то.",
+"uk": "Триматися подалі від чогось."
 }
 },
 {
@@ -133,6 +189,14 @@
 "de": "sich benehmen",
 "ru": "вести себя",
 "uk": "поводитися"
+},
+"d": {
+"tr": "Belirli bir şekilde hareket etmek.",
+"es": "Actuar de cierta manera.",
+"pt": "Agir de certo jeito.",
+"de": "Sich auf eine bestimmte Art verhalten.",
+"ru": "Вести себя определённым образом.",
+"uk": "Поводитися певним чином."
 }
 },
 {
@@ -150,6 +214,14 @@
 "de": "glauben",
 "ru": "верить",
 "uk": "вірити"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğunu düşünmek.",
+"es": "Pensar que algo es verdad.",
+"pt": "Achar que algo é verdade.",
+"de": "Denken, dass etwas wahr ist.",
+"ru": "Думать, что что-то правда.",
+"uk": "Думати, що щось правда."
 }
 },
 {
@@ -167,6 +239,14 @@
 "de": "vergleichen",
 "ru": "сравнивать",
 "uk": "порівнювати"
+},
+"d": {
+"tr": "Şeylerin nasıl benzer ya da farklı olduğuna bakmak.",
+"es": "Ver en qué se parecen o se diferencian las cosas.",
+"pt": "Ver como as coisas são parecidas ou diferentes.",
+"de": "Prüfen, wie ähnlich oder verschieden Dinge sind.",
+"ru": "Смотреть, чем вещи похожи или различаются.",
+"uk": "Дивитися, чим речі схожі чи відрізняються."
 }
 },
 {
@@ -184,6 +264,14 @@
 "de": "sich beschweren",
 "ru": "жаловаться",
 "uk": "скаржитися"
+},
+"d": {
+"tr": "Bir şeyden memnun olmadığını söylemek.",
+"es": "Decir que no estás contento con algo.",
+"pt": "Dizer que não está satisfeito com algo.",
+"de": "Sagen, dass man mit etwas unzufrieden ist.",
+"ru": "Говорить, что ты чем-то недоволен.",
+"uk": "Казати, що ти чимось незадоволений."
 }
 },
 {
@@ -201,6 +289,14 @@
 "de": "überzeugen",
 "ru": "убеждать",
 "uk": "переконувати"
+},
+"d": {
+"tr": "Birini bir şeyin doğru olduğuna inandırmak.",
+"es": "Hacer que alguien crea que algo es verdad.",
+"pt": "Fazer alguém acreditar que algo é verdade.",
+"de": "Jemanden dazu bringen, etwas zu glauben.",
+"ru": "Заставить кого-то поверить, что это правда.",
+"uk": "Змусити когось повірити, що це правда."
 }
 },
 {
@@ -218,6 +314,14 @@
 "de": "verdienen",
 "ru": "заслуживать",
 "uk": "заслуговувати"
+},
+"d": {
+"tr": "Yaptıkların yüzünden bir şeyi hak etmek.",
+"es": "Merecer algo por lo que has hecho.",
+"pt": "Merecer algo pelo que você fez.",
+"de": "Etwas wegen seines Handelns verdienen.",
+"ru": "Заслужить что-то своими поступками.",
+"uk": "Заслужити щось своїми вчинками."
 }
 },
 {
@@ -235,6 +339,14 @@
 "de": "entwickeln",
 "ru": "развивать",
 "uk": "розвивати"
+},
+"d": {
+"tr": "Büyümek ya da bir şeyi büyütüp geliştirmek.",
+"es": "Crecer o hacer crecer algo.",
+"pt": "Crescer ou fazer algo crescer.",
+"de": "Wachsen oder etwas wachsen lassen.",
+"ru": "Расти или развивать что-то.",
+"uk": "Рости або розвивати щось."
 }
 },
 {
@@ -252,6 +364,14 @@
 "de": "ermutigen",
 "ru": "подбадривать",
 "uk": "заохочувати"
+},
+"d": {
+"tr": "Birine bir şeyi yapması için güven vermek.",
+"es": "Dar confianza a alguien para hacer algo.",
+"pt": "Dar confiança a alguém para fazer algo.",
+"de": "Jemandem Mut machen, etwas zu tun.",
+"ru": "Придать кому-то уверенности что-то сделать.",
+"uk": "Додати комусь упевненості щось зробити."
 }
 },
 {
@@ -269,6 +389,14 @@
 "de": "erwarten",
 "ru": "ожидать",
 "uk": "очікувати"
+},
+"d": {
+"tr": "Bir şeyin olacağını düşünmek.",
+"es": "Pensar que algo va a pasar.",
+"pt": "Achar que algo vai acontecer.",
+"de": "Denken, dass etwas passieren wird.",
+"ru": "Думать, что что-то произойдёт.",
+"uk": "Думати, що щось станеться."
 }
 },
 {
@@ -286,6 +414,14 @@
 "de": "sich vorstellen",
 "ru": "представлять",
 "uk": "уявляти"
+},
+"d": {
+"tr": "Bir şeyin resmini zihninde canlandırmak.",
+"es": "Crear una imagen de algo en tu mente.",
+"pt": "Criar uma imagem de algo na mente.",
+"de": "Sich etwas im Kopf vorstellen.",
+"ru": "Представлять что-то в уме.",
+"uk": "Уявляти щось у голові."
 }
 },
 {
@@ -303,6 +439,14 @@
 "de": "einschließen",
 "ru": "включать",
 "uk": "включати"
+},
+"d": {
+"tr": "Bir şeyi bir grubun parçası olarak içinde bulundurmak.",
+"es": "Tener algo como parte de un grupo.",
+"pt": "Ter algo como parte de um grupo.",
+"de": "Etwas als Teil einer Gruppe haben.",
+"ru": "Содержать что-то как часть целого.",
+"uk": "Містити щось як частину цілого."
 }
 },
 {
@@ -320,6 +464,14 @@
 "de": "leiten",
 "ru": "управлять",
 "uk": "керувати"
+},
+"d": {
+"tr": "İnsanlardan ya da işten sorumlu olmak.",
+"es": "Estar a cargo de personas o de un trabajo.",
+"pt": "Ser responsável por pessoas ou trabalho.",
+"de": "Für Menschen oder Arbeit verantwortlich sein.",
+"ru": "Руководить людьми или работой.",
+"uk": "Керувати людьми або роботою."
 }
 },
 {
@@ -337,6 +489,14 @@
 "de": "erwähnen",
 "ru": "упоминать",
 "uk": "згадувати"
+},
+"d": {
+"tr": "Bir şeyden kısaca söz etmek.",
+"es": "Hablar brevemente de algo.",
+"pt": "Falar brevemente de algo.",
+"de": "Kurz über etwas sprechen.",
+"ru": "Коротко сказать о чём-то.",
+"uk": "Коротко сказати про щось."
 }
 },
 {
@@ -354,6 +514,14 @@
 "de": "anbieten",
 "ru": "предлагать",
 "uk": "пропонувати"
+},
+"d": {
+"tr": "Birine bir şeyi isteyip istemediğini sormak.",
+"es": "Preguntar si alguien quiere algo.",
+"pt": "Perguntar se alguém quer algo.",
+"de": "Fragen, ob jemand etwas möchte.",
+"ru": "Спросить, хочет ли кто-то что-то.",
+"uk": "Запитати, чи хоче хтось щось."
 }
 },
 {
@@ -371,6 +539,14 @@
 "de": "bevorzugen",
 "ru": "предпочитать",
 "uk": "віддавати перевагу"
+},
+"d": {
+"tr": "Bir şeyi diğerinden daha çok sevmek.",
+"es": "Gustar más una cosa que otra.",
+"pt": "Gostar mais de uma coisa que de outra.",
+"de": "Eine Sache lieber mögen als eine andere.",
+"ru": "Любить одно больше, чем другое.",
+"uk": "Любити одне більше, ніж інше."
 }
 },
 {
@@ -388,6 +564,14 @@
 "de": "verhindern",
 "ru": "предотвращать",
 "uk": "запобігати"
+},
+"d": {
+"tr": "Bir şeyin olmasını durdurmak.",
+"es": "Impedir que algo pase.",
+"pt": "Impedir que algo aconteça.",
+"de": "Verhindern, dass etwas passiert.",
+"ru": "Не дать чему-то случиться.",
+"uk": "Не дати чомусь статися."
 }
 },
 {
@@ -405,6 +589,14 @@
 "de": "empfehlen",
 "ru": "рекомендовать",
 "uk": "рекомендувати"
+},
+"d": {
+"tr": "Bir şeyin iyi olduğunu söylemek.",
+"es": "Decir que algo es bueno.",
+"pt": "Dizer que algo é bom.",
+"de": "Sagen, dass etwas gut ist.",
+"ru": "Сказать, что что-то хорошее.",
+"uk": "Сказати, що щось добре."
 }
 },
 {
@@ -422,6 +614,14 @@
 "de": "sich weigern",
 "ru": "отказываться",
 "uk": "відмовлятися"
+},
+"d": {
+"tr": "Bir şeye hayır demek.",
+"es": "Decir que no a algo.",
+"pt": "Dizer não a algo.",
+"de": "Zu etwas Nein sagen.",
+"ru": "Сказать «нет» чему-то.",
+"uk": "Сказати «ні» чомусь."
 }
 },
 {
@@ -439,6 +639,14 @@
 "de": "erfordern",
 "ru": "требовать",
 "uk": "вимагати"
+},
+"d": {
+"tr": "Bir şeye ihtiyaç duymak.",
+"es": "Necesitar algo.",
+"pt": "Precisar de algo.",
+"de": "Etwas brauchen.",
+"ru": "Нуждаться в чём-то.",
+"uk": "Потребувати чогось."
 }
 },
 {
@@ -456,6 +664,14 @@
 "de": "vorschlagen",
 "ru": "советовать, предлагать идею",
 "uk": "радити, пропонувати ідею"
+},
+"d": {
+"tr": "Birine düşünmesi için bir fikir vermek.",
+"es": "Dar una idea para que alguien la piense.",
+"pt": "Dar uma ideia para alguém pensar.",
+"de": "Jemandem eine Idee zum Nachdenken geben.",
+"ru": "Дать кому-то идею для размышления.",
+"uk": "Дати комусь ідею для роздумів."
 }
 },
 {
@@ -473,6 +689,14 @@
 "de": "unterstützen",
 "ru": "поддерживать",
 "uk": "підтримувати"
+},
+"d": {
+"tr": "Birine, çoğu zaman zor bir dönemde yardım etmek.",
+"es": "Ayudar a alguien, a menudo en un mal momento.",
+"pt": "Ajudar alguém, muitas vezes num momento difícil.",
+"de": "Jemandem helfen, oft in schweren Zeiten.",
+"ru": "Помогать кому-то, часто в трудное время.",
+"uk": "Допомагати комусь, часто у важкий час."
 }
 },
 {
@@ -490,6 +714,14 @@
 "de": "überleben",
 "ru": "выживать",
 "uk": "виживати"
+},
+"d": {
+"tr": "Tehlikeli bir şeyden sonra hayatta kalmak.",
+"es": "Seguir vivo después de algo peligroso.",
+"pt": "Continuar vivo depois de algo perigoso.",
+"de": "Nach etwas Gefährlichem am Leben bleiben.",
+"ru": "Остаться в живых после опасности.",
+"uk": "Залишитися живим після небезпеки."
 }
 },
 {
@@ -507,6 +739,14 @@
 "de": "warnen",
 "ru": "предупреждать",
 "uk": "попереджати"
+},
+"d": {
+"tr": "Birine olası bir tehlikeyi söylemek.",
+"es": "Avisar a alguien de un posible peligro.",
+"pt": "Avisar alguém de um possível perigo.",
+"de": "Jemandem von einer möglichen Gefahr erzählen.",
+"ru": "Сказать кому-то о возможной опасности.",
+"uk": "Сказати комусь про можливу небезпеку."
 }
 },
 {
@@ -524,6 +764,14 @@
 "de": "Vorteil",
 "ru": "преимущество",
 "uk": "перевага"
+},
+"d": {
+"tr": "Daha başarılı olmana yardım eden şey.",
+"es": "Algo que te ayuda a tener más éxito.",
+"pt": "Algo que ajuda você a ter mais sucesso.",
+"de": "Etwas, das einem zu mehr Erfolg hilft.",
+"ru": "То, что помогает добиться успеха.",
+"uk": "Те, що допомагає досягти успіху."
 }
 },
 {
@@ -541,6 +789,14 @@
 "de": "Gelegenheit",
 "ru": "возможность",
 "uk": "можливість"
+},
+"d": {
+"tr": "Bir şeyi yapma şansı.",
+"es": "Una oportunidad de hacer algo.",
+"pt": "Uma chance de fazer algo.",
+"de": "Eine Chance, etwas zu tun.",
+"ru": "Шанс что-то сделать.",
+"uk": "Шанс щось зробити."
 }
 },
 {
@@ -558,6 +814,14 @@
 "de": "Erfahrung",
 "ru": "опыт",
 "uk": "досвід"
+},
+"d": {
+"tr": "Bir şeyi yaparak edindiğin bilgi ya da beceri.",
+"es": "Conocimiento o habilidad que ganas haciendo algo.",
+"pt": "Conhecimento ou habilidade que você ganha fazendo algo.",
+"de": "Wissen oder Können, das man durch Tun gewinnt.",
+"ru": "Знания или навык, полученные на практике.",
+"uk": "Знання чи навичка, здобуті на практиці."
 }
 },
 {
@@ -575,6 +839,14 @@
 "de": "Umwelt",
 "ru": "окружающая среда",
 "uk": "довкілля"
+},
+"d": {
+"tr": "Etrafımızdaki hava, su ve toprak.",
+"es": "El aire, el agua y la tierra que nos rodean.",
+"pt": "O ar, a água e a terra ao nosso redor.",
+"de": "Luft, Wasser und Land um uns herum.",
+"ru": "Воздух, вода и земля вокруг нас.",
+"uk": "Повітря, вода й земля навколо нас."
 }
 },
 {
@@ -592,6 +864,14 @@
 "de": "Wissen",
 "ru": "знание",
 "uk": "знання"
+},
+"d": {
+"tr": "Bildiğin ve anladığın şeyler.",
+"es": "Lo que sabes y entiendes.",
+"pt": "O que você sabe e entende.",
+"de": "Was man weiß und versteht.",
+"ru": "То, что ты знаешь и понимаешь.",
+"uk": "Те, що ти знаєш і розумієш."
 }
 },
 {
@@ -609,6 +889,14 @@
 "de": "Beziehung",
 "ru": "отношения",
 "uk": "стосунки"
+},
+"d": {
+"tr": "İki kişinin ya da grubun birbirine bağlı olma şekli.",
+"es": "Cómo están conectadas dos personas o grupos.",
+"pt": "Como duas pessoas ou grupos estão ligados.",
+"de": "Wie zwei Menschen oder Gruppen verbunden sind.",
+"ru": "То, как связаны два человека или группы.",
+"uk": "Те, як пов'язані дві людини чи групи."
 }
 },
 {
@@ -626,6 +914,14 @@
 "de": "Entscheidung",
 "ru": "решение",
 "uk": "рішення"
+},
+"d": {
+"tr": "Düşündükten sonra yaptığın seçim.",
+"es": "Una elección que haces después de pensar.",
+"pt": "Uma escolha feita depois de pensar.",
+"de": "Eine Wahl, die man nach dem Nachdenken trifft.",
+"ru": "Выбор, сделанный после размышлений.",
+"uk": "Вибір, зроблений після роздумів."
 }
 },
 {
@@ -643,6 +939,14 @@
 "de": "Anstrengung",
 "ru": "усилие",
 "uk": "зусилля"
+},
+"d": {
+"tr": "Bir şeyi yapmak için harcanan beden ya da zihin gücü.",
+"es": "Energía física o mental para hacer algo.",
+"pt": "Energia física ou mental para fazer algo.",
+"de": "Körperliche oder geistige Kraft für etwas.",
+"ru": "Физическая или умственная сила, потраченная на дело.",
+"uk": "Фізична чи розумова сила, витрачена на справу."
 }
 },
 {
@@ -660,6 +964,14 @@
 "de": "Ziel",
 "ru": "цель",
 "uk": "мета"
+},
+"d": {
+"tr": "Ulaşmak istediğin şey.",
+"es": "Algo que quieres conseguir.",
+"pt": "Algo que você quer conquistar.",
+"de": "Etwas, das man erreichen will.",
+"ru": "То, чего хочешь достичь.",
+"uk": "Те, чого хочеш досягти."
 }
 },
 {
@@ -677,6 +989,14 @@
 "de": "Gewohnheit",
 "ru": "привычка",
 "uk": "звичка"
+},
+"d": {
+"tr": "Neredeyse düşünmeden sık sık yaptığın şey.",
+"es": "Algo que haces a menudo, casi sin pensar.",
+"pt": "Algo que você faz sempre, quase sem pensar.",
+"de": "Etwas, das man oft fast ohne Nachdenken tut.",
+"ru": "То, что делаешь часто, почти не думая.",
+"uk": "Те, що робиш часто, майже не думаючи."
 }
 },
 {
@@ -694,6 +1014,14 @@
 "de": "Einstellung",
 "ru": "отношение",
 "uk": "ставлення"
+},
+"d": {
+"tr": "Bir şey hakkında nasıl düşündüğün ya da hissettiğin.",
+"es": "Cómo piensas o te sientes sobre algo.",
+"pt": "Como você pensa ou se sente sobre algo.",
+"de": "Wie man über etwas denkt oder fühlt.",
+"ru": "Как ты думаешь или чувствуешь что-то.",
+"uk": "Як ти думаєш чи почуваєшся щодо чогось."
 }
 },
 {
@@ -711,6 +1039,14 @@
 "de": "Verhalten",
 "ru": "поведение",
 "uk": "поведінка"
+},
+"d": {
+"tr": "Birinin davranma şekli.",
+"es": "La forma en que alguien actúa.",
+"pt": "O jeito como alguém age.",
+"de": "Die Art, wie sich jemand verhält.",
+"ru": "То, как человек себя ведёт.",
+"uk": "Те, як людина поводиться."
 }
 },
 {
@@ -728,6 +1064,14 @@
 "de": "Herausforderung",
 "ru": "испытание, вызов",
 "uk": "виклик"
+},
+"d": {
+"tr": "Yeteneğini sınayan zor bir şey.",
+"es": "Algo difícil que pone a prueba tu capacidad.",
+"pt": "Algo difícil que testa sua capacidade.",
+"de": "Etwas Schwieriges, das deine Fähigkeit prüft.",
+"ru": "Что-то трудное, что проверяет твои силы.",
+"uk": "Щось складне, що перевіряє твої сили."
 }
 },
 {
@@ -745,6 +1089,14 @@
 "de": "Selbstvertrauen",
 "ru": "уверенность",
 "uk": "впевненість"
+},
+"d": {
+"tr": "Bir şeyi iyi yapabileceğine dair his.",
+"es": "La sensación de que puedes hacer algo bien.",
+"pt": "A sensação de que você consegue fazer algo bem.",
+"de": "Das Gefühl, etwas gut zu können.",
+"ru": "Чувство, что ты можешь сделать что-то хорошо.",
+"uk": "Відчуття, що ти можеш зробити щось добре."
 }
 },
 {
@@ -762,6 +1114,14 @@
 "de": "Verantwortung",
 "ru": "ответственность",
 "uk": "відповідальність"
+},
+"d": {
+"tr": "Bir şeyle ilgilenme görevi.",
+"es": "El deber de cuidar algo.",
+"pt": "O dever de cuidar de algo.",
+"de": "Die Pflicht, sich um etwas zu kümmern.",
+"ru": "Обязанность заботиться о чём-то.",
+"uk": "Обов'язок дбати про щось."
 }
 },
 {
@@ -779,6 +1139,14 @@
 "de": "Fähigkeit",
 "ru": "навык",
 "uk": "навичка"
+},
+"d": {
+"tr": "Bir şeyi iyi yapabilme yeteneği.",
+"es": "Capacidad de hacer algo bien.",
+"pt": "Capacidade de fazer algo bem.",
+"de": "Die Fähigkeit, etwas gut zu machen.",
+"ru": "Умение хорошо что-то делать.",
+"uk": "Уміння добре щось робити."
 }
 },
 {
@@ -796,6 +1164,14 @@
 "de": "Meinung",
 "ru": "мнение",
 "uk": "думка"
+},
+"d": {
+"tr": "Bir şey hakkında ne düşündüğün.",
+"es": "Lo que piensas sobre algo.",
+"pt": "O que você pensa sobre algo.",
+"de": "Was man über etwas denkt.",
+"ru": "То, что ты думаешь о чём-то.",
+"uk": "Те, що ти думаєш про щось."
 }
 },
 {
@@ -813,6 +1189,14 @@
 "de": "Grund",
 "ru": "причина",
 "uk": "причина"
+},
+"d": {
+"tr": "Bir şeyin neden olduğu.",
+"es": "Por qué pasa algo.",
+"pt": "Por que algo acontece.",
+"de": "Warum etwas passiert.",
+"ru": "Почему что-то происходит.",
+"uk": "Чому щось відбувається."
 }
 },
 {
@@ -830,6 +1214,14 @@
 "de": "Erfolg",
 "ru": "успех",
 "uk": "успіх"
+},
+"d": {
+"tr": "İstediğine ulaşmak.",
+"es": "Conseguir lo que querías.",
+"pt": "Conseguir o que você queria.",
+"de": "Das bekommen, was man wollte.",
+"ru": "Получить то, чего хотел.",
+"uk": "Отримати те, чого хотів."
 }
 },
 {
@@ -847,6 +1239,14 @@
 "de": "Lösung",
 "ru": "решение проблемы",
 "uk": "розв'язання"
+},
+"d": {
+"tr": "Bir sorunu çözme yolu.",
+"es": "Una forma de resolver un problema.",
+"pt": "Uma forma de resolver um problema.",
+"de": "Ein Weg, ein Problem zu lösen.",
+"ru": "Способ решить проблему.",
+"uk": "Спосіб розв'язати проблему."
 }
 },
 {
@@ -864,6 +1264,14 @@
 "de": "verfügbar",
 "ru": "свободный, доступный",
 "uk": "вільний, доступний"
+},
+"d": {
+"tr": "Kullanılabilir, satın alınabilir ya da konuşmaya uygun.",
+"es": "Libre para usar, comprar o hablar.",
+"pt": "Livre para usar, comprar ou conversar.",
+"de": "Frei zum Benutzen, Kaufen oder Sprechen.",
+"ru": "Свободный, чтобы им пользоваться, купить или поговорить.",
+"uk": "Вільний, щоб ним скористатися, купити чи поговорити."
 }
 },
 {
@@ -881,6 +1289,14 @@
 "de": "selbstbewusst",
 "ru": "уверенный",
 "uk": "впевнений"
+},
+"d": {
+"tr": "Bir şeyi iyi yapabileceğinden emin olan.",
+"es": "Seguro de que puedes hacer algo bien.",
+"pt": "Seguro de que consegue fazer algo bem.",
+"de": "Sicher, dass man etwas gut kann.",
+"ru": "Уверенный, что справится хорошо.",
+"uk": "Упевнений, що впорається добре."
 }
 },
 {
@@ -898,6 +1314,14 @@
 "de": "neugierig",
 "ru": "любопытный",
 "uk": "допитливий"
+},
+"d": {
+"tr": "Bir şeyi bilmek ya da öğrenmek isteyen.",
+"es": "Que quiere saber o aprender algo.",
+"pt": "Que quer saber ou aprender algo.",
+"de": "Etwas wissen oder lernen wollen.",
+"ru": "Желающий что-то узнать.",
+"uk": "Той, хто хоче щось дізнатися."
 }
 },
 {
@@ -915,6 +1339,14 @@
 "de": "verlegen",
 "ru": "смущённый",
 "uk": "збентежений"
+},
+"d": {
+"tr": "Başkalarının önünde utanmış, mahcup hisseden.",
+"es": "Que siente vergüenza delante de otros.",
+"pt": "Que sente vergonha na frente dos outros.",
+"de": "Sich vor anderen schämen.",
+"ru": "Чувствующий стыд перед другими.",
+"uk": "Той, кому соромно перед іншими."
 }
 },
 {
@@ -932,6 +1364,14 @@
 "de": "bekannt",
 "ru": "знакомый",
 "uk": "знайомий"
+},
+"d": {
+"tr": "Daha önceden bildiğin, tanıdık gelen.",
+"es": "Conocido para ti de antes.",
+"pt": "Conhecido por você de antes.",
+"de": "Von früher bekannt.",
+"ru": "Знакомый тебе раньше.",
+"uk": "Знайомий тобі раніше."
 }
 },
 {
@@ -949,6 +1389,14 @@
 "de": "unabhängig",
 "ru": "независимый",
 "uk": "незалежний"
+},
+"d": {
+"tr": "Başkalarının yardımına ihtiyaç duymayan.",
+"es": "Que no necesita ayuda de otros.",
+"pt": "Que não precisa da ajuda dos outros.",
+"de": "Keine Hilfe von anderen brauchen.",
+"ru": "Не нуждающийся в помощи других.",
+"uk": "Той, кому не потрібна допомога інших."
 }
 },
 {
@@ -966,6 +1414,14 @@
 "de": "notwendig",
 "ru": "необходимый",
 "uk": "необхідний"
+},
+"d": {
+"tr": "İhtiyaç duyulan.",
+"es": "Que se necesita.",
+"pt": "Que é preciso.",
+"de": "Was gebraucht wird.",
+"ru": "Нужный.",
+"uk": "Потрібний."
 }
 },
 {
@@ -983,6 +1439,14 @@
 "de": "offensichtlich",
 "ru": "очевидный",
 "uk": "очевидний"
+},
+"d": {
+"tr": "Görmesi ya da anlaması kolay olan.",
+"es": "Fácil de ver o entender.",
+"pt": "Fácil de ver ou entender.",
+"de": "Leicht zu sehen oder zu verstehen.",
+"ru": "Легко заметить или понять.",
+"uk": "Легко помітити чи зрозуміти."
 }
 },
 {
@@ -1000,6 +1464,14 @@
 "de": "höflich",
 "ru": "вежливый",
 "uk": "ввічливий"
+},
+"d": {
+"tr": "Nazik ve saygılı davranan.",
+"es": "Que se comporta con amabilidad y respeto.",
+"pt": "Que age com gentileza e respeito.",
+"de": "Sich freundlich und respektvoll verhaltend.",
+"ru": "Ведущий себя вежливо и уважительно.",
+"uk": "Той, хто поводиться ввічливо й шанобливо."
 }
 },
 {
@@ -1017,6 +1489,14 @@
 "de": "zuverlässig",
 "ru": "надёжный",
 "uk": "надійний"
+},
+"d": {
+"tr": "Güvenilebilecek olan.",
+"es": "En quien se puede confiar.",
+"pt": "Em quem se pode confiar.",
+"de": "Dem man vertrauen kann.",
+"ru": "Тот, кому можно доверять.",
+"uk": "Той, кому можна довіряти."
 }
 }
 ]

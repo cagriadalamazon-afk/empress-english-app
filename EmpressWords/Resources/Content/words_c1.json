@@ -14,6 +14,14 @@
 "de": "allgegenwärtig",
 "ru": "вездесущий",
 "uk": "всюдисущий"
+},
+"d": {
+"tr": "Nereye bakarsan bak karşına çıkan, çok yaygın.",
+"es": "Que está en todas partes.",
+"pt": "Que está em toda parte.",
+"de": "Überall vorhanden.",
+"ru": "Встречающийся повсюду.",
+"uk": "Що трапляється всюди."
 }
 },
 {
@@ -31,6 +39,14 @@
 "de": "angeblich",
 "ru": "якобы",
 "uk": "нібито"
+},
+"d": {
+"tr": "Doğru gibi görünen ama öyle olmayabilecek şekilde.",
+"es": "De un modo que parece cierto pero quizá no lo es.",
+"pt": "De um jeito que parece verdade, mas talvez não seja.",
+"de": "Auf eine Weise, die wahr scheint, es aber vielleicht nicht ist.",
+"ru": "Как будто бы, но, возможно, не на самом деле.",
+"uk": "Ніби то, але, можливо, не насправді."
 }
 },
 {
@@ -48,6 +64,14 @@
 "de": "hartnäckig",
 "ru": "упорный",
 "uk": "завзятий"
+},
+"d": {
+"tr": "Kolay kolay pes etmeyen.",
+"es": "Que no se rinde fácilmente.",
+"pt": "Que não desiste facilmente.",
+"de": "Nicht leicht aufgebend.",
+"ru": "Не сдающийся легко.",
+"uk": "Той, хто не здається легко."
 }
 },
 {
@@ -65,6 +89,14 @@
 "de": "akribisch",
 "ru": "скрупулёзный",
 "uk": "скрупульозний"
+},
+"d": {
+"tr": "Her ayrıntıya çok dikkat eden.",
+"es": "Muy cuidadoso con cada detalle.",
+"pt": "Muito cuidadoso com cada detalhe.",
+"de": "Sehr genau bei jedem Detail.",
+"ru": "Очень внимательный к каждой детали.",
+"uk": "Дуже уважний до кожної деталі."
 }
 },
 {
@@ -82,6 +114,14 @@
 "de": "mehrdeutig",
 "ru": "двусмысленный",
 "uk": "неоднозначний"
+},
+"d": {
+"tr": "Birden fazla anlamı olabilen.",
+"es": "Que puede tener más de un significado.",
+"pt": "Que pode ter mais de um significado.",
+"de": "Mit mehr als einer möglichen Bedeutung.",
+"ru": "Имеющий больше одного возможного смысла.",
+"uk": "Що має більше ніж одне можливе значення."
 }
 },
 {
@@ -99,6 +139,14 @@
 "de": "willkürlich",
 "ru": "произвольный",
 "uk": "довільний"
+},
+"d": {
+"tr": "Mantığa değil, rastlantıya ya da keyfe dayanan.",
+"es": "Basado en el azar, no en la razón.",
+"pt": "Baseado no acaso, não na razão.",
+"de": "Auf Zufall beruhend, nicht auf Vernunft.",
+"ru": "Основанный на случайности, а не на логике.",
+"uk": "Заснований на випадковості, а не на логіці."
 }
 },
 {
@@ -116,6 +164,14 @@
 "de": "schlüssig",
 "ru": "связный",
 "uk": "зв'язний"
+},
+"d": {
+"tr": "Açık ve mantıklı.",
+"es": "Claro y lógico.",
+"pt": "Claro e lógico.",
+"de": "Klar und logisch.",
+"ru": "Ясный и логичный.",
+"uk": "Ясний і логічний."
 }
 },
 {
@@ -133,6 +189,14 @@
 "de": "umfassend",
 "ru": "всеобъемлющий",
 "uk": "всебічний"
+},
+"d": {
+"tr": "Her şeyi içeren.",
+"es": "Que lo incluye todo.",
+"pt": "Que inclui tudo.",
+"de": "Alles umfassend.",
+"ru": "Включающий всё.",
+"uk": "Що охоплює все."
 }
 },
 {
@@ -150,6 +214,14 @@
 "de": "auffällig",
 "ru": "бросающийся в глаза",
 "uk": "помітний"
+},
+"d": {
+"tr": "Fark edilmesi çok kolay olan, göze çarpan.",
+"es": "Muy fácil de notar.",
+"pt": "Muito fácil de notar.",
+"de": "Sehr auffällig.",
+"ru": "Очень заметный.",
+"uk": "Дуже помітний."
 }
 },
 {
@@ -167,6 +239,14 @@
 "de": "erwägen",
 "ru": "обдумывать",
 "uk": "обмірковувати"
+},
+"d": {
+"tr": "Bir şeyi uzun süre düşünmek.",
+"es": "Pensar en algo durante mucho tiempo.",
+"pt": "Pensar em algo por muito tempo.",
+"de": "Lange über etwas nachdenken.",
+"ru": "Долго размышлять о чём-то.",
+"uk": "Довго розмірковувати про щось."
 }
 },
 {
@@ -184,6 +264,14 @@
 "de": "Abweichung",
 "ru": "расхождение",
 "uk": "розбіжність"
+},
+"d": {
+"tr": "Aynı olması gereken şeyler arasındaki fark.",
+"es": "Diferencia entre cosas que deberían ser iguales.",
+"pt": "Diferença entre coisas que deveriam ser iguais.",
+"de": "Unterschied zwischen Dingen, die gleich sein sollten.",
+"ru": "Различие между тем, что должно совпадать.",
+"uk": "Розбіжність між тим, що мало б збігатися."
 }
 },
 {
@@ -201,6 +289,14 @@
 "de": "aufwendig",
 "ru": "тщательно продуманный",
 "uk": "ретельно продуманий"
+},
+"d": {
+"tr": "Ayrıntılı ve karmaşık.",
+"es": "Detallado y complejo.",
+"pt": "Detalhado e complexo.",
+"de": "Ausführlich und kompliziert.",
+"ru": "Детальный и сложный.",
+"uk": "Детальний і складний."
 }
 },
 {
@@ -218,6 +314,14 @@
 "de": "redegewandt",
 "ru": "красноречивый",
 "uk": "красномовний"
+},
+"d": {
+"tr": "Açık ve etkili konuşan ya da yazan.",
+"es": "Que habla o escribe con claridad y bien.",
+"pt": "Que fala ou escreve com clareza e bem.",
+"de": "Klar und gut sprechend oder schreibend.",
+"ru": "Говорящий или пишущий ясно и красиво.",
+"uk": "Той, хто говорить чи пише ясно й гарно."
 }
 },
 {
@@ -235,6 +339,14 @@
 "de": "empirisch",
 "ru": "эмпирический",
 "uk": "емпіричний"
+},
+"d": {
+"tr": "Deneyime ya da deneylere dayanan.",
+"es": "Basado en la experiencia o en experimentos.",
+"pt": "Baseado em experiência ou experimentos.",
+"de": "Auf Erfahrung oder Experimenten beruhend.",
+"ru": "Основанный на опыте или экспериментах.",
+"uk": "Заснований на досвіді чи експериментах."
 }
 },
 {
@@ -252,6 +364,14 @@
 "de": "verschlimmern",
 "ru": "усугублять",
 "uk": "загострювати"
+},
+"d": {
+"tr": "Kötü bir durumu daha da kötüleştirmek.",
+"es": "Hacer que una mala situación empeore.",
+"pt": "Fazer uma situação ruim piorar.",
+"de": "Eine schlechte Lage noch schlimmer machen.",
+"ru": "Сделать плохую ситуацию ещё хуже.",
+"uk": "Зробити погану ситуацію ще гіршою."
 }
 },
 {
@@ -269,6 +389,14 @@
 "de": "machbar",
 "ru": "осуществимый",
 "uk": "здійсненний"
+},
+"d": {
+"tr": "Yapılması mümkün olan.",
+"es": "Posible de hacer.",
+"pt": "Possível de fazer.",
+"de": "In der Praxis durchführbar.",
+"ru": "Такой, что его реально сделать.",
+"uk": "Такий, що його реально зробити."
 }
 },
 {
@@ -286,6 +414,14 @@
 "de": "gewaltig",
 "ru": "грозный",
 "uk": "грізний"
+},
+"d": {
+"tr": "Güçlü ve başa çıkılması zor.",
+"es": "Fuerte y difícil de enfrentar.",
+"pt": "Forte e difícil de enfrentar.",
+"de": "Stark und schwer zu bewältigen.",
+"ru": "Сильный и с которым трудно справиться.",
+"uk": "Сильний і з яким важко впоратися."
 }
 },
 {
@@ -303,6 +439,14 @@
 "de": "schwanken",
 "ru": "колебаться",
 "uk": "коливатися"
+},
+"d": {
+"tr": "Sık sık inip çıkarak değişmek.",
+"es": "Cambiar a menudo, subiendo y bajando.",
+"pt": "Mudar com frequência, subindo e descendo.",
+"de": "Oft steigen und fallen.",
+"ru": "Часто меняться то вверх, то вниз.",
+"uk": "Часто змінюватися то вгору, то вниз."
 }
 },
 {
@@ -320,6 +464,14 @@
 "de": "behindern",
 "ru": "препятствовать",
 "uk": "заважати"
+},
+"d": {
+"tr": "Bir şeyi yavaşlatmak ya da zorlaştırmak.",
+"es": "Hacer algo más lento o difícil.",
+"pt": "Tornar algo mais lento ou difícil.",
+"de": "Etwas verlangsamen oder erschweren.",
+"ru": "Замедлять или затруднять что-то.",
+"uk": "Уповільнювати або ускладнювати щось."
 }
 },
 {
@@ -337,6 +489,14 @@
 "de": "unmittelbar bevorstehend",
 "ru": "надвигающийся",
 "uk": "що насувається"
+},
+"d": {
+"tr": "Çok yakında olmak üzere olan.",
+"es": "A punto de pasar muy pronto.",
+"pt": "Prestes a acontecer muito em breve.",
+"de": "Kurz bevorstehend.",
+"ru": "Вот-вот произойдёт.",
+"uk": "Що от-от станеться."
 }
 },
 {
@@ -354,6 +514,14 @@
 "de": "tadellos",
 "ru": "безупречный",
 "uk": "бездоганний"
+},
+"d": {
+"tr": "Hiç hatası olmayan, kusursuz.",
+"es": "Perfecto, sin ningún error.",
+"pt": "Perfeito, sem nenhum erro.",
+"de": "Perfekt, ohne Fehler.",
+"ru": "Безупречный, без ошибок.",
+"uk": "Бездоганний, без помилок."
 }
 },
 {
@@ -371,6 +539,14 @@
 "de": "unausgesprochen",
 "ru": "подразумеваемый",
 "uk": "неявний"
+},
+"d": {
+"tr": "Doğrudan söylenmeyen ama ima edilen.",
+"es": "Sugerido pero no dicho directamente.",
+"pt": "Sugerido, mas não dito diretamente.",
+"de": "Angedeutet, aber nicht direkt gesagt.",
+"ru": "Подразумеваемый, но не сказанный прямо.",
+"uk": "Що мається на увазі, але не сказано прямо."
 }
 },
 {
@@ -388,6 +564,14 @@
 "de": "innewohnend",
 "ru": "присущий",
 "uk": "притаманний"
+},
+"d": {
+"tr": "Bir şeyin temel parçası olan.",
+"es": "Que forma parte básica de algo.",
+"pt": "Que faz parte básica de algo.",
+"de": "Ein grundlegender Teil von etwas.",
+"ru": "Являющийся основной частью чего-то.",
+"uk": "Що є основною частиною чогось."
 }
 },
 {
@@ -405,6 +589,14 @@
 "de": "verschlungen",
 "ru": "замысловатый",
 "uk": "вигадливий"
+},
+"d": {
+"tr": "Pek çok küçük parçası olan; karmaşık.",
+"es": "Con muchas partes pequeñas; complicado.",
+"pt": "Com muitas partes pequenas; complicado.",
+"de": "Mit vielen kleinen Teilen; kompliziert.",
+"ru": "Со многими мелкими частями; сложный.",
+"uk": "Із багатьма дрібними частинами; складний."
 }
 },
 {
@@ -422,6 +614,14 @@
 "de": "gefährden",
 "ru": "ставить под угрозу",
 "uk": "ставити під загрозу"
+},
+"d": {
+"tr": "Bir şeyi tehlikeye atmak.",
+"es": "Poner algo en peligro.",
+"pt": "Colocar algo em perigo.",
+"de": "Etwas in Gefahr bringen.",
+"ru": "Подвергать что-то опасности.",
+"uk": "Наражати щось на небезпеку."
 }
 },
 {
@@ -439,6 +639,14 @@
 "de": "lukrativ",
 "ru": "прибыльный",
 "uk": "прибутковий"
+},
+"d": {
+"tr": "Çok para kazandıran.",
+"es": "Que da mucho dinero.",
+"pt": "Que dá muito dinheiro.",
+"de": "Viel Geld einbringend.",
+"ru": "Приносящий много денег.",
+"uk": "Що приносить багато грошей."
 }
 },
 {
@@ -456,6 +664,14 @@
 "de": "mildern",
 "ru": "смягчать",
 "uk": "пом'якшувати"
+},
+"d": {
+"tr": "Bir şeyi daha az zararlı hale getirmek.",
+"es": "Hacer algo menos dañino.",
+"pt": "Tornar algo menos prejudicial.",
+"de": "Etwas weniger schädlich machen.",
+"ru": "Сделать что-то менее вредным.",
+"uk": "Зробити щось менш шкідливим."
 }
 },
 {
@@ -473,6 +689,14 @@
 "de": "Nuance",
 "ru": "нюанс",
 "uk": "нюанс"
+},
+"d": {
+"tr": "Anlam ya da duyguda çok küçük bir fark.",
+"es": "Diferencia muy pequeña de sentido o sentimiento.",
+"pt": "Diferença bem pequena de sentido ou sentimento.",
+"de": "Ein sehr kleiner Unterschied in Bedeutung oder Gefühl.",
+"ru": "Очень тонкое различие в смысле или чувстве.",
+"uk": "Дуже тонка відмінність у значенні чи почутті."
 }
 },
 {
@@ -490,6 +714,14 @@
 "de": "veraltet",
 "ru": "устаревший",
 "uk": "застарілий"
+},
+"d": {
+"tr": "Daha yenisi çıktığı için artık kullanılmayan.",
+"es": "Que ya no se usa porque hay algo más nuevo.",
+"pt": "Que não é mais usado porque existe algo mais novo.",
+"de": "Nicht mehr benutzt, weil es etwas Neueres gibt.",
+"ru": "Больше не используемый, потому что есть новее.",
+"uk": "Більше не вживаний, бо є новіше."
 }
 },
 {
@@ -507,6 +739,14 @@
 "de": "von größter Bedeutung",
 "ru": "первостепенный",
 "uk": "першорядний"
+},
+"d": {
+"tr": "Her şeyden daha önemli olan.",
+"es": "Más importante que cualquier otra cosa.",
+"pt": "Mais importante que qualquer outra coisa.",
+"de": "Wichtiger als alles andere.",
+"ru": "Важнее всего остального.",
+"uk": "Важливіший за все інше."
 }
 },
 {
@@ -524,6 +764,14 @@
 "de": "plausibel",
 "ru": "правдоподобный",
 "uk": "правдоподібний"
+},
+"d": {
+"tr": "Doğru olması muhtemel görünen.",
+"es": "Que parece probablemente cierto.",
+"pt": "Que parece provavelmente verdade.",
+"de": "Wahrscheinlich wahr erscheinend.",
+"ru": "Кажущийся правдоподобным.",
+"uk": "Що здається правдоподібним."
 }
 },
 {
@@ -541,6 +789,14 @@
 "de": "pragmatisch",
 "ru": "прагматичный",
 "uk": "прагматичний"
+},
+"d": {
+"tr": "Sorunlara pratik bir şekilde yaklaşan.",
+"es": "Que trata los problemas de forma práctica.",
+"pt": "Que lida com problemas de modo prático.",
+"de": "Probleme praktisch angehend.",
+"ru": "Решающий проблемы практично.",
+"uk": "Той, хто розв'язує проблеми практично."
 }
 },
 {
@@ -558,6 +814,14 @@
 "de": "weit verbreitet",
 "ru": "распространённый",
 "uk": "поширений"
+},
+"d": {
+"tr": "Bir yerde ya da dönemde yaygın olan.",
+"es": "Común en un lugar o época.",
+"pt": "Comum num lugar ou época.",
+"de": "An einem Ort oder zu einer Zeit verbreitet.",
+"ru": "Распространённый в каком-то месте или времени.",
+"uk": "Поширений у певному місці чи часі."
 }
 },
 {
@@ -575,6 +839,14 @@
 "de": "tiefgreifend",
 "ru": "глубокий",
 "uk": "глибокий"
+},
+"d": {
+"tr": "Çok büyük ya da derin.",
+"es": "Muy grande o profundo.",
+"pt": "Muito grande ou profundo.",
+"de": "Sehr groß oder tief.",
+"ru": "Очень большой или глубокий.",
+"uk": "Дуже великий або глибокий."
 }
 },
 {
@@ -592,6 +864,14 @@
 "de": "produktiv",
 "ru": "плодовитый",
 "uk": "плідний"
+},
+"d": {
+"tr": "Çok sayıda eser ya da iş üreten.",
+"es": "Que produce mucho trabajo.",
+"pt": "Que produz muito trabalho.",
+"de": "Sehr viel schaffend.",
+"ru": "Создающий много работ.",
+"uk": "Той, хто створює багато робіт."
 }
 },
 {
@@ -609,6 +889,14 @@
 "de": "streng",
 "ru": "строгий",
 "uk": "суворий"
+},
+"d": {
+"tr": "Çok dikkatli ve katı.",
+"es": "Muy cuidadoso y estricto.",
+"pt": "Muito cuidadoso e rigoroso.",
+"de": "Sehr sorgfältig und streng.",
+"ru": "Очень тщательный и строгий.",
+"uk": "Дуже ретельний і суворий."
 }
 },
 {
@@ -626,6 +914,14 @@
 "de": "genaue Prüfung",
 "ru": "пристальное внимание",
 "uk": "прискіплива увага"
+},
+"d": {
+"tr": "Dikkatli ve ayrıntılı inceleme.",
+"es": "Examen cuidadoso y detallado.",
+"pt": "Exame cuidadoso e detalhado.",
+"de": "Sorgfältige, genaue Prüfung.",
+"ru": "Тщательная и подробная проверка.",
+"uk": "Ретельна й детальна перевірка."
 }
 },
 {
@@ -643,6 +939,14 @@
 "de": "skeptisch",
 "ru": "скептический",
 "uk": "скептичний"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğundan şüphe eden.",
+"es": "Que duda de que algo sea verdad.",
+"pt": "Que duvida que algo seja verdade.",
+"de": "Daran zweifelnd, dass etwas wahr ist.",
+"ru": "Сомневающийся в том, что это правда.",
+"uk": "Той, хто сумнівається, що це правда."
 }
 },
 {
@@ -660,6 +964,14 @@
 "de": "spontan",
 "ru": "спонтанный",
 "uk": "спонтанний"
+},
+"d": {
+"tr": "Plan yapılmadan, kendiliğinden olan.",
+"es": "Que pasa de forma natural, sin planearlo.",
+"pt": "Que acontece naturalmente, sem planejar.",
+"de": "Natürlich, ohne Planung geschehend.",
+"ru": "Происходящий сам собой, без плана.",
+"uk": "Що стається само собою, без плану."
 }
 },
 {
@@ -677,6 +989,14 @@
 "de": "erheblich",
 "ru": "солидный, крупный",
 "uk": "чималий"
+},
+"d": {
+"tr": "Miktarı ya da değeri büyük olan.",
+"es": "Grande en cantidad o valor.",
+"pt": "Grande em quantidade ou valor.",
+"de": "Groß in Menge oder Wert.",
+"ru": "Большой по количеству или ценности.",
+"uk": "Великий за кількістю чи цінністю."
 }
 },
 {
@@ -694,6 +1014,14 @@
 "de": "subtil",
 "ru": "едва уловимый",
 "uk": "ледь помітний"
+},
+"d": {
+"tr": "Belirgin olmayan; küçük ama önemli.",
+"es": "No evidente; pequeño pero importante.",
+"pt": "Não óbvio; pequeno, mas importante.",
+"de": "Nicht offensichtlich; klein, aber wichtig.",
+"ru": "Неочевидный; маленький, но важный.",
+"uk": "Неочевидний; маленький, але важливий."
 }
 },
 {
@@ -711,6 +1039,14 @@
 "de": "oberflächlich",
 "ru": "поверхностный",
 "uk": "поверхневий"
+},
+"d": {
+"tr": "Sadece yüzeyde olan; derin olmayan.",
+"es": "Solo en la superficie; no profundo.",
+"pt": "Só na superfície; não profundo.",
+"de": "Nur an der Oberfläche; nicht tief.",
+"ru": "Только на поверхности; неглубокий.",
+"uk": "Лише на поверхні; неглибокий."
 }
 },
 {
@@ -728,6 +1064,14 @@
 "de": "nachhaltig",
 "ru": "устойчивый",
 "uk": "сталий"
+},
+"d": {
+"tr": "Çevreye zarar vermeden devam edebilen.",
+"es": "Que puede continuar sin dañar el medio ambiente.",
+"pt": "Que pode continuar sem prejudicar o meio ambiente.",
+"de": "Weiterführbar, ohne der Umwelt zu schaden.",
+"ru": "Способный продолжаться без вреда природе.",
+"uk": "Здатний тривати без шкоди довкіллю."
 }
 },
 {
@@ -745,6 +1089,14 @@
 "de": "greifbar",
 "ru": "ощутимый",
 "uk": "відчутний"
+},
+"d": {
+"tr": "Gerçek; görülebilen ya da dokunulabilen.",
+"es": "Real y que se puede ver o tocar.",
+"pt": "Real e que se pode ver ou tocar.",
+"de": "Echt; sichtbar oder anfassbar.",
+"ru": "Реальный, который можно увидеть или потрогать.",
+"uk": "Реальний, який можна побачити чи торкнутися."
 }
 },
 {
@@ -762,6 +1114,14 @@
 "de": "mühsam",
 "ru": "нудный",
 "uk": "нудний"
+},
+"d": {
+"tr": "Sıkıcı ve çok uzun süren.",
+"es": "Aburrido y demasiado largo.",
+"pt": "Chato e longo demais.",
+"de": "Langweilig und zu lang.",
+"ru": "Скучный и слишком долгий.",
+"uk": "Нудний і надто довгий."
 }
 },
 {
@@ -779,6 +1139,14 @@
 "de": "untergraben",
 "ru": "подрывать",
 "uk": "підривати"
+},
+"d": {
+"tr": "Bir şeyi yavaş yavaş zayıflatmak.",
+"es": "Debilitar algo poco a poco.",
+"pt": "Enfraquecer algo aos poucos.",
+"de": "Etwas langsam schwächen.",
+"ru": "Постепенно ослаблять что-то.",
+"uk": "Поступово послаблювати щось."
 }
 },
 {
@@ -796,6 +1164,14 @@
 "de": "beispiellos",
 "ru": "беспрецедентный",
 "uk": "безпрецедентний"
+},
+"d": {
+"tr": "Daha önce hiç olmamış.",
+"es": "Que nunca había pasado antes.",
+"pt": "Que nunca tinha acontecido antes.",
+"de": "Noch nie zuvor geschehen.",
+"ru": "Никогда раньше не случавшийся.",
+"uk": "Що ніколи раніше не траплялося."
 }
 },
 {
@@ -813,6 +1189,14 @@
 "de": "tragfähig",
 "ru": "жизнеспособный",
 "uk": "життєздатний"
+},
+"d": {
+"tr": "Başarıyla işleyebilen.",
+"es": "Capaz de funcionar con éxito.",
+"pt": "Capaz de funcionar com sucesso.",
+"de": "Fähig, erfolgreich zu funktionieren.",
+"ru": "Способный успешно работать.",
+"uk": "Здатний успішно працювати."
 }
 },
 {
@@ -830,6 +1214,14 @@
 "de": "verletzlich",
 "ru": "уязвимый",
 "uk": "вразливий"
+},
+"d": {
+"tr": "Kolayca zarar görebilen ya da saldırıya açık.",
+"es": "Fácil de herir o atacar.",
+"pt": "Fácil de ferir ou atacar.",
+"de": "Leicht verletzbar oder angreifbar.",
+"ru": "Легко уязвимый для вреда или нападения.",
+"uk": "Легко вразливий до шкоди чи нападу."
 }
 },
 {
@@ -847,6 +1239,14 @@
 "de": "lindern",
 "ru": "облегчать",
 "uk": "полегшувати"
+},
+"d": {
+"tr": "Bir acıyı ya da sorunu hafifletmek.",
+"es": "Hacer que un dolor o problema sea menos grave.",
+"pt": "Tornar uma dor ou problema menos grave.",
+"de": "Schmerz oder ein Problem lindern.",
+"ru": "Облегчить боль или проблему.",
+"uk": "Полегшити біль чи проблему."
 }
 },
 {
@@ -864,6 +1264,14 @@
 "de": "feststellen",
 "ru": "выяснять",
 "uk": "з'ясовувати"
+},
+"d": {
+"tr": "Bir şeyle ilgili gerçeği öğrenmek.",
+"es": "Averiguar la verdad sobre algo.",
+"pt": "Descobrir a verdade sobre algo.",
+"de": "Die Wahrheit über etwas herausfinden.",
+"ru": "Выяснить правду о чём-то.",
+"uk": "З'ясувати правду про щось."
 }
 },
 {
@@ -881,6 +1289,14 @@
 "de": "überzeugend",
 "ru": "убедительный",
 "uk": "переконливий"
+},
+"d": {
+"tr": "Çok ilginç ya da ikna edici.",
+"es": "Muy interesante o convincente.",
+"pt": "Muito interessante ou convincente.",
+"de": "Sehr interessant oder überzeugend.",
+"ru": "Очень интересный или убедительный.",
+"uk": "Дуже цікавий або переконливий."
 }
 },
 {
@@ -898,6 +1314,14 @@
 "de": "selbstzufrieden",
 "ru": "самодовольный",
 "uk": "самовдоволений"
+},
+"d": {
+"tr": "Fazla memnun olduğu için çabalamayı bırakan.",
+"es": "Demasiado satisfecho, así que deja de esforzarse.",
+"pt": "Satisfeito demais, por isso para de se esforçar.",
+"de": "Zu zufrieden, sodass man sich nicht mehr bemüht.",
+"ru": "Слишком довольный собой и переставший стараться.",
+"uk": "Надто задоволений собою, тож перестав старатися."
 }
 },
 {
@@ -915,6 +1339,14 @@
 "de": "sich verschlechtern",
 "ru": "ухудшаться",
 "uk": "погіршуватися"
+},
+"d": {
+"tr": "Zamanla daha kötü bir duruma gelmek.",
+"es": "Empeorar con el tiempo.",
+"pt": "Piorar com o tempo.",
+"de": "Mit der Zeit schlechter werden.",
+"ru": "Со временем становиться хуже.",
+"uk": "З часом ставати гіршим."
 }
 },
 {
@@ -932,6 +1364,14 @@
 "de": "fleißig",
 "ru": "усердный",
 "uk": "старанний"
+},
+"d": {
+"tr": "Çok ve dikkatli çalışan.",
+"es": "Que trabaja mucho y con cuidado.",
+"pt": "Que trabalha muito e com cuidado.",
+"de": "Fleißig und sorgfältig arbeitend.",
+"ru": "Работающий усердно и аккуратно.",
+"uk": "Той, хто працює старанно й ретельно."
 }
 },
 {
@@ -949,6 +1389,14 @@
 "de": "Vorhaben",
 "ru": "начинание",
 "uk": "починання"
+},
+"d": {
+"tr": "Bir şeyi yapmak için ciddi bir girişim.",
+"es": "Un intento serio de hacer algo.",
+"pt": "Uma tentativa séria de fazer algo.",
+"de": "Ein ernsthafter Versuch, etwas zu tun.",
+"ru": "Серьёзная попытка что-то сделать.",
+"uk": "Серйозна спроба щось зробити."
 }
 },
 {
@@ -966,6 +1414,14 @@
 "de": "versehentlich",
 "ru": "нечаянно",
 "uk": "ненавмисно"
+},
+"d": {
+"tr": "Farkında olmadan, kasıtsız olarak.",
+"es": "Sin intención, sin darse cuenta.",
+"pt": "Sem intenção, sem perceber.",
+"de": "Ohne Absicht.",
+"ru": "Ненамеренно, случайно.",
+"uk": "Ненавмисно, випадково."
 }
 },
 {
@@ -983,6 +1439,14 @@
 "de": "widerstandsfähig",
 "ru": "стойкий",
 "uk": "стійкий"
+},
+"d": {
+"tr": "Zorluklardan sonra çabuk toparlanabilen.",
+"es": "Capaz de recuperarse rápido de las dificultades.",
+"pt": "Capaz de se recuperar rápido das dificuldades.",
+"de": "Fähig, sich schnell von Schwierigkeiten zu erholen.",
+"ru": "Быстро восстанавливающийся после трудностей.",
+"uk": "Той, хто швидко оговтується після труднощів."
 }
 },
 {
@@ -1000,6 +1464,14 @@
 "de": "offen",
 "ru": "откровенный",
 "uk": "відвертий"
+},
+"d": {
+"tr": "Dürüst ve açık sözlü.",
+"es": "Honesto y directo.",
+"pt": "Honesto e direto.",
+"de": "Ehrlich und direkt.",
+"ru": "Честный и прямой.",
+"uk": "Чесний і прямий."
 }
 },
 {
@@ -1017,6 +1489,14 @@
 "de": "überflüssig",
 "ru": "излишний",
 "uk": "зайвий"
+},
+"d": {
+"tr": "Artık gerekli olmayan.",
+"es": "Que ya no hace falta.",
+"pt": "Que não é mais necessário.",
+"de": "Nicht mehr gebraucht.",
+"ru": "Больше не нужный.",
+"uk": "Більше не потрібний."
 }
 }
 ]

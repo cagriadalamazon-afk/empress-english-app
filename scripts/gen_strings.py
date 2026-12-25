@@ -168,6 +168,7 @@ S = {
 "settings.reminderOn": ("Daily reminder", "Günlük hatırlatma", "Recordatorio diario", "Lembrete diário", "Tägliche Erinnerung", "Ежедневное напоминание", "Щоденне нагадування"),
 "settings.sounds": ("Sounds", "Sesler", "Sonidos", "Sons", "Töne", "Звуки", "Звуки"),
 "settings.soundsOn": ("Right/wrong answer sounds", "Doğru/yanlış cevap sesi", "Sonido de acierto/error", "Som de acerto/erro", "Ton bei richtig/falsch", "Звук верного/неверного ответа", "Звук правильної/неправильної відповіді"),
+"settings.autoPlay": ("Read words aloud automatically", "Kelimeyi otomatik seslendir", "Leer las palabras en voz alta", "Ler as palavras em voz alta", "Wörter automatisch vorlesen", "Автоматически озвучивать слова", "Автоматично озвучувати слова"),
 "settings.reminderAt": ("Time: %@", "Saat: %@", "Hora: %@", "Hora: %@", "Uhrzeit: %@", "Время: %@", "Час: %@"),
 "settings.premium": ("Premium", "Premium", "Premium", "Premium", "Premium", "Premium", "Premium"),
 "settings.premiumActive": ("Premium is active", "Premium aktif", "Premium activo", "Premium ativo", "Premium ist aktiv", "Premium активен", "Premium активний"),

@@ -149,7 +149,10 @@ struct WordCardView: View {
             VStack(alignment: .leading, spacing: 6) {
                 Label(language.t("word.definition"), systemImage: "text.book.closed")
                     .font(.caption.weight(.bold)).foregroundStyle(Theme.muted)
-                Text(word.def).foregroundStyle(Theme.cream)
+                Text(word.definition(in: language.current)).foregroundStyle(Theme.cream)
+                if language.current.hasMeanings {
+                    Text(word.def).font(.footnote).foregroundStyle(Theme.muted)
+                }
             }
             VStack(alignment: .leading, spacing: 6) {
                 HStack {

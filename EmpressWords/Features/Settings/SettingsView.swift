@@ -35,6 +35,7 @@ struct SettingsView: View {
                 }
                 Section(language.t("settings.sounds")) {
                     Toggle(language.t("settings.soundsOn"), isOn: $progress.soundEffects)
+                    Toggle(language.t("settings.autoPlay"), isOn: $progress.autoPlay)
                 }
                 Section(language.t("settings.premium")) {
                     if store.isPremium(progress) {

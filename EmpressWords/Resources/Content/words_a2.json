@@ -14,6 +14,14 @@
 "de": "reisen",
 "ru": "путешествовать",
 "uk": "подорожувати"
+},
+"d": {
+"tr": "Bir yerden başka bir yere, çoğu zaman uzağa gitmek.",
+"es": "Ir de un lugar a otro, a menudo lejos.",
+"pt": "Ir de um lugar a outro, muitas vezes longe.",
+"de": "Von einem Ort zum anderen fahren, oft weit.",
+"ru": "Ехать из одного места в другое, часто далеко.",
+"uk": "Їхати з одного місця в інше, часто далеко."
 }
 },
 {
@@ -31,6 +39,14 @@
 "de": "Wetter",
 "ru": "погода",
 "uk": "погода"
+},
+"d": {
+"tr": "Dışarıdaki sıcaklık, yağmur, rüzgâr ve güneş.",
+"es": "La temperatura, lluvia, viento y sol de fuera.",
+"pt": "A temperatura, chuva, vento e sol lá fora.",
+"de": "Temperatur, Regen, Wind und Sonne draußen.",
+"ru": "Температура, дождь, ветер и солнце на улице.",
+"uk": "Температура, дощ, вітер і сонце надворі."
 }
 },
 {
@@ -48,6 +64,14 @@
 "de": "Urlaub",
 "ru": "отпуск",
 "uk": "відпустка"
+},
+"d": {
+"tr": "Çalışmadığın ya da okula gitmediğin zaman.",
+"es": "Tiempo en que no trabajas ni vas a clase.",
+"pt": "Tempo em que você não trabalha nem estuda.",
+"de": "Zeit, in der man nicht arbeitet oder zur Schule geht.",
+"ru": "Время, когда не работаешь и не учишься.",
+"uk": "Час, коли не працюєш і не навчаєшся."
 }
 },
 {
@@ -65,6 +89,14 @@
 "de": "Fahrkarte, Ticket",
 "ru": "билет",
 "uk": "квиток"
+},
+"d": {
+"tr": "Seyahat etmeni ya da bir yere girmeni sağlayan kâğıt.",
+"es": "Papel que te permite viajar o entrar.",
+"pt": "Papel que permite viajar ou entrar.",
+"de": "Schein, mit dem man reisen oder hineingehen darf.",
+"ru": "Бумага, по которой можно ехать или войти.",
+"uk": "Папірець, з яким можна їхати або увійти."
 }
 },
 {
@@ -82,6 +114,14 @@
 "de": "Flughafen",
 "ru": "аэропорт",
 "uk": "аеропорт"
+},
+"d": {
+"tr": "Uçakların inip kalktığı yer.",
+"es": "Lugar donde aterrizan y despegan los aviones.",
+"pt": "Lugar onde aviões pousam e decolam.",
+"de": "Ort, an dem Flugzeuge starten und landen.",
+"ru": "Место, где садятся и взлетают самолёты.",
+"uk": "Місце, де сідають і злітають літаки."
 }
 },
 {
@@ -99,6 +139,14 @@
 "de": "Hotel",
 "ru": "гостиница",
 "uk": "готель"
+},
+"d": {
+"tr": "Para ödeyip kaldığın bina.",
+"es": "Edificio donde pagas para alojarte.",
+"pt": "Prédio onde você paga para se hospedar.",
+"de": "Gebäude, in dem man gegen Geld übernachtet.",
+"ru": "Здание, где платишь, чтобы пожить.",
+"uk": "Будівля, де платиш, щоб пожити."
 }
 },
 {
@@ -116,6 +164,14 @@
 "de": "Arzt",
 "ru": "врач",
 "uk": "лікар"
+},
+"d": {
+"tr": "Hasta insanları tedavi eden kişi.",
+"es": "Persona que cura a los enfermos.",
+"pt": "Pessoa que trata pessoas doentes.",
+"de": "Person, die Kranke behandelt.",
+"ru": "Человек, который лечит больных.",
+"uk": "Людина, яка лікує хворих."
 }
 },
 {
@@ -133,6 +189,14 @@
 "de": "Krankenhaus",
 "ru": "больница",
 "uk": "лікарня"
+},
+"d": {
+"tr": "Hastaların tedavi edildiği yer.",
+"es": "Lugar donde tratan a los enfermos.",
+"pt": "Lugar onde os doentes são tratados.",
+"de": "Ort, an dem Kranke behandelt werden.",
+"ru": "Место, где лечат больных.",
+"uk": "Місце, де лікують хворих."
 }
 },
 {
@@ -150,6 +214,14 @@
 "de": "gesund",
 "ru": "здоровый",
 "uk": "здоровий"
+},
+"d": {
+"tr": "Güçlü ve hasta olmayan; vücuda iyi gelen.",
+"es": "Fuerte y sin enfermedad; bueno para el cuerpo.",
+"pt": "Forte e sem doença; bom para o corpo.",
+"de": "Stark und nicht krank; gut für den Körper.",
+"ru": "Крепкий и не больной; полезный для тела.",
+"uk": "Міцний і не хворий; корисний для тіла."
 }
 },
 {
@@ -167,6 +239,14 @@
 "de": "hungrig",
 "ru": "голодный",
 "uk": "голодний"
+},
+"d": {
+"tr": "Yemek yemek istemek.",
+"es": "Tener ganas de comer.",
+"pt": "Ter vontade de comer.",
+"de": "Essen wollen.",
+"ru": "Хотеть есть.",
+"uk": "Хотіти їсти."
 }
 },
 {
@@ -184,6 +264,14 @@
 "de": "müde",
 "ru": "уставший",
 "uk": "втомлений"
+},
+"d": {
+"tr": "Dinlenmeye ya da uyumaya ihtiyaç duyan.",
+"es": "Que necesita descansar o dormir.",
+"pt": "Que precisa descansar ou dormir.",
+"de": "Ruhe oder Schlaf brauchen.",
+"ru": "Нуждающийся в отдыхе или сне.",
+"uk": "Той, кому потрібен відпочинок чи сон."
 }
 },
 {
@@ -201,6 +289,14 @@
 "de": "beschäftigt",
 "ru": "занятой",
 "uk": "зайнятий"
+},
+"d": {
+"tr": "Yapacak çok işi olan.",
+"es": "Que tiene mucho que hacer.",
+"pt": "Que tem muito o que fazer.",
+"de": "Viel zu tun haben.",
+"ru": "Имеющий много дел.",
+"uk": "Той, хто має багато справ."
 }
 },
 {
@@ -218,6 +314,14 @@
 "de": "ruhig, leise",
 "ru": "тихий",
 "uk": "тихий"
+},
+"d": {
+"tr": "Çok az ya da hiç ses çıkarmayan.",
+"es": "Que hace poco o ningún ruido.",
+"pt": "Que faz pouco ou nenhum barulho.",
+"de": "Kaum oder gar keinen Lärm machend.",
+"ru": "Почти или совсем не шумный.",
+"uk": "Майже або зовсім не шумний."
 }
 },
 {
@@ -235,6 +339,14 @@
 "de": "wütend",
 "ru": "сердитый",
 "uk": "сердитий"
+},
+"d": {
+"tr": "Bir şeye çok sinirlenmiş olmak.",
+"es": "Sentir mucho enfado.",
+"pt": "Sentir muita raiva.",
+"de": "Sehr verärgert sein.",
+"ru": "Испытывающий сильное раздражение.",
+"uk": "Той, хто дуже роздратований."
 }
 },
 {
@@ -252,6 +364,14 @@
 "de": "besorgt",
 "ru": "обеспокоенный",
 "uk": "стурбований"
+},
+"d": {
+"tr": "Olabilecek sorunları düşünüp kaygılanan.",
+"es": "Que piensa en problemas que pueden pasar.",
+"pt": "Que pensa em problemas que podem acontecer.",
+"de": "An Probleme denken, die passieren könnten.",
+"ru": "Думающий о возможных проблемах.",
+"uk": "Той, хто думає про можливі проблеми."
 }
 },
 {
@@ -269,6 +389,14 @@
 "de": "früh",
 "ru": "рано",
 "uk": "рано"
+},
+"d": {
+"tr": "Olağan ya da planlanan zamandan önce.",
+"es": "Antes de la hora normal o prevista.",
+"pt": "Antes da hora normal ou planejada.",
+"de": "Vor der üblichen oder geplanten Zeit.",
+"ru": "Раньше обычного или планового времени.",
+"uk": "Раніше звичайного чи запланованого часу."
 }
 },
 {
@@ -286,6 +414,14 @@
 "de": "spät",
 "ru": "поздно",
 "uk": "пізно"
+},
+"d": {
+"tr": "Olağan ya da planlanan zamandan sonra.",
+"es": "Después de la hora normal o prevista.",
+"pt": "Depois da hora normal ou planejada.",
+"de": "Nach der üblichen oder geplanten Zeit.",
+"ru": "Позже обычного или планового времени.",
+"uk": "Пізніше звичайного чи запланованого часу."
 }
 },
 {
@@ -303,6 +439,14 @@
 "de": "immer",
 "ru": "всегда",
 "uk": "завжди"
+},
+"d": {
+"tr": "Her seferinde.",
+"es": "Cada vez.",
+"pt": "Toda vez.",
+"de": "Jedes Mal.",
+"ru": "Каждый раз.",
+"uk": "Щоразу."
 }
 },
 {
@@ -320,6 +464,14 @@
 "de": "nie",
 "ru": "никогда",
 "uk": "ніколи"
+},
+"d": {
+"tr": "Hiçbir zaman.",
+"es": "En ningún momento.",
+"pt": "Em nenhum momento.",
+"de": "Zu keiner Zeit.",
+"ru": "Ни в какое время.",
+"uk": "Ніколи, жодного разу."
 }
 },
 {
@@ -337,6 +489,14 @@
 "de": "manchmal",
 "ru": "иногда",
 "uk": "іноді"
+},
+"d": {
+"tr": "Ara sıra, her zaman değil.",
+"es": "A veces, no siempre.",
+"pt": "Às vezes, não sempre.",
+"de": "Manchmal, nicht immer.",
+"ru": "Иногда, не всегда.",
+"uk": "Іноді, не завжди."
 }
 },
 {
@@ -354,6 +514,14 @@
 "de": "normalerweise",
 "ru": "обычно",
 "uk": "зазвичай"
+},
+"d": {
+"tr": "Çoğu durumda.",
+"es": "En la mayoría de los casos.",
+"pt": "Na maioria dos casos.",
+"de": "In den meisten Fällen.",
+"ru": "В большинстве случаев.",
+"uk": "У більшості випадків."
 }
 },
 {
@@ -371,6 +539,14 @@
 "de": "oft",
 "ru": "часто",
 "uk": "часто"
+},
+"d": {
+"tr": "Pek çok kez.",
+"es": "Muchas veces.",
+"pt": "Muitas vezes.",
+"de": "Viele Male.",
+"ru": "Много раз.",
+"uk": "Багато разів."
 }
 },
 {
@@ -388,6 +564,14 @@
 "de": "sich erinnern",
 "ru": "помнить",
 "uk": "пам'ятати"
+},
+"d": {
+"tr": "Bir şeyi aklında tutmak.",
+"es": "Guardar algo en la memoria.",
+"pt": "Guardar algo na memória.",
+"de": "Etwas im Kopf behalten.",
+"ru": "Держать что-то в памяти.",
+"uk": "Тримати щось у пам'яті."
 }
 },
 {
@@ -405,6 +589,14 @@
 "de": "vergessen",
 "ru": "забывать",
 "uk": "забувати"
+},
+"d": {
+"tr": "Hatırlamamak.",
+"es": "No recordar.",
+"pt": "Não lembrar.",
+"de": "Sich nicht erinnern.",
+"ru": "Не помнить.",
+"uk": "Не пам'ятати."
 }
 },
 {
@@ -422,6 +614,14 @@
 "de": "wählen",
 "ru": "выбирать",
 "uk": "обирати"
+},
+"d": {
+"tr": "Birkaç şey arasından birini almak.",
+"es": "Elegir una cosa entre varias.",
+"pt": "Escolher uma entre várias coisas.",
+"de": "Eines von mehreren Dingen nehmen.",
+"ru": "Выбрать одно из нескольких.",
+"uk": "Вибрати одне з кількох."
 }
 },
 {
@@ -439,6 +639,14 @@
 "de": "entscheiden",
 "ru": "решать",
 "uk": "вирішувати"
+},
+"d": {
+"tr": "Düşündükten sonra bir seçim yapmak.",
+"es": "Elegir después de pensar.",
+"pt": "Escolher depois de pensar.",
+"de": "Nach dem Nachdenken eine Wahl treffen.",
+"ru": "Сделать выбор, подумав.",
+"uk": "Зробити вибір, подумавши."
 }
 },
 {
@@ -456,6 +664,14 @@
 "de": "erklären",
 "ru": "объяснять",
 "uk": "пояснювати"
+},
+"d": {
+"tr": "Bir şeyi açık ve kolay anlaşılır hale getirmek.",
+"es": "Hacer que algo sea claro y fácil de entender.",
+"pt": "Tornar algo claro e fácil de entender.",
+"de": "Etwas klar und verständlich machen.",
+"ru": "Сделать что-то ясным и понятным.",
+"uk": "Зробити щось ясним і зрозумілим."
 }
 },
 {
@@ -473,6 +689,14 @@
 "de": "tragen",
 "ru": "нести",
 "uk": "нести"
+},
+"d": {
+"tr": "Hareket ederken bir şeyi tutmak, götürmek.",
+"es": "Llevar algo mientras te mueves.",
+"pt": "Segurar algo enquanto se move.",
+"de": "Etwas halten, während man geht.",
+"ru": "Держать что-то при движении, нести.",
+"uk": "Тримати щось під час руху, нести."
 }
 },
 {
@@ -490,6 +714,14 @@
 "de": "ausleihen",
 "ru": "брать взаймы",
 "uk": "позичати у когось"
+},
+"d": {
+"tr": "Bir şeyi alıp sonra geri vermek.",
+"es": "Tomar algo y devolverlo después.",
+"pt": "Pegar algo e devolver depois.",
+"de": "Etwas nehmen und später zurückgeben.",
+"ru": "Взять что-то и потом вернуть.",
+"uk": "Узяти щось і згодом повернути."
 }
 },
 {
@@ -507,6 +739,14 @@
 "de": "leihen",
 "ru": "одалживать",
 "uk": "позичати комусь"
+},
+"d": {
+"tr": "Bir şeyi birine kısa süreliğine vermek.",
+"es": "Dar algo a alguien por poco tiempo.",
+"pt": "Dar algo a alguém por pouco tempo.",
+"de": "Jemandem etwas für kurze Zeit geben.",
+"ru": "Дать кому-то что-то на время.",
+"uk": "Дати комусь щось на час."
 }
 },
 {
@@ -524,6 +764,14 @@
 "de": "einladen",
 "ru": "приглашать",
 "uk": "запрошувати"
+},
+"d": {
+"tr": "Birini bir etkinliğe gelmesi için çağırmak.",
+"es": "Pedir a alguien que venga a un evento.",
+"pt": "Chamar alguém para vir a um evento.",
+"de": "Jemanden zu einem Ereignis bitten.",
+"ru": "Позвать кого-то на мероприятие.",
+"uk": "Покликати когось на подію."
 }
 },
 {
@@ -541,6 +789,14 @@
 "de": "besuchen",
 "ru": "навещать",
 "uk": "відвідувати"
+},
+"d": {
+"tr": "Bir kişiyi ya da yeri görmeye gitmek.",
+"es": "Ir a ver a una persona o un lugar.",
+"pt": "Ir ver uma pessoa ou lugar.",
+"de": "Eine Person oder einen Ort besuchen gehen.",
+"ru": "Пойти к человеку или в место.",
+"uk": "Піти до людини чи в місце."
 }
 },
 {
@@ -558,6 +814,14 @@
 "de": "warten",
 "ru": "ждать",
 "uk": "чекати"
+},
+"d": {
+"tr": "Bir şey olana kadar kalmak.",
+"es": "Quedarse hasta que pase algo.",
+"pt": "Ficar até algo acontecer.",
+"de": "Bleiben, bis etwas passiert.",
+"ru": "Оставаться, пока что-то не случится.",
+"uk": "Залишатися, доки щось не станеться."
 }
 },
 {
@@ -575,6 +839,14 @@
 "de": "ankommen",
 "ru": "прибывать",
 "uk": "прибувати"
+},
+"d": {
+"tr": "Bir yere ulaşmak.",
+"es": "Llegar a un lugar.",
+"pt": "Chegar a um lugar.",
+"de": "An einem Ort ankommen.",
+"ru": "Добраться до места.",
+"uk": "Дістатися до місця."
 }
 },
 {
@@ -592,6 +864,14 @@
 "de": "verlassen",
 "ru": "уходить, уезжать",
 "uk": "йти, виїжджати"
+},
+"d": {
+"tr": "Bir yerden uzaklaşmak, çıkıp gitmek.",
+"es": "Irse de un lugar.",
+"pt": "Sair de um lugar.",
+"de": "Einen Ort verlassen.",
+"ru": "Уйти или уехать из места.",
+"uk": "Піти або поїхати з місця."
 }
 },
 {
@@ -609,6 +889,14 @@
 "de": "zurückkehren",
 "ru": "возвращаться",
 "uk": "повертатися"
+},
+"d": {
+"tr": "Geri gelmek ya da geri gitmek.",
+"es": "Volver a un lugar.",
+"pt": "Voltar a um lugar.",
+"de": "Zurückkommen oder zurückgehen.",
+"ru": "Вернуться обратно.",
+"uk": "Повернутися назад."
 }
 },
 {
@@ -626,6 +914,14 @@
 "de": "ausgeben, verbringen",
 "ru": "тратить, проводить",
 "uk": "витрачати, проводити"
+},
+"d": {
+"tr": "Para ya da zaman kullanmak.",
+"es": "Usar dinero o tiempo.",
+"pt": "Usar dinheiro ou tempo.",
+"de": "Geld oder Zeit verwenden.",
+"ru": "Тратить деньги или время.",
+"uk": "Витрачати гроші чи час."
 }
 },
 {
@@ -643,6 +939,14 @@
 "de": "sparen",
 "ru": "копить",
 "uk": "заощаджувати"
+},
+"d": {
+"tr": "Parayı sonra kullanmak için biriktirmek.",
+"es": "Guardar dinero para usarlo después.",
+"pt": "Guardar dinheiro para usar depois.",
+"de": "Geld für später zurücklegen.",
+"ru": "Откладывать деньги на потом.",
+"uk": "Відкладати гроші на потім."
 }
 },
 {
@@ -660,6 +964,14 @@
 "de": "bezahlen",
 "ru": "платить",
 "uk": "платити"
+},
+"d": {
+"tr": "Bir şey için para vermek.",
+"es": "Dar dinero por algo.",
+"pt": "Dar dinheiro por algo.",
+"de": "Für etwas Geld geben.",
+"ru": "Давать деньги за что-то.",
+"uk": "Давати гроші за щось."
 }
 },
 {
@@ -677,6 +989,14 @@
 "de": "kosten",
 "ru": "стоить",
 "uk": "коштувати"
+},
+"d": {
+"tr": "Bir fiyatı olmak.",
+"es": "Tener un precio.",
+"pt": "Ter um preço.",
+"de": "Einen Preis haben.",
+"ru": "Иметь цену, стоить.",
+"uk": "Мати ціну, коштувати."
 }
 },
 {
@@ -694,6 +1014,14 @@
 "de": "Gewicht",
 "ru": "вес",
 "uk": "вага"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin ne kadar ağır olduğu.",
+"es": "Lo pesado que es alguien o algo.",
+"pt": "O quanto alguém ou algo pesa.",
+"de": "Wie schwer jemand oder etwas ist.",
+"ru": "Насколько тяжёлый кто-то или что-то.",
+"uk": "Наскільки важкий хтось чи щось."
 }
 },
 {
@@ -711,6 +1039,14 @@
 "de": "Höhe, Größe",
 "ru": "рост, высота",
 "uk": "зріст, висота"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin ne kadar uzun olduğu.",
+"es": "Lo alto que es alguien o algo.",
+"pt": "O quanto alguém ou algo é alto.",
+"de": "Wie groß oder hoch jemand oder etwas ist.",
+"ru": "Насколько высокий кто-то или что-то.",
+"uk": "Наскільки високий хтось чи щось."
 }
 },
 {
@@ -728,6 +1064,14 @@
 "de": "Nachbar",
 "ru": "сосед",
 "uk": "сусід"
+},
+"d": {
+"tr": "Yakınında oturan kişi.",
+"es": "Persona que vive cerca de ti.",
+"pt": "Pessoa que mora perto de você.",
+"de": "Person, die in deiner Nähe wohnt.",
+"ru": "Человек, который живёт рядом.",
+"uk": "Людина, яка живе поруч."
 }
 },
 {
@@ -745,6 +1089,14 @@
 "de": "Chef",
 "ru": "начальник",
 "uk": "начальник"
+},
+"d": {
+"tr": "İş yerinde senden sorumlu olan kişi.",
+"es": "La persona que te dirige en el trabajo.",
+"pt": "A pessoa que manda em você no trabalho.",
+"de": "Die Person, die bei der Arbeit über dir steht.",
+"ru": "Человек, который руководит тобой на работе.",
+"uk": "Людина, яка керує тобою на роботі."
 }
 },
 {
@@ -762,6 +1114,14 @@
 "de": "Kollege",
 "ru": "коллега",
 "uk": "колега"
+},
+"d": {
+"tr": "Birlikte çalıştığın kişi.",
+"es": "Persona con la que trabajas.",
+"pt": "Pessoa com quem você trabalha.",
+"de": "Person, mit der man zusammenarbeitet.",
+"ru": "Человек, с которым ты работаешь.",
+"uk": "Людина, з якою ти працюєш."
 }
 },
 {
@@ -779,6 +1139,14 @@
 "de": "Besprechung",
 "ru": "встреча, собрание",
 "uk": "нарада"
+},
+"d": {
+"tr": "İnsanların konuşmak için bir araya geldiği zaman.",
+"es": "Cuando la gente se reúne para hablar.",
+"pt": "Quando as pessoas se reúnem para conversar.",
+"de": "Wenn Menschen zusammenkommen, um zu sprechen.",
+"ru": "Когда люди собираются, чтобы поговорить.",
+"uk": "Коли люди збираються, щоб поговорити."
 }
 },
 {
@@ -796,6 +1164,14 @@
 "de": "Termin",
 "ru": "запись на приём",
 "uk": "прийом, запис"
+},
+"d": {
+"tr": "Biriyle görüşmek için belirlenmiş saat.",
+"es": "Hora fijada para ver a alguien.",
+"pt": "Horário marcado para encontrar alguém.",
+"de": "Fester Termin, um jemanden zu treffen.",
+"ru": "Назначенное время встречи с кем-то.",
+"uk": "Призначений час зустрічі з кимось."
 }
 },
 {
@@ -813,6 +1189,14 @@
 "de": "Vorstellungsgespräch",
 "ru": "собеседование",
 "uk": "співбесіда"
+},
+"d": {
+"tr": "Birinin bir işe uygun olup olmadığını anlamak için yapılan resmi görüşme.",
+"es": "Reunión formal para ver si alguien sirve para un trabajo.",
+"pt": "Encontro formal para ver se alguém serve para um emprego.",
+"de": "Formelles Gespräch, ob jemand zu einer Stelle passt.",
+"ru": "Официальная встреча, чтобы понять, подходит ли человек на работу.",
+"uk": "Офіційна зустріч, щоб зрозуміти, чи підходить людина на роботу."
 }
 },
 {
@@ -830,6 +1214,14 @@
 "de": "Gehalt",
 "ru": "зарплата",
 "uk": "зарплата"
+},
+"d": {
+"tr": "İşin için her ay aldığın para.",
+"es": "El dinero que recibes cada mes por tu trabajo.",
+"pt": "O dinheiro que você recebe todo mês pelo trabalho.",
+"de": "Das Geld, das man jeden Monat für die Arbeit bekommt.",
+"ru": "Деньги, которые получаешь за работу каждый месяц.",
+"uk": "Гроші, які отримуєш за роботу щомісяця."
 }
 },
 {
@@ -847,6 +1239,14 @@
 "de": "Job, Stelle",
 "ru": "работа",
 "uk": "робота"
+},
+"d": {
+"tr": "Para kazanmak için yaptığın iş.",
+"es": "El trabajo que haces para ganar dinero.",
+"pt": "O trabalho que você faz para ganhar dinheiro.",
+"de": "Die Arbeit, mit der man Geld verdient.",
+"ru": "Работа, которой зарабатываешь деньги.",
+"uk": "Робота, якою заробляєш гроші."
 }
 },
 {
@@ -864,6 +1264,14 @@
 "de": "Rat",
 "ru": "совет",
 "uk": "порада"
+},
+"d": {
+"tr": "Birinin ne yapması gerektiğine dair fikir.",
+"es": "Opinión sobre lo que alguien debería hacer.",
+"pt": "Opinião sobre o que alguém deveria fazer.",
+"de": "Meinung darüber, was jemand tun sollte.",
+"ru": "Мнение о том, что кому-то стоит сделать.",
+"uk": "Думка про те, що комусь варто зробити."
 }
 },
 {
@@ -881,6 +1289,14 @@
 "de": "Problem",
 "ru": "проблема",
 "uk": "проблема"
+},
+"d": {
+"tr": "Çözmesi zor olan durum.",
+"es": "Algo difícil de resolver.",
+"pt": "Algo difícil de resolver.",
+"de": "Etwas, das schwer zu lösen ist.",
+"ru": "Что-то, с чем трудно справиться.",
+"uk": "Щось, із чим важко впоратися."
 }
 },
 {
@@ -898,6 +1314,14 @@
 "de": "Antwort",
 "ru": "ответ",
 "uk": "відповідь"
+},
+"d": {
+"tr": "Biri sana bir şey sorduğunda söylediğin ya da yazdığın şey.",
+"es": "Lo que dices o escribes cuando te preguntan algo.",
+"pt": "O que você diz ou escreve quando alguém pergunta algo.",
+"de": "Was man sagt oder schreibt, wenn jemand fragt.",
+"ru": "То, что говоришь или пишешь, когда тебя спрашивают.",
+"uk": "Те, що кажеш чи пишеш, коли тебе питають."
 }
 },
 {
@@ -915,6 +1339,14 @@
 "de": "Frage",
 "ru": "вопрос",
 "uk": "питання"
+},
+"d": {
+"tr": "Bilgi istemek için söylenen sözler.",
+"es": "Palabras para pedir información.",
+"pt": "Palavras para pedir informação.",
+"de": "Wörter, mit denen man nach Informationen fragt.",
+"ru": "Слова, которыми просят информацию.",
+"uk": "Слова, якими просять інформацію."
 }
 },
 {
@@ -932,6 +1364,14 @@
 "de": "Fehler",
 "ru": "ошибка",
 "uk": "помилка"
+},
+"d": {
+"tr": "Yanlış olan bir şey.",
+"es": "Algo que está mal.",
+"pt": "Algo que está errado.",
+"de": "Etwas, das falsch ist.",
+"ru": "Что-то неправильное.",
+"uk": "Щось неправильне."
 }
 },
 {
@@ -949,6 +1389,14 @@
 "de": "Übung",
 "ru": "практика",
 "uk": "практика"
+},
+"d": {
+"tr": "Daha iyi olmak için bir şeyi defalarca yapmak.",
+"es": "Hacer algo muchas veces para mejorar.",
+"pt": "Fazer algo muitas vezes para melhorar.",
+"de": "Etwas oft tun, um besser zu werden.",
+"ru": "Делать что-то много раз, чтобы стать лучше.",
+"uk": "Робити щось багато разів, щоб стати кращим."
 }
 },
 {
@@ -966,6 +1414,14 @@
 "de": "verbessern",
 "ru": "улучшать",
 "uk": "покращувати"
+},
+"d": {
+"tr": "Daha iyi olmak ya da bir şeyi daha iyi hale getirmek.",
+"es": "Mejorar o hacer que algo mejore.",
+"pt": "Melhorar ou fazer algo melhorar.",
+"de": "Besser werden oder etwas verbessern.",
+"ru": "Становиться лучше или улучшать что-то.",
+"uk": "Ставати кращим або покращувати щось."
 }
 },
 {
@@ -983,6 +1439,14 @@
 "de": "Miete",
 "ru": "арендная плата",
 "uk": "орендна плата"
+},
+"d": {
+"tr": "Bir yerde oturmak için ödediğin para.",
+"es": "Dinero que pagas por vivir en un lugar.",
+"pt": "Dinheiro que você paga para morar num lugar.",
+"de": "Geld, das man fürs Wohnen zahlt.",
+"ru": "Деньги, которые платишь за жильё.",
+"uk": "Гроші, які платиш за житло."
 }
 },
 {
@@ -1000,6 +1464,14 @@
 "de": "Möbel",
 "ru": "мебель",
 "uk": "меблі"
+},
+"d": {
+"tr": "Masa, sandalye, yatak gibi eşyalar.",
+"es": "Mesas, sillas, camas y cosas parecidas.",
+"pt": "Mesas, cadeiras, camas e coisas parecidas.",
+"de": "Tische, Stühle, Betten und Ähnliches.",
+"ru": "Столы, стулья, кровати и похожие вещи.",
+"uk": "Столи, стільці, ліжка й подібні речі."
 }
 },
 {
@@ -1017,6 +1489,14 @@
 "de": "Rechnung",
 "ru": "счёт",
 "uk": "рахунок"
+},
+"d": {
+"tr": "Ne kadar ödemen gerektiğini gösteren kâğıt.",
+"es": "Papel que muestra cuánto debes pagar.",
+"pt": "Papel que mostra quanto você deve pagar.",
+"de": "Papier, das zeigt, wie viel man zahlen muss.",
+"ru": "Бумага, где указано, сколько нужно заплатить.",
+"uk": "Папірець, де вказано, скільки треба заплатити."
 }
 }
 ]

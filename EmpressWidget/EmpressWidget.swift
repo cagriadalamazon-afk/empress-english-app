@@ -15,8 +15,8 @@ enum WidgetLanguage: String, AppEnum, CaseIterable {
 
     var resolved: NativeLanguage {
         if let language = NativeLanguage(rawValue: rawValue) { return language }
-        let code = Locale.current.language.languageCode?.identifier ?? "en"
-        return NativeLanguage(rawValue: code) ?? .en
+        // The widget has no translations of its own, so Locale.current is always English here.
+        return NativeLanguage.deviceGuess
     }
 }
 
@@ -65,7 +65,8 @@ struct WordProvider: AppIntentTimelineProvider {
                              def: "Doing something many times to get better.",
                              ex: "Speaking needs a lot of practice.",
                              m: ["tr": "pratik", "es": "práctica", "pt": "prática", "de": "Übung",
-                                 "ru": "практика", "uk": "практика"])
+                                 "ru": "практика", "uk": "практика"],
+                             d: ["tr": "Daha iyi olmak için bir şeyi defalarca yapmak."])
 
     func placeholder(in context: Context) -> WordEntry {
         WordEntry(date: Date(), word: Self.sample, language: WidgetLanguage.auto.resolved)
@@ -108,6 +109,7 @@ struct WordWidgetView: View {
     let entry: WordEntry
 
     private var meaning: String { entry.word.meaning(in: entry.language) }
+    private var definition: String { entry.word.definition(in: entry.language) }
 
     var body: some View {
         content
@@ -157,10 +159,15 @@ struct WordWidgetView: View {
             if large {
                 Text("/\(entry.word.ipa)/").font(.caption).foregroundStyle(WidgetColors.muted).lineLimit(1)
             }
-            Text(meaning).font(large ? .headline : .subheadline).fontWeight(.semibold)
-                .foregroundStyle(WidgetColors.amber).lineLimit(2).minimumScaleFactor(0.7)
+            if entry.language.hasMeanings {
+                Text(meaning).font(large ? .headline : .subheadline).fontWeight(.semibold)
+                    .foregroundStyle(WidgetColors.amber).lineLimit(1).minimumScaleFactor(0.6)
+            }
+            Text(definition).font(.caption)
+                .foregroundStyle(entry.language.hasMeanings ? WidgetColors.cream.opacity(0.85) : WidgetColors.amber)
+                .lineLimit(large ? 2 : 3).minimumScaleFactor(0.8)
             if large {
-                Text(entry.word.ex).font(.caption).foregroundStyle(WidgetColors.cream.opacity(0.85)).lineLimit(2)
+                Text(entry.word.ex).font(.caption2).italic().foregroundStyle(WidgetColors.muted).lineLimit(1)
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)

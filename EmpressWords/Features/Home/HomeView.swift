@@ -6,6 +6,7 @@ struct HomeView: View {
     @EnvironmentObject private var progress: ProgressStore
     @EnvironmentObject private var store: SubscriptionStore
     @EnvironmentObject private var router: AppRouter
+    @EnvironmentObject private var voice: Voice
 
     @State private var level: WordLevel = .a1
     @State private var index = 0
@@ -33,6 +34,7 @@ struct HomeView: View {
                     WordCardView(word: word)
                         .offset(x: dragX)
                         .gesture(swipe)
+                        .task(id: word.id) { await autoPlay(word) }
                     if locked {
                         LockedCard(message: language.t("home.locked", level.rawValue))
                     } else {
@@ -102,6 +104,14 @@ struct HomeView: View {
     private func move(_ step: Int) {
         guard !deck.isEmpty else { return }
         withAnimation(.easeInOut(duration: 0.2)) { index = (index + step + deck.count) % deck.count }
+    }
+
+    /// Reads each new card's word aloud once (Settings → Sounds → "Read words aloud").
+    private func autoPlay(_ word: Word) async {
+        guard progress.autoPlay else { return }
+        try? await Task.sleep(for: .milliseconds(450))
+        guard !Task.isCancelled, deck[safe: index]?.id == word.id else { return }
+        voice.say(word.w)
     }
 
     /// After a correct answer, show the next word automatically (unless the user already moved).

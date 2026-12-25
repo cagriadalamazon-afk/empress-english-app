@@ -2,6 +2,15 @@ import XCTest
 @testable import EmpressWords
 
 final class WordContentTests: XCTestCase {
+    func testEveryWordHasNativeDefinitions() {
+        for word in WordBank.words(levels: .a1 ... .c1) {
+            for language in NativeLanguage.allCases where language.hasMeanings {
+                XCTAssertNotEqual(word.definition(in: language), word.def, "\(word.id) has no \(language.rawValue) definition")
+            }
+            XCTAssertEqual(word.definition(in: .en), word.def)
+        }
+    }
+
     func testAllLevelsLoad() {
         XCTAssertEqual(WordBank.all.count, 300)
         for level in WordLevel.allCases {

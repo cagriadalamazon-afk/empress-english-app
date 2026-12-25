@@ -23,6 +23,28 @@ enum NativeLanguage: String, CaseIterable, Identifiable, Codable, Sendable {
     var hasMeanings: Bool { self != .en }
 }
 
+extension NativeLanguage {
+    /// Best guess at the learner's language from the device: the first supported (non-English)
+    /// preferred language, then the region, then English.
+    static var deviceGuess: NativeLanguage {
+        for identifier in Locale.preferredLanguages {
+            let code = Locale(identifier: identifier).language.languageCode?.identifier ?? ""
+            if let language = NativeLanguage(rawValue: code), language.hasMeanings { return language }
+        }
+        switch Locale.current.region?.identifier ?? "" {
+        case "TR", "CY": return .tr
+        case "ES", "MX", "AR", "CO", "CL", "PE", "VE", "EC", "GT", "CU", "BO", "DO", "HN", "PY", "SV", "NI", "CR", "PA", "UY": return .es
+        case "BR", "PT", "AO", "MZ": return .pt
+        case "DE", "AT", "CH", "LI": return .de
+        case "RU", "BY", "KZ", "KG": return .ru
+        case "UA": return .uk
+        default: break
+        }
+        return .en
+    }
+}
+
+
 /// CEFR level of a word.
 enum WordLevel: String, CaseIterable, Identifiable, Codable, Comparable, Sendable {
     case a1 = "A1", a2 = "A2", b1 = "B1", b2 = "B2", c1 = "C1"
@@ -46,12 +68,20 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
     let ex: String
     /// Meaning in each native language, keyed by NativeLanguage raw value.
     let m: [String: String]
+    /// Simple definition in each native language, keyed by NativeLanguage raw value.
+    var d: [String: String]? = nil
 
     var text: String { w }
 
     /// Meaning in the learner's language, or the English definition for English-only learners.
     func meaning(in language: NativeLanguage) -> String {
         guard language.hasMeanings, let value = m[language.rawValue], !value.isEmpty else { return def }
+        return value
+    }
+
+    /// Definition in the learner's language, or the English definition.
+    func definition(in language: NativeLanguage) -> String {
+        guard language.hasMeanings, let value = d?[language.rawValue], !value.isEmpty else { return def }
         return value
     }
 }

@@ -22,8 +22,7 @@ final class LanguageStore: ObservableObject {
 
     /// Language to suggest first in the picker: the iPhone's own language when we support it.
     static var suggested: NativeLanguage {
-        let code = Locale.current.language.languageCode?.identifier ?? "en"
-        return NativeLanguage(rawValue: code) ?? .en
+        NativeLanguage.deviceGuess
     }
 
     var current: NativeLanguage { language ?? .en }

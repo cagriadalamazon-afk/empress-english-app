@@ -40,6 +40,9 @@ def main(folder):
                 other = meanings[lang].get(value.lower())
                 if other: errors.append(f"{level}/{lang}: '{value}' is the meaning of both {other} and {wid}")
                 meanings[lang][value.lower()] = wid
+                definition = (w.get("d") or {}).get(lang, "")
+                if len(definition) < 4: errors.append(f"{wid}: missing {lang} definition")
+                elif definition.rstrip(".").lower() == value.lower(): errors.append(f"{wid}: {lang} definition only repeats the meaning")
     if errors:
         print("\n".join(errors)); sys.exit(1)
     print(f"OK: {count} words, {len(LEVELS)} levels, {len(LANGS)} languages")
