@@ -6370,5 +6370,2111 @@
 },
 "e": "🕗",
 "c": "time"
+},
+{
+"id": "a1-goat",
+"w": "goat",
+"ipa": "ɡoʊt",
+"pos": "n",
+"lvl": "A1",
+"def": "A farm animal with horns that gives milk.",
+"ex": "The goat eats grass all day.",
+"m": {
+"tr": "keçi",
+"es": "cabra",
+"pt": "cabra",
+"de": "Ziege",
+"ru": "коза",
+"uk": "коза"
+},
+"d": {
+"tr": "Süt veren boynuzlu çiftlik hayvanı.",
+"es": "Animal de granja con cuernos que da leche.",
+"pt": "Animal de fazenda com chifres que dá leite.",
+"de": "Bauernhoftier mit Hörnern, das Milch gibt.",
+"ru": "Домашнее животное с рогами, дающее молоко.",
+"uk": "Свійська тварина з рогами, що дає молоко."
+},
+"e": "🐐",
+"c": "animals"
+},
+{
+"id": "a1-pig",
+"w": "pig",
+"ipa": "pɪɡ",
+"pos": "n",
+"lvl": "A1",
+"def": "A fat pink farm animal.",
+"ex": "The pig is in the mud.",
+"m": {
+"tr": "domuz",
+"es": "cerdo",
+"pt": "porco",
+"de": "Schwein",
+"ru": "свинья",
+"uk": "свиня"
+},
+"d": {
+"tr": "Şişman pembe çiftlik hayvanı.",
+"es": "Animal de granja gordo y rosa.",
+"pt": "Animal de fazenda gordo e rosa.",
+"de": "Dickes rosa Bauernhoftier.",
+"ru": "Толстое розовое домашнее животное.",
+"uk": "Товста рожева свійська тварина."
+},
+"e": "🐖",
+"c": "animals"
+},
+{
+"id": "a1-frog",
+"w": "frog",
+"ipa": "frɔɡ",
+"pos": "n",
+"lvl": "A1",
+"def": "A small green animal that jumps and lives near water.",
+"ex": "A frog is sitting on the leaf.",
+"m": {
+"tr": "kurbağa",
+"es": "rana",
+"pt": "sapo",
+"de": "Frosch",
+"ru": "лягушка",
+"uk": "жаба"
+},
+"d": {
+"tr": "Zıplayan ve suya yakın yaşayan küçük yeşil hayvan.",
+"es": "Animal verde pequeño que salta y vive cerca del agua.",
+"pt": "Animal verde pequeno que pula e vive perto da água.",
+"de": "Kleines grünes Tier, das springt und am Wasser lebt.",
+"ru": "Маленькое зелёное прыгающее животное у воды.",
+"uk": "Маленька зелена тварина, що стрибає біля води."
+},
+"e": "🐸",
+"c": "animals"
+},
+{
+"id": "a1-mouse",
+"w": "mouse",
+"ipa": "maʊs",
+"pos": "n",
+"lvl": "A1",
+"def": "A very small grey animal with a long tail.",
+"ex": "There is a mouse under the table.",
+"m": {
+"tr": "fare",
+"es": "ratón",
+"pt": "rato",
+"de": "Maus",
+"ru": "мышь",
+"uk": "миша"
+},
+"d": {
+"tr": "Uzun kuyruklu çok küçük gri hayvan.",
+"es": "Animal gris muy pequeño con cola larga.",
+"pt": "Animal cinza muito pequeno com rabo comprido.",
+"de": "Sehr kleines graues Tier mit langem Schwanz.",
+"ru": "Очень маленький серый зверёк с длинным хвостом.",
+"uk": "Дуже маленька сіра тваринка з довгим хвостом."
+},
+"e": "🐭",
+"c": "animals"
+},
+{
+"id": "a1-owl",
+"w": "owl",
+"ipa": "aʊl",
+"pos": "n",
+"lvl": "A1",
+"def": "A bird with big eyes that flies at night.",
+"ex": "The owl sleeps in the day.",
+"m": {
+"tr": "baykuş",
+"es": "búho",
+"pt": "coruja",
+"de": "Eule",
+"ru": "сова",
+"uk": "сова"
+},
+"d": {
+"tr": "Geceleri uçan büyük gözlü kuş.",
+"es": "Pájaro de ojos grandes que vuela de noche.",
+"pt": "Ave de olhos grandes que voa à noite.",
+"de": "Vogel mit großen Augen, der nachts fliegt.",
+"ru": "Птица с большими глазами, летающая ночью.",
+"uk": "Птах із великими очима, що літає вночі."
+},
+"e": "🦉",
+"c": "animals"
+},
+{
+"id": "a1-bee",
+"w": "bee",
+"ipa": "bi",
+"pos": "n",
+"lvl": "A1",
+"def": "A yellow and black insect that makes honey.",
+"ex": "A bee is on the flower.",
+"m": {
+"tr": "arı",
+"es": "abeja",
+"pt": "abelha",
+"de": "Biene",
+"ru": "пчела",
+"uk": "бджола"
+},
+"d": {
+"tr": "Bal yapan sarı siyah böcek.",
+"es": "Insecto amarillo y negro que hace miel.",
+"pt": "Inseto amarelo e preto que faz mel.",
+"de": "Gelb-schwarzes Insekt, das Honig macht.",
+"ru": "Жёлто-чёрное насекомое, делающее мёд.",
+"uk": "Жовто-чорна комаха, що робить мед."
+},
+"e": "🐝",
+"c": "animals"
+},
+{
+"id": "a1-butterfly",
+"w": "butterfly",
+"ipa": "ˈbʌt.ər.flaɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "An insect with big colourful wings.",
+"ex": "Look at that beautiful butterfly!",
+"m": {
+"tr": "kelebek",
+"es": "mariposa",
+"pt": "borboleta",
+"de": "Schmetterling",
+"ru": "бабочка",
+"uk": "метелик"
+},
+"d": {
+"tr": "Büyük renkli kanatları olan böcek.",
+"es": "Insecto con alas grandes de colores.",
+"pt": "Inseto com asas grandes e coloridas.",
+"de": "Insekt mit großen bunten Flügeln.",
+"ru": "Насекомое с большими яркими крыльями.",
+"uk": "Комаха з великими яскравими крилами."
+},
+"e": "🦋",
+"c": "animals"
+},
+{
+"id": "a1-ant",
+"w": "ant",
+"ipa": "ænt",
+"pos": "n",
+"lvl": "A1",
+"def": "A very small insect that lives in big groups.",
+"ex": "An ant is carrying a crumb.",
+"m": {
+"tr": "karınca",
+"es": "hormiga",
+"pt": "formiga",
+"de": "Ameise",
+"ru": "муравей",
+"uk": "мураха"
+},
+"d": {
+"tr": "Büyük gruplar halinde yaşayan çok küçük böcek.",
+"es": "Insecto muy pequeño que vive en grandes grupos.",
+"pt": "Inseto muito pequeno que vive em grandes grupos.",
+"de": "Sehr kleines Insekt, das in großen Gruppen lebt.",
+"ru": "Очень маленькое насекомое, живущее большими группами.",
+"uk": "Дуже маленька комаха, що живе великими групами."
+},
+"e": "🐜",
+"c": "animals"
+},
+{
+"id": "a1-wolf",
+"w": "wolf",
+"ipa": "wʊlf",
+"pos": "n",
+"lvl": "A1",
+"def": "A wild animal like a big dog.",
+"ex": "The wolf lives in the forest.",
+"m": {
+"tr": "kurt",
+"es": "lobo",
+"pt": "lobo",
+"de": "Wolf",
+"ru": "волк",
+"uk": "вовк"
+},
+"d": {
+"tr": "Büyük bir köpeğe benzeyen vahşi hayvan.",
+"es": "Animal salvaje parecido a un perro grande.",
+"pt": "Animal selvagem parecido com um cão grande.",
+"de": "Wildes Tier wie ein großer Hund.",
+"ru": "Дикий зверь, похожий на большую собаку.",
+"uk": "Дикий звір, схожий на великого собаку."
+},
+"e": "🐺",
+"c": "animals"
+},
+{
+"id": "a1-fox",
+"w": "fox",
+"ipa": "fɑks",
+"pos": "n",
+"lvl": "A1",
+"def": "A wild orange animal with a big tail.",
+"ex": "A fox came into our garden.",
+"m": {
+"tr": "tilki",
+"es": "zorro",
+"pt": "raposa",
+"de": "Fuchs",
+"ru": "лиса",
+"uk": "лисиця"
+},
+"d": {
+"tr": "Büyük kuyruklu turuncu vahşi hayvan.",
+"es": "Animal salvaje naranja con cola grande.",
+"pt": "Animal selvagem laranja de rabo grande.",
+"de": "Wildes orangefarbenes Tier mit großem Schwanz.",
+"ru": "Дикий рыжий зверь с большим хвостом.",
+"uk": "Дикий рудий звір із великим хвостом."
+},
+"e": "🦊",
+"c": "animals"
+},
+{
+"id": "a1-giraffe",
+"w": "giraffe",
+"ipa": "dʒəˈræf",
+"pos": "n",
+"lvl": "A1",
+"def": "A tall African animal with a very long neck.",
+"ex": "The giraffe eats leaves from tall trees.",
+"m": {
+"tr": "zürafa",
+"es": "jirafa",
+"pt": "girafa",
+"de": "Giraffe",
+"ru": "жираф",
+"uk": "жирафа"
+},
+"d": {
+"tr": "Çok uzun boyunlu, uzun Afrika hayvanı.",
+"es": "Animal africano alto con el cuello muy largo.",
+"pt": "Animal africano alto de pescoço muito comprido.",
+"de": "Großes afrikanisches Tier mit sehr langem Hals.",
+"ru": "Высокое африканское животное с длинной шеей.",
+"uk": "Висока африканська тварина з довгою шиєю."
+},
+"e": "🦒",
+"c": "animals"
+},
+{
+"id": "a1-zebra",
+"w": "zebra",
+"ipa": "ˈzi.brə",
+"pos": "n",
+"lvl": "A1",
+"def": "An African animal like a horse with black and white lines.",
+"ex": "The zebra has black and white stripes.",
+"m": {
+"tr": "zebra",
+"es": "cebra",
+"pt": "zebra",
+"de": "Zebra",
+"ru": "зебра",
+"uk": "зебра"
+},
+"d": {
+"tr": "Siyah beyaz çizgili, ata benzeyen Afrika hayvanı.",
+"es": "Animal africano como un caballo con rayas blancas y negras.",
+"pt": "Animal africano como um cavalo com listras pretas e brancas.",
+"de": "Afrikanisches Tier wie ein Pferd mit Streifen.",
+"ru": "Африканское животное, похожее на лошадь, в полоску.",
+"uk": "Африканська тварина, схожа на коня, у смужку."
+},
+"e": "🦓",
+"c": "animals"
+},
+{
+"id": "a1-dolphin",
+"w": "dolphin",
+"ipa": "ˈdɑl.fɪn",
+"pos": "n",
+"lvl": "A1",
+"def": "A clever grey animal that lives in the sea.",
+"ex": "We saw a dolphin from the boat.",
+"m": {
+"tr": "yunus",
+"es": "delfín",
+"pt": "golfinho",
+"de": "Delfin",
+"ru": "дельфин",
+"uk": "дельфін"
+},
+"d": {
+"tr": "Denizde yaşayan zeki gri hayvan.",
+"es": "Animal gris inteligente que vive en el mar.",
+"pt": "Animal cinza inteligente que vive no mar.",
+"de": "Kluges graues Tier, das im Meer lebt.",
+"ru": "Умное серое животное, живущее в море.",
+"uk": "Розумна сіра тварина, що живе в морі."
+},
+"e": "🐬",
+"c": "animals"
+},
+{
+"id": "a1-shark",
+"w": "shark",
+"ipa": "ʃɑrk",
+"pos": "n",
+"lvl": "A1",
+"def": "A big sea fish with sharp teeth.",
+"ex": "The shark swims fast.",
+"m": {
+"tr": "köpekbalığı",
+"es": "tiburón",
+"pt": "tubarão",
+"de": "Hai",
+"ru": "акула",
+"uk": "акула"
+},
+"d": {
+"tr": "Keskin dişleri olan büyük deniz balığı.",
+"es": "Pez grande del mar con dientes afilados.",
+"pt": "Peixe grande do mar com dentes afiados.",
+"de": "Großer Meeresfisch mit scharfen Zähnen.",
+"ru": "Большая морская рыба с острыми зубами.",
+"uk": "Велика морська риба з гострими зубами."
+},
+"e": "🦈",
+"c": "animals"
+},
+{
+"id": "a1-whale",
+"w": "whale",
+"ipa": "weɪl",
+"pos": "n",
+"lvl": "A1",
+"def": "The biggest animal in the sea.",
+"ex": "A whale is bigger than a bus.",
+"m": {
+"tr": "balina",
+"es": "ballena",
+"pt": "baleia",
+"de": "Wal",
+"ru": "кит",
+"uk": "кит"
+},
+"d": {
+"tr": "Denizdeki en büyük hayvan.",
+"es": "El animal más grande del mar.",
+"pt": "O maior animal do mar.",
+"de": "Das größte Tier im Meer.",
+"ru": "Самое большое животное в море.",
+"uk": "Найбільша тварина в морі."
+},
+"e": "🐋",
+"c": "animals"
+},
+{
+"id": "a1-turtle",
+"w": "turtle",
+"ipa": "ˈtɜr.təl",
+"pos": "n",
+"lvl": "A1",
+"def": "An animal with a hard shell on its back.",
+"ex": "The turtle walks very slowly.",
+"m": {
+"tr": "kaplumbağa",
+"es": "tortuga",
+"pt": "tartaruga",
+"de": "Schildkröte",
+"ru": "черепаха",
+"uk": "черепаха"
+},
+"d": {
+"tr": "Sırtında sert kabuk olan hayvan.",
+"es": "Animal con un caparazón duro en la espalda.",
+"pt": "Animal com um casco duro nas costas.",
+"de": "Tier mit hartem Panzer auf dem Rücken.",
+"ru": "Животное с твёрдым панцирем на спине.",
+"uk": "Тварина з твердим панцирем на спині."
+},
+"e": "🐢",
+"c": "animals"
+},
+{
+"id": "a1-back",
+"w": "back",
+"ipa": "bæk",
+"pos": "n",
+"lvl": "A1",
+"def": "The part of your body behind you, from your neck to your bottom.",
+"ex": "My back hurts after work.",
+"m": {
+"tr": "sırt",
+"es": "espalda",
+"pt": "costas",
+"de": "Rücken",
+"ru": "спина",
+"uk": "спина"
+},
+"d": {
+"tr": "Vücudun boyundan beline kadar arka kısmı.",
+"es": "La parte de atrás del cuerpo, del cuello a la cintura.",
+"pt": "A parte de trás do corpo, do pescoço à cintura.",
+"de": "Hinterer Teil des Körpers vom Hals bis zur Hüfte.",
+"ru": "Задняя часть тела от шеи до поясницы.",
+"uk": "Задня частина тіла від шиї до попереку."
+},
+"e": "🔙",
+"c": "body"
+},
+{
+"id": "a1-toe",
+"w": "toe",
+"ipa": "toʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "One of the five small parts at the end of your foot.",
+"ex": "I hurt my toe on the door.",
+"m": {
+"tr": "ayak parmağı",
+"es": "dedo del pie",
+"pt": "dedo do pé",
+"de": "Zeh",
+"ru": "палец ноги",
+"uk": "палець ноги"
+},
+"d": {
+"tr": "Ayağın ucundaki beş küçük parçadan biri.",
+"es": "Una de las cinco partes pequeñas al final del pie.",
+"pt": "Uma das cinco partes pequenas na ponta do pé.",
+"de": "Einer der fünf kleinen Teile am Ende des Fußes.",
+"ru": "Один из пяти маленьких пальцев на ноге.",
+"uk": "Один із п'яти маленьких пальців на нозі."
+},
+"e": "🦶",
+"c": "body"
+},
+{
+"id": "a1-thumb",
+"w": "thumb",
+"ipa": "θʌm",
+"pos": "n",
+"lvl": "A1",
+"def": "The short thick finger on the side of your hand.",
+"ex": "He gave me a thumbs up.",
+"m": {
+"tr": "başparmak",
+"es": "pulgar",
+"pt": "polegar",
+"de": "Daumen",
+"ru": "большой палец",
+"uk": "великий палець"
+},
+"d": {
+"tr": "Elin yanındaki kısa kalın parmak.",
+"es": "El dedo corto y grueso al lado de la mano.",
+"pt": "O dedo curto e grosso do lado da mão.",
+"de": "Der kurze dicke Finger an der Seite der Hand.",
+"ru": "Короткий толстый палец сбоку руки.",
+"uk": "Короткий товстий палець збоку руки."
+},
+"e": "👍",
+"c": "body"
+},
+{
+"id": "a1-lip",
+"w": "lip",
+"ipa": "lɪp",
+"pos": "n",
+"lvl": "A1",
+"def": "One of the two soft edges of your mouth.",
+"ex": "My lips are dry in winter.",
+"m": {
+"tr": "dudak",
+"es": "labio",
+"pt": "lábio",
+"de": "Lippe",
+"ru": "губа",
+"uk": "губа"
+},
+"d": {
+"tr": "Ağzın iki yumuşak kenarından biri.",
+"es": "Uno de los dos bordes blandos de la boca.",
+"pt": "Uma das duas bordas macias da boca.",
+"de": "Einer der beiden weichen Ränder des Mundes.",
+"ru": "Один из двух мягких краёв рта.",
+"uk": "Один із двох м'яких країв рота."
+},
+"e": "👄",
+"c": "body"
+},
+{
+"id": "a1-tongue",
+"w": "tongue",
+"ipa": "tʌŋ",
+"pos": "n",
+"lvl": "A1",
+"def": "The soft part inside your mouth that you taste with.",
+"ex": "The soup burned my tongue.",
+"m": {
+"tr": "dil (organ)",
+"es": "lengua (órgano)",
+"pt": "língua (órgão)",
+"de": "Zunge",
+"ru": "язык (орган)",
+"uk": "язик (орган)"
+},
+"d": {
+"tr": "Ağzın içinde tat aldığın yumuşak organ.",
+"es": "La parte blanda dentro de la boca con la que saboreas.",
+"pt": "A parte macia dentro da boca com que você sente o sabor.",
+"de": "Weicher Teil im Mund, mit dem man schmeckt.",
+"ru": "Мягкий орган во рту, которым чувствуешь вкус.",
+"uk": "М'який орган у роті, яким відчуваєш смак."
+},
+"e": "👅",
+"c": "body"
+},
+{
+"id": "a1-chin",
+"w": "chin",
+"ipa": "tʃɪn",
+"pos": "n",
+"lvl": "A1",
+"def": "The part of your face below your mouth.",
+"ex": "He has a small scar on his chin.",
+"m": {
+"tr": "çene ucu",
+"es": "barbilla",
+"pt": "queixo",
+"de": "Kinn",
+"ru": "подбородок",
+"uk": "підборіддя"
+},
+"d": {
+"tr": "Yüzün ağzın altındaki kısmı.",
+"es": "La parte de la cara debajo de la boca.",
+"pt": "A parte do rosto abaixo da boca.",
+"de": "Teil des Gesichts unter dem Mund.",
+"ru": "Часть лица под ртом.",
+"uk": "Частина обличчя під ротом."
+},
+"e": "🧔",
+"c": "body"
+},
+{
+"id": "a1-cheek",
+"w": "cheek",
+"ipa": "tʃik",
+"pos": "n",
+"lvl": "A1",
+"def": "The soft part of your face below your eye.",
+"ex": "She kissed me on the cheek.",
+"m": {
+"tr": "yanak",
+"es": "mejilla",
+"pt": "bochecha",
+"de": "Wange",
+"ru": "щека",
+"uk": "щока"
+},
+"d": {
+"tr": "Yüzün gözün altındaki yumuşak kısmı.",
+"es": "La parte blanda de la cara bajo el ojo.",
+"pt": "A parte macia do rosto abaixo do olho.",
+"de": "Weicher Teil des Gesichts unter dem Auge.",
+"ru": "Мягкая часть лица под глазом.",
+"uk": "М'яка частина обличчя під оком."
+},
+"e": "😊",
+"c": "body"
+},
+{
+"id": "a1-eyebrow",
+"w": "eyebrow",
+"ipa": "ˈaɪ.braʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "The line of hair above your eye.",
+"ex": "She raised her eyebrows in surprise.",
+"m": {
+"tr": "kaş",
+"es": "ceja",
+"pt": "sobrancelha",
+"de": "Augenbraue",
+"ru": "бровь",
+"uk": "брова"
+},
+"d": {
+"tr": "Gözün üstündeki kıl çizgisi.",
+"es": "La línea de pelo encima del ojo.",
+"pt": "A linha de pelos acima do olho.",
+"de": "Die Haarlinie über dem Auge.",
+"ru": "Полоска волос над глазом.",
+"uk": "Смужка волосся над оком."
+},
+"e": "🤨",
+"c": "body"
+},
+{
+"id": "a1-chest",
+"w": "chest",
+"ipa": "tʃest",
+"pos": "n",
+"lvl": "A1",
+"def": "The front part of your body between your neck and stomach.",
+"ex": "He has a pain in his chest.",
+"m": {
+"tr": "göğüs",
+"es": "pecho",
+"pt": "peito",
+"de": "Brust",
+"ru": "грудь",
+"uk": "груди"
+},
+"d": {
+"tr": "Vücudun boyun ile karın arasındaki ön kısmı.",
+"es": "La parte delantera del cuerpo entre el cuello y el vientre.",
+"pt": "A parte da frente do corpo entre o pescoço e a barriga.",
+"de": "Vorderer Körperteil zwischen Hals und Bauch.",
+"ru": "Передняя часть тела между шеей и животом.",
+"uk": "Передня частина тіла між шиєю та животом."
+},
+"e": "🫁",
+"c": "body"
+},
+{
+"id": "a1-body",
+"w": "body",
+"ipa": "ˈbɑd.i",
+"pos": "n",
+"lvl": "A1",
+"def": "All of a person or an animal.",
+"ex": "Exercise is good for your body.",
+"m": {
+"tr": "vücut",
+"es": "cuerpo",
+"pt": "corpo",
+"de": "Körper",
+"ru": "тело",
+"uk": "тіло"
+},
+"d": {
+"tr": "Bir insanın ya da hayvanın tamamı.",
+"es": "Todo el conjunto de una persona o un animal.",
+"pt": "Todo o conjunto de uma pessoa ou animal.",
+"de": "Der ganze Mensch oder das ganze Tier.",
+"ru": "Весь человек или животное целиком.",
+"uk": "Уся людина чи тварина цілком."
+},
+"e": "🧍",
+"c": "body"
+},
+{
+"id": "a1-blood",
+"w": "blood",
+"ipa": "blʌd",
+"pos": "n",
+"lvl": "A1",
+"def": "The red liquid inside your body.",
+"ex": "There was blood on his finger.",
+"m": {
+"tr": "kan",
+"es": "sangre",
+"pt": "sangue",
+"de": "Blut",
+"ru": "кровь",
+"uk": "кров"
+},
+"d": {
+"tr": "Vücudunun içindeki kırmızı sıvı.",
+"es": "El líquido rojo dentro del cuerpo.",
+"pt": "O líquido vermelho dentro do corpo.",
+"de": "Die rote Flüssigkeit im Körper.",
+"ru": "Красная жидкость внутри тела.",
+"uk": "Червона рідина всередині тіла."
+},
+"e": "🩸",
+"c": "body"
+},
+{
+"id": "a1-bone",
+"w": "bone",
+"ipa": "boʊn",
+"pos": "n",
+"lvl": "A1",
+"def": "One of the hard white parts inside your body.",
+"ex": "He broke a bone in his arm.",
+"m": {
+"tr": "kemik",
+"es": "hueso",
+"pt": "osso",
+"de": "Knochen",
+"ru": "кость",
+"uk": "кістка"
+},
+"d": {
+"tr": "Vücudunun içindeki sert beyaz parçalardan biri.",
+"es": "Una de las partes duras y blancas dentro del cuerpo.",
+"pt": "Uma das partes duras e brancas dentro do corpo.",
+"de": "Einer der harten weißen Teile im Körper.",
+"ru": "Одна из твёрдых белых частей внутри тела.",
+"uk": "Одна з твердих білих частин усередині тіла."
+},
+"e": "🦴",
+"c": "body"
+},
+{
+"id": "a1-beard",
+"w": "beard",
+"ipa": "bɪrd",
+"pos": "n",
+"lvl": "A1",
+"def": "Hair that grows on a man's chin and face.",
+"ex": "My grandfather has a long white beard.",
+"m": {
+"tr": "sakal",
+"es": "barba",
+"pt": "barba",
+"de": "Bart",
+"ru": "борода",
+"uk": "борода"
+},
+"d": {
+"tr": "Erkeğin çenesinde ve yüzünde çıkan kıl.",
+"es": "Pelo que crece en la barbilla y la cara de un hombre.",
+"pt": "Pelos que crescem no queixo e rosto de um homem.",
+"de": "Haare, die am Kinn eines Mannes wachsen.",
+"ru": "Волосы на подбородке и лице мужчины.",
+"uk": "Волосся на підборідді й обличчі чоловіка."
+},
+"e": "🧔‍♂️",
+"c": "body"
+},
+{
+"id": "a1-supermarket",
+"w": "supermarket",
+"ipa": "ˈsu.pər.mɑr.kɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "A big shop that sells food and things for the home.",
+"ex": "I buy milk at the supermarket.",
+"m": {
+"tr": "süpermarket",
+"es": "supermercado",
+"pt": "supermercado",
+"de": "Supermarkt",
+"ru": "супермаркет",
+"uk": "супермаркет"
+},
+"d": {
+"tr": "Yiyecek ve ev eşyası satan büyük dükkân.",
+"es": "Tienda grande que vende comida y cosas para la casa.",
+"pt": "Loja grande que vende comida e coisas para a casa.",
+"de": "Großes Geschäft für Essen und Haushaltsdinge.",
+"ru": "Большой магазин с едой и товарами для дома.",
+"uk": "Великий магазин з їжею та товарами для дому."
+},
+"e": "🛒",
+"c": "city"
+},
+{
+"id": "a1-bakery",
+"w": "bakery",
+"ipa": "ˈbeɪ.kər.i",
+"pos": "n",
+"lvl": "A1",
+"def": "A shop that makes and sells bread and cakes.",
+"ex": "The bakery opens at seven.",
+"m": {
+"tr": "fırın (dükkân)",
+"es": "panadería",
+"pt": "padaria",
+"de": "Bäckerei",
+"ru": "пекарня",
+"uk": "пекарня"
+},
+"d": {
+"tr": "Ekmek ve pasta yapıp satan dükkân.",
+"es": "Tienda que hace y vende pan y pasteles.",
+"pt": "Loja que faz e vende pão e bolos.",
+"de": "Laden, der Brot und Kuchen backt und verkauft.",
+"ru": "Магазин, где пекут и продают хлеб и торты.",
+"uk": "Магазин, де печуть і продають хліб і торти."
+},
+"e": "🥐",
+"c": "city"
+},
+{
+"id": "a1-church",
+"w": "church",
+"ipa": "tʃɜrtʃ",
+"pos": "n",
+"lvl": "A1",
+"def": "A building where Christians pray.",
+"ex": "There is an old church in the square.",
+"m": {
+"tr": "kilise",
+"es": "iglesia",
+"pt": "igreja",
+"de": "Kirche",
+"ru": "церковь",
+"uk": "церква"
+},
+"d": {
+"tr": "Hristiyanların dua ettiği bina.",
+"es": "Edificio donde rezan los cristianos.",
+"pt": "Prédio onde os cristãos rezam.",
+"de": "Gebäude, in dem Christen beten.",
+"ru": "Здание, где молятся христиане.",
+"uk": "Будівля, де моляться християни."
+},
+"e": "⛪",
+"c": "city"
+},
+{
+"id": "a1-mosque",
+"w": "mosque",
+"ipa": "mɑsk",
+"pos": "n",
+"lvl": "A1",
+"def": "A building where Muslims pray.",
+"ex": "The mosque is next to the market.",
+"m": {
+"tr": "cami",
+"es": "mezquita",
+"pt": "mesquita",
+"de": "Moschee",
+"ru": "мечеть",
+"uk": "мечеть"
+},
+"d": {
+"tr": "Müslümanların namaz kıldığı bina.",
+"es": "Edificio donde rezan los musulmanes.",
+"pt": "Prédio onde os muçulmanos rezam.",
+"de": "Gebäude, in dem Muslime beten.",
+"ru": "Здание, где молятся мусульмане.",
+"uk": "Будівля, де моляться мусульмани."
+},
+"e": "🕌",
+"c": "city"
+},
+{
+"id": "a1-shopping-centre",
+"w": "shopping centre",
+"ipa": "ˈʃɑp.ɪŋ ˌsen.tər",
+"pos": "n",
+"lvl": "A1",
+"def": "A big building with many shops inside.",
+"ex": "Let's meet at the shopping centre.",
+"m": {
+"tr": "alışveriş merkezi",
+"es": "centro comercial",
+"pt": "shopping",
+"de": "Einkaufszentrum",
+"ru": "торговый центр",
+"uk": "торговий центр"
+},
+"d": {
+"tr": "İçinde birçok dükkân olan büyük bina.",
+"es": "Edificio grande con muchas tiendas dentro.",
+"pt": "Prédio grande com muitas lojas dentro.",
+"de": "Großes Gebäude mit vielen Geschäften.",
+"ru": "Большое здание со множеством магазинов.",
+"uk": "Велика будівля з багатьма магазинами."
+},
+"e": "🏬",
+"c": "city"
+},
+{
+"id": "a1-traffic-lights",
+"w": "traffic lights",
+"ipa": "ˈtræf.ɪk ˌlaɪts",
+"pos": "n",
+"lvl": "A1",
+"def": "Red, yellow and green lights that control cars.",
+"ex": "Turn left at the traffic lights.",
+"m": {
+"tr": "trafik ışıkları",
+"es": "semáforo",
+"pt": "semáforo",
+"de": "Ampel",
+"ru": "светофор",
+"uk": "світлофор"
+},
+"d": {
+"tr": "Arabaları yöneten kırmızı, sarı ve yeşil ışıklar.",
+"es": "Luces roja, amarilla y verde que controlan los coches.",
+"pt": "Luzes vermelha, amarela e verde que controlam os carros.",
+"de": "Rote, gelbe und grüne Lichter für Autos.",
+"ru": "Красный, жёлтый и зелёный сигналы для машин.",
+"uk": "Червоне, жовте й зелене світло для машин."
+},
+"e": "🚦",
+"c": "city"
+},
+{
+"id": "a1-corner",
+"w": "corner",
+"ipa": "ˈkɔr.nər",
+"pos": "n",
+"lvl": "A1",
+"def": "The place where two streets meet.",
+"ex": "The café is on the corner.",
+"m": {
+"tr": "köşe",
+"es": "esquina",
+"pt": "esquina",
+"de": "Ecke",
+"ru": "угол",
+"uk": "ріг, кут"
+},
+"d": {
+"tr": "İki sokağın birleştiği yer.",
+"es": "El lugar donde se juntan dos calles.",
+"pt": "O lugar onde duas ruas se encontram.",
+"de": "Die Stelle, wo sich zwei Straßen treffen.",
+"ru": "Место, где сходятся две улицы.",
+"uk": "Місце, де сходяться дві вулиці."
+},
+"e": "📐",
+"c": "city"
+},
+{
+"id": "a1-town",
+"w": "town",
+"ipa": "taʊn",
+"pos": "n",
+"lvl": "A1",
+"def": "A place with many houses, bigger than a village.",
+"ex": "I live in a small town.",
+"m": {
+"tr": "kasaba",
+"es": "pueblo (grande)",
+"pt": "cidade pequena",
+"de": "Kleinstadt",
+"ru": "городок",
+"uk": "містечко"
+},
+"d": {
+"tr": "Köyden büyük, birçok evi olan yer.",
+"es": "Lugar con muchas casas, más grande que una aldea.",
+"pt": "Lugar com muitas casas, maior que uma vila.",
+"de": "Ort mit vielen Häusern, größer als ein Dorf.",
+"ru": "Место со многими домами, больше деревни.",
+"uk": "Місце з багатьма будинками, більше за село."
+},
+"e": "🏘️",
+"c": "city"
+},
+{
+"id": "a1-village",
+"w": "village",
+"ipa": "ˈvɪl.ɪdʒ",
+"pos": "n",
+"lvl": "A1",
+"def": "A very small town in the country.",
+"ex": "My grandparents live in a village.",
+"m": {
+"tr": "köy",
+"es": "aldea",
+"pt": "aldeia",
+"de": "Dorf",
+"ru": "деревня",
+"uk": "село"
+},
+"d": {
+"tr": "Kırsalda çok küçük yerleşim yeri.",
+"es": "Pueblo muy pequeño en el campo.",
+"pt": "Povoado muito pequeno no campo.",
+"de": "Sehr kleiner Ort auf dem Land.",
+"ru": "Очень маленькое поселение в сельской местности.",
+"uk": "Дуже мале поселення в сільській місцевості."
+},
+"e": "🛖",
+"c": "city"
+},
+{
+"id": "a1-theatre",
+"w": "theatre",
+"ipa": "ˈθi.ə.t̬ər",
+"pos": "n",
+"lvl": "A1",
+"def": "A building where you watch plays.",
+"ex": "We went to the theatre on Saturday.",
+"m": {
+"tr": "tiyatro",
+"es": "teatro",
+"pt": "teatro",
+"de": "Theater",
+"ru": "театр",
+"uk": "театр"
+},
+"d": {
+"tr": "Oyun izlediğin bina.",
+"es": "Edificio donde ves obras de teatro.",
+"pt": "Prédio onde você assiste a peças.",
+"de": "Gebäude, in dem man Theaterstücke sieht.",
+"ru": "Здание, где смотрят спектакли.",
+"uk": "Будівля, де дивляться вистави."
+},
+"e": "🎭",
+"c": "city"
+},
+{
+"id": "a1-car-park",
+"w": "car park",
+"ipa": "ˈkɑr ˌpɑrk",
+"pos": "n",
+"lvl": "A1",
+"def": "A place where you leave your car.",
+"ex": "The car park is full.",
+"m": {
+"tr": "otopark",
+"es": "aparcamiento",
+"pt": "estacionamento",
+"de": "Parkplatz",
+"ru": "парковка",
+"uk": "парковка"
+},
+"d": {
+"tr": "Arabanı bıraktığın yer.",
+"es": "Sitio donde dejas el coche.",
+"pt": "Lugar onde você deixa o carro.",
+"de": "Ort, an dem man das Auto abstellt.",
+"ru": "Место, где оставляют машину.",
+"uk": "Місце, де залишають машину."
+},
+"e": "🅿️",
+"c": "city"
+},
+{
+"id": "a1-road",
+"w": "road",
+"ipa": "roʊd",
+"pos": "n",
+"lvl": "A1",
+"def": "A wide way for cars between places.",
+"ex": "Be careful when you cross the road.",
+"m": {
+"tr": "yol",
+"es": "carretera",
+"pt": "estrada",
+"de": "Straße (Landstraße)",
+"ru": "дорога",
+"uk": "дорога"
+},
+"d": {
+"tr": "Yerler arasında arabalar için geniş yol.",
+"es": "Camino ancho para coches entre lugares.",
+"pt": "Caminho largo para carros entre lugares.",
+"de": "Breiter Weg für Autos zwischen Orten.",
+"ru": "Широкий путь для машин между местами.",
+"uk": "Широкий шлях для машин між місцями."
+},
+"e": "🛣️",
+"c": "city"
+},
+{
+"id": "a1-bookshop",
+"w": "bookshop",
+"ipa": "ˈbʊk.ʃɑp",
+"pos": "n",
+"lvl": "A1",
+"def": "A shop that sells books.",
+"ex": "I bought a dictionary at the bookshop.",
+"m": {
+"tr": "kitapçı",
+"es": "librería",
+"pt": "livraria",
+"de": "Buchhandlung",
+"ru": "книжный магазин",
+"uk": "книгарня"
+},
+"d": {
+"tr": "Kitap satan dükkân.",
+"es": "Tienda que vende libros.",
+"pt": "Loja que vende livros.",
+"de": "Laden, der Bücher verkauft.",
+"ru": "Магазин, где продают книги.",
+"uk": "Магазин, де продають книжки."
+},
+"e": "📚",
+"c": "city"
+},
+{
+"id": "a1-toy-shop",
+"w": "toy shop",
+"ipa": "ˈtɔɪ ˌʃɑp",
+"pos": "n",
+"lvl": "A1",
+"def": "A shop that sells toys.",
+"ex": "The children love the toy shop.",
+"m": {
+"tr": "oyuncakçı",
+"es": "juguetería",
+"pt": "loja de brinquedos",
+"de": "Spielzeugladen",
+"ru": "магазин игрушек",
+"uk": "магазин іграшок"
+},
+"d": {
+"tr": "Oyuncak satan dükkân.",
+"es": "Tienda que vende juguetes.",
+"pt": "Loja que vende brinquedos.",
+"de": "Laden, der Spielzeug verkauft.",
+"ru": "Магазин, где продают игрушки.",
+"uk": "Магазин, де продають іграшки."
+},
+"e": "🧸",
+"c": "city"
+},
+{
+"id": "a1-flat",
+"w": "flat",
+"ipa": "flæt",
+"pos": "n",
+"lvl": "A1",
+"def": "A home on one floor of a big building.",
+"ex": "We live in a flat on the third floor.",
+"m": {
+"tr": "daire",
+"es": "piso",
+"pt": "apartamento",
+"de": "Wohnung",
+"ru": "квартира",
+"uk": "квартира"
+},
+"d": {
+"tr": "Büyük bir binanın bir katındaki ev.",
+"es": "Vivienda en una planta de un edificio grande.",
+"pt": "Moradia num andar de um prédio grande.",
+"de": "Wohnung auf einer Etage eines großen Hauses.",
+"ru": "Жильё на одном этаже большого дома.",
+"uk": "Житло на одному поверсі великого будинку."
+},
+"e": "🏢",
+"c": "city"
+},
+{
+"id": "a1-fire-station",
+"w": "fire station",
+"ipa": "ˈfaɪr ˌsteɪ.ʃən",
+"pos": "n",
+"lvl": "A1",
+"def": "A building where firefighters and fire engines wait.",
+"ex": "The fire station is near the school.",
+"m": {
+"tr": "itfaiye binası",
+"es": "estación de bomberos",
+"pt": "quartel de bombeiros",
+"de": "Feuerwache",
+"ru": "пожарная часть",
+"uk": "пожежна частина"
+},
+"d": {
+"tr": "İtfaiyecilerin ve itfaiye araçlarının beklediği bina.",
+"es": "Edificio donde esperan los bomberos y sus camiones.",
+"pt": "Prédio onde ficam os bombeiros e seus caminhões.",
+"de": "Gebäude, in dem Feuerwehrleute und -wagen warten.",
+"ru": "Здание, где дежурят пожарные и машины.",
+"uk": "Будівля, де чергують пожежники й машини."
+},
+"e": "🚒",
+"c": "city"
+},
+{
+"id": "a1-post-box",
+"w": "post box",
+"ipa": "ˈpoʊst ˌbɑks",
+"pos": "n",
+"lvl": "A1",
+"def": "A box in the street where you put letters.",
+"ex": "Put the letter in the post box.",
+"m": {
+"tr": "posta kutusu",
+"es": "buzón",
+"pt": "caixa de correio",
+"de": "Briefkasten",
+"ru": "почтовый ящик",
+"uk": "поштова скринька"
+},
+"d": {
+"tr": "Sokakta mektupları attığın kutu.",
+"es": "Caja en la calle donde echas las cartas.",
+"pt": "Caixa na rua onde você coloca as cartas.",
+"de": "Kasten auf der Straße für Briefe.",
+"ru": "Ящик на улице для писем.",
+"uk": "Скринька на вулиці для листів."
+},
+"e": "📮",
+"c": "city"
+},
+{
+"id": "a1-pyjamas",
+"w": "pyjamas",
+"ipa": "pəˈdʒɑ.məz",
+"pos": "n",
+"lvl": "A1",
+"def": "Soft clothes you wear in bed.",
+"ex": "The kids are in their pyjamas.",
+"m": {
+"tr": "pijama",
+"es": "pijama",
+"pt": "pijama",
+"de": "Schlafanzug",
+"ru": "пижама",
+"uk": "піжама"
+},
+"d": {
+"tr": "Yatakta giydiğin yumuşak kıyafetler.",
+"es": "Ropa suave que llevas en la cama.",
+"pt": "Roupa macia que se usa na cama.",
+"de": "Weiche Kleidung, die man im Bett trägt.",
+"ru": "Мягкая одежда для сна.",
+"uk": "М'який одяг для сну."
+},
+"e": "🛌",
+"c": "clothes"
+},
+{
+"id": "a1-t-shirt",
+"w": "T-shirt",
+"ipa": "ˈti.ʃɜrt",
+"pos": "n",
+"lvl": "A1",
+"def": "A simple cotton top with short sleeves.",
+"ex": "He is wearing a white T-shirt.",
+"m": {
+"tr": "tişört",
+"es": "camiseta",
+"pt": "camiseta",
+"de": "T-Shirt",
+"ru": "футболка",
+"uk": "футболка"
+},
+"d": {
+"tr": "Kısa kollu basit pamuklu üst.",
+"es": "Prenda de algodón sencilla de manga corta.",
+"pt": "Peça simples de algodão com manga curta.",
+"de": "Einfaches Baumwolloberteil mit kurzen Ärmeln.",
+"ru": "Простая хлопковая кофта с коротким рукавом.",
+"uk": "Проста бавовняна кофта з коротким рукавом."
+},
+"e": "👕",
+"c": "clothes"
+},
+{
+"id": "a1-shorts",
+"w": "shorts",
+"ipa": "ʃɔrts",
+"pos": "n",
+"lvl": "A1",
+"def": "Short trousers that stop above the knee.",
+"ex": "I wear shorts in summer.",
+"m": {
+"tr": "şort",
+"es": "pantalón corto",
+"pt": "bermuda, shorts",
+"de": "kurze Hose",
+"ru": "шорты",
+"uk": "шорти"
+},
+"d": {
+"tr": "Dizin üstünde biten kısa pantolon.",
+"es": "Pantalón corto que acaba encima de la rodilla.",
+"pt": "Calça curta que termina acima do joelho.",
+"de": "Hose, die über dem Knie endet.",
+"ru": "Короткие штаны выше колена.",
+"uk": "Короткі штани вище коліна."
+},
+"e": "🩳",
+"c": "clothes"
+},
+{
+"id": "a1-cap",
+"w": "cap",
+"ipa": "kæp",
+"pos": "n",
+"lvl": "A1",
+"def": "A soft hat with a hard part at the front.",
+"ex": "He always wears a baseball cap.",
+"m": {
+"tr": "kep, şapka (siperli)",
+"es": "gorra",
+"pt": "boné",
+"de": "Kappe",
+"ru": "кепка",
+"uk": "кепка"
+},
+"d": {
+"tr": "Önünde sert kısmı olan yumuşak şapka.",
+"es": "Sombrero blando con visera delante.",
+"pt": "Chapéu macio com aba na frente.",
+"de": "Weiche Mütze mit Schirm vorne.",
+"ru": "Мягкая шапка с козырьком.",
+"uk": "М'яка шапка з козирком."
+},
+"e": "🧢",
+"c": "clothes"
+},
+{
+"id": "a1-trainers",
+"w": "trainers",
+"ipa": "ˈtreɪ.nərz",
+"pos": "n",
+"lvl": "A1",
+"def": "Shoes for sport or walking.",
+"ex": "I need new trainers for the gym.",
+"m": {
+"tr": "spor ayakkabı",
+"es": "zapatillas de deporte",
+"pt": "tênis",
+"de": "Turnschuhe",
+"ru": "кроссовки",
+"uk": "кросівки"
+},
+"d": {
+"tr": "Spor ya da yürüyüş için ayakkabı.",
+"es": "Zapatos para hacer deporte o caminar.",
+"pt": "Calçados para esporte ou caminhada.",
+"de": "Schuhe für Sport oder zum Gehen.",
+"ru": "Обувь для спорта или прогулок.",
+"uk": "Взуття для спорту чи прогулянок."
+},
+"e": "👟",
+"c": "clothes"
+},
+{
+"id": "a1-sandals",
+"w": "sandals",
+"ipa": "ˈsæn.dəlz",
+"pos": "n",
+"lvl": "A1",
+"def": "Open summer shoes with straps.",
+"ex": "She wears sandals at the beach.",
+"m": {
+"tr": "sandalet",
+"es": "sandalias",
+"pt": "sandálias",
+"de": "Sandalen",
+"ru": "сандалии",
+"uk": "сандалі"
+},
+"d": {
+"tr": "Kayışlı açık yazlık ayakkabı.",
+"es": "Zapatos abiertos de verano con tiras.",
+"pt": "Calçados abertos de verão com tiras.",
+"de": "Offene Sommerschuhe mit Riemen.",
+"ru": "Открытая летняя обувь с ремешками.",
+"uk": "Відкрите літнє взуття з ремінцями."
+},
+"e": "🩴",
+"c": "clothes"
+},
+{
+"id": "a1-pocket",
+"w": "pocket",
+"ipa": "ˈpɑk.ɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "A small bag sewn into clothes for keeping things.",
+"ex": "My phone is in my pocket.",
+"m": {
+"tr": "cep",
+"es": "bolsillo",
+"pt": "bolso (da roupa)",
+"de": "Tasche (an Kleidung)",
+"ru": "карман",
+"uk": "кишеня"
+},
+"d": {
+"tr": "Eşya koymak için kıyafete dikilmiş küçük torba.",
+"es": "Bolsa pequeña cosida en la ropa para guardar cosas.",
+"pt": "Bolsinho costurado na roupa para guardar coisas.",
+"de": "In Kleidung genähtes Fach für Dinge.",
+"ru": "Мешочек в одежде для вещей.",
+"uk": "Мішечок в одязі для речей."
+},
+"e": "👖",
+"c": "clothes"
+},
+{
+"id": "a1-button",
+"w": "button",
+"ipa": "ˈbʌt.ən",
+"pos": "n",
+"lvl": "A1",
+"def": "A small round thing that closes a shirt or coat.",
+"ex": "A button fell off my coat.",
+"m": {
+"tr": "düğme",
+"es": "botón",
+"pt": "botão",
+"de": "Knopf",
+"ru": "пуговица",
+"uk": "ґудзик"
+},
+"d": {
+"tr": "Gömleği ya da paltoyu kapatan küçük yuvarlak parça.",
+"es": "Cosa pequeña y redonda que cierra una camisa o abrigo.",
+"pt": "Pequena peça redonda que fecha camisa ou casaco.",
+"de": "Kleines rundes Teil, das Hemd oder Mantel schließt.",
+"ru": "Маленькая круглая застёжка на одежде.",
+"uk": "Маленька кругла застібка на одязі."
+},
+"e": "🔘",
+"c": "clothes"
+},
+{
+"id": "a1-umbrella",
+"w": "umbrella",
+"ipa": "ʌmˈbrel.ə",
+"pos": "n",
+"lvl": "A1",
+"def": "A thing you hold over your head when it rains.",
+"ex": "Take an umbrella, it's raining.",
+"m": {
+"tr": "şemsiye",
+"es": "paraguas",
+"pt": "guarda-chuva",
+"de": "Regenschirm",
+"ru": "зонт",
+"uk": "парасолька"
+},
+"d": {
+"tr": "Yağmur yağınca başının üstünde tuttuğun şey.",
+"es": "Lo que sostienes sobre la cabeza cuando llueve.",
+"pt": "O que você segura sobre a cabeça quando chove.",
+"de": "Das, was man bei Regen über den Kopf hält.",
+"ru": "Предмет, который держат над головой в дождь.",
+"uk": "Річ, яку тримають над головою в дощ."
+},
+"e": "☂️",
+"c": "clothes"
+},
+{
+"id": "a1-glasses",
+"w": "glasses",
+"ipa": "ˈɡlæs.ɪz",
+"pos": "n",
+"lvl": "A1",
+"def": "Two pieces of glass you wear to see better.",
+"ex": "I can't read without my glasses.",
+"m": {
+"tr": "gözlük",
+"es": "gafas",
+"pt": "óculos",
+"de": "Brille",
+"ru": "очки",
+"uk": "окуляри"
+},
+"d": {
+"tr": "Daha iyi görmek için taktığın iki cam.",
+"es": "Dos cristales que llevas para ver mejor.",
+"pt": "Duas lentes que se usam para enxergar melhor.",
+"de": "Zwei Gläser, die man trägt, um besser zu sehen.",
+"ru": "Два стекла, которые носят, чтобы лучше видеть.",
+"uk": "Два скла, які носять, щоб краще бачити."
+},
+"e": "👓",
+"c": "clothes"
+},
+{
+"id": "a1-handbag",
+"w": "handbag",
+"ipa": "ˈhænd.bæɡ",
+"pos": "n",
+"lvl": "A1",
+"def": "A bag a woman carries for her things.",
+"ex": "Her keys are in her handbag.",
+"m": {
+"tr": "el çantası",
+"es": "bolso de mano",
+"pt": "bolsa (de mão)",
+"de": "Handtasche",
+"ru": "сумочка",
+"uk": "сумочка"
+},
+"d": {
+"tr": "Bir kadının eşyaları için taşıdığı çanta.",
+"es": "Bolso que lleva una mujer para sus cosas.",
+"pt": "Bolsa que uma mulher leva para suas coisas.",
+"de": "Tasche, die eine Frau für ihre Sachen trägt.",
+"ru": "Женская сумка для вещей.",
+"uk": "Жіноча сумка для речей."
+},
+"e": "👜",
+"c": "clothes"
+},
+{
+"id": "a1-wear",
+"w": "wear",
+"ipa": "wer",
+"pos": "v",
+"lvl": "A1",
+"def": "To have clothes on your body.",
+"ex": "I wear a uniform at work.",
+"m": {
+"tr": "giymek",
+"es": "llevar puesto",
+"pt": "vestir, usar",
+"de": "tragen (Kleidung)",
+"ru": "носить (одежду)",
+"uk": "носити (одяг)"
+},
+"d": {
+"tr": "Üzerinde kıyafet olması.",
+"es": "Tener ropa puesta en el cuerpo.",
+"pt": "Ter roupa no corpo.",
+"de": "Kleidung am Körper haben.",
+"ru": "Иметь одежду на себе.",
+"uk": "Мати одяг на собі."
+},
+"e": "🧥",
+"c": "clothes"
+},
+{
+"id": "a1-earrings",
+"w": "earrings",
+"ipa": "ˈɪr.ɪŋz",
+"pos": "n",
+"lvl": "A1",
+"def": "Jewellery you wear on your ears.",
+"ex": "She has gold earrings.",
+"m": {
+"tr": "küpe",
+"es": "pendientes",
+"pt": "brincos",
+"de": "Ohrringe",
+"ru": "серьги",
+"uk": "сережки"
+},
+"d": {
+"tr": "Kulağa takılan takı.",
+"es": "Joyas que llevas en las orejas.",
+"pt": "Joias que se usam nas orelhas.",
+"de": "Schmuck, den man an den Ohren trägt.",
+"ru": "Украшения для ушей.",
+"uk": "Прикраси для вух."
+},
+"e": "💎",
+"c": "clothes"
+},
+{
+"id": "a1-ring",
+"w": "ring",
+"ipa": "rɪŋ",
+"pos": "n",
+"lvl": "A1",
+"def": "A circle of metal you wear on your finger.",
+"ex": "He gave her a ring.",
+"m": {
+"tr": "yüzük",
+"es": "anillo",
+"pt": "anel",
+"de": "Ring",
+"ru": "кольцо",
+"uk": "каблучка"
+},
+"d": {
+"tr": "Parmağına taktığın metal halka.",
+"es": "Círculo de metal que llevas en el dedo.",
+"pt": "Aro de metal que se usa no dedo.",
+"de": "Metallkreis, den man am Finger trägt.",
+"ru": "Металлический ободок на пальце.",
+"uk": "Металевий обідок на пальці."
+},
+"e": "💍",
+"c": "clothes"
+},
+{
+"id": "a1-necklace",
+"w": "necklace",
+"ipa": "ˈnek.ləs",
+"pos": "n",
+"lvl": "A1",
+"def": "Jewellery you wear around your neck.",
+"ex": "She is wearing a silver necklace.",
+"m": {
+"tr": "kolye",
+"es": "collar",
+"pt": "colar",
+"de": "Halskette",
+"ru": "ожерелье",
+"uk": "намисто"
+},
+"d": {
+"tr": "Boynuna taktığın takı.",
+"es": "Joya que llevas alrededor del cuello.",
+"pt": "Joia que se usa no pescoço.",
+"de": "Schmuck, den man um den Hals trägt.",
+"ru": "Украшение на шее.",
+"uk": "Прикраса на шиї."
+},
+"e": "📿",
+"c": "clothes"
+},
+{
+"id": "a1-watch",
+"w": "watch",
+"ipa": "wɑtʃ",
+"pos": "n",
+"lvl": "A1",
+"def": "A small clock you wear on your wrist.",
+"ex": "My watch says it's three o'clock.",
+"m": {
+"tr": "kol saati",
+"es": "reloj de pulsera",
+"pt": "relógio de pulso",
+"de": "Armbanduhr",
+"ru": "наручные часы",
+"uk": "наручний годинник"
+},
+"d": {
+"tr": "Bileğine taktığın küçük saat.",
+"es": "Reloj pequeño que llevas en la muñeca.",
+"pt": "Relógio pequeno que se usa no pulso.",
+"de": "Kleine Uhr am Handgelenk.",
+"ru": "Маленькие часы на запястье.",
+"uk": "Маленький годинник на зап'ясті."
+},
+"e": "⌚",
+"c": "clothes"
+},
+{
+"id": "a1-swimsuit",
+"w": "swimsuit",
+"ipa": "ˈswɪm.sut",
+"pos": "n",
+"lvl": "A1",
+"def": "Clothes you wear for swimming.",
+"ex": "Don't forget your swimsuit!",
+"m": {
+"tr": "mayo",
+"es": "bañador",
+"pt": "maiô, roupa de banho",
+"de": "Badeanzug",
+"ru": "купальник",
+"uk": "купальник"
+},
+"d": {
+"tr": "Yüzmek için giydiğin kıyafet.",
+"es": "Ropa que llevas para nadar.",
+"pt": "Roupa que se usa para nadar.",
+"de": "Kleidung zum Schwimmen.",
+"ru": "Одежда для плавания.",
+"uk": "Одяг для плавання."
+},
+"e": "🩱",
+"c": "clothes"
+},
+{
+"id": "a1-colour",
+"w": "colour",
+"ipa": "ˈkʌl.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "Red, blue, green and so on.",
+"ex": "What colour is your car?",
+"m": {
+"tr": "renk",
+"es": "color",
+"pt": "cor",
+"de": "Farbe",
+"ru": "цвет",
+"uk": "колір"
+},
+"d": {
+"tr": "Kırmızı, mavi, yeşil gibi.",
+"es": "Rojo, azul, verde, etc.",
+"pt": "Vermelho, azul, verde etc.",
+"de": "Rot, Blau, Grün und so weiter.",
+"ru": "Красный, синий, зелёный и т. д.",
+"uk": "Червоний, синій, зелений тощо."
+},
+"e": "🎨",
+"c": "colours"
+},
+{
+"id": "a1-rainbow",
+"w": "rainbow",
+"ipa": "ˈreɪn.boʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "An arc of colours in the sky after rain.",
+"ex": "Look, there's a rainbow!",
+"m": {
+"tr": "gökkuşağı",
+"es": "arcoíris",
+"pt": "arco-íris",
+"de": "Regenbogen",
+"ru": "радуга",
+"uk": "веселка"
+},
+"d": {
+"tr": "Yağmurdan sonra gökyüzündeki renkli yay.",
+"es": "Arco de colores en el cielo tras la lluvia.",
+"pt": "Arco de cores no céu depois da chuva.",
+"de": "Farbiger Bogen am Himmel nach dem Regen.",
+"ru": "Цветная дуга в небе после дождя.",
+"uk": "Кольорова дуга в небі після дощу."
+},
+"e": "🌈",
+"c": "colours"
+},
+{
+"id": "a1-paint",
+"w": "paint",
+"ipa": "peɪnt",
+"pos": "v",
+"lvl": "A1",
+"def": "To put colour on something with a brush.",
+"ex": "We painted the kitchen yellow.",
+"m": {
+"tr": "boyamak",
+"es": "pintar",
+"pt": "pintar",
+"de": "streichen, malen",
+"ru": "красить",
+"uk": "фарбувати"
+},
+"d": {
+"tr": "Fırçayla bir şeye renk sürmek.",
+"es": "Poner color en algo con un pincel.",
+"pt": "Passar cor em algo com um pincel.",
+"de": "Mit einem Pinsel Farbe auftragen.",
+"ru": "Наносить цвет кистью.",
+"uk": "Наносити колір пензлем."
+},
+"e": "🖌️",
+"c": "colours"
+},
+{
+"id": "a1-crayon",
+"w": "crayon",
+"ipa": "ˈkreɪ.ɑn",
+"pos": "n",
+"lvl": "A1",
+"def": "A stick of coloured wax for drawing.",
+"ex": "The child is drawing with crayons.",
+"m": {
+"tr": "pastel boya",
+"es": "cera de colores",
+"pt": "giz de cera",
+"de": "Wachsmalstift",
+"ru": "восковой мелок",
+"uk": "восковий олівець"
+},
+"d": {
+"tr": "Resim yapmak için renkli mum çubuk.",
+"es": "Barra de cera de color para dibujar.",
+"pt": "Bastão de cera colorida para desenhar.",
+"de": "Farbiger Wachsstift zum Malen.",
+"ru": "Цветной восковой карандаш для рисования.",
+"uk": "Кольоровий восковий олівець для малювання."
+},
+"e": "🖍️",
+"c": "colours"
+},
+{
+"id": "a1-light",
+"w": "light",
+"ipa": "laɪt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Pale, not dark (about colours).",
+"ex": "She has a light blue dress.",
+"m": {
+"tr": "açık (renk)",
+"es": "claro (color)",
+"pt": "claro (cor)",
+"de": "hell (Farbe)",
+"ru": "светлый",
+"uk": "світлий"
+},
+"d": {
+"tr": "Koyu değil, açık (renkler için).",
+"es": "Pálido, no oscuro (de colores).",
+"pt": "Pálido, não escuro (cores).",
+"de": "Blass, nicht dunkel (bei Farben).",
+"ru": "Бледный, не тёмный (о цвете).",
+"uk": "Блідий, не темний (про колір)."
+},
+"e": "🔆",
+"c": "colours"
+},
+{
+"id": "a1-picture",
+"w": "picture",
+"ipa": "ˈpɪk.tʃər",
+"pos": "n",
+"lvl": "A1",
+"def": "A drawing, painting or photo.",
+"ex": "There's a picture of a cat on the wall.",
+"m": {
+"tr": "resim",
+"es": "cuadro, dibujo",
+"pt": "quadro, imagem",
+"de": "Bild",
+"ru": "картина",
+"uk": "картина"
+},
+"d": {
+"tr": "Bir çizim, tablo ya da fotoğraf.",
+"es": "Un dibujo, pintura o foto.",
+"pt": "Um desenho, pintura ou foto.",
+"de": "Eine Zeichnung, ein Gemälde oder ein Foto.",
+"ru": "Рисунок, живопись или фото.",
+"uk": "Малюнок, живопис чи фото."
+},
+"e": "🖼️",
+"c": "colours"
+},
+{
+"id": "a1-draw",
+"w": "draw",
+"ipa": "drɔ",
+"pos": "v",
+"lvl": "A1",
+"def": "To make a picture with a pencil or pen.",
+"ex": "Can you draw a horse?",
+"m": {
+"tr": "çizmek",
+"es": "dibujar",
+"pt": "desenhar",
+"de": "zeichnen",
+"ru": "рисовать",
+"uk": "малювати"
+},
+"d": {
+"tr": "Kalemle resim yapmak.",
+"es": "Hacer un dibujo con lápiz o bolígrafo.",
+"pt": "Fazer um desenho com lápis ou caneta.",
+"de": "Mit Stift ein Bild machen.",
+"ru": "Делать картинку карандашом или ручкой.",
+"uk": "Робити малюнок олівцем чи ручкою."
+},
+"e": "✏️",
+"c": "colours"
+},
+{
+"id": "a1-colouring-book",
+"w": "colouring book",
+"ipa": "ˈkʌl.ər.ɪŋ ˌbʊk",
+"pos": "n",
+"lvl": "A1",
+"def": "A book of pictures for children to colour.",
+"ex": "My son loves his colouring book.",
+"m": {
+"tr": "boyama kitabı",
+"es": "libro para colorear",
+"pt": "livro de colorir",
+"de": "Malbuch",
+"ru": "раскраска",
+"uk": "розмальовка"
+},
+"d": {
+"tr": "Çocukların boyaması için resimlerle dolu kitap.",
+"es": "Libro de dibujos para que los niños coloreen.",
+"pt": "Livro de desenhos para as crianças colorirem.",
+"de": "Buch mit Bildern zum Ausmalen für Kinder.",
+"ru": "Книжка с картинками для раскрашивания.",
+"uk": "Книжка з малюнками для розфарбовування."
+},
+"e": "📒",
+"c": "colours"
+},
+{
+"id": "a1-black-and-white",
+"w": "black and white",
+"ipa": "ˌblæk ən ˈwaɪt",
+"pos": "adj",
+"lvl": "A1",
+"def": "With no colours except black and white.",
+"ex": "I love old black and white films.",
+"m": {
+"tr": "siyah beyaz",
+"es": "en blanco y negro",
+"pt": "em preto e branco",
+"de": "schwarz-weiß",
+"ru": "чёрно-белый",
+"uk": "чорно-білий"
+},
+"d": {
+"tr": "Siyah ve beyaz dışında renk olmayan.",
+"es": "Sin más colores que el blanco y el negro.",
+"pt": "Sem cores além de preto e branco.",
+"de": "Ohne Farben außer Schwarz und Weiß.",
+"ru": "Без цветов, кроме чёрного и белого.",
+"uk": "Без кольорів, крім чорного й білого."
+},
+"e": "🏁",
+"c": "colours"
+},
+{
+"id": "a1-sky-blue",
+"w": "sky blue",
+"ipa": "ˌskaɪ ˈblu",
+"pos": "adj",
+"lvl": "A1",
+"def": "The light blue colour of the sky.",
+"ex": "The baby's room is sky blue.",
+"m": {
+"tr": "gök mavisi",
+"es": "azul cielo",
+"pt": "azul-celeste",
+"de": "himmelblau",
+"ru": "небесно-голубой",
+"uk": "небесно-блакитний"
+},
+"d": {
+"tr": "Gökyüzünün açık mavi rengi.",
+"es": "El azul claro del cielo.",
+"pt": "O azul-claro do céu.",
+"de": "Das helle Blau des Himmels.",
+"ru": "Светло-голубой цвет неба.",
+"uk": "Світло-блакитний колір неба."
+},
+"e": "🩵",
+"c": "colours"
+},
+{
+"id": "a1-dark-blue",
+"w": "dark blue",
+"ipa": "ˌdɑrk ˈblu",
+"pos": "adj",
+"lvl": "A1",
+"def": "A deep blue colour, nearly black.",
+"ex": "He has a dark blue car.",
+"m": {
+"tr": "lacivert, koyu mavi",
+"es": "azul oscuro",
+"pt": "azul-escuro",
+"de": "dunkelblau",
+"ru": "тёмно-синий",
+"uk": "темно-синій"
+},
+"d": {
+"tr": "Neredeyse siyah, koyu mavi renk.",
+"es": "Azul intenso, casi negro.",
+"pt": "Azul profundo, quase preto.",
+"de": "Tiefes Blau, fast schwarz.",
+"ru": "Глубокий синий, почти чёрный.",
+"uk": "Глибокий синій, майже чорний."
+},
+"e": "🟦",
+"c": "colours"
+},
+{
+"id": "a1-light-green",
+"w": "light green",
+"ipa": "ˌlaɪt ˈɡrin",
+"pos": "adj",
+"lvl": "A1",
+"def": "A pale green colour.",
+"ex": "The walls are light green.",
+"m": {
+"tr": "açık yeşil",
+"es": "verde claro",
+"pt": "verde-claro",
+"de": "hellgrün",
+"ru": "светло-зелёный",
+"uk": "світло-зелений"
+},
+"d": {
+"tr": "Soluk yeşil renk.",
+"es": "Verde pálido.",
+"pt": "Verde pálido.",
+"de": "Blasses Grün.",
+"ru": "Бледно-зелёный цвет.",
+"uk": "Блідо-зелений колір."
+},
+"e": "🟩",
+"c": "colours"
+},
+{
+"id": "a1-favourite-colour",
+"w": "favourite colour",
+"ipa": "ˌfeɪ.vər.ɪt ˈkʌl.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "The colour you like most.",
+"ex": "My favourite colour is purple.",
+"m": {
+"tr": "en sevdiğin renk",
+"es": "color favorito",
+"pt": "cor favorita",
+"de": "Lieblingsfarbe",
+"ru": "любимый цвет",
+"uk": "улюблений колір"
+},
+"d": {
+"tr": "En çok sevdiğin renk.",
+"es": "El color que más te gusta.",
+"pt": "A cor de que você mais gosta.",
+"de": "Die Farbe, die man am meisten mag.",
+"ru": "Цвет, который нравится больше всего.",
+"uk": "Колір, який найбільше подобається."
+},
+"e": "❤️",
+"c": "colours"
+},
+{
+"id": "a1-golden",
+"w": "golden",
+"ipa": "ˈɡoʊl.dən",
+"pos": "adj",
+"lvl": "A1",
+"def": "Bright yellow, like gold.",
+"ex": "The sand on the beach is golden.",
+"m": {
+"tr": "altın rengi",
+"es": "dorado",
+"pt": "dourado",
+"de": "golden",
+"ru": "золотистый",
+"uk": "золотистий"
+},
+"d": {
+"tr": "Altın gibi parlak sarı.",
+"es": "Amarillo brillante, como el oro.",
+"pt": "Amarelo brilhante, como o ouro.",
+"de": "Hellgelb wie Gold.",
+"ru": "Ярко-жёлтый, как золото.",
+"uk": "Яскраво-жовтий, як золото."
+},
+"e": "🌟",
+"c": "colours"
+},
+{
+"id": "a1-blond",
+"w": "blond",
+"ipa": "blɑnd",
+"pos": "adj",
+"lvl": "A1",
+"def": "Having yellow or very light hair.",
+"ex": "Her sister has blond hair.",
+"m": {
+"tr": "sarışın",
+"es": "rubio",
+"pt": "loiro",
+"de": "blond",
+"ru": "светловолосый",
+"uk": "білявий"
+},
+"d": {
+"tr": "Sarı ya da çok açık renk saçlı.",
+"es": "Que tiene el pelo amarillo o muy claro.",
+"pt": "Que tem cabelo amarelo ou muito claro.",
+"de": "Mit gelben oder sehr hellen Haaren.",
+"ru": "С жёлтыми или очень светлыми волосами.",
+"uk": "Зі світлим або жовтим волоссям."
+},
+"e": "👱",
+"c": "colours"
 }
 ]
