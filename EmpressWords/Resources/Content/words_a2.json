@@ -23,7 +23,8 @@
 "ru": "Ехать из одного места в другое, часто далеко.",
 "uk": "Їхати з одного місця в інше, часто далеко."
 },
-"e": "🧳"
+"e": "🧳",
+"c": "travel"
 },
 {
 "id": "a2-weather",
@@ -49,7 +50,8 @@
 "ru": "Температура, дождь, ветер и солнце на улице.",
 "uk": "Температура, дощ, вітер і сонце надворі."
 },
-"e": "🌦️"
+"e": "🌦️",
+"c": "weather"
 },
 {
 "id": "a2-holiday",
@@ -75,7 +77,8 @@
 "ru": "Время, когда не работаешь и не учишься.",
 "uk": "Час, коли не працюєш і не навчаєшся."
 },
-"e": "🏖️"
+"e": "🏖️",
+"c": "travel"
 },
 {
 "id": "a2-ticket",
@@ -101,7 +104,8 @@
 "ru": "Бумага, по которой можно ехать или войти.",
 "uk": "Папірець, з яким можна їхати або увійти."
 },
-"e": "🎫"
+"e": "🎫",
+"c": "travel"
 },
 {
 "id": "a2-airport",
@@ -127,7 +131,8 @@
 "ru": "Место, где садятся и взлетают самолёты.",
 "uk": "Місце, де сідають і злітають літаки."
 },
-"e": "✈️"
+"e": "✈️",
+"c": "travel"
 },
 {
 "id": "a2-hotel",
@@ -153,7 +158,8 @@
 "ru": "Здание, где платишь, чтобы пожить.",
 "uk": "Будівля, де платиш, щоб пожити."
 },
-"e": "🏨"
+"e": "🏨",
+"c": "travel"
 },
 {
 "id": "a2-doctor",
@@ -179,7 +185,8 @@
 "ru": "Человек, который лечит больных.",
 "uk": "Людина, яка лікує хворих."
 },
-"e": "🧑‍⚕️"
+"e": "🧑‍⚕️",
+"c": "health"
 },
 {
 "id": "a2-hospital",
@@ -205,7 +212,8 @@
 "ru": "Место, где лечат больных.",
 "uk": "Місце, де лікують хворих."
 },
-"e": "🏥"
+"e": "🏥",
+"c": "health"
 },
 {
 "id": "a2-healthy",
@@ -231,7 +239,8 @@
 "ru": "Крепкий и не больной; полезный для тела.",
 "uk": "Міцний і не хворий; корисний для тіла."
 },
-"e": "🥦"
+"e": "🥦",
+"c": "health"
 },
 {
 "id": "a2-hungry",
@@ -257,7 +266,8 @@
 "ru": "Хотеть есть.",
 "uk": "Хотіти їсти."
 },
-"e": "🤤"
+"e": "🤤",
+"c": "food"
 },
 {
 "id": "a2-tired",
@@ -283,7 +293,8 @@
 "ru": "Нуждающийся в отдыхе или сне.",
 "uk": "Той, кому потрібен відпочинок чи сон."
 },
-"e": "🥱"
+"e": "🥱",
+"c": "health"
 },
 {
 "id": "a2-busy",
@@ -309,7 +320,8 @@
 "ru": "Имеющий много дел.",
 "uk": "Той, хто має багато справ."
 },
-"e": "🏃"
+"e": "🏃",
+"c": "everyday"
 },
 {
 "id": "a2-quiet",
@@ -335,7 +347,8 @@
 "ru": "Почти или совсем не шумный.",
 "uk": "Майже або зовсім не шумний."
 },
-"e": "🤫"
+"e": "🤫",
+"c": "everyday"
 },
 {
 "id": "a2-angry",
@@ -361,7 +374,8 @@
 "ru": "Испытывающий сильное раздражение.",
 "uk": "Той, хто дуже роздратований."
 },
-"e": "😠"
+"e": "😠",
+"c": "feelings"
 },
 {
 "id": "a2-worried",
@@ -387,7 +401,8 @@
 "ru": "Думающий о возможных проблемах.",
 "uk": "Той, хто думає про можливі проблеми."
 },
-"e": "😟"
+"e": "😟",
+"c": "feelings"
 },
 {
 "id": "a2-early",
@@ -413,7 +428,8 @@
 "ru": "Раньше обычного или планового времени.",
 "uk": "Раніше звичайного чи запланованого часу."
 },
-"e": "🐓"
+"e": "🐓",
+"c": "time"
 },
 {
 "id": "a2-late",
@@ -439,7 +455,8 @@
 "ru": "Позже обычного или планового времени.",
 "uk": "Пізніше звичайного чи запланованого часу."
 },
-"e": "⌛"
+"e": "⌛",
+"c": "time"
 },
 {
 "id": "a2-always",
@@ -465,7 +482,8 @@
 "ru": "Каждый раз.",
 "uk": "Щоразу."
 },
-"e": "♾️"
+"e": "♾️",
+"c": "time"
 },
 {
 "id": "a2-never",
@@ -491,7 +509,8 @@
 "ru": "Ни в какое время.",
 "uk": "Ніколи, жодного разу."
 },
-"e": "🚫"
+"e": "🚫",
+"c": "time"
 },
 {
 "id": "a2-sometimes",
@@ -517,7 +536,8 @@
 "ru": "Иногда, не всегда.",
 "uk": "Іноді, не завжди."
 },
-"e": "🌗"
+"e": "🌗",
+"c": "time"
 },
 {
 "id": "a2-usually",
@@ -543,7 +563,8 @@
 "ru": "В большинстве случаев.",
 "uk": "У більшості випадків."
 },
-"e": "🔁"
+"e": "🔁",
+"c": "time"
 },
 {
 "id": "a2-often",
@@ -569,7 +590,8 @@
 "ru": "Много раз.",
 "uk": "Багато разів."
 },
-"e": "🔂"
+"e": "🔂",
+"c": "time"
 },
 {
 "id": "a2-remember",
@@ -595,7 +617,8 @@
 "ru": "Держать что-то в памяти.",
 "uk": "Тримати щось у пам'яті."
 },
-"e": "🧠"
+"e": "🧠",
+"c": "everyday"
 },
 {
 "id": "a2-forget",
@@ -621,7 +644,8 @@
 "ru": "Не помнить.",
 "uk": "Не пам'ятати."
 },
-"e": "🤔"
+"e": "🤔",
+"c": "everyday"
 },
 {
 "id": "a2-choose",
@@ -647,7 +671,8 @@
 "ru": "Выбрать одно из нескольких.",
 "uk": "Вибрати одне з кількох."
 },
-"e": "☝️"
+"e": "☝️",
+"c": "everyday"
 },
 {
 "id": "a2-decide",
@@ -673,7 +698,8 @@
 "ru": "Сделать выбор, подумав.",
 "uk": "Зробити вибір, подумавши."
 },
-"e": "⚖️"
+"e": "⚖️",
+"c": "everyday"
 },
 {
 "id": "a2-explain",
@@ -699,7 +725,8 @@
 "ru": "Сделать что-то ясным и понятным.",
 "uk": "Зробити щось ясним і зрозумілим."
 },
-"e": "👩‍🏫"
+"e": "👩‍🏫",
+"c": "school"
 },
 {
 "id": "a2-carry",
@@ -725,7 +752,8 @@
 "ru": "Держать что-то при движении, нести.",
 "uk": "Тримати щось під час руху, нести."
 },
-"e": "🎒"
+"e": "🎒",
+"c": "everyday"
 },
 {
 "id": "a2-borrow",
@@ -751,7 +779,8 @@
 "ru": "Взять что-то и потом вернуть.",
 "uk": "Узяти щось і згодом повернути."
 },
-"e": "🤲"
+"e": "🤲",
+"c": "everyday"
 },
 {
 "id": "a2-lend",
@@ -777,7 +806,8 @@
 "ru": "Дать кому-то что-то на время.",
 "uk": "Дати комусь щось на час."
 },
-"e": "🫴"
+"e": "🫴",
+"c": "everyday"
 },
 {
 "id": "a2-invite",
@@ -803,7 +833,8 @@
 "ru": "Позвать кого-то на мероприятие.",
 "uk": "Покликати когось на подію."
 },
-"e": "💌"
+"e": "💌",
+"c": "everyday"
 },
 {
 "id": "a2-visit",
@@ -829,7 +860,8 @@
 "ru": "Пойти к человеку или в место.",
 "uk": "Піти до людини чи в місце."
 },
-"e": "🏡"
+"e": "🏡",
+"c": "travel"
 },
 {
 "id": "a2-wait",
@@ -855,7 +887,8 @@
 "ru": "Оставаться, пока что-то не случится.",
 "uk": "Залишатися, доки щось не станеться."
 },
-"e": "⏳"
+"e": "⏳",
+"c": "time"
 },
 {
 "id": "a2-arrive",
@@ -881,7 +914,8 @@
 "ru": "Добраться до места.",
 "uk": "Дістатися до місця."
 },
-"e": "🛬"
+"e": "🛬",
+"c": "travel"
 },
 {
 "id": "a2-leave",
@@ -907,7 +941,8 @@
 "ru": "Уйти или уехать из места.",
 "uk": "Піти або поїхати з місця."
 },
-"e": "🛫"
+"e": "🛫",
+"c": "travel"
 },
 {
 "id": "a2-return",
@@ -933,7 +968,8 @@
 "ru": "Вернуться обратно.",
 "uk": "Повернутися назад."
 },
-"e": "↩️"
+"e": "↩️",
+"c": "travel"
 },
 {
 "id": "a2-spend",
@@ -959,7 +995,8 @@
 "ru": "Тратить деньги или время.",
 "uk": "Витрачати гроші чи час."
 },
-"e": "💸"
+"e": "💸",
+"c": "shopping"
 },
 {
 "id": "a2-save",
@@ -985,7 +1022,8 @@
 "ru": "Откладывать деньги на потом.",
 "uk": "Відкладати гроші на потім."
 },
-"e": "🐷"
+"e": "🐷",
+"c": "shopping"
 },
 {
 "id": "a2-pay",
@@ -1011,7 +1049,8 @@
 "ru": "Давать деньги за что-то.",
 "uk": "Давати гроші за щось."
 },
-"e": "💳"
+"e": "💳",
+"c": "shopping"
 },
 {
 "id": "a2-cost",
@@ -1037,7 +1076,8 @@
 "ru": "Иметь цену, стоить.",
 "uk": "Мати ціну, коштувати."
 },
-"e": "💰"
+"e": "💰",
+"c": "shopping"
 },
 {
 "id": "a2-weight",
@@ -1063,7 +1103,8 @@
 "ru": "Насколько тяжёлый кто-то или что-то.",
 "uk": "Наскільки важкий хтось чи щось."
 },
-"e": "⚖️"
+"e": "⚖️",
+"c": "health"
 },
 {
 "id": "a2-height",
@@ -1089,7 +1130,8 @@
 "ru": "Насколько высокий кто-то или что-то.",
 "uk": "Наскільки високий хтось чи щось."
 },
-"e": "📏"
+"e": "📏",
+"c": "health"
 },
 {
 "id": "a2-neighbour",
@@ -1115,7 +1157,8 @@
 "ru": "Человек, который живёт рядом.",
 "uk": "Людина, яка живе поруч."
 },
-"e": "🏘️"
+"e": "🏘️",
+"c": "home"
 },
 {
 "id": "a2-boss",
@@ -1141,7 +1184,8 @@
 "ru": "Человек, который руководит тобой на работе.",
 "uk": "Людина, яка керує тобою на роботі."
 },
-"e": "👔"
+"e": "👔",
+"c": "work"
 },
 {
 "id": "a2-colleague",
@@ -1167,7 +1211,8 @@
 "ru": "Человек, с которым ты работаешь.",
 "uk": "Людина, з якою ти працюєш."
 },
-"e": "🤝"
+"e": "🤝",
+"c": "work"
 },
 {
 "id": "a2-meeting",
@@ -1193,7 +1238,8 @@
 "ru": "Когда люди собираются, чтобы поговорить.",
 "uk": "Коли люди збираються, щоб поговорити."
 },
-"e": "👥"
+"e": "👥",
+"c": "work"
 },
 {
 "id": "a2-appointment",
@@ -1219,7 +1265,8 @@
 "ru": "Назначенное время встречи с кем-то.",
 "uk": "Призначений час зустрічі з кимось."
 },
-"e": "📆"
+"e": "📆",
+"c": "work"
 },
 {
 "id": "a2-interview",
@@ -1245,7 +1292,8 @@
 "ru": "Официальная встреча, чтобы понять, подходит ли человек на работу.",
 "uk": "Офіційна зустріч, щоб зрозуміти, чи підходить людина на роботу."
 },
-"e": "🎙️"
+"e": "🎙️",
+"c": "work"
 },
 {
 "id": "a2-salary",
@@ -1271,7 +1319,8 @@
 "ru": "Деньги, которые получаешь за работу каждый месяц.",
 "uk": "Гроші, які отримуєш за роботу щомісяця."
 },
-"e": "🤑"
+"e": "🤑",
+"c": "work"
 },
 {
 "id": "a2-job",
@@ -1297,7 +1346,8 @@
 "ru": "Работа, которой зарабатываешь деньги.",
 "uk": "Робота, якою заробляєш гроші."
 },
-"e": "👷"
+"e": "👷",
+"c": "work"
 },
 {
 "id": "a2-advice",
@@ -1323,7 +1373,8 @@
 "ru": "Мнение о том, что кому-то стоит сделать.",
 "uk": "Думка про те, що комусь варто зробити."
 },
-"e": "💡"
+"e": "💡",
+"c": "everyday"
 },
 {
 "id": "a2-problem",
@@ -1349,7 +1400,8 @@
 "ru": "Что-то, с чем трудно справиться.",
 "uk": "Щось, із чим важко впоратися."
 },
-"e": "❗"
+"e": "❗",
+"c": "everyday"
 },
 {
 "id": "a2-answer",
@@ -1375,7 +1427,8 @@
 "ru": "То, что говоришь или пишешь, когда тебя спрашивают.",
 "uk": "Те, що кажеш чи пишеш, коли тебе питають."
 },
-"e": "✅"
+"e": "✅",
+"c": "school"
 },
 {
 "id": "a2-question",
@@ -1401,7 +1454,8 @@
 "ru": "Слова, которыми просят информацию.",
 "uk": "Слова, якими просять інформацію."
 },
-"e": "❓"
+"e": "❓",
+"c": "school"
 },
 {
 "id": "a2-mistake",
@@ -1427,7 +1481,8 @@
 "ru": "Что-то неправильное.",
 "uk": "Щось неправильне."
 },
-"e": "❌"
+"e": "❌",
+"c": "school"
 },
 {
 "id": "a2-practice",
@@ -1453,7 +1508,8 @@
 "ru": "Делать что-то много раз, чтобы стать лучше.",
 "uk": "Робити щось багато разів, щоб стати кращим."
 },
-"e": "🏋️"
+"e": "🏋️",
+"c": "school"
 },
 {
 "id": "a2-improve",
@@ -1479,7 +1535,8 @@
 "ru": "Становиться лучше или улучшать что-то.",
 "uk": "Ставати кращим або покращувати щось."
 },
-"e": "📈"
+"e": "📈",
+"c": "school"
 },
 {
 "id": "a2-rent",
@@ -1505,7 +1562,8 @@
 "ru": "Деньги, которые платишь за жильё.",
 "uk": "Гроші, які платиш за житло."
 },
-"e": "🔑"
+"e": "🔑",
+"c": "home"
 },
 {
 "id": "a2-furniture",
@@ -1531,7 +1589,8 @@
 "ru": "Столы, стулья, кровати и похожие вещи.",
 "uk": "Столи, стільці, ліжка й подібні речі."
 },
-"e": "🛋️"
+"e": "🛋️",
+"c": "home"
 },
 {
 "id": "a2-bill",
@@ -1557,6 +1616,1627 @@
 "ru": "Бумага, где указано, сколько нужно заплатить.",
 "uk": "Папірець, де вказано, скільки треба заплатити."
 },
-"e": "🧾"
+"e": "🧾",
+"c": "shopping"
+},
+{
+"id": "a2-cousin",
+"w": "cousin",
+"ipa": "ˈkʌz.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "The child of your aunt or uncle.",
+"ex": "My cousin lives in Izmir.",
+"m": {
+"tr": "kuzen",
+"es": "primo",
+"pt": "primo",
+"de": "Cousin",
+"ru": "двоюродный брат",
+"uk": "двоюрідний брат"
+},
+"d": {
+"tr": "Teyzenin, halanın, amcanın ya da dayının çocuğu.",
+"es": "El hijo de tu tío o tía.",
+"pt": "O filho do seu tio ou tia.",
+"de": "Das Kind deiner Tante oder deines Onkels.",
+"ru": "Ребёнок твоей тёти или дяди.",
+"uk": "Дитина твоєї тітки чи дядька."
+},
+"e": "🧑‍🤝‍🧑",
+"c": "family"
+},
+{
+"id": "a2-uncle",
+"w": "uncle",
+"ipa": "ˈʌŋ.kəl",
+"pos": "n",
+"lvl": "A2",
+"def": "The brother of your mother or father.",
+"ex": "My uncle has a farm.",
+"m": {
+"tr": "amca, dayı",
+"es": "tío",
+"pt": "tio",
+"de": "Onkel",
+"ru": "дядя",
+"uk": "дядько"
+},
+"d": {
+"tr": "Annenin ya da babanın erkek kardeşi.",
+"es": "El hermano de tu madre o padre.",
+"pt": "O irmão da sua mãe ou do seu pai.",
+"de": "Der Bruder deiner Mutter oder deines Vaters.",
+"ru": "Брат твоей мамы или папы.",
+"uk": "Брат твоєї мами чи тата."
+},
+"e": "👨‍🦳",
+"c": "family"
+},
+{
+"id": "a2-aunt",
+"w": "aunt",
+"ipa": "ɑːnt",
+"pos": "n",
+"lvl": "A2",
+"def": "The sister of your mother or father.",
+"ex": "My aunt visits us every summer.",
+"m": {
+"tr": "teyze, hala",
+"es": "tía",
+"pt": "tia",
+"de": "Tante",
+"ru": "тётя",
+"uk": "тітка"
+},
+"d": {
+"tr": "Annenin ya da babanın kız kardeşi.",
+"es": "La hermana de tu madre o padre.",
+"pt": "A irmã da sua mãe ou do seu pai.",
+"de": "Die Schwester deiner Mutter oder deines Vaters.",
+"ru": "Сестра твоей мамы или папы.",
+"uk": "Сестра твоєї мами чи тата."
+},
+"e": "👩‍🦰",
+"c": "family"
+},
+{
+"id": "a2-parents",
+"w": "parents",
+"ipa": "ˈpeə.rənts",
+"pos": "n",
+"lvl": "A2",
+"def": "Your mother and father.",
+"ex": "My parents live near the sea.",
+"m": {
+"tr": "anne baba, ebeveynler",
+"es": "padres",
+"pt": "pais",
+"de": "Eltern",
+"ru": "родители",
+"uk": "батьки"
+},
+"d": {
+"tr": "Annen ve baban.",
+"es": "Tu madre y tu padre.",
+"pt": "Sua mãe e seu pai.",
+"de": "Deine Mutter und dein Vater.",
+"ru": "Твои мама и папа.",
+"uk": "Твої мама й тато."
+},
+"e": "👪",
+"c": "family"
+},
+{
+"id": "a2-married",
+"w": "married",
+"ipa": "ˈmær.id",
+"pos": "adj",
+"lvl": "A2",
+"def": "Having a husband or wife.",
+"ex": "They have been married for ten years.",
+"m": {
+"tr": "evli",
+"es": "casado",
+"pt": "casado",
+"de": "verheiratet",
+"ru": "женатый, замужняя",
+"uk": "одружений"
+},
+"d": {
+"tr": "Kocası ya da karısı olan.",
+"es": "Que tiene esposo o esposa.",
+"pt": "Que tem marido ou esposa.",
+"de": "Mit Ehemann oder Ehefrau.",
+"ru": "Имеющий мужа или жену.",
+"uk": "Той, хто має чоловіка чи дружину."
+},
+"e": "💍",
+"c": "family"
+},
+{
+"id": "a2-grandchild",
+"w": "grandchild",
+"ipa": "ˈɡræn.tʃaɪld",
+"pos": "n",
+"lvl": "A2",
+"def": "The child of your son or daughter.",
+"ex": "She has three grandchildren.",
+"m": {
+"tr": "torun",
+"es": "nieto",
+"pt": "neto",
+"de": "Enkelkind",
+"ru": "внук",
+"uk": "онук"
+},
+"d": {
+"tr": "Oğlunun ya da kızının çocuğu.",
+"es": "El hijo de tu hijo o hija.",
+"pt": "O filho do seu filho ou filha.",
+"de": "Das Kind deines Sohnes oder deiner Tochter.",
+"ru": "Ребёнок твоего сына или дочери.",
+"uk": "Дитина твого сина чи доньки."
+},
+"e": "👶",
+"c": "family"
+},
+{
+"id": "a2-clean",
+"w": "clean",
+"ipa": "kliːn",
+"pos": "v",
+"lvl": "A2",
+"def": "To remove dirt from something.",
+"ex": "I clean the kitchen every evening.",
+"m": {
+"tr": "temizlemek",
+"es": "limpiar",
+"pt": "limpar",
+"de": "putzen",
+"ru": "убирать, чистить",
+"uk": "прибирати, чистити"
+},
+"d": {
+"tr": "Bir şeyin kirini gidermek.",
+"es": "Quitar la suciedad de algo.",
+"pt": "Tirar a sujeira de algo.",
+"de": "Schmutz von etwas entfernen.",
+"ru": "Убирать грязь с чего-то.",
+"uk": "Прибирати бруд із чогось."
+},
+"e": "🧽",
+"c": "home"
+},
+{
+"id": "a2-cook",
+"w": "cook",
+"ipa": "kʊk",
+"pos": "v",
+"lvl": "A2",
+"def": "To make food hot and ready to eat.",
+"ex": "My father cooks on Sundays.",
+"m": {
+"tr": "yemek pişirmek",
+"es": "cocinar",
+"pt": "cozinhar",
+"de": "kochen",
+"ru": "готовить",
+"uk": "готувати"
+},
+"d": {
+"tr": "Yiyeceği ısıtıp yenecek hale getirmek.",
+"es": "Calentar la comida y prepararla para comer.",
+"pt": "Aquecer a comida e deixá-la pronta para comer.",
+"de": "Essen heiß und essfertig machen.",
+"ru": "Готовить еду, нагревая её.",
+"uk": "Готувати їжу, нагріваючи її."
+},
+"e": "🧑‍🍳",
+"c": "food"
+},
+{
+"id": "a2-fridge",
+"w": "fridge",
+"ipa": "frɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "A cold machine where you keep food fresh.",
+"ex": "Put the milk in the fridge.",
+"m": {
+"tr": "buzdolabı",
+"es": "nevera",
+"pt": "geladeira",
+"de": "Kühlschrank",
+"ru": "холодильник",
+"uk": "холодильник"
+},
+"d": {
+"tr": "Yiyecekleri taze tuttuğun soğuk makine.",
+"es": "Máquina fría donde la comida se mantiene fresca.",
+"pt": "Máquina fria que mantém a comida fresca.",
+"de": "Kalte Maschine, die Essen frisch hält.",
+"ru": "Холодная машина, где еда остаётся свежей.",
+"uk": "Холодна машина, де їжа залишається свіжою."
+},
+"e": "🧊",
+"c": "home"
+},
+{
+"id": "a2-towel",
+"w": "towel",
+"ipa": "ˈtaʊ.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A piece of cloth for drying your body.",
+"ex": "Can I have a clean towel?",
+"m": {
+"tr": "havlu",
+"es": "toalla",
+"pt": "toalha",
+"de": "Handtuch",
+"ru": "полотенце",
+"uk": "рушник"
+},
+"d": {
+"tr": "Vücudunu kurulamak için kullandığın bez.",
+"es": "Tela para secarte el cuerpo.",
+"pt": "Pano para secar o corpo.",
+"de": "Tuch zum Abtrocknen.",
+"ru": "Ткань, чтобы вытираться.",
+"uk": "Тканина, щоб витиратися."
+},
+"e": "🛀",
+"c": "home"
+},
+{
+"id": "a2-breakfast",
+"w": "breakfast",
+"ipa": "ˈbrek.fəst",
+"pos": "n",
+"lvl": "A2",
+"def": "The first meal of the day.",
+"ex": "We have breakfast at eight.",
+"m": {
+"tr": "kahvaltı",
+"es": "desayuno",
+"pt": "café da manhã",
+"de": "Frühstück",
+"ru": "завтрак",
+"uk": "сніданок"
+},
+"d": {
+"tr": "Günün ilk öğünü.",
+"es": "La primera comida del día.",
+"pt": "A primeira refeição do dia.",
+"de": "Die erste Mahlzeit des Tages.",
+"ru": "Первая еда за день.",
+"uk": "Перша їжа за день."
+},
+"e": "🍳",
+"c": "food"
+},
+{
+"id": "a2-lunch",
+"w": "lunch",
+"ipa": "lʌntʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "The meal you eat in the middle of the day.",
+"ex": "Let's have lunch together.",
+"m": {
+"tr": "öğle yemeği",
+"es": "almuerzo",
+"pt": "almoço",
+"de": "Mittagessen",
+"ru": "обед",
+"uk": "обід"
+},
+"d": {
+"tr": "Günün ortasında yediğin öğün.",
+"es": "La comida del mediodía.",
+"pt": "A refeição do meio do dia.",
+"de": "Die Mahlzeit in der Mitte des Tages.",
+"ru": "Еда в середине дня.",
+"uk": "Їжа посеред дня."
+},
+"e": "🥪",
+"c": "food"
+},
+{
+"id": "a2-dinner",
+"w": "dinner",
+"ipa": "ˈdɪn.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "The main meal of the evening.",
+"ex": "Dinner is ready!",
+"m": {
+"tr": "akşam yemeği",
+"es": "cena",
+"pt": "jantar",
+"de": "Abendessen",
+"ru": "ужин",
+"uk": "вечеря"
+},
+"d": {
+"tr": "Akşamın ana öğünü.",
+"es": "La comida principal de la noche.",
+"pt": "A refeição principal da noite.",
+"de": "Die Hauptmahlzeit am Abend.",
+"ru": "Главная вечерняя еда.",
+"uk": "Головна вечірня їжа."
+},
+"e": "🍝",
+"c": "food"
+},
+{
+"id": "a2-vegetables",
+"w": "vegetables",
+"ipa": "ˈvedʒ.tə.bəlz",
+"pos": "n",
+"lvl": "A2",
+"def": "Plants like carrots and peppers that you eat.",
+"ex": "Eat more vegetables.",
+"m": {
+"tr": "sebzeler",
+"es": "verduras",
+"pt": "legumes, verduras",
+"de": "Gemüse",
+"ru": "овощи",
+"uk": "овочі"
+},
+"d": {
+"tr": "Havuç, biber gibi yenen bitkiler.",
+"es": "Plantas como zanahorias y pimientos que se comen.",
+"pt": "Plantas como cenoura e pimentão que se comem.",
+"de": "Pflanzen wie Karotten und Paprika zum Essen.",
+"ru": "Растения вроде моркови и перца, которые едят.",
+"uk": "Рослини на кшталт моркви й перцю, які їдять."
+},
+"e": "🥕",
+"c": "food"
+},
+{
+"id": "a2-fruit",
+"w": "fruit",
+"ipa": "fruːt",
+"pos": "n",
+"lvl": "A2",
+"def": "Sweet food that grows on trees and plants.",
+"ex": "I eat fruit after lunch.",
+"m": {
+"tr": "meyve",
+"es": "fruta",
+"pt": "fruta",
+"de": "Obst",
+"ru": "фрукты",
+"uk": "фрукти"
+},
+"d": {
+"tr": "Ağaçlarda ve bitkilerde yetişen tatlı yiyecek.",
+"es": "Alimento dulce que crece en árboles y plantas.",
+"pt": "Alimento doce que cresce em árvores e plantas.",
+"de": "Süßes Essen, das an Bäumen und Pflanzen wächst.",
+"ru": "Сладкая еда, растущая на деревьях и растениях.",
+"uk": "Солодка їжа, що росте на деревах і рослинах."
+},
+"e": "🍇",
+"c": "food"
+},
+{
+"id": "a2-salt",
+"w": "salt",
+"ipa": "sɔːlt",
+"pos": "n",
+"lvl": "A2",
+"def": "White powder that makes food taste salty.",
+"ex": "This soup needs more salt.",
+"m": {
+"tr": "tuz",
+"es": "sal",
+"pt": "sal",
+"de": "Salz",
+"ru": "соль",
+"uk": "сіль"
+},
+"d": {
+"tr": "Yemeğe tuzlu tat veren beyaz toz.",
+"es": "Polvo blanco que da sabor salado a la comida.",
+"pt": "Pó branco que dá gosto salgado à comida.",
+"de": "Weißes Pulver, das Essen salzig macht.",
+"ru": "Белый порошок, который делает еду солёной.",
+"uk": "Білий порошок, що робить їжу солоною."
+},
+"e": "🧂",
+"c": "food"
+},
+{
+"id": "a2-sugar",
+"w": "sugar",
+"ipa": "ˈʃʊɡ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "Sweet white powder.",
+"ex": "No sugar in my coffee, please.",
+"m": {
+"tr": "şeker",
+"es": "azúcar",
+"pt": "açúcar",
+"de": "Zucker",
+"ru": "сахар",
+"uk": "цукор"
+},
+"d": {
+"tr": "Tatlı, beyaz toz.",
+"es": "Polvo blanco y dulce.",
+"pt": "Pó branco e doce.",
+"de": "Süßes weißes Pulver.",
+"ru": "Сладкий белый порошок.",
+"uk": "Солодкий білий порошок."
+},
+"e": "🍬",
+"c": "food"
+},
+{
+"id": "a2-meat",
+"w": "meat",
+"ipa": "miːt",
+"pos": "n",
+"lvl": "A2",
+"def": "Food from an animal, like beef or lamb.",
+"ex": "I don't eat much meat.",
+"m": {
+"tr": "et",
+"es": "carne",
+"pt": "carne",
+"de": "Fleisch",
+"ru": "мясо",
+"uk": "м'ясо"
+},
+"d": {
+"tr": "Dana ya da kuzu gibi hayvandan gelen yiyecek.",
+"es": "Comida de un animal, como ternera o cordero.",
+"pt": "Comida de um animal, como boi ou cordeiro.",
+"de": "Essen von einem Tier, wie Rind oder Lamm.",
+"ru": "Еда из животного, например говядина или баранина.",
+"uk": "Їжа з тварини, наприклад яловичина чи баранина."
+},
+"e": "🥩",
+"c": "food"
+},
+{
+"id": "a2-dessert",
+"w": "dessert",
+"ipa": "dɪˈzɜːt",
+"pos": "n",
+"lvl": "A2",
+"def": "Sweet food you eat at the end of a meal.",
+"ex": "We had baklava for dessert.",
+"m": {
+"tr": "tatlı",
+"es": "postre",
+"pt": "sobremesa",
+"de": "Nachtisch",
+"ru": "десерт",
+"uk": "десерт"
+},
+"d": {
+"tr": "Yemeğin sonunda yenen tatlı yiyecek.",
+"es": "Comida dulce que se toma al final.",
+"pt": "Comida doce que se come no final.",
+"de": "Süßes Essen am Ende einer Mahlzeit.",
+"ru": "Сладкое в конце еды.",
+"uk": "Солодке наприкінці їжі."
+},
+"e": "🍰",
+"c": "food"
+},
+{
+"id": "a2-recipe",
+"w": "recipe",
+"ipa": "ˈres.ɪ.pi",
+"pos": "n",
+"lvl": "A2",
+"def": "Instructions for cooking a dish.",
+"ex": "Can you send me the recipe?",
+"m": {
+"tr": "tarif",
+"es": "receta",
+"pt": "receita",
+"de": "Rezept",
+"ru": "рецепт",
+"uk": "рецепт"
+},
+"d": {
+"tr": "Bir yemeği nasıl pişireceğini anlatan talimatlar.",
+"es": "Instrucciones para cocinar un plato.",
+"pt": "Instruções para preparar um prato.",
+"de": "Anleitung zum Kochen eines Gerichts.",
+"ru": "Инструкция, как приготовить блюдо.",
+"uk": "Інструкція, як приготувати страву."
+},
+"e": "📖",
+"c": "food"
+},
+{
+"id": "a2-receipt",
+"w": "receipt",
+"ipa": "rɪˈsiːt",
+"pos": "n",
+"lvl": "A2",
+"def": "A paper that shows what you paid in a shop.",
+"ex": "Keep the receipt in case you return it.",
+"m": {
+"tr": "fiş",
+"es": "recibo",
+"pt": "recibo",
+"de": "Kassenbon",
+"ru": "чек",
+"uk": "чек"
+},
+"d": {
+"tr": "Mağazada ne ödediğini gösteren kâğıt.",
+"es": "Papel que muestra lo que pagaste en una tienda.",
+"pt": "Papel que mostra o que você pagou numa loja.",
+"de": "Zettel, der zeigt, was man im Laden bezahlt hat.",
+"ru": "Бумажка о том, что ты оплатил в магазине.",
+"uk": "Папірець про те, що ти сплатив у магазині."
+},
+"e": "🧾",
+"c": "shopping"
+},
+{
+"id": "a2-discount",
+"w": "discount",
+"ipa": "ˈdɪs.kaʊnt",
+"pos": "n",
+"lvl": "A2",
+"def": "A lower price than usual.",
+"ex": "There is a 20% discount today.",
+"m": {
+"tr": "indirim",
+"es": "descuento",
+"pt": "desconto",
+"de": "Rabatt",
+"ru": "скидка",
+"uk": "знижка"
+},
+"d": {
+"tr": "Normalden düşük fiyat.",
+"es": "Un precio más bajo de lo normal.",
+"pt": "Um preço mais baixo que o normal.",
+"de": "Ein niedrigerer Preis als sonst.",
+"ru": "Цена ниже обычной.",
+"uk": "Ціна нижча за звичайну."
+},
+"e": "🏷️",
+"c": "shopping"
+},
+{
+"id": "a2-customer",
+"w": "customer",
+"ipa": "ˈkʌs.tə.mər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who buys something in a shop.",
+"ex": "The customer wants to pay by card.",
+"m": {
+"tr": "müşteri",
+"es": "cliente",
+"pt": "cliente",
+"de": "Kunde",
+"ru": "покупатель, клиент",
+"uk": "покупець, клієнт"
+},
+"d": {
+"tr": "Mağazadan bir şey satın alan kişi.",
+"es": "Persona que compra en una tienda.",
+"pt": "Pessoa que compra numa loja.",
+"de": "Person, die in einem Laden kauft.",
+"ru": "Человек, который покупает в магазине.",
+"uk": "Людина, яка купує в магазині."
+},
+"e": "🙋",
+"c": "shopping"
+},
+{
+"id": "a2-size",
+"w": "size",
+"ipa": "saɪz",
+"pos": "n",
+"lvl": "A2",
+"def": "How big or small something is, like clothes.",
+"ex": "Do you have this in a bigger size?",
+"m": {
+"tr": "beden, boyut",
+"es": "talla",
+"pt": "tamanho",
+"de": "Größe",
+"ru": "размер",
+"uk": "розмір"
+},
+"d": {
+"tr": "Bir şeyin, örneğin giysinin, ne kadar büyük ya da küçük olduğu.",
+"es": "Lo grande o pequeño que es algo, como la ropa.",
+"pt": "O quanto algo é grande ou pequeno, como roupa.",
+"de": "Wie groß oder klein etwas ist, z. B. Kleidung.",
+"ru": "Насколько что-то большое или маленькое, например одежда.",
+"uk": "Наскільки щось велике чи мале, наприклад одяг."
+},
+"e": "📐",
+"c": "shopping"
+},
+{
+"id": "a2-wallet",
+"w": "wallet",
+"ipa": "ˈwɒl.ɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A small flat case for money and cards.",
+"ex": "I left my wallet at home.",
+"m": {
+"tr": "cüzdan",
+"es": "cartera",
+"pt": "carteira",
+"de": "Geldbörse",
+"ru": "кошелёк",
+"uk": "гаманець"
+},
+"d": {
+"tr": "Para ve kartlar için küçük, düz kılıf.",
+"es": "Funda pequeña y plana para dinero y tarjetas.",
+"pt": "Pequena capa plana para dinheiro e cartões.",
+"de": "Kleine flache Hülle für Geld und Karten.",
+"ru": "Маленький плоский футляр для денег и карт.",
+"uk": "Маленький плаский футляр для грошей і карток."
+},
+"e": "👛",
+"c": "shopping"
+},
+{
+"id": "a2-cash",
+"w": "cash",
+"ipa": "kæʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "Money in coins and notes.",
+"ex": "Can I pay in cash?",
+"m": {
+"tr": "nakit",
+"es": "efectivo",
+"pt": "dinheiro vivo",
+"de": "Bargeld",
+"ru": "наличные",
+"uk": "готівка"
+},
+"d": {
+"tr": "Madeni ve kâğıt para.",
+"es": "Dinero en monedas y billetes.",
+"pt": "Dinheiro em moedas e notas.",
+"de": "Geld in Münzen und Scheinen.",
+"ru": "Деньги монетами и купюрами.",
+"uk": "Гроші монетами й купюрами."
+},
+"e": "💶",
+"c": "shopping"
+},
+{
+"id": "a2-sunny",
+"w": "sunny",
+"ipa": "ˈsʌn.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "With a lot of sun.",
+"ex": "It's a sunny day, let's go out.",
+"m": {
+"tr": "güneşli",
+"es": "soleado",
+"pt": "ensolarado",
+"de": "sonnig",
+"ru": "солнечный",
+"uk": "сонячний"
+},
+"d": {
+"tr": "Bol güneşli.",
+"es": "Con mucho sol.",
+"pt": "Com muito sol.",
+"de": "Mit viel Sonne.",
+"ru": "С большим количеством солнца.",
+"uk": "З великою кількістю сонця."
+},
+"e": "🌞",
+"c": "weather"
+},
+{
+"id": "a2-rainy",
+"w": "rainy",
+"ipa": "ˈreɪ.ni",
+"pos": "adj",
+"lvl": "A2",
+"def": "With a lot of rain.",
+"ex": "Rainy days make me sleepy.",
+"m": {
+"tr": "yağmurlu",
+"es": "lluvioso",
+"pt": "chuvoso",
+"de": "regnerisch",
+"ru": "дождливый",
+"uk": "дощовий"
+},
+"d": {
+"tr": "Bol yağmurlu.",
+"es": "Con mucha lluvia.",
+"pt": "Com muita chuva.",
+"de": "Mit viel Regen.",
+"ru": "С большим количеством дождя.",
+"uk": "З великою кількістю дощу."
+},
+"e": "☔",
+"c": "weather"
+},
+{
+"id": "a2-cloudy",
+"w": "cloudy",
+"ipa": "ˈklaʊ.di",
+"pos": "adj",
+"lvl": "A2",
+"def": "With many clouds in the sky.",
+"ex": "It's cloudy but not cold.",
+"m": {
+"tr": "bulutlu",
+"es": "nublado",
+"pt": "nublado",
+"de": "bewölkt",
+"ru": "облачный",
+"uk": "хмарний"
+},
+"d": {
+"tr": "Gökyüzünde çok bulut olan.",
+"es": "Con muchas nubes en el cielo.",
+"pt": "Com muitas nuvens no céu.",
+"de": "Mit vielen Wolken am Himmel.",
+"ru": "С большим количеством облаков в небе.",
+"uk": "З великою кількістю хмар у небі."
+},
+"e": "🌥️",
+"c": "weather"
+},
+{
+"id": "a2-windy",
+"w": "windy",
+"ipa": "ˈwɪn.di",
+"pos": "adj",
+"lvl": "A2",
+"def": "With a lot of wind.",
+"ex": "It's too windy to go to the beach.",
+"m": {
+"tr": "rüzgârlı",
+"es": "ventoso",
+"pt": "ventoso",
+"de": "windig",
+"ru": "ветреный",
+"uk": "вітряний"
+},
+"d": {
+"tr": "Bol rüzgârlı.",
+"es": "Con mucho viento.",
+"pt": "Com muito vento.",
+"de": "Mit viel Wind.",
+"ru": "С сильным ветром.",
+"uk": "Із сильним вітром."
+},
+"e": "🍃",
+"c": "weather"
+},
+{
+"id": "a2-storm",
+"w": "storm",
+"ipa": "stɔːm",
+"pos": "n",
+"lvl": "A2",
+"def": "Very bad weather with strong wind and rain.",
+"ex": "The storm closed the airport.",
+"m": {
+"tr": "fırtına",
+"es": "tormenta",
+"pt": "tempestade",
+"de": "Sturm",
+"ru": "буря, гроза",
+"uk": "буря, гроза"
+},
+"d": {
+"tr": "Kuvvetli rüzgâr ve yağmurlu çok kötü hava.",
+"es": "Muy mal tiempo con viento fuerte y lluvia.",
+"pt": "Tempo muito ruim com vento forte e chuva.",
+"de": "Sehr schlechtes Wetter mit starkem Wind und Regen.",
+"ru": "Очень плохая погода с сильным ветром и дождём.",
+"uk": "Дуже погана погода з сильним вітром і дощем."
+},
+"e": "⛈️",
+"c": "weather"
+},
+{
+"id": "a2-temperature",
+"w": "temperature",
+"ipa": "ˈtem.prə.tʃər",
+"pos": "n",
+"lvl": "A2",
+"def": "How hot or cold something is.",
+"ex": "The temperature is 30 degrees today.",
+"m": {
+"tr": "sıcaklık",
+"es": "temperatura",
+"pt": "temperatura",
+"de": "Temperatur",
+"ru": "температура",
+"uk": "температура"
+},
+"d": {
+"tr": "Bir şeyin ne kadar sıcak ya da soğuk olduğu.",
+"es": "Lo caliente o frío que está algo.",
+"pt": "O quanto algo está quente ou frio.",
+"de": "Wie warm oder kalt etwas ist.",
+"ru": "Насколько что-то горячее или холодное.",
+"uk": "Наскільки щось гаряче чи холодне."
+},
+"e": "🌡️",
+"c": "weather"
+},
+{
+"id": "a2-headache",
+"w": "headache",
+"ipa": "ˈhed.eɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A pain in your head.",
+"ex": "I have a terrible headache.",
+"m": {
+"tr": "baş ağrısı",
+"es": "dolor de cabeza",
+"pt": "dor de cabeça",
+"de": "Kopfschmerzen",
+"ru": "головная боль",
+"uk": "головний біль"
+},
+"d": {
+"tr": "Başında hissettiğin ağrı.",
+"es": "Dolor en la cabeza.",
+"pt": "Dor na cabeça.",
+"de": "Schmerz im Kopf.",
+"ru": "Боль в голове.",
+"uk": "Біль у голові."
+},
+"e": "🤕",
+"c": "health"
+},
+{
+"id": "a2-fever",
+"w": "fever",
+"ipa": "ˈfiː.vər",
+"pos": "n",
+"lvl": "A2",
+"def": "When your body is hotter than normal because you are ill.",
+"ex": "The child has a high fever.",
+"m": {
+"tr": "ateş (hastalık)",
+"es": "fiebre",
+"pt": "febre",
+"de": "Fieber",
+"ru": "жар, температура",
+"uk": "гарячка"
+},
+"d": {
+"tr": "Hasta olduğun için vücudunun normalden sıcak olması.",
+"es": "Cuando tu cuerpo está más caliente de lo normal por estar enfermo.",
+"pt": "Quando o corpo fica mais quente que o normal por doença.",
+"de": "Wenn der Körper wegen Krankheit wärmer ist als sonst.",
+"ru": "Когда тело горячее обычного из-за болезни.",
+"uk": "Коли тіло гарячіше, ніж зазвичай, через хворобу."
+},
+"e": "🤒",
+"c": "health"
+},
+{
+"id": "a2-pharmacy",
+"w": "pharmacy",
+"ipa": "ˈfɑː.mə.si",
+"pos": "n",
+"lvl": "A2",
+"def": "A shop that sells medicine.",
+"ex": "The pharmacy is open until ten.",
+"m": {
+"tr": "eczane",
+"es": "farmacia",
+"pt": "farmácia",
+"de": "Apotheke",
+"ru": "аптека",
+"uk": "аптека"
+},
+"d": {
+"tr": "İlaç satan dükkân.",
+"es": "Tienda que vende medicinas.",
+"pt": "Loja que vende remédios.",
+"de": "Laden, der Medikamente verkauft.",
+"ru": "Магазин, где продают лекарства.",
+"uk": "Магазин, де продають ліки."
+},
+"e": "💊",
+"c": "health"
+},
+{
+"id": "a2-pain",
+"w": "pain",
+"ipa": "peɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "The feeling when part of your body hurts.",
+"ex": "I have a pain in my back.",
+"m": {
+"tr": "ağrı, acı",
+"es": "dolor",
+"pt": "dor",
+"de": "Schmerz",
+"ru": "боль",
+"uk": "біль"
+},
+"d": {
+"tr": "Vücudunun bir yeri acıdığında hissettiğin şey.",
+"es": "Lo que sientes cuando te duele una parte del cuerpo.",
+"pt": "O que você sente quando uma parte do corpo dói.",
+"de": "Das Gefühl, wenn ein Körperteil wehtut.",
+"ru": "Ощущение, когда болит часть тела.",
+"uk": "Відчуття, коли болить частина тіла."
+},
+"e": "😣",
+"c": "health"
+},
+{
+"id": "a2-cough",
+"w": "cough",
+"ipa": "kɒf",
+"pos": "v",
+"lvl": "A2",
+"def": "To push air out of your throat with a noise.",
+"ex": "He coughs all night.",
+"m": {
+"tr": "öksürmek",
+"es": "toser",
+"pt": "tossir",
+"de": "husten",
+"ru": "кашлять",
+"uk": "кашляти"
+},
+"d": {
+"tr": "Boğazından sesle hava çıkarmak.",
+"es": "Expulsar aire de la garganta con ruido.",
+"pt": "Soltar ar da garganta com barulho.",
+"de": "Luft mit einem Geräusch aus dem Hals stoßen.",
+"ru": "Выталкивать воздух из горла с шумом.",
+"uk": "Виштовхувати повітря з горла з шумом."
+},
+"e": "😷",
+"c": "health"
+},
+{
+"id": "a2-dentist",
+"w": "dentist",
+"ipa": "ˈden.tɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "A doctor who looks after teeth.",
+"ex": "I go to the dentist twice a year.",
+"m": {
+"tr": "diş hekimi",
+"es": "dentista",
+"pt": "dentista",
+"de": "Zahnarzt",
+"ru": "стоматолог",
+"uk": "стоматолог"
+},
+"d": {
+"tr": "Dişlerle ilgilenen doktor.",
+"es": "Médico que cuida los dientes.",
+"pt": "Médico que cuida dos dentes.",
+"de": "Arzt, der sich um Zähne kümmert.",
+"ru": "Врач, который лечит зубы.",
+"uk": "Лікар, який лікує зуби."
+},
+"e": "🦷",
+"c": "health"
+},
+{
+"id": "a2-passport",
+"w": "passport",
+"ipa": "ˈpɑːs.pɔːt",
+"pos": "n",
+"lvl": "A2",
+"def": "An official book you need to travel to other countries.",
+"ex": "Don't forget your passport!",
+"m": {
+"tr": "pasaport",
+"es": "pasaporte",
+"pt": "passaporte",
+"de": "Reisepass",
+"ru": "паспорт (заграничный)",
+"uk": "закордонний паспорт"
+},
+"d": {
+"tr": "Başka ülkelere seyahat için gereken resmî belge.",
+"es": "Documento oficial para viajar a otros países.",
+"pt": "Documento oficial para viajar a outros países.",
+"de": "Offizielles Dokument für Reisen ins Ausland.",
+"ru": "Официальный документ для поездок в другие страны.",
+"uk": "Офіційний документ для поїздок до інших країн."
+},
+"e": "🛂",
+"c": "travel"
+},
+{
+"id": "a2-luggage",
+"w": "luggage",
+"ipa": "ˈlʌɡ.ɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "The bags you take when you travel.",
+"ex": "My luggage is too heavy.",
+"m": {
+"tr": "bagaj, valizler",
+"es": "equipaje",
+"pt": "bagagem",
+"de": "Gepäck",
+"ru": "багаж",
+"uk": "багаж"
+},
+"d": {
+"tr": "Seyahatte yanına aldığın çantalar.",
+"es": "Las maletas que llevas de viaje.",
+"pt": "As malas que você leva em viagem.",
+"de": "Die Taschen, die man auf Reisen mitnimmt.",
+"ru": "Сумки, которые берёшь в поездку.",
+"uk": "Сумки, які береш у подорож."
+},
+"e": "🧳",
+"c": "travel"
+},
+{
+"id": "a2-flight",
+"w": "flight",
+"ipa": "flaɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A trip on a plane.",
+"ex": "Our flight leaves at six.",
+"m": {
+"tr": "uçuş",
+"es": "vuelo",
+"pt": "voo",
+"de": "Flug",
+"ru": "рейс, полёт",
+"uk": "рейс, політ"
+},
+"d": {
+"tr": "Uçakla yapılan yolculuk.",
+"es": "Un viaje en avión.",
+"pt": "Uma viagem de avião.",
+"de": "Eine Reise mit dem Flugzeug.",
+"ru": "Путешествие на самолёте.",
+"uk": "Подорож літаком."
+},
+"e": "🛫",
+"c": "travel"
+},
+{
+"id": "a2-trip",
+"w": "trip",
+"ipa": "trɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "A short journey to a place and back.",
+"ex": "We had a great trip to Cappadocia.",
+"m": {
+"tr": "gezi",
+"es": "viaje corto, excursión",
+"pt": "passeio, viagem curta",
+"de": "Ausflug",
+"ru": "поездка",
+"uk": "поїздка"
+},
+"d": {
+"tr": "Bir yere gidip dönmek için yapılan kısa yolculuk.",
+"es": "Viaje corto a un lugar y vuelta.",
+"pt": "Viagem curta a um lugar e de volta.",
+"de": "Kurze Reise an einen Ort und zurück.",
+"ru": "Короткая поездка куда-то и обратно.",
+"uk": "Коротка поїздка кудись і назад."
+},
+"e": "🚙",
+"c": "travel"
+},
+{
+"id": "a2-tourist",
+"w": "tourist",
+"ipa": "ˈtʊə.rɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who visits a place on holiday.",
+"ex": "Many tourists visit Antalya.",
+"m": {
+"tr": "turist",
+"es": "turista",
+"pt": "turista",
+"de": "Tourist",
+"ru": "турист",
+"uk": "турист"
+},
+"d": {
+"tr": "Tatilde bir yeri gezen kişi.",
+"es": "Persona que visita un lugar de vacaciones.",
+"pt": "Pessoa que visita um lugar nas férias.",
+"de": "Person, die im Urlaub einen Ort besucht.",
+"ru": "Человек, посещающий место в отпуске.",
+"uk": "Людина, яка відвідує місце у відпустці."
+},
+"e": "📸",
+"c": "travel"
+},
+{
+"id": "a2-beach",
+"w": "beach",
+"ipa": "biːtʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "The sandy land next to the sea.",
+"ex": "We spent the day on the beach.",
+"m": {
+"tr": "plaj, sahil",
+"es": "playa",
+"pt": "praia",
+"de": "Strand",
+"ru": "пляж",
+"uk": "пляж"
+},
+"d": {
+"tr": "Denizin yanındaki kumlu yer.",
+"es": "La tierra con arena junto al mar.",
+"pt": "A faixa de areia ao lado do mar.",
+"de": "Der sandige Streifen am Meer.",
+"ru": "Песчаный берег у моря.",
+"uk": "Піщаний берег біля моря."
+},
+"e": "🏖️",
+"c": "travel"
+},
+{
+"id": "a2-museum",
+"w": "museum",
+"ipa": "mjuːˈziː.əm",
+"pos": "n",
+"lvl": "A2",
+"def": "A building where you can see old or important things.",
+"ex": "The museum is free on Sundays.",
+"m": {
+"tr": "müze",
+"es": "museo",
+"pt": "museu",
+"de": "Museum",
+"ru": "музей",
+"uk": "музей"
+},
+"d": {
+"tr": "Eski ya da önemli şeyleri görebileceğin bina.",
+"es": "Edificio donde ves cosas antiguas o importantes.",
+"pt": "Prédio onde você vê coisas antigas ou importantes.",
+"de": "Gebäude mit alten oder wichtigen Dingen zum Ansehen.",
+"ru": "Здание, где можно увидеть старые или важные вещи.",
+"uk": "Будівля, де можна побачити старі чи важливі речі."
+},
+"e": "🏛️",
+"c": "city"
+},
+{
+"id": "a2-library",
+"w": "library",
+"ipa": "ˈlaɪ.brər.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where you can read or borrow books.",
+"ex": "I study at the library.",
+"m": {
+"tr": "kütüphane",
+"es": "biblioteca",
+"pt": "biblioteca",
+"de": "Bibliothek",
+"ru": "библиотека",
+"uk": "бібліотека"
+},
+"d": {
+"tr": "Kitap okuyabileceğin ya da ödünç alabileceğin yer.",
+"es": "Lugar donde lees o tomas prestados libros.",
+"pt": "Lugar onde você lê ou pega livros emprestados.",
+"de": "Ort, an dem man Bücher liest oder ausleiht.",
+"ru": "Место, где читают или берут книги.",
+"uk": "Місце, де читають або беруть книжки."
+},
+"e": "📚",
+"c": "city"
+},
+{
+"id": "a2-station",
+"w": "station",
+"ipa": "ˈsteɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where trains or buses stop.",
+"ex": "Meet me at the station.",
+"m": {
+"tr": "istasyon",
+"es": "estación",
+"pt": "estação",
+"de": "Bahnhof",
+"ru": "вокзал, станция",
+"uk": "вокзал, станція"
+},
+"d": {
+"tr": "Trenlerin ya da otobüslerin durduğu yer.",
+"es": "Lugar donde paran los trenes o autobuses.",
+"pt": "Lugar onde trens ou ônibus param.",
+"de": "Ort, an dem Züge oder Busse halten.",
+"ru": "Место, где останавливаются поезда или автобусы.",
+"uk": "Місце, де зупиняються потяги чи автобуси."
+},
+"e": "🚉",
+"c": "city"
+},
+{
+"id": "a2-bridge",
+"w": "bridge",
+"ipa": "brɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "A road built over a river or road.",
+"ex": "We walked across the bridge.",
+"m": {
+"tr": "köprü",
+"es": "puente",
+"pt": "ponte",
+"de": "Brücke",
+"ru": "мост",
+"uk": "міст"
+},
+"d": {
+"tr": "Bir nehrin ya da yolun üstünden geçen yol.",
+"es": "Camino construido sobre un río o una carretera.",
+"pt": "Caminho construído sobre um rio ou estrada.",
+"de": "Weg über einen Fluss oder eine Straße.",
+"ru": "Дорога над рекой или другой дорогой.",
+"uk": "Дорога над річкою чи іншою дорогою."
+},
+"e": "🌉",
+"c": "city"
+},
+{
+"id": "a2-traffic",
+"w": "traffic",
+"ipa": "ˈtræf.ɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "The cars on a road.",
+"ex": "The traffic is terrible in the morning.",
+"m": {
+"tr": "trafik",
+"es": "tráfico",
+"pt": "trânsito",
+"de": "Verkehr",
+"ru": "движение, пробки",
+"uk": "рух, затори"
+},
+"d": {
+"tr": "Yoldaki arabalar.",
+"es": "Los coches en una carretera.",
+"pt": "Os carros numa estrada.",
+"de": "Die Autos auf einer Straße.",
+"ru": "Машины на дороге.",
+"uk": "Машини на дорозі."
+},
+"e": "🚦",
+"c": "city"
+},
+{
+"id": "a2-office",
+"w": "office",
+"ipa": "ˈɒf.ɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A room or building where people work at desks.",
+"ex": "Our office is on the third floor.",
+"m": {
+"tr": "ofis",
+"es": "oficina",
+"pt": "escritório",
+"de": "Büro",
+"ru": "офис",
+"uk": "офіс"
+},
+"d": {
+"tr": "İnsanların masa başında çalıştığı oda ya da bina.",
+"es": "Sala o edificio donde la gente trabaja en escritorios.",
+"pt": "Sala ou prédio onde as pessoas trabalham em mesas.",
+"de": "Raum oder Gebäude, in dem Menschen am Schreibtisch arbeiten.",
+"ru": "Комната или здание, где работают за столами.",
+"uk": "Кімната чи будівля, де працюють за столами."
+},
+"e": "🏢",
+"c": "work"
+},
+{
+"id": "a2-email",
+"w": "email",
+"ipa": "ˈiː.meɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "A message you send by internet.",
+"ex": "I'll send you an email.",
+"m": {
+"tr": "e-posta",
+"es": "correo electrónico",
+"pt": "e-mail",
+"de": "E-Mail",
+"ru": "электронное письмо",
+"uk": "електронний лист"
+},
+"d": {
+"tr": "İnternetten gönderdiğin mesaj.",
+"es": "Mensaje que envías por internet.",
+"pt": "Mensagem que você envia pela internet.",
+"de": "Nachricht, die man über das Internet schickt.",
+"ru": "Сообщение, отправленное через интернет.",
+"uk": "Повідомлення, надіслане через інтернет."
+},
+"e": "📧",
+"c": "work"
+},
+{
+"id": "a2-factory",
+"w": "factory",
+"ipa": "ˈfæk.tər.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A building where things are made by machines.",
+"ex": "My uncle works in a car factory.",
+"m": {
+"tr": "fabrika",
+"es": "fábrica",
+"pt": "fábrica",
+"de": "Fabrik",
+"ru": "завод, фабрика",
+"uk": "завод, фабрика"
+},
+"d": {
+"tr": "Eşyaların makinelerle yapıldığı bina.",
+"es": "Edificio donde las máquinas fabrican cosas.",
+"pt": "Prédio onde máquinas fabricam coisas.",
+"de": "Gebäude, in dem Maschinen Dinge herstellen.",
+"ru": "Здание, где машины производят вещи.",
+"uk": "Будівля, де машини виготовляють речі."
+},
+"e": "🏭",
+"c": "work"
+},
+{
+"id": "a2-exam",
+"w": "exam",
+"ipa": "ɪɡˈzæm",
+"pos": "n",
+"lvl": "A2",
+"def": "A test of what you know.",
+"ex": "I have an English exam tomorrow.",
+"m": {
+"tr": "sınav",
+"es": "examen",
+"pt": "prova, exame",
+"de": "Prüfung",
+"ru": "экзамен",
+"uk": "іспит"
+},
+"d": {
+"tr": "Ne bildiğini ölçen test.",
+"es": "Prueba de lo que sabes.",
+"pt": "Teste do que você sabe.",
+"de": "Ein Test über das, was man weiß.",
+"ru": "Проверка того, что ты знаешь.",
+"uk": "Перевірка того, що ти знаєш."
+},
+"e": "📝",
+"c": "school"
+},
+{
+"id": "a2-lesson",
+"w": "lesson",
+"ipa": "ˈles.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A time when you are taught something.",
+"ex": "My piano lesson is on Monday.",
+"m": {
+"tr": "ders",
+"es": "lección, clase",
+"pt": "aula, lição",
+"de": "Unterrichtsstunde",
+"ru": "урок, занятие",
+"uk": "урок, заняття"
+},
+"d": {
+"tr": "Sana bir şeyin öğretildiği zaman.",
+"es": "Tiempo en que te enseñan algo.",
+"pt": "Momento em que você aprende algo com alguém.",
+"de": "Zeit, in der man etwas beigebracht bekommt.",
+"ru": "Время, когда тебя чему-то учат.",
+"uk": "Час, коли тебе чогось навчають."
+},
+"e": "👩‍🏫",
+"c": "school"
+},
+{
+"id": "a2-university",
+"w": "university",
+"ipa": "ˌjuː.nɪˈvɜː.sə.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where people study after school for a degree.",
+"ex": "She studies law at university.",
+"m": {
+"tr": "üniversite",
+"es": "universidad",
+"pt": "universidade",
+"de": "Universität",
+"ru": "университет",
+"uk": "університет"
+},
+"d": {
+"tr": "Okuldan sonra diploma için okunan yer.",
+"es": "Lugar donde se estudia después del colegio para un título.",
+"pt": "Lugar onde se estuda depois da escola para um diploma.",
+"de": "Ort, an dem man nach der Schule für einen Abschluss studiert.",
+"ru": "Место, где учатся после школы, чтобы получить диплом.",
+"uk": "Місце, де навчаються після школи, щоб отримати диплом."
+},
+"e": "🎓",
+"c": "school"
+},
+{
+"id": "a2-excited",
+"w": "excited",
+"ipa": "ɪkˈsaɪ.tɪd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very happy about something good that will happen.",
+"ex": "I'm so excited about the trip!",
+"m": {
+"tr": "heyecanlı",
+"es": "emocionado",
+"pt": "animado",
+"de": "aufgeregt",
+"ru": "взволнованный (радостно)",
+"uk": "схвильований (радісно)"
+},
+"d": {
+"tr": "Olacak güzel bir şey için çok mutlu.",
+"es": "Muy feliz por algo bueno que va a pasar.",
+"pt": "Muito feliz por algo bom que vai acontecer.",
+"de": "Sehr froh über etwas Gutes, das kommt.",
+"ru": "Очень радостный из-за чего-то хорошего впереди.",
+"uk": "Дуже радісний через щось хороше попереду."
+},
+"e": "🤩",
+"c": "feelings"
+},
+{
+"id": "a2-bored",
+"w": "bored",
+"ipa": "bɔːd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not interested; with nothing to do.",
+"ex": "I'm bored. Let's go out.",
+"m": {
+"tr": "sıkılmış",
+"es": "aburrido",
+"pt": "entediado",
+"de": "gelangweilt",
+"ru": "скучающий",
+"uk": "знуджений"
+},
+"d": {
+"tr": "İlgisi olmayan; yapacak bir şeyi olmayan.",
+"es": "Sin interés; sin nada que hacer.",
+"pt": "Sem interesse; sem nada para fazer.",
+"de": "Ohne Interesse; nichts zu tun.",
+"ru": "Без интереса; без дела.",
+"uk": "Без інтересу; без справ."
+},
+"e": "😑",
+"c": "feelings"
+},
+{
+"id": "a2-nervous",
+"w": "nervous",
+"ipa": "ˈnɜː.vəs",
+"pos": "adj",
+"lvl": "A2",
+"def": "A little afraid about something that will happen.",
+"ex": "I'm nervous about my interview.",
+"m": {
+"tr": "gergin",
+"es": "nervioso",
+"pt": "nervoso",
+"de": "nervös",
+"ru": "нервничающий",
+"uk": "знервований"
+},
+"d": {
+"tr": "Olacak bir şey için biraz korkan.",
+"es": "Con un poco de miedo por algo que va a pasar.",
+"pt": "Com um pouco de medo de algo que vai acontecer.",
+"de": "Ein bisschen ängstlich wegen etwas, das kommt.",
+"ru": "Немного боящийся того, что произойдёт.",
+"uk": "Трохи наляканий тим, що станеться."
+},
+"e": "😰",
+"c": "feelings"
+},
+{
+"id": "a2-surprised",
+"w": "surprised",
+"ipa": "səˈpraɪzd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Feeling something you did not expect.",
+"ex": "I was surprised to see him.",
+"m": {
+"tr": "şaşırmış",
+"es": "sorprendido",
+"pt": "surpreso",
+"de": "überrascht",
+"ru": "удивлённый",
+"uk": "здивований"
+},
+"d": {
+"tr": "Beklemediğin bir şeyi yaşayan.",
+"es": "Que siente algo que no esperaba.",
+"pt": "Que sente algo que não esperava.",
+"de": "Etwas Unerwartetes erlebend.",
+"ru": "Испытывающий неожиданное.",
+"uk": "Той, хто відчуває несподіване."
+},
+"e": "😮",
+"c": "feelings"
+},
+{
+"id": "a2-proud",
+"w": "proud",
+"ipa": "praʊd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happy about something good you or others did.",
+"ex": "I'm proud of you!",
+"m": {
+"tr": "gururlu",
+"es": "orgulloso",
+"pt": "orgulhoso",
+"de": "stolz",
+"ru": "гордый",
+"uk": "гордий"
+},
+"d": {
+"tr": "Senin ya da başkalarının yaptığı iyi bir şeyden mutlu.",
+"es": "Feliz por algo bueno que tú u otros hicieron.",
+"pt": "Feliz por algo bom que você ou outros fizeram.",
+"de": "Froh über etwas Gutes, das du oder andere getan haben.",
+"ru": "Довольный хорошим поступком своим или чужим.",
+"uk": "Задоволений добрим учинком своїм чи чужим."
+},
+"e": "😊",
+"c": "feelings"
 }
 ]

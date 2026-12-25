@@ -9,17 +9,24 @@ struct HomeView: View {
     @EnvironmentObject private var voice: Voice
 
     @State private var level: WordLevel = .a1
+    @State private var category: WordCategory?
     @State private var index = 0
     @State private var didSetUp = false
     @GestureState private var dragX: CGFloat = 0
 
-    private var deck: [Word] { WordBank.words(levels: level...level) }
+    private var deck: [Word] {
+        let words = WordBank.words(levels: level...level)
+        guard let category else { return words }
+        return words.filter { $0.category == category }
+    }
     private var locked: Bool { !FreeTier.allows(level) && !store.isPremium(progress) }
 
     var body: some View {
         ScrollView {
             VStack(spacing: 18) {
                 levelPicker
+                CategoryChips(level: level, selection: $category)
+                    .onChange(of: category) { _, _ in index = hourIndex ?? 0 }
                 if let word = deck[safe: index] {
                     HStack {
                         Text(index == hourIndex ? language.t("home.wordOfHour") : language.t("home.card", index + 1, deck.count))

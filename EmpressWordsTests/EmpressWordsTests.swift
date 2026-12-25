@@ -12,9 +12,9 @@ final class WordContentTests: XCTestCase {
     }
 
     func testAllLevelsLoad() {
-        XCTAssertEqual(WordBank.all.count, 300)
+        XCTAssertGreaterThanOrEqual(WordBank.all.count, 300)
         for level in WordLevel.allCases {
-            XCTAssertEqual(WordBank.words(levels: level...level).count, 60, "\(level)")
+            XCTAssertGreaterThanOrEqual(WordBank.words(levels: level...level).count, 60, "\(level)")
         }
     }
 
@@ -39,8 +39,8 @@ final class WordContentTests: XCTestCase {
 
     func testStages() {
         let stages = Stage.all()
-        XCTAssertEqual(stages.count, 10)
-        XCTAssertTrue(stages.allSatisfy { $0.words.count == Stage.size })
+        XCTAssertEqual(stages.count, (WordBank.all.count + Stage.size - 1) / Stage.size)
+        XCTAssertTrue(stages.dropLast().allSatisfy { $0.words.count == Stage.size })
         XCTAssertEqual(stages.first?.level, .a1)
         XCTAssertEqual(stages.last?.level, .c1)
     }

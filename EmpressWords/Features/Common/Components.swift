@@ -273,3 +273,50 @@ struct LockedCard: View {
         .sheet(isPresented: $showPaywall) { PaywallView() }
     }
 }
+
+/// Horizontal topic filter: "All" plus every category that has words in the given level.
+struct CategoryChips: View {
+    @EnvironmentObject private var language: LanguageStore
+    let level: WordLevel
+    @Binding var selection: WordCategory?
+
+    private var words: [Word] { WordBank.words(levels: level...level) }
+
+    private var available: [WordCategory] {
+        let words = words
+        return WordCategory.allCases.filter { category in words.contains { $0.category == category } }
+    }
+
+    private func count(_ category: WordCategory) -> Int { words.filter { $0.category == category }.count }
+
+    var body: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                chip(title: language.t("cat.all"), emoji: "✨", count: words.count,
+                     selected: selection == nil) { selection = nil }
+                ForEach(available) { category in
+                    chip(title: language.t(category.key), emoji: category.emoji, count: count(category),
+                         selected: selection == category) { selection = category }
+                }
+            }
+            .padding(.horizontal, 1)
+        }
+        .onChange(of: level) { _, _ in
+            if let selection, !available.contains(selection) { self.selection = nil }
+        }
+    }
+
+    private func chip(title: String, emoji: String, count: Int, selected: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            HStack(spacing: 5) {
+                Text(emoji)
+                Text(title).font(.subheadline.weight(.semibold))
+                Text("\(count)").font(.caption.weight(.bold)).opacity(0.7)
+            }
+            .padding(.horizontal, 12).padding(.vertical, 8)
+            .foregroundStyle(selected ? Theme.background : Theme.cream)
+            .background(selected ? Theme.amber : Theme.surfaceHigh, in: Capsule())
+        }
+        .buttonStyle(.plain)
+    }
+}

@@ -41,17 +41,24 @@ struct PictureCardsView: View {
     @EnvironmentObject private var voice: Voice
 
     @State private var level: WordLevel = .a1
+    @State private var category: WordCategory?
     @State private var index = 0
     @State private var flipped = false
     @State private var didSetUp = false
 
-    private var deck: [Word] { WordBank.words(levels: level...level) }
+    private var deck: [Word] {
+        let words = WordBank.words(levels: level...level)
+        guard let category else { return words }
+        return words.filter { $0.category == category }
+    }
     private var locked: Bool { !FreeTier.allows(level) && !store.isPremium(progress) }
 
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
                 levelPicker
+                CategoryChips(level: level, selection: $category)
+                    .onChange(of: category) { _, _ in index = 0; flipped = false }
                 if locked {
                     LockedCard(message: language.t("home.locked", level.rawValue))
                 } else if let word = deck[safe: index] {

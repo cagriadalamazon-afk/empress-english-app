@@ -81,6 +81,10 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
     var d: [String: String]? = nil
     /// Emoji picture for the picture cards.
     var e: String? = nil
+    /// Topic category id (see WordCategory).
+    var c: String? = nil
+
+    var category: WordCategory { c.flatMap(WordCategory.init(rawValue:)) ?? (lvl <= .a2 ? .everyday : .ideas) }
 
     var text: String { w }
 
@@ -144,4 +148,35 @@ enum WordBank {
         default: return pos
         }
     }
+}
+
+/// Topics the words are grouped into.
+enum WordCategory: String, CaseIterable, Identifiable, Sendable {
+    case family, home, food, shopping, weather, health, travel, city, work, school, feelings, time, people, nature, everyday, ideas
+
+    var id: String { rawValue }
+
+    var emoji: String {
+        switch self {
+        case .family: "👨‍👩‍👧"
+        case .home: "🏠"
+        case .food: "🍽️"
+        case .shopping: "🛍️"
+        case .weather: "🌦️"
+        case .health: "🩺"
+        case .travel: "✈️"
+        case .city: "🏙️"
+        case .work: "💼"
+        case .school: "🎓"
+        case .feelings: "😊"
+        case .time: "⏰"
+        case .people: "🧑"
+        case .nature: "🌳"
+        case .everyday: "🔁"
+        case .ideas: "💡"
+        }
+    }
+
+    /// Localized name key (cat.family, …).
+    var key: String { "cat.\(rawValue)" }
 }

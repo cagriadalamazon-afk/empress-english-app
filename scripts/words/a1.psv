@@ -12,7 +12,7 @@ sleep|sliːp|v|To rest with your eyes closed.|I sleep eight hours a night.|uyuma
 work|wɜːk|v|To do a job to earn money.|My father works in a bank.|çalışmak|trabajar|trabalhar|arbeiten|работать|працювати
 school|skuːl|n|A place where children learn.|The children go to school by bus.|okul|escuela|escola|Schule|школа|школа
 teacher|ˈtiː.tʃər|n|A person who teaches.|Our teacher is very kind.|öğretmen|profesor|professor|Lehrer|учитель|вчитель
-morning|ˈmɔː.nɪŋ|n|The early part of the day.|I go running in the morning.|sabah|mañana|manhã|Morgen|утро|ранок
+morning|ˈmɔː.nɪŋ|n|The early part of the day.|I go running in the morning.|sabah|la mañana|manhã|der Morgen|утро|ранок
 night|naɪt|n|The dark part of the day.|The city is quiet at night.|gece|noche|noite|Nacht|ночь|ніч
 big|bɪɡ|adj|Large in size.|That is a big dog.|büyük|grande|grande|groß|большой|великий
 small|smɔːl|adj|Little in size.|They have a small garden.|küçük|pequeño|pequeno|klein|маленький|маленький
@@ -59,3 +59,63 @@ good|ɡʊd|adj|Of high quality; nice.|That was a good film.|iyi|bueno|bom|gut|х
 bad|bæd|adj|Not good.|The weather is bad today.|kötü|malo|ruim|schlecht|плохой|поганий
 fast|fɑːst|adj|Moving quickly.|This train is very fast.|hızlı|rápido|rápido|schnell|быстрый|швидкий
 slow|sləʊ|adj|Not fast.|The internet is slow today.|yavaş|lento|lento|langsam|медленный|повільний
+sister|ˈsɪs.tər|n|A girl or woman with the same parents as you.|My sister is two years older than me.|kız kardeş|hermana|irmã|Schwester|сестра|сестра
+brother|ˈbrʌð.ər|n|A boy or man with the same parents as you.|My brother plays football.|erkek kardeş|hermano|irmão|Bruder|брат|брат
+son|sʌn|n|Your male child.|Their son is ten years old.|oğul|hijo|filho|Sohn|сын|син
+daughter|ˈdɔː.tər|n|Your female child.|She has one daughter.|kız evlat|hija|filha|Tochter|дочь|донька
+baby|ˈbeɪ.bi|n|A very young child.|The baby is sleeping.|bebek|bebé|bebê|Baby|младенец|немовля
+grandmother|ˈɡræn.mʌð.ər|n|The mother of your mother or father.|My grandmother makes great cakes.|büyükanne|abuela|avó|Großmutter|бабушка|бабуся
+husband|ˈhʌz.bənd|n|The man a woman is married to.|Her husband is a doctor.|koca, eş|marido|marido|Ehemann|муж|чоловік
+wife|waɪf|n|The woman a man is married to.|His wife works in a bank.|karı, eş|esposa|esposa|Ehefrau|жена|дружина
+bed|bed|n|The furniture you sleep on.|I go to bed at eleven.|yatak|cama|cama|Bett|кровать|ліжко
+bathroom|ˈbɑːθ.ruːm|n|The room with a shower or bath and a toilet.|The bathroom is next to my bedroom.|banyo|baño|banheiro|Badezimmer|ванная|ванна кімната
+room|ruːm|n|One of the separate spaces inside a building.|This room is very bright.|oda|habitación|quarto, sala|Zimmer|комната|кімната
+garden|ˈɡɑː.dən|n|Land next to a house where flowers or vegetables grow.|We eat in the garden in summer.|bahçe|jardín|jardim|Garten|сад|сад
+key|kiː|n|A small metal thing that opens a lock.|I can't find my car key.|anahtar|llave|chave|Schlüssel|ключ|ключ
+egg|eɡ|n|A round food that comes from a chicken.|I eat an egg every morning.|yumurta|huevo|ovo|Ei|яйцо|яйце
+milk|mɪlk|n|The white drink that comes from cows.|Do you want milk in your tea?|süt|leche|leite|Milch|молоко|молоко
+rice|raɪs|n|Small white grains that you cook and eat.|We have rice with chicken.|pirinç, pilav|arroz|arroz|Reis|рис|рис
+chicken|ˈtʃɪk.ɪn|n|A farm bird, or its meat as food.|Chicken is my favourite meat.|tavuk|pollo|frango|Hähnchen|курица|курка
+fish|fɪʃ|n|An animal that lives in water, or its meat.|We eat fish on Fridays.|balık|pescado, pez|peixe|Fisch|рыба|риба
+cheese|tʃiːz|n|A food made from milk.|I like bread with cheese.|peynir|queso|queijo|Käse|сыр|сир
+orange|ˈɒr.ɪndʒ|n|A round, sweet fruit with a thick skin.|I drink orange juice.|portakal|naranja|laranja|Orange|апельсин|апельсин
+banana|bəˈnɑː.nə|n|A long yellow fruit.|Monkeys love bananas.|muz|plátano|banana|Banane|банан|банан
+tea|tiː|n|A hot drink made with leaves and water.|Turkish people drink a lot of tea.|çay|té|chá|Tee|чай|чай
+buy|baɪ|v|To get something by paying money.|I want to buy a new phone.|satın almak|comprar|comprar|kaufen|покупать|купувати
+sell|sel|v|To give something to someone for money.|They sell fresh bread here.|satmak|vender|vender|verkaufen|продавать|продавати
+price|praɪs|n|How much money something costs.|What is the price of this bag?|fiyat|precio|preço|Preis|цена|ціна
+bag|bæɡ|n|A container you carry things in.|My bag is very heavy.|çanta|bolsa|bolsa|Tasche|сумка|сумка
+shoes|ʃuːz|n|Things you wear on your feet.|These shoes are new.|ayakkabı|zapatos|sapatos|Schuhe|туфли, обувь|взуття
+shirt|ʃɜːt|n|A piece of clothing for the top of your body.|He wears a white shirt to work.|gömlek|camisa|camisa|Hemd|рубашка|сорочка
+sun|sʌn|n|The big star that gives us light and heat.|The sun is very hot today.|güneş|sol|sol|Sonne|солнце|сонце
+rain|reɪn|n|Water that falls from the clouds.|Take an umbrella, there is rain.|yağmur|lluvia|chuva|Regen|дождь|дощ
+snow|snəʊ|n|Soft white ice that falls from the sky.|The children play in the snow.|kar|nieve|neve|Schnee|снег|сніг
+wind|wɪnd|n|Air that moves fast outside.|The wind is very strong today.|rüzgâr|viento|vento|Wind|ветер|вітер
+cloud|klaʊd|n|A white or grey shape in the sky.|There is not one cloud in the sky.|bulut|nube|nuvem|Wolke|облако|хмара
+head|hed|n|The top part of your body, with your face.|My head hurts.|baş, kafa|cabeza|cabeça|Kopf|голова|голова
+hand|hænd|n|The part at the end of your arm.|Raise your hand.|el|mano|mão|Hand|рука, кисть|рука, кисть
+eye|aɪ|n|The part of your face you see with.|She has blue eyes.|göz|ojo|olho|Auge|глаз|око
+sick|sɪk|adj|Not well; ill.|I am sick today, so I'm at home.|hasta|enfermo|doente|krank|больной|хворий
+medicine|ˈmed.ɪ.sən|n|Something you take to feel better when you are ill.|Take this medicine after dinner.|ilaç|medicina|remédio|Medikament|лекарство|ліки
+bus|bʌs|n|A big vehicle that carries many people.|I go to work by bus.|otobüs|autobús|ônibus|Bus|автобус|автобус
+train|treɪn|n|A long vehicle that runs on rails.|The train leaves at nine.|tren|tren|trem|Zug|поезд|потяг
+map|mæp|n|A picture that shows where places are.|Let's look at the map.|harita|mapa|mapa|Karte, Stadtplan|карта|мапа
+bicycle|ˈbaɪ.sɪ.kəl|n|A vehicle with two wheels that you ride.|I ride my bicycle to school.|bisiklet|bicicleta|bicicleta|Fahrrad|велосипед|велосипед
+park|pɑːk|n|A large green public place with grass and trees.|We walk in the park every evening.|park|parque|parque|Park|парк|парк
+bank|bæŋk|n|A place that keeps money for people.|The bank opens at nine.|banka|banco|banco|Bank|банк|банк
+restaurant|ˈres.tər.ɒnt|n|A place where you pay to eat a meal.|We have dinner at a restaurant.|restoran|restaurante|restaurante|Restaurant|ресторан|ресторан
+cinema|ˈsɪn.ə.mə|n|A place where you watch films.|Let's go to the cinema tonight.|sinema|cine|cinema|Kino|кинотеатр|кінотеатр
+pen|pen|n|A thing you write with, using ink.|Can I borrow your pen?|tükenmez kalem|bolígrafo|caneta|Kugelschreiber|ручка|ручка
+class|klɑːs|n|A group of students who learn together, or a lesson.|Our English class starts at ten.|sınıf, ders|clase|aula, turma|Klasse, Unterricht|класс, урок|клас, урок
+student|ˈstjuː.dənt|n|A person who studies at a school or university.|She is a student at the university.|öğrenci|estudiante|estudante|Student, Schüler|студент, ученик|студент, учень
+homework|ˈhəʊm.wɜːk|n|School work that you do at home.|I do my homework after dinner.|ödev|deberes|lição de casa|Hausaufgaben|домашнее задание|домашнє завдання
+sad|sæd|adj|Not happy.|He is sad because his dog is ill.|üzgün|triste|triste|traurig|грустный|сумний
+afraid|əˈfreɪd|adj|Feeling fear.|I am afraid of dogs.|korkmuş|asustado|com medo|ängstlich|испуганный|наляканий
+today|təˈdeɪ|adv|On this day.|It is cold today.|bugün|hoy|hoje|heute|сегодня|сьогодні
+tomorrow|təˈmɒr.əʊ|adv|On the day after today.|See you tomorrow!|yarın|mañana|amanhã|morgen|завтра|завтра
+yesterday|ˈjes.tə.deɪ|adv|On the day before today.|I saw him yesterday.|dün|ayer|ontem|gestern|вчера|учора
+tree|triː|n|A tall plant with a wooden trunk and leaves.|There is a big tree in our garden.|ağaç|árbol|árvore|Baum|дерево|дерево
+flower|ˈflaʊ.ər|n|The coloured part of a plant.|She gave me a flower.|çiçek|flor|flor|Blume|цветок|квітка
+dog|dɒɡ|n|An animal people often keep as a pet; it barks.|Our dog loves long walks.|köpek|perro|cachorro|Hund|собака|собака
+cat|kæt|n|A small furry pet that says "meow".|The cat is sleeping on the sofa.|kedi|gato|gato|Katze|кошка|кіт
+sea|siː|n|The large area of salty water.|We swim in the sea in summer.|deniz|mar|mar|Meer|море|море

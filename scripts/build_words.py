@@ -25,9 +25,19 @@ def load_emoji():
                 emoji[word.strip()] = picture.strip()
     return emoji
 
+def load_categories():
+    sys.path.insert(0, SRC)
+    from categories import CATEGORIES
+    owner = {}
+    for category, words in CATEGORIES.items():
+        for word in words.split():
+            owner.setdefault(word, category)
+    return owner
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     emoji = load_emoji()
+    categories = load_categories()
     total = 0
     for level in LEVELS:
         words = []
@@ -62,6 +72,7 @@ def main():
             if word["w"] not in emoji:
                 sys.exit(f"emoji.psv: missing picture for '{word['w']}'")
             word["e"] = emoji[word["w"]]
+            word["c"] = categories.get(word["w"], "everyday" if level in ("a1", "a2") else "ideas")
         if defs:
             sys.exit(f"defs/{level}.psv: unknown words {sorted(defs)}")
         with open(os.path.join(OUT, f"words_{level}.json"), "w", encoding="utf-8") as f:
