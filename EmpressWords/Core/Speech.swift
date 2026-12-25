@@ -10,11 +10,13 @@ enum AudioSessionConfigurator {
     }
 }
 
-/// US English text-to-speech for words and example sentences.
+/// English text-to-speech for words and example sentences.
 @MainActor
 final class Voice: NSObject, ObservableObject {
     @Published private(set) var isSpeaking = false
     private let synthesizer = AVSpeechSynthesizer()
+    /// Increases with every request so a late, delayed utterance never plays over a newer one.
+    private var request = 0
 
     override init() {
         super.init()
@@ -22,16 +24,27 @@ final class Voice: NSObject, ObservableObject {
     }
 
     func say(_ text: String, slow: Bool = false) {
-        synthesizer.stopSpeaking(at: .immediate)
-        AudioSessionConfigurator.configure()
-        try? AVAudioSession.sharedInstance().setActive(true)
-        let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = Self.bestVoice
-        let base = Double(AVSpeechUtteranceDefaultSpeechRate) * 0.92
-        let slowRate = max(base * 0.6, Double(AVSpeechUtteranceMinimumSpeechRate) + 0.1)
-        utterance.rate = Float(slow ? slowRate : base)
-        synthesizer.speak(utterance)
-        isSpeaking = true
+        request += 1
+        let current = request
+        // iOS often drops an utterance queued right after stopSpeaking(_:); wait a moment first.
+        let wasBusy = synthesizer.isSpeaking || synthesizer.isPaused
+        if wasBusy { synthesizer.stopSpeaking(at: .immediate) }
+        Task { @MainActor in
+            if wasBusy { try? await Task.sleep(for: .milliseconds(150)) }
+            guard current == self.request else { return }
+            AudioSessionConfigurator.configure()
+            try? AVAudioSession.sharedInstance().setActive(true)
+            // Make sure sound goes to the loudspeaker, not the earpiece, after the microphone was used.
+            try? AVAudioSession.sharedInstance().overrideOutputAudioPort(.speaker)
+            let utterance = AVSpeechUtterance(string: text)
+            utterance.voice = Self.bestVoice
+            let base = Double(AVSpeechUtteranceDefaultSpeechRate) * 0.92
+            let slowRate = max(base * 0.6, Double(AVSpeechUtteranceMinimumSpeechRate) + 0.1)
+            utterance.rate = Float(slow ? slowRate : base)
+            utterance.volume = 1
+            self.synthesizer.speak(utterance)
+            self.isSpeaking = true
+        }
     }
 
     func stop() {
@@ -39,17 +52,21 @@ final class Voice: NSObject, ObservableObject {
         isSpeaking = false
     }
 
-    /// The most natural installed US English voice (premium > enhanced > default).
+    /// The most natural installed English voice. The word list uses British spelling and IPA,
+    /// so a British voice wins when quality is equal (premium > enhanced > default).
     static let bestVoice: AVSpeechSynthesisVoice? = {
-        let voices = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "en-US" }
+        let voices = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "en-GB" || $0.language == "en-US" }
         func rank(_ v: AVSpeechSynthesisVoice) -> Int {
+            let quality: Int
             switch v.quality {
-            case .premium: return 3
-            case .enhanced: return 2
-            default: return 0
+            case .premium: quality = 3
+            case .enhanced: quality = 2
+            default: quality = 0
             }
+            return quality * 2 + (v.language == "en-GB" ? 1 : 0)
         }
-        return voices.max { rank($0) < rank($1) } ?? AVSpeechSynthesisVoice(language: "en-US")
+        return voices.max { rank($0) < rank($1) }
+            ?? AVSpeechSynthesisVoice(language: "en-GB") ?? AVSpeechSynthesisVoice(language: "en-US")
     }()
 }
 

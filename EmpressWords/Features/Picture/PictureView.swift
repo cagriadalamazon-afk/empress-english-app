@@ -74,6 +74,12 @@ struct PictureCardsView: View {
                         .font(.subheadline.weight(.semibold)).foregroundStyle(Theme.muted)
                         .frame(maxWidth: .infinity, alignment: .leading)
                     card(word)
+                        .task(id: word.id) {
+                            guard progress.autoPlay else { return }
+                            try? await Task.sleep(for: .milliseconds(400))
+                            guard !Task.isCancelled else { return }
+                            voice.say(word.w)
+                        }
                         .onTapGesture { withAnimation(.spring(duration: 0.45)) { flipped.toggle() } }
                         .gesture(DragGesture(minimumDistance: 30).onEnded { value in
                             if value.translation.width < -60 { move(1) } else if value.translation.width > 60 { move(-1) }
@@ -174,9 +180,6 @@ struct PictureCardsView: View {
         guard !deck.isEmpty else { return }
         flipped = false
         withAnimation(.easeInOut(duration: 0.2)) { index = (index + step + deck.count) % deck.count }
-        if progress.autoPlay, let word = deck[safe: index] {
-            Task { try? await Task.sleep(for: .milliseconds(350)); voice.say(word.w) }
-        }
     }
 }
 
