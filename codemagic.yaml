@@ -51,7 +51,6 @@ workflows:
 
       - name: Archive (unsigned; signed at export)
         script: |
-          set -o pipefail
           BN=$((BUILD_OFFSET + BUILD_NUMBER))
           echo "Build number: $BN"
           xcodebuild archive \
@@ -60,7 +59,12 @@ workflows:
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
             CURRENT_PROJECT_VERSION="$BN" \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
-            SWIFT_ACTIVE_COMPILATION_CONDITIONS="$EXTRA_FLAGS" | tee archive.log | tail -n 40
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS="$EXTRA_FLAGS" > archive.log 2>&1 || {
+              echo "==================== ERRORS ===================="
+              grep -E "error:|Error:|fatal" archive.log | grep -v "^note:" | sort -u | head -n 30
+              exit 1
+            }
+            tail -n 20 archive.log
 
       - name: Export & upload to App Store Connect
         script: |
