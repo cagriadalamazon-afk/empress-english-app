@@ -3265,5 +3265,32 @@
 },
 "e": "🏙️",
 "c": "city"
+},
+{
+"id": "c1-congestion",
+"w": "congestion",
+"ipa": "kənˈdʒes.tʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "Too much traffic in a place.",
+"ex": "Congestion in the city centre is getting worse.",
+"m": {
+"tr": "trafik sıkışıklığı",
+"es": "congestión",
+"pt": "congestionamento",
+"de": "Verkehrsstau",
+"ru": "пробки, загруженность",
+"uk": "затори, завантаженість"
+},
+"d": {
+"tr": "Bir yerdeki aşırı trafik.",
+"es": "Demasiado tráfico en un lugar.",
+"pt": "Trânsito demais num lugar.",
+"de": "Zu viel Verkehr an einem Ort.",
+"ru": "Слишком много транспорта в одном месте.",
+"uk": "Забагато транспорту в одному місці."
+},
+"e": "🚦",
+"c": "city"
 }
 ]

@@ -7072,5 +7072,572 @@
 },
 "e": "🚘",
 "c": "everyday"
+},
+{
+"id": "a2-island",
+"w": "island",
+"ipa": "ˈaɪ.lənd",
+"pos": "n",
+"lvl": "A2",
+"def": "Land with water all around it.",
+"ex": "We took a boat to a small island.",
+"m": {
+"tr": "ada",
+"es": "isla",
+"pt": "ilha",
+"de": "Insel",
+"ru": "остров",
+"uk": "острів"
+},
+"d": {
+"tr": "Etrafı suyla çevrili kara parçası.",
+"es": "Tierra rodeada de agua.",
+"pt": "Terra cercada de água.",
+"de": "Land, das rundherum von Wasser umgeben ist.",
+"ru": "Суша, со всех сторон окружённая водой.",
+"uk": "Суходіл, з усіх боків оточений водою."
+},
+"e": "🏝️",
+"c": "nature"
+},
+{
+"id": "a2-desert",
+"w": "desert",
+"ipa": "ˈdez.ərt",
+"pos": "n",
+"lvl": "A2",
+"def": "A large, dry, sandy place with very little rain.",
+"ex": "It is very hot in the desert.",
+"m": {
+"tr": "çöl",
+"es": "desierto",
+"pt": "deserto",
+"de": "Wüste",
+"ru": "пустыня",
+"uk": "пустеля"
+},
+"d": {
+"tr": "Çok az yağmur yağan büyük, kuru ve kumlu yer.",
+"es": "Lugar grande, seco y con arena, donde casi no llueve.",
+"pt": "Lugar grande, seco e arenoso, com pouca chuva.",
+"de": "Großer, trockener, sandiger Ort mit wenig Regen.",
+"ru": "Большое сухое песчаное место почти без дождей.",
+"uk": "Велике сухе піщане місце майже без дощів."
+},
+"e": "🏜️",
+"c": "nature"
+},
+{
+"id": "a2-hill",
+"w": "hill",
+"ipa": "hɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "A high piece of land, smaller than a mountain.",
+"ex": "Our house is on a hill.",
+"m": {
+"tr": "tepe",
+"es": "colina",
+"pt": "morro",
+"de": "Hügel",
+"ru": "холм",
+"uk": "пагорб"
+},
+"d": {
+"tr": "Dağdan küçük, yüksek kara parçası.",
+"es": "Terreno alto, más pequeño que una montaña.",
+"pt": "Terreno alto, menor que uma montanha.",
+"de": "Erhöhtes Land, kleiner als ein Berg.",
+"ru": "Возвышенность меньше горы.",
+"uk": "Підвищення, менше за гору."
+},
+"e": "🌄",
+"c": "nature"
+},
+{
+"id": "a2-leaf",
+"w": "leaf",
+"ipa": "liːf",
+"pos": "n",
+"lvl": "A2",
+"def": "One of the flat green parts of a tree or plant.",
+"ex": "A leaf fell on my head.",
+"m": {
+"tr": "yaprak",
+"es": "hoja",
+"pt": "folha",
+"de": "Blatt",
+"ru": "лист (растения)",
+"uk": "листок"
+},
+"d": {
+"tr": "Ağacın ya da bitkinin yassı yeşil parçalarından biri.",
+"es": "Una de las partes verdes y planas de un árbol.",
+"pt": "Uma das partes verdes e planas de uma árvore.",
+"de": "Einer der flachen grünen Teile eines Baumes.",
+"ru": "Одна из плоских зелёных частей дерева.",
+"uk": "Одна з пласких зелених частин дерева."
+},
+"e": "🍃",
+"c": "nature"
+},
+{
+"id": "a2-wave",
+"w": "wave",
+"ipa": "weɪv",
+"pos": "n",
+"lvl": "A2",
+"def": "A line of water that moves across the sea.",
+"ex": "The waves are big today.",
+"m": {
+"tr": "dalga",
+"es": "ola",
+"pt": "onda",
+"de": "Welle",
+"ru": "волна",
+"uk": "хвиля"
+},
+"d": {
+"tr": "Denizde ilerleyen su kabarması.",
+"es": "Agua que se levanta y avanza por el mar.",
+"pt": "Água que sobe e avança pelo mar.",
+"de": "Wasser, das sich im Meer hebt und bewegt.",
+"ru": "Поднимающаяся и движущаяся вода в море.",
+"uk": "Вода, що здіймається й рухається морем."
+},
+"e": "🌊",
+"c": "nature"
+},
+{
+"id": "a2-moon",
+"w": "moon",
+"ipa": "muːn",
+"pos": "n",
+"lvl": "A2",
+"def": "The round thing that shines in the sky at night.",
+"ex": "The moon is full tonight.",
+"m": {
+"tr": "ay (gökyüzü)",
+"es": "luna",
+"pt": "lua",
+"de": "Mond",
+"ru": "луна",
+"uk": "місяць (на небі)"
+},
+"d": {
+"tr": "Gece gökyüzünde parlayan yuvarlak cisim.",
+"es": "Lo redondo que brilla en el cielo de noche.",
+"pt": "O que é redondo e brilha no céu à noite.",
+"de": "Das Runde, das nachts am Himmel leuchtet.",
+"ru": "Круглое светило в ночном небе.",
+"uk": "Кругле світило в нічному небі."
+},
+"e": "🌕",
+"c": "nature"
+},
+{
+"id": "a2-silver",
+"w": "silver",
+"ipa": "ˈsɪl.vər",
+"pos": "adj",
+"lvl": "A2",
+"def": "The shiny grey colour of a coin or spoon.",
+"ex": "She has a silver car.",
+"m": {
+"tr": "gümüş rengi",
+"es": "plateado",
+"pt": "prateado",
+"de": "silbern",
+"ru": "серебристый",
+"uk": "сріблястий"
+},
+"d": {
+"tr": "Bozuk para ya da kaşık gibi parlak gri renk.",
+"es": "El color gris brillante de una moneda.",
+"pt": "A cor cinza brilhante de uma moeda.",
+"de": "Die glänzend graue Farbe einer Münze.",
+"ru": "Блестящий серый цвет, как у монеты.",
+"uk": "Блискучий сірий колір, як у монети."
+},
+"e": "🥈",
+"c": "colours"
+},
+{
+"id": "a2-gold",
+"w": "gold",
+"ipa": "ɡoʊld",
+"pos": "adj",
+"lvl": "A2",
+"def": "The shiny yellow colour of gold.",
+"ex": "He won a gold medal.",
+"m": {
+"tr": "altın rengi",
+"es": "dorado",
+"pt": "dourado",
+"de": "golden",
+"ru": "золотой",
+"uk": "золотий"
+},
+"d": {
+"tr": "Altının parlak sarı rengi.",
+"es": "El color amarillo brillante del oro.",
+"pt": "A cor amarela brilhante do ouro.",
+"de": "Die glänzend gelbe Farbe von Gold.",
+"ru": "Блестящий жёлтый цвет золота.",
+"uk": "Блискучий жовтий колір золота."
+},
+"e": "🥇",
+"c": "colours"
+},
+{
+"id": "a2-dark",
+"w": "dark",
+"ipa": "dɑrk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Close to black; not light.",
+"ex": "He wears a dark blue jacket.",
+"m": {
+"tr": "koyu",
+"es": "oscuro",
+"pt": "escuro",
+"de": "dunkel",
+"ru": "тёмный",
+"uk": "темний"
+},
+"d": {
+"tr": "Siyaha yakın; açık olmayan.",
+"es": "Cerca del negro; no claro.",
+"pt": "Perto do preto; não claro.",
+"de": "Fast schwarz; nicht hell.",
+"ru": "Близкий к чёрному; не светлый.",
+"uk": "Близький до чорного; не світлий."
+},
+"e": "🌑",
+"c": "colours"
+},
+{
+"id": "a2-bright",
+"w": "bright",
+"ipa": "braɪt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Strong and easy to see.",
+"ex": "She likes bright colours.",
+"m": {
+"tr": "canlı, parlak",
+"es": "vivo, brillante",
+"pt": "vivo, brilhante",
+"de": "leuchtend",
+"ru": "яркий",
+"uk": "яскравий"
+},
+"d": {
+"tr": "Güçlü ve kolay görülen.",
+"es": "Fuerte y fácil de ver.",
+"pt": "Forte e fácil de ver.",
+"de": "Kräftig und gut zu sehen.",
+"ru": "Насыщенный и хорошо заметный.",
+"uk": "Насичений і добре помітний."
+},
+"e": "🌟",
+"c": "colours"
+},
+{
+"id": "a2-colourful",
+"w": "colourful",
+"ipa": "ˈkʌl.ər.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "With many bright colours.",
+"ex": "The market is full of colourful fruit.",
+"m": {
+"tr": "rengârenk",
+"es": "colorido",
+"pt": "colorido",
+"de": "bunt",
+"ru": "красочный",
+"uk": "барвистий"
+},
+"d": {
+"tr": "Pek çok canlı rengi olan.",
+"es": "Con muchos colores vivos.",
+"pt": "Com muitas cores vivas.",
+"de": "Mit vielen leuchtenden Farben.",
+"ru": "С множеством ярких цветов.",
+"uk": "З безліччю яскравих кольорів."
+},
+"e": "🌈",
+"c": "colours"
+},
+{
+"id": "a2-pale",
+"w": "pale",
+"ipa": "peɪl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Light, with very little colour.",
+"ex": "She painted the room pale yellow.",
+"m": {
+"tr": "açık, soluk",
+"es": "pálido, claro",
+"pt": "claro, pálido",
+"de": "blass",
+"ru": "бледный",
+"uk": "блідий"
+},
+"d": {
+"tr": "Çok az renkli, açık.",
+"es": "Claro, con muy poco color.",
+"pt": "Claro, com pouca cor.",
+"de": "Hell, mit wenig Farbe.",
+"ru": "Светлый, с очень слабым цветом.",
+"uk": "Світлий, з дуже слабким кольором."
+},
+"e": "🤍",
+"c": "colours"
+},
+{
+"id": "a2-cream",
+"w": "cream",
+"ipa": "kriːm",
+"pos": "adj",
+"lvl": "A2",
+"def": "A very light yellow-white colour.",
+"ex": "The sofa is cream.",
+"m": {
+"tr": "krem rengi",
+"es": "color crema",
+"pt": "creme",
+"de": "cremefarben",
+"ru": "кремовый",
+"uk": "кремовий"
+},
+"d": {
+"tr": "Çok açık sarımsı beyaz renk.",
+"es": "Un blanco amarillento muy claro.",
+"pt": "Um branco amarelado muito claro.",
+"de": "Ein sehr helles Gelbweiß.",
+"ru": "Очень светлый желтовато-белый цвет.",
+"uk": "Дуже світлий жовтувато-білий колір."
+},
+"e": "🍦",
+"c": "colours"
+},
+{
+"id": "a2-beige",
+"w": "beige",
+"ipa": "beɪʒ",
+"pos": "adj",
+"lvl": "A2",
+"def": "A light brown colour.",
+"ex": "He bought beige trousers.",
+"m": {
+"tr": "bej",
+"es": "beis",
+"pt": "bege",
+"de": "beige",
+"ru": "бежевый",
+"uk": "бежевий"
+},
+"d": {
+"tr": "Açık kahverengi renk.",
+"es": "Un marrón claro.",
+"pt": "Um marrom claro.",
+"de": "Ein helles Braun.",
+"ru": "Светло-коричневый цвет.",
+"uk": "Світло-коричневий колір."
+},
+"e": "🧥",
+"c": "colours"
+},
+{
+"id": "a2-square",
+"w": "square",
+"ipa": "skwer",
+"pos": "n",
+"lvl": "A2",
+"def": "An open area in a town with buildings around it.",
+"ex": "There is a market in the main square.",
+"m": {
+"tr": "meydan",
+"es": "plaza",
+"pt": "praça",
+"de": "Platz",
+"ru": "площадь",
+"uk": "площа"
+},
+"d": {
+"tr": "Şehirde etrafı binalarla çevrili açık alan.",
+"es": "Espacio abierto en una ciudad rodeado de edificios.",
+"pt": "Espaço aberto numa cidade cercado de prédios.",
+"de": "Offener Platz in einer Stadt mit Gebäuden ringsum.",
+"ru": "Открытое место в городе, окружённое зданиями.",
+"uk": "Відкрите місце в місті, оточене будівлями."
+},
+"e": "⛲",
+"c": "city"
+},
+{
+"id": "a2-building",
+"w": "building",
+"ipa": "ˈbɪl.dɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "A structure with walls and a roof, like a house or office.",
+"ex": "My office is in a tall building.",
+"m": {
+"tr": "bina",
+"es": "edificio",
+"pt": "prédio",
+"de": "Gebäude",
+"ru": "здание",
+"uk": "будівля"
+},
+"d": {
+"tr": "Ev ya da ofis gibi duvarları ve çatısı olan yapı.",
+"es": "Estructura con paredes y techo, como una casa.",
+"pt": "Estrutura com paredes e teto, como uma casa.",
+"de": "Bauwerk mit Wänden und Dach, wie ein Haus.",
+"ru": "Строение со стенами и крышей.",
+"uk": "Споруда зі стінами й дахом."
+},
+"e": "🏢",
+"c": "city"
+},
+{
+"id": "a2-downtown",
+"w": "downtown",
+"ipa": "ˌdaʊnˈtaʊn",
+"pos": "n",
+"lvl": "A2",
+"def": "The main business and shopping area of a city.",
+"ex": "We went shopping downtown.",
+"m": {
+"tr": "şehir merkezi",
+"es": "centro (de la ciudad)",
+"pt": "centro da cidade",
+"de": "Innenstadt",
+"ru": "центр города",
+"uk": "центр міста"
+},
+"d": {
+"tr": "Şehrin ana iş ve alışveriş bölgesi.",
+"es": "La zona principal de negocios y tiendas de una ciudad.",
+"pt": "A principal área de negócios e lojas de uma cidade.",
+"de": "Das Haupt-Geschäftsviertel einer Stadt.",
+"ru": "Главный деловой и торговый район города.",
+"uk": "Головний діловий і торговий район міста."
+},
+"e": "🌆",
+"c": "city"
+},
+{
+"id": "a2-million",
+"w": "million",
+"ipa": "ˈmɪl.jən",
+"pos": "n",
+"lvl": "A2",
+"def": "The number 1,000,000.",
+"ex": "The city has two million people.",
+"m": {
+"tr": "milyon",
+"es": "millón",
+"pt": "milhão",
+"de": "Million",
+"ru": "миллион",
+"uk": "мільйон"
+},
+"d": {
+"tr": "1.000.000 sayısı.",
+"es": "El número 1.000.000.",
+"pt": "O número 1.000.000.",
+"de": "Die Zahl 1.000.000.",
+"ru": "Число 1 000 000.",
+"uk": "Число 1 000 000."
+},
+"e": "💰",
+"c": "numbers"
+},
+{
+"id": "a2-half",
+"w": "half",
+"ipa": "hæf",
+"pos": "n",
+"lvl": "A2",
+"def": "One of two equal parts of something.",
+"ex": "I ate half of the pizza.",
+"m": {
+"tr": "yarım",
+"es": "mitad",
+"pt": "metade",
+"de": "Hälfte",
+"ru": "половина",
+"uk": "половина"
+},
+"d": {
+"tr": "Bir şeyin iki eşit parçasından biri.",
+"es": "Una de dos partes iguales de algo.",
+"pt": "Uma de duas partes iguais de algo.",
+"de": "Einer von zwei gleichen Teilen.",
+"ru": "Одна из двух равных частей.",
+"uk": "Одна з двох рівних частин."
+},
+"e": "🌗",
+"c": "numbers"
+},
+{
+"id": "a2-quarter",
+"w": "quarter",
+"ipa": "ˈkwɔr.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "One of four equal parts; 15 minutes.",
+"ex": "It's a quarter past three.",
+"m": {
+"tr": "çeyrek",
+"es": "cuarto",
+"pt": "quarto",
+"de": "Viertel",
+"ru": "четверть",
+"uk": "чверть"
+},
+"d": {
+"tr": "Dört eşit parçadan biri; 15 dakika.",
+"es": "Una de cuatro partes iguales; 15 minutos.",
+"pt": "Uma de quatro partes iguais; 15 minutos.",
+"de": "Einer von vier gleichen Teilen; 15 Minuten.",
+"ru": "Одна из четырёх равных частей; 15 минут.",
+"uk": "Одна з чотирьох рівних частин; 15 хвилин."
+},
+"e": "🕒",
+"c": "numbers"
+},
+{
+"id": "a2-dozen",
+"w": "dozen",
+"ipa": "ˈdʌz.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A group of twelve.",
+"ex": "I bought a dozen eggs.",
+"m": {
+"tr": "düzine",
+"es": "docena",
+"pt": "dúzia",
+"de": "Dutzend",
+"ru": "дюжина",
+"uk": "дюжина"
+},
+"d": {
+"tr": "On ikilik grup.",
+"es": "Un grupo de doce.",
+"pt": "Um grupo de doze.",
+"de": "Eine Gruppe von zwölf.",
+"ru": "Группа из двенадцати.",
+"uk": "Група з дванадцяти."
+},
+"e": "🥚",
+"c": "numbers"
 }
 ]

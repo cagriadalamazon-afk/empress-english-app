@@ -34,8 +34,40 @@ def load_categories():
             owner.setdefault(word, category)
     return owner
 
+TOPIC_FIELDS = 8 + 2 * len(LANGS)
+
+def load_topic_files():
+    """scripts/words/topics/*.psv — one line per word, everything in one place:
+    word|ipa|pos|level|category|emoji|definition|example|6 meanings|6 definitions"""
+    extra = {level: [] for level in LEVELS}
+    folder = os.path.join(SRC, "topics")
+    for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        if not name.endswith(".psv"):
+            continue
+        with open(os.path.join(folder, name), encoding="utf-8") as f:
+            for n, line in enumerate(f, 1):
+                line = line.strip()
+                if not line or line.startswith("#"):
+                    continue
+                p = [x.strip() for x in line.split("|")]
+                if len(p) != TOPIC_FIELDS:
+                    sys.exit(f"topics/{name} line {n}: expected {TOPIC_FIELDS} fields, got {len(p)}")
+                w, ipa, pos, level, category, picture, definition, example = p[:8]
+                level = level.lower()
+                if level not in LEVELS:
+                    sys.exit(f"topics/{name} line {n}: unknown level {level}")
+                extra[level].append({
+                    "id": f"{level}-{slug(w)}", "w": w, "ipa": ipa, "pos": pos, "lvl": level.upper(),
+                    "def": definition, "ex": example,
+                    "m": dict(zip(LANGS, p[8:8 + len(LANGS)])),
+                    "d": dict(zip(LANGS, p[8 + len(LANGS):])),
+                    "e": picture, "c": category,
+                })
+    return extra
+
 def main():
     os.makedirs(OUT, exist_ok=True)
+    extra = load_topic_files()
     emoji = load_emoji()
     categories = load_categories()
     total = 0
@@ -75,6 +107,7 @@ def main():
             word["c"] = categories.get(word["w"], "everyday" if level in ("a1", "a2") else "ideas")
         if defs:
             sys.exit(f"defs/{level}.psv: unknown words {sorted(defs)}")
+        words.extend(extra[level])
         with open(os.path.join(OUT, f"words_{level}.json"), "w", encoding="utf-8") as f:
             json.dump(words, f, ensure_ascii=False, indent=0)
             f.write("\n")

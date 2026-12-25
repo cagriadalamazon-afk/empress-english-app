@@ -3805,5 +3805,437 @@
 },
 "e": "🤝",
 "c": "people"
+},
+{
+"id": "b1-pollution",
+"w": "pollution",
+"ipa": "pəˈlu.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Dirty air, water or land caused by people.",
+"ex": "Air pollution is bad in big cities.",
+"m": {
+"tr": "kirlilik",
+"es": "contaminación",
+"pt": "poluição",
+"de": "Verschmutzung",
+"ru": "загрязнение",
+"uk": "забруднення"
+},
+"d": {
+"tr": "İnsanların neden olduğu kirli hava, su ya da toprak.",
+"es": "Aire, agua o tierra sucios por culpa de la gente.",
+"pt": "Ar, água ou terra sujos por causa das pessoas.",
+"de": "Von Menschen verschmutzte Luft, Wasser oder Erde.",
+"ru": "Грязные воздух, вода или земля по вине людей.",
+"uk": "Брудні повітря, вода чи земля з вини людей."
+},
+"e": "🏭",
+"c": "nature"
+},
+{
+"id": "b1-wildlife",
+"w": "wildlife",
+"ipa": "ˈwaɪld.laɪf",
+"pos": "n",
+"lvl": "B1",
+"def": "Animals and plants that live in nature.",
+"ex": "The park protects local wildlife.",
+"m": {
+"tr": "yaban hayatı",
+"es": "fauna silvestre",
+"pt": "vida selvagem",
+"de": "Tierwelt",
+"ru": "дикая природа",
+"uk": "дика природа"
+},
+"d": {
+"tr": "Doğada yaşayan hayvanlar ve bitkiler.",
+"es": "Animales y plantas que viven en la naturaleza.",
+"pt": "Animais e plantas que vivem na natureza.",
+"de": "Tiere und Pflanzen in der Natur.",
+"ru": "Животные и растения, живущие в природе.",
+"uk": "Тварини й рослини, що живуть у природі."
+},
+"e": "🦌",
+"c": "nature"
+},
+{
+"id": "b1-climate",
+"w": "climate",
+"ipa": "ˈklaɪ.mət",
+"pos": "n",
+"lvl": "B1",
+"def": "The usual weather in a place.",
+"ex": "Turkey has a warm climate.",
+"m": {
+"tr": "iklim",
+"es": "clima",
+"pt": "clima",
+"de": "Klima",
+"ru": "климат",
+"uk": "клімат"
+},
+"d": {
+"tr": "Bir yerin genel hava durumu.",
+"es": "El tiempo habitual de un lugar.",
+"pt": "O tempo habitual de um lugar.",
+"de": "Das übliche Wetter an einem Ort.",
+"ru": "Обычная погода в каком-то месте.",
+"uk": "Звичайна погода в певному місці."
+},
+"e": "🌡️",
+"c": "nature"
+},
+{
+"id": "b1-flood",
+"w": "flood",
+"ipa": "flʌd",
+"pos": "n",
+"lvl": "B1",
+"def": "A lot of water covering land that is usually dry.",
+"ex": "The flood destroyed many homes.",
+"m": {
+"tr": "sel",
+"es": "inundación",
+"pt": "enchente",
+"de": "Überschwemmung",
+"ru": "наводнение",
+"uk": "повінь"
+},
+"d": {
+"tr": "Normalde kuru olan toprağı kaplayan çok fazla su.",
+"es": "Mucha agua que cubre tierra normalmente seca.",
+"pt": "Muita água cobrindo terra normalmente seca.",
+"de": "Viel Wasser auf sonst trockenem Land.",
+"ru": "Много воды на обычно сухой земле.",
+"uk": "Багато води на зазвичай сухій землі."
+},
+"e": "🌊",
+"c": "nature"
+},
+{
+"id": "b1-navy",
+"w": "navy",
+"ipa": "ˈneɪ.vi",
+"pos": "adj",
+"lvl": "B1",
+"def": "A very dark blue.",
+"ex": "He wore a navy suit.",
+"m": {
+"tr": "lacivert",
+"es": "azul marino",
+"pt": "azul-marinho",
+"de": "marineblau",
+"ru": "тёмно-синий",
+"uk": "темно-синій"
+},
+"d": {
+"tr": "Çok koyu mavi.",
+"es": "Un azul muy oscuro.",
+"pt": "Um azul muito escuro.",
+"de": "Ein sehr dunkles Blau.",
+"ru": "Очень тёмный синий.",
+"uk": "Дуже темний синій."
+},
+"e": "⚓",
+"c": "colours"
+},
+{
+"id": "b1-turquoise",
+"w": "turquoise",
+"ipa": "ˈtɜr.kwɔɪz",
+"pos": "adj",
+"lvl": "B1",
+"def": "A blue-green colour like a tropical sea.",
+"ex": "The water was turquoise.",
+"m": {
+"tr": "turkuaz",
+"es": "turquesa",
+"pt": "turquesa",
+"de": "türkis",
+"ru": "бирюзовый",
+"uk": "бірюзовий"
+},
+"d": {
+"tr": "Tropik deniz gibi mavi-yeşil renk.",
+"es": "Un azul verdoso como el mar tropical.",
+"pt": "Um azul-esverdeado como o mar tropical.",
+"de": "Ein Blaugrün wie ein tropisches Meer.",
+"ru": "Сине-зелёный цвет, как тропическое море.",
+"uk": "Синьо-зелений колір, як тропічне море."
+},
+"e": "🩵",
+"c": "colours"
+},
+{
+"id": "b1-maroon",
+"w": "maroon",
+"ipa": "məˈruːn",
+"pos": "adj",
+"lvl": "B1",
+"def": "A dark red-brown colour.",
+"ex": "The school uniform is maroon.",
+"m": {
+"tr": "bordo",
+"es": "granate",
+"pt": "bordô",
+"de": "kastanienbraun",
+"ru": "бордовый",
+"uk": "бордовий"
+},
+"d": {
+"tr": "Koyu kırmızımsı kahverengi.",
+"es": "Un rojo oscuro tirando a marrón.",
+"pt": "Um vermelho escuro amarronzado.",
+"de": "Ein dunkles Rotbraun.",
+"ru": "Тёмный красно-коричневый цвет.",
+"uk": "Темний червоно-коричневий колір."
+},
+"e": "🍷",
+"c": "colours"
+},
+{
+"id": "b1-lilac",
+"w": "lilac",
+"ipa": "ˈlaɪ.lək",
+"pos": "adj",
+"lvl": "B1",
+"def": "A light purple colour.",
+"ex": "She wore a lilac dress.",
+"m": {
+"tr": "leylak rengi",
+"es": "lila",
+"pt": "lilás",
+"de": "fliederfarben",
+"ru": "сиреневый",
+"uk": "бузковий"
+},
+"d": {
+"tr": "Açık mor renk.",
+"es": "Un morado claro.",
+"pt": "Um roxo claro.",
+"de": "Ein helles Lila.",
+"ru": "Светло-фиолетовый цвет.",
+"uk": "Світло-фіолетовий колір."
+},
+"e": "💜",
+"c": "colours"
+},
+{
+"id": "b1-shade",
+"w": "shade",
+"ipa": "ʃeɪd",
+"pos": "n",
+"lvl": "B1",
+"def": "A slightly different form of a colour.",
+"ex": "I like this shade of green.",
+"m": {
+"tr": "ton (renk)",
+"es": "tono",
+"pt": "tom",
+"de": "Farbton",
+"ru": "оттенок",
+"uk": "відтінок"
+},
+"d": {
+"tr": "Bir rengin biraz farklı hali.",
+"es": "Una forma un poco distinta de un color.",
+"pt": "Uma forma um pouco diferente de uma cor.",
+"de": "Eine leicht andere Form einer Farbe.",
+"ru": "Немного другой вариант цвета.",
+"uk": "Трохи інший варіант кольору."
+},
+"e": "🎨",
+"c": "colours"
+},
+{
+"id": "b1-faded",
+"w": "faded",
+"ipa": "ˈfeɪ.dɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Less bright than before, often after washing.",
+"ex": "My jeans are faded.",
+"m": {
+"tr": "solmuş",
+"es": "desteñido",
+"pt": "desbotado",
+"de": "verblichen",
+"ru": "выцветший",
+"uk": "вицвілий"
+},
+"d": {
+"tr": "Çoğu zaman yıkandıktan sonra eskisi kadar canlı olmayan.",
+"es": "Menos vivo que antes, a menudo tras lavar.",
+"pt": "Menos vivo que antes, muitas vezes após lavar.",
+"de": "Weniger leuchtend als früher, oft nach dem Waschen.",
+"ru": "Менее яркий, чем раньше, часто после стирки.",
+"uk": "Менш яскравий, ніж раніше, часто після прання."
+},
+"e": "👖",
+"c": "colours"
+},
+{
+"id": "b1-skyscraper",
+"w": "skyscraper",
+"ipa": "ˈskaɪˌskreɪ.pər",
+"pos": "n",
+"lvl": "B1",
+"def": "A very tall building in a city.",
+"ex": "New York is famous for its skyscrapers.",
+"m": {
+"tr": "gökdelen",
+"es": "rascacielos",
+"pt": "arranha-céu",
+"de": "Wolkenkratzer",
+"ru": "небоскрёб",
+"uk": "хмарочос"
+},
+"d": {
+"tr": "Şehirdeki çok yüksek bina.",
+"es": "Edificio muy alto de una ciudad.",
+"pt": "Prédio muito alto numa cidade.",
+"de": "Sehr hohes Gebäude in einer Stadt.",
+"ru": "Очень высокое здание в городе.",
+"uk": "Дуже висока будівля в місті."
+},
+"e": "🏙️",
+"c": "city"
+},
+{
+"id": "b1-suburb",
+"w": "suburb",
+"ipa": "ˈsʌb.ɜrb",
+"pos": "n",
+"lvl": "B1",
+"def": "An area with houses on the edge of a city.",
+"ex": "They moved to a quiet suburb.",
+"m": {
+"tr": "banliyö",
+"es": "afueras",
+"pt": "subúrbio",
+"de": "Vorort",
+"ru": "пригород",
+"uk": "передмістя"
+},
+"d": {
+"tr": "Şehrin kenarında evlerin olduğu bölge.",
+"es": "Zona de casas en las afueras de una ciudad.",
+"pt": "Área de casas na periferia de uma cidade.",
+"de": "Wohngebiet am Stadtrand.",
+"ru": "Район с домами на окраине города.",
+"uk": "Район із будинками на околиці міста."
+},
+"e": "🏘️",
+"c": "city"
+},
+{
+"id": "b1-neighbourhood",
+"w": "neighbourhood",
+"ipa": "ˈneɪ.bər.hʊd",
+"pos": "n",
+"lvl": "B1",
+"def": "The area around your home.",
+"ex": "It's a friendly neighbourhood.",
+"m": {
+"tr": "mahalle",
+"es": "barrio",
+"pt": "bairro",
+"de": "Nachbarschaft",
+"ru": "район, окрестности",
+"uk": "район, околиці"
+},
+"d": {
+"tr": "Evinin etrafındaki bölge.",
+"es": "La zona alrededor de tu casa.",
+"pt": "A área em volta da sua casa.",
+"de": "Die Gegend um dein Zuhause.",
+"ru": "Местность вокруг твоего дома.",
+"uk": "Місцевість навколо твого дому."
+},
+"e": "🏡",
+"c": "city"
+},
+{
+"id": "b1-pavement",
+"w": "pavement",
+"ipa": "ˈpeɪv.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "The path at the side of a road for people to walk on.",
+"ex": "Walk on the pavement, not the road.",
+"m": {
+"tr": "kaldırım",
+"es": "acera",
+"pt": "calçada",
+"de": "Gehweg",
+"ru": "тротуар",
+"uk": "тротуар"
+},
+"d": {
+"tr": "Yolun kenarında yayaların yürüdüğü yol.",
+"es": "Camino junto a la calle para los peatones.",
+"pt": "Caminho ao lado da rua para pedestres.",
+"de": "Weg neben der Straße für Fußgänger.",
+"ru": "Дорожка вдоль улицы для пешеходов.",
+"uk": "Доріжка вздовж вулиці для пішоходів."
+},
+"e": "🚶",
+"c": "city"
+},
+{
+"id": "b1-rush-hour",
+"w": "rush hour",
+"ipa": "ˈrʌʃ ˌaʊr",
+"pos": "n",
+"lvl": "B1",
+"def": "The busy time when people travel to and from work.",
+"ex": "Avoid the metro at rush hour.",
+"m": {
+"tr": "iş çıkış saati, yoğun saat",
+"es": "hora punta",
+"pt": "horário de pico",
+"de": "Hauptverkehrszeit",
+"ru": "час пик",
+"uk": "година пік"
+},
+"d": {
+"tr": "İnsanların işe gidip geldiği yoğun saat.",
+"es": "La hora en que todos van o vuelven del trabajo.",
+"pt": "O horário em que todos vão ou voltam do trabalho.",
+"de": "Die Zeit, in der alle zur Arbeit fahren oder heim.",
+"ru": "Время, когда все едут на работу или с работы.",
+"uk": "Час, коли всі їдуть на роботу чи з роботи."
+},
+"e": "🚗",
+"c": "city"
+},
+{
+"id": "b1-landmark",
+"w": "landmark",
+"ipa": "ˈlænd.mɑrk",
+"pos": "n",
+"lvl": "B1",
+"def": "A famous building or place that is easy to recognise.",
+"ex": "The Galata Tower is a famous landmark.",
+"m": {
+"tr": "simge yapı",
+"es": "monumento emblemático",
+"pt": "ponto turístico",
+"de": "Wahrzeichen",
+"ru": "достопримечательность",
+"uk": "пам'ятка"
+},
+"d": {
+"tr": "Kolayca tanınan ünlü bina ya da yer.",
+"es": "Edificio o lugar famoso y fácil de reconocer.",
+"pt": "Prédio ou lugar famoso e fácil de reconhecer.",
+"de": "Berühmtes, leicht erkennbares Gebäude.",
+"ru": "Известное здание или место, которое легко узнать.",
+"uk": "Відома будівля чи місце, яке легко впізнати."
+},
+"e": "🗼",
+"c": "city"
 }
 ]

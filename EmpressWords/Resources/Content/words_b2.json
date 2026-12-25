@@ -2104,5 +2104,140 @@
 },
 "e": "🎁",
 "c": "goals"
+},
+{
+"id": "b2-deforestation",
+"w": "deforestation",
+"ipa": "diˌfɔr.ɪˈsteɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Cutting down large areas of forest.",
+"ex": "Deforestation is a big problem in the Amazon.",
+"m": {
+"tr": "ormansızlaşma",
+"es": "deforestación",
+"pt": "desmatamento",
+"de": "Abholzung",
+"ru": "вырубка лесов",
+"uk": "вирубка лісів"
+},
+"d": {
+"tr": "Geniş orman alanlarının kesilmesi.",
+"es": "Cortar grandes zonas de bosque.",
+"pt": "Cortar grandes áreas de floresta.",
+"de": "Das Abholzen großer Waldflächen.",
+"ru": "Вырубка больших участков леса.",
+"uk": "Вирубування великих ділянок лісу."
+},
+"e": "🪓",
+"c": "nature"
+},
+{
+"id": "b2-vivid",
+"w": "vivid",
+"ipa": "ˈvɪv.ɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very bright and strong.",
+"ex": "The painting uses vivid reds and oranges.",
+"m": {
+"tr": "canlı, parlak (renk)",
+"es": "vívido",
+"pt": "vívido",
+"de": "lebhaft (Farbe)",
+"ru": "яркий, насыщенный",
+"uk": "яскравий, насичений"
+},
+"d": {
+"tr": "Çok canlı ve güçlü.",
+"es": "Muy vivo e intenso.",
+"pt": "Muito vivo e intenso.",
+"de": "Sehr leuchtend und kräftig.",
+"ru": "Очень яркий и насыщенный.",
+"uk": "Дуже яскравий і насичений."
+},
+"e": "🎆",
+"c": "colours"
+},
+{
+"id": "b2-population",
+"w": "population",
+"ipa": "ˌpɑp.jəˈleɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "The number of people living in a place.",
+"ex": "Istanbul has a population of over 15 million.",
+"m": {
+"tr": "nüfus",
+"es": "población",
+"pt": "população",
+"de": "Bevölkerung",
+"ru": "население",
+"uk": "населення"
+},
+"d": {
+"tr": "Bir yerde yaşayan insan sayısı.",
+"es": "El número de personas que viven en un lugar.",
+"pt": "O número de pessoas que vivem num lugar.",
+"de": "Die Zahl der Menschen an einem Ort.",
+"ru": "Количество людей, живущих в каком-то месте.",
+"uk": "Кількість людей, що живуть у певному місці."
+},
+"e": "👥",
+"c": "city"
+},
+{
+"id": "b2-urban",
+"w": "urban",
+"ipa": "ˈɜr.bən",
+"pos": "adj",
+"lvl": "B2",
+"def": "Connected with towns and cities.",
+"ex": "Urban life can be stressful.",
+"m": {
+"tr": "kentsel",
+"es": "urbano",
+"pt": "urbano",
+"de": "städtisch",
+"ru": "городской",
+"uk": "міський"
+},
+"d": {
+"tr": "Kasaba ve şehirlerle ilgili.",
+"es": "Relacionado con pueblos y ciudades.",
+"pt": "Relacionado com cidades.",
+"de": "Mit Städten verbunden.",
+"ru": "Связанный с городами.",
+"uk": "Пов'язаний із містами."
+},
+"e": "🌃",
+"c": "city"
+},
+{
+"id": "b2-commuter",
+"w": "commuter",
+"ipa": "kəˈmju.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who travels to work every day.",
+"ex": "The train was full of commuters.",
+"m": {
+"tr": "işe gidip gelen",
+"es": "persona que viaja al trabajo",
+"pt": "quem se desloca para o trabalho",
+"de": "Pendler",
+"ru": "человек, ездящий на работу",
+"uk": "людина, що їздить на роботу"
+},
+"d": {
+"tr": "Her gün evinden işine yolculuk eden kişi.",
+"es": "Persona que viaja cada día a su trabajo.",
+"pt": "Pessoa que viaja todo dia para o trabalho.",
+"de": "Person, die täglich zur Arbeit fährt.",
+"ru": "Человек, который каждый день ездит на работу.",
+"uk": "Людина, яка щодня їздить на роботу."
+},
+"e": "🚆",
+"c": "city"
 }
 ]

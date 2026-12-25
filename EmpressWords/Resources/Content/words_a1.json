@@ -5830,5 +5830,437 @@
 },
 "e": "😂",
 "c": "people"
+},
+{
+"id": "a1-river",
+"w": "river",
+"ipa": "ˈrɪv.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "A long line of water that flows to the sea.",
+"ex": "We walked along the river.",
+"m": {
+"tr": "nehir",
+"es": "río",
+"pt": "rio",
+"de": "Fluss",
+"ru": "река",
+"uk": "річка"
+},
+"d": {
+"tr": "Denize doğru akan uzun su yolu.",
+"es": "Corriente larga de agua que va al mar.",
+"pt": "Curso longo de água que vai para o mar.",
+"de": "Langes fließendes Wasser, das ins Meer geht.",
+"ru": "Длинный поток воды, текущий к морю.",
+"uk": "Довгий потік води, що тече до моря."
+},
+"e": "🏞️",
+"c": "nature"
+},
+{
+"id": "a1-mountain",
+"w": "mountain",
+"ipa": "ˈmaʊn.tən",
+"pos": "n",
+"lvl": "A1",
+"def": "A very high hill.",
+"ex": "We climbed a mountain on holiday.",
+"m": {
+"tr": "dağ",
+"es": "montaña",
+"pt": "montanha",
+"de": "Berg",
+"ru": "гора",
+"uk": "гора"
+},
+"d": {
+"tr": "Çok yüksek tepe.",
+"es": "Una colina muy alta.",
+"pt": "Um morro muito alto.",
+"de": "Ein sehr hoher Hügel.",
+"ru": "Очень высокий холм.",
+"uk": "Дуже високий пагорб."
+},
+"e": "⛰️",
+"c": "nature"
+},
+{
+"id": "a1-sky",
+"w": "sky",
+"ipa": "skaɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The space above the earth where you see clouds and the sun.",
+"ex": "The sky is blue today.",
+"m": {
+"tr": "gökyüzü",
+"es": "cielo",
+"pt": "céu",
+"de": "Himmel",
+"ru": "небо",
+"uk": "небо"
+},
+"d": {
+"tr": "Bulutları ve güneşi gördüğün yeryüzünün üstündeki alan.",
+"es": "El espacio sobre la tierra donde ves nubes y el sol.",
+"pt": "O espaço acima da terra onde se veem nuvens e o sol.",
+"de": "Der Raum über der Erde mit Wolken und Sonne.",
+"ru": "Пространство над землёй, где облака и солнце.",
+"uk": "Простір над землею, де хмари й сонце."
+},
+"e": "🌌",
+"c": "nature"
+},
+{
+"id": "a1-grass",
+"w": "grass",
+"ipa": "ɡræs",
+"pos": "n",
+"lvl": "A1",
+"def": "The green plant that covers parks and gardens.",
+"ex": "The children are playing on the grass.",
+"m": {
+"tr": "çimen",
+"es": "hierba, césped",
+"pt": "grama",
+"de": "Gras",
+"ru": "трава",
+"uk": "трава"
+},
+"d": {
+"tr": "Parkları ve bahçeleri kaplayan yeşil bitki.",
+"es": "La planta verde que cubre parques y jardines.",
+"pt": "A planta verde que cobre parques e jardins.",
+"de": "Die grüne Pflanze in Parks und Gärten.",
+"ru": "Зелёное растение, покрывающее парки и сады.",
+"uk": "Зелена рослина, що вкриває парки й сади."
+},
+"e": "🌱",
+"c": "nature"
+},
+{
+"id": "a1-lake",
+"w": "lake",
+"ipa": "leɪk",
+"pos": "n",
+"lvl": "A1",
+"def": "A large area of water with land all around it.",
+"ex": "We swam in the lake.",
+"m": {
+"tr": "göl",
+"es": "lago",
+"pt": "lago",
+"de": "See",
+"ru": "озеро",
+"uk": "озеро"
+},
+"d": {
+"tr": "Etrafı karayla çevrili büyük su alanı.",
+"es": "Gran extensión de agua rodeada de tierra.",
+"pt": "Grande área de água cercada de terra.",
+"de": "Große Wasserfläche, rundherum Land.",
+"ru": "Большой водоём, окружённый сушей.",
+"uk": "Велика водойма, оточена суходолом."
+},
+"e": "🛶",
+"c": "nature"
+},
+{
+"id": "a1-forest",
+"w": "forest",
+"ipa": "ˈfɔr.ɪst",
+"pos": "n",
+"lvl": "A1",
+"def": "A large area full of trees.",
+"ex": "There are bears in the forest.",
+"m": {
+"tr": "orman",
+"es": "bosque",
+"pt": "floresta",
+"de": "Wald",
+"ru": "лес",
+"uk": "ліс"
+},
+"d": {
+"tr": "Ağaçlarla dolu geniş alan.",
+"es": "Zona grande llena de árboles.",
+"pt": "Área grande cheia de árvores.",
+"de": "Großes Gebiet voller Bäume.",
+"ru": "Большая территория, полная деревьев.",
+"uk": "Велика територія, повна дерев."
+},
+"e": "🌲",
+"c": "nature"
+},
+{
+"id": "a1-market",
+"w": "market",
+"ipa": "ˈmɑr.kɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "A place where people buy and sell food and other things.",
+"ex": "We buy vegetables at the market.",
+"m": {
+"tr": "pazar yeri",
+"es": "mercado",
+"pt": "feira, mercado",
+"de": "Markt",
+"ru": "рынок",
+"uk": "ринок"
+},
+"d": {
+"tr": "İnsanların yiyecek ve başka şeyler alıp sattığı yer.",
+"es": "Lugar donde se compra y vende comida y otras cosas.",
+"pt": "Lugar onde se compra e vende comida e outras coisas.",
+"de": "Ort, an dem man Essen und andere Dinge kauft und verkauft.",
+"ru": "Место, где покупают и продают еду и другое.",
+"uk": "Місце, де купують і продають їжу та інше."
+},
+"e": "🧺",
+"c": "city"
+},
+{
+"id": "a1-caf",
+"w": "café",
+"ipa": "kæˈfeɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "A small place where you can buy drinks and light meals.",
+"ex": "Let's meet at the café.",
+"m": {
+"tr": "kafe",
+"es": "cafetería",
+"pt": "café, cafeteria",
+"de": "Café",
+"ru": "кафе",
+"uk": "кафе"
+},
+"d": {
+"tr": "İçecek ve hafif yemek alabileceğin küçük yer.",
+"es": "Sitio pequeño donde tomas bebidas y comida ligera.",
+"pt": "Lugar pequeno para bebidas e lanches.",
+"de": "Kleiner Ort für Getränke und kleine Speisen.",
+"ru": "Небольшое место, где пьют напитки и перекусывают.",
+"uk": "Невелике місце, де п'ють напої й перекушують."
+},
+"e": "☕",
+"c": "city"
+},
+{
+"id": "a1-zero",
+"w": "zero",
+"ipa": "ˈzɪr.oʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 0.",
+"ex": "It is zero degrees outside.",
+"m": {
+"tr": "sıfır",
+"es": "cero",
+"pt": "zero",
+"de": "null",
+"ru": "ноль",
+"uk": "нуль"
+},
+"d": {
+"tr": "0 sayısı.",
+"es": "El número 0.",
+"pt": "O número 0.",
+"de": "Die Zahl 0.",
+"ru": "Число 0.",
+"uk": "Число 0."
+},
+"e": "0️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-eleven",
+"w": "eleven",
+"ipa": "ɪˈlev.ən",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 11.",
+"ex": "A football team has eleven players.",
+"m": {
+"tr": "on bir",
+"es": "once",
+"pt": "onze",
+"de": "elf",
+"ru": "одиннадцать",
+"uk": "одинадцять"
+},
+"d": {
+"tr": "11 sayısı.",
+"es": "El número 11.",
+"pt": "O número 11.",
+"de": "Die Zahl 11.",
+"ru": "Число 11.",
+"uk": "Число 11."
+},
+"e": "⚽",
+"c": "numbers"
+},
+{
+"id": "a1-twelve",
+"w": "twelve",
+"ipa": "twelv",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 12.",
+"ex": "There are twelve months in a year.",
+"m": {
+"tr": "on iki",
+"es": "doce",
+"pt": "doze",
+"de": "zwölf",
+"ru": "двенадцать",
+"uk": "дванадцять"
+},
+"d": {
+"tr": "12 sayısı.",
+"es": "El número 12.",
+"pt": "O número 12.",
+"de": "Die Zahl 12.",
+"ru": "Число 12.",
+"uk": "Число 12."
+},
+"e": "🕛",
+"c": "numbers"
+},
+{
+"id": "a1-thirty",
+"w": "thirty",
+"ipa": "ˈθɜr.ti",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 30.",
+"ex": "April has thirty days.",
+"m": {
+"tr": "otuz",
+"es": "treinta",
+"pt": "trinta",
+"de": "dreißig",
+"ru": "тридцать",
+"uk": "тридцять"
+},
+"d": {
+"tr": "30 sayısı.",
+"es": "El número 30.",
+"pt": "O número 30.",
+"de": "Die Zahl 30.",
+"ru": "Число 30.",
+"uk": "Число 30."
+},
+"e": "📆",
+"c": "numbers"
+},
+{
+"id": "a1-fifty",
+"w": "fifty",
+"ipa": "ˈfɪf.ti",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 50.",
+"ex": "The ticket costs fifty lira.",
+"m": {
+"tr": "elli",
+"es": "cincuenta",
+"pt": "cinquenta",
+"de": "fünfzig",
+"ru": "пятьдесят",
+"uk": "п'ятдесят"
+},
+"d": {
+"tr": "50 sayısı.",
+"es": "El número 50.",
+"pt": "O número 50.",
+"de": "Die Zahl 50.",
+"ru": "Число 50.",
+"uk": "Число 50."
+},
+"e": "💵",
+"c": "numbers"
+},
+{
+"id": "a1-first",
+"w": "first",
+"ipa": "fɜrst",
+"pos": "adj",
+"lvl": "A1",
+"def": "Coming before all the others; number 1 in order.",
+"ex": "This is my first visit to London.",
+"m": {
+"tr": "birinci, ilk",
+"es": "primero",
+"pt": "primeiro",
+"de": "erste",
+"ru": "первый",
+"uk": "перший"
+},
+"d": {
+"tr": "Diğerlerinden önce gelen; sırada 1 numara.",
+"es": "Que viene antes que los demás; el número 1.",
+"pt": "Que vem antes dos outros; o número 1.",
+"de": "Vor allen anderen; Nummer 1 der Reihe.",
+"ru": "Идущий раньше всех; номер 1 по порядку.",
+"uk": "Який іде раніше за всіх; номер 1 за порядком."
+},
+"e": "🥇",
+"c": "numbers"
+},
+{
+"id": "a1-second",
+"w": "second",
+"ipa": "ˈsek.ənd",
+"pos": "adj",
+"lvl": "A1",
+"def": "Coming after the first one; number 2 in order.",
+"ex": "We live on the second floor.",
+"m": {
+"tr": "ikinci",
+"es": "segundo",
+"pt": "segundo",
+"de": "zweite",
+"ru": "второй",
+"uk": "другий"
+},
+"d": {
+"tr": "Birinciden sonra gelen; sırada 2 numara.",
+"es": "Que viene después del primero; el número 2.",
+"pt": "Que vem depois do primeiro; o número 2.",
+"de": "Nach dem ersten; Nummer 2 der Reihe.",
+"ru": "Идущий после первого; номер 2.",
+"uk": "Який іде після першого; номер 2."
+},
+"e": "🥈",
+"c": "numbers"
+},
+{
+"id": "a1-third",
+"w": "third",
+"ipa": "θɜrd",
+"pos": "adj",
+"lvl": "A1",
+"def": "Coming after the second one; number 3 in order.",
+"ex": "She came third in the race.",
+"m": {
+"tr": "üçüncü",
+"es": "tercero",
+"pt": "terceiro",
+"de": "dritte",
+"ru": "третий",
+"uk": "третій"
+},
+"d": {
+"tr": "İkinciden sonra gelen; sırada 3 numara.",
+"es": "Que viene después del segundo; el número 3.",
+"pt": "Que vem depois do segundo; o número 3.",
+"de": "Nach dem zweiten; Nummer 3 der Reihe.",
+"ru": "Идущий после второго; номер 3.",
+"uk": "Який іде після другого; номер 3."
+},
+"e": "🥉",
+"c": "numbers"
 }
 ]
