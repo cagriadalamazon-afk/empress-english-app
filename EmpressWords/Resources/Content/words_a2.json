@@ -11824,5 +11824,1679 @@
 },
 "e": "⛽",
 "c": "city"
+},
+{
+"id": "a2-blouse",
+"w": "blouse",
+"ipa": "blaʊs",
+"pos": "n",
+"lvl": "A2",
+"def": "A light shirt for women.",
+"ex": "She is wearing a white blouse.",
+"m": {
+"tr": "bluz",
+"es": "blusa",
+"pt": "blusa",
+"de": "Bluse",
+"ru": "блузка",
+"uk": "блузка"
+},
+"d": {
+"tr": "Kadınlar için hafif gömlek.",
+"es": "Camisa ligera de mujer.",
+"pt": "Camisa leve para mulheres.",
+"de": "Leichtes Hemd für Frauen.",
+"ru": "Лёгкая женская рубашка.",
+"uk": "Легка жіноча сорочка."
+},
+"e": "👚",
+"c": "clothes"
+},
+{
+"id": "a2-cardigan",
+"w": "cardigan",
+"ipa": "ˈkɑr.dɪ.ɡən",
+"pos": "n",
+"lvl": "A2",
+"def": "A wool jacket with buttons at the front.",
+"ex": "Put on your cardigan, it's cold.",
+"m": {
+"tr": "hırka",
+"es": "chaqueta de punto",
+"pt": "cardigã",
+"de": "Strickjacke",
+"ru": "кардиган",
+"uk": "кардиган"
+},
+"d": {
+"tr": "Önü düğmeli yün ceket.",
+"es": "Chaqueta de lana con botones delante.",
+"pt": "Casaco de lã com botões na frente.",
+"de": "Wolljacke mit Knöpfen vorne.",
+"ru": "Шерстяная кофта на пуговицах.",
+"uk": "Вовняна кофта на ґудзиках."
+},
+"e": "🧶",
+"c": "clothes"
+},
+{
+"id": "a2-hoodie",
+"w": "hoodie",
+"ipa": "ˈhʊd.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A warm top with a part that covers your head.",
+"ex": "He always wears a black hoodie.",
+"m": {
+"tr": "kapüşonlu sweatshirt",
+"es": "sudadera con capucha",
+"pt": "moletom com capuz",
+"de": "Kapuzenpulli",
+"ru": "худи",
+"uk": "худі"
+},
+"d": {
+"tr": "Başını örten kısmı olan sıcak üst.",
+"es": "Prenda de abrigo con una parte que cubre la cabeza.",
+"pt": "Blusa quente com uma parte que cobre a cabeça.",
+"de": "Warmes Oberteil mit Kapuze.",
+"ru": "Тёплая кофта с капюшоном.",
+"uk": "Тепла кофта з каптуром."
+},
+"e": "🧥",
+"c": "clothes"
+},
+{
+"id": "a2-tights",
+"w": "tights",
+"ipa": "taɪts",
+"pos": "n",
+"lvl": "A2",
+"def": "Thin clothes that cover your legs and bottom.",
+"ex": "She wears black tights with her skirt.",
+"m": {
+"tr": "külotlu çorap",
+"es": "medias",
+"pt": "meia-calça",
+"de": "Strumpfhose",
+"ru": "колготки",
+"uk": "колготки"
+},
+"d": {
+"tr": "Bacaklarını ve kalçanı örten ince giysi.",
+"es": "Prenda fina que cubre las piernas y la cadera.",
+"pt": "Peça fina que cobre as pernas e o quadril.",
+"de": "Dünne Kleidung für Beine und Po.",
+"ru": "Тонкая одежда на ноги и бёдра.",
+"uk": "Тонкий одяг на ноги й стегна."
+},
+"e": "🩰",
+"c": "clothes"
+},
+{
+"id": "a2-slippers",
+"w": "slippers",
+"ipa": "ˈslɪp.ərz",
+"pos": "n",
+"lvl": "A2",
+"def": "Soft shoes you wear at home.",
+"ex": "Take off your shoes and put on your slippers.",
+"m": {
+"tr": "terlik (ev)",
+"es": "zapatillas de estar en casa",
+"pt": "pantufas",
+"de": "Hausschuhe",
+"ru": "тапочки",
+"uk": "капці"
+},
+"d": {
+"tr": "Evde giydiğin yumuşak ayakkabı.",
+"es": "Zapatos blandos que llevas en casa.",
+"pt": "Calçados macios para usar em casa.",
+"de": "Weiche Schuhe für zu Hause.",
+"ru": "Мягкая обувь для дома.",
+"uk": "М'яке взуття для дому."
+},
+"e": "🥿",
+"c": "clothes"
+},
+{
+"id": "a2-raincoat",
+"w": "raincoat",
+"ipa": "ˈreɪn.koʊt",
+"pos": "n",
+"lvl": "A2",
+"def": "A coat that keeps you dry in the rain.",
+"ex": "Take your raincoat, it's going to rain.",
+"m": {
+"tr": "yağmurluk",
+"es": "impermeable",
+"pt": "capa de chuva",
+"de": "Regenmantel",
+"ru": "плащ (дождевик)",
+"uk": "плащ (дощовик)"
+},
+"d": {
+"tr": "Yağmurda seni kuru tutan palto.",
+"es": "Abrigo que te mantiene seco cuando llueve.",
+"pt": "Casaco que mantém você seco na chuva.",
+"de": "Mantel, der im Regen trocken hält.",
+"ru": "Пальто, которое не промокает под дождём.",
+"uk": "Пальто, що не промокає під дощем."
+},
+"e": "🧥",
+"c": "clothes"
+},
+{
+"id": "a2-underwear",
+"w": "underwear",
+"ipa": "ˈʌn.dər.wer",
+"pos": "n",
+"lvl": "A2",
+"def": "Clothes you wear under your other clothes.",
+"ex": "Pack enough underwear for the trip.",
+"m": {
+"tr": "iç çamaşırı",
+"es": "ropa interior",
+"pt": "roupa íntima",
+"de": "Unterwäsche",
+"ru": "нижнее бельё",
+"uk": "білизна"
+},
+"d": {
+"tr": "Diğer kıyafetlerin altında giydiğin giysiler.",
+"es": "Ropa que llevas debajo de la otra ropa.",
+"pt": "Roupa que se usa por baixo das outras.",
+"de": "Kleidung, die man unter der anderen trägt.",
+"ru": "Одежда, которую носят под другой одеждой.",
+"uk": "Одяг, який носять під іншим одягом."
+},
+"e": "🩲",
+"c": "clothes"
+},
+{
+"id": "a2-bracelet",
+"w": "bracelet",
+"ipa": "ˈbreɪs.lət",
+"pos": "n",
+"lvl": "A2",
+"def": "Jewellery you wear around your wrist.",
+"ex": "She has a gold bracelet.",
+"m": {
+"tr": "bilezik",
+"es": "pulsera",
+"pt": "pulseira",
+"de": "Armband",
+"ru": "браслет",
+"uk": "браслет"
+},
+"d": {
+"tr": "Bileğine taktığın takı.",
+"es": "Joya que llevas en la muñeca.",
+"pt": "Joia que se usa no pulso.",
+"de": "Schmuck, den man am Handgelenk trägt.",
+"ru": "Украшение на запястье.",
+"uk": "Прикраса на зап'ясті."
+},
+"e": "📿",
+"c": "clothes"
+},
+{
+"id": "a2-purse",
+"w": "purse",
+"ipa": "pɜrs",
+"pos": "n",
+"lvl": "A2",
+"def": "A small bag for keeping money.",
+"ex": "I left my purse on the bus.",
+"m": {
+"tr": "bozuk para cüzdanı",
+"es": "monedero",
+"pt": "porta-moedas",
+"de": "Portemonnaie (klein)",
+"ru": "кошелёк (для мелочи)",
+"uk": "гаманець (для дрібних)"
+},
+"d": {
+"tr": "Para koymak için küçük çanta.",
+"es": "Bolsa pequeña para guardar dinero.",
+"pt": "Bolsinha para guardar dinheiro.",
+"de": "Kleine Tasche für Geld.",
+"ru": "Маленькая сумочка для денег.",
+"uk": "Маленька сумочка для грошей."
+},
+"e": "👛",
+"c": "clothes"
+},
+{
+"id": "a2-sunglasses",
+"w": "sunglasses",
+"ipa": "ˈsʌn.ɡlæs.ɪz",
+"pos": "n",
+"lvl": "A2",
+"def": "Dark glasses you wear in strong sun.",
+"ex": "Don't forget your sunglasses at the beach.",
+"m": {
+"tr": "güneş gözlüğü",
+"es": "gafas de sol",
+"pt": "óculos de sol",
+"de": "Sonnenbrille",
+"ru": "солнцезащитные очки",
+"uk": "сонцезахисні окуляри"
+},
+"d": {
+"tr": "Güçlü güneşte taktığın koyu gözlük.",
+"es": "Gafas oscuras para el sol fuerte.",
+"pt": "Óculos escuros para sol forte.",
+"de": "Dunkle Brille gegen starke Sonne.",
+"ru": "Тёмные очки от яркого солнца.",
+"uk": "Темні окуляри від яскравого сонця."
+},
+"e": "🕶️",
+"c": "clothes"
+},
+{
+"id": "a2-high-heels",
+"w": "high heels",
+"ipa": "ˌhaɪ ˈhilz",
+"pos": "n",
+"lvl": "A2",
+"def": "Women's shoes with a tall part under the heel.",
+"ex": "She can't walk far in high heels.",
+"m": {
+"tr": "topuklu ayakkabı",
+"es": "zapatos de tacón",
+"pt": "salto alto",
+"de": "Stöckelschuhe",
+"ru": "туфли на каблуке",
+"uk": "туфлі на підборах"
+},
+"d": {
+"tr": "Topuğun altında uzun kısmı olan kadın ayakkabısı.",
+"es": "Zapatos de mujer con una parte alta bajo el talón.",
+"pt": "Sapatos femininos com parte alta sob o calcanhar.",
+"de": "Damenschuhe mit hohem Absatz.",
+"ru": "Женская обувь с высоким каблуком.",
+"uk": "Жіноче взуття з високим підбором."
+},
+"e": "👠",
+"c": "clothes"
+},
+{
+"id": "a2-collar",
+"w": "collar",
+"ipa": "ˈkɑl.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of a shirt that goes around your neck.",
+"ex": "There's a stain on your collar.",
+"m": {
+"tr": "yaka",
+"es": "cuello (de camisa)",
+"pt": "gola",
+"de": "Kragen",
+"ru": "воротник",
+"uk": "комір"
+},
+"d": {
+"tr": "Gömleğin boynunun etrafındaki kısmı.",
+"es": "La parte de la camisa alrededor del cuello.",
+"pt": "A parte da camisa em volta do pescoço.",
+"de": "Teil des Hemdes um den Hals.",
+"ru": "Часть рубашки вокруг шеи.",
+"uk": "Частина сорочки навколо шиї."
+},
+"e": "👔",
+"c": "clothes"
+},
+{
+"id": "a2-zip",
+"w": "zip",
+"ipa": "zɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "A metal or plastic thing for closing clothes or bags.",
+"ex": "The zip on my jacket is broken.",
+"m": {
+"tr": "fermuar",
+"es": "cremallera",
+"pt": "zíper",
+"de": "Reißverschluss",
+"ru": "молния (застёжка)",
+"uk": "блискавка (застібка)"
+},
+"d": {
+"tr": "Giysi ya da çantayı kapatmak için metal veya plastik şey.",
+"es": "Cierre de metal o plástico para ropa o bolsos.",
+"pt": "Fecho de metal ou plástico para roupas ou bolsas.",
+"de": "Verschluss aus Metall oder Plastik für Kleidung.",
+"ru": "Застёжка из металла или пластика.",
+"uk": "Застібка з металу чи пластику."
+},
+"e": "🤐",
+"c": "clothes"
+},
+{
+"id": "a2-tight",
+"w": "tight",
+"ipa": "taɪt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Fitting your body very closely, maybe too small.",
+"ex": "These jeans are too tight.",
+"m": {
+"tr": "dar",
+"es": "ajustado, apretado",
+"pt": "apertado",
+"de": "eng",
+"ru": "тесный, узкий",
+"uk": "тісний, вузький"
+},
+"d": {
+"tr": "Vücuduna çok sıkı oturan, belki çok küçük.",
+"es": "Muy pegado al cuerpo, quizás demasiado pequeño.",
+"pt": "Muito justo ao corpo, talvez pequeno demais.",
+"de": "Sehr eng am Körper, vielleicht zu klein.",
+"ru": "Сидит очень плотно, может быть мал.",
+"uk": "Сидить дуже щільно, може бути малим."
+},
+"e": "🤏",
+"c": "clothes"
+},
+{
+"id": "a2-loose",
+"w": "loose",
+"ipa": "lus",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not fitting tightly; big and comfortable.",
+"ex": "I like loose clothes in summer.",
+"m": {
+"tr": "bol",
+"es": "holgado",
+"pt": "folgado",
+"de": "weit, locker",
+"ru": "свободный",
+"uk": "вільний"
+},
+"d": {
+"tr": "Sıkı oturmayan; büyük ve rahat.",
+"es": "Que no aprieta; grande y cómodo.",
+"pt": "Que não aperta; grande e confortável.",
+"de": "Nicht eng; groß und bequem.",
+"ru": "Не облегающий; просторный и удобный.",
+"uk": "Не облягає; просторий і зручний."
+},
+"e": "👘",
+"c": "clothes"
+},
+{
+"id": "a2-nephew",
+"w": "nephew",
+"ipa": "ˈnef.ju",
+"pos": "n",
+"lvl": "A2",
+"def": "The son of your brother or sister.",
+"ex": "My nephew is starting school.",
+"m": {
+"tr": "erkek yeğen",
+"es": "sobrino",
+"pt": "sobrinho",
+"de": "Neffe",
+"ru": "племянник",
+"uk": "племінник"
+},
+"d": {
+"tr": "Kardeşinin oğlu.",
+"es": "El hijo de tu hermano o hermana.",
+"pt": "O filho do seu irmão ou irmã.",
+"de": "Der Sohn des Bruders oder der Schwester.",
+"ru": "Сын брата или сестры.",
+"uk": "Син брата чи сестри."
+},
+"e": "👦",
+"c": "family"
+},
+{
+"id": "a2-niece",
+"w": "niece",
+"ipa": "nis",
+"pos": "n",
+"lvl": "A2",
+"def": "The daughter of your brother or sister.",
+"ex": "I bought a present for my niece.",
+"m": {
+"tr": "kız yeğen",
+"es": "sobrina",
+"pt": "sobrinha",
+"de": "Nichte",
+"ru": "племянница",
+"uk": "племінниця"
+},
+"d": {
+"tr": "Kardeşinin kızı.",
+"es": "La hija de tu hermano o hermana.",
+"pt": "A filha do seu irmão ou irmã.",
+"de": "Die Tochter des Bruders oder der Schwester.",
+"ru": "Дочь брата или сестры.",
+"uk": "Донька брата чи сестри."
+},
+"e": "👧",
+"c": "family"
+},
+{
+"id": "a2-only-child",
+"w": "only child",
+"ipa": "ˌoʊn.li ˈtʃaɪld",
+"pos": "n",
+"lvl": "A2",
+"def": "A child with no brothers or sisters.",
+"ex": "I'm an only child.",
+"m": {
+"tr": "tek çocuk",
+"es": "hijo único",
+"pt": "filho único",
+"de": "Einzelkind",
+"ru": "единственный ребёнок",
+"uk": "єдина дитина"
+},
+"d": {
+"tr": "Hiç kardeşi olmayan çocuk.",
+"es": "Niño sin hermanos ni hermanas.",
+"pt": "Criança sem irmãos.",
+"de": "Kind ohne Geschwister.",
+"ru": "Ребёнок без братьев и сестёр.",
+"uk": "Дитина без братів і сестер."
+},
+"e": "🧒",
+"c": "family"
+},
+{
+"id": "a2-single",
+"w": "single",
+"ipa": "ˈsɪŋ.ɡəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not married and not in a relationship.",
+"ex": "My brother is still single.",
+"m": {
+"tr": "bekâr",
+"es": "soltero",
+"pt": "solteiro",
+"de": "ledig, Single",
+"ru": "холостой, одинокий",
+"uk": "неодружений, самотній"
+},
+"d": {
+"tr": "Evli olmayan ve ilişkisi olmayan.",
+"es": "No casado y sin pareja.",
+"pt": "Não casado e sem namorado.",
+"de": "Nicht verheiratet und ohne Partner.",
+"ru": "Не в браке и без пары.",
+"uk": "Не в шлюбі й без пари."
+},
+"e": "🙋",
+"c": "family"
+},
+{
+"id": "a2-divorced",
+"w": "divorced",
+"ipa": "dɪˈvɔrst",
+"pos": "adj",
+"lvl": "A2",
+"def": "No longer married because the marriage ended by law.",
+"ex": "Her parents are divorced.",
+"m": {
+"tr": "boşanmış",
+"es": "divorciado",
+"pt": "divorciado",
+"de": "geschieden",
+"ru": "разведённый",
+"uk": "розлучений"
+},
+"d": {
+"tr": "Evliliği yasal olarak bittiği için artık evli olmayan.",
+"es": "Que ya no está casado porque el matrimonio terminó legalmente.",
+"pt": "Que não é mais casado porque o casamento acabou legalmente.",
+"de": "Nicht mehr verheiratet, weil die Ehe beendet wurde.",
+"ru": "Больше не в браке, брак расторгнут.",
+"uk": "Більше не в шлюбі, шлюб розірвано."
+},
+"e": "💔",
+"c": "family"
+},
+{
+"id": "a2-engaged",
+"w": "engaged",
+"ipa": "ɪnˈɡeɪdʒd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Having agreed to marry someone.",
+"ex": "They got engaged last summer.",
+"m": {
+"tr": "nişanlı",
+"es": "prometido",
+"pt": "noivo (comprometido)",
+"de": "verlobt",
+"ru": "помолвленный",
+"uk": "заручений"
+},
+"d": {
+"tr": "Biriyle evlenmeyi kabul etmiş.",
+"es": "Que ha aceptado casarse con alguien.",
+"pt": "Que aceitou casar com alguém.",
+"de": "Hat zugestimmt, jemanden zu heiraten.",
+"ru": "Договорившийся о свадьбе.",
+"uk": "Той, хто домовився про весілля."
+},
+"e": "💍",
+"c": "family"
+},
+{
+"id": "a2-wedding",
+"w": "wedding",
+"ipa": "ˈwed.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The ceremony when two people get married.",
+"ex": "We are going to a wedding on Saturday.",
+"m": {
+"tr": "düğün",
+"es": "boda",
+"pt": "casamento",
+"de": "Hochzeit",
+"ru": "свадьба",
+"uk": "весілля"
+},
+"d": {
+"tr": "İki kişinin evlendiği tören.",
+"es": "La ceremonia en la que dos personas se casan.",
+"pt": "A cerimônia em que duas pessoas se casam.",
+"de": "Feier, bei der zwei Menschen heiraten.",
+"ru": "Церемония, когда двое женятся.",
+"uk": "Церемонія, коли двоє одружуються."
+},
+"e": "💒",
+"c": "family"
+},
+{
+"id": "a2-bride",
+"w": "bride",
+"ipa": "braɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "A woman on her wedding day.",
+"ex": "The bride wore a long white dress.",
+"m": {
+"tr": "gelin",
+"es": "novia (en la boda)",
+"pt": "noiva",
+"de": "Braut",
+"ru": "невеста",
+"uk": "наречена"
+},
+"d": {
+"tr": "Düğün günündeki kadın.",
+"es": "Mujer el día de su boda.",
+"pt": "Mulher no dia do casamento.",
+"de": "Frau an ihrem Hochzeitstag.",
+"ru": "Женщина в день свадьбы.",
+"uk": "Жінка в день весілля."
+},
+"e": "👰",
+"c": "family"
+},
+{
+"id": "a2-groom",
+"w": "groom",
+"ipa": "ɡrum",
+"pos": "n",
+"lvl": "A2",
+"def": "A man on his wedding day.",
+"ex": "The groom was very nervous.",
+"m": {
+"tr": "damat",
+"es": "novio (en la boda)",
+"pt": "noivo (no casamento)",
+"de": "Bräutigam",
+"ru": "жених",
+"uk": "наречений"
+},
+"d": {
+"tr": "Düğün günündeki erkek.",
+"es": "Hombre el día de su boda.",
+"pt": "Homem no dia do casamento.",
+"de": "Mann an seinem Hochzeitstag.",
+"ru": "Мужчина в день свадьбы.",
+"uk": "Чоловік у день весілля."
+},
+"e": "🤵",
+"c": "family"
+},
+{
+"id": "a2-partner",
+"w": "partner",
+"ipa": "ˈpɑrt.nər",
+"pos": "n",
+"lvl": "A2",
+"def": "The person you live with or have a relationship with.",
+"ex": "My partner and I live in Antalya.",
+"m": {
+"tr": "partner, eş",
+"es": "pareja",
+"pt": "parceiro, companheiro",
+"de": "Partner",
+"ru": "партнёр",
+"uk": "партнер"
+},
+"d": {
+"tr": "Birlikte yaşadığın ya da ilişkin olan kişi.",
+"es": "La persona con la que vives o tienes una relación.",
+"pt": "A pessoa com quem você vive ou se relaciona.",
+"de": "Person, mit der man lebt oder zusammen ist.",
+"ru": "Человек, с которым живёшь или встречаешься.",
+"uk": "Людина, з якою живеш чи зустрічаєшся."
+},
+"e": "💑",
+"c": "family"
+},
+{
+"id": "a2-boyfriend",
+"w": "boyfriend",
+"ipa": "ˈbɔɪ.frend",
+"pos": "n",
+"lvl": "A2",
+"def": "A man you have a romantic relationship with.",
+"ex": "Her boyfriend is from Spain.",
+"m": {
+"tr": "erkek arkadaş (sevgili)",
+"es": "novio",
+"pt": "namorado",
+"de": "fester Freund",
+"ru": "парень (бойфренд)",
+"uk": "хлопець (бойфренд)"
+},
+"d": {
+"tr": "Romantik ilişkin olan erkek.",
+"es": "Hombre con quien tienes una relación amorosa.",
+"pt": "Homem com quem você namora.",
+"de": "Mann, mit dem man eine Liebesbeziehung hat.",
+"ru": "Мужчина, с которым романтические отношения.",
+"uk": "Чоловік, з яким романтичні стосунки."
+},
+"e": "👨",
+"c": "family"
+},
+{
+"id": "a2-girlfriend",
+"w": "girlfriend",
+"ipa": "ˈɡɜrl.frend",
+"pos": "n",
+"lvl": "A2",
+"def": "A woman you have a romantic relationship with.",
+"ex": "His girlfriend is a doctor.",
+"m": {
+"tr": "kız arkadaş (sevgili)",
+"es": "novia",
+"pt": "namorada",
+"de": "feste Freundin",
+"ru": "девушка (подруга)",
+"uk": "дівчина (подруга)"
+},
+"d": {
+"tr": "Romantik ilişkin olan kadın.",
+"es": "Mujer con quien tienes una relación amorosa.",
+"pt": "Mulher com quem você namora.",
+"de": "Frau, mit der man eine Liebesbeziehung hat.",
+"ru": "Женщина, с которой романтические отношения.",
+"uk": "Жінка, з якою романтичні стосунки."
+},
+"e": "👩",
+"c": "family"
+},
+{
+"id": "a2-get-married",
+"w": "get married",
+"ipa": "ˌɡet ˈmer.id",
+"pos": "phr",
+"lvl": "A2",
+"def": "To become husband and wife.",
+"ex": "They want to get married next year.",
+"m": {
+"tr": "evlenmek",
+"es": "casarse",
+"pt": "casar-se",
+"de": "heiraten",
+"ru": "пожениться",
+"uk": "одружитися"
+},
+"d": {
+"tr": "Karı koca olmak.",
+"es": "Convertirse en marido y mujer.",
+"pt": "Tornar-se marido e mulher.",
+"de": "Mann und Frau werden.",
+"ru": "Стать мужем и женой.",
+"uk": "Стати чоловіком і дружиною."
+},
+"e": "💞",
+"c": "family"
+},
+{
+"id": "a2-grow-up",
+"w": "grow up",
+"ipa": "ˌɡroʊ ˈʌp",
+"pos": "pv",
+"lvl": "A2",
+"def": "To change from a child into an adult.",
+"ex": "My children grow up so fast!",
+"m": {
+"tr": "büyümek (yetişkin olmak)",
+"es": "crecer",
+"pt": "crescer",
+"de": "aufwachsen",
+"ru": "вырасти",
+"uk": "вирости"
+},
+"d": {
+"tr": "Çocukken yetişkine dönüşmek.",
+"es": "Pasar de niño a adulto.",
+"pt": "Passar de criança a adulto.",
+"de": "Vom Kind zum Erwachsenen werden.",
+"ru": "Из ребёнка стать взрослым.",
+"uk": "Із дитини стати дорослим."
+},
+"e": "🌱",
+"c": "family"
+},
+{
+"id": "a2-babysitter",
+"w": "babysitter",
+"ipa": "ˈbeɪ.biˌsɪt.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person paid to look after children while parents are out.",
+"ex": "We need a babysitter for Friday night.",
+"m": {
+"tr": "çocuk bakıcısı",
+"es": "canguro, niñera",
+"pt": "babá",
+"de": "Babysitter",
+"ru": "няня",
+"uk": "няня"
+},
+"d": {
+"tr": "Ebeveynler dışarıdayken çocuklara bakmak için para alan kişi.",
+"es": "Persona a la que pagan por cuidar niños cuando los padres salen.",
+"pt": "Pessoa paga para cuidar das crianças quando os pais saem.",
+"de": "Person, die bezahlt auf Kinder aufpasst.",
+"ru": "Человек, которому платят за присмотр за детьми.",
+"uk": "Людина, якій платять за догляд за дітьми."
+},
+"e": "🍼",
+"c": "family"
+},
+{
+"id": "a2-stepfather",
+"w": "stepfather",
+"ipa": "ˈstepˌfɑ.ðər",
+"pos": "n",
+"lvl": "A2",
+"def": "The man married to your mother who is not your father.",
+"ex": "My stepfather is very kind.",
+"m": {
+"tr": "üvey baba",
+"es": "padrastro",
+"pt": "padrasto",
+"de": "Stiefvater",
+"ru": "отчим",
+"uk": "вітчим"
+},
+"d": {
+"tr": "Annenle evli olan ama baban olmayan adam.",
+"es": "El hombre casado con tu madre que no es tu padre.",
+"pt": "O homem casado com sua mãe que não é seu pai.",
+"de": "Mann der Mutter, der nicht der Vater ist.",
+"ru": "Муж матери, который не твой отец.",
+"uk": "Чоловік матері, який не твій батько."
+},
+"e": "👨‍👦",
+"c": "family"
+},
+{
+"id": "a2-family-tree",
+"w": "family tree",
+"ipa": "ˌfæm.ə.li ˈtri",
+"pos": "n",
+"lvl": "A2",
+"def": "A drawing that shows all the people in a family.",
+"ex": "We made our family tree at school.",
+"m": {
+"tr": "soy ağacı",
+"es": "árbol genealógico",
+"pt": "árvore genealógica",
+"de": "Stammbaum",
+"ru": "генеалогическое древо",
+"uk": "родовід"
+},
+"d": {
+"tr": "Bir ailedeki tüm kişileri gösteren çizim.",
+"es": "Dibujo que muestra a todas las personas de una familia.",
+"pt": "Desenho que mostra todas as pessoas de uma família.",
+"de": "Zeichnung aller Menschen einer Familie.",
+"ru": "Схема всех людей в семье.",
+"uk": "Схема всіх людей у родині."
+},
+"e": "🌳",
+"c": "family"
+},
+{
+"id": "a2-onion",
+"w": "onion",
+"ipa": "ˈʌn.jən",
+"pos": "n",
+"lvl": "A2",
+"def": "A round vegetable that makes your eyes cry when you cut it.",
+"ex": "Cut the onion into small pieces.",
+"m": {
+"tr": "soğan",
+"es": "cebolla",
+"pt": "cebola",
+"de": "Zwiebel",
+"ru": "лук",
+"uk": "цибуля"
+},
+"d": {
+"tr": "Keserken gözünü yaşartan yuvarlak sebze.",
+"es": "Verdura redonda que hace llorar al cortarla.",
+"pt": "Legume redondo que faz chorar quando cortado.",
+"de": "Rundes Gemüse, das beim Schneiden die Augen tränen lässt.",
+"ru": "Круглый овощ, от которого слезятся глаза.",
+"uk": "Кругла овоч, від якої сльозяться очі."
+},
+"e": "🧅",
+"c": "food"
+},
+{
+"id": "a2-garlic",
+"w": "garlic",
+"ipa": "ˈɡɑr.lɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A small white vegetable with a strong taste and smell.",
+"ex": "Add some garlic to the sauce.",
+"m": {
+"tr": "sarımsak",
+"es": "ajo",
+"pt": "alho",
+"de": "Knoblauch",
+"ru": "чеснок",
+"uk": "часник"
+},
+"d": {
+"tr": "Güçlü tadı ve kokusu olan küçük beyaz sebze.",
+"es": "Verdura pequeña y blanca de sabor y olor fuerte.",
+"pt": "Legume pequeno e branco de sabor e cheiro fortes.",
+"de": "Kleines weißes Gemüse mit starkem Geschmack.",
+"ru": "Маленький белый овощ с сильным вкусом и запахом.",
+"uk": "Маленька біла овоч із сильним смаком і запахом."
+},
+"e": "🧄",
+"c": "food"
+},
+{
+"id": "a2-pepper",
+"w": "pepper",
+"ipa": "ˈpep.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A black powder or a vegetable that gives food a hot taste.",
+"ex": "Add salt and pepper.",
+"m": {
+"tr": "biber",
+"es": "pimienta",
+"pt": "pimenta",
+"de": "Pfeffer",
+"ru": "перец",
+"uk": "перець"
+},
+"d": {
+"tr": "Yemeğe acı tat veren siyah toz ya da sebze.",
+"es": "Polvo negro o verdura que da sabor picante.",
+"pt": "Pó preto ou legume que dá sabor picante.",
+"de": "Schwarzes Pulver oder Gemüse mit scharfem Geschmack.",
+"ru": "Чёрный порошок или овощ, дающий остроту.",
+"uk": "Чорний порошок чи овоч, що дає гостроту."
+},
+"e": "🌶️",
+"c": "food"
+},
+{
+"id": "a2-lemon",
+"w": "lemon",
+"ipa": "ˈlem.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A sour yellow fruit.",
+"ex": "I like tea with lemon.",
+"m": {
+"tr": "limon",
+"es": "limón",
+"pt": "limão",
+"de": "Zitrone",
+"ru": "лимон",
+"uk": "лимон"
+},
+"d": {
+"tr": "Ekşi sarı meyve.",
+"es": "Fruta amarilla y ácida.",
+"pt": "Fruta amarela e azeda.",
+"de": "Saure gelbe Frucht.",
+"ru": "Кислый жёлтый фрукт.",
+"uk": "Кислий жовтий фрукт."
+},
+"e": "🍋",
+"c": "food"
+},
+{
+"id": "a2-grape",
+"w": "grape",
+"ipa": "ɡreɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "A small round green or purple fruit used to make wine.",
+"ex": "These grapes are very sweet.",
+"m": {
+"tr": "üzüm",
+"es": "uva",
+"pt": "uva",
+"de": "Weintraube",
+"ru": "виноград",
+"uk": "виноград"
+},
+"d": {
+"tr": "Şarap yapımında kullanılan küçük yuvarlak yeşil ya da mor meyve.",
+"es": "Fruta pequeña y redonda, verde o morada, para hacer vino.",
+"pt": "Fruta pequena e redonda, verde ou roxa, usada no vinho.",
+"de": "Kleine runde grüne oder blaue Frucht für Wein.",
+"ru": "Маленькая круглая ягода для вина.",
+"uk": "Маленька кругла ягода для вина."
+},
+"e": "🍇",
+"c": "food"
+},
+{
+"id": "a2-strawberry",
+"w": "strawberry",
+"ipa": "ˈstrɔ.ber.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A small red fruit with seeds on the outside.",
+"ex": "I love strawberries with cream.",
+"m": {
+"tr": "çilek",
+"es": "fresa",
+"pt": "morango",
+"de": "Erdbeere",
+"ru": "клубника",
+"uk": "полуниця"
+},
+"d": {
+"tr": "Dışında tohumları olan küçük kırmızı meyve.",
+"es": "Fruta roja pequeña con semillas por fuera.",
+"pt": "Fruta vermelha pequena com sementes por fora.",
+"de": "Kleine rote Frucht mit Kernen außen.",
+"ru": "Маленькая красная ягода с семечками снаружи.",
+"uk": "Маленька червона ягода з насінням зовні."
+},
+"e": "🍓",
+"c": "food"
+},
+{
+"id": "a2-butter",
+"w": "butter",
+"ipa": "ˈbʌt.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A soft yellow food made from milk that you put on bread.",
+"ex": "Put some butter on your toast.",
+"m": {
+"tr": "tereyağı",
+"es": "mantequilla",
+"pt": "manteiga",
+"de": "Butter",
+"ru": "сливочное масло",
+"uk": "вершкове масло"
+},
+"d": {
+"tr": "Sütten yapılan, ekmeğe sürülen yumuşak sarı yiyecek.",
+"es": "Alimento amarillo y blando de leche que se unta en el pan.",
+"pt": "Alimento amarelo e macio feito de leite, passado no pão.",
+"de": "Weiches gelbes Milchprodukt für Brot.",
+"ru": "Мягкий жёлтый продукт из молока для хлеба.",
+"uk": "М'який жовтий продукт із молока для хліба."
+},
+"e": "🧈",
+"c": "food"
+},
+{
+"id": "a2-oil",
+"w": "oil",
+"ipa": "ɔɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "A thick liquid from plants used for cooking.",
+"ex": "Fry the eggs in a little oil.",
+"m": {
+"tr": "yağ (sıvı)",
+"es": "aceite",
+"pt": "óleo, azeite",
+"de": "Öl",
+"ru": "растительное масло",
+"uk": "олія"
+},
+"d": {
+"tr": "Yemek pişirmek için bitkilerden gelen koyu sıvı.",
+"es": "Líquido espeso de plantas para cocinar.",
+"pt": "Líquido grosso de plantas para cozinhar.",
+"de": "Dicke Flüssigkeit aus Pflanzen zum Kochen.",
+"ru": "Густая жидкость из растений для готовки.",
+"uk": "Густа рідина з рослин для готування."
+},
+"e": "🫒",
+"c": "food"
+},
+{
+"id": "a2-flour",
+"w": "flour",
+"ipa": "flaʊr",
+"pos": "n",
+"lvl": "A2",
+"def": "White powder made from wheat, used to make bread and cakes.",
+"ex": "We need flour to make a cake.",
+"m": {
+"tr": "un",
+"es": "harina",
+"pt": "farinha",
+"de": "Mehl",
+"ru": "мука",
+"uk": "борошно"
+},
+"d": {
+"tr": "Buğdaydan yapılan, ekmek ve pasta için beyaz toz.",
+"es": "Polvo blanco de trigo para hacer pan y pasteles.",
+"pt": "Pó branco de trigo para fazer pão e bolos.",
+"de": "Weißes Pulver aus Weizen für Brot und Kuchen.",
+"ru": "Белый порошок из пшеницы для выпечки.",
+"uk": "Білий порошок із пшениці для випічки."
+},
+"e": "🌾",
+"c": "food"
+},
+{
+"id": "a2-honey",
+"w": "honey",
+"ipa": "ˈhʌn.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A sweet sticky food made by bees.",
+"ex": "I put honey in my tea.",
+"m": {
+"tr": "bal",
+"es": "miel",
+"pt": "mel",
+"de": "Honig",
+"ru": "мёд",
+"uk": "мед"
+},
+"d": {
+"tr": "Arıların yaptığı tatlı yapışkan yiyecek.",
+"es": "Alimento dulce y pegajoso que hacen las abejas.",
+"pt": "Alimento doce e grudento feito pelas abelhas.",
+"de": "Süßes klebriges Essen von Bienen.",
+"ru": "Сладкий липкий продукт пчёл.",
+"uk": "Солодкий липкий продукт бджіл."
+},
+"e": "🍯",
+"c": "food"
+},
+{
+"id": "a2-beef",
+"w": "beef",
+"ipa": "bif",
+"pos": "n",
+"lvl": "A2",
+"def": "Meat from a cow.",
+"ex": "We had beef and potatoes for dinner.",
+"m": {
+"tr": "sığır eti",
+"es": "carne de res",
+"pt": "carne de vaca",
+"de": "Rindfleisch",
+"ru": "говядина",
+"uk": "яловичина"
+},
+"d": {
+"tr": "İnekten gelen et.",
+"es": "Carne de vaca.",
+"pt": "Carne de boi.",
+"de": "Fleisch vom Rind.",
+"ru": "Мясо коровы.",
+"uk": "М'ясо корови."
+},
+"e": "🥩",
+"c": "food"
+},
+{
+"id": "a2-salad",
+"w": "salad",
+"ipa": "ˈsæl.əd",
+"pos": "n",
+"lvl": "A2",
+"def": "A cold dish of raw vegetables.",
+"ex": "I'll have a green salad, please.",
+"m": {
+"tr": "salata",
+"es": "ensalada",
+"pt": "salada",
+"de": "Salat",
+"ru": "салат",
+"uk": "салат"
+},
+"d": {
+"tr": "Çiğ sebzelerden yapılan soğuk yemek.",
+"es": "Plato frío de verduras crudas.",
+"pt": "Prato frio de legumes crus.",
+"de": "Kaltes Gericht aus rohem Gemüse.",
+"ru": "Холодное блюдо из сырых овощей.",
+"uk": "Холодна страва з сирих овочів."
+},
+"e": "🥗",
+"c": "food"
+},
+{
+"id": "a2-snack",
+"w": "snack",
+"ipa": "snæk",
+"pos": "n",
+"lvl": "A2",
+"def": "A small amount of food you eat between meals.",
+"ex": "I have a snack in the afternoon.",
+"m": {
+"tr": "atıştırmalık",
+"es": "tentempié",
+"pt": "lanche",
+"de": "Snack, Imbiss",
+"ru": "перекус",
+"uk": "перекус"
+},
+"d": {
+"tr": "Öğünler arasında yediğin az miktarda yiyecek.",
+"es": "Pequeña cantidad de comida entre comidas.",
+"pt": "Pequena quantidade de comida entre as refeições.",
+"de": "Kleine Menge Essen zwischen den Mahlzeiten.",
+"ru": "Немного еды между приёмами пищи.",
+"uk": "Трохи їжі між прийомами їжі."
+},
+"e": "🍿",
+"c": "food"
+},
+{
+"id": "a2-fry",
+"w": "fry",
+"ipa": "fraɪ",
+"pos": "v",
+"lvl": "A2",
+"def": "To cook food in hot oil.",
+"ex": "Fry the onions for five minutes.",
+"m": {
+"tr": "kızartmak",
+"es": "freír",
+"pt": "fritar",
+"de": "braten, frittieren",
+"ru": "жарить",
+"uk": "смажити"
+},
+"d": {
+"tr": "Yemeği sıcak yağda pişirmek.",
+"es": "Cocinar comida en aceite caliente.",
+"pt": "Cozinhar comida em óleo quente.",
+"de": "Essen in heißem Öl garen.",
+"ru": "Готовить еду в горячем масле.",
+"uk": "Готувати їжу в гарячій олії."
+},
+"e": "🍳",
+"c": "food"
+},
+{
+"id": "a2-ceiling",
+"w": "ceiling",
+"ipa": "ˈsi.lɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The top surface inside a room.",
+"ex": "There is a lamp on the ceiling.",
+"m": {
+"tr": "tavan",
+"es": "techo (interior)",
+"pt": "teto",
+"de": "Zimmerdecke",
+"ru": "потолок",
+"uk": "стеля"
+},
+"d": {
+"tr": "Bir odanın içindeki üst yüzey.",
+"es": "La superficie de arriba dentro de una habitación.",
+"pt": "A superfície de cima dentro de um cômodo.",
+"de": "Die obere Fläche in einem Raum.",
+"ru": "Верхняя поверхность внутри комнаты.",
+"uk": "Верхня поверхня всередині кімнати."
+},
+"e": "🔝",
+"c": "home"
+},
+{
+"id": "a2-chimney",
+"w": "chimney",
+"ipa": "ˈtʃɪm.ni",
+"pos": "n",
+"lvl": "A2",
+"def": "A pipe on a roof that takes smoke out of a house.",
+"ex": "Smoke is coming out of the chimney.",
+"m": {
+"tr": "baca",
+"es": "chimenea (conducto)",
+"pt": "chaminé",
+"de": "Schornstein",
+"ru": "дымоход, труба",
+"uk": "димар"
+},
+"d": {
+"tr": "Evden dumanı çıkaran çatıdaki boru.",
+"es": "Tubo en el tejado que saca el humo de la casa.",
+"pt": "Tubo no telhado que tira a fumaça da casa.",
+"de": "Rohr auf dem Dach, das den Rauch hinausleitet.",
+"ru": "Труба на крыше для дыма.",
+"uk": "Труба на даху для диму."
+},
+"e": "🏭",
+"c": "home"
+},
+{
+"id": "a2-fence",
+"w": "fence",
+"ipa": "fens",
+"pos": "n",
+"lvl": "A2",
+"def": "A wall of wood or metal around a garden.",
+"ex": "The dog jumped over the fence.",
+"m": {
+"tr": "çit",
+"es": "valla",
+"pt": "cerca",
+"de": "Zaun",
+"ru": "забор",
+"uk": "паркан"
+},
+"d": {
+"tr": "Bahçenin etrafındaki tahta ya da metal duvar.",
+"es": "Muro de madera o metal alrededor de un jardín.",
+"pt": "Muro de madeira ou metal em volta de um jardim.",
+"de": "Wand aus Holz oder Metall um den Garten.",
+"ru": "Ограда из дерева или металла вокруг сада.",
+"uk": "Огорожа з дерева чи металу навколо саду."
+},
+"e": "🚧",
+"c": "home"
+},
+{
+"id": "a2-gate",
+"w": "gate",
+"ipa": "ɡeɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A door in a fence or wall outside.",
+"ex": "Close the gate so the dog can't get out.",
+"m": {
+"tr": "bahçe kapısı",
+"es": "verja, portón",
+"pt": "portão",
+"de": "Tor, Gartentor",
+"ru": "калитка, ворота",
+"uk": "хвіртка, ворота"
+},
+"d": {
+"tr": "Dışarıdaki bir çitte ya da duvarda kapı.",
+"es": "Puerta en una valla o un muro exterior.",
+"pt": "Porta numa cerca ou muro do lado de fora.",
+"de": "Tür in einem Zaun oder einer Mauer draußen.",
+"ru": "Дверь в заборе или стене снаружи.",
+"uk": "Двері в паркані чи стіні надворі."
+},
+"e": "⛩️",
+"c": "home"
+},
+{
+"id": "a2-lift",
+"w": "lift",
+"ipa": "lɪft",
+"pos": "n",
+"lvl": "A2",
+"def": "A machine that carries people up and down in a building.",
+"ex": "Take the lift to the fifth floor.",
+"m": {
+"tr": "asansör",
+"es": "ascensor",
+"pt": "elevador",
+"de": "Aufzug",
+"ru": "лифт",
+"uk": "ліфт"
+},
+"d": {
+"tr": "Binada insanları yukarı aşağı taşıyan makine.",
+"es": "Máquina que sube y baja personas en un edificio.",
+"pt": "Máquina que leva pessoas para cima e para baixo num prédio.",
+"de": "Maschine, die Menschen im Gebäude hoch und runter bringt.",
+"ru": "Машина, поднимающая людей в здании.",
+"uk": "Машина, що піднімає людей у будівлі."
+},
+"e": "🛗",
+"c": "home"
+},
+{
+"id": "a2-radiator",
+"w": "radiator",
+"ipa": "ˈreɪ.di.eɪ.t̬ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A metal thing on the wall that heats a room.",
+"ex": "Put your wet socks on the radiator.",
+"m": {
+"tr": "kalorifer peteği",
+"es": "radiador",
+"pt": "aquecedor (radiador)",
+"de": "Heizkörper",
+"ru": "батарея (отопления)",
+"uk": "батарея (опалення)"
+},
+"d": {
+"tr": "Duvarda odayı ısıtan metal şey.",
+"es": "Aparato de metal en la pared que calienta la habitación.",
+"pt": "Aparelho de metal na parede que aquece o cômodo.",
+"de": "Metallding an der Wand, das den Raum heizt.",
+"ru": "Металлический прибор на стене для обогрева.",
+"uk": "Металевий прилад на стіні для обігріву."
+},
+"e": "♨️",
+"c": "home"
+},
+{
+"id": "a2-tap",
+"w": "tap",
+"ipa": "tæp",
+"pos": "n",
+"lvl": "A2",
+"def": "The thing you turn to make water come out.",
+"ex": "Turn off the tap when you brush your teeth.",
+"m": {
+"tr": "musluk",
+"es": "grifo",
+"pt": "torneira",
+"de": "Wasserhahn",
+"ru": "кран",
+"uk": "кран"
+},
+"d": {
+"tr": "Su gelmesi için çevirdiğin şey.",
+"es": "Lo que giras para que salga el agua.",
+"pt": "O que você gira para sair água.",
+"de": "Das, was man dreht, damit Wasser kommt.",
+"ru": "То, что поворачивают, чтобы пошла вода.",
+"uk": "Те, що повертають, щоб пішла вода."
+},
+"e": "🚰",
+"c": "home"
+},
+{
+"id": "a2-plug",
+"w": "plug",
+"ipa": "plʌɡ",
+"pos": "n",
+"lvl": "A2",
+"def": "The thing at the end of a wire that you put into the wall for electricity.",
+"ex": "Pull out the plug before you clean it.",
+"m": {
+"tr": "elektrik fişi",
+"es": "enchufe (clavija)",
+"pt": "plugue",
+"de": "Stecker",
+"ru": "вилка (электрическая)",
+"uk": "штепсель"
+},
+"d": {
+"tr": "Elektrik için duvara taktığın kablonun ucundaki şey.",
+"es": "Pieza del cable que metes en la pared para la luz.",
+"pt": "Peça no fim do fio que se coloca na parede.",
+"de": "Teil am Kabelende, das man in die Steckdose steckt.",
+"ru": "Штекер на проводе, который вставляют в розетку.",
+"uk": "Штекер на дроті, який вставляють у розетку."
+},
+"e": "🔌",
+"c": "home"
+},
+{
+"id": "a2-socket",
+"w": "socket",
+"ipa": "ˈsɑk.ɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "The place in a wall where you put a plug.",
+"ex": "There is no socket near the bed.",
+"m": {
+"tr": "priz",
+"es": "enchufe (toma)",
+"pt": "tomada",
+"de": "Steckdose",
+"ru": "розетка",
+"uk": "розетка"
+},
+"d": {
+"tr": "Duvarda fiş taktığın yer.",
+"es": "El sitio de la pared donde metes el enchufe.",
+"pt": "O lugar na parede onde se coloca o plugue.",
+"de": "Stelle in der Wand für den Stecker.",
+"ru": "Место в стене для вилки.",
+"uk": "Місце в стіні для штепселя."
+},
+"e": "🔋",
+"c": "home"
+},
+{
+"id": "a2-doorbell",
+"w": "doorbell",
+"ipa": "ˈdɔr.bel",
+"pos": "n",
+"lvl": "A2",
+"def": "A button by a door that rings when you press it.",
+"ex": "The doorbell rang at midnight.",
+"m": {
+"tr": "kapı zili",
+"es": "timbre",
+"pt": "campainha",
+"de": "Türklingel",
+"ru": "дверной звонок",
+"uk": "дверний дзвінок"
+},
+"d": {
+"tr": "Kapının yanında basınca çalan düğme.",
+"es": "Botón junto a la puerta que suena al pulsarlo.",
+"pt": "Botão perto da porta que toca quando apertado.",
+"de": "Knopf an der Tür, der klingelt.",
+"ru": "Кнопка у двери, которая звенит.",
+"uk": "Кнопка біля дверей, що дзвонить."
+},
+"e": "🔔",
+"c": "home"
+},
+{
+"id": "a2-dishwasher",
+"w": "dishwasher",
+"ipa": "ˈdɪʃˌwɑʃ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A machine that washes plates and cups.",
+"ex": "Put the dirty plates in the dishwasher.",
+"m": {
+"tr": "bulaşık makinesi",
+"es": "lavavajillas",
+"pt": "lava-louças",
+"de": "Spülmaschine",
+"ru": "посудомоечная машина",
+"uk": "посудомийна машина"
+},
+"d": {
+"tr": "Tabak ve bardakları yıkayan makine.",
+"es": "Máquina que lava platos y tazas.",
+"pt": "Máquina que lava pratos e copos.",
+"de": "Maschine, die Teller und Tassen wäscht.",
+"ru": "Машина для мытья посуды.",
+"uk": "Машина для миття посуду."
+},
+"e": "🍽️",
+"c": "home"
+},
+{
+"id": "a2-microwave",
+"w": "microwave",
+"ipa": "ˈmaɪ.krə.weɪv",
+"pos": "n",
+"lvl": "A2",
+"def": "A small oven that heats food very quickly.",
+"ex": "Warm the soup in the microwave.",
+"m": {
+"tr": "mikrodalga fırın",
+"es": "microondas",
+"pt": "micro-ondas",
+"de": "Mikrowelle",
+"ru": "микроволновка",
+"uk": "мікрохвильовка"
+},
+"d": {
+"tr": "Yemeği çok hızlı ısıtan küçük fırın.",
+"es": "Horno pequeño que calienta la comida muy rápido.",
+"pt": "Forno pequeno que esquenta a comida bem rápido.",
+"de": "Kleiner Ofen, der Essen sehr schnell erwärmt.",
+"ru": "Маленькая печь, быстро греющая еду.",
+"uk": "Маленька піч, що швидко гріє їжу."
+},
+"e": "📡",
+"c": "home"
+},
+{
+"id": "a2-vacuum-cleaner",
+"w": "vacuum cleaner",
+"ipa": "ˈvæk.jum ˌkli.nər",
+"pos": "n",
+"lvl": "A2",
+"def": "A machine that cleans floors by sucking up dirt.",
+"ex": "The vacuum cleaner is very loud.",
+"m": {
+"tr": "elektrikli süpürge",
+"es": "aspiradora",
+"pt": "aspirador de pó",
+"de": "Staubsauger",
+"ru": "пылесос",
+"uk": "пилосос"
+},
+"d": {
+"tr": "Kiri emerek yerleri temizleyen makine.",
+"es": "Máquina que limpia el suelo aspirando la suciedad.",
+"pt": "Máquina que limpa o chão sugando a sujeira.",
+"de": "Maschine, die den Boden durch Saugen reinigt.",
+"ru": "Машина, которая всасывает пыль с пола.",
+"uk": "Машина, що всмоктує пил із підлоги."
+},
+"e": "🧹",
+"c": "home"
+},
+{
+"id": "a2-light-switch",
+"w": "light switch",
+"ipa": "ˈlaɪt ˌswɪtʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "A small button on the wall that turns the light on and off.",
+"ex": "The light switch is next to the door.",
+"m": {
+"tr": "ışık düğmesi",
+"es": "interruptor de la luz",
+"pt": "interruptor de luz",
+"de": "Lichtschalter",
+"ru": "выключатель",
+"uk": "вимикач"
+},
+"d": {
+"tr": "Duvarda ışığı açıp kapayan küçük düğme.",
+"es": "Botón pequeño en la pared que enciende y apaga la luz.",
+"pt": "Botão na parede que acende e apaga a luz.",
+"de": "Kleiner Knopf an der Wand für das Licht.",
+"ru": "Кнопка на стене для включения света.",
+"uk": "Кнопка на стіні для вмикання світла."
+},
+"e": "💡",
+"c": "home"
+},
+{
+"id": "a2-doormat",
+"w": "doormat",
+"ipa": "ˈdɔr.mæt",
+"pos": "n",
+"lvl": "A2",
+"def": "A small mat outside a door where you clean your shoes.",
+"ex": "The key is under the doormat.",
+"m": {
+"tr": "paspas",
+"es": "felpudo",
+"pt": "capacho",
+"de": "Fußmatte",
+"ru": "коврик у двери",
+"uk": "килимок біля дверей"
+},
+"d": {
+"tr": "Ayakkabını temizlediğin kapı önündeki küçük paspas.",
+"es": "Alfombra pequeña ante la puerta para limpiar los zapatos.",
+"pt": "Tapete pequeno na porta para limpar os sapatos.",
+"de": "Kleine Matte vor der Tür für die Schuhe.",
+"ru": "Коврик перед дверью для обуви.",
+"uk": "Килимок перед дверима для взуття."
+},
+"e": "🟫",
+"c": "home"
+},
+{
+"id": "a2-shed",
+"w": "shed",
+"ipa": "ʃed",
+"pos": "n",
+"lvl": "A2",
+"def": "A small wooden building in a garden for keeping tools.",
+"ex": "The bikes are in the shed.",
+"m": {
+"tr": "kulübe (bahçe)",
+"es": "cobertizo",
+"pt": "galpão, depósito",
+"de": "Schuppen",
+"ru": "сарай",
+"uk": "сарай"
+},
+"d": {
+"tr": "Bahçede alet koymak için küçük ahşap yapı.",
+"es": "Pequeña construcción de madera en el jardín para herramientas.",
+"pt": "Pequena construção de madeira no quintal para ferramentas.",
+"de": "Kleines Holzhaus im Garten für Werkzeug.",
+"ru": "Небольшая деревянная постройка для инструментов.",
+"uk": "Невелика дерев'яна будівля для інструментів."
+},
+"e": "🛖",
+"c": "home"
 }
 ]
