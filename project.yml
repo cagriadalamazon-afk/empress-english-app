@@ -39,6 +39,9 @@ targets:
       - sdk: Speech.framework
       - sdk: AVFoundation.framework
       - sdk: StoreKit.framework
+      - sdk: Vision.framework
+      - sdk: Translation.framework
+        weak: true
       - sdk: WidgetKit.framework
 
   EmpressWidget:

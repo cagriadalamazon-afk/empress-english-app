@@ -254,6 +254,7 @@ struct PracticeMapView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
+                reviewCard
                 HStack(spacing: 12) {
                     NavigationLink {
                         if progress.mistakeDeck.isEmpty {
@@ -278,6 +279,31 @@ struct PracticeMapView: View {
         .navigationBarTitleDisplayMode(.inline)
         .appToolbar()
         .sheet(isPresented: $showPaywall) { PaywallView() }
+    }
+
+    /// Spaced repetition: words that are due again today.
+    private var reviewCard: some View {
+        let due = progress.reviewDeck()
+        return NavigationLink {
+            if due.isEmpty {
+                EmptyDeckView(message: language.t("practice.noReview"))
+            } else {
+                QuizRunView(title: language.t("practice.review"), words: due)
+            }
+        } label: {
+            HStack(spacing: 14) {
+                Image(systemName: "clock.arrow.circlepath").font(.title).foregroundStyle(Theme.background)
+                    .frame(width: 52, height: 52).background(Theme.amber, in: Circle())
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(language.t("practice.review")).font(.headline).foregroundStyle(Theme.cream)
+                    Text(due.isEmpty ? language.t("practice.reviewNone") : language.t("practice.reviewCount", due.count))
+                        .font(.subheadline).foregroundStyle(due.isEmpty ? Theme.muted : Theme.amber)
+                }
+                Spacer()
+                Image(systemName: "chevron.right").foregroundStyle(Theme.muted)
+            }
+            .cardStyle()
+        }
     }
 
     private func deckTile(icon: String, title: String, count: Int) -> some View {

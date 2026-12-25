@@ -45,6 +45,8 @@
 	<true/>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
+	<key>NSCameraUsageDescription</key>
+	<string>Empress Words looks at your photo to show the English words for the things in it.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Empress Words listens when you say a word, so it can check your pronunciation.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>

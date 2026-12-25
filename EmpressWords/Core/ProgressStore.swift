@@ -49,6 +49,10 @@ final class ProgressStore: ObservableObject {
     /// TestFlight-only switch that unlocks everything without a purchase.
     @Published var testerUnlock: Bool { didSet { defaults.set(testerUnlock, forKey: Key.testerUnlock) } }
 
+    /// Spaced repetition: word id → box (0…5) and the time it is due again.
+    @Published private(set) var reviewBox: [String: Int] { didSet { defaults.set(reviewBox, forKey: "ee.reviewBox") } }
+    @Published private(set) var reviewDue: [String: Double] { didSet { defaults.set(reviewDue, forKey: "ee.reviewDue") } }
+
     private var lastActiveDay: String? { didSet { defaults.set(lastActiveDay, forKey: Key.lastDay) } }
     private let defaults: UserDefaults
 
@@ -68,6 +72,8 @@ final class ProgressStore: ObservableObject {
         slowVoice = defaults.bool(forKey: Key.slowVoice)
         soundEffects = defaults.object(forKey: Feedback.soundsKey) as? Bool ?? true
         autoPlay = defaults.object(forKey: "ee.autoPlay") as? Bool ?? true
+        reviewBox = defaults.dictionary(forKey: "ee.reviewBox") as? [String: Int] ?? [:]
+        reviewDue = defaults.dictionary(forKey: "ee.reviewDue") as? [String: Double] ?? [:]
         #if DEBUG || TESTER_TOOLS
         // TestFlight builds start with everything unlocked; Settings → Tester can turn it off to test the paywall.
         testerUnlock = defaults.object(forKey: Key.testerUnlock) as? Bool ?? true
@@ -89,11 +95,32 @@ final class ProgressStore: ObservableObject {
     var savedDeck: [Word] { savedWords.compactMap(WordBank.word(id:)) }
     var mistakeDeck: [Word] { mistakes.compactMap(WordBank.word(id:)) }
 
+    /// Days until the next review for each box after a right answer.
+    static let reviewIntervals: [Double] = [1, 3, 7, 14, 30, 60]
+
+    /// Words whose review time has come, most overdue first.
+    func reviewDeck(now: Date = Date()) -> [Word] {
+        let time = now.timeIntervalSince1970
+        return reviewDue.filter { $0.value <= time }
+            .sorted { $0.value < $1.value }
+            .compactMap { WordBank.word(id: $0.key) }
+    }
+
+    /// Moves a word up a box after a right answer, back to the start after a wrong one.
+    func scheduleReview(_ word: Word, correct: Bool, now: Date = Date()) {
+        let box = correct ? min((reviewBox[word.id] ?? -1) + 1, Self.reviewIntervals.count - 1) : 0
+        reviewBox[word.id] = box
+        // A wrong answer comes back in ten minutes; a right one after the box's interval.
+        let delay = correct ? Self.reviewIntervals[box] * 86_400 : 600
+        reviewDue[word.id] = now.timeIntervalSince1970 + delay
+    }
+
     // MARK: Results
 
     /// Records a quiz or speaking result. A right answer clears the word from Mistakes.
     func record(_ word: Word, correct: Bool) {
         markActiveToday()
+        scheduleReview(word, correct: correct)
         if correct {
             knownWords.insert(word.id)
             mistakes.removeAll { $0 == word.id }
@@ -142,5 +169,6 @@ final class ProgressStore: ObservableObject {
     func resetProgress() {
         savedWords = []; mistakes = []; passedStages = []; knownWords = []; spokenWords = []
         dayStreak = 0; bestSpeakStreak = 0; lastActiveDay = nil
+        reviewBox = [:]; reviewDue = [:]
     }
 }

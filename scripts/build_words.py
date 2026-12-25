@@ -15,8 +15,19 @@ OUT = os.path.join(ROOT, "EmpressWords", "Resources", "Content")
 def slug(word):
     return re.sub(r"[^a-z0-9]+", "-", word.lower()).strip("-")
 
+def load_emoji():
+    emoji = {}
+    with open(os.path.join(SRC, "emoji.psv"), encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#"):
+                word, picture = line.split("|")
+                emoji[word.strip()] = picture.strip()
+    return emoji
+
 def main():
     os.makedirs(OUT, exist_ok=True)
+    emoji = load_emoji()
     total = 0
     for level in LEVELS:
         words = []
@@ -48,6 +59,9 @@ def main():
             if word["w"] not in defs:
                 sys.exit(f"defs/{level}.psv: missing definitions for '{word['w']}'")
             word["d"] = defs.pop(word["w"])
+            if word["w"] not in emoji:
+                sys.exit(f"emoji.psv: missing picture for '{word['w']}'")
+            word["e"] = emoji[word["w"]]
         if defs:
             sys.exit(f"defs/{level}.psv: unknown words {sorted(defs)}")
         with open(os.path.join(OUT, f"words_{level}.json"), "w", encoding="utf-8") as f:

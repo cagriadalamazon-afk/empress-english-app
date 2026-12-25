@@ -27,7 +27,7 @@ struct EmpressWordsApp: App {
 /// Tab selection and deep links from the widget (empresswords://word/<id>).
 @MainActor
 final class AppRouter: ObservableObject {
-    enum Tab: Hashable { case home, speak, practice, widgets }
+    enum Tab: Hashable { case home, speak, practice, picture, widgets }
     @Published var tab: Tab = .home
     @Published var focusWordID: String?
 
@@ -72,6 +72,9 @@ struct MainTabView: View {
             NavigationStack { PracticeMapView() }
                 .tabItem { Label(language.t("tab.practice"), systemImage: "book.fill") }
                 .tag(AppRouter.Tab.practice)
+            NavigationStack { PictureView() }
+                .tabItem { Label(language.t("tab.picture"), systemImage: "photo.fill") }
+                .tag(AppRouter.Tab.picture)
             NavigationStack { WidgetsGuideView() }
                 .tabItem { Label(language.t("tab.widgets"), systemImage: "square.grid.2x2.fill") }
                 .tag(AppRouter.Tab.widgets)

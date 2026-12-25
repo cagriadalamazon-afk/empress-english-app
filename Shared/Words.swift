@@ -70,6 +70,8 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
     let m: [String: String]
     /// Simple definition in each native language, keyed by NativeLanguage raw value.
     var d: [String: String]? = nil
+    /// Emoji picture for the picture cards.
+    var e: String? = nil
 
     var text: String { w }
 

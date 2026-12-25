@@ -1,2 +1,3 @@
+"NSCameraUsageDescription" = "Empress Words sieht sich dein Foto an, um die englischen Wörter dafür zu zeigen.";
 "NSMicrophoneUsageDescription" = "Empress Words hört zu, wenn du ein Wort sagst, um deine Aussprache zu prüfen.";
 "NSSpeechRecognitionUsageDescription" = "Empress Words wandelt dein gesprochenes Wort in Text um, um die Aussprache zu prüfen.";

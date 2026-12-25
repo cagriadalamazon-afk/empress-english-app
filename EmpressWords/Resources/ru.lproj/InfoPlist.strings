@@ -1,2 +1,3 @@
+"NSCameraUsageDescription" = "Empress Words смотрит фото, чтобы показать английские слова для предметов на нём.";
 "NSMicrophoneUsageDescription" = "Empress Words слушает, как ты произносишь слово, чтобы проверить произношение.";
 "NSSpeechRecognitionUsageDescription" = "Empress Words переводит произнесённое слово в текст, чтобы проверить произношение.";
