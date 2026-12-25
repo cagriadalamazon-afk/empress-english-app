@@ -2239,5 +2239,248 @@
 },
 "e": "🚆",
 "c": "city"
+},
+{
+"id": "b2-punctual",
+"w": "punctual",
+"ipa": "ˈpʌŋk.tʃu.əl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Arriving at the right time; not late.",
+"ex": "She is always punctual for meetings.",
+"m": {
+"tr": "dakik",
+"es": "puntual",
+"pt": "pontual",
+"de": "pünktlich",
+"ru": "пунктуальный",
+"uk": "пунктуальний"
+},
+"d": {
+"tr": "Doğru zamanda gelen; geç kalmayan.",
+"es": "Que llega a la hora correcta; no tarde.",
+"pt": "Que chega na hora certa; não atrasado.",
+"de": "Zur richtigen Zeit kommend; nicht zu spät.",
+"ru": "Приходящий вовремя; не опаздывающий.",
+"uk": "Який приходить вчасно; не запізнюється."
+},
+"e": "⏱️",
+"c": "routine"
+},
+{
+"id": "b2-unwind",
+"w": "unwind",
+"ipa": "ʌnˈwaɪnd",
+"pos": "v",
+"lvl": "B2",
+"def": "To relax after work or a stressful time.",
+"ex": "I read a book to unwind in the evening.",
+"m": {
+"tr": "kafa dinlemek",
+"es": "desconectar, relajarse",
+"pt": "relaxar",
+"de": "abschalten",
+"ru": "расслабиться",
+"uk": "розслабитися"
+},
+"d": {
+"tr": "İşten ya da stresli bir dönemden sonra rahatlamak.",
+"es": "Relajarte tras el trabajo o el estrés.",
+"pt": "Relaxar depois do trabalho ou do estresse.",
+"de": "Sich nach Arbeit oder Stress entspannen.",
+"ru": "Отдохнуть после работы или стресса.",
+"uk": "Відпочити після роботи чи стресу."
+},
+"e": "🛀",
+"c": "routine"
+},
+{
+"id": "b2-amateur",
+"w": "amateur",
+"ipa": "ˈæm.ə.tʃər",
+"pos": "adj",
+"lvl": "B2",
+"def": "Doing something for fun, not as a job.",
+"ex": "He is an amateur photographer.",
+"m": {
+"tr": "amatör",
+"es": "aficionado",
+"pt": "amador",
+"de": "Amateur-",
+"ru": "любительский",
+"uk": "аматорський"
+},
+"d": {
+"tr": "Bir şeyi iş olarak değil, zevk için yapan.",
+"es": "Que hace algo por gusto, no como trabajo.",
+"pt": "Que faz algo por prazer, não como profissão.",
+"de": "Etwas aus Spaß tuend, nicht beruflich.",
+"ru": "Занимающийся чем-то для удовольствия, не профессионально.",
+"uk": "Який займається чимось для задоволення, не професійно."
+},
+"e": "📷",
+"c": "hobbies"
+},
+{
+"id": "b2-enthusiast",
+"w": "enthusiast",
+"ipa": "ɪnˈθu.zi.æst",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who is very interested in an activity.",
+"ex": "He's a real car enthusiast.",
+"m": {
+"tr": "meraklı, tutkun",
+"es": "aficionado, entusiasta",
+"pt": "entusiasta",
+"de": "Liebhaber",
+"ru": "энтузиаст, любитель",
+"uk": "ентузіаст, любитель"
+},
+"d": {
+"tr": "Bir etkinlikle çok ilgilenen kişi.",
+"es": "Persona muy interesada en una actividad.",
+"pt": "Pessoa muito interessada numa atividade.",
+"de": "Person, die sich sehr für etwas begeistert.",
+"ru": "Человек, очень увлечённый каким-то занятием.",
+"uk": "Людина, дуже захоплена певним заняттям."
+},
+"e": "🤓",
+"c": "hobbies"
+},
+{
+"id": "b2-pastime",
+"w": "pastime",
+"ipa": "ˈpæs.taɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "Something you do in your free time for pleasure.",
+"ex": "Reading is my favourite pastime.",
+"m": {
+"tr": "boş zaman uğraşı",
+"es": "pasatiempo, entretenimiento",
+"pt": "passatempo favorito",
+"de": "Zeitvertreib",
+"ru": "времяпрепровождение",
+"uk": "дозвілля"
+},
+"d": {
+"tr": "Boş zamanında keyif için yaptığın şey.",
+"es": "Algo que haces en tu tiempo libre por placer.",
+"pt": "Algo que você faz no tempo livre por prazer.",
+"de": "Etwas, das man in der Freizeit zum Vergnügen tut.",
+"ru": "То, чем занимаешься в свободное время для удовольствия.",
+"uk": "Те, чим займаєшся у вільний час для задоволення."
+},
+"e": "🎯",
+"c": "hobbies"
+},
+{
+"id": "b2-recliner",
+"w": "recliner",
+"ipa": "rɪˈklaɪ.nər",
+"pos": "n",
+"lvl": "B2",
+"def": "A comfortable chair whose back can lean backwards.",
+"ex": "Dad watches TV in his recliner.",
+"m": {
+"tr": "yatar koltuk",
+"es": "sillón reclinable",
+"pt": "poltrona reclinável",
+"de": "Liegesessel",
+"ru": "кресло-реклайнер",
+"uk": "крісло-реклайнер"
+},
+"d": {
+"tr": "Arkası geriye yatabilen rahat koltuk.",
+"es": "Sillón cómodo con respaldo que se inclina hacia atrás.",
+"pt": "Poltrona confortável cujo encosto se inclina para trás.",
+"de": "Bequemer Sessel mit verstellbarer Lehne.",
+"ru": "Удобное кресло с откидной спинкой.",
+"uk": "Зручне крісло з відкидною спинкою."
+},
+"e": "🛋️",
+"c": "furniture"
+},
+{
+"id": "b2-opponent",
+"w": "opponent",
+"ipa": "əˈpoʊ.nənt",
+"pos": "n",
+"lvl": "B2",
+"def": "The person or team you play against.",
+"ex": "Her opponent was much stronger.",
+"m": {
+"tr": "rakip",
+"es": "rival, contrincante",
+"pt": "adversário",
+"de": "Gegner",
+"ru": "соперник",
+"uk": "суперник"
+},
+"d": {
+"tr": "Karşısında oynadığın kişi ya da takım.",
+"es": "La persona o equipo contra quien juegas.",
+"pt": "A pessoa ou time contra quem você joga.",
+"de": "Die Person oder Mannschaft, gegen die man spielt.",
+"ru": "Человек или команда, против которых играешь.",
+"uk": "Людина чи команда, проти якої граєш."
+},
+"e": "🤺",
+"c": "sports"
+},
+{
+"id": "b2-stamina",
+"w": "stamina",
+"ipa": "ˈstæm.ɪ.nə",
+"pos": "n",
+"lvl": "B2",
+"def": "The energy to do something physical for a long time.",
+"ex": "Marathon runners need a lot of stamina.",
+"m": {
+"tr": "dayanıklılık",
+"es": "resistencia",
+"pt": "resistência",
+"de": "Ausdauer",
+"ru": "выносливость",
+"uk": "витривалість"
+},
+"d": {
+"tr": "Uzun süre fiziksel bir şey yapma enerjisi.",
+"es": "Energía para hacer algo físico mucho tiempo.",
+"pt": "Energia para fazer algo físico por muito tempo.",
+"de": "Energie, lange körperlich aktiv zu sein.",
+"ru": "Сила долго выполнять физическую работу.",
+"uk": "Сила довго виконувати фізичну роботу."
+},
+"e": "🔋",
+"c": "sports"
+},
+{
+"id": "b2-surgeon",
+"w": "surgeon",
+"ipa": "ˈsɜr.dʒən",
+"pos": "n",
+"lvl": "B2",
+"def": "A doctor who does operations.",
+"ex": "The surgeon operated on his heart.",
+"m": {
+"tr": "cerrah",
+"es": "cirujano",
+"pt": "cirurgião",
+"de": "Chirurg",
+"ru": "хирург",
+"uk": "хірург"
+},
+"d": {
+"tr": "Ameliyat yapan doktor.",
+"es": "Médico que hace operaciones.",
+"pt": "Médico que faz cirurgias.",
+"de": "Arzt, der operiert.",
+"ru": "Врач, который делает операции.",
+"uk": "Лікар, який робить операції."
+},
+"e": "🩻",
+"c": "jobs"
 }
 ]

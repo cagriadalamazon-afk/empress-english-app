@@ -3292,5 +3292,32 @@
 },
 "e": "🚦",
 "c": "city"
+},
+{
+"id": "c1-upholstery",
+"w": "upholstery",
+"ipa": "ʌpˈhoʊl.stər.i",
+"pos": "n",
+"lvl": "C1",
+"def": "The soft cover and filling of chairs and sofas.",
+"ex": "The upholstery on this sofa is torn.",
+"m": {
+"tr": "döşeme",
+"es": "tapicería",
+"pt": "estofamento",
+"de": "Polsterung",
+"ru": "обивка",
+"uk": "оббивка"
+},
+"d": {
+"tr": "Koltuk ve kanepelerin yumuşak kaplaması ve dolgusu.",
+"es": "La tela y el relleno de sillas y sofás.",
+"pt": "O tecido e o enchimento de cadeiras e sofás.",
+"de": "Stoffbezug und Füllung von Stühlen und Sofas.",
+"ru": "Мягкое покрытие и наполнитель мебели.",
+"uk": "М'яке покриття й наповнювач меблів."
+},
+"e": "🧵",
+"c": "furniture"
 }
 ]

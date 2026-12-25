@@ -7639,5 +7639,734 @@
 },
 "e": "🥚",
 "c": "numbers"
+},
+{
+"id": "a2-weekday",
+"w": "weekday",
+"ipa": "ˈwik.deɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "Any day from Monday to Friday.",
+"ex": "I get up at six on weekdays.",
+"m": {
+"tr": "hafta içi",
+"es": "día laborable",
+"pt": "dia útil",
+"de": "Wochentag",
+"ru": "будний день",
+"uk": "будній день"
+},
+"d": {
+"tr": "Pazartesiden cumaya herhangi bir gün.",
+"es": "Cualquier día de lunes a viernes.",
+"pt": "Qualquer dia de segunda a sexta.",
+"de": "Jeder Tag von Montag bis Freitag.",
+"ru": "Любой день с понедельника по пятницу.",
+"uk": "Будь-який день із понеділка до п'ятниці."
+},
+"e": "🗓️",
+"c": "routine"
+},
+{
+"id": "a2-make-the-bed",
+"w": "make the bed",
+"ipa": "ˌmeɪk ðə ˈbed",
+"pos": "phr",
+"lvl": "A2",
+"def": "To tidy the sheets and covers on a bed.",
+"ex": "I make the bed every morning.",
+"m": {
+"tr": "yatağı toplamak",
+"es": "hacer la cama",
+"pt": "arrumar a cama",
+"de": "das Bett machen",
+"ru": "заправлять кровать",
+"uk": "застеляти ліжко"
+},
+"d": {
+"tr": "Yataktaki çarşafları ve örtüyü düzeltmek.",
+"es": "Ordenar las sábanas y la colcha de la cama.",
+"pt": "Arrumar os lençóis e a coberta da cama.",
+"de": "Laken und Decke auf dem Bett ordnen.",
+"ru": "Расправлять простыни и покрывало на кровати.",
+"uk": "Розправляти простирадла й покривало на ліжку."
+},
+"e": "🛏️",
+"c": "routine"
+},
+{
+"id": "a2-wash-up",
+"w": "wash up",
+"ipa": "ˌwɑʃ ˈʌp",
+"pos": "pv",
+"lvl": "A2",
+"def": "To wash the plates, cups and pans after a meal.",
+"ex": "I'll cook if you wash up.",
+"m": {
+"tr": "bulaşık yıkamak",
+"es": "fregar los platos",
+"pt": "lavar a louça",
+"de": "abwaschen",
+"ru": "мыть посуду",
+"uk": "мити посуд"
+},
+"d": {
+"tr": "Yemekten sonra tabakları, bardakları ve tencereleri yıkamak.",
+"es": "Lavar platos, tazas y ollas después de comer.",
+"pt": "Lavar pratos, copos e panelas depois da refeição.",
+"de": "Teller, Tassen und Töpfe nach dem Essen spülen.",
+"ru": "Мыть тарелки, чашки и кастрюли после еды.",
+"uk": "Мити тарілки, чашки й каструлі після їжі."
+},
+"e": "🍽️",
+"c": "routine"
+},
+{
+"id": "a2-do-the-dishes",
+"w": "do the dishes",
+"ipa": "ˌduː ðə ˈdɪʃ.ɪz",
+"pos": "phr",
+"lvl": "A2",
+"def": "To clean the plates and cups after eating.",
+"ex": "It's your turn to do the dishes.",
+"m": {
+"tr": "bulaşıkları yıkamak",
+"es": "lavar los platos",
+"pt": "lavar os pratos",
+"de": "Geschirr spülen",
+"ru": "помыть посуду",
+"uk": "помити посуд"
+},
+"d": {
+"tr": "Yemekten sonra tabak ve bardakları temizlemek.",
+"es": "Limpiar platos y tazas después de comer.",
+"pt": "Limpar pratos e copos depois de comer.",
+"de": "Teller und Tassen nach dem Essen sauber machen.",
+"ru": "Почистить тарелки и чашки после еды.",
+"uk": "Почистити тарілки й чашки після їжі."
+},
+"e": "🧽",
+"c": "routine"
+},
+{
+"id": "a2-iron",
+"w": "iron",
+"ipa": "ˈaɪ.ərn",
+"pos": "v",
+"lvl": "A2",
+"def": "To make clothes smooth with a hot iron.",
+"ex": "I iron my shirts on Sunday.",
+"m": {
+"tr": "ütülemek",
+"es": "planchar",
+"pt": "passar roupa",
+"de": "bügeln",
+"ru": "гладить (утюгом)",
+"uk": "прасувати"
+},
+"d": {
+"tr": "Giysileri sıcak ütüyle düzleştirmek.",
+"es": "Alisar la ropa con una plancha caliente.",
+"pt": "Alisar a roupa com um ferro quente.",
+"de": "Kleidung mit einem heißen Bügeleisen glätten.",
+"ru": "Разглаживать одежду горячим утюгом.",
+"uk": "Розгладжувати одяг гарячою праскою."
+},
+"e": "👔",
+"c": "routine"
+},
+{
+"id": "a2-painting",
+"w": "painting",
+"ipa": "ˈpeɪn.tɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Making pictures with paint.",
+"ex": "Painting helps me relax.",
+"m": {
+"tr": "resim yapma",
+"es": "pintura",
+"pt": "pintura",
+"de": "Malen",
+"ru": "живопись",
+"uk": "живопис"
+},
+"d": {
+"tr": "Boya ile resim yapmak.",
+"es": "Hacer cuadros con pintura.",
+"pt": "Fazer quadros com tinta.",
+"de": "Bilder mit Farbe machen.",
+"ru": "Создание картин красками.",
+"uk": "Створення картин фарбами."
+},
+"e": "🖌️",
+"c": "hobbies"
+},
+{
+"id": "a2-gardening",
+"w": "gardening",
+"ipa": "ˈɡɑr.dən.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Growing flowers and vegetables as a hobby.",
+"ex": "My mother loves gardening.",
+"m": {
+"tr": "bahçecilik",
+"es": "jardinería",
+"pt": "jardinagem",
+"de": "Gartenarbeit",
+"ru": "садоводство",
+"uk": "садівництво"
+},
+"d": {
+"tr": "Hobi olarak çiçek ve sebze yetiştirmek.",
+"es": "Cultivar flores y verduras como afición.",
+"pt": "Cultivar flores e verduras como hobby.",
+"de": "Als Hobby Blumen und Gemüse ziehen.",
+"ru": "Выращивание цветов и овощей как хобби.",
+"uk": "Вирощування квітів і овочів як хобі."
+},
+"e": "🌻",
+"c": "hobbies"
+},
+{
+"id": "a2-hiking",
+"w": "hiking",
+"ipa": "ˈhaɪ.kɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Going for long walks in the countryside or mountains.",
+"ex": "We go hiking every weekend.",
+"m": {
+"tr": "doğa yürüyüşü",
+"es": "senderismo",
+"pt": "trilha, caminhada",
+"de": "Wandern",
+"ru": "пеший туризм",
+"uk": "піший туризм"
+},
+"d": {
+"tr": "Kırsalda ya da dağlarda uzun yürüyüşler yapmak.",
+"es": "Dar largos paseos por el campo o la montaña.",
+"pt": "Fazer longas caminhadas no campo ou na montanha.",
+"de": "Lange Spaziergänge auf dem Land oder in den Bergen.",
+"ru": "Долгие прогулки по природе или горам.",
+"uk": "Довгі прогулянки природою чи горами."
+},
+"e": "🥾",
+"c": "hobbies"
+},
+{
+"id": "a2-fishing",
+"w": "fishing",
+"ipa": "ˈfɪʃ.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Trying to catch fish as a hobby.",
+"ex": "My grandfather goes fishing on Sundays.",
+"m": {
+"tr": "balık tutma",
+"es": "pesca",
+"pt": "pesca",
+"de": "Angeln",
+"ru": "рыбалка",
+"uk": "риболовля"
+},
+"d": {
+"tr": "Hobi olarak balık yakalamaya çalışmak.",
+"es": "Intentar pescar como afición.",
+"pt": "Tentar pegar peixes como hobby.",
+"de": "Als Hobby Fische fangen.",
+"ru": "Ловля рыбы как хобби.",
+"uk": "Ловіння риби як хобі."
+},
+"e": "🎣",
+"c": "hobbies"
+},
+{
+"id": "a2-baking",
+"w": "baking",
+"ipa": "ˈbeɪ.kɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Making bread or cakes in an oven.",
+"ex": "Baking is my favourite weekend activity.",
+"m": {
+"tr": "hamur işi yapma",
+"es": "repostería",
+"pt": "confeitaria, fazer bolos",
+"de": "Backen",
+"ru": "выпечка",
+"uk": "випікання"
+},
+"d": {
+"tr": "Fırında ekmek ya da kek yapmak.",
+"es": "Hacer pan o pasteles en el horno.",
+"pt": "Fazer pão ou bolo no forno.",
+"de": "Brot oder Kuchen im Ofen machen.",
+"ru": "Приготовление хлеба или пирогов в духовке.",
+"uk": "Приготування хліба чи пирогів у духовці."
+},
+"e": "🧁",
+"c": "hobbies"
+},
+{
+"id": "a2-drawing",
+"w": "drawing",
+"ipa": "ˈdrɔ.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Making pictures with a pencil or pen.",
+"ex": "He is very good at drawing.",
+"m": {
+"tr": "çizim",
+"es": "dibujo",
+"pt": "desenho",
+"de": "Zeichnen",
+"ru": "рисование",
+"uk": "малювання"
+},
+"d": {
+"tr": "Kurşun kalem ya da kalemle resim yapmak.",
+"es": "Hacer dibujos con lápiz o bolígrafo.",
+"pt": "Fazer desenhos com lápis ou caneta.",
+"de": "Bilder mit Bleistift oder Stift machen.",
+"ru": "Создание рисунков карандашом или ручкой.",
+"uk": "Створення малюнків олівцем чи ручкою."
+},
+"e": "✏️",
+"c": "hobbies"
+},
+{
+"id": "a2-board-game",
+"w": "board game",
+"ipa": "ˈbɔrd ˌɡeɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "A game played on a board, like chess.",
+"ex": "We play board games on Friday nights.",
+"m": {
+"tr": "masa oyunu",
+"es": "juego de mesa",
+"pt": "jogo de tabuleiro",
+"de": "Brettspiel",
+"ru": "настольная игра",
+"uk": "настільна гра"
+},
+"d": {
+"tr": "Satranç gibi bir tahta üzerinde oynanan oyun.",
+"es": "Juego que se juega sobre un tablero, como el ajedrez.",
+"pt": "Jogo jogado num tabuleiro, como xadrez.",
+"de": "Spiel auf einem Brett, wie Schach.",
+"ru": "Игра на доске, как шахматы.",
+"uk": "Гра на дошці, як шахи."
+},
+"e": "🎲",
+"c": "hobbies"
+},
+{
+"id": "a2-yoga",
+"w": "yoga",
+"ipa": "ˈjoʊ.ɡə",
+"pos": "n",
+"lvl": "A2",
+"def": "Exercises for the body and mind, with breathing and stretching.",
+"ex": "I do yoga every morning.",
+"m": {
+"tr": "yoga",
+"es": "yoga",
+"pt": "ioga",
+"de": "Yoga",
+"ru": "йога",
+"uk": "йога"
+},
+"d": {
+"tr": "Nefes ve esneme içeren beden ve zihin egzersizleri.",
+"es": "Ejercicios para cuerpo y mente con respiración y estiramientos.",
+"pt": "Exercícios para corpo e mente com respiração e alongamento.",
+"de": "Übungen für Körper und Geist mit Atmen und Dehnen.",
+"ru": "Упражнения для тела и ума с дыханием и растяжкой.",
+"uk": "Вправи для тіла й розуму з диханням і розтяжкою."
+},
+"e": "🧘",
+"c": "hobbies"
+},
+{
+"id": "a2-bookcase",
+"w": "bookcase",
+"ipa": "ˈbʊk.keɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "Furniture with shelves for books.",
+"ex": "The bookcase is full of novels.",
+"m": {
+"tr": "kitaplık",
+"es": "librería, estantería",
+"pt": "estante de livros",
+"de": "Bücherregal",
+"ru": "книжный шкаф",
+"uk": "книжкова шафа"
+},
+"d": {
+"tr": "Kitaplar için rafları olan mobilya.",
+"es": "Mueble con estantes para libros.",
+"pt": "Móvel com prateleiras para livros.",
+"de": "Möbel mit Fächern für Bücher.",
+"ru": "Мебель с полками для книг.",
+"uk": "Меблі з полицями для книжок."
+},
+"e": "📚",
+"c": "furniture"
+},
+{
+"id": "a2-armchair",
+"w": "armchair",
+"ipa": "ˈɑrm.tʃer",
+"pos": "n",
+"lvl": "A2",
+"def": "A comfortable chair with sides for your arms.",
+"ex": "Grandpa sleeps in his armchair.",
+"m": {
+"tr": "koltuk",
+"es": "sillón",
+"pt": "poltrona",
+"de": "Sessel",
+"ru": "кресло",
+"uk": "крісло"
+},
+"d": {
+"tr": "Kolların için yanları olan rahat sandalye.",
+"es": "Silla cómoda con brazos.",
+"pt": "Cadeira confortável com braços.",
+"de": "Bequemer Stuhl mit Armlehnen.",
+"ru": "Удобный стул с подлокотниками.",
+"uk": "Зручний стілець із підлокітниками."
+},
+"e": "💺",
+"c": "furniture"
+},
+{
+"id": "a2-drawer",
+"w": "drawer",
+"ipa": "drɔr",
+"pos": "n",
+"lvl": "A2",
+"def": "A box in a piece of furniture that slides in and out.",
+"ex": "The spoons are in the top drawer.",
+"m": {
+"tr": "çekmece",
+"es": "cajón",
+"pt": "gaveta",
+"de": "Schublade",
+"ru": "ящик (выдвижной)",
+"uk": "шухляда"
+},
+"d": {
+"tr": "Mobilyada içeri dışarı kayan kutu.",
+"es": "Caja de un mueble que entra y sale.",
+"pt": "Caixa de um móvel que desliza para dentro e para fora.",
+"de": "Kasten in einem Möbel, der sich herausziehen lässt.",
+"ru": "Выдвижная коробка в мебели.",
+"uk": "Висувна коробка в меблях."
+},
+"e": "🗃️",
+"c": "furniture"
+},
+{
+"id": "a2-bedside-table",
+"w": "bedside table",
+"ipa": "ˈbed.saɪd ˌteɪ.bəl",
+"pos": "n",
+"lvl": "A2",
+"def": "A small table next to a bed.",
+"ex": "My phone is on the bedside table.",
+"m": {
+"tr": "komodin",
+"es": "mesita de noche",
+"pt": "criado-mudo",
+"de": "Nachttisch",
+"ru": "прикроватная тумбочка",
+"uk": "приліжкова тумбочка"
+},
+"d": {
+"tr": "Yatağın yanındaki küçük masa.",
+"es": "Mesa pequeña junto a la cama.",
+"pt": "Mesa pequena ao lado da cama.",
+"de": "Kleiner Tisch neben dem Bett.",
+"ru": "Небольшой столик у кровати.",
+"uk": "Невеликий столик біля ліжка."
+},
+"e": "🛏️",
+"c": "furniture"
+},
+{
+"id": "a2-dining-table",
+"w": "dining table",
+"ipa": "ˈdaɪ.nɪŋ ˌteɪ.bəl",
+"pos": "n",
+"lvl": "A2",
+"def": "A table where you eat meals.",
+"ex": "Our dining table seats eight people.",
+"m": {
+"tr": "yemek masası",
+"es": "mesa de comedor",
+"pt": "mesa de jantar",
+"de": "Esstisch",
+"ru": "обеденный стол",
+"uk": "обідній стіл"
+},
+"d": {
+"tr": "Yemek yediğin masa.",
+"es": "Mesa donde comes.",
+"pt": "Mesa onde você come.",
+"de": "Tisch, an dem man isst.",
+"ru": "Стол, за которым едят.",
+"uk": "Стіл, за яким їдять."
+},
+"e": "🍽️",
+"c": "furniture"
+},
+{
+"id": "a2-stadium",
+"w": "stadium",
+"ipa": "ˈsteɪ.di.əm",
+"pos": "n",
+"lvl": "A2",
+"def": "A large place where people watch sports.",
+"ex": "The stadium was full for the final.",
+"m": {
+"tr": "stadyum",
+"es": "estadio",
+"pt": "estádio",
+"de": "Stadion",
+"ru": "стадион",
+"uk": "стадіон"
+},
+"d": {
+"tr": "İnsanların spor izlediği büyük yer.",
+"es": "Lugar grande donde se ven deportes.",
+"pt": "Lugar grande onde se assistem esportes.",
+"de": "Großer Ort, an dem man Sport sieht.",
+"ru": "Большое место, где смотрят спорт.",
+"uk": "Велике місце, де дивляться спорт."
+},
+"e": "🏟️",
+"c": "sports"
+},
+{
+"id": "a2-score",
+"w": "score",
+"ipa": "skɔr",
+"pos": "v",
+"lvl": "A2",
+"def": "To get a point or goal in a game.",
+"ex": "He scored two goals.",
+"m": {
+"tr": "gol atmak, sayı yapmak",
+"es": "marcar",
+"pt": "marcar (gol)",
+"de": "ein Tor schießen",
+"ru": "забивать (гол)",
+"uk": "забивати (гол)"
+},
+"d": {
+"tr": "Bir oyunda sayı ya da gol kazanmak.",
+"es": "Conseguir un punto o gol en un juego.",
+"pt": "Fazer um ponto ou gol num jogo.",
+"de": "Einen Punkt oder ein Tor erzielen.",
+"ru": "Заработать очко или гол в игре.",
+"uk": "Здобути очко чи гол у грі."
+},
+"e": "🥅",
+"c": "sports"
+},
+{
+"id": "a2-lose",
+"w": "lose",
+"ipa": "luz",
+"pos": "v",
+"lvl": "A2",
+"def": "Not to win a game.",
+"ex": "We lost the match 2–1.",
+"m": {
+"tr": "kaybetmek",
+"es": "perder",
+"pt": "perder",
+"de": "verlieren",
+"ru": "проигрывать",
+"uk": "програвати"
+},
+"d": {
+"tr": "Bir oyunu kazanamamak.",
+"es": "No ganar un partido.",
+"pt": "Não vencer um jogo.",
+"de": "Ein Spiel nicht gewinnen.",
+"ru": "Не выиграть игру.",
+"uk": "Не виграти гру."
+},
+"e": "😞",
+"c": "sports"
+},
+{
+"id": "a2-volleyball",
+"w": "volleyball",
+"ipa": "ˈvɑl.i.bɔl",
+"pos": "n",
+"lvl": "A2",
+"def": "A game where teams hit a ball over a high net with their hands.",
+"ex": "We play volleyball on the beach.",
+"m": {
+"tr": "voleybol",
+"es": "voleibol",
+"pt": "vôlei",
+"de": "Volleyball",
+"ru": "волейбол",
+"uk": "волейбол"
+},
+"d": {
+"tr": "Takımların topu elle yüksek filenin üstünden vurduğu oyun.",
+"es": "Juego en el que se golpea un balón sobre una red alta con las manos.",
+"pt": "Jogo em que se bate a bola sobre uma rede alta com as mãos.",
+"de": "Spiel, bei dem man den Ball mit den Händen über ein hohes Netz schlägt.",
+"ru": "Игра, где мяч отбивают руками через высокую сетку.",
+"uk": "Гра, де м'яч відбивають руками через високу сітку."
+},
+"e": "🏐",
+"c": "sports"
+},
+{
+"id": "a2-cycling",
+"w": "cycling",
+"ipa": "ˈsaɪ.klɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Riding a bicycle as a sport or hobby.",
+"ex": "Cycling is good for your heart.",
+"m": {
+"tr": "bisiklet sürme",
+"es": "ciclismo",
+"pt": "ciclismo",
+"de": "Radfahren",
+"ru": "велоспорт",
+"uk": "велоспорт"
+},
+"d": {
+"tr": "Spor ya da hobi olarak bisiklet sürmek.",
+"es": "Montar en bicicleta como deporte.",
+"pt": "Andar de bicicleta como esporte.",
+"de": "Fahrradfahren als Sport oder Hobby.",
+"ru": "Езда на велосипеде как спорт.",
+"uk": "Їзда на велосипеді як спорт."
+},
+"e": "🚴",
+"c": "sports"
+},
+{
+"id": "a2-receptionist",
+"w": "receptionist",
+"ipa": "rɪˈsep.ʃən.ɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who welcomes visitors at a hotel or office.",
+"ex": "The receptionist gave us our room key.",
+"m": {
+"tr": "resepsiyonist",
+"es": "recepcionista",
+"pt": "recepcionista",
+"de": "Empfangsmitarbeiter",
+"ru": "администратор, ресепшионист",
+"uk": "адміністратор, рецепціоніст"
+},
+"d": {
+"tr": "Otelde ya da ofiste ziyaretçileri karşılayan kişi.",
+"es": "Persona que recibe a los visitantes en un hotel u oficina.",
+"pt": "Pessoa que recebe visitantes num hotel ou escritório.",
+"de": "Person, die Gäste in Hotel oder Büro empfängt.",
+"ru": "Человек, встречающий гостей в отеле или офисе.",
+"uk": "Людина, яка зустрічає гостей у готелі чи офісі."
+},
+"e": "🛎️",
+"c": "jobs"
+},
+{
+"id": "a2-vet",
+"w": "vet",
+"ipa": "vet",
+"pos": "n",
+"lvl": "A2",
+"def": "A doctor for animals.",
+"ex": "We took the dog to the vet.",
+"m": {
+"tr": "veteriner",
+"es": "veterinario",
+"pt": "veterinário",
+"de": "Tierarzt",
+"ru": "ветеринар",
+"uk": "ветеринар"
+},
+"d": {
+"tr": "Hayvanların doktoru.",
+"es": "Médico de animales.",
+"pt": "Médico de animais.",
+"de": "Arzt für Tiere.",
+"ru": "Врач для животных.",
+"uk": "Лікар для тварин."
+},
+"e": "🐾",
+"c": "jobs"
+},
+{
+"id": "a2-hairdresser",
+"w": "hairdresser",
+"ipa": "ˈher.dres.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who cuts and styles hair.",
+"ex": "My hairdresser is very good.",
+"m": {
+"tr": "kuaför",
+"es": "peluquero",
+"pt": "cabeleireiro",
+"de": "Friseur",
+"ru": "парикмахер",
+"uk": "перукар"
+},
+"d": {
+"tr": "Saç kesen ve şekillendiren kişi.",
+"es": "Persona que corta y peina el pelo.",
+"pt": "Pessoa que corta e penteia o cabelo.",
+"de": "Person, die Haare schneidet und frisiert.",
+"ru": "Человек, который стрижёт и укладывает волосы.",
+"uk": "Людина, яка стриже й укладає волосся."
+},
+"e": "💇‍♀️",
+"c": "jobs"
+},
+{
+"id": "a2-firefighter",
+"w": "firefighter",
+"ipa": "ˈfaɪr.faɪ.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person whose job is to stop fires.",
+"ex": "The firefighters saved the family.",
+"m": {
+"tr": "itfaiyeci",
+"es": "bombero",
+"pt": "bombeiro",
+"de": "Feuerwehrmann",
+"ru": "пожарный",
+"uk": "пожежник"
+},
+"d": {
+"tr": "İşi yangınları söndürmek olan kişi.",
+"es": "Persona cuyo trabajo es apagar incendios.",
+"pt": "Pessoa cujo trabalho é apagar incêndios.",
+"de": "Person, deren Aufgabe es ist, Brände zu löschen.",
+"ru": "Человек, который тушит пожары.",
+"uk": "Людина, яка гасить пожежі."
+},
+"e": "🧑‍🚒",
+"c": "jobs"
 }
 ]

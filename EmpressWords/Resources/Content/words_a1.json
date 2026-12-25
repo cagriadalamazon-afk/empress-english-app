@@ -6262,5 +6262,32 @@
 },
 "e": "🥉",
 "c": "numbers"
+},
+{
+"id": "a1-weekend",
+"w": "weekend",
+"ipa": "ˈwik.end",
+"pos": "n",
+"lvl": "A1",
+"def": "Saturday and Sunday.",
+"ex": "What are you doing this weekend?",
+"m": {
+"tr": "hafta sonu",
+"es": "fin de semana",
+"pt": "fim de semana",
+"de": "Wochenende",
+"ru": "выходные",
+"uk": "вихідні"
+},
+"d": {
+"tr": "Cumartesi ve pazar.",
+"es": "Sábado y domingo.",
+"pt": "Sábado e domingo.",
+"de": "Samstag und Sonntag.",
+"ru": "Суббота и воскресенье.",
+"uk": "Субота й неділя."
+},
+"e": "🛌",
+"c": "routine"
 }
 ]

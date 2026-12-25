@@ -4237,5 +4237,599 @@
 },
 "e": "🗼",
 "c": "city"
+},
+{
+"id": "b1-vacuum",
+"w": "vacuum",
+"ipa": "ˈvæk.jum",
+"pos": "v",
+"lvl": "B1",
+"def": "To clean the floor with a machine that sucks up dirt.",
+"ex": "I vacuum the living room twice a week.",
+"m": {
+"tr": "elektrik süpürgesiyle süpürmek",
+"es": "pasar la aspiradora",
+"pt": "aspirar",
+"de": "staubsaugen",
+"ru": "пылесосить",
+"uk": "пилососити"
+},
+"d": {
+"tr": "Yeri kiri emen bir makineyle temizlemek.",
+"es": "Limpiar el suelo con una máquina que aspira.",
+"pt": "Limpar o chão com uma máquina que aspira a sujeira.",
+"de": "Den Boden mit einer saugenden Maschine reinigen.",
+"ru": "Чистить пол машиной, которая всасывает пыль.",
+"uk": "Чистити підлогу машиною, що всмоктує пил."
+},
+"e": "🧹",
+"c": "routine"
+},
+{
+"id": "b1-chores",
+"w": "chores",
+"ipa": "tʃɔrz",
+"pos": "n",
+"lvl": "B1",
+"def": "Small jobs you do regularly at home.",
+"ex": "The children help with the chores.",
+"m": {
+"tr": "ev işleri",
+"es": "tareas de la casa",
+"pt": "tarefas domésticas",
+"de": "Hausarbeit",
+"ru": "домашние дела",
+"uk": "хатні справи"
+},
+"d": {
+"tr": "Evde düzenli yaptığın küçük işler.",
+"es": "Pequeños trabajos que haces en casa a menudo.",
+"pt": "Pequenas tarefas que você faz em casa com frequência.",
+"de": "Kleine Arbeiten, die man regelmäßig zu Hause macht.",
+"ru": "Мелкие дела, которые регулярно делают дома.",
+"uk": "Дрібні справи, які регулярно роблять удома."
+},
+"e": "🧺",
+"c": "routine"
+},
+{
+"id": "b1-schedule",
+"w": "schedule",
+"ipa": "ˈskedʒ.ul",
+"pos": "n",
+"lvl": "B1",
+"def": "A plan of what you will do and when.",
+"ex": "My schedule is very busy this week.",
+"m": {
+"tr": "program, takvim",
+"es": "agenda, horario",
+"pt": "agenda",
+"de": "Terminplan",
+"ru": "расписание, график",
+"uk": "розклад, графік"
+},
+"d": {
+"tr": "Ne zaman ne yapacağının planı.",
+"es": "Plan de lo que harás y cuándo.",
+"pt": "Plano do que você vai fazer e quando.",
+"de": "Plan, was man wann macht.",
+"ru": "План, что и когда ты будешь делать.",
+"uk": "План, що й коли ти робитимеш."
+},
+"e": "📋",
+"c": "routine"
+},
+{
+"id": "b1-oversleep",
+"w": "oversleep",
+"ipa": "ˌoʊ.vərˈslip",
+"pos": "v",
+"lvl": "B1",
+"def": "To sleep longer than you planned.",
+"ex": "I overslept and missed the bus.",
+"m": {
+"tr": "uyuya kalmak",
+"es": "quedarse dormido",
+"pt": "perder a hora",
+"de": "verschlafen",
+"ru": "проспать",
+"uk": "проспати"
+},
+"d": {
+"tr": "Planladığından daha uzun uyumak.",
+"es": "Dormir más de lo que pensabas.",
+"pt": "Dormir mais do que planejou.",
+"de": "Länger schlafen als geplant.",
+"ru": "Спать дольше, чем планировал.",
+"uk": "Спати довше, ніж планував."
+},
+"e": "😴",
+"c": "routine"
+},
+{
+"id": "b1-commute",
+"w": "commute",
+"ipa": "kəˈmjut",
+"pos": "v",
+"lvl": "B1",
+"def": "To travel regularly between home and work.",
+"ex": "I commute to work by train.",
+"m": {
+"tr": "işe gidip gelmek",
+"es": "desplazarse al trabajo",
+"pt": "ir e voltar do trabalho",
+"de": "pendeln",
+"ru": "ездить на работу",
+"uk": "їздити на роботу"
+},
+"d": {
+"tr": "Ev ile iş arasında düzenli yolculuk etmek.",
+"es": "Viajar a menudo entre casa y trabajo.",
+"pt": "Viajar regularmente entre casa e trabalho.",
+"de": "Regelmäßig zwischen Wohnung und Arbeit fahren.",
+"ru": "Регулярно ездить из дома на работу и обратно.",
+"uk": "Регулярно їздити з дому на роботу й назад."
+},
+"e": "🚇",
+"c": "routine"
+},
+{
+"id": "b1-knitting",
+"w": "knitting",
+"ipa": "ˈnɪt.ɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Making clothes from wool with two long needles.",
+"ex": "My grandmother taught me knitting.",
+"m": {
+"tr": "örgü örme",
+"es": "tejer, punto",
+"pt": "tricô",
+"de": "Stricken",
+"ru": "вязание",
+"uk": "в'язання"
+},
+"d": {
+"tr": "İki uzun şişle yünden giysi yapmak.",
+"es": "Hacer ropa de lana con dos agujas largas.",
+"pt": "Fazer roupas de lã com duas agulhas longas.",
+"de": "Mit zwei Nadeln Kleidung aus Wolle machen.",
+"ru": "Изготовление одежды из шерсти на спицах.",
+"uk": "Виготовлення одягу з вовни на спицях."
+},
+"e": "🧶",
+"c": "hobbies"
+},
+{
+"id": "b1-pottery",
+"w": "pottery",
+"ipa": "ˈpɑt.ər.i",
+"pos": "n",
+"lvl": "B1",
+"def": "Making pots and plates from clay.",
+"ex": "She takes a pottery class on Tuesdays.",
+"m": {
+"tr": "çömlekçilik",
+"es": "cerámica",
+"pt": "cerâmica",
+"de": "Töpfern",
+"ru": "гончарное дело",
+"uk": "гончарство"
+},
+"d": {
+"tr": "Kilden çanak ve tabak yapmak.",
+"es": "Hacer vasijas y platos de barro.",
+"pt": "Fazer potes e pratos de argila.",
+"de": "Töpfe und Teller aus Ton machen.",
+"ru": "Изготовление посуды из глины.",
+"uk": "Виготовлення посуду з глини."
+},
+"e": "🏺",
+"c": "hobbies"
+},
+{
+"id": "b1-cushion",
+"w": "cushion",
+"ipa": "ˈkʊʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A soft bag you put on a chair or sofa.",
+"ex": "There are three cushions on the sofa.",
+"m": {
+"tr": "minder, kırlent",
+"es": "cojín",
+"pt": "almofada",
+"de": "Kissen (Sofa)",
+"ru": "диванная подушка",
+"uk": "диванна подушка"
+},
+"d": {
+"tr": "Sandalyeye ya da kanepeye koyduğun yumuşak yastık.",
+"es": "Bolsa blanda que pones en una silla o sofá.",
+"pt": "Saco macio que você põe na cadeira ou sofá.",
+"de": "Weicher Beutel für Stuhl oder Sofa.",
+"ru": "Мягкая подушка для стула или дивана.",
+"uk": "М'яка подушка для стільця чи дивана."
+},
+"e": "🟪",
+"c": "furniture"
+},
+{
+"id": "b1-stool",
+"w": "stool",
+"ipa": "stul",
+"pos": "n",
+"lvl": "B1",
+"def": "A seat with no back or arms.",
+"ex": "We sat on stools at the bar.",
+"m": {
+"tr": "tabure",
+"es": "taburete",
+"pt": "banqueta",
+"de": "Hocker",
+"ru": "табурет",
+"uk": "табурет"
+},
+"d": {
+"tr": "Arkalığı ve kolçağı olmayan oturak.",
+"es": "Asiento sin respaldo ni brazos.",
+"pt": "Assento sem encosto nem braços.",
+"de": "Sitz ohne Lehne und Armlehnen.",
+"ru": "Сиденье без спинки и подлокотников.",
+"uk": "Сидіння без спинки й підлокітників."
+},
+"e": "🪑",
+"c": "furniture"
+},
+{
+"id": "b1-chest-of-drawers",
+"w": "chest of drawers",
+"ipa": "ˌtʃest əv ˈdrɔrz",
+"pos": "n",
+"lvl": "B1",
+"def": "Furniture with several drawers for clothes.",
+"ex": "Put your socks in the chest of drawers.",
+"m": {
+"tr": "şifonyer",
+"es": "cómoda",
+"pt": "cômoda",
+"de": "Kommode",
+"ru": "комод",
+"uk": "комод"
+},
+"d": {
+"tr": "Giysiler için birkaç çekmecesi olan mobilya.",
+"es": "Mueble con varios cajones para la ropa.",
+"pt": "Móvel com várias gavetas para roupas.",
+"de": "Möbel mit mehreren Schubladen für Kleidung.",
+"ru": "Мебель с несколькими ящиками для одежды.",
+"uk": "Меблі з кількома шухлядами для одягу."
+},
+"e": "🧰",
+"c": "furniture"
+},
+{
+"id": "b1-rug",
+"w": "rug",
+"ipa": "rʌɡ",
+"pos": "n",
+"lvl": "B1",
+"def": "A small carpet for part of a floor.",
+"ex": "There's a soft rug by the bed.",
+"m": {
+"tr": "küçük halı, kilim",
+"es": "alfombrilla",
+"pt": "tapetinho",
+"de": "Läufer, kleiner Teppich",
+"ru": "коврик",
+"uk": "килимок"
+},
+"d": {
+"tr": "Yerin bir kısmı için küçük halı.",
+"es": "Alfombra pequeña para parte del suelo.",
+"pt": "Tapete pequeno para parte do chão.",
+"de": "Kleiner Teppich für einen Teil des Bodens.",
+"ru": "Небольшой ковёр для части пола.",
+"uk": "Невеликий килим для частини підлоги."
+},
+"e": "🟫",
+"c": "furniture"
+},
+{
+"id": "b1-bunk-bed",
+"w": "bunk bed",
+"ipa": "ˈbʌŋk ˌbed",
+"pos": "n",
+"lvl": "B1",
+"def": "Two beds, one on top of the other.",
+"ex": "The boys sleep in bunk beds.",
+"m": {
+"tr": "ranza",
+"es": "litera",
+"pt": "beliche",
+"de": "Etagenbett",
+"ru": "двухъярусная кровать",
+"uk": "двоярусне ліжко"
+},
+"d": {
+"tr": "Biri diğerinin üstünde iki yatak.",
+"es": "Dos camas, una encima de otra.",
+"pt": "Duas camas, uma em cima da outra.",
+"de": "Zwei Betten übereinander.",
+"ru": "Две кровати, одна над другой.",
+"uk": "Два ліжка, одне над іншим."
+},
+"e": "🛌",
+"c": "furniture"
+},
+{
+"id": "b1-boxing",
+"w": "boxing",
+"ipa": "ˈbɑk.sɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "A sport where two people fight with big gloves.",
+"ex": "He trains in boxing three times a week.",
+"m": {
+"tr": "boks",
+"es": "boxeo",
+"pt": "boxe",
+"de": "Boxen",
+"ru": "бокс",
+"uk": "бокс"
+},
+"d": {
+"tr": "İki kişinin büyük eldivenlerle dövüştüğü spor.",
+"es": "Deporte en el que dos personas pelean con guantes.",
+"pt": "Esporte em que duas pessoas lutam com luvas.",
+"de": "Sport, bei dem zwei Menschen mit Handschuhen kämpfen.",
+"ru": "Спорт, где двое дерутся в больших перчатках.",
+"uk": "Спорт, де двоє б'ються у великих рукавицях."
+},
+"e": "🥊",
+"c": "sports"
+},
+{
+"id": "b1-referee",
+"w": "referee",
+"ipa": "ˌref.əˈri",
+"pos": "n",
+"lvl": "B1",
+"def": "The person who makes sure players follow the rules.",
+"ex": "The referee gave him a red card.",
+"m": {
+"tr": "hakem",
+"es": "árbitro",
+"pt": "árbitro",
+"de": "Schiedsrichter",
+"ru": "судья (спорт)",
+"uk": "суддя (спорт)"
+},
+"d": {
+"tr": "Oyuncuların kurallara uymasını sağlayan kişi.",
+"es": "Persona que controla que se sigan las reglas.",
+"pt": "Pessoa que garante que os jogadores sigam as regras.",
+"de": "Person, die auf die Regeln achtet.",
+"ru": "Человек, следящий за соблюдением правил.",
+"uk": "Людина, що стежить за дотриманням правил."
+},
+"e": "🧑‍⚖️",
+"c": "sports"
+},
+{
+"id": "b1-tournament",
+"w": "tournament",
+"ipa": "ˈtʊr.nə.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A competition with many games.",
+"ex": "Our team won the tennis tournament.",
+"m": {
+"tr": "turnuva",
+"es": "torneo",
+"pt": "torneio",
+"de": "Turnier",
+"ru": "турнир",
+"uk": "турнір"
+},
+"d": {
+"tr": "Pek çok maçtan oluşan yarışma.",
+"es": "Competición con muchos partidos.",
+"pt": "Competição com muitos jogos.",
+"de": "Wettbewerb mit vielen Spielen.",
+"ru": "Соревнование из многих игр.",
+"uk": "Змагання з багатьох ігор."
+},
+"e": "🏆",
+"c": "sports"
+},
+{
+"id": "b1-champion",
+"w": "champion",
+"ipa": "ˈtʃæm.pi.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "The winner of a competition.",
+"ex": "She is the national swimming champion.",
+"m": {
+"tr": "şampiyon",
+"es": "campeón",
+"pt": "campeão",
+"de": "Meister",
+"ru": "чемпион",
+"uk": "чемпіон"
+},
+"d": {
+"tr": "Bir yarışmanın kazananı.",
+"es": "El ganador de una competición.",
+"pt": "O vencedor de uma competição.",
+"de": "Der Gewinner eines Wettbewerbs.",
+"ru": "Победитель соревнования.",
+"uk": "Переможець змагання."
+},
+"e": "🏅",
+"c": "sports"
+},
+{
+"id": "b1-athlete",
+"w": "athlete",
+"ipa": "ˈæθ.lit",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who is good at sports, especially running and jumping.",
+"ex": "Olympic athletes train every day.",
+"m": {
+"tr": "atlet, sporcu",
+"es": "atleta",
+"pt": "atleta",
+"de": "Athlet",
+"ru": "спортсмен",
+"uk": "спортсмен"
+},
+"d": {
+"tr": "Sporda, özellikle koşu ve atlamada iyi olan kişi.",
+"es": "Persona buena en deportes, sobre todo correr y saltar.",
+"pt": "Pessoa boa em esportes, sobretudo correr e saltar.",
+"de": "Person, die gut im Sport ist, vor allem Laufen und Springen.",
+"ru": "Человек, хорошо занимающийся спортом.",
+"uk": "Людина, яка добре займається спортом."
+},
+"e": "🏃‍♀️",
+"c": "sports"
+},
+{
+"id": "b1-accountant",
+"w": "accountant",
+"ipa": "əˈkaʊn.tənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who keeps and checks money records.",
+"ex": "Our accountant does our taxes.",
+"m": {
+"tr": "muhasebeci",
+"es": "contable",
+"pt": "contador",
+"de": "Buchhalter",
+"ru": "бухгалтер",
+"uk": "бухгалтер"
+},
+"d": {
+"tr": "Para kayıtlarını tutan ve kontrol eden kişi.",
+"es": "Persona que lleva y revisa las cuentas.",
+"pt": "Pessoa que mantém e confere as contas.",
+"de": "Person, die Geldunterlagen führt und prüft.",
+"ru": "Человек, который ведёт и проверяет денежные записи.",
+"uk": "Людина, яка веде й перевіряє грошові записи."
+},
+"e": "📊",
+"c": "jobs"
+},
+{
+"id": "b1-architect",
+"w": "architect",
+"ipa": "ˈɑr.kɪ.tekt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who designs buildings.",
+"ex": "The architect showed us the plans.",
+"m": {
+"tr": "mimar",
+"es": "arquitecto",
+"pt": "arquiteto",
+"de": "Architekt",
+"ru": "архитектор",
+"uk": "архітектор"
+},
+"d": {
+"tr": "Bina tasarlayan kişi.",
+"es": "Persona que diseña edificios.",
+"pt": "Pessoa que projeta prédios.",
+"de": "Person, die Gebäude entwirft.",
+"ru": "Человек, который проектирует здания.",
+"uk": "Людина, яка проєктує будівлі."
+},
+"e": "📐",
+"c": "jobs"
+},
+{
+"id": "b1-plumber",
+"w": "plumber",
+"ipa": "ˈplʌm.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who fixes water pipes and toilets.",
+"ex": "Call a plumber, the pipe is leaking.",
+"m": {
+"tr": "tesisatçı",
+"es": "fontanero",
+"pt": "encanador",
+"de": "Klempner",
+"ru": "сантехник",
+"uk": "сантехнік"
+},
+"d": {
+"tr": "Su borularını ve tuvaletleri tamir eden kişi.",
+"es": "Persona que arregla tuberías y váteres.",
+"pt": "Pessoa que conserta canos e vasos sanitários.",
+"de": "Person, die Wasserrohre und Toiletten repariert.",
+"ru": "Человек, который чинит трубы и туалеты.",
+"uk": "Людина, яка ремонтує труби й туалети."
+},
+"e": "🪠",
+"c": "jobs"
+},
+{
+"id": "b1-electrician",
+"w": "electrician",
+"ipa": "ɪˌlekˈtrɪʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who fixes electric wires and lights.",
+"ex": "The electrician fixed the lights.",
+"m": {
+"tr": "elektrikçi",
+"es": "electricista",
+"pt": "eletricista",
+"de": "Elektriker",
+"ru": "электрик",
+"uk": "електрик"
+},
+"d": {
+"tr": "Elektrik kablolarını ve ışıkları tamir eden kişi.",
+"es": "Persona que arregla cables y luces.",
+"pt": "Pessoa que conserta fios e luzes.",
+"de": "Person, die Stromleitungen und Lampen repariert.",
+"ru": "Человек, который чинит проводку и свет.",
+"uk": "Людина, яка ремонтує проводку й світло."
+},
+"e": "💡",
+"c": "jobs"
+},
+{
+"id": "b1-journalist",
+"w": "journalist",
+"ipa": "ˈdʒɜr.nəl.ɪst",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who writes news for newspapers, TV or websites.",
+"ex": "The journalist asked the minister a question.",
+"m": {
+"tr": "gazeteci",
+"es": "periodista",
+"pt": "jornalista",
+"de": "Journalist",
+"ru": "журналист",
+"uk": "журналіст"
+},
+"d": {
+"tr": "Gazete, televizyon ya da internet için haber yazan kişi.",
+"es": "Persona que escribe noticias para periódicos o TV.",
+"pt": "Pessoa que escreve notícias para jornais ou TV.",
+"de": "Person, die Nachrichten für Zeitung, TV oder Web schreibt.",
+"ru": "Человек, который пишет новости для газет или ТВ.",
+"uk": "Людина, яка пише новини для газет чи ТБ."
+},
+"e": "📰",
+"c": "jobs"
 }
 ]
