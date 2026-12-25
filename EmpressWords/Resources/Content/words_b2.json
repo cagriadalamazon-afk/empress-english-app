@@ -3373,5 +3373,383 @@
 },
 "e": "🍺",
 "c": "trafficSafety"
+},
+{
+"id": "b2-validate",
+"w": "validate",
+"ipa": "ˈvæl.ɪ.deɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To stamp or scan your ticket before you travel.",
+"ex": "Validate your ticket before you get on.",
+"m": {
+"tr": "bileti okutmak, onaylatmak",
+"es": "validar",
+"pt": "validar",
+"de": "entwerten",
+"ru": "компостировать, валидировать",
+"uk": "компостувати, валідувати"
+},
+"d": {
+"tr": "Yolculuktan önce biletini damgalatmak ya da okutmak.",
+"es": "Sellar o escanear el billete antes de viajar.",
+"pt": "Carimbar ou passar o bilhete antes de viajar.",
+"de": "Die Fahrkarte vor der Fahrt stempeln oder scannen.",
+"ru": "Пробить или отсканировать билет перед поездкой.",
+"uk": "Пробити чи відсканувати квиток перед поїздкою."
+},
+"e": "✅",
+"c": "publicTransport"
+},
+{
+"id": "b2-off-peak",
+"w": "off-peak",
+"ipa": "ˌɔfˈpik",
+"pos": "adj",
+"lvl": "B2",
+"def": "At a time when fewer people travel and tickets are cheaper.",
+"ex": "Off-peak tickets are half price.",
+"m": {
+"tr": "yoğun olmayan saat",
+"es": "fuera de hora punta",
+"pt": "fora do horário de pico",
+"de": "außerhalb der Stoßzeit",
+"ru": "в непиковое время",
+"uk": "у непіковий час"
+},
+"d": {
+"tr": "Daha az insanın seyahat ettiği ve biletlerin ucuz olduğu zaman.",
+"es": "Cuando viaja menos gente y los billetes son más baratos.",
+"pt": "Quando menos gente viaja e os bilhetes são mais baratos.",
+"de": "Zu Zeiten mit weniger Fahrgästen und billigeren Fahrkarten.",
+"ru": "Когда ездит меньше людей и билеты дешевле.",
+"uk": "Коли їздить менше людей і квитки дешевші."
+},
+"e": "🌙",
+"c": "publicTransport"
+},
+{
+"id": "b2-carriage",
+"w": "carriage",
+"ipa": "ˈker.ɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "One of the separate parts of a train where people sit.",
+"ex": "Our seats are in carriage C.",
+"m": {
+"tr": "vagon",
+"es": "vagón",
+"pt": "vagão",
+"de": "Waggon",
+"ru": "вагон",
+"uk": "вагон"
+},
+"d": {
+"tr": "Trenin insanların oturduğu ayrı bölümlerinden biri.",
+"es": "Una de las partes del tren donde se sienta la gente.",
+"pt": "Uma das partes do trem onde as pessoas sentam.",
+"de": "Einer der Wagen eines Zuges, in dem man sitzt.",
+"ru": "Одна из частей поезда, где сидят люди.",
+"uk": "Одна з частин потяга, де сидять люди."
+},
+"e": "🚃",
+"c": "publicTransport"
+},
+{
+"id": "b2-extracurricular",
+"w": "extracurricular",
+"ipa": "ˌek.strə.kəˈrɪk.jə.lər",
+"pos": "adj",
+"lvl": "B2",
+"def": "Done at school but not part of normal lessons, like clubs or sports.",
+"ex": "She does a lot of extracurricular activities.",
+"m": {
+"tr": "ders dışı",
+"es": "extraescolar",
+"pt": "extracurricular",
+"de": "außerschulisch",
+"ru": "внеклассный",
+"uk": "позакласний"
+},
+"d": {
+"tr": "Okulda yapılan ama normal derslerin parçası olmayan.",
+"es": "Hecho en la escuela pero fuera de las clases normales.",
+"pt": "Feito na escola, mas fora das aulas normais.",
+"de": "In der Schule, aber außerhalb des Unterrichts.",
+"ru": "Проводимый в школе вне обычных уроков.",
+"uk": "Що проводиться в школі поза звичайними уроками."
+},
+"e": "🎭",
+"c": "atSchool"
+},
+{
+"id": "b2-suspension",
+"w": "suspension",
+"ipa": "səˈspen.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Not being allowed to come to school for a time as a punishment.",
+"ex": "Fighting can lead to suspension.",
+"m": {
+"tr": "uzaklaştırma cezası",
+"es": "expulsión temporal",
+"pt": "suspensão",
+"de": "Suspendierung",
+"ru": "временное отстранение от учёбы",
+"uk": "тимчасове відсторонення від навчання"
+},
+"d": {
+"tr": "Ceza olarak bir süre okula gelememek.",
+"es": "No poder ir a la escuela un tiempo como castigo.",
+"pt": "Não poder ir à escola por um tempo como castigo.",
+"de": "Zur Strafe eine Zeit nicht zur Schule kommen dürfen.",
+"ru": "Запрет ходить в школу на время в наказание.",
+"uk": "Заборона ходити до школи на певний час у покарання."
+},
+"e": "🚫",
+"c": "atSchool"
+},
+{
+"id": "b2-medical-history",
+"w": "medical history",
+"ipa": "ˈmed.ɪ.kəl ˌhɪs.tər.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A record of all your past illnesses and treatments.",
+"ex": "The doctor asked about my medical history.",
+"m": {
+"tr": "tıbbi geçmiş",
+"es": "historial médico",
+"pt": "histórico médico",
+"de": "Krankengeschichte",
+"ru": "история болезни",
+"uk": "історія хвороби"
+},
+"d": {
+"tr": "Geçmiş tüm hastalıklarının ve tedavilerinin kaydı.",
+"es": "Registro de tus enfermedades y tratamientos pasados.",
+"pt": "Registro de todas as suas doenças e tratamentos.",
+"de": "Aufzeichnung aller früheren Krankheiten und Behandlungen.",
+"ru": "Запись всех прошлых болезней и лечения.",
+"uk": "Запис усіх минулих хвороб і лікування."
+},
+"e": "🗂️",
+"c": "doctor"
+},
+{
+"id": "b2-follow-up",
+"w": "follow-up",
+"ipa": "ˈfɑl.oʊ.ʌp",
+"pos": "n",
+"lvl": "B2",
+"def": "A second visit to check how a treatment is going.",
+"ex": "Come back for a follow-up in two weeks.",
+"m": {
+"tr": "kontrol randevusu",
+"es": "revisión de seguimiento",
+"pt": "retorno (consulta)",
+"de": "Nachuntersuchung",
+"ru": "повторный приём",
+"uk": "повторний прийом"
+},
+"d": {
+"tr": "Tedavinin nasıl gittiğini görmek için ikinci ziyaret.",
+"es": "Segunda visita para ver cómo va el tratamiento.",
+"pt": "Segunda visita para ver como vai o tratamento.",
+"de": "Zweiter Besuch, um die Behandlung zu prüfen.",
+"ru": "Повторный визит для проверки лечения.",
+"uk": "Повторний візит для перевірки лікування."
+},
+"e": "🔁",
+"c": "doctor"
+},
+{
+"id": "b2-scan",
+"w": "scan",
+"ipa": "skæn",
+"pos": "n",
+"lvl": "B2",
+"def": "A medical test that makes pictures of the inside of your body.",
+"ex": "She had a scan of her brain.",
+"m": {
+"tr": "tarama (MR, tomografi)",
+"es": "escáner",
+"pt": "exame de imagem",
+"de": "Scan (MRT)",
+"ru": "томография, сканирование",
+"uk": "томографія, сканування"
+},
+"d": {
+"tr": "Vücudunun içinin resimlerini çeken tıbbi test.",
+"es": "Prueba médica que hace imágenes del interior del cuerpo.",
+"pt": "Exame que faz imagens do interior do corpo.",
+"de": "Untersuchung, die Bilder vom Körperinneren macht.",
+"ru": "Обследование, создающее снимки внутри тела.",
+"uk": "Обстеження, що створює знімки всередині тіла."
+},
+"e": "🖥️",
+"c": "doctor"
+},
+{
+"id": "b2-stethoscope",
+"w": "stethoscope",
+"ipa": "ˈsteθ.ə.skoʊp",
+"pos": "n",
+"lvl": "B2",
+"def": "The thing a doctor uses to listen to your heart.",
+"ex": "The doctor listened to my chest with a stethoscope.",
+"m": {
+"tr": "steteskop",
+"es": "estetoscopio",
+"pt": "estetoscópio",
+"de": "Stethoskop",
+"ru": "стетоскоп",
+"uk": "стетоскоп"
+},
+"d": {
+"tr": "Doktorun kalbini dinlemek için kullandığı alet.",
+"es": "Lo que usa el médico para escuchar el corazón.",
+"pt": "O que o médico usa para ouvir o coração.",
+"de": "Gerät, mit dem der Arzt das Herz abhört.",
+"ru": "Прибор, которым врач слушает сердце.",
+"uk": "Прилад, яким лікар слухає серце."
+},
+"e": "🩺",
+"c": "doctor"
+},
+{
+"id": "b2-dosage",
+"w": "dosage",
+"ipa": "ˈdoʊ.sɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "How much medicine to take and how often.",
+"ex": "The dosage for children is different.",
+"m": {
+"tr": "kullanım dozu",
+"es": "posología",
+"pt": "posologia",
+"de": "Dosierung",
+"ru": "дозировка",
+"uk": "дозування"
+},
+"d": {
+"tr": "Ne kadar ilaç alınacağı ve ne sıklıkla.",
+"es": "Cuánta medicina tomar y cada cuánto.",
+"pt": "Quanto remédio tomar e com que frequência.",
+"de": "Wie viel Medizin und wie oft.",
+"ru": "Сколько лекарства принимать и как часто.",
+"uk": "Скільки ліків приймати й як часто."
+},
+"e": "📏",
+"c": "pharmacy"
+},
+{
+"id": "b2-drowsy",
+"w": "drowsy",
+"ipa": "ˈdraʊ.zi",
+"pos": "adj",
+"lvl": "B2",
+"def": "Tired and wanting to sleep.",
+"ex": "This medicine may make you drowsy.",
+"m": {
+"tr": "uyuşuk, uykulu",
+"es": "somnoliento",
+"pt": "sonolento",
+"de": "schläfrig",
+"ru": "сонливый",
+"uk": "сонливий"
+},
+"d": {
+"tr": "Yorgun ve uyumak isteyen.",
+"es": "Cansado y con ganas de dormir.",
+"pt": "Cansado e com vontade de dormir.",
+"de": "Müde und schläfrig.",
+"ru": "Усталый и желающий спать.",
+"uk": "Втомлений і сонний."
+},
+"e": "😪",
+"c": "pharmacy"
+},
+{
+"id": "b2-antiseptic",
+"w": "antiseptic",
+"ipa": "ˌæn.tiˈsep.tɪk",
+"pos": "n",
+"lvl": "B2",
+"def": "A liquid or cream that cleans a cut and kills germs.",
+"ex": "Clean the cut with antiseptic.",
+"m": {
+"tr": "antiseptik",
+"es": "antiséptico",
+"pt": "antisséptico",
+"de": "Desinfektionsmittel",
+"ru": "антисептик",
+"uk": "антисептик"
+},
+"d": {
+"tr": "Bir kesiği temizleyen ve mikropları öldüren sıvı ya da krem.",
+"es": "Líquido o crema que limpia una herida y mata gérmenes.",
+"pt": "Líquido ou creme que limpa um corte e mata germes.",
+"de": "Flüssigkeit oder Creme, die Wunden reinigt.",
+"ru": "Жидкость или крем для очистки ран от микробов.",
+"uk": "Рідина чи крем для очищення ран від мікробів."
+},
+"e": "🧪",
+"c": "pharmacy"
+},
+{
+"id": "b2-prescription-charge",
+"w": "prescription charge",
+"ipa": "prɪˈskrɪp.ʃən ˌtʃɑrdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "The money you pay for medicine a doctor gives you.",
+"ex": "Children don't pay a prescription charge.",
+"m": {
+"tr": "ilaç katkı payı",
+"es": "copago de receta",
+"pt": "taxa da receita",
+"de": "Rezeptgebühr",
+"ru": "плата за рецептурное лекарство",
+"uk": "плата за рецептурні ліки"
+},
+"d": {
+"tr": "Doktorun yazdığı ilaç için ödediğin para.",
+"es": "Lo que pagas por la medicina que receta el médico.",
+"pt": "O que você paga pelo remédio receitado.",
+"de": "Was man für ein verschriebenes Medikament zahlt.",
+"ru": "Плата за лекарство по рецепту.",
+"uk": "Плата за ліки за рецептом."
+},
+"e": "💷",
+"c": "pharmacy"
+},
+{
+"id": "b2-lozenge",
+"w": "lozenge",
+"ipa": "ˈlɑz.ɪndʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "A sweet medicine you suck for a sore throat.",
+"ex": "Suck a lozenge for your sore throat.",
+"m": {
+"tr": "boğaz pastili",
+"es": "pastilla para la garganta",
+"pt": "pastilha para garganta",
+"de": "Lutschtablette",
+"ru": "пастилка от горла",
+"uk": "льодяник від горла"
+},
+"d": {
+"tr": "Boğaz ağrısı için emdiğin tatlı ilaç.",
+"es": "Medicina dulce que chupas para la garganta.",
+"pt": "Remédio doce que você chupa para a garganta.",
+"de": "Süße Medizin zum Lutschen bei Halsschmerzen.",
+"ru": "Сладкое лекарство для рассасывания при боли в горле.",
+"uk": "Солодкі ліки для розсмоктування при болю в горлі."
+},
+"e": "🍬",
+"c": "pharmacy"
 }
 ]

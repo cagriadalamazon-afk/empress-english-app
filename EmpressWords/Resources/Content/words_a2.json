@@ -9313,5 +9313,572 @@
 },
 "e": "🚗",
 "c": "trafficSafety"
+},
+{
+"id": "a2-tram",
+"w": "tram",
+"ipa": "træm",
+"pos": "n",
+"lvl": "A2",
+"def": "An electric vehicle that runs on rails in the street.",
+"ex": "Take the tram to the old town.",
+"m": {
+"tr": "tramvay",
+"es": "tranvía",
+"pt": "bonde",
+"de": "Straßenbahn",
+"ru": "трамвай",
+"uk": "трамвай"
+},
+"d": {
+"tr": "Sokakta raylar üzerinde giden elektrikli taşıt.",
+"es": "Vehículo eléctrico que va por raíles en la calle.",
+"pt": "Veículo elétrico que anda sobre trilhos na rua.",
+"de": "Elektrisches Fahrzeug auf Schienen in der Straße.",
+"ru": "Электрический транспорт на рельсах по улице.",
+"uk": "Електричний транспорт на рейках вулицею."
+},
+"e": "🚋",
+"c": "publicTransport"
+},
+{
+"id": "a2-metro",
+"w": "metro",
+"ipa": "ˈme.troʊ",
+"pos": "n",
+"lvl": "A2",
+"def": "A train system that runs under a city.",
+"ex": "The metro is the fastest way to get there.",
+"m": {
+"tr": "metro",
+"es": "metro",
+"pt": "metrô",
+"de": "U-Bahn",
+"ru": "метро",
+"uk": "метро"
+},
+"d": {
+"tr": "Şehrin altında çalışan tren sistemi.",
+"es": "Sistema de trenes que va bajo la ciudad.",
+"pt": "Sistema de trens que corre sob a cidade.",
+"de": "Zugsystem unter einer Stadt.",
+"ru": "Система поездов под городом.",
+"uk": "Система потягів під містом."
+},
+"e": "🚇",
+"c": "publicTransport"
+},
+{
+"id": "a2-single-ticket",
+"w": "single ticket",
+"ipa": "ˌsɪŋ.ɡəl ˈtɪk.ɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A ticket for a journey in one direction only.",
+"ex": "A single ticket to the airport, please.",
+"m": {
+"tr": "tek yön bileti",
+"es": "billete sencillo",
+"pt": "passagem só de ida",
+"de": "Einzelfahrschein",
+"ru": "билет в одну сторону",
+"uk": "квиток в один бік"
+},
+"d": {
+"tr": "Yalnızca tek yönlü yolculuk için bilet.",
+"es": "Billete para un viaje solo de ida.",
+"pt": "Passagem para uma viagem só de ida.",
+"de": "Fahrkarte nur für eine Richtung.",
+"ru": "Билет только в одну сторону.",
+"uk": "Квиток лише в один бік."
+},
+"e": "🎫",
+"c": "publicTransport"
+},
+{
+"id": "a2-ticket-machine",
+"w": "ticket machine",
+"ipa": "ˈtɪk.ɪt məˌʃin",
+"pos": "n",
+"lvl": "A2",
+"def": "A machine where you buy tickets.",
+"ex": "Buy your ticket at the ticket machine.",
+"m": {
+"tr": "bilet makinesi",
+"es": "máquina de billetes",
+"pt": "máquina de bilhetes",
+"de": "Fahrkartenautomat",
+"ru": "билетный автомат",
+"uk": "квитковий автомат"
+},
+"d": {
+"tr": "Bilet aldığın makine.",
+"es": "Máquina donde compras billetes.",
+"pt": "Máquina onde você compra bilhetes.",
+"de": "Automat, an dem man Fahrkarten kauft.",
+"ru": "Автомат, где покупают билеты.",
+"uk": "Автомат, де купують квитки."
+},
+"e": "🏧",
+"c": "publicTransport"
+},
+{
+"id": "a2-change-trains",
+"w": "change trains",
+"ipa": "ˌtʃeɪndʒ ˈtreɪnz",
+"pos": "phr",
+"lvl": "A2",
+"def": "To get off one train and get on another.",
+"ex": "You have to change trains in Ankara.",
+"m": {
+"tr": "aktarma yapmak (tren)",
+"es": "hacer transbordo",
+"pt": "fazer baldeação",
+"de": "umsteigen",
+"ru": "делать пересадку",
+"uk": "робити пересадку"
+},
+"d": {
+"tr": "Bir trenden inip diğerine binmek.",
+"es": "Bajar de un tren y subir a otro.",
+"pt": "Descer de um trem e pegar outro.",
+"de": "Aus einem Zug aus- und in einen anderen einsteigen.",
+"ru": "Выйти из одного поезда и сесть на другой.",
+"uk": "Вийти з одного потяга й сісти на інший."
+},
+"e": "🔁",
+"c": "publicTransport"
+},
+{
+"id": "a2-miss-the-bus",
+"w": "miss the bus",
+"ipa": "ˌmɪs ðə ˈbʌs",
+"pos": "phr",
+"lvl": "A2",
+"def": "To arrive too late to get on the bus.",
+"ex": "Hurry, or we'll miss the bus!",
+"m": {
+"tr": "otobüsü kaçırmak",
+"es": "perder el autobús",
+"pt": "perder o ônibus",
+"de": "den Bus verpassen",
+"ru": "опоздать на автобус",
+"uk": "запізнитися на автобус"
+},
+"d": {
+"tr": "Otobüse binemeyecek kadar geç kalmak.",
+"es": "Llegar demasiado tarde para subir al autobús.",
+"pt": "Chegar tarde demais para pegar o ônibus.",
+"de": "Zu spät kommen, um in den Bus zu steigen.",
+"ru": "Прийти слишком поздно, чтобы сесть в автобус.",
+"uk": "Прийти надто пізно, щоб сісти в автобус."
+},
+"e": "🏃‍♂️",
+"c": "publicTransport"
+},
+{
+"id": "a2-next-stop",
+"w": "next stop",
+"ipa": "ˌnekst ˈstɑp",
+"pos": "n",
+"lvl": "A2",
+"def": "The place where the bus or train will stop next.",
+"ex": "We get off at the next stop.",
+"m": {
+"tr": "sonraki durak",
+"es": "próxima parada",
+"pt": "próxima parada",
+"de": "nächste Haltestelle",
+"ru": "следующая остановка",
+"uk": "наступна зупинка"
+},
+"d": {
+"tr": "Otobüsün ya da trenin duracağı sonraki yer.",
+"es": "El próximo lugar donde parará el autobús o tren.",
+"pt": "O próximo lugar onde o ônibus ou trem vai parar.",
+"de": "Der nächste Halt des Busses oder Zuges.",
+"ru": "Место, где автобус или поезд остановится дальше.",
+"uk": "Місце, де автобус чи потяг зупиниться далі."
+},
+"e": "⏭️",
+"c": "publicTransport"
+},
+{
+"id": "a2-seat",
+"w": "seat",
+"ipa": "sit",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where you can sit, for example on a bus.",
+"ex": "Is this seat free?",
+"m": {
+"tr": "oturacak yer",
+"es": "asiento",
+"pt": "assento",
+"de": "Sitzplatz",
+"ru": "место (сидячее)",
+"uk": "місце (сидяче)"
+},
+"d": {
+"tr": "Örneğin otobüste oturabileceğin yer.",
+"es": "Sitio donde puedes sentarte, por ejemplo en el autobús.",
+"pt": "Lugar onde você pode sentar, por exemplo no ônibus.",
+"de": "Platz zum Sitzen, z. B. im Bus.",
+"ru": "Место, где можно сесть, например в автобусе.",
+"uk": "Місце, де можна сісти, наприклад в автобусі."
+},
+"e": "💺",
+"c": "publicTransport"
+},
+{
+"id": "a2-locker",
+"w": "locker",
+"ipa": "ˈlɑk.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A small cupboard with a lock where you keep your things.",
+"ex": "I left my books in my locker.",
+"m": {
+"tr": "dolap (kilitli)",
+"es": "taquilla",
+"pt": "armário (com cadeado)",
+"de": "Schließfach",
+"ru": "шкафчик",
+"uk": "шафка"
+},
+"d": {
+"tr": "Eşyalarını sakladığın kilitli küçük dolap.",
+"es": "Armario pequeño con cerradura para tus cosas.",
+"pt": "Pequeno armário com tranca para suas coisas.",
+"de": "Kleiner abschließbarer Schrank für deine Sachen.",
+"ru": "Маленький шкафчик с замком для вещей.",
+"uk": "Маленька шафка із замком для речей."
+},
+"e": "🔐",
+"c": "atSchool"
+},
+{
+"id": "a2-playground",
+"w": "playground",
+"ipa": "ˈpleɪ.ɡraʊnd",
+"pos": "n",
+"lvl": "A2",
+"def": "An outdoor area where children play.",
+"ex": "The children are in the playground.",
+"m": {
+"tr": "oyun bahçesi",
+"es": "patio de recreo",
+"pt": "pátio, parquinho",
+"de": "Schulhof, Spielplatz",
+"ru": "игровая площадка",
+"uk": "ігровий майданчик"
+},
+"d": {
+"tr": "Çocukların oynadığı açık alan.",
+"es": "Zona al aire libre donde juegan los niños.",
+"pt": "Área ao ar livre onde as crianças brincam.",
+"de": "Platz draußen, wo Kinder spielen.",
+"ru": "Площадка на улице, где играют дети.",
+"uk": "Майданчик надворі, де граються діти."
+},
+"e": "🛝",
+"c": "atSchool"
+},
+{
+"id": "a2-classmate",
+"w": "classmate",
+"ipa": "ˈklæs.meɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A person in the same class as you.",
+"ex": "My classmate helped me with maths.",
+"m": {
+"tr": "sınıf arkadaşı",
+"es": "compañero de clase",
+"pt": "colega de classe",
+"de": "Klassenkamerad",
+"ru": "одноклассник",
+"uk": "однокласник"
+},
+"d": {
+"tr": "Seninle aynı sınıfta olan kişi.",
+"es": "Persona de tu misma clase.",
+"pt": "Pessoa da sua turma.",
+"de": "Person in deiner Klasse.",
+"ru": "Человек из твоего класса.",
+"uk": "Людина з твого класу."
+},
+"e": "🧑‍🤝‍🧑",
+"c": "atSchool"
+},
+{
+"id": "a2-pencil-case",
+"w": "pencil case",
+"ipa": "ˈpen.səl ˌkeɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A small bag for pens and pencils.",
+"ex": "Have you got a ruler in your pencil case?",
+"m": {
+"tr": "kalem kutusu",
+"es": "estuche",
+"pt": "estojo",
+"de": "Federmäppchen",
+"ru": "пенал",
+"uk": "пенал"
+},
+"d": {
+"tr": "Kalemler için küçük çanta.",
+"es": "Bolsa pequeña para bolígrafos y lápices.",
+"pt": "Bolsinha para canetas e lápis.",
+"de": "Kleine Tasche für Stifte.",
+"ru": "Маленькая сумочка для ручек и карандашей.",
+"uk": "Маленька сумочка для ручок і олівців."
+},
+"e": "✏️",
+"c": "atSchool"
+},
+{
+"id": "a2-textbook",
+"w": "textbook",
+"ipa": "ˈtekst.bʊk",
+"pos": "n",
+"lvl": "A2",
+"def": "A book that students use to study a subject.",
+"ex": "Open your textbook at page 20.",
+"m": {
+"tr": "ders kitabı",
+"es": "libro de texto",
+"pt": "livro didático",
+"de": "Lehrbuch",
+"ru": "учебник",
+"uk": "підручник"
+},
+"d": {
+"tr": "Öğrencilerin bir dersi çalışmak için kullandığı kitap.",
+"es": "Libro que usan los alumnos para estudiar una asignatura.",
+"pt": "Livro que os alunos usam para estudar uma matéria.",
+"de": "Buch, mit dem Schüler ein Fach lernen.",
+"ru": "Книга, по которой ученики изучают предмет.",
+"uk": "Книга, за якою учні вивчають предмет."
+},
+"e": "📗",
+"c": "atSchool"
+},
+{
+"id": "a2-school-trip",
+"w": "school trip",
+"ipa": "ˈskul ˌtrɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "A visit to a place with your class and teachers.",
+"ex": "We went on a school trip to the museum.",
+"m": {
+"tr": "okul gezisi",
+"es": "excursión escolar",
+"pt": "passeio escolar",
+"de": "Klassenfahrt",
+"ru": "школьная экскурсия",
+"uk": "шкільна екскурсія"
+},
+"d": {
+"tr": "Sınıfınla ve öğretmenlerinle bir yere yapılan ziyaret.",
+"es": "Visita a un lugar con tu clase y profesores.",
+"pt": "Visita a um lugar com a turma e os professores.",
+"de": "Besuch eines Ortes mit Klasse und Lehrern.",
+"ru": "Поездка куда-то с классом и учителями.",
+"uk": "Поїздка кудись із класом і вчителями."
+},
+"e": "🚌",
+"c": "atSchool"
+},
+{
+"id": "a2-school-bus",
+"w": "school bus",
+"ipa": "ˈskul ˌbʌs",
+"pos": "n",
+"lvl": "A2",
+"def": "A bus that takes children to and from school.",
+"ex": "The school bus comes at 7:30.",
+"m": {
+"tr": "okul servisi",
+"es": "autobús escolar",
+"pt": "ônibus escolar",
+"de": "Schulbus",
+"ru": "школьный автобус",
+"uk": "шкільний автобус"
+},
+"d": {
+"tr": "Çocukları okula götürüp getiren otobüs.",
+"es": "Autobús que lleva a los niños a la escuela y de vuelta.",
+"pt": "Ônibus que leva as crianças à escola e de volta.",
+"de": "Bus, der Kinder zur Schule und zurück bringt.",
+"ru": "Автобус, возящий детей в школу и обратно.",
+"uk": "Автобус, що возить дітей до школи й назад."
+},
+"e": "🚌",
+"c": "atSchool"
+},
+{
+"id": "a2-pe",
+"w": "PE",
+"ipa": "ˌpiˈi",
+"pos": "n",
+"lvl": "A2",
+"def": "Physical education; sport lessons at school.",
+"ex": "We have PE on Wednesday.",
+"m": {
+"tr": "beden eğitimi",
+"es": "educación física",
+"pt": "educação física",
+"de": "Sportunterricht",
+"ru": "физкультура",
+"uk": "фізкультура"
+},
+"d": {
+"tr": "Okulda spor dersi.",
+"es": "Clases de deporte en la escuela.",
+"pt": "Aulas de esporte na escola.",
+"de": "Sportstunden in der Schule.",
+"ru": "Уроки спорта в школе.",
+"uk": "Уроки спорту в школі."
+},
+"e": "🤸",
+"c": "atSchool"
+},
+{
+"id": "a2-make-an-appointment",
+"w": "make an appointment",
+"ipa": "ˌmeɪk ən əˈpɔɪnt.mənt",
+"pos": "phr",
+"lvl": "A2",
+"def": "To arrange a time to see a doctor or other person.",
+"ex": "I'd like to make an appointment with the doctor.",
+"m": {
+"tr": "randevu almak",
+"es": "pedir cita",
+"pt": "marcar uma consulta",
+"de": "einen Termin vereinbaren",
+"ru": "записаться на приём",
+"uk": "записатися на прийом"
+},
+"d": {
+"tr": "Doktoru ya da başka birini görmek için zaman ayarlamak.",
+"es": "Acordar una hora para ver al médico.",
+"pt": "Combinar um horário para ver o médico.",
+"de": "Eine Zeit beim Arzt ausmachen.",
+"ru": "Договориться о времени приёма у врача.",
+"uk": "Домовитися про час прийому в лікаря."
+},
+"e": "📞",
+"c": "doctor"
+},
+{
+"id": "a2-tablet",
+"w": "tablet",
+"ipa": "ˈtæb.lət",
+"pos": "n",
+"lvl": "A2",
+"def": "A small, hard piece of medicine you swallow.",
+"ex": "Take two tablets with water.",
+"m": {
+"tr": "tablet (ilaç)",
+"es": "comprimido",
+"pt": "comprimido (remédio)",
+"de": "Tablette (Medizin)",
+"ru": "таблетка (лекарство)",
+"uk": "пігулка"
+},
+"d": {
+"tr": "Yuttuğun küçük, sert ilaç parçası.",
+"es": "Pieza pequeña y dura de medicina que tragas.",
+"pt": "Pequena peça dura de remédio que você engole.",
+"de": "Kleines festes Medikament zum Schlucken.",
+"ru": "Маленькое твёрдое лекарство, которое глотают.",
+"uk": "Маленька тверда пігулка, яку ковтають."
+},
+"e": "💊",
+"c": "pharmacy"
+},
+{
+"id": "a2-vitamins",
+"w": "vitamins",
+"ipa": "ˈvaɪ.tə.mɪnz",
+"pos": "n",
+"lvl": "A2",
+"def": "Things in food that your body needs to stay healthy.",
+"ex": "Oranges are full of vitamins.",
+"m": {
+"tr": "vitaminler",
+"es": "vitaminas",
+"pt": "vitaminas",
+"de": "Vitamine",
+"ru": "витамины",
+"uk": "вітаміни"
+},
+"d": {
+"tr": "Vücudunun sağlıklı kalmak için ihtiyaç duyduğu besin öğeleri.",
+"es": "Sustancias de la comida que el cuerpo necesita.",
+"pt": "Substâncias da comida de que o corpo precisa.",
+"de": "Stoffe im Essen, die der Körper braucht.",
+"ru": "Вещества в еде, нужные телу для здоровья.",
+"uk": "Речовини в їжі, потрібні тілу для здоров'я."
+},
+"e": "🍊",
+"c": "pharmacy"
+},
+{
+"id": "a2-bandage",
+"w": "bandage",
+"ipa": "ˈbæn.dɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "A long piece of cloth you wrap around an injury.",
+"ex": "The nurse put a bandage on my arm.",
+"m": {
+"tr": "sargı bezi",
+"es": "venda",
+"pt": "atadura",
+"de": "Verband",
+"ru": "бинт",
+"uk": "бинт"
+},
+"d": {
+"tr": "Yaranın etrafına sardığın uzun kumaş.",
+"es": "Tela larga que envuelves alrededor de una herida.",
+"pt": "Tecido longo enrolado numa ferida.",
+"de": "Langes Tuch, das man um eine Wunde wickelt.",
+"ru": "Длинная ткань для перевязки раны.",
+"uk": "Довга тканина для перев'язування рани."
+},
+"e": "🩹",
+"c": "pharmacy"
+},
+{
+"id": "a2-first-aid-kit",
+"w": "first aid kit",
+"ipa": "ˌfɜrst ˈeɪd ˌkɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A box with plasters, bandages and simple medicines.",
+"ex": "Keep a first aid kit in the car.",
+"m": {
+"tr": "ilk yardım çantası",
+"es": "botiquín",
+"pt": "kit de primeiros socorros",
+"de": "Verbandskasten",
+"ru": "аптечка",
+"uk": "аптечка"
+},
+"d": {
+"tr": "Yara bandı, sargı ve basit ilaçların olduğu kutu.",
+"es": "Caja con tiritas, vendas y medicinas básicas.",
+"pt": "Caixa com curativos, ataduras e remédios simples.",
+"de": "Kasten mit Pflastern, Verbänden und einfachen Medikamenten.",
+"ru": "Коробка с пластырями, бинтами и простыми лекарствами.",
+"uk": "Коробка з пластирами, бинтами й простими ліками."
+},
+"e": "🧰",
+"c": "pharmacy"
 }
 ]

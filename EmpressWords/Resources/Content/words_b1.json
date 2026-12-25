@@ -6667,5 +6667,815 @@
 },
 "e": "🚧",
 "c": "trafficSafety"
+},
+{
+"id": "b1-route",
+"w": "route",
+"ipa": "rut",
+"pos": "n",
+"lvl": "B1",
+"def": "The way a bus or train goes.",
+"ex": "This bus route goes past the hospital.",
+"m": {
+"tr": "güzergâh",
+"es": "ruta, línea",
+"pt": "rota, linha",
+"de": "Strecke, Linie",
+"ru": "маршрут",
+"uk": "маршрут"
+},
+"d": {
+"tr": "Bir otobüsün ya da trenin gittiği yol.",
+"es": "El camino que sigue un autobús o tren.",
+"pt": "O caminho que um ônibus ou trem percorre.",
+"de": "Der Weg, den ein Bus oder Zug fährt.",
+"ru": "Путь, по которому идёт автобус или поезд.",
+"uk": "Шлях, яким іде автобус чи потяг."
+},
+"e": "🗺️",
+"c": "publicTransport"
+},
+{
+"id": "b1-season-ticket",
+"w": "season ticket",
+"ipa": "ˈsi.zən ˌtɪk.ɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A ticket you use many times for a month or a year.",
+"ex": "A season ticket saves money if you travel every day.",
+"m": {
+"tr": "abonman bileti",
+"es": "abono de transporte",
+"pt": "passe mensal",
+"de": "Monatskarte, Jahreskarte",
+"ru": "абонемент на проезд",
+"uk": "абонемент на проїзд"
+},
+"d": {
+"tr": "Bir ay ya da bir yıl boyunca defalarca kullandığın bilet.",
+"es": "Billete que usas muchas veces durante un mes o un año.",
+"pt": "Bilhete usado muitas vezes por um mês ou um ano.",
+"de": "Fahrkarte für viele Fahrten in einem Monat oder Jahr.",
+"ru": "Билет на много поездок в течение месяца или года.",
+"uk": "Квиток на багато поїздок протягом місяця чи року."
+},
+"e": "🎟️",
+"c": "publicTransport"
+},
+{
+"id": "b1-terminal",
+"w": "terminal",
+"ipa": "ˈtɜr.mə.nəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A large building where buses, trains or planes start and end.",
+"ex": "The bus leaves from the main terminal.",
+"m": {
+"tr": "terminal",
+"es": "terminal",
+"pt": "terminal",
+"de": "Terminal",
+"ru": "терминал, вокзал",
+"uk": "термінал, вокзал"
+},
+"d": {
+"tr": "Otobüslerin, trenlerin ya da uçakların başladığı ve bittiği büyük bina.",
+"es": "Edificio grande donde salen y llegan autobuses o aviones.",
+"pt": "Prédio grande onde ônibus ou aviões partem e chegam.",
+"de": "Großes Gebäude, wo Busse, Züge oder Flugzeuge starten und ankommen.",
+"ru": "Большое здание, откуда отправляются и куда прибывают автобусы или самолёты.",
+"uk": "Велика будівля, звідки відправляються й куди прибувають автобуси чи літаки."
+},
+"e": "🏢",
+"c": "publicTransport"
+},
+{
+"id": "b1-connection",
+"w": "connection",
+"ipa": "kəˈnek.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A bus, train or plane you take after another one.",
+"ex": "I missed my connection in Frankfurt.",
+"m": {
+"tr": "aktarma (bağlantı)",
+"es": "conexión, enlace",
+"pt": "conexão",
+"de": "Anschluss",
+"ru": "стыковка, пересадка",
+"uk": "сполучення, пересадка"
+},
+"d": {
+"tr": "Bir başkasından sonra bindiğin otobüs, tren ya da uçak.",
+"es": "Autobús, tren o avión que tomas después de otro.",
+"pt": "Ônibus, trem ou avião que você pega depois de outro.",
+"de": "Bus, Zug oder Flug, den man danach nimmt.",
+"ru": "Автобус, поезд или рейс после предыдущего.",
+"uk": "Автобус, потяг чи рейс після попереднього."
+},
+"e": "🔗",
+"c": "publicTransport"
+},
+{
+"id": "b1-conductor",
+"w": "conductor",
+"ipa": "kənˈdʌk.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person on a train or bus who checks tickets.",
+"ex": "The conductor asked to see our tickets.",
+"m": {
+"tr": "kondüktör",
+"es": "revisor",
+"pt": "cobrador, fiscal",
+"de": "Schaffner",
+"ru": "контролёр, кондуктор",
+"uk": "контролер, кондуктор"
+},
+"d": {
+"tr": "Trende ya da otobüste biletleri kontrol eden kişi.",
+"es": "Persona en el tren o autobús que revisa billetes.",
+"pt": "Pessoa no trem ou ônibus que confere bilhetes.",
+"de": "Person im Zug oder Bus, die Fahrkarten kontrolliert.",
+"ru": "Человек в поезде или автобусе, проверяющий билеты.",
+"uk": "Людина в потязі чи автобусі, що перевіряє квитки."
+},
+"e": "🧑‍✈️",
+"c": "publicTransport"
+},
+{
+"id": "b1-luggage-rack",
+"w": "luggage rack",
+"ipa": "ˈlʌɡ.ɪdʒ ˌræk",
+"pos": "n",
+"lvl": "B1",
+"def": "A shelf on a train or bus for bags.",
+"ex": "Put your suitcase on the luggage rack.",
+"m": {
+"tr": "bagaj rafı",
+"es": "portaequipajes",
+"pt": "bagageiro",
+"de": "Gepäckablage",
+"ru": "багажная полка",
+"uk": "багажна полиця"
+},
+"d": {
+"tr": "Trende ya da otobüste çantalar için raf.",
+"es": "Estante para maletas en el tren o autobús.",
+"pt": "Prateleira para malas no trem ou ônibus.",
+"de": "Ablage für Taschen in Zug oder Bus.",
+"ru": "Полка для сумок в поезде или автобусе.",
+"uk": "Полиця для сумок у потязі чи автобусі."
+},
+"e": "🧳",
+"c": "publicTransport"
+},
+{
+"id": "b1-tutor",
+"w": "tutor",
+"ipa": "ˈtu.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A teacher who teaches one student or a small group.",
+"ex": "She has a maths tutor on Saturdays.",
+"m": {
+"tr": "özel öğretmen",
+"es": "profesor particular",
+"pt": "professor particular",
+"de": "Nachhilfelehrer",
+"ru": "репетитор",
+"uk": "репетитор"
+},
+"d": {
+"tr": "Tek öğrenciye ya da küçük bir gruba ders veren öğretmen.",
+"es": "Profesor que enseña a un alumno o grupo pequeño.",
+"pt": "Professor que ensina um aluno ou grupo pequeno.",
+"de": "Lehrer für einen Schüler oder eine kleine Gruppe.",
+"ru": "Учитель для одного ученика или небольшой группы.",
+"uk": "Учитель для одного учня чи невеликої групи."
+},
+"e": "👩‍🏫",
+"c": "atSchool"
+},
+{
+"id": "b1-detention",
+"w": "detention",
+"ipa": "dɪˈten.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Having to stay at school after classes as a punishment.",
+"ex": "He got detention for being late.",
+"m": {
+"tr": "ceza olarak okulda kalma",
+"es": "castigo (quedarse después de clase)",
+"pt": "detenção (castigo escolar)",
+"de": "Nachsitzen",
+"ru": "оставление после уроков",
+"uk": "залишення після уроків"
+},
+"d": {
+"tr": "Ceza olarak derslerden sonra okulda kalmak.",
+"es": "Quedarse en la escuela después de clase como castigo.",
+"pt": "Ficar na escola depois das aulas como castigo.",
+"de": "Zur Strafe nach dem Unterricht bleiben.",
+"ru": "Оставление в школе после уроков в наказание.",
+"uk": "Залишення в школі після уроків у покарання."
+},
+"e": "⏰",
+"c": "atSchool"
+},
+{
+"id": "b1-attendance",
+"w": "attendance",
+"ipa": "əˈten.dəns",
+"pos": "n",
+"lvl": "B1",
+"def": "Being present at school or a class.",
+"ex": "Good attendance is important.",
+"m": {
+"tr": "devam (okula)",
+"es": "asistencia",
+"pt": "frequência",
+"de": "Anwesenheit",
+"ru": "посещаемость",
+"uk": "відвідуваність"
+},
+"d": {
+"tr": "Okulda ya da derste bulunmak.",
+"es": "Estar presente en la escuela o en clase.",
+"pt": "Estar presente na escola ou na aula.",
+"de": "In der Schule oder im Unterricht anwesend sein.",
+"ru": "Присутствие в школе или на уроке.",
+"uk": "Присутність у школі чи на уроці."
+},
+"e": "📋",
+"c": "atSchool"
+},
+{
+"id": "b1-semester",
+"w": "semester",
+"ipa": "səˈmes.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "One of the two halves of a school or university year.",
+"ex": "The spring semester starts in February.",
+"m": {
+"tr": "yarıyıl",
+"es": "semestre",
+"pt": "semestre",
+"de": "Semester",
+"ru": "семестр (полугодие)",
+"uk": "семестр (півріччя)"
+},
+"d": {
+"tr": "Okul ya da üniversite yılının iki yarısından biri.",
+"es": "Una de las dos mitades del curso escolar.",
+"pt": "Uma das duas metades do ano letivo.",
+"de": "Eine der zwei Hälften des Schul- oder Studienjahres.",
+"ru": "Одна из двух половин учебного года.",
+"uk": "Одна з двох половин навчального року."
+},
+"e": "📅",
+"c": "atSchool"
+},
+{
+"id": "b1-exam-results",
+"w": "exam results",
+"ipa": "ɪɡˈzæm rɪˌzʌlts",
+"pos": "n",
+"lvl": "B1",
+"def": "The marks you get in your exams.",
+"ex": "We get our exam results in August.",
+"m": {
+"tr": "sınav sonuçları",
+"es": "resultados de los exámenes",
+"pt": "resultados das provas",
+"de": "Prüfungsergebnisse",
+"ru": "результаты экзаменов",
+"uk": "результати іспитів"
+},
+"d": {
+"tr": "Sınavlarda aldığın notlar.",
+"es": "Las notas que sacas en los exámenes.",
+"pt": "As notas que você tira nas provas.",
+"de": "Die Noten, die man in Prüfungen bekommt.",
+"ru": "Оценки, полученные на экзаменах.",
+"uk": "Оцінки, отримані на іспитах."
+},
+"e": "📊",
+"c": "atSchool"
+},
+{
+"id": "b1-graduation",
+"w": "graduation",
+"ipa": "ˌɡrædʒ.uˈeɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "The ceremony when you finish school or university.",
+"ex": "My parents came to my graduation.",
+"m": {
+"tr": "mezuniyet",
+"es": "graduación",
+"pt": "formatura",
+"de": "Abschlussfeier",
+"ru": "выпускной",
+"uk": "випускний"
+},
+"d": {
+"tr": "Okulu ya da üniversiteyi bitirdiğinde yapılan tören.",
+"es": "Ceremonia al terminar la escuela o universidad.",
+"pt": "Cerimônia ao terminar a escola ou faculdade.",
+"de": "Feier zum Schul- oder Studienabschluss.",
+"ru": "Церемония окончания школы или вуза.",
+"uk": "Церемонія закінчення школи чи вишу."
+},
+"e": "🎓",
+"c": "atSchool"
+},
+{
+"id": "b1-homework-club",
+"w": "homework club",
+"ipa": "ˈhoʊm.wɜrk ˌklʌb",
+"pos": "n",
+"lvl": "B1",
+"def": "A time after school when students do homework with help.",
+"ex": "I go to homework club on Tuesdays.",
+"m": {
+"tr": "etüt",
+"es": "club de deberes",
+"pt": "reforço escolar",
+"de": "Hausaufgabenbetreuung",
+"ru": "группа продлённого дня",
+"uk": "група подовженого дня"
+},
+"d": {
+"tr": "Okuldan sonra öğrencilerin yardım alarak ödev yaptığı zaman.",
+"es": "Tiempo después de clase para hacer deberes con ayuda.",
+"pt": "Horário depois da aula para fazer lição com ajuda.",
+"de": "Zeit nach der Schule für Hausaufgaben mit Hilfe.",
+"ru": "Время после уроков для домашних заданий с помощью.",
+"uk": "Час після уроків для домашніх завдань із допомогою."
+},
+"e": "📚",
+"c": "atSchool"
+},
+{
+"id": "b1-gp",
+"w": "GP",
+"ipa": "ˌdʒiˈpi",
+"pos": "n",
+"lvl": "B1",
+"def": "A family doctor who treats general illnesses.",
+"ex": "See your GP if the pain continues.",
+"m": {
+"tr": "aile hekimi",
+"es": "médico de cabecera",
+"pt": "clínico geral",
+"de": "Hausarzt",
+"ru": "терапевт, семейный врач",
+"uk": "сімейний лікар"
+},
+"d": {
+"tr": "Genel hastalıkları tedavi eden aile doktoru.",
+"es": "Médico de familia que trata enfermedades generales.",
+"pt": "Médico de família que trata doenças gerais.",
+"de": "Allgemeinarzt für normale Krankheiten.",
+"ru": "Семейный врач, лечащий общие болезни.",
+"uk": "Сімейний лікар, що лікує загальні хвороби."
+},
+"e": "👨‍⚕️",
+"c": "doctor"
+},
+{
+"id": "b1-surgery",
+"w": "surgery",
+"ipa": "ˈsɜr.dʒər.i",
+"pos": "n",
+"lvl": "B1",
+"def": "The place where a doctor sees patients.",
+"ex": "The surgery opens at eight.",
+"m": {
+"tr": "muayenehane",
+"es": "consultorio",
+"pt": "consultório",
+"de": "Arztpraxis",
+"ru": "врачебный кабинет",
+"uk": "лікарський кабінет"
+},
+"d": {
+"tr": "Doktorun hastalarını gördüğü yer.",
+"es": "El lugar donde el médico atiende a los pacientes.",
+"pt": "O lugar onde o médico atende os pacientes.",
+"de": "Ort, an dem ein Arzt Patienten empfängt.",
+"ru": "Место, где врач принимает пациентов.",
+"uk": "Місце, де лікар приймає пацієнтів."
+},
+"e": "🏥",
+"c": "doctor"
+},
+{
+"id": "b1-specialist",
+"w": "specialist",
+"ipa": "ˈspeʃ.əl.ɪst",
+"pos": "n",
+"lvl": "B1",
+"def": "A doctor who knows a lot about one area of medicine.",
+"ex": "My GP sent me to a skin specialist.",
+"m": {
+"tr": "uzman doktor",
+"es": "especialista",
+"pt": "especialista",
+"de": "Facharzt",
+"ru": "врач-специалист",
+"uk": "лікар-спеціаліст"
+},
+"d": {
+"tr": "Tıbbın bir alanında çok bilgili doktor.",
+"es": "Médico que sabe mucho de un área de la medicina.",
+"pt": "Médico que sabe muito de uma área da medicina.",
+"de": "Arzt, der viel über ein Fachgebiet weiß.",
+"ru": "Врач, хорошо знающий одну область медицины.",
+"uk": "Лікар, що добре знає одну галузь медицини."
+},
+"e": "🩺",
+"c": "doctor"
+},
+{
+"id": "b1-x-ray",
+"w": "X-ray",
+"ipa": "ˈeks.reɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "A picture of the inside of your body.",
+"ex": "The X-ray showed a broken arm.",
+"m": {
+"tr": "röntgen",
+"es": "radiografía",
+"pt": "raio-X",
+"de": "Röntgenbild",
+"ru": "рентген",
+"uk": "рентген"
+},
+"d": {
+"tr": "Vücudunun içinin resmi.",
+"es": "Una imagen del interior del cuerpo.",
+"pt": "Uma imagem do interior do corpo.",
+"de": "Ein Bild vom Inneren des Körpers.",
+"ru": "Снимок внутренней части тела.",
+"uk": "Знімок внутрішньої частини тіла."
+},
+"e": "🩻",
+"c": "doctor"
+},
+{
+"id": "b1-blood-test",
+"w": "blood test",
+"ipa": "ˈblʌd ˌtest",
+"pos": "n",
+"lvl": "B1",
+"def": "Taking some of your blood to check your health.",
+"ex": "The doctor wants me to have a blood test.",
+"m": {
+"tr": "kan tahlili",
+"es": "análisis de sangre",
+"pt": "exame de sangue",
+"de": "Bluttest",
+"ru": "анализ крови",
+"uk": "аналіз крові"
+},
+"d": {
+"tr": "Sağlığını kontrol etmek için kanından biraz almak.",
+"es": "Sacar un poco de sangre para ver tu salud.",
+"pt": "Tirar um pouco de sangue para ver sua saúde.",
+"de": "Etwas Blut nehmen, um die Gesundheit zu prüfen.",
+"ru": "Взятие крови для проверки здоровья.",
+"uk": "Взяття крові для перевірки здоров'я."
+},
+"e": "🩸",
+"c": "doctor"
+},
+{
+"id": "b1-vaccination",
+"w": "vaccination",
+"ipa": "ˌvæk.səˈneɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "An injection that protects you from an illness.",
+"ex": "Children get many vaccinations.",
+"m": {
+"tr": "aşı (yapılması)",
+"es": "vacunación",
+"pt": "vacinação",
+"de": "Impfung",
+"ru": "прививка",
+"uk": "щеплення"
+},
+"d": {
+"tr": "Seni bir hastalıktan koruyan iğne.",
+"es": "Inyección que te protege de una enfermedad.",
+"pt": "Injeção que protege você de uma doença.",
+"de": "Spritze, die vor einer Krankheit schützt.",
+"ru": "Укол, защищающий от болезни.",
+"uk": "Укол, що захищає від хвороби."
+},
+"e": "💉",
+"c": "doctor"
+},
+{
+"id": "b1-operation",
+"w": "operation",
+"ipa": "ˌɑp.əˈreɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "When a doctor cuts open your body to fix a problem.",
+"ex": "He needs an operation on his knee.",
+"m": {
+"tr": "ameliyat",
+"es": "operación",
+"pt": "cirurgia",
+"de": "Operation",
+"ru": "операция",
+"uk": "операція"
+},
+"d": {
+"tr": "Doktorun bir sorunu düzeltmek için vücudunu açması.",
+"es": "Cuando el médico abre el cuerpo para arreglar algo.",
+"pt": "Quando o médico abre o corpo para resolver um problema.",
+"de": "Wenn ein Arzt den Körper öffnet, um etwas zu reparieren.",
+"ru": "Когда врач вскрывает тело, чтобы исправить проблему.",
+"uk": "Коли лікар розтинає тіло, щоб виправити проблему."
+},
+"e": "🔪",
+"c": "doctor"
+},
+{
+"id": "b1-test-results",
+"w": "test results",
+"ipa": "ˈtest rɪˌzʌlts",
+"pos": "n",
+"lvl": "B1",
+"def": "What the doctor finds out from your tests.",
+"ex": "Your test results are normal.",
+"m": {
+"tr": "tahlil sonuçları",
+"es": "resultados de las pruebas",
+"pt": "resultados dos exames",
+"de": "Testergebnisse",
+"ru": "результаты анализов",
+"uk": "результати аналізів"
+},
+"d": {
+"tr": "Doktorun testlerinden öğrendikleri.",
+"es": "Lo que el médico descubre con tus pruebas.",
+"pt": "O que o médico descobre nos seus exames.",
+"de": "Was der Arzt aus den Tests erfährt.",
+"ru": "То, что врач узнал из анализов.",
+"uk": "Те, що лікар дізнався з аналізів."
+},
+"e": "📄",
+"c": "doctor"
+},
+{
+"id": "b1-heart-rate",
+"w": "heart rate",
+"ipa": "ˈhɑrt ˌreɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "How many times your heart beats in a minute.",
+"ex": "Exercise raises your heart rate.",
+"m": {
+"tr": "nabız",
+"es": "frecuencia cardíaca",
+"pt": "frequência cardíaca",
+"de": "Herzfrequenz",
+"ru": "пульс",
+"uk": "пульс"
+},
+"d": {
+"tr": "Kalbinin bir dakikada kaç kez attığı.",
+"es": "Las veces que late el corazón en un minuto.",
+"pt": "Quantas vezes o coração bate por minuto.",
+"de": "Wie oft das Herz pro Minute schlägt.",
+"ru": "Сколько раз сердце бьётся в минуту.",
+"uk": "Скільки разів серце б'ється за хвилину."
+},
+"e": "💓",
+"c": "doctor"
+},
+{
+"id": "b1-capsule",
+"w": "capsule",
+"ipa": "ˈkæp.səl",
+"pos": "n",
+"lvl": "B1",
+"def": "Medicine inside a small soft container that you swallow.",
+"ex": "Take one capsule twice a day.",
+"m": {
+"tr": "kapsül",
+"es": "cápsula",
+"pt": "cápsula",
+"de": "Kapsel",
+"ru": "капсула",
+"uk": "капсула"
+},
+"d": {
+"tr": "Yuttuğun, küçük yumuşak kabın içindeki ilaç.",
+"es": "Medicina dentro de una pequeña cubierta que tragas.",
+"pt": "Remédio dentro de uma pequena cápsula que você engole.",
+"de": "Medikament in einer kleinen Hülle zum Schlucken.",
+"ru": "Лекарство в маленькой оболочке, которое глотают.",
+"uk": "Ліки в маленькій оболонці, які ковтають."
+},
+"e": "💊",
+"c": "pharmacy"
+},
+{
+"id": "b1-ointment",
+"w": "ointment",
+"ipa": "ˈɔɪnt.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A thick cream you put on your skin as medicine.",
+"ex": "Put this ointment on the burn.",
+"m": {
+"tr": "merhem",
+"es": "pomada",
+"pt": "pomada",
+"de": "Salbe",
+"ru": "мазь",
+"uk": "мазь"
+},
+"d": {
+"tr": "İlaç olarak cildine sürdüğün koyu krem.",
+"es": "Crema espesa que te pones en la piel como medicina.",
+"pt": "Creme grosso passado na pele como remédio.",
+"de": "Dicke Creme, die man als Medizin aufträgt.",
+"ru": "Густой крем, который наносят на кожу как лекарство.",
+"uk": "Густий крем, який наносять на шкіру як ліки."
+},
+"e": "🧴",
+"c": "pharmacy"
+},
+{
+"id": "b1-eye-drops",
+"w": "eye drops",
+"ipa": "ˈaɪ ˌdrɑps",
+"pos": "n",
+"lvl": "B1",
+"def": "Liquid medicine you put in your eyes.",
+"ex": "Use these eye drops three times a day.",
+"m": {
+"tr": "göz damlası",
+"es": "colirio",
+"pt": "colírio",
+"de": "Augentropfen",
+"ru": "глазные капли",
+"uk": "очні краплі"
+},
+"d": {
+"tr": "Gözüne damlattığın sıvı ilaç.",
+"es": "Medicina líquida que te pones en los ojos.",
+"pt": "Remédio líquido que você pinga nos olhos.",
+"de": "Flüssige Medizin für die Augen.",
+"ru": "Жидкое лекарство, которое закапывают в глаза.",
+"uk": "Рідкі ліки, які закрапують в очі."
+},
+"e": "👁️",
+"c": "pharmacy"
+},
+{
+"id": "b1-antibiotics",
+"w": "antibiotics",
+"ipa": "ˌæn.ti.baɪˈɑt.ɪks",
+"pos": "n",
+"lvl": "B1",
+"def": "Medicine that kills bacteria and cures infections.",
+"ex": "Finish all your antibiotics.",
+"m": {
+"tr": "antibiyotik",
+"es": "antibióticos",
+"pt": "antibióticos",
+"de": "Antibiotika",
+"ru": "антибиотики",
+"uk": "антибіотики"
+},
+"d": {
+"tr": "Bakterileri öldüren ve enfeksiyonları iyileştiren ilaç.",
+"es": "Medicina que mata bacterias y cura infecciones.",
+"pt": "Remédio que mata bactérias e cura infecções.",
+"de": "Medikamente gegen Bakterien und Infektionen.",
+"ru": "Лекарства, убивающие бактерии.",
+"uk": "Ліки, що вбивають бактерії."
+},
+"e": "🦠",
+"c": "pharmacy"
+},
+{
+"id": "b1-allergic-reaction",
+"w": "allergic reaction",
+"ipa": "əˌlɜr.dʒɪk riˈæk.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "When your body reacts badly to a food or medicine.",
+"ex": "She had an allergic reaction to the pills.",
+"m": {
+"tr": "alerjik reaksiyon",
+"es": "reacción alérgica",
+"pt": "reação alérgica",
+"de": "allergische Reaktion",
+"ru": "аллергическая реакция",
+"uk": "алергічна реакція"
+},
+"d": {
+"tr": "Vücudunun bir yiyeceğe ya da ilaca kötü tepki vermesi.",
+"es": "Cuando el cuerpo reacciona mal a una comida o medicina.",
+"pt": "Quando o corpo reage mal a uma comida ou remédio.",
+"de": "Wenn der Körper schlecht auf Essen oder Medizin reagiert.",
+"ru": "Когда организм плохо реагирует на еду или лекарство.",
+"uk": "Коли організм погано реагує на їжу чи ліки."
+},
+"e": "😖",
+"c": "pharmacy"
+},
+{
+"id": "b1-take-with-food",
+"w": "take with food",
+"ipa": "ˌteɪk wɪð ˈfud",
+"pos": "phr",
+"lvl": "B1",
+"def": "An instruction to swallow a medicine when you eat.",
+"ex": "Take with food, three times a day.",
+"m": {
+"tr": "tok karnına alın",
+"es": "tomar con comida",
+"pt": "tomar com alimentos",
+"de": "mit dem Essen einnehmen",
+"ru": "принимать во время еды",
+"uk": "приймати під час їжі"
+},
+"d": {
+"tr": "Bir ilacı yemekle birlikte yutma talimatı.",
+"es": "Indicación de tomar la medicina al comer.",
+"pt": "Instrução de tomar o remédio ao comer.",
+"de": "Hinweis, ein Medikament zum Essen zu nehmen.",
+"ru": "Указание принимать лекарство во время еды.",
+"uk": "Вказівка приймати ліки під час їжі."
+},
+"e": "🍽️",
+"c": "pharmacy"
+},
+{
+"id": "b1-pain-relief",
+"w": "pain relief",
+"ipa": "ˈpeɪn rɪˌlif",
+"pos": "n",
+"lvl": "B1",
+"def": "Something that makes pain less strong.",
+"ex": "This cream gives fast pain relief.",
+"m": {
+"tr": "ağrının dinmesi",
+"es": "alivio del dolor",
+"pt": "alívio da dor",
+"de": "Schmerzlinderung",
+"ru": "облегчение боли",
+"uk": "полегшення болю"
+},
+"d": {
+"tr": "Ağrıyı hafifleten şey.",
+"es": "Algo que hace que el dolor sea menos fuerte.",
+"pt": "Algo que deixa a dor menos forte.",
+"de": "Etwas, das Schmerzen lindert.",
+"ru": "То, что ослабляет боль.",
+"uk": "Те, що послаблює біль."
+},
+"e": "😌",
+"c": "pharmacy"
+},
+{
+"id": "b1-nasal-spray",
+"w": "nasal spray",
+"ipa": "ˈneɪ.zəl ˌspreɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "Liquid medicine you spray into your nose.",
+"ex": "Use the nasal spray before bed.",
+"m": {
+"tr": "burun spreyi",
+"es": "espray nasal",
+"pt": "spray nasal",
+"de": "Nasenspray",
+"ru": "спрей для носа",
+"uk": "спрей для носа"
+},
+"d": {
+"tr": "Burnuna sıktığın sıvı ilaç.",
+"es": "Medicina líquida que te echas en la nariz.",
+"pt": "Remédio líquido borrifado no nariz.",
+"de": "Flüssige Medizin, die man in die Nase sprüht.",
+"ru": "Жидкое лекарство, которое брызгают в нос.",
+"uk": "Рідкі ліки, які бризкають у ніс."
+},
+"e": "👃",
+"c": "pharmacy"
 }
 ]
