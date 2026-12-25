@@ -13498,5 +13498,1787 @@
 },
 "e": "🛖",
 "c": "home"
+},
+{
+"id": "a2-volcano",
+"w": "volcano",
+"ipa": "vɑlˈkeɪ.noʊ",
+"pos": "n",
+"lvl": "A2",
+"def": "A mountain that can send out fire and hot rock.",
+"ex": "The volcano erupted last year.",
+"m": {
+"tr": "yanardağ",
+"es": "volcán",
+"pt": "vulcão",
+"de": "Vulkan",
+"ru": "вулкан",
+"uk": "вулкан"
+},
+"d": {
+"tr": "Ateş ve sıcak kaya çıkarabilen dağ.",
+"es": "Montaña que puede echar fuego y roca caliente.",
+"pt": "Montanha que pode soltar fogo e rocha quente.",
+"de": "Berg, der Feuer und heißes Gestein ausstoßen kann.",
+"ru": "Гора, извергающая огонь и раскалённые камни.",
+"uk": "Гора, що вивергає вогонь і розпечене каміння."
+},
+"e": "🌋",
+"c": "nature"
+},
+{
+"id": "a2-earthquake",
+"w": "earthquake",
+"ipa": "ˈɜrθ.kweɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "When the ground shakes strongly.",
+"ex": "The earthquake damaged many buildings.",
+"m": {
+"tr": "deprem",
+"es": "terremoto",
+"pt": "terremoto",
+"de": "Erdbeben",
+"ru": "землетрясение",
+"uk": "землетрус"
+},
+"d": {
+"tr": "Yerin güçlü bir şekilde sallanması.",
+"es": "Cuando la tierra tiembla con fuerza.",
+"pt": "Quando o chão treme com força.",
+"de": "Wenn der Boden stark bebt.",
+"ru": "Сильные толчки земли.",
+"uk": "Сильні поштовхи землі."
+},
+"e": "🫨",
+"c": "nature"
+},
+{
+"id": "a2-coast",
+"w": "coast",
+"ipa": "koʊst",
+"pos": "n",
+"lvl": "A2",
+"def": "The land next to the sea.",
+"ex": "We drove along the coast.",
+"m": {
+"tr": "kıyı, sahil",
+"es": "costa",
+"pt": "litoral",
+"de": "Küste",
+"ru": "побережье",
+"uk": "узбережжя"
+},
+"d": {
+"tr": "Denizin yanındaki kara.",
+"es": "La tierra junto al mar.",
+"pt": "A terra junto ao mar.",
+"de": "Das Land neben dem Meer.",
+"ru": "Земля у моря.",
+"uk": "Земля біля моря."
+},
+"e": "🏝️",
+"c": "nature"
+},
+{
+"id": "a2-cliff",
+"w": "cliff",
+"ipa": "klɪf",
+"pos": "n",
+"lvl": "A2",
+"def": "A high steep rock face, often by the sea.",
+"ex": "Don't go near the edge of the cliff.",
+"m": {
+"tr": "uçurum",
+"es": "acantilado",
+"pt": "penhasco",
+"de": "Klippe",
+"ru": "утёс, обрыв",
+"uk": "скеля, урвище"
+},
+"d": {
+"tr": "Genelde deniz kenarında yüksek dik kaya.",
+"es": "Pared de roca alta y empinada, a menudo junto al mar.",
+"pt": "Paredão de rocha alto e íngreme, muitas vezes junto ao mar.",
+"de": "Hohe steile Felswand, oft am Meer.",
+"ru": "Высокий крутой скалистый берег.",
+"uk": "Високий крутий скелястий берег."
+},
+"e": "🧗",
+"c": "nature"
+},
+{
+"id": "a2-jungle",
+"w": "jungle",
+"ipa": "ˈdʒʌŋ.ɡəl",
+"pos": "n",
+"lvl": "A2",
+"def": "A thick forest in a hot wet country.",
+"ex": "Monkeys live in the jungle.",
+"m": {
+"tr": "orman (tropik), cangıl",
+"es": "selva",
+"pt": "selva",
+"de": "Dschungel",
+"ru": "джунгли",
+"uk": "джунглі"
+},
+"d": {
+"tr": "Sıcak ve nemli bir ülkede sık orman.",
+"es": "Bosque espeso en un país cálido y húmedo.",
+"pt": "Mata densa num país quente e úmido.",
+"de": "Dichter Wald in einem heißen, feuchten Land.",
+"ru": "Густой лес в жаркой влажной стране.",
+"uk": "Густий ліс у жаркій вологій країні."
+},
+"e": "🌴",
+"c": "nature"
+},
+{
+"id": "a2-planet",
+"w": "planet",
+"ipa": "ˈplæn.ɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A big round object that moves around a star, like Earth.",
+"ex": "Mars is a red planet.",
+"m": {
+"tr": "gezegen",
+"es": "planeta",
+"pt": "planeta",
+"de": "Planet",
+"ru": "планета",
+"uk": "планета"
+},
+"d": {
+"tr": "Dünya gibi bir yıldızın etrafında dönen büyük yuvarlak cisim.",
+"es": "Cuerpo grande y redondo que gira alrededor de una estrella.",
+"pt": "Corpo grande e redondo que gira em torno de uma estrela.",
+"de": "Großer runder Körper, der um einen Stern kreist.",
+"ru": "Большое круглое тело, вращающееся вокруг звезды.",
+"uk": "Велике кругле тіло, що обертається навколо зірки."
+},
+"e": "🪐",
+"c": "nature"
+},
+{
+"id": "a2-pebble",
+"w": "pebble",
+"ipa": "ˈpeb.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A small smooth stone, often on a beach.",
+"ex": "The beach is covered in pebbles.",
+"m": {
+"tr": "çakıl taşı",
+"es": "guijarro",
+"pt": "seixo",
+"de": "Kieselstein",
+"ru": "галька",
+"uk": "галька"
+},
+"d": {
+"tr": "Genelde plajda olan küçük düz taş.",
+"es": "Piedra pequeña y lisa, a menudo en la playa.",
+"pt": "Pedrinha lisa, muitas vezes na praia.",
+"de": "Kleiner glatter Stein, oft am Strand.",
+"ru": "Маленький гладкий камешек, часто на пляже.",
+"uk": "Маленький гладкий камінчик, часто на пляжі."
+},
+"e": "🪨",
+"c": "nature"
+},
+{
+"id": "a2-root",
+"w": "root",
+"ipa": "rut",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of a plant that grows under the ground.",
+"ex": "The tree has very deep roots.",
+"m": {
+"tr": "kök",
+"es": "raíz",
+"pt": "raiz",
+"de": "Wurzel",
+"ru": "корень",
+"uk": "корінь"
+},
+"d": {
+"tr": "Bitkinin toprağın altında büyüyen kısmı.",
+"es": "La parte de la planta que crece bajo tierra.",
+"pt": "A parte da planta que cresce debaixo da terra.",
+"de": "Teil der Pflanze unter der Erde.",
+"ru": "Часть растения, растущая под землёй.",
+"uk": "Частина рослини, що росте під землею."
+},
+"e": "🫚",
+"c": "nature"
+},
+{
+"id": "a2-soil",
+"w": "soil",
+"ipa": "sɔɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "The top part of the ground where plants grow.",
+"ex": "This soil is good for tomatoes.",
+"m": {
+"tr": "toprak",
+"es": "tierra (suelo)",
+"pt": "solo, terra",
+"de": "Erde, Boden",
+"ru": "почва",
+"uk": "ґрунт"
+},
+"d": {
+"tr": "Bitkilerin yetiştiği yerin üst kısmı.",
+"es": "La capa de arriba del suelo donde crecen las plantas.",
+"pt": "A camada de cima do chão onde as plantas crescem.",
+"de": "Obere Schicht des Bodens, wo Pflanzen wachsen.",
+"ru": "Верхний слой земли, где растут растения.",
+"uk": "Верхній шар землі, де ростуть рослини."
+},
+"e": "🟤",
+"c": "nature"
+},
+{
+"id": "a2-mud",
+"w": "mud",
+"ipa": "mʌd",
+"pos": "n",
+"lvl": "A2",
+"def": "Soft wet earth.",
+"ex": "The children came home covered in mud.",
+"m": {
+"tr": "çamur",
+"es": "barro",
+"pt": "lama",
+"de": "Schlamm",
+"ru": "грязь",
+"uk": "болото, бруд"
+},
+"d": {
+"tr": "Yumuşak ıslak toprak.",
+"es": "Tierra mojada y blanda.",
+"pt": "Terra molhada e mole.",
+"de": "Weiche nasse Erde.",
+"ru": "Мягкая мокрая земля.",
+"uk": "М'яка мокра земля."
+},
+"e": "💩",
+"c": "nature"
+},
+{
+"id": "a2-stream",
+"w": "stream",
+"ipa": "strim",
+"pos": "n",
+"lvl": "A2",
+"def": "A small narrow river.",
+"ex": "We crossed the stream on stones.",
+"m": {
+"tr": "dere",
+"es": "arroyo",
+"pt": "riacho",
+"de": "Bach",
+"ru": "ручей",
+"uk": "струмок"
+},
+"d": {
+"tr": "Küçük dar nehir.",
+"es": "Río pequeño y estrecho.",
+"pt": "Rio pequeno e estreito.",
+"de": "Kleiner schmaler Fluss.",
+"ru": "Маленькая узкая речка.",
+"uk": "Маленька вузька річечка."
+},
+"e": "🏞️",
+"c": "nature"
+},
+{
+"id": "a2-woods",
+"w": "woods",
+"ipa": "wʊdz",
+"pos": "n",
+"lvl": "A2",
+"def": "A small forest.",
+"ex": "We went for a walk in the woods.",
+"m": {
+"tr": "koru, küçük orman",
+"es": "bosque pequeño",
+"pt": "bosque",
+"de": "Wäldchen",
+"ru": "лесок, роща",
+"uk": "гай, лісок"
+},
+"d": {
+"tr": "Küçük orman.",
+"es": "Zona de árboles más pequeña que un bosque grande.",
+"pt": "Floresta pequena.",
+"de": "Kleiner Wald.",
+"ru": "Небольшой лес.",
+"uk": "Невеликий ліс."
+},
+"e": "🌲",
+"c": "nature"
+},
+{
+"id": "a2-countryside",
+"w": "countryside",
+"ipa": "ˈkʌn.tri.saɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "Land outside towns and cities, with fields and farms.",
+"ex": "I love the peace of the countryside.",
+"m": {
+"tr": "kırsal",
+"es": "campo (zona rural)",
+"pt": "interior, zona rural",
+"de": "Land (ländliche Gegend)",
+"ru": "сельская местность",
+"uk": "сільська місцевість"
+},
+"d": {
+"tr": "Şehir dışında tarlaları ve çiftlikleri olan arazi.",
+"es": "Tierra fuera de las ciudades, con campos y granjas.",
+"pt": "Terra fora das cidades, com campos e fazendas.",
+"de": "Land außerhalb der Städte mit Feldern und Höfen.",
+"ru": "Местность за городом с полями и фермами.",
+"uk": "Місцевість за містом із полями й фермами."
+},
+"e": "🐄",
+"c": "nature"
+},
+{
+"id": "a2-shore",
+"w": "shore",
+"ipa": "ʃɔr",
+"pos": "n",
+"lvl": "A2",
+"def": "The land along the edge of a sea or lake.",
+"ex": "We walked along the shore.",
+"m": {
+"tr": "kıyı (deniz, göl)",
+"es": "orilla",
+"pt": "margem, beira",
+"de": "Ufer",
+"ru": "берег",
+"uk": "берег"
+},
+"d": {
+"tr": "Deniz ya da göl kenarı boyunca uzanan kara.",
+"es": "La tierra a lo largo del borde del mar o un lago.",
+"pt": "A terra ao longo da beira do mar ou lago.",
+"de": "Land am Rand eines Meeres oder Sees.",
+"ru": "Земля вдоль края моря или озера.",
+"uk": "Земля вздовж краю моря чи озера."
+},
+"e": "🐚",
+"c": "nature"
+},
+{
+"id": "a2-air",
+"w": "air",
+"ipa": "er",
+"pos": "n",
+"lvl": "A2",
+"def": "What you breathe; the gas around the Earth.",
+"ex": "The air in the mountains is fresh.",
+"m": {
+"tr": "hava (soluduğumuz)",
+"es": "aire",
+"pt": "ar",
+"de": "Luft",
+"ru": "воздух",
+"uk": "повітря"
+},
+"d": {
+"tr": "Soluduğun şey; Dünya'yı saran gaz.",
+"es": "Lo que respiras; el gas alrededor de la Tierra.",
+"pt": "O que você respira; o gás em volta da Terra.",
+"de": "Das, was man atmet; das Gas um die Erde.",
+"ru": "То, чем дышим; газ вокруг Земли.",
+"uk": "Те, чим дихаємо; газ навколо Землі."
+},
+"e": "🌬️",
+"c": "nature"
+},
+{
+"id": "a2-bay",
+"w": "bay",
+"ipa": "beɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "A part of the coast where the land curves in.",
+"ex": "The hotel looks over the bay.",
+"m": {
+"tr": "koy",
+"es": "bahía",
+"pt": "baía",
+"de": "Bucht",
+"ru": "залив, бухта",
+"uk": "затока, бухта"
+},
+"d": {
+"tr": "Karanın içeri kıvrıldığı sahil parçası.",
+"es": "Parte de la costa donde la tierra se curva hacia dentro.",
+"pt": "Parte do litoral onde a terra faz uma curva para dentro.",
+"de": "Küstenteil, wo das Land sich einbiegt.",
+"ru": "Часть берега, где суша изгибается внутрь.",
+"uk": "Частина берега, де суходіл вигинається всередину."
+},
+"e": "🏖️",
+"c": "nature"
+},
+{
+"id": "a2-space",
+"w": "space",
+"ipa": "speɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "The area outside the Earth where the stars and planets are.",
+"ex": "Astronauts travel into space.",
+"m": {
+"tr": "uzay",
+"es": "espacio (exterior)",
+"pt": "espaço (sideral)",
+"de": "Weltraum",
+"ru": "космос",
+"uk": "космос"
+},
+"d": {
+"tr": "Yıldızların ve gezegenlerin olduğu Dünya dışındaki alan.",
+"es": "La zona fuera de la Tierra donde están las estrellas.",
+"pt": "A área fora da Terra onde estão as estrelas.",
+"de": "Der Bereich außerhalb der Erde mit Sternen.",
+"ru": "Пространство за пределами Земли со звёздами.",
+"uk": "Простір за межами Землі із зірками."
+},
+"e": "🚀",
+"c": "nature"
+},
+{
+"id": "a2-grow",
+"w": "grow",
+"ipa": "ɡroʊ",
+"pos": "v",
+"lvl": "A2",
+"def": "To get bigger over time, like a plant or child.",
+"ex": "Tomatoes grow well in the sun.",
+"m": {
+"tr": "büyümek, yetişmek",
+"es": "crecer (planta)",
+"pt": "crescer (planta)",
+"de": "wachsen",
+"ru": "расти",
+"uk": "рости"
+},
+"d": {
+"tr": "Bitki ya da çocuk gibi zamanla büyümek.",
+"es": "Hacerse más grande con el tiempo, como una planta.",
+"pt": "Ficar maior com o tempo, como uma planta.",
+"de": "Mit der Zeit größer werden, wie eine Pflanze.",
+"ru": "Становиться больше со временем, как растение.",
+"uk": "Ставати більшим із часом, як рослина."
+},
+"e": "🌿",
+"c": "nature"
+},
+{
+"id": "a2-wild",
+"w": "wild",
+"ipa": "waɪld",
+"pos": "adj",
+"lvl": "A2",
+"def": "Living in nature, not looked after by people.",
+"ex": "We saw wild horses on the hills.",
+"m": {
+"tr": "vahşi, yabani",
+"es": "salvaje",
+"pt": "selvagem",
+"de": "wild",
+"ru": "дикий",
+"uk": "дикий"
+},
+"d": {
+"tr": "İnsanlar bakmadan doğada yaşayan.",
+"es": "Que vive en la naturaleza sin cuidado humano.",
+"pt": "Que vive na natureza sem cuidado humano.",
+"de": "In der Natur lebend, nicht von Menschen versorgt.",
+"ru": "Живущий на природе без ухода людей.",
+"uk": "Що живе на природі без догляду людей."
+},
+"e": "🐅",
+"c": "nature"
+},
+{
+"id": "a2-take-a-shower",
+"w": "take a shower",
+"ipa": "ˌteɪk ə ˈʃaʊ.ər",
+"pos": "phr",
+"lvl": "A2",
+"def": "To wash your body standing under water.",
+"ex": "I take a shower every morning.",
+"m": {
+"tr": "duş almak",
+"es": "ducharse",
+"pt": "tomar banho (de chuveiro)",
+"de": "duschen",
+"ru": "принимать душ",
+"uk": "приймати душ"
+},
+"d": {
+"tr": "Suyun altında ayakta durarak vücudunu yıkamak.",
+"es": "Lavarse el cuerpo de pie bajo el agua.",
+"pt": "Lavar o corpo de pé debaixo da água.",
+"de": "Sich stehend unter Wasser waschen.",
+"ru": "Мыться стоя под водой.",
+"uk": "Митися стоячи під водою."
+},
+"e": "🚿",
+"c": "routine"
+},
+{
+"id": "a2-have-a-rest",
+"w": "have a rest",
+"ipa": "ˌhæv ə ˈrest",
+"pos": "phr",
+"lvl": "A2",
+"def": "To stop working or moving for a short time.",
+"ex": "Let's have a rest before we go on.",
+"m": {
+"tr": "biraz dinlenmek",
+"es": "descansar un rato",
+"pt": "descansar um pouco",
+"de": "eine Pause machen",
+"ru": "немного отдохнуть",
+"uk": "трохи відпочити"
+},
+"d": {
+"tr": "Kısa bir süre çalışmayı ya da hareket etmeyi bırakmak.",
+"es": "Dejar de trabajar o moverse un rato.",
+"pt": "Parar de trabalhar ou se mexer por um tempo.",
+"de": "Kurz mit Arbeit oder Bewegung aufhören.",
+"ru": "Ненадолго перестать работать или двигаться.",
+"uk": "Ненадовго перестати працювати чи рухатися."
+},
+"e": "🛋️",
+"c": "routine"
+},
+{
+"id": "a2-feed-the-cat",
+"w": "feed the cat",
+"ipa": "ˌfid ðə ˈkæt",
+"pos": "phr",
+"lvl": "A2",
+"def": "To give the cat its food.",
+"ex": "Can you feed the cat while I'm away?",
+"m": {
+"tr": "kediyi beslemek",
+"es": "dar de comer al gato",
+"pt": "dar comida ao gato",
+"de": "die Katze füttern",
+"ru": "кормить кошку",
+"uk": "годувати кота"
+},
+"d": {
+"tr": "Kediye yemeğini vermek.",
+"es": "Darle su comida al gato.",
+"pt": "Dar a comida do gato.",
+"de": "Der Katze ihr Futter geben.",
+"ru": "Давать кошке еду.",
+"uk": "Давати котові їжу."
+},
+"e": "🐈",
+"c": "routine"
+},
+{
+"id": "a2-walk-the-dog",
+"w": "walk the dog",
+"ipa": "ˌwɔk ðə ˈdɔɡ",
+"pos": "phr",
+"lvl": "A2",
+"def": "To take the dog outside for a walk.",
+"ex": "I walk the dog after work.",
+"m": {
+"tr": "köpeği gezdirmek",
+"es": "pasear al perro",
+"pt": "passear com o cachorro",
+"de": "mit dem Hund Gassi gehen",
+"ru": "выгуливать собаку",
+"uk": "вигулювати собаку"
+},
+"d": {
+"tr": "Köpeği yürüyüşe çıkarmak.",
+"es": "Sacar al perro a pasear.",
+"pt": "Levar o cachorro para passear.",
+"de": "Den Hund ausführen.",
+"ru": "Выводить собаку на прогулку.",
+"uk": "Виводити собаку на прогулянку."
+},
+"e": "🦮",
+"c": "routine"
+},
+{
+"id": "a2-set-the-alarm",
+"w": "set the alarm",
+"ipa": "ˌset ði əˈlɑrm",
+"pos": "phr",
+"lvl": "A2",
+"def": "To make a clock ring at a time you choose.",
+"ex": "I set the alarm for six o'clock.",
+"m": {
+"tr": "alarmı kurmak",
+"es": "poner el despertador",
+"pt": "colocar o despertador",
+"de": "den Wecker stellen",
+"ru": "ставить будильник",
+"uk": "ставити будильник"
+},
+"d": {
+"tr": "Saatin seçtiğin zamanda çalmasını ayarlamak.",
+"es": "Hacer que un reloj suene a la hora que eliges.",
+"pt": "Fazer um relógio tocar na hora que você escolhe.",
+"de": "Eine Uhr auf eine bestimmte Zeit stellen.",
+"ru": "Настраивать часы, чтобы звенели в нужное время.",
+"uk": "Налаштовувати годинник, щоб дзвонив у потрібний час."
+},
+"e": "⏰",
+"c": "routine"
+},
+{
+"id": "a2-catch-the-bus",
+"w": "catch the bus",
+"ipa": "ˌkætʃ ðə ˈbʌs",
+"pos": "phr",
+"lvl": "A2",
+"def": "To get on a bus before it leaves.",
+"ex": "I catch the bus at 7:30.",
+"m": {
+"tr": "otobüse yetişmek",
+"es": "coger el autobús",
+"pt": "pegar o ônibus",
+"de": "den Bus erwischen",
+"ru": "успеть на автобус",
+"uk": "встигнути на автобус"
+},
+"d": {
+"tr": "Otobüs kalkmadan ona binmek.",
+"es": "Subir al autobús antes de que salga.",
+"pt": "Entrar no ônibus antes que ele saia.",
+"de": "In den Bus steigen, bevor er abfährt.",
+"ru": "Сесть в автобус до отправления.",
+"uk": "Сісти в автобус до відправлення."
+},
+"e": "🚌",
+"c": "routine"
+},
+{
+"id": "a2-do-the-shopping",
+"w": "do the shopping",
+"ipa": "ˌdu ðə ˈʃɑp.ɪŋ",
+"pos": "phr",
+"lvl": "A2",
+"def": "To buy the food and things you need for the week.",
+"ex": "I do the shopping on Saturdays.",
+"m": {
+"tr": "ev alışverişini yapmak",
+"es": "hacer la compra",
+"pt": "fazer as compras",
+"de": "den Einkauf erledigen",
+"ru": "делать покупки (продукты)",
+"uk": "робити покупки (продукти)"
+},
+"d": {
+"tr": "Hafta için gereken yiyecek ve eşyaları almak.",
+"es": "Comprar la comida y cosas que necesitas para la semana.",
+"pt": "Comprar a comida e coisas da semana.",
+"de": "Essen und Dinge für die Woche kaufen.",
+"ru": "Покупать продукты и вещи на неделю.",
+"uk": "Купувати продукти й речі на тиждень."
+},
+"e": "🛒",
+"c": "routine"
+},
+{
+"id": "a2-tidy-up",
+"w": "tidy up",
+"ipa": "ˌtaɪ.di ˈʌp",
+"pos": "pv",
+"lvl": "A2",
+"def": "To put things back in their places.",
+"ex": "Please tidy up your room.",
+"m": {
+"tr": "toplamak, düzenlemek",
+"es": "recoger, ordenar",
+"pt": "arrumar",
+"de": "aufräumen",
+"ru": "прибираться",
+"uk": "прибирати"
+},
+"d": {
+"tr": "Eşyaları yerlerine koymak.",
+"es": "Poner las cosas en su sitio.",
+"pt": "Colocar as coisas no lugar.",
+"de": "Dinge an ihren Platz zurücklegen.",
+"ru": "Раскладывать вещи по местам.",
+"uk": "Розкладати речі по місцях."
+},
+"e": "🧹",
+"c": "routine"
+},
+{
+"id": "a2-take-out-the-rubbish",
+"w": "take out the rubbish",
+"ipa": "ˌteɪk aʊt ðə ˈrʌb.ɪʃ",
+"pos": "phr",
+"lvl": "A2",
+"def": "To carry the bin bag outside.",
+"ex": "It's your turn to take out the rubbish.",
+"m": {
+"tr": "çöpü çıkarmak",
+"es": "sacar la basura",
+"pt": "tirar o lixo",
+"de": "den Müll rausbringen",
+"ru": "выносить мусор",
+"uk": "виносити сміття"
+},
+"d": {
+"tr": "Çöp torbasını dışarı taşımak.",
+"es": "Llevar la bolsa de basura afuera.",
+"pt": "Levar o saco de lixo para fora.",
+"de": "Den Müllbeutel nach draußen bringen.",
+"ru": "Выносить пакет с мусором на улицу.",
+"uk": "Виносити пакет зі сміттям надвір."
+},
+"e": "🗑️",
+"c": "routine"
+},
+{
+"id": "a2-go-jogging",
+"w": "go jogging",
+"ipa": "ˌɡoʊ ˈdʒɑɡ.ɪŋ",
+"pos": "phr",
+"lvl": "A2",
+"def": "To run slowly for exercise.",
+"ex": "I go jogging in the park.",
+"m": {
+"tr": "koşuya çıkmak",
+"es": "salir a correr",
+"pt": "ir correr",
+"de": "joggen gehen",
+"ru": "бегать трусцой",
+"uk": "бігати підтюпцем"
+},
+"d": {
+"tr": "Egzersiz için yavaşça koşmak.",
+"es": "Correr despacio para hacer ejercicio.",
+"pt": "Correr devagar para se exercitar.",
+"de": "Langsam laufen, um Sport zu machen.",
+"ru": "Медленно бегать для зарядки.",
+"uk": "Повільно бігати для зарядки."
+},
+"e": "🏃",
+"c": "routine"
+},
+{
+"id": "a2-check-emails",
+"w": "check emails",
+"ipa": "ˌtʃek ˈi.meɪlz",
+"pos": "phr",
+"lvl": "A2",
+"def": "To look at your new emails.",
+"ex": "I check emails before breakfast.",
+"m": {
+"tr": "e-postalara bakmak",
+"es": "mirar el correo",
+"pt": "checar os e-mails",
+"de": "E-Mails checken",
+"ru": "проверять почту",
+"uk": "перевіряти пошту"
+},
+"d": {
+"tr": "Yeni e-postalarına bakmak.",
+"es": "Mirar tus correos nuevos.",
+"pt": "Olhar seus e-mails novos.",
+"de": "Die neuen E-Mails ansehen.",
+"ru": "Смотреть новые письма.",
+"uk": "Дивитися нові листи."
+},
+"e": "📧",
+"c": "routine"
+},
+{
+"id": "a2-stay-up",
+"w": "stay up",
+"ipa": "ˌsteɪ ˈʌp",
+"pos": "pv",
+"lvl": "A2",
+"def": "To go to bed later than usual.",
+"ex": "We stayed up to watch the film.",
+"m": {
+"tr": "geç saate kadar oturmak",
+"es": "quedarse despierto",
+"pt": "ficar acordado",
+"de": "aufbleiben",
+"ru": "не ложиться спать",
+"uk": "не лягати спати"
+},
+"d": {
+"tr": "Her zamankinden geç yatmak.",
+"es": "Acostarse más tarde de lo normal.",
+"pt": "Ir dormir mais tarde que o normal.",
+"de": "Später als sonst ins Bett gehen.",
+"ru": "Ложиться позже обычного.",
+"uk": "Лягати пізніше, ніж зазвичай."
+},
+"e": "🦉",
+"c": "routine"
+},
+{
+"id": "a2-get-ready",
+"w": "get ready",
+"ipa": "ˌɡet ˈred.i",
+"pos": "phr",
+"lvl": "A2",
+"def": "To prepare yourself to go somewhere.",
+"ex": "I need ten minutes to get ready.",
+"m": {
+"tr": "hazırlanmak",
+"es": "prepararse",
+"pt": "se arrumar",
+"de": "sich fertig machen",
+"ru": "собираться",
+"uk": "збиратися"
+},
+"d": {
+"tr": "Bir yere gitmek için kendini hazırlamak.",
+"es": "Arreglarse para ir a algún sitio.",
+"pt": "Arrumar-se para ir a algum lugar.",
+"de": "Sich vorbereiten, um wegzugehen.",
+"ru": "Готовиться куда-то пойти.",
+"uk": "Готуватися кудись піти."
+},
+"e": "🪞",
+"c": "routine"
+},
+{
+"id": "a2-have-dinner",
+"w": "have dinner",
+"ipa": "ˌhæv ˈdɪn.ər",
+"pos": "phr",
+"lvl": "A2",
+"def": "To eat your evening meal.",
+"ex": "We have dinner at eight.",
+"m": {
+"tr": "akşam yemeği yemek",
+"es": "cenar",
+"pt": "comer o jantar",
+"de": "zu Abend essen",
+"ru": "ужинать",
+"uk": "вечеряти"
+},
+"d": {
+"tr": "Akşam yemeğini yemek.",
+"es": "Tomar la comida de la noche.",
+"pt": "Fazer a refeição da noite.",
+"de": "Die Abendmahlzeit essen.",
+"ru": "Есть вечернюю еду.",
+"uk": "Їсти вечірню їжу."
+},
+"e": "🍝",
+"c": "routine"
+},
+{
+"id": "a2-go-for-a-walk",
+"w": "go for a walk",
+"ipa": "ˌɡoʊ fər ə ˈwɔk",
+"pos": "phr",
+"lvl": "A2",
+"def": "To walk outside for pleasure.",
+"ex": "Let's go for a walk after lunch.",
+"m": {
+"tr": "yürüyüşe çıkmak",
+"es": "dar un paseo",
+"pt": "dar uma caminhada",
+"de": "spazieren gehen",
+"ru": "пойти погулять",
+"uk": "піти погуляти"
+},
+"d": {
+"tr": "Keyif için dışarıda yürümek.",
+"es": "Caminar fuera por placer.",
+"pt": "Caminhar lá fora por prazer.",
+"de": "Zum Vergnügen draußen gehen.",
+"ru": "Гулять на улице для удовольствия.",
+"uk": "Гуляти надворі для задоволення."
+},
+"e": "🚶‍♀️",
+"c": "routine"
+},
+{
+"id": "a2-chemistry",
+"w": "chemistry",
+"ipa": "ˈkem.ɪ.stri",
+"pos": "n",
+"lvl": "A2",
+"def": "The study of what things are made of and how they change.",
+"ex": "We mixed two liquids in chemistry.",
+"m": {
+"tr": "kimya",
+"es": "química",
+"pt": "química",
+"de": "Chemie",
+"ru": "химия",
+"uk": "хімія"
+},
+"d": {
+"tr": "Şeylerin neyden yapıldığını ve nasıl değiştiğini inceleyen ders.",
+"es": "Estudio de qué están hechas las cosas y cómo cambian.",
+"pt": "Estudo do que as coisas são feitas e como mudam.",
+"de": "Lehre davon, woraus Dinge bestehen und wie sie sich ändern.",
+"ru": "Наука о веществах и их изменениях.",
+"uk": "Наука про речовини та їх зміни."
+},
+"e": "⚗️",
+"c": "school"
+},
+{
+"id": "a2-spelling",
+"w": "spelling",
+"ipa": "ˈspel.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The correct order of letters in words.",
+"ex": "Check your spelling before you hand it in.",
+"m": {
+"tr": "yazım, imla",
+"es": "ortografía",
+"pt": "ortografia",
+"de": "Rechtschreibung",
+"ru": "правописание",
+"uk": "правопис"
+},
+"d": {
+"tr": "Kelimelerdeki harflerin doğru sırası.",
+"es": "El orden correcto de las letras en las palabras.",
+"pt": "A ordem correta das letras nas palavras.",
+"de": "Die richtige Reihenfolge der Buchstaben in Wörtern.",
+"ru": "Правильный порядок букв в словах.",
+"uk": "Правильний порядок літер у словах."
+},
+"e": "🔠",
+"c": "school"
+},
+{
+"id": "a2-mark",
+"w": "mark",
+"ipa": "mɑrk",
+"pos": "n",
+"lvl": "A2",
+"def": "A number or letter that shows how good your work is.",
+"ex": "I got a good mark in English.",
+"m": {
+"tr": "not",
+"es": "nota",
+"pt": "nota",
+"de": "Note",
+"ru": "оценка",
+"uk": "оцінка"
+},
+"d": {
+"tr": "Çalışmanın ne kadar iyi olduğunu gösteren sayı ya da harf.",
+"es": "Número o letra que muestra lo bueno que es tu trabajo.",
+"pt": "Número ou letra que mostra quão bom é seu trabalho.",
+"de": "Zahl oder Buchstabe für die Qualität der Arbeit.",
+"ru": "Цифра или буква, показывающая качество работы.",
+"uk": "Цифра чи літера, що показує якість роботи."
+},
+"e": "💯",
+"c": "school"
+},
+{
+"id": "a2-pass",
+"w": "pass",
+"ipa": "pæs",
+"pos": "v",
+"lvl": "A2",
+"def": "To succeed in an exam.",
+"ex": "I hope I pass my driving test.",
+"m": {
+"tr": "geçmek (sınav)",
+"es": "aprobar",
+"pt": "passar (na prova)",
+"de": "bestehen",
+"ru": "сдать (экзамен)",
+"uk": "скласти (іспит)"
+},
+"d": {
+"tr": "Bir sınavda başarılı olmak.",
+"es": "Tener éxito en un examen.",
+"pt": "Ter sucesso numa prova.",
+"de": "Eine Prüfung schaffen.",
+"ru": "Успешно сдать экзамен.",
+"uk": "Успішно скласти іспит."
+},
+"e": "✅",
+"c": "school"
+},
+{
+"id": "a2-fail",
+"w": "fail",
+"ipa": "feɪl",
+"pos": "v",
+"lvl": "A2",
+"def": "To not succeed in an exam.",
+"ex": "He failed the maths test.",
+"m": {
+"tr": "kalmak (sınavdan)",
+"es": "suspender",
+"pt": "reprovar",
+"de": "durchfallen",
+"ru": "провалить",
+"uk": "провалити"
+},
+"d": {
+"tr": "Bir sınavda başarılı olamamak.",
+"es": "No aprobar un examen.",
+"pt": "Não passar numa prova.",
+"de": "Eine Prüfung nicht schaffen.",
+"ru": "Не сдать экзамен.",
+"uk": "Не скласти іспит."
+},
+"e": "❌",
+"c": "school"
+},
+{
+"id": "a2-cheat",
+"w": "cheat",
+"ipa": "tʃit",
+"pos": "v",
+"lvl": "A2",
+"def": "To do something dishonest to win or pass.",
+"ex": "He cheated in the exam.",
+"m": {
+"tr": "kopya çekmek",
+"es": "copiar (en un examen)",
+"pt": "colar (na prova)",
+"de": "schummeln",
+"ru": "списывать",
+"uk": "списувати"
+},
+"d": {
+"tr": "Kazanmak ya da geçmek için dürüst olmayan bir şey yapmak.",
+"es": "Hacer algo deshonesto para ganar o aprobar.",
+"pt": "Fazer algo desonesto para ganhar ou passar.",
+"de": "Etwas Unehrliches tun, um zu bestehen.",
+"ru": "Делать что-то нечестное, чтобы сдать.",
+"uk": "Робити щось нечесне, щоб скласти."
+},
+"e": "🙈",
+"c": "school"
+},
+{
+"id": "a2-copy",
+"w": "copy",
+"ipa": "ˈkɑp.i",
+"pos": "v",
+"lvl": "A2",
+"def": "To write or do the same thing as something else.",
+"ex": "Copy the words from the board.",
+"m": {
+"tr": "kopyalamak, geçirmek",
+"es": "copiar",
+"pt": "copiar",
+"de": "abschreiben",
+"ru": "переписывать",
+"uk": "переписувати"
+},
+"d": {
+"tr": "Başka bir şeyin aynısını yazmak ya da yapmak.",
+"es": "Escribir o hacer lo mismo que otra cosa.",
+"pt": "Escrever ou fazer igual a outra coisa.",
+"de": "Dasselbe schreiben oder tun wie etwas anderes.",
+"ru": "Писать или делать то же самое.",
+"uk": "Писати чи робити те саме."
+},
+"e": "📋",
+"c": "school"
+},
+{
+"id": "a2-project",
+"w": "project",
+"ipa": "ˈprɑdʒ.ekt",
+"pos": "n",
+"lvl": "A2",
+"def": "A piece of school work where you find out about a topic.",
+"ex": "We are doing a project on animals.",
+"m": {
+"tr": "proje",
+"es": "proyecto",
+"pt": "projeto",
+"de": "Projekt",
+"ru": "проект",
+"uk": "проєкт"
+},
+"d": {
+"tr": "Bir konuyu araştırdığın okul çalışması.",
+"es": "Trabajo escolar en el que investigas un tema.",
+"pt": "Trabalho escolar em que se pesquisa um tema.",
+"de": "Schularbeit, bei der man ein Thema erforscht.",
+"ru": "Школьная работа по изучению темы.",
+"uk": "Шкільна робота з вивчення теми."
+},
+"e": "📊",
+"c": "school"
+},
+{
+"id": "a2-essay",
+"w": "essay",
+"ipa": "ˈes.eɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "A short piece of writing on one subject.",
+"ex": "Write an essay about your city.",
+"m": {
+"tr": "kompozisyon",
+"es": "redacción",
+"pt": "redação",
+"de": "Aufsatz",
+"ru": "сочинение",
+"uk": "твір"
+},
+"d": {
+"tr": "Tek bir konu hakkında kısa yazı.",
+"es": "Texto corto sobre un tema.",
+"pt": "Texto curto sobre um assunto.",
+"de": "Kurzer Text über ein Thema.",
+"ru": "Короткий текст на одну тему.",
+"uk": "Короткий текст на одну тему."
+},
+"e": "📄",
+"c": "school"
+},
+{
+"id": "a2-science",
+"w": "science",
+"ipa": "ˈsaɪ.əns",
+"pos": "n",
+"lvl": "A2",
+"def": "The study of nature and how things work.",
+"ex": "We do experiments in science.",
+"m": {
+"tr": "fen bilgisi",
+"es": "ciencias",
+"pt": "ciências",
+"de": "Naturwissenschaft",
+"ru": "естествознание, наука",
+"uk": "природознавство, наука"
+},
+"d": {
+"tr": "Doğayı ve şeylerin nasıl çalıştığını inceleyen ders.",
+"es": "Estudio de la naturaleza y de cómo funcionan las cosas.",
+"pt": "Estudo da natureza e de como as coisas funcionam.",
+"de": "Lehre von der Natur und wie Dinge funktionieren.",
+"ru": "Изучение природы и того, как всё устроено.",
+"uk": "Вивчення природи й того, як усе влаштовано."
+},
+"e": "🔬",
+"c": "school"
+},
+{
+"id": "a2-history",
+"w": "history",
+"ipa": "ˈhɪs.tər.i",
+"pos": "n",
+"lvl": "A2",
+"def": "The study of things that happened in the past.",
+"ex": "I love history lessons.",
+"m": {
+"tr": "tarih",
+"es": "historia",
+"pt": "história",
+"de": "Geschichte",
+"ru": "история",
+"uk": "історія"
+},
+"d": {
+"tr": "Geçmişte olanları inceleyen ders.",
+"es": "Estudio de lo que pasó en el pasado.",
+"pt": "Estudo do que aconteceu no passado.",
+"de": "Lehre von dem, was früher geschah.",
+"ru": "Изучение прошлых событий.",
+"uk": "Вивчення минулих подій."
+},
+"e": "🏺",
+"c": "school"
+},
+{
+"id": "a2-geography",
+"w": "geography",
+"ipa": "dʒiˈɑɡ.rə.fi",
+"pos": "n",
+"lvl": "A2",
+"def": "The study of countries, mountains, rivers and weather.",
+"ex": "In geography we learn about maps.",
+"m": {
+"tr": "coğrafya",
+"es": "geografía",
+"pt": "geografia",
+"de": "Erdkunde",
+"ru": "география",
+"uk": "географія"
+},
+"d": {
+"tr": "Ülkeleri, dağları, nehirleri ve havayı inceleyen ders.",
+"es": "Estudio de países, montañas, ríos y clima.",
+"pt": "Estudo de países, montanhas, rios e clima.",
+"de": "Lehre von Ländern, Bergen, Flüssen und Wetter.",
+"ru": "Наука о странах, горах, реках, погоде.",
+"uk": "Наука про країни, гори, річки, погоду."
+},
+"e": "🗺️",
+"c": "school"
+},
+{
+"id": "a2-art",
+"w": "art",
+"ipa": "ɑrt",
+"pos": "n",
+"lvl": "A2",
+"def": "The subject where you draw, paint and make things.",
+"ex": "We painted flowers in art.",
+"m": {
+"tr": "resim dersi, sanat",
+"es": "plástica, arte",
+"pt": "artes",
+"de": "Kunst",
+"ru": "изобразительное искусство",
+"uk": "образотворче мистецтво"
+},
+"d": {
+"tr": "Çizdiğin, boyadığın ve bir şeyler yaptığın ders.",
+"es": "Asignatura en la que dibujas, pintas y creas cosas.",
+"pt": "Matéria em que se desenha, pinta e cria coisas.",
+"de": "Fach, in dem man zeichnet und malt.",
+"ru": "Предмет, где рисуют и мастерят.",
+"uk": "Предмет, де малюють і майструють."
+},
+"e": "🎨",
+"c": "school"
+},
+{
+"id": "a2-biology",
+"w": "biology",
+"ipa": "baɪˈɑl.ə.dʒi",
+"pos": "n",
+"lvl": "A2",
+"def": "The study of living things.",
+"ex": "In biology we study plants and animals.",
+"m": {
+"tr": "biyoloji",
+"es": "biología",
+"pt": "biologia",
+"de": "Biologie",
+"ru": "биология",
+"uk": "біологія"
+},
+"d": {
+"tr": "Canlıları inceleyen ders.",
+"es": "Estudio de los seres vivos.",
+"pt": "Estudo dos seres vivos.",
+"de": "Lehre von den Lebewesen.",
+"ru": "Наука о живых существах.",
+"uk": "Наука про живі істоти."
+},
+"e": "🧬",
+"c": "school"
+},
+{
+"id": "a2-translate",
+"w": "translate",
+"ipa": "trænsˈleɪt",
+"pos": "v",
+"lvl": "A2",
+"def": "To change words from one language into another.",
+"ex": "Can you translate this into Turkish?",
+"m": {
+"tr": "çevirmek",
+"es": "traducir",
+"pt": "traduzir",
+"de": "übersetzen",
+"ru": "переводить",
+"uk": "перекладати"
+},
+"d": {
+"tr": "Kelimeleri bir dilden diğerine aktarmak.",
+"es": "Pasar palabras de un idioma a otro.",
+"pt": "Passar palavras de uma língua para outra.",
+"de": "Wörter in eine andere Sprache übertragen.",
+"ru": "Передавать слова на другом языке.",
+"uk": "Передавати слова іншою мовою."
+},
+"e": "🌐",
+"c": "school"
+},
+{
+"id": "a2-dictionary",
+"w": "dictionary",
+"ipa": "ˈdɪk.ʃə.ner.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A book that tells you what words mean.",
+"ex": "Look up the word in your dictionary.",
+"m": {
+"tr": "sözlük",
+"es": "diccionario",
+"pt": "dicionário",
+"de": "Wörterbuch",
+"ru": "словарь",
+"uk": "словник"
+},
+"d": {
+"tr": "Kelimelerin ne anlama geldiğini söyleyen kitap.",
+"es": "Libro que dice qué significan las palabras.",
+"pt": "Livro que diz o que as palavras significam.",
+"de": "Buch, das die Bedeutung von Wörtern erklärt.",
+"ru": "Книга, объясняющая значение слов.",
+"uk": "Книжка, що пояснює значення слів."
+},
+"e": "📕",
+"c": "school"
+},
+{
+"id": "a2-underline",
+"w": "underline",
+"ipa": "ˌʌn.dərˈlaɪn",
+"pos": "v",
+"lvl": "A2",
+"def": "To draw a line under a word.",
+"ex": "Underline the verbs in each sentence.",
+"m": {
+"tr": "altını çizmek",
+"es": "subrayar",
+"pt": "sublinhar",
+"de": "unterstreichen",
+"ru": "подчёркивать",
+"uk": "підкреслювати"
+},
+"d": {
+"tr": "Bir kelimenin altına çizgi çekmek.",
+"es": "Trazar una línea debajo de una palabra.",
+"pt": "Traçar uma linha embaixo de uma palavra.",
+"de": "Eine Linie unter ein Wort ziehen.",
+"ru": "Проводить линию под словом.",
+"uk": "Проводити лінію під словом."
+},
+"e": "➖",
+"c": "school"
+},
+{
+"id": "a2-department-store",
+"w": "department store",
+"ipa": "dɪˈpɑrt.mənt ˌstɔr",
+"pos": "n",
+"lvl": "A2",
+"def": "A big shop with many parts that sell different things.",
+"ex": "I bought a coat in a department store.",
+"m": {
+"tr": "büyük mağaza",
+"es": "grandes almacenes",
+"pt": "loja de departamentos",
+"de": "Kaufhaus",
+"ru": "универмаг",
+"uk": "універмаг"
+},
+"d": {
+"tr": "Farklı şeyler satan birçok bölümü olan büyük mağaza.",
+"es": "Tienda grande con secciones que venden cosas distintas.",
+"pt": "Loja grande com setores que vendem coisas diferentes.",
+"de": "Großes Geschäft mit vielen Abteilungen.",
+"ru": "Большой магазин с разными отделами.",
+"uk": "Великий магазин із різними відділами."
+},
+"e": "🏬",
+"c": "shopping"
+},
+{
+"id": "a2-fitting-room",
+"w": "fitting room",
+"ipa": "ˈfɪt.ɪŋ ˌrum",
+"pos": "n",
+"lvl": "A2",
+"def": "A small room in a shop where you try on clothes.",
+"ex": "The fitting rooms are at the back.",
+"m": {
+"tr": "deneme kabini",
+"es": "probador",
+"pt": "provador",
+"de": "Umkleidekabine",
+"ru": "примерочная",
+"uk": "примірочна"
+},
+"d": {
+"tr": "Mağazada kıyafet denediğin küçük oda.",
+"es": "Cuarto pequeño de la tienda para probarse ropa.",
+"pt": "Cabine da loja para experimentar roupa.",
+"de": "Kleine Kabine zum Anprobieren.",
+"ru": "Кабинка в магазине для примерки.",
+"uk": "Кабінка в магазині для приміряння."
+},
+"e": "🚪",
+"c": "shopping"
+},
+{
+"id": "a2-customer-service",
+"w": "customer service",
+"ipa": "ˌkʌs.tə.mər ˈsɜr.vɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of a company that helps buyers with problems.",
+"ex": "Call customer service about your order.",
+"m": {
+"tr": "müşteri hizmetleri",
+"es": "atención al cliente",
+"pt": "atendimento ao cliente",
+"de": "Kundenservice",
+"ru": "служба поддержки клиентов",
+"uk": "служба підтримки клієнтів"
+},
+"d": {
+"tr": "Bir şirketin alıcılara sorunlarda yardım eden bölümü.",
+"es": "La parte de la empresa que ayuda a los compradores.",
+"pt": "A parte da empresa que ajuda os compradores.",
+"de": "Abteilung, die Käufern bei Problemen hilft.",
+"ru": "Отдел, помогающий покупателям с проблемами.",
+"uk": "Відділ, що допомагає покупцям із проблемами."
+},
+"e": "🎧",
+"c": "shopping"
+},
+{
+"id": "a2-online-shopping",
+"w": "online shopping",
+"ipa": "ˌɑn.laɪn ˈʃɑp.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Buying things on the internet.",
+"ex": "Online shopping saves me time.",
+"m": {
+"tr": "internetten alışveriş",
+"es": "compras por internet",
+"pt": "compras online",
+"de": "Online-Shopping",
+"ru": "покупки в интернете",
+"uk": "покупки в інтернеті"
+},
+"d": {
+"tr": "İnternette bir şeyler satın almak.",
+"es": "Comprar cosas por internet.",
+"pt": "Comprar coisas pela internet.",
+"de": "Dinge im Internet kaufen.",
+"ru": "Покупка вещей в интернете.",
+"uk": "Купівля речей в інтернеті."
+},
+"e": "🖥️",
+"c": "shopping"
+},
+{
+"id": "a2-delivery",
+"w": "delivery",
+"ipa": "dɪˈlɪv.ər.i",
+"pos": "n",
+"lvl": "A2",
+"def": "Bringing things you bought to your home.",
+"ex": "Delivery is free on orders over 500 lira.",
+"m": {
+"tr": "teslimat",
+"es": "entrega",
+"pt": "entrega",
+"de": "Lieferung",
+"ru": "доставка",
+"uk": "доставка"
+},
+"d": {
+"tr": "Aldığın şeylerin evine getirilmesi.",
+"es": "Llevar a tu casa lo que has comprado.",
+"pt": "Levar até sua casa o que você comprou.",
+"de": "Gekaufte Dinge nach Hause bringen.",
+"ru": "Привоз покупок к тебе домой.",
+"uk": "Привезення покупок до тебе додому."
+},
+"e": "📦",
+"c": "shopping"
+},
+{
+"id": "a2-order",
+"w": "order",
+"ipa": "ˈɔr.dər",
+"pos": "v",
+"lvl": "A2",
+"def": "To ask a shop or restaurant for something you want to buy.",
+"ex": "I ordered a new phone online.",
+"m": {
+"tr": "sipariş vermek",
+"es": "pedir, encargar",
+"pt": "encomendar, pedir",
+"de": "bestellen",
+"ru": "заказывать",
+"uk": "замовляти"
+},
+"d": {
+"tr": "Bir dükkândan ya da restorandan almak istediğin şeyi istemek.",
+"es": "Pedir a una tienda o restaurante lo que quieres comprar.",
+"pt": "Pedir a uma loja ou restaurante o que quer comprar.",
+"de": "Etwas bei einem Geschäft oder Restaurant anfordern.",
+"ru": "Просить в магазине или ресторане нужную вещь.",
+"uk": "Просити в магазині чи ресторані потрібну річ."
+},
+"e": "🧾",
+"c": "shopping"
+},
+{
+"id": "a2-special-offer",
+"w": "special offer",
+"ipa": "ˌspeʃ.əl ˈɔ.fər",
+"pos": "n",
+"lvl": "A2",
+"def": "A lower price for a short time.",
+"ex": "Coffee is on special offer this week.",
+"m": {
+"tr": "özel fırsat, kampanya",
+"es": "oferta especial",
+"pt": "oferta especial",
+"de": "Sonderangebot",
+"ru": "специальное предложение",
+"uk": "спеціальна пропозиція"
+},
+"d": {
+"tr": "Kısa süreliğine daha düşük fiyat.",
+"es": "Precio más bajo por poco tiempo.",
+"pt": "Preço mais baixo por pouco tempo.",
+"de": "Niedrigerer Preis für kurze Zeit.",
+"ru": "Сниженная цена на короткое время.",
+"uk": "Знижена ціна на короткий час."
+},
+"e": "🎉",
+"c": "shopping"
+},
+{
+"id": "a2-brand",
+"w": "brand",
+"ipa": "brænd",
+"pos": "n",
+"lvl": "A2",
+"def": "The name a company gives to its products.",
+"ex": "What brand is your phone?",
+"m": {
+"tr": "marka",
+"es": "marca",
+"pt": "marca",
+"de": "Marke",
+"ru": "бренд, марка",
+"uk": "бренд, марка"
+},
+"d": {
+"tr": "Bir şirketin ürünlerine verdiği ad.",
+"es": "El nombre que da una empresa a sus productos.",
+"pt": "O nome que uma empresa dá aos seus produtos.",
+"de": "Name, den eine Firma ihren Produkten gibt.",
+"ru": "Название, которое компания даёт товарам.",
+"uk": "Назва, яку компанія дає товарам."
+},
+"e": "™️",
+"c": "shopping"
+},
+{
+"id": "a2-aisle",
+"w": "aisle",
+"ipa": "aɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "A path between the shelves in a shop.",
+"ex": "The rice is in aisle five.",
+"m": {
+"tr": "reyon arası",
+"es": "pasillo (de tienda)",
+"pt": "corredor (de loja)",
+"de": "Gang (im Laden)",
+"ru": "проход между полками",
+"uk": "прохід між полицями"
+},
+"d": {
+"tr": "Dükkânda raflar arasındaki yol.",
+"es": "Pasillo entre las estanterías de una tienda.",
+"pt": "Corredor entre as prateleiras de uma loja.",
+"de": "Weg zwischen den Regalen im Laden.",
+"ru": "Проход между полками в магазине.",
+"uk": "Прохід між полицями в магазині."
+},
+"e": "🛤️",
+"c": "shopping"
+},
+{
+"id": "a2-half-price",
+"w": "half price",
+"ipa": "ˌhæf ˈpraɪs",
+"pos": "adj",
+"lvl": "A2",
+"def": "Costing 50% of the usual price.",
+"ex": "These boots were half price.",
+"m": {
+"tr": "yarı fiyatına",
+"es": "a mitad de precio",
+"pt": "pela metade do preço",
+"de": "zum halben Preis",
+"ru": "за полцены",
+"uk": "за пів ціни"
+},
+"d": {
+"tr": "Normal fiyatın %50'sine mal olan.",
+"es": "Que cuesta el 50 % del precio normal.",
+"pt": "Que custa 50% do preço normal.",
+"de": "Zum halben normalen Preis.",
+"ru": "Стоит половину обычной цены.",
+"uk": "Коштує половину звичайної ціни."
+},
+"e": "½",
+"c": "shopping"
+},
+{
+"id": "a2-window-shopping",
+"w": "window shopping",
+"ipa": "ˈwɪn.doʊ ˌʃɑp.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Looking at things in shops without buying.",
+"ex": "We went window shopping on Sunday.",
+"m": {
+"tr": "vitrin gezmek",
+"es": "mirar escaparates",
+"pt": "olhar vitrines",
+"de": "Schaufensterbummel",
+"ru": "прогулка по витринам",
+"uk": "розглядання вітрин"
+},
+"d": {
+"tr": "Bir şey almadan dükkânlardaki eşyalara bakmak.",
+"es": "Mirar cosas en las tiendas sin comprar.",
+"pt": "Olhar coisas nas lojas sem comprar.",
+"de": "Dinge in Geschäften ansehen, ohne zu kaufen.",
+"ru": "Смотреть товары, ничего не покупая.",
+"uk": "Розглядати товари, нічого не купуючи."
+},
+"e": "🪟",
+"c": "shopping"
+},
+{
+"id": "a2-gift-shop",
+"w": "gift shop",
+"ipa": "ˈɡɪft ˌʃɑp",
+"pos": "n",
+"lvl": "A2",
+"def": "A shop that sells presents and small souvenirs.",
+"ex": "We bought postcards in the gift shop.",
+"m": {
+"tr": "hediyelik eşya dükkânı",
+"es": "tienda de regalos",
+"pt": "loja de presentes",
+"de": "Geschenkladen",
+"ru": "сувенирный магазин",
+"uk": "сувенірна крамниця"
+},
+"d": {
+"tr": "Hediye ve küçük hatıra eşyası satan dükkân.",
+"es": "Tienda que vende regalos y recuerdos.",
+"pt": "Loja que vende presentes e lembrancinhas.",
+"de": "Laden für Geschenke und Souvenirs.",
+"ru": "Магазин подарков и сувениров.",
+"uk": "Крамниця подарунків і сувенірів."
+},
+"e": "🎁",
+"c": "shopping"
+},
+{
+"id": "a2-shopping-bag",
+"w": "shopping bag",
+"ipa": "ˈʃɑp.ɪŋ ˌbæɡ",
+"pos": "n",
+"lvl": "A2",
+"def": "A strong bag for carrying things you buy.",
+"ex": "Bring your own shopping bag.",
+"m": {
+"tr": "alışveriş çantası",
+"es": "bolsa de la compra",
+"pt": "sacola de compras",
+"de": "Einkaufstasche",
+"ru": "сумка для покупок",
+"uk": "сумка для покупок"
+},
+"d": {
+"tr": "Aldığın şeyleri taşımak için sağlam çanta.",
+"es": "Bolsa fuerte para llevar lo que compras.",
+"pt": "Sacola resistente para levar as compras.",
+"de": "Stabile Tasche für Einkäufe.",
+"ru": "Прочная сумка для покупок.",
+"uk": "Міцна сумка для покупок."
+},
+"e": "🛍️",
+"c": "shopping"
+},
+{
+"id": "a2-sold-out",
+"w": "sold out",
+"ipa": "ˌsoʊld ˈaʊt",
+"pos": "adj",
+"lvl": "A2",
+"def": "With none left to buy.",
+"ex": "Sorry, the tickets are sold out.",
+"m": {
+"tr": "tükendi",
+"es": "agotado",
+"pt": "esgotado",
+"de": "ausverkauft",
+"ru": "распродано",
+"uk": "розпродано"
+},
+"d": {
+"tr": "Alınacak hiç kalmamış.",
+"es": "Sin nada más para comprar.",
+"pt": "Sem mais nada para comprar.",
+"de": "Nichts mehr zu kaufen.",
+"ru": "Ничего не осталось в продаже.",
+"uk": "Нічого не залишилося в продажу."
+},
+"e": "🚫",
+"c": "shopping"
+},
+{
+"id": "a2-pay-in-cash",
+"w": "pay in cash",
+"ipa": "ˌpeɪ ɪn ˈkæʃ",
+"pos": "phr",
+"lvl": "A2",
+"def": "To pay with notes and coins.",
+"ex": "Can I pay in cash?",
+"m": {
+"tr": "nakit ödemek",
+"es": "pagar en efectivo",
+"pt": "pagar em dinheiro",
+"de": "bar bezahlen",
+"ru": "платить наличными",
+"uk": "платити готівкою"
+},
+"d": {
+"tr": "Kâğıt para ve bozuk parayla ödemek.",
+"es": "Pagar con billetes y monedas.",
+"pt": "Pagar com notas e moedas.",
+"de": "Mit Scheinen und Münzen bezahlen.",
+"ru": "Платить купюрами и монетами.",
+"uk": "Платити купюрами й монетами."
+},
+"e": "💵",
+"c": "shopping"
 }
 ]
