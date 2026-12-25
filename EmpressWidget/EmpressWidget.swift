@@ -187,5 +187,8 @@ struct WordWidget: Widget {
 
 @main
 struct EmpressWidgetBundle: WidgetBundle {
-    var body: some Widget { WordWidget() }
+    var body: some Widget {
+        WordWidget()
+        QuizWidget()
+    }
 }
