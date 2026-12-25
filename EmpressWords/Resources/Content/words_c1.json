@@ -1618,5 +1618,1652 @@
 },
 "e": "🗑️",
 "c": "ideas"
+},
+{
+"id": "c1-brush-up-on",
+"w": "brush up on",
+"ipa": "ˌbrʌʃ ˈʌp ɒn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To practise and improve a skill you have not used for a while.",
+"ex": "I need to brush up on my French before the trip.",
+"m": {
+"tr": "tazelemek (bilgi)",
+"es": "repasar, refrescar",
+"pt": "dar uma revisada em",
+"de": "auffrischen",
+"ru": "освежить (знания)",
+"uk": "освіжити (знання)"
+},
+"d": {
+"tr": "Bir süredir kullanmadığın bir beceriyi çalışıp geliştirmek.",
+"es": "Practicar y mejorar algo que hace tiempo no usas.",
+"pt": "Praticar e melhorar algo que você não usa há tempo.",
+"de": "Eine Fähigkeit, die man lange nicht genutzt hat, wieder üben.",
+"ru": "Подтянуть навык, которым давно не пользовался.",
+"uk": "Підтягнути навичку, якою давно не користувався."
+},
+"e": "📚",
+"c": "ideas"
+},
+{
+"id": "c1-come-across",
+"w": "come across",
+"ipa": "ˌkʌm əˈkrɒs",
+"pos": "pv",
+"lvl": "C1",
+"def": "To find or meet something by chance.",
+"ex": "I often come across old photos in the attic.",
+"m": {
+"tr": "rastlamak",
+"es": "toparse con",
+"pt": "deparar-se com",
+"de": "zufällig finden",
+"ru": "наткнуться на",
+"uk": "натрапити на"
+},
+"d": {
+"tr": "Bir şeyi ya da birini tesadüfen bulmak.",
+"es": "Encontrar algo o a alguien por casualidad.",
+"pt": "Encontrar algo ou alguém por acaso.",
+"de": "Etwas oder jemanden zufällig finden.",
+"ru": "Случайно найти что-то или встретить кого-то.",
+"uk": "Випадково знайти щось або зустріти когось."
+},
+"e": "🔎",
+"c": "ideas"
+},
+{
+"id": "c1-fall-through",
+"w": "fall through",
+"ipa": "ˌfɔːl ˈθruː",
+"pos": "pv",
+"lvl": "C1",
+"def": "When a plan fails and does not happen.",
+"ex": "The deal may fall through if we don't agree today.",
+"m": {
+"tr": "suya düşmek",
+"es": "fracasar, venirse abajo",
+"pt": "não dar certo",
+"de": "scheitern",
+"ru": "сорваться (о плане)",
+"uk": "зірватися (про план)"
+},
+"d": {
+"tr": "Bir planın başarısız olup gerçekleşmemesi.",
+"es": "Cuando un plan fracasa y no se realiza.",
+"pt": "Quando um plano falha e não acontece.",
+"de": "Wenn ein Plan scheitert und nicht stattfindet.",
+"ru": "Когда план проваливается и не осуществляется.",
+"uk": "Коли план провалюється й не здійснюється."
+},
+"e": "🕳️",
+"c": "ideas"
+},
+{
+"id": "c1-iron-out",
+"w": "iron out",
+"ipa": "ˌaɪ.ən ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To solve the small problems in something.",
+"ex": "We need to iron out a few details before signing.",
+"m": {
+"tr": "halletmek (sorunları)",
+"es": "limar asperezas",
+"pt": "acertar os detalhes",
+"de": "ausbügeln",
+"ru": "уладить (мелкие проблемы)",
+"uk": "владнати (дрібні проблеми)"
+},
+"d": {
+"tr": "Bir şeydeki küçük sorunları çözmek.",
+"es": "Resolver los pequeños problemas de algo.",
+"pt": "Resolver os pequenos problemas de algo.",
+"de": "Die kleinen Probleme einer Sache lösen.",
+"ru": "Решить мелкие проблемы в чём-то.",
+"uk": "Розв'язати дрібні проблеми в чомусь."
+},
+"e": "🧺",
+"c": "ideas"
+},
+{
+"id": "c1-phase-out",
+"w": "phase out",
+"ipa": "ˌfeɪz ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To stop using something slowly, step by step.",
+"ex": "The city plans to phase out diesel buses.",
+"m": {
+"tr": "aşamalı olarak kaldırmak",
+"es": "eliminar gradualmente",
+"pt": "eliminar aos poucos",
+"de": "auslaufen lassen",
+"ru": "постепенно отказаться от",
+"uk": "поступово відмовитися від"
+},
+"d": {
+"tr": "Bir şeyi adım adım kullanmayı bırakmak.",
+"es": "Dejar de usar algo poco a poco.",
+"pt": "Parar de usar algo passo a passo.",
+"de": "Etwas Schritt für Schritt nicht mehr verwenden.",
+"ru": "Постепенно прекращать использовать что-то.",
+"uk": "Поступово припиняти використовувати щось."
+},
+"e": "📉",
+"c": "ideas"
+},
+{
+"id": "c1-rule-out",
+"w": "rule out",
+"ipa": "ˌruːl ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To decide that something is not possible.",
+"ex": "The doctor wants to rule out a serious illness.",
+"m": {
+"tr": "olasılık dışı bırakmak",
+"es": "descartar",
+"pt": "descartar",
+"de": "ausschließen",
+"ru": "исключить (вариант)",
+"uk": "виключити (варіант)"
+},
+"d": {
+"tr": "Bir şeyin mümkün olmadığına karar vermek.",
+"es": "Decidir que algo no es posible.",
+"pt": "Decidir que algo não é possível.",
+"de": "Entscheiden, dass etwas nicht möglich ist.",
+"ru": "Решить, что что-то невозможно.",
+"uk": "Вирішити, що щось неможливо."
+},
+"e": "❌",
+"c": "ideas"
+},
+{
+"id": "c1-back-down",
+"w": "back down",
+"ipa": "ˌbæk ˈdaʊn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To stop asking for something after people argue against you.",
+"ex": "Neither side wants to back down.",
+"m": {
+"tr": "geri adım atmak",
+"es": "echarse atrás",
+"pt": "recuar",
+"de": "nachgeben",
+"ru": "отступить (в споре)",
+"uk": "відступити (у суперечці)"
+},
+"d": {
+"tr": "İnsanlar karşı çıktığı için bir isteğinden vazgeçmek.",
+"es": "Dejar de pedir algo cuando otros se oponen.",
+"pt": "Parar de pedir algo quando os outros se opõem.",
+"de": "Eine Forderung aufgeben, wenn andere dagegen sind.",
+"ru": "Отказаться от требования под давлением других.",
+"uk": "Відмовитися від вимоги під тиском інших."
+},
+"e": "🏳️",
+"c": "ideas"
+},
+{
+"id": "c1-carry-out",
+"w": "carry out",
+"ipa": "ˌkær.i ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To do a task or a plan.",
+"ex": "The team will carry out a survey next month.",
+"m": {
+"tr": "yürütmek, gerçekleştirmek",
+"es": "llevar a cabo",
+"pt": "realizar",
+"de": "durchführen",
+"ru": "проводить, выполнять",
+"uk": "проводити, виконувати"
+},
+"d": {
+"tr": "Bir görevi ya da planı yerine getirmek.",
+"es": "Realizar una tarea o un plan.",
+"pt": "Realizar uma tarefa ou um plano.",
+"de": "Eine Aufgabe oder einen Plan ausführen.",
+"ru": "Выполнить задание или план.",
+"uk": "Виконати завдання чи план."
+},
+"e": "✅",
+"c": "ideas"
+},
+{
+"id": "c1-catch-up-on",
+"w": "catch up on",
+"ipa": "ˌkætʃ ˈʌp ɒn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To do something you didn't have time to do earlier.",
+"ex": "At the weekend I catch up on sleep.",
+"m": {
+"tr": "telafi etmek (eksik kalanı)",
+"es": "ponerse al día con",
+"pt": "pôr em dia",
+"de": "nachholen",
+"ru": "наверстать",
+"uk": "надолужити"
+},
+"d": {
+"tr": "Daha önce zaman bulamadığın bir şeyi yapmak.",
+"es": "Hacer algo que antes no tuviste tiempo de hacer.",
+"pt": "Fazer algo que antes não deu tempo de fazer.",
+"de": "Etwas tun, wofür man vorher keine Zeit hatte.",
+"ru": "Сделать то, на что раньше не хватило времени.",
+"uk": "Зробити те, на що раніше не вистачило часу."
+},
+"e": "🏃",
+"c": "ideas"
+},
+{
+"id": "c1-cut-back-on",
+"w": "cut back on",
+"ipa": "ˌkʌt ˈbæk ɒn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To use or spend less of something.",
+"ex": "We should cut back on sugar.",
+"m": {
+"tr": "azaltmak (tüketimi)",
+"es": "recortar, reducir",
+"pt": "cortar, reduzir",
+"de": "einschränken",
+"ru": "сократить (потребление)",
+"uk": "скоротити (споживання)"
+},
+"d": {
+"tr": "Bir şeyden daha az kullanmak ya da harcamak.",
+"es": "Usar o gastar menos de algo.",
+"pt": "Usar ou gastar menos de algo.",
+"de": "Weniger von etwas verbrauchen oder ausgeben.",
+"ru": "Меньше использовать или тратить что-то.",
+"uk": "Менше використовувати чи витрачати щось."
+},
+"e": "✂️",
+"c": "ideas"
+},
+{
+"id": "c1-drop-out",
+"w": "drop out",
+"ipa": "ˌdrɒp ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To leave a school or course before it ends.",
+"ex": "Some students drop out in the first year.",
+"m": {
+"tr": "okulu bırakmak",
+"es": "abandonar los estudios",
+"pt": "largar os estudos",
+"de": "abbrechen (Studium)",
+"ru": "бросить учёбу",
+"uk": "кинути навчання"
+},
+"d": {
+"tr": "Bir okulu ya da kursu bitmeden bırakmak.",
+"es": "Dejar una escuela o curso antes de terminarlo.",
+"pt": "Sair de uma escola ou curso antes do fim.",
+"de": "Eine Schule oder einen Kurs vor dem Ende verlassen.",
+"ru": "Уйти из школы или с курса до окончания.",
+"uk": "Піти зі школи чи курсу до закінчення."
+},
+"e": "🚪",
+"c": "ideas"
+},
+{
+"id": "c1-get-away-with",
+"w": "get away with",
+"ipa": "ˌɡet əˈweɪ wɪð",
+"pos": "pv",
+"lvl": "C1",
+"def": "To do something wrong and not be punished.",
+"ex": "He thinks he can get away with lying.",
+"m": {
+"tr": "paçayı kurtarmak",
+"es": "salirse con la suya",
+"pt": "sair impune",
+"de": "ungestraft davonkommen",
+"ru": "выйти сухим из воды",
+"uk": "вийти сухим із води"
+},
+"d": {
+"tr": "Yanlış bir şey yapıp cezalandırılmamak.",
+"es": "Hacer algo malo y no recibir castigo.",
+"pt": "Fazer algo errado e não ser punido.",
+"de": "Etwas Falsches tun und nicht bestraft werden.",
+"ru": "Сделать что-то плохое и не быть наказанным.",
+"uk": "Зробити щось погане й не бути покараним."
+},
+"e": "😏",
+"c": "ideas"
+},
+{
+"id": "c1-look-into",
+"w": "look into",
+"ipa": "ˌlʊk ˈɪn.tuː",
+"pos": "pv",
+"lvl": "C1",
+"def": "To try to find out the facts about a problem.",
+"ex": "The manager promised to look into my complaint.",
+"m": {
+"tr": "araştırmak, incelemek",
+"es": "investigar",
+"pt": "investigar",
+"de": "untersuchen (Problem)",
+"ru": "разобраться в",
+"uk": "розібратися в"
+},
+"d": {
+"tr": "Bir sorunla ilgili gerçekleri öğrenmeye çalışmak.",
+"es": "Intentar averiguar los hechos de un problema.",
+"pt": "Tentar descobrir os fatos de um problema.",
+"de": "Versuchen, die Fakten eines Problems herauszufinden.",
+"ru": "Пытаться выяснить факты о проблеме.",
+"uk": "Намагатися з'ясувати факти про проблему."
+},
+"e": "🔍",
+"c": "ideas"
+},
+{
+"id": "c1-make-up-for",
+"w": "make up for",
+"ipa": "ˌmeɪk ˈʌp fɔːr",
+"pos": "pv",
+"lvl": "C1",
+"def": "To do something good so that a bad thing is less bad.",
+"ex": "I'll make up for being late by buying lunch.",
+"m": {
+"tr": "telafi etmek (hatayı)",
+"es": "compensar",
+"pt": "compensar",
+"de": "wiedergutmachen",
+"ru": "загладить вину",
+"uk": "загладити провину"
+},
+"d": {
+"tr": "Kötü bir şeyi hafifletmek için iyi bir şey yapmak.",
+"es": "Hacer algo bueno para que algo malo sea menos malo.",
+"pt": "Fazer algo bom para que algo ruim fique menos ruim.",
+"de": "Etwas Gutes tun, damit etwas Schlechtes weniger schlimm ist.",
+"ru": "Сделать что-то хорошее, чтобы сгладить плохое.",
+"uk": "Зробити щось добре, щоб згладити погане."
+},
+"e": "💐",
+"c": "ideas"
+},
+{
+"id": "c1-put-up-with",
+"w": "put up with",
+"ipa": "ˌpʊt ˈʌp wɪð",
+"pos": "pv",
+"lvl": "C1",
+"def": "To accept something unpleasant without complaining.",
+"ex": "I can't put up with this noise any more.",
+"m": {
+"tr": "katlanmak",
+"es": "aguantar",
+"pt": "aguentar",
+"de": "sich gefallen lassen",
+"ru": "мириться с",
+"uk": "миритися з"
+},
+"d": {
+"tr": "Hoş olmayan bir şeyi şikâyet etmeden kabul etmek.",
+"es": "Aceptar algo desagradable sin quejarse.",
+"pt": "Aceitar algo desagradável sem reclamar.",
+"de": "Etwas Unangenehmes ohne Beschwerde hinnehmen.",
+"ru": "Терпеть неприятное, не жалуясь.",
+"uk": "Терпіти неприємне, не скаржачись."
+},
+"e": "😤",
+"c": "ideas"
+},
+{
+"id": "c1-mortgage",
+"w": "mortgage",
+"ipa": "ˈmɔː.ɡɪdʒ",
+"pos": "n",
+"lvl": "C1",
+"def": "A long loan from a bank to buy a home.",
+"ex": "We pay our mortgage every month.",
+"m": {
+"tr": "konut kredisi",
+"es": "hipoteca",
+"pt": "financiamento imobiliário",
+"de": "Hypothek",
+"ru": "ипотека",
+"uk": "іпотека"
+},
+"d": {
+"tr": "Ev almak için bankadan alınan uzun vadeli kredi.",
+"es": "Préstamo largo de un banco para comprar una casa.",
+"pt": "Empréstimo longo de um banco para comprar uma casa.",
+"de": "Langes Darlehen einer Bank, um ein Haus zu kaufen.",
+"ru": "Долгий банковский кредит на покупку жилья.",
+"uk": "Довгий банківський кредит на купівлю житла."
+},
+"e": "🏠",
+"c": "apartment"
+},
+{
+"id": "c1-tenancy-agreement",
+"w": "tenancy agreement",
+"ipa": "ˈten.ən.si əˌɡriː.mənt",
+"pos": "n",
+"lvl": "C1",
+"def": "A contract between a tenant and a landlord.",
+"ex": "Read the tenancy agreement before you sign.",
+"m": {
+"tr": "kira sözleşmesi",
+"es": "contrato de alquiler",
+"pt": "contrato de locação",
+"de": "Mietvertrag",
+"ru": "договор аренды",
+"uk": "договір оренди"
+},
+"d": {
+"tr": "Kiracı ile ev sahibi arasındaki sözleşme.",
+"es": "Contrato entre el inquilino y el casero.",
+"pt": "Contrato entre inquilino e senhorio.",
+"de": "Vertrag zwischen Mieter und Vermieter.",
+"ru": "Договор между арендатором и арендодателем.",
+"uk": "Договір між орендарем і орендодавцем."
+},
+"e": "📝",
+"c": "apartment"
+},
+{
+"id": "c1-security-deposit",
+"w": "security deposit",
+"ipa": "sɪˈkjʊə.rə.ti dɪˌpɒz.ɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "Money you give a landlord that you get back if you cause no damage.",
+"ex": "We got our security deposit back when we moved out.",
+"m": {
+"tr": "depozito",
+"es": "fianza",
+"pt": "caução",
+"de": "Kaution",
+"ru": "залог за жильё",
+"uk": "застава за житло"
+},
+"d": {
+"tr": "Hasar vermezsen geri aldığın, ev sahibine verdiğin para.",
+"es": "Dinero que das al casero y recuperas si no hay daños.",
+"pt": "Dinheiro dado ao senhorio que volta se não houver danos.",
+"de": "Geld für den Vermieter, das man ohne Schäden zurückbekommt.",
+"ru": "Деньги хозяину жилья, которые вернут, если нет ущерба.",
+"uk": "Гроші власнику житла, які повернуть, якщо немає шкоди."
+},
+"e": "💰",
+"c": "apartment"
+},
+{
+"id": "c1-referral",
+"w": "referral",
+"ipa": "rɪˈfɜː.rəl",
+"pos": "n",
+"lvl": "C1",
+"def": "When your doctor sends you to a specialist.",
+"ex": "My GP gave me a referral to a heart specialist.",
+"m": {
+"tr": "sevk",
+"es": "derivación (médica)",
+"pt": "encaminhamento",
+"de": "Überweisung (ärztlich)",
+"ru": "направление к специалисту",
+"uk": "направлення до спеціаліста"
+},
+"d": {
+"tr": "Doktorunun seni bir uzmana göndermesi.",
+"es": "Cuando tu médico te envía a un especialista.",
+"pt": "Quando seu médico te envia a um especialista.",
+"de": "Wenn dein Arzt dich zu einem Facharzt schickt.",
+"ru": "Когда врач отправляет тебя к специалисту.",
+"uk": "Коли лікар направляє тебе до спеціаліста."
+},
+"e": "📨",
+"c": "doctor"
+},
+{
+"id": "c1-diagnosis",
+"w": "diagnosis",
+"ipa": "ˌdaɪ.əɡˈnəʊ.sɪs",
+"pos": "n",
+"lvl": "C1",
+"def": "The doctor's decision about what illness you have.",
+"ex": "The diagnosis was a simple infection.",
+"m": {
+"tr": "teşhis",
+"es": "diagnóstico",
+"pt": "diagnóstico",
+"de": "Diagnose",
+"ru": "диагноз",
+"uk": "діагноз"
+},
+"d": {
+"tr": "Doktorun hangi hastalığın olduğuna dair kararı.",
+"es": "La decisión del médico sobre qué enfermedad tienes.",
+"pt": "A decisão do médico sobre qual doença você tem.",
+"de": "Die Entscheidung des Arztes, welche Krankheit man hat.",
+"ru": "Заключение врача о том, чем ты болеешь.",
+"uk": "Висновок лікаря про те, чим ти хворієш."
+},
+"e": "🩺",
+"c": "doctor"
+},
+{
+"id": "c1-outpatient",
+"w": "outpatient",
+"ipa": "ˈaʊtˌpeɪ.ʃənt",
+"pos": "n",
+"lvl": "C1",
+"def": "A patient who goes to hospital for treatment but does not stay the night.",
+"ex": "The surgery is done as an outpatient.",
+"m": {
+"tr": "ayakta tedavi hastası",
+"es": "paciente ambulatorio",
+"pt": "paciente ambulatorial",
+"de": "ambulanter Patient",
+"ru": "амбулаторный пациент",
+"uk": "амбулаторний пацієнт"
+},
+"d": {
+"tr": "Hastanede tedavi gören ama gece kalmayan hasta.",
+"es": "Paciente que recibe tratamiento en el hospital sin quedarse a dormir.",
+"pt": "Paciente tratado no hospital sem passar a noite.",
+"de": "Patient, der im Krankenhaus behandelt wird, aber nicht übernachtet.",
+"ru": "Пациент, который лечится в больнице, но не остаётся на ночь.",
+"uk": "Пацієнт, який лікується в лікарні, але не залишається на ніч."
+},
+"e": "🏥",
+"c": "doctor"
+},
+{
+"id": "c1-overdraft",
+"w": "overdraft",
+"ipa": "ˈəʊ.və.drɑːft",
+"pos": "n",
+"lvl": "C1",
+"def": "Money you take from your bank account when there is no money left in it.",
+"ex": "I'm paying back my overdraft.",
+"m": {
+"tr": "ek hesap (eksi bakiye)",
+"es": "descubierto",
+"pt": "cheque especial",
+"de": "Überziehungskredit",
+"ru": "овердрафт",
+"uk": "овердрафт"
+},
+"d": {
+"tr": "Hesabında para kalmadığında bankadan kullandığın para.",
+"es": "Dinero que usas de tu cuenta cuando ya no queda saldo.",
+"pt": "Dinheiro que você usa da conta quando não há mais saldo.",
+"de": "Geld, das man vom Konto nimmt, wenn nichts mehr darauf ist.",
+"ru": "Деньги, которые берёшь со счёта, когда на нём уже ноль.",
+"uk": "Гроші, які береш із рахунку, коли на ньому вже нуль."
+},
+"e": "➖",
+"c": "bank"
+},
+{
+"id": "c1-pension",
+"w": "pension",
+"ipa": "ˈpen.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "Money you get regularly after you stop working because of age.",
+"ex": "My grandfather lives on his pension.",
+"m": {
+"tr": "emekli maaşı",
+"es": "pensión",
+"pt": "aposentadoria",
+"de": "Rente",
+"ru": "пенсия",
+"uk": "пенсія"
+},
+"d": {
+"tr": "Yaş nedeniyle çalışmayı bıraktıktan sonra düzenli aldığın para.",
+"es": "Dinero que recibes regularmente al jubilarte.",
+"pt": "Dinheiro que você recebe regularmente após se aposentar.",
+"de": "Geld, das man nach dem Arbeitsleben regelmäßig bekommt.",
+"ru": "Деньги, которые регулярно получаешь после выхода на пенсию.",
+"uk": "Гроші, які регулярно отримуєш після виходу на пенсію."
+},
+"e": "👴",
+"c": "bank"
+},
+{
+"id": "c1-tax-return",
+"w": "tax return",
+"ipa": "ˈtæks rɪˌtɜːn",
+"pos": "n",
+"lvl": "C1",
+"def": "A form you fill in to tell the government how much you earned.",
+"ex": "I have to send my tax return by April.",
+"m": {
+"tr": "vergi beyannamesi",
+"es": "declaración de la renta",
+"pt": "declaração de imposto de renda",
+"de": "Steuererklärung",
+"ru": "налоговая декларация",
+"uk": "податкова декларація"
+},
+"d": {
+"tr": "Devlete ne kadar kazandığını bildirmek için doldurduğun form.",
+"es": "Formulario para decir al Estado cuánto ganaste.",
+"pt": "Formulário para informar ao governo quanto você ganhou.",
+"de": "Formular, um dem Staat dein Einkommen mitzuteilen.",
+"ru": "Бланк, где сообщаешь государству о своих доходах.",
+"uk": "Бланк, де повідомляєш державі про свої доходи."
+},
+"e": "🧾",
+"c": "bills"
+},
+{
+"id": "c1-phishing",
+"w": "phishing",
+"ipa": "ˈfɪʃ.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Fake emails or messages that try to steal your passwords.",
+"ex": "That message is a phishing attempt.",
+"m": {
+"tr": "oltalama (sahte e-posta)",
+"es": "phishing",
+"pt": "phishing",
+"de": "Phishing",
+"ru": "фишинг",
+"uk": "фішинг"
+},
+"d": {
+"tr": "Şifrelerini çalmaya çalışan sahte e-postalar ya da mesajlar.",
+"es": "Correos o mensajes falsos que intentan robar contraseñas.",
+"pt": "E-mails ou mensagens falsas que tentam roubar senhas.",
+"de": "Gefälschte E-Mails oder Nachrichten, die Passwörter stehlen wollen.",
+"ru": "Поддельные письма или сообщения для кражи паролей.",
+"uk": "Підроблені листи чи повідомлення для крадіжки паролів."
+},
+"e": "🎣",
+"c": "onlineSafety"
+},
+{
+"id": "c1-identity-theft",
+"w": "identity theft",
+"ipa": "aɪˈden.tə.ti ˌθeft",
+"pos": "n",
+"lvl": "C1",
+"def": "When someone uses your personal details to pretend to be you.",
+"ex": "Shred old bank letters to avoid identity theft.",
+"m": {
+"tr": "kimlik hırsızlığı",
+"es": "robo de identidad",
+"pt": "roubo de identidade",
+"de": "Identitätsdiebstahl",
+"ru": "кража личных данных",
+"uk": "крадіжка особистих даних"
+},
+"d": {
+"tr": "Birinin kişisel bilgilerini kullanıp sen gibi davranması.",
+"es": "Cuando alguien usa tus datos para hacerse pasar por ti.",
+"pt": "Quando alguém usa seus dados para se passar por você.",
+"de": "Wenn jemand deine Daten nutzt, um sich als dich auszugeben.",
+"ru": "Когда кто-то использует твои данные, выдавая себя за тебя.",
+"uk": "Коли хтось використовує твої дані, видаючи себе за тебе."
+},
+"e": "🕵️",
+"c": "onlineSafety"
+},
+{
+"id": "c1-terms-and-conditions",
+"w": "terms and conditions",
+"ipa": "ˌtɜːmz ən kənˈdɪʃ.ənz",
+"pos": "n",
+"lvl": "C1",
+"def": "The rules you agree to when you use a service.",
+"ex": "Nobody reads the terms and conditions.",
+"m": {
+"tr": "kullanım şartları",
+"es": "términos y condiciones",
+"pt": "termos e condições",
+"de": "Geschäftsbedingungen",
+"ru": "условия использования",
+"uk": "умови використання"
+},
+"d": {
+"tr": "Bir hizmeti kullanırken kabul ettiğin kurallar.",
+"es": "Las reglas que aceptas al usar un servicio.",
+"pt": "As regras que você aceita ao usar um serviço.",
+"de": "Die Regeln, denen man bei einem Dienst zustimmt.",
+"ru": "Правила, с которыми соглашаешься, пользуясь услугой.",
+"uk": "Правила, з якими погоджуєшся, користуючись послугою."
+},
+"e": "📜",
+"c": "onlineSafety"
+},
+{
+"id": "c1-eligibility",
+"w": "eligibility",
+"ipa": "ˌel.ɪ.dʒəˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "Having the right to do or get something.",
+"ex": "Check your eligibility for the housing grant.",
+"m": {
+"tr": "uygunluk, hak sahipliği",
+"es": "requisitos, derecho",
+"pt": "elegibilidade",
+"de": "Berechtigung",
+"ru": "право на что-либо",
+"uk": "право на щось"
+},
+"d": {
+"tr": "Bir şeyi yapma ya da alma hakkına sahip olmak.",
+"es": "Tener derecho a hacer o recibir algo.",
+"pt": "Ter o direito de fazer ou receber algo.",
+"de": "Das Recht haben, etwas zu tun oder zu bekommen.",
+"ru": "Право что-то делать или получать.",
+"uk": "Право щось робити чи отримувати."
+},
+"e": "✅",
+"c": "townServices"
+},
+{
+"id": "c1-advocate",
+"w": "advocate",
+"ipa": "ˈæd.və.kət",
+"pos": "n",
+"lvl": "C1",
+"def": "A person who speaks for someone and supports them.",
+"ex": "A patient advocate helped her talk to the doctors.",
+"m": {
+"tr": "savunucu",
+"es": "defensor",
+"pt": "defensor",
+"de": "Fürsprecher",
+"ru": "защитник интересов",
+"uk": "захисник інтересів"
+},
+"d": {
+"tr": "Biri adına konuşan ve onu destekleyen kişi.",
+"es": "Persona que habla por alguien y lo apoya.",
+"pt": "Pessoa que fala por alguém e o apoia.",
+"de": "Person, die für jemanden spricht und ihn unterstützt.",
+"ru": "Человек, который говорит от чьего-то имени и поддерживает.",
+"uk": "Людина, яка говорить від чийогось імені й підтримує."
+},
+"e": "🗣️",
+"c": "support"
+},
+{
+"id": "c1-postgraduate",
+"w": "postgraduate",
+"ipa": "ˌpəʊstˈɡrædʒ.u.ət",
+"pos": "n",
+"lvl": "C1",
+"def": "A student studying for a second degree after university.",
+"ex": "She is a postgraduate at Oxford.",
+"m": {
+"tr": "lisansüstü öğrenci",
+"es": "estudiante de posgrado",
+"pt": "pós-graduando",
+"de": "Masterstudent",
+"ru": "магистрант, аспирант",
+"uk": "магістрант, аспірант"
+},
+"d": {
+"tr": "Üniversiteden sonra ikinci bir derece için okuyan öğrenci.",
+"es": "Estudiante que hace un segundo título tras la carrera.",
+"pt": "Estudante que faz um segundo título após a graduação.",
+"de": "Student, der nach dem ersten Abschluss weiterstudiert.",
+"ru": "Студент, получающий вторую степень после вуза.",
+"uk": "Студент, який здобуває другий ступінь після вишу."
+},
+"e": "🎓",
+"c": "college"
+},
+{
+"id": "c1-dissertation",
+"w": "dissertation",
+"ipa": "ˌdɪs.əˈteɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A long piece of writing for a university degree.",
+"ex": "I'm writing my dissertation on climate change.",
+"m": {
+"tr": "tez",
+"es": "tesis, trabajo final",
+"pt": "dissertação",
+"de": "Abschlussarbeit",
+"ru": "дипломная работа",
+"uk": "дипломна робота"
+},
+"d": {
+"tr": "Üniversite derecesi için yazılan uzun yazı.",
+"es": "Texto largo para un título universitario.",
+"pt": "Texto longo para um diploma universitário.",
+"de": "Lange schriftliche Arbeit für einen Hochschulabschluss.",
+"ru": "Большая письменная работа для получения диплома.",
+"uk": "Велика письмова робота для отримання диплома."
+},
+"e": "📚",
+"c": "college"
+},
+{
+"id": "c1-chronic",
+"w": "chronic",
+"ipa": "ˈkrɒn.ɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Lasting for a long time, often an illness.",
+"ex": "She has chronic back pain.",
+"m": {
+"tr": "kronik",
+"es": "crónico",
+"pt": "crônico",
+"de": "chronisch",
+"ru": "хронический",
+"uk": "хронічний"
+},
+"d": {
+"tr": "Uzun süre devam eden, çoğu zaman bir hastalık.",
+"es": "Que dura mucho tiempo, a menudo una enfermedad.",
+"pt": "Que dura muito tempo, muitas vezes uma doença.",
+"de": "Lange andauernd, oft eine Krankheit.",
+"ru": "Длящийся долго, часто о болезни.",
+"uk": "Тривалий, часто про хворобу."
+},
+"e": "⏳",
+"c": "health"
+},
+{
+"id": "c1-insomnia",
+"w": "insomnia",
+"ipa": "ɪnˈsɒm.ni.ə",
+"pos": "n",
+"lvl": "C1",
+"def": "Being unable to sleep.",
+"ex": "Stress can cause insomnia.",
+"m": {
+"tr": "uykusuzluk",
+"es": "insomnio",
+"pt": "insônia",
+"de": "Schlaflosigkeit",
+"ru": "бессонница",
+"uk": "безсоння"
+},
+"d": {
+"tr": "Uyuyamamak.",
+"es": "No poder dormir.",
+"pt": "Não conseguir dormir.",
+"de": "Nicht schlafen können.",
+"ru": "Неспособность уснуть.",
+"uk": "Нездатність заснути."
+},
+"e": "🌙",
+"c": "health"
+},
+{
+"id": "c1-contagious",
+"w": "contagious",
+"ipa": "kənˈteɪ.dʒəs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Able to pass from one person to another.",
+"ex": "The flu is very contagious.",
+"m": {
+"tr": "bulaşıcı",
+"es": "contagioso",
+"pt": "contagioso",
+"de": "ansteckend",
+"ru": "заразный",
+"uk": "заразний"
+},
+"d": {
+"tr": "Bir kişiden diğerine geçebilen.",
+"es": "Que puede pasar de una persona a otra.",
+"pt": "Que pode passar de uma pessoa para outra.",
+"de": "Was von einem Menschen auf den anderen übergehen kann.",
+"ru": "Способный передаваться от человека к человеку.",
+"uk": "Здатний передаватися від людини до людини."
+},
+"e": "🦠",
+"c": "health"
+},
+{
+"id": "c1-redundancy",
+"w": "redundancy",
+"ipa": "rɪˈdʌn.dən.si",
+"pos": "n",
+"lvl": "C1",
+"def": "Losing your job because the company does not need it any more.",
+"ex": "Hundreds of workers face redundancy.",
+"m": {
+"tr": "işten çıkarılma (kadro)",
+"es": "despido (por reducción de plantilla)",
+"pt": "demissão (corte de vagas)",
+"de": "betriebsbedingte Kündigung",
+"ru": "сокращение (штата)",
+"uk": "скорочення (штату)"
+},
+"d": {
+"tr": "Şirket artık ihtiyaç duymadığı için işini kaybetmek.",
+"es": "Perder el trabajo porque la empresa ya no lo necesita.",
+"pt": "Perder o emprego porque a empresa não precisa mais dele.",
+"de": "Den Job verlieren, weil die Firma ihn nicht mehr braucht.",
+"ru": "Потеря работы, потому что компании она больше не нужна.",
+"uk": "Втрата роботи, бо компанії вона більше не потрібна."
+},
+"e": "📦",
+"c": "work"
+},
+{
+"id": "c1-workload",
+"w": "workload",
+"ipa": "ˈwɜːk.ləʊd",
+"pos": "n",
+"lvl": "C1",
+"def": "The amount of work a person has to do.",
+"ex": "My workload is huge this month.",
+"m": {
+"tr": "iş yükü",
+"es": "carga de trabajo",
+"pt": "carga de trabalho",
+"de": "Arbeitspensum",
+"ru": "рабочая нагрузка",
+"uk": "робоче навантаження"
+},
+"d": {
+"tr": "Bir kişinin yapması gereken iş miktarı.",
+"es": "La cantidad de trabajo que alguien tiene que hacer.",
+"pt": "A quantidade de trabalho que alguém tem de fazer.",
+"de": "Die Menge Arbeit, die jemand erledigen muss.",
+"ru": "Объём работы, который нужно сделать.",
+"uk": "Обсяг роботи, який потрібно виконати."
+},
+"e": "📚",
+"c": "work"
+},
+{
+"id": "c1-recruitment",
+"w": "recruitment",
+"ipa": "rɪˈkruːt.mənt",
+"pos": "n",
+"lvl": "C1",
+"def": "Finding new people to work for a company.",
+"ex": "Recruitment starts in September.",
+"m": {
+"tr": "işe alım",
+"es": "contratación",
+"pt": "recrutamento",
+"de": "Personalbeschaffung",
+"ru": "набор персонала",
+"uk": "набір персоналу"
+},
+"d": {
+"tr": "Bir şirkette çalışacak yeni insanlar bulmak.",
+"es": "Buscar personas nuevas para trabajar en una empresa.",
+"pt": "Encontrar novas pessoas para trabalhar numa empresa.",
+"de": "Neue Mitarbeiter für eine Firma finden.",
+"ru": "Поиск новых людей для работы в компании.",
+"uk": "Пошук нових людей для роботи в компанії."
+},
+"e": "🧲",
+"c": "work"
+},
+{
+"id": "c1-freelance",
+"w": "freelance",
+"ipa": "ˈfriː.lɑːns",
+"pos": "adj",
+"lvl": "C1",
+"def": "Working for different companies, not employed by one.",
+"ex": "She works as a freelance designer.",
+"m": {
+"tr": "serbest çalışan",
+"es": "autónomo",
+"pt": "freelancer",
+"de": "freiberuflich",
+"ru": "внештатный, фрилансер",
+"uk": "позаштатний, фрилансер"
+},
+"d": {
+"tr": "Bir şirkete bağlı olmadan farklı şirketlere çalışan.",
+"es": "Que trabaja para varias empresas sin ser empleado fijo.",
+"pt": "Que trabalha para várias empresas sem vínculo fixo.",
+"de": "Für verschiedene Firmen arbeitend, nicht fest angestellt.",
+"ru": "Работающий на разные компании без постоянного найма.",
+"uk": "Який працює на різні компанії без постійного найму."
+},
+"e": "💻",
+"c": "work"
+},
+{
+"id": "c1-itinerary",
+"w": "itinerary",
+"ipa": "aɪˈtɪn.ər.ər.i",
+"pos": "n",
+"lvl": "C1",
+"def": "A plan of a journey with places and times.",
+"ex": "Our itinerary includes three cities.",
+"m": {
+"tr": "seyahat planı",
+"es": "itinerario",
+"pt": "roteiro",
+"de": "Reiseplan",
+"ru": "маршрут поездки",
+"uk": "маршрут подорожі"
+},
+"d": {
+"tr": "Yerlerin ve saatlerin olduğu yolculuk planı.",
+"es": "Plan de viaje con lugares y horarios.",
+"pt": "Plano de viagem com lugares e horários.",
+"de": "Reiseplan mit Orten und Zeiten.",
+"ru": "План поездки с местами и временем.",
+"uk": "План подорожі з місцями й часом."
+},
+"e": "🗺️",
+"c": "travel"
+},
+{
+"id": "c1-layover",
+"w": "layover",
+"ipa": "ˈleɪˌəʊ.vər",
+"pos": "n",
+"lvl": "C1",
+"def": "A short stop between two flights.",
+"ex": "We have a four-hour layover in Doha.",
+"m": {
+"tr": "aktarma bekleme süresi",
+"es": "escala",
+"pt": "escala",
+"de": "Zwischenstopp",
+"ru": "пересадка (между рейсами)",
+"uk": "пересадка (між рейсами)"
+},
+"d": {
+"tr": "İki uçuş arasındaki kısa bekleme.",
+"es": "Parada corta entre dos vuelos.",
+"pt": "Parada curta entre dois voos.",
+"de": "Kurzer Aufenthalt zwischen zwei Flügen.",
+"ru": "Короткая остановка между двумя рейсами.",
+"uk": "Коротка зупинка між двома рейсами."
+},
+"e": "🛬",
+"c": "travel"
+},
+{
+"id": "c1-jet-lag",
+"w": "jet lag",
+"ipa": "ˈdʒet ˌlæɡ",
+"pos": "n",
+"lvl": "C1",
+"def": "Feeling tired after flying to a place in a different time zone.",
+"ex": "I always get jet lag after flying to America.",
+"m": {
+"tr": "jet lag, saat farkı yorgunluğu",
+"es": "desfase horario",
+"pt": "jet lag",
+"de": "Jetlag",
+"ru": "джетлаг",
+"uk": "джетлаг"
+},
+"d": {
+"tr": "Farklı saat dilimine uçtuktan sonra hissedilen yorgunluk.",
+"es": "Cansancio tras volar a otra zona horaria.",
+"pt": "Cansaço depois de voar para outro fuso horário.",
+"de": "Müdigkeit nach einem Flug in eine andere Zeitzone.",
+"ru": "Усталость после перелёта в другой часовой пояс.",
+"uk": "Втома після перельоту в інший часовий пояс."
+},
+"e": "🥱",
+"c": "travel"
+},
+{
+"id": "c1-overwhelmed",
+"w": "overwhelmed",
+"ipa": "ˌəʊ.vəˈwelmd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Feeling that something is too much to deal with.",
+"ex": "I feel overwhelmed by all this work.",
+"m": {
+"tr": "bunalmış",
+"es": "abrumado",
+"pt": "sobrecarregado",
+"de": "überfordert",
+"ru": "подавленный, перегруженный",
+"uk": "приголомшений, перевантажений"
+},
+"d": {
+"tr": "Bir şeyin başa çıkılamayacak kadar fazla olduğunu hisseden.",
+"es": "Que siente que algo es demasiado para manejarlo.",
+"pt": "Que sente que algo é demais para dar conta.",
+"de": "Das Gefühl, dass etwas zu viel ist.",
+"ru": "Чувствующий, что не справляется с навалившимся.",
+"uk": "Той, хто відчуває, що не справляється."
+},
+"e": "😵",
+"c": "feelings"
+},
+{
+"id": "c1-apprehensive",
+"w": "apprehensive",
+"ipa": "ˌæp.rɪˈhen.sɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "A little worried about something in the future.",
+"ex": "She was apprehensive about her first day.",
+"m": {
+"tr": "endişeli, tedirgin",
+"es": "aprensivo",
+"pt": "apreensivo",
+"de": "besorgt",
+"ru": "встревоженный",
+"uk": "стривожений"
+},
+"d": {
+"tr": "Gelecekteki bir şey için biraz endişeli.",
+"es": "Un poco preocupado por algo futuro.",
+"pt": "Um pouco preocupado com algo futuro.",
+"de": "Ein wenig besorgt wegen etwas Kommendem.",
+"ru": "Немного тревожащийся о будущем событии.",
+"uk": "Трохи стривожений через майбутню подію."
+},
+"e": "😬",
+"c": "feelings"
+},
+{
+"id": "c1-exhilarated",
+"w": "exhilarated",
+"ipa": "ɪɡˈzɪl.ə.reɪ.tɪd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very happy and excited.",
+"ex": "We felt exhilarated at the top of the mountain.",
+"m": {
+"tr": "coşkulu",
+"es": "eufórico",
+"pt": "eufórico",
+"de": "begeistert",
+"ru": "в восторге",
+"uk": "у захваті"
+},
+"d": {
+"tr": "Çok mutlu ve heyecanlı.",
+"es": "Muy feliz y emocionado.",
+"pt": "Muito feliz e empolgado.",
+"de": "Sehr glücklich und aufgeregt.",
+"ru": "Очень счастливый и взволнованный.",
+"uk": "Дуже щасливий і схвильований."
+},
+"e": "🤩",
+"c": "feelings"
+},
+{
+"id": "c1-resentful",
+"w": "resentful",
+"ipa": "rɪˈzent.fəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Angry because you feel you were treated unfairly.",
+"ex": "He was resentful about not getting the job.",
+"m": {
+"tr": "içerlemiş, kırgın",
+"es": "resentido",
+"pt": "ressentido",
+"de": "verbittert",
+"ru": "обиженный",
+"uk": "ображений"
+},
+"d": {
+"tr": "Haksızlığa uğradığını düşündüğü için kızgın.",
+"es": "Enfadado porque siente que lo trataron mal.",
+"pt": "Com raiva por sentir que foi injustiçado.",
+"de": "Wütend, weil man sich ungerecht behandelt fühlt.",
+"ru": "Сердитый из-за ощущения несправедливости.",
+"uk": "Сердитий через відчуття несправедливості."
+},
+"e": "😒",
+"c": "feelings"
+},
+{
+"id": "c1-renovation",
+"w": "renovation",
+"ipa": "ˌren.əˈveɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "Repairing and improving an old building.",
+"ex": "The kitchen renovation took two months.",
+"m": {
+"tr": "tadilat",
+"es": "reforma",
+"pt": "reforma",
+"de": "Renovierung",
+"ru": "ремонт (обновление)",
+"uk": "ремонт (оновлення)"
+},
+"d": {
+"tr": "Eski bir binayı onarıp iyileştirmek.",
+"es": "Reparar y mejorar un edificio viejo.",
+"pt": "Reparar e melhorar um prédio antigo.",
+"de": "Ein altes Gebäude reparieren und verbessern.",
+"ru": "Ремонт и обновление старого здания.",
+"uk": "Ремонт і оновлення старої будівлі."
+},
+"e": "🔨",
+"c": "home"
+},
+{
+"id": "c1-clutter",
+"w": "clutter",
+"ipa": "ˈklʌt.ər",
+"pos": "n",
+"lvl": "C1",
+"def": "A lot of things in an untidy state.",
+"ex": "Clear the clutter from your desk.",
+"m": {
+"tr": "dağınıklık, eşya yığını",
+"es": "desorden",
+"pt": "bagunça",
+"de": "Unordnung",
+"ru": "захламлённость",
+"uk": "безлад"
+},
+"d": {
+"tr": "Dağınık halde duran çok sayıda eşya.",
+"es": "Muchas cosas en desorden.",
+"pt": "Muitas coisas bagunçadas.",
+"de": "Viele Dinge in einem unordentlichen Zustand.",
+"ru": "Много вещей в беспорядке.",
+"uk": "Багато речей у безладі."
+},
+"e": "📦",
+"c": "home"
+},
+{
+"id": "c1-haggle",
+"w": "haggle",
+"ipa": "ˈhæɡ.əl",
+"pos": "v",
+"lvl": "C1",
+"def": "To argue about a price to make it lower.",
+"ex": "You can haggle at the Grand Bazaar.",
+"m": {
+"tr": "pazarlık etmek",
+"es": "regatear",
+"pt": "pechinchar",
+"de": "feilschen",
+"ru": "торговаться",
+"uk": "торгуватися"
+},
+"d": {
+"tr": "Fiyatı düşürmek için tartışmak.",
+"es": "Discutir un precio para bajarlo.",
+"pt": "Discutir um preço para baixá-lo.",
+"de": "Über einen Preis verhandeln, um ihn zu senken.",
+"ru": "Спорить о цене, чтобы её снизить.",
+"uk": "Сперечатися про ціну, щоб її знизити."
+},
+"e": "🤝",
+"c": "shopping"
+},
+{
+"id": "c1-splurge",
+"w": "splurge",
+"ipa": "splɜːdʒ",
+"pos": "v",
+"lvl": "C1",
+"def": "To spend a lot of money on something you enjoy.",
+"ex": "We splurged on a nice hotel.",
+"m": {
+"tr": "har vurup harman savurmak",
+"es": "darse un capricho",
+"pt": "esbanjar",
+"de": "sich etwas gönnen",
+"ru": "раскошелиться",
+"uk": "розщедритися"
+},
+"d": {
+"tr": "Keyif aldığın bir şeye çok para harcamak.",
+"es": "Gastar mucho dinero en algo que disfrutas.",
+"pt": "Gastar muito dinheiro com algo de que gosta.",
+"de": "Viel Geld für etwas ausgeben, das man genießt.",
+"ru": "Потратить много денег на что-то приятное.",
+"uk": "Витратити багато грошей на щось приємне."
+},
+"e": "💸",
+"c": "shopping"
+},
+{
+"id": "c1-arrogant",
+"w": "arrogant",
+"ipa": "ˈær.ə.ɡənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Thinking you are better than other people.",
+"ex": "He's clever but arrogant.",
+"m": {
+"tr": "kibirli",
+"es": "arrogante",
+"pt": "arrogante",
+"de": "arrogant",
+"ru": "высокомерный",
+"uk": "зарозумілий"
+},
+"d": {
+"tr": "Kendini başkalarından üstün gören.",
+"es": "Que piensa que es mejor que los demás.",
+"pt": "Que acha que é melhor que os outros.",
+"de": "Denkend, man sei besser als andere.",
+"ru": "Считающий себя лучше других.",
+"uk": "Який вважає себе кращим за інших."
+},
+"e": "😤",
+"c": "people"
+},
+{
+"id": "c1-gullible",
+"w": "gullible",
+"ipa": "ˈɡʌl.ə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Believing things too easily.",
+"ex": "Scammers look for gullible people.",
+"m": {
+"tr": "saf, kolay kanan",
+"es": "crédulo",
+"pt": "ingênuo",
+"de": "leichtgläubig",
+"ru": "доверчивый",
+"uk": "довірливий"
+},
+"d": {
+"tr": "Her şeye çok kolay inanan.",
+"es": "Que cree las cosas con demasiada facilidad.",
+"pt": "Que acredita nas coisas com muita facilidade.",
+"de": "Alles zu leicht glaubend.",
+"ru": "Слишком легко верящий всему.",
+"uk": "Який занадто легко всьому вірить."
+},
+"e": "🐑",
+"c": "people"
+},
+{
+"id": "c1-conscientious",
+"w": "conscientious",
+"ipa": "ˌkɒn.ʃiˈen.ʃəs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Careful to do your work well and correctly.",
+"ex": "She is a conscientious student.",
+"m": {
+"tr": "vicdanlı, işini titizlikle yapan",
+"es": "concienzudo",
+"pt": "consciencioso",
+"de": "gewissenhaft",
+"ru": "добросовестный",
+"uk": "сумлінний"
+},
+"d": {
+"tr": "İşini iyi ve doğru yapmaya özen gösteren.",
+"es": "Que cuida de hacer bien y correctamente su trabajo.",
+"pt": "Que cuida de fazer bem e corretamente seu trabalho.",
+"de": "Darauf achtend, die Arbeit gut und richtig zu machen.",
+"ru": "Старающийся делать работу хорошо и правильно.",
+"uk": "Який старається робити роботу добре й правильно."
+},
+"e": "📋",
+"c": "people"
+},
+{
+"id": "c1-drought",
+"w": "drought",
+"ipa": "draʊt",
+"pos": "n",
+"lvl": "C1",
+"def": "A long time with little or no rain.",
+"ex": "The drought destroyed the crops.",
+"m": {
+"tr": "kuraklık",
+"es": "sequía",
+"pt": "seca",
+"de": "Dürre",
+"ru": "засуха",
+"uk": "посуха"
+},
+"d": {
+"tr": "Çok az yağmur yağan ya da hiç yağmayan uzun dönem.",
+"es": "Largo período con poca o ninguna lluvia.",
+"pt": "Longo período com pouca ou nenhuma chuva.",
+"de": "Lange Zeit mit wenig oder keinem Regen.",
+"ru": "Долгий период почти без дождей.",
+"uk": "Тривалий період майже без дощів."
+},
+"e": "🏜️",
+"c": "nature"
+},
+{
+"id": "c1-habitat",
+"w": "habitat",
+"ipa": "ˈhæb.ɪ.tæt",
+"pos": "n",
+"lvl": "C1",
+"def": "The natural home of an animal or plant.",
+"ex": "The forest is the bear's natural habitat.",
+"m": {
+"tr": "yaşam alanı",
+"es": "hábitat",
+"pt": "habitat",
+"de": "Lebensraum",
+"ru": "среда обитания",
+"uk": "середовище існування"
+},
+"d": {
+"tr": "Bir hayvanın ya da bitkinin doğal yaşadığı yer.",
+"es": "El hogar natural de un animal o planta.",
+"pt": "O lar natural de um animal ou planta.",
+"de": "Das natürliche Zuhause eines Tieres oder einer Pflanze.",
+"ru": "Естественное место жизни животного или растения.",
+"uk": "Природне місце життя тварини чи рослини."
+},
+"e": "🌳",
+"c": "nature"
+},
+{
+"id": "c1-biodiversity",
+"w": "biodiversity",
+"ipa": "ˌbaɪ.əʊ.daɪˈvɜː.sə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "The variety of plants and animals in a place.",
+"ex": "The rainforest has amazing biodiversity.",
+"m": {
+"tr": "biyoçeşitlilik",
+"es": "biodiversidad",
+"pt": "biodiversidade",
+"de": "Artenvielfalt",
+"ru": "биоразнообразие",
+"uk": "біорізноманіття"
+},
+"d": {
+"tr": "Bir yerdeki bitki ve hayvan çeşitliliği.",
+"es": "La variedad de plantas y animales de un lugar.",
+"pt": "A variedade de plantas e animais de um lugar.",
+"de": "Die Vielfalt an Pflanzen und Tieren an einem Ort.",
+"ru": "Разнообразие растений и животных в каком-то месте.",
+"uk": "Різноманіття рослин і тварин у певному місці."
+},
+"e": "🦋",
+"c": "nature"
+},
+{
+"id": "c1-humidity",
+"w": "humidity",
+"ipa": "hjuːˈmɪd.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "The amount of water in the air.",
+"ex": "The humidity makes the heat worse.",
+"m": {
+"tr": "nem",
+"es": "humedad",
+"pt": "umidade",
+"de": "Luftfeuchtigkeit",
+"ru": "влажность",
+"uk": "вологість"
+},
+"d": {
+"tr": "Havadaki su miktarı.",
+"es": "La cantidad de agua en el aire.",
+"pt": "A quantidade de água no ar.",
+"de": "Die Menge Wasser in der Luft.",
+"ru": "Количество воды в воздухе.",
+"uk": "Кількість води в повітрі."
+},
+"e": "💦",
+"c": "weather"
+},
+{
+"id": "c1-heatwave",
+"w": "heatwave",
+"ipa": "ˈhiːt.weɪv",
+"pos": "n",
+"lvl": "C1",
+"def": "A period of very hot weather.",
+"ex": "Europe had a heatwave last summer.",
+"m": {
+"tr": "sıcak hava dalgası",
+"es": "ola de calor",
+"pt": "onda de calor",
+"de": "Hitzewelle",
+"ru": "аномальная жара",
+"uk": "спека"
+},
+"d": {
+"tr": "Çok sıcak havanın sürdüğü dönem.",
+"es": "Período de tiempo muy caluroso.",
+"pt": "Período de tempo muito quente.",
+"de": "Zeitraum mit sehr heißem Wetter.",
+"ru": "Период очень жаркой погоды.",
+"uk": "Період дуже спекотної погоди."
+},
+"e": "🥵",
+"c": "weather"
+},
+{
+"id": "c1-plagiarism",
+"w": "plagiarism",
+"ipa": "ˈpleɪ.dʒər.ɪ.zəm",
+"pos": "n",
+"lvl": "C1",
+"def": "Copying someone else's work and saying it is yours.",
+"ex": "Plagiarism can get you expelled.",
+"m": {
+"tr": "intihal",
+"es": "plagio",
+"pt": "plágio",
+"de": "Plagiat",
+"ru": "плагиат",
+"uk": "плагіат"
+},
+"d": {
+"tr": "Başkasının çalışmasını kopyalayıp kendininmiş gibi göstermek.",
+"es": "Copiar el trabajo de otro y decir que es tuyo.",
+"pt": "Copiar o trabalho de outra pessoa e dizer que é seu.",
+"de": "Die Arbeit anderer kopieren und als eigene ausgeben.",
+"ru": "Копирование чужой работы с выдачей её за свою.",
+"uk": "Копіювання чужої роботи з видаванням її за свою."
+},
+"e": "📋",
+"c": "school"
+},
+{
+"id": "c1-curriculum",
+"w": "curriculum",
+"ipa": "kəˈrɪk.jə.ləm",
+"pos": "n",
+"lvl": "C1",
+"def": "All the subjects taught in a school.",
+"ex": "Coding is now part of the curriculum.",
+"m": {
+"tr": "müfredat",
+"es": "plan de estudios",
+"pt": "currículo escolar",
+"de": "Lehrplan",
+"ru": "учебная программа",
+"uk": "навчальна програма"
+},
+"d": {
+"tr": "Bir okulda öğretilen tüm dersler.",
+"es": "Todas las asignaturas que se enseñan en una escuela.",
+"pt": "Todas as matérias ensinadas numa escola.",
+"de": "Alle Fächer, die an einer Schule unterrichtet werden.",
+"ru": "Все предметы, которые преподают в школе.",
+"uk": "Усі предмети, які викладають у школі."
+},
+"e": "📖",
+"c": "school"
+},
+{
+"id": "c1-infrastructure",
+"w": "infrastructure",
+"ipa": "ˈɪn.frəˌstrʌk.tʃər",
+"pos": "n",
+"lvl": "C1",
+"def": "The roads, bridges, power and water systems of a country.",
+"ex": "The city needs to invest in infrastructure.",
+"m": {
+"tr": "altyapı",
+"es": "infraestructura",
+"pt": "infraestrutura",
+"de": "Infrastruktur",
+"ru": "инфраструктура",
+"uk": "інфраструктура"
+},
+"d": {
+"tr": "Bir ülkenin yolları, köprüleri, enerji ve su sistemleri.",
+"es": "Las carreteras, puentes, energía y agua de un país.",
+"pt": "As estradas, pontes, energia e água de um país.",
+"de": "Straßen, Brücken, Strom- und Wassersysteme eines Landes.",
+"ru": "Дороги, мосты, энергосистемы и водоснабжение страны.",
+"uk": "Дороги, мости, енергосистеми й водопостачання країни."
+},
+"e": "🏗️",
+"c": "city"
+},
+{
+"id": "c1-gentrification",
+"w": "gentrification",
+"ipa": "ˌdʒen.trɪ.fɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "When richer people move into a poor area and prices rise.",
+"ex": "Gentrification has changed our neighbourhood.",
+"m": {
+"tr": "soylulaştırma",
+"es": "gentrificación",
+"pt": "gentrificação",
+"de": "Gentrifizierung",
+"ru": "джентрификация",
+"uk": "джентрифікація"
+},
+"d": {
+"tr": "Daha zengin insanların yoksul bir bölgeye taşınması ve fiyatların artması.",
+"es": "Cuando gente más rica llega a un barrio pobre y suben los precios.",
+"pt": "Quando pessoas mais ricas vão para uma área pobre e os preços sobem.",
+"de": "Wenn reichere Menschen in ein armes Viertel ziehen und die Preise steigen.",
+"ru": "Когда в бедный район переезжают богатые и цены растут.",
+"uk": "Коли в бідний район переїжджають багаті й ціни зростають."
+},
+"e": "🏙️",
+"c": "city"
 }
 ]
