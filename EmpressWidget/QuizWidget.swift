@@ -23,10 +23,10 @@ enum QuizWidgetState {
         return defaults.object(forKey: answerKey) as? Int
     }
 
-    static func save(answer: Int, slot: Int, correct: Bool) {
+    static func save(choice: Int, slot: Int, correct: Bool) {
         guard answer(for: slot) == nil else { return }
         defaults.set(slot, forKey: answerSlotKey)
-        defaults.set(answer, forKey: answerKey)
+        defaults.set(choice, forKey: answerKey)
         defaults.set(total + 1, forKey: totalKey)
         if correct { defaults.set(right + 1, forKey: rightKey) }
     }
@@ -48,7 +48,7 @@ struct AnswerQuizIntent: AppIntent {
     }
 
     func perform() async throws -> some IntentResult {
-        QuizWidgetState.save(answer: choice, slot: slot, correct: correct)
+        QuizWidgetState.save(choice: choice, slot: slot, correct: correct)
         return .result()
     }
 }
