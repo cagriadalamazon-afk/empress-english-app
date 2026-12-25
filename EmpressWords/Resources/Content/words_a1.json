@@ -267,7 +267,7 @@
 "uk": "Відпочивати із заплющеними очима."
 },
 "e": "😴",
-"c": "everyday"
+"c": "routine"
 },
 {
 "id": "a1-work",
@@ -591,7 +591,7 @@
 "uk": "Транспорт із чотирма колесами."
 },
 "e": "🚗",
-"c": "travel"
+"c": "transport"
 },
 {
 "id": "a1-city",
@@ -942,7 +942,7 @@
 "uk": "Рухатися в інше місце."
 },
 "e": "🚶",
-"c": "everyday"
+"c": "transport"
 },
 {
 "id": "a1-come",
@@ -969,7 +969,7 @@
 "uk": "Рухатися до того, хто говорить."
 },
 "e": "👋",
-"c": "everyday"
+"c": "transport"
 },
 {
 "id": "a1-see",
@@ -1023,7 +1023,7 @@
 "uk": "Дивитися на слова й розуміти їх."
 },
 "e": "📚",
-"c": "school"
+"c": "hobbies"
 },
 {
 "id": "a1-write",
@@ -1104,7 +1104,7 @@
 "uk": "Уважно слухати звук."
 },
 "e": "👂",
-"c": "everyday"
+"c": "hobbies"
 },
 {
 "id": "a1-food",
@@ -2103,7 +2103,7 @@
 "uk": "Тварина, що живе у воді, або її м'ясо."
 },
 "e": "🐟",
-"c": "food"
+"c": "animals"
 },
 {
 "id": "a1-cheese",
@@ -2670,7 +2670,7 @@
 "uk": "Великий транспорт для багатьох людей."
 },
 "e": "🚌",
-"c": "travel"
+"c": "transport"
 },
 {
 "id": "a1-train",
@@ -2697,7 +2697,7 @@
 "uk": "Довгий транспорт, що їде рейками."
 },
 "e": "🚆",
-"c": "travel"
+"c": "transport"
 },
 {
 "id": "a1-map",
@@ -2724,7 +2724,7 @@
 "uk": "Малюнок, що показує, де розташовані місця."
 },
 "e": "🗺️",
-"c": "travel"
+"c": "transport"
 },
 {
 "id": "a1-bicycle",
@@ -2751,7 +2751,7 @@
 "uk": "Транспорт із двома колесами, на якому їздять."
 },
 "e": "🚲",
-"c": "travel"
+"c": "transport"
 },
 {
 "id": "a1-park",
@@ -4885,5 +4885,680 @@
 },
 "e": "🐇",
 "c": "animals"
+},
+{
+"id": "a1-wake-up",
+"w": "wake up",
+"ipa": "weɪk ʌp",
+"pos": "phr",
+"lvl": "A1",
+"def": "To stop sleeping.",
+"ex": "I wake up at seven every day.",
+"m": {
+"tr": "uyanmak",
+"es": "despertarse",
+"pt": "acordar",
+"de": "aufwachen",
+"ru": "просыпаться",
+"uk": "прокидатися"
+},
+"d": {
+"tr": "Uyumayı bırakmak, gözünü açmak.",
+"es": "Dejar de dormir.",
+"pt": "Parar de dormir.",
+"de": "Aufhören zu schlafen.",
+"ru": "Перестать спать.",
+"uk": "Перестати спати."
+},
+"e": "⏰",
+"c": "routine"
+},
+{
+"id": "a1-get-up",
+"w": "get up",
+"ipa": "ɡet ʌp",
+"pos": "phr",
+"lvl": "A1",
+"def": "To get out of bed.",
+"ex": "I get up early on weekdays.",
+"m": {
+"tr": "kalkmak (yataktan)",
+"es": "levantarse",
+"pt": "levantar-se",
+"de": "aufstehen",
+"ru": "вставать",
+"uk": "вставати"
+},
+"d": {
+"tr": "Yataktan çıkmak.",
+"es": "Salir de la cama.",
+"pt": "Sair da cama.",
+"de": "Aus dem Bett steigen.",
+"ru": "Встать с кровати.",
+"uk": "Встати з ліжка."
+},
+"e": "🛏️",
+"c": "routine"
+},
+{
+"id": "a1-shower",
+"w": "shower",
+"ipa": "ˈʃaʊ.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "Washing your body under falling water.",
+"ex": "I have a shower every morning.",
+"m": {
+"tr": "duş",
+"es": "ducha",
+"pt": "banho de chuveiro",
+"de": "Dusche",
+"ru": "душ",
+"uk": "душ"
+},
+"d": {
+"tr": "Üstünden akan suyun altında yıkanmak.",
+"es": "Lavarse bajo agua que cae.",
+"pt": "Lavar-se debaixo de água que cai.",
+"de": "Sich unter fallendem Wasser waschen.",
+"ru": "Мытьё под струями воды.",
+"uk": "Миття під струменями води."
+},
+"e": "🚿",
+"c": "routine"
+},
+{
+"id": "a1-brush",
+"w": "brush",
+"ipa": "brʌʃ",
+"pos": "v",
+"lvl": "A1",
+"def": "To clean with a brush.",
+"ex": "Brush your teeth before bed.",
+"m": {
+"tr": "fırçalamak",
+"es": "cepillar",
+"pt": "escovar",
+"de": "bürsten, putzen",
+"ru": "чистить щёткой",
+"uk": "чистити щіткою"
+},
+"d": {
+"tr": "Bir şeyi fırçayla temizlemek.",
+"es": "Limpiar algo con un cepillo.",
+"pt": "Limpar algo com uma escova.",
+"de": "Etwas mit einer Bürste sauber machen.",
+"ru": "Чистить что-то щёткой.",
+"uk": "Чистити щось щіткою."
+},
+"e": "🪥",
+"c": "routine"
+},
+{
+"id": "a1-get-dressed",
+"w": "get dressed",
+"ipa": "ɡet drest",
+"pos": "phr",
+"lvl": "A1",
+"def": "To put your clothes on.",
+"ex": "I get dressed after breakfast.",
+"m": {
+"tr": "giyinmek",
+"es": "vestirse",
+"pt": "vestir-se",
+"de": "sich anziehen",
+"ru": "одеваться",
+"uk": "одягатися"
+},
+"d": {
+"tr": "Giysilerini üstüne giymek.",
+"es": "Ponerse la ropa.",
+"pt": "Colocar a roupa.",
+"de": "Die Kleidung anziehen.",
+"ru": "Надевать одежду.",
+"uk": "Надягати одяг."
+},
+"e": "👔",
+"c": "routine"
+},
+{
+"id": "a1-go-to-bed",
+"w": "go to bed",
+"ipa": "ɡəʊ tə bed",
+"pos": "phr",
+"lvl": "A1",
+"def": "To lie down in bed to sleep.",
+"ex": "I go to bed at eleven.",
+"m": {
+"tr": "yatmak",
+"es": "acostarse",
+"pt": "ir para a cama",
+"de": "ins Bett gehen",
+"ru": "ложиться спать",
+"uk": "лягати спати"
+},
+"d": {
+"tr": "Uyumak için yatağa uzanmak.",
+"es": "Echarse en la cama para dormir.",
+"pt": "Deitar-se na cama para dormir.",
+"de": "Sich zum Schlafen ins Bett legen.",
+"ru": "Ложиться в кровать, чтобы спать.",
+"uk": "Лягати в ліжко, щоб спати."
+},
+"e": "😴",
+"c": "routine"
+},
+{
+"id": "a1-music",
+"w": "music",
+"ipa": "ˈmjuː.zɪk",
+"pos": "n",
+"lvl": "A1",
+"def": "Sounds that are played or sung in a nice way.",
+"ex": "I listen to music on the bus.",
+"m": {
+"tr": "müzik",
+"es": "música",
+"pt": "música",
+"de": "Musik",
+"ru": "музыка",
+"uk": "музика"
+},
+"d": {
+"tr": "Güzel bir şekilde çalınan ya da söylenen sesler.",
+"es": "Sonidos que se tocan o cantan de forma bonita.",
+"pt": "Sons tocados ou cantados de forma bonita.",
+"de": "Töne, die schön gespielt oder gesungen werden.",
+"ru": "Звуки, которые красиво играют или поют.",
+"uk": "Звуки, які гарно грають чи співають."
+},
+"e": "🎵",
+"c": "hobbies"
+},
+{
+"id": "a1-dance",
+"w": "dance",
+"ipa": "dɑːns",
+"pos": "v",
+"lvl": "A1",
+"def": "To move your body to music.",
+"ex": "We dance at every wedding.",
+"m": {
+"tr": "dans etmek",
+"es": "bailar",
+"pt": "dançar",
+"de": "tanzen",
+"ru": "танцевать",
+"uk": "танцювати"
+},
+"d": {
+"tr": "Vücudunu müziğe göre hareket ettirmek.",
+"es": "Mover el cuerpo al ritmo de la música.",
+"pt": "Mover o corpo com a música.",
+"de": "Den Körper zur Musik bewegen.",
+"ru": "Двигаться под музыку.",
+"uk": "Рухатися під музику."
+},
+"e": "💃",
+"c": "hobbies"
+},
+{
+"id": "a1-sing",
+"w": "sing",
+"ipa": "sɪŋ",
+"pos": "v",
+"lvl": "A1",
+"def": "To make music with your voice.",
+"ex": "She sings in the shower.",
+"m": {
+"tr": "şarkı söylemek",
+"es": "cantar",
+"pt": "cantar",
+"de": "singen",
+"ru": "петь",
+"uk": "співати"
+},
+"d": {
+"tr": "Sesinle müzik yapmak.",
+"es": "Hacer música con la voz.",
+"pt": "Fazer música com a voz.",
+"de": "Mit der Stimme Musik machen.",
+"ru": "Создавать музыку голосом.",
+"uk": "Творити музику голосом."
+},
+"e": "🎤",
+"c": "hobbies"
+},
+{
+"id": "a1-game",
+"w": "game",
+"ipa": "ɡeɪm",
+"pos": "n",
+"lvl": "A1",
+"def": "An activity you play for fun, often with rules.",
+"ex": "Let's play a game.",
+"m": {
+"tr": "oyun",
+"es": "juego",
+"pt": "jogo",
+"de": "Spiel (zum Spaß)",
+"ru": "игра",
+"uk": "гра"
+},
+"d": {
+"tr": "Eğlenmek için oynanan, genelde kuralları olan etkinlik.",
+"es": "Actividad para divertirse, a menudo con reglas.",
+"pt": "Atividade para se divertir, muitas vezes com regras.",
+"de": "Etwas, das man zum Spaß spielt, oft mit Regeln.",
+"ru": "Занятие для удовольствия, часто с правилами.",
+"uk": "Заняття для розваги, часто з правилами."
+},
+"e": "🎲",
+"c": "hobbies"
+},
+{
+"id": "a1-taxi",
+"w": "taxi",
+"ipa": "ˈtæk.si",
+"pos": "n",
+"lvl": "A1",
+"def": "A car with a driver that you pay to take you somewhere.",
+"ex": "Let's take a taxi to the airport.",
+"m": {
+"tr": "taksi",
+"es": "taxi",
+"pt": "táxi",
+"de": "Taxi",
+"ru": "такси",
+"uk": "таксі"
+},
+"d": {
+"tr": "Seni bir yere götürmesi için para ödediğin şoförlü araba.",
+"es": "Coche con conductor que pagas para que te lleve.",
+"pt": "Carro com motorista que você paga para te levar.",
+"de": "Auto mit Fahrer, das man für eine Fahrt bezahlt.",
+"ru": "Машина с водителем, которой платишь за поездку.",
+"uk": "Машина з водієм, якій платиш за поїздку."
+},
+"e": "🚕",
+"c": "transport"
+},
+{
+"id": "a1-plane",
+"w": "plane",
+"ipa": "pleɪn",
+"pos": "n",
+"lvl": "A1",
+"def": "A vehicle with wings that flies.",
+"ex": "The plane lands at nine.",
+"m": {
+"tr": "uçak",
+"es": "avión",
+"pt": "avião",
+"de": "Flugzeug",
+"ru": "самолёт",
+"uk": "літак"
+},
+"d": {
+"tr": "Kanatları olan ve uçan taşıt.",
+"es": "Vehículo con alas que vuela.",
+"pt": "Veículo com asas que voa.",
+"de": "Fahrzeug mit Flügeln, das fliegt.",
+"ru": "Летающий транспорт с крыльями.",
+"uk": "Літаючий транспорт із крилами."
+},
+"e": "✈️",
+"c": "transport"
+},
+{
+"id": "a1-boat",
+"w": "boat",
+"ipa": "bəʊt",
+"pos": "n",
+"lvl": "A1",
+"def": "A small vehicle that travels on water.",
+"ex": "We took a boat to the island.",
+"m": {
+"tr": "tekne",
+"es": "barco",
+"pt": "barco",
+"de": "Boot",
+"ru": "лодка",
+"uk": "човен"
+},
+"d": {
+"tr": "Suda giden küçük taşıt.",
+"es": "Vehículo pequeño que va por el agua.",
+"pt": "Veículo pequeno que anda na água.",
+"de": "Kleines Fahrzeug auf dem Wasser.",
+"ru": "Небольшой транспорт на воде.",
+"uk": "Невеликий транспорт на воді."
+},
+"e": "⛵",
+"c": "transport"
+},
+{
+"id": "a1-walk",
+"w": "walk",
+"ipa": "wɔːk",
+"pos": "v",
+"lvl": "A1",
+"def": "To move on your feet at a normal speed.",
+"ex": "I walk to work every day.",
+"m": {
+"tr": "yürümek",
+"es": "caminar",
+"pt": "andar, caminhar",
+"de": "zu Fuß gehen",
+"ru": "ходить пешком",
+"uk": "ходити пішки"
+},
+"d": {
+"tr": "Ayaklarınla normal hızda ilerlemek.",
+"es": "Moverse a pie a velocidad normal.",
+"pt": "Mover-se a pé em velocidade normal.",
+"de": "Sich zu Fuß normal schnell bewegen.",
+"ru": "Передвигаться пешком с обычной скоростью.",
+"uk": "Пересуватися пішки зі звичайною швидкістю."
+},
+"e": "🚶",
+"c": "transport"
+},
+{
+"id": "a1-drive",
+"w": "drive",
+"ipa": "draɪv",
+"pos": "v",
+"lvl": "A1",
+"def": "To control a car and make it move.",
+"ex": "Can you drive?",
+"m": {
+"tr": "araba sürmek",
+"es": "conducir",
+"pt": "dirigir",
+"de": "Auto fahren",
+"ru": "водить машину",
+"uk": "керувати машиною"
+},
+"d": {
+"tr": "Bir arabayı kontrol edip hareket ettirmek.",
+"es": "Controlar un coche y hacerlo avanzar.",
+"pt": "Controlar um carro e fazê-lo andar.",
+"de": "Ein Auto steuern und fahren.",
+"ru": "Управлять машиной, чтобы она ехала.",
+"uk": "Керувати машиною, щоб вона їхала."
+},
+"e": "🚗",
+"c": "transport"
+},
+{
+"id": "a1-spring",
+"w": "spring",
+"ipa": "sprɪŋ",
+"pos": "n",
+"lvl": "A1",
+"def": "The season after winter, when flowers grow.",
+"ex": "The trees are green in spring.",
+"m": {
+"tr": "ilkbahar",
+"es": "primavera",
+"pt": "primavera",
+"de": "Frühling",
+"ru": "весна",
+"uk": "весна"
+},
+"d": {
+"tr": "Kıştan sonra gelen, çiçeklerin açtığı mevsim.",
+"es": "La estación después del invierno, cuando crecen las flores.",
+"pt": "A estação depois do inverno, quando as flores crescem.",
+"de": "Die Jahreszeit nach dem Winter, wenn Blumen wachsen.",
+"ru": "Время года после зимы, когда растут цветы.",
+"uk": "Пора року після зими, коли ростуть квіти."
+},
+"e": "🌸",
+"c": "weather"
+},
+{
+"id": "a1-summer",
+"w": "summer",
+"ipa": "ˈsʌm.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "The hottest season of the year.",
+"ex": "We go to the beach in summer.",
+"m": {
+"tr": "yaz",
+"es": "verano",
+"pt": "verão",
+"de": "Sommer",
+"ru": "лето",
+"uk": "літо"
+},
+"d": {
+"tr": "Yılın en sıcak mevsimi.",
+"es": "La estación más calurosa del año.",
+"pt": "A estação mais quente do ano.",
+"de": "Die heißeste Jahreszeit.",
+"ru": "Самое жаркое время года.",
+"uk": "Найспекотніша пора року."
+},
+"e": "☀️",
+"c": "weather"
+},
+{
+"id": "a1-autumn",
+"w": "autumn",
+"ipa": "ˈɔː.təm",
+"pos": "n",
+"lvl": "A1",
+"def": "The season after summer, when leaves fall.",
+"ex": "Autumn is my favourite season.",
+"m": {
+"tr": "sonbahar",
+"es": "otoño",
+"pt": "outono",
+"de": "Herbst",
+"ru": "осень",
+"uk": "осінь"
+},
+"d": {
+"tr": "Yazdan sonra gelen, yaprakların döküldüğü mevsim.",
+"es": "La estación después del verano, cuando caen las hojas.",
+"pt": "A estação depois do verão, quando as folhas caem.",
+"de": "Die Jahreszeit nach dem Sommer, wenn Blätter fallen.",
+"ru": "Время года после лета, когда опадают листья.",
+"uk": "Пора року після літа, коли опадає листя."
+},
+"e": "🍂",
+"c": "weather"
+},
+{
+"id": "a1-winter",
+"w": "winter",
+"ipa": "ˈwɪn.tər",
+"pos": "n",
+"lvl": "A1",
+"def": "The coldest season of the year.",
+"ex": "It snows in winter.",
+"m": {
+"tr": "kış",
+"es": "invierno",
+"pt": "inverno",
+"de": "Winter",
+"ru": "зима",
+"uk": "зима"
+},
+"d": {
+"tr": "Yılın en soğuk mevsimi.",
+"es": "La estación más fría del año.",
+"pt": "A estação mais fria do ano.",
+"de": "Die kälteste Jahreszeit.",
+"ru": "Самое холодное время года.",
+"uk": "Найхолодніша пора року."
+},
+"e": "❄️",
+"c": "weather"
+},
+{
+"id": "a1-pet",
+"w": "pet",
+"ipa": "pet",
+"pos": "n",
+"lvl": "A1",
+"def": "An animal you keep at home and look after.",
+"ex": "Do you have a pet?",
+"m": {
+"tr": "evcil hayvan",
+"es": "mascota",
+"pt": "animal de estimação",
+"de": "Haustier",
+"ru": "домашнее животное",
+"uk": "домашня тварина"
+},
+"d": {
+"tr": "Evde bakıp beslediğin hayvan.",
+"es": "Animal que tienes en casa y cuidas.",
+"pt": "Animal que você tem em casa e cuida.",
+"de": "Ein Tier, das man zu Hause hält und pflegt.",
+"ru": "Животное, которое живёт дома и о котором заботятся.",
+"uk": "Тварина, яка живе вдома й про яку дбають."
+},
+"e": "🐶",
+"c": "animals"
+},
+{
+"id": "a1-wall",
+"w": "wall",
+"ipa": "wɔːl",
+"pos": "n",
+"lvl": "A1",
+"def": "One of the sides of a room or building.",
+"ex": "There is a photo on the wall.",
+"m": {
+"tr": "duvar",
+"es": "pared",
+"pt": "parede",
+"de": "Wand",
+"ru": "стена",
+"uk": "стіна"
+},
+"d": {
+"tr": "Bir odanın ya da binanın yanlarından biri.",
+"es": "Uno de los lados de una habitación o edificio.",
+"pt": "Um dos lados de um cômodo ou prédio.",
+"de": "Eine der Seiten eines Raums oder Gebäudes.",
+"ru": "Одна из сторон комнаты или здания.",
+"uk": "Одна зі сторін кімнати чи будівлі."
+},
+"e": "🧱",
+"c": "home"
+},
+{
+"id": "a1-boots",
+"w": "boots",
+"ipa": "buːts",
+"pos": "n",
+"lvl": "A1",
+"def": "Strong shoes that cover your foot and part of your leg.",
+"ex": "Wear boots, it's snowing.",
+"m": {
+"tr": "bot, çizme",
+"es": "botas",
+"pt": "botas",
+"de": "Stiefel",
+"ru": "сапоги, ботинки",
+"uk": "чоботи"
+},
+"d": {
+"tr": "Ayağını ve bacağının bir kısmını örten sağlam ayakkabı.",
+"es": "Zapatos fuertes que cubren el pie y parte de la pierna.",
+"pt": "Sapatos fortes que cobrem o pé e parte da perna.",
+"de": "Feste Schuhe, die Fuß und Teil des Beins bedecken.",
+"ru": "Прочная обувь, закрывающая стопу и часть ноги.",
+"uk": "Міцне взуття, що закриває стопу й частину ноги."
+},
+"e": "🥾",
+"c": "clothes"
+},
+{
+"id": "a1-ball",
+"w": "ball",
+"ipa": "bɔːl",
+"pos": "n",
+"lvl": "A1",
+"def": "A round thing you throw, kick or hit in games.",
+"ex": "The children kick the ball.",
+"m": {
+"tr": "top",
+"es": "pelota",
+"pt": "bola",
+"de": "Ball",
+"ru": "мяч",
+"uk": "м'яч"
+},
+"d": {
+"tr": "Oyunlarda atılan, tekmelenen ya da vurulan yuvarlak şey.",
+"es": "Objeto redondo que se lanza, patea o golpea en los juegos.",
+"pt": "Objeto redondo que se joga, chuta ou bate nos jogos.",
+"de": "Rundes Ding, das man im Spiel wirft, tritt oder schlägt.",
+"ru": "Круглый предмет, который бросают, пинают или бьют в играх.",
+"uk": "Круглий предмет, який кидають, б'ють ногою чи рукою в іграх."
+},
+"e": "⚽",
+"c": "sports"
+},
+{
+"id": "a1-run",
+"w": "run",
+"ipa": "rʌn",
+"pos": "v",
+"lvl": "A1",
+"def": "To move very fast on your feet.",
+"ex": "I run in the park every morning.",
+"m": {
+"tr": "koşmak",
+"es": "correr",
+"pt": "correr",
+"de": "laufen, rennen",
+"ru": "бегать",
+"uk": "бігати"
+},
+"d": {
+"tr": "Ayaklarınla çok hızlı hareket etmek.",
+"es": "Moverse muy rápido a pie.",
+"pt": "Mover-se muito rápido a pé.",
+"de": "Sich sehr schnell zu Fuß bewegen.",
+"ru": "Очень быстро передвигаться на ногах.",
+"uk": "Дуже швидко рухатися на ногах."
+},
+"e": "🏃",
+"c": "sports"
+},
+{
+"id": "a1-grandfather",
+"w": "grandfather",
+"ipa": "ˈɡræn.fɑː.ðər",
+"pos": "n",
+"lvl": "A1",
+"def": "The father of your mother or father.",
+"ex": "My grandfather tells great stories.",
+"m": {
+"tr": "büyükbaba, dede",
+"es": "abuelo",
+"pt": "avô",
+"de": "Großvater",
+"ru": "дедушка",
+"uk": "дідусь"
+},
+"d": {
+"tr": "Annenin ya da babanın babası.",
+"es": "El padre de tu madre o de tu padre.",
+"pt": "O pai da sua mãe ou do seu pai.",
+"de": "Der Vater deiner Mutter oder deines Vaters.",
+"ru": "Отец твоей мамы или папы.",
+"uk": "Батько твоєї мами чи тата."
+},
+"e": "👴",
+"c": "family"
 }
 ]

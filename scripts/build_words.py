@@ -30,7 +30,7 @@ def load_categories():
     from categories import CATEGORIES
     owner = {}
     for category, words in CATEGORIES.items():
-        for word in words.split():
+        for word in words:
             owner.setdefault(word, category)
     return owner
 

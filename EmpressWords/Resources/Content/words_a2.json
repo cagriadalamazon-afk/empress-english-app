@@ -267,7 +267,7 @@
 "uk": "Хотіти їсти."
 },
 "e": "🤤",
-"c": "food"
+"c": "feelings"
 },
 {
 "id": "a2-tired",
@@ -294,7 +294,7 @@
 "uk": "Той, кому потрібен відпочинок чи сон."
 },
 "e": "🥱",
-"c": "health"
+"c": "feelings"
 },
 {
 "id": "a2-busy",
@@ -1806,7 +1806,7 @@
 "uk": "Прибирати бруд із чогось."
 },
 "e": "🧽",
-"c": "home"
+"c": "routine"
 },
 {
 "id": "a2-cook",
@@ -2886,7 +2886,7 @@
 "uk": "Місце, де зупиняються потяги чи автобуси."
 },
 "e": "🚉",
-"c": "city"
+"c": "transport"
 },
 {
 "id": "a2-bridge",
@@ -2913,7 +2913,7 @@
 "uk": "Дорога над річкою чи іншою дорогою."
 },
 "e": "🌉",
-"c": "city"
+"c": "transport"
 },
 {
 "id": "a2-traffic",
@@ -2940,7 +2940,7 @@
 "uk": "Машини на дорозі."
 },
 "e": "🚦",
-"c": "city"
+"c": "transport"
 },
 {
 "id": "a2-office",
@@ -4183,5 +4183,1058 @@
 },
 "e": "🏆",
 "c": "sports"
+},
+{
+"id": "a2-alarm",
+"w": "alarm",
+"ipa": "əˈlɑːm",
+"pos": "n",
+"lvl": "A2",
+"def": "A clock that makes a noise to wake you up.",
+"ex": "My alarm rings at six.",
+"m": {
+"tr": "çalar saat",
+"es": "despertador",
+"pt": "despertador",
+"de": "Wecker",
+"ru": "будильник",
+"uk": "будильник"
+},
+"d": {
+"tr": "Seni uyandırmak için ses çıkaran saat.",
+"es": "Reloj que suena para despertarte.",
+"pt": "Relógio que toca para te acordar.",
+"de": "Uhr, die klingelt, um dich zu wecken.",
+"ru": "Часы, которые звенят, чтобы разбудить.",
+"uk": "Годинник, що дзвонить, щоб розбудити."
+},
+"e": "⏰",
+"c": "routine"
+},
+{
+"id": "a2-routine",
+"w": "routine",
+"ipa": "ruːˈtiːn",
+"pos": "n",
+"lvl": "A2",
+"def": "The things you usually do every day, in the same order.",
+"ex": "Exercise is part of my morning routine.",
+"m": {
+"tr": "rutin, günlük düzen",
+"es": "rutina",
+"pt": "rotina",
+"de": "Tagesablauf",
+"ru": "распорядок дня",
+"uk": "розпорядок дня"
+},
+"d": {
+"tr": "Her gün genelde aynı sırayla yaptığın şeyler.",
+"es": "Lo que sueles hacer cada día en el mismo orden.",
+"pt": "O que você costuma fazer todo dia na mesma ordem.",
+"de": "Was man jeden Tag meist in derselben Reihenfolge tut.",
+"ru": "То, что обычно делаешь каждый день в одном порядке.",
+"uk": "Те, що зазвичай робиш щодня в одному порядку."
+},
+"e": "🔁",
+"c": "routine"
+},
+{
+"id": "a2-nap",
+"w": "nap",
+"ipa": "næp",
+"pos": "n",
+"lvl": "A2",
+"def": "A short sleep during the day.",
+"ex": "My grandfather has a nap after lunch.",
+"m": {
+"tr": "şekerleme, kısa uyku",
+"es": "siesta",
+"pt": "cochilo",
+"de": "Nickerchen",
+"ru": "короткий сон",
+"uk": "короткий сон"
+},
+"d": {
+"tr": "Gün içinde kısa uyku.",
+"es": "Un sueño corto durante el día.",
+"pt": "Um sono curto durante o dia.",
+"de": "Ein kurzer Schlaf am Tag.",
+"ru": "Короткий сон днём.",
+"uk": "Короткий сон удень."
+},
+"e": "💤",
+"c": "routine"
+},
+{
+"id": "a2-laundry",
+"w": "laundry",
+"ipa": "ˈlɔːn.dri",
+"pos": "n",
+"lvl": "A2",
+"def": "Clothes that need washing or have just been washed.",
+"ex": "I do the laundry on Sundays.",
+"m": {
+"tr": "çamaşır",
+"es": "ropa sucia, colada",
+"pt": "roupa para lavar",
+"de": "Wäsche",
+"ru": "стирка",
+"uk": "прання"
+},
+"d": {
+"tr": "Yıkanması gereken ya da yeni yıkanmış giysiler.",
+"es": "Ropa que hay que lavar o recién lavada.",
+"pt": "Roupa para lavar ou recém-lavada.",
+"de": "Kleidung, die gewaschen werden muss oder frisch gewaschen ist.",
+"ru": "Одежда, которую нужно постирать или только что постирали.",
+"uk": "Одяг, який треба випрати чи щойно випрали."
+},
+"e": "🧺",
+"c": "routine"
+},
+{
+"id": "a2-guitar",
+"w": "guitar",
+"ipa": "ɡɪˈtɑːr",
+"pos": "n",
+"lvl": "A2",
+"def": "A musical instrument with six strings.",
+"ex": "He plays the guitar in a band.",
+"m": {
+"tr": "gitar",
+"es": "guitarra",
+"pt": "violão",
+"de": "Gitarre",
+"ru": "гитара",
+"uk": "гітара"
+},
+"d": {
+"tr": "Altı telli bir müzik aleti.",
+"es": "Instrumento musical de seis cuerdas.",
+"pt": "Instrumento musical de seis cordas.",
+"de": "Musikinstrument mit sechs Saiten.",
+"ru": "Музыкальный инструмент с шестью струнами.",
+"uk": "Музичний інструмент із шістьма струнами."
+},
+"e": "🎸",
+"c": "hobbies"
+},
+{
+"id": "a2-camping",
+"w": "camping",
+"ipa": "ˈkæm.pɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Sleeping in a tent outside on holiday.",
+"ex": "We go camping in the mountains.",
+"m": {
+"tr": "kamp yapma",
+"es": "acampada",
+"pt": "acampamento",
+"de": "Camping",
+"ru": "кемпинг",
+"uk": "кемпінг"
+},
+"d": {
+"tr": "Tatilde dışarıda çadırda uyumak.",
+"es": "Dormir en una tienda al aire libre de vacaciones.",
+"pt": "Dormir numa barraca ao ar livre nas férias.",
+"de": "Im Urlaub draußen im Zelt schlafen.",
+"ru": "Ночёвка в палатке на природе в отпуске.",
+"uk": "Ночівля в наметі на природі у відпустці."
+},
+"e": "🏕️",
+"c": "hobbies"
+},
+{
+"id": "a2-photography",
+"w": "photography",
+"ipa": "fəˈtɒɡ.rə.fi",
+"pos": "n",
+"lvl": "A2",
+"def": "Taking photos as a hobby or a job.",
+"ex": "Photography is my favourite hobby.",
+"m": {
+"tr": "fotoğrafçılık",
+"es": "fotografía",
+"pt": "fotografia",
+"de": "Fotografie",
+"ru": "фотография (занятие)",
+"uk": "фотографія (заняття)"
+},
+"d": {
+"tr": "Hobi ya da iş olarak fotoğraf çekmek.",
+"es": "Hacer fotos como afición o trabajo.",
+"pt": "Tirar fotos como hobby ou trabalho.",
+"de": "Fotografieren als Hobby oder Beruf.",
+"ru": "Фотографирование как хобби или работа.",
+"uk": "Фотографування як хобі чи робота."
+},
+"e": "📷",
+"c": "hobbies"
+},
+{
+"id": "a2-hobby",
+"w": "hobby",
+"ipa": "ˈhɒb.i",
+"pos": "n",
+"lvl": "A2",
+"def": "Something you like doing in your free time.",
+"ex": "What are your hobbies?",
+"m": {
+"tr": "hobi",
+"es": "pasatiempo",
+"pt": "passatempo",
+"de": "Hobby",
+"ru": "хобби",
+"uk": "хобі"
+},
+"d": {
+"tr": "Boş zamanında yapmayı sevdiğin şey.",
+"es": "Algo que te gusta hacer en tu tiempo libre.",
+"pt": "Algo que você gosta de fazer no tempo livre.",
+"de": "Etwas, das man in der Freizeit gern tut.",
+"ru": "То, чем любишь заниматься в свободное время.",
+"uk": "Те, чим любиш займатися у вільний час."
+},
+"e": "🎨",
+"c": "hobbies"
+},
+{
+"id": "a2-chess",
+"w": "chess",
+"ipa": "tʃes",
+"pos": "n",
+"lvl": "A2",
+"def": "A board game for two players with kings and queens.",
+"ex": "My son is good at chess.",
+"m": {
+"tr": "satranç",
+"es": "ajedrez",
+"pt": "xadrez",
+"de": "Schach",
+"ru": "шахматы",
+"uk": "шахи"
+},
+"d": {
+"tr": "Şahlı ve vezirli, iki kişilik bir masa oyunu.",
+"es": "Juego de mesa para dos con reyes y reinas.",
+"pt": "Jogo de tabuleiro para dois com reis e rainhas.",
+"de": "Brettspiel für zwei mit Königen und Damen.",
+"ru": "Настольная игра на двоих с королями и ферзями.",
+"uk": "Настільна гра на двох із королями й ферзями."
+},
+"e": "♟️",
+"c": "hobbies"
+},
+{
+"id": "a2-collect",
+"w": "collect",
+"ipa": "kəˈlekt",
+"pos": "v",
+"lvl": "A2",
+"def": "To get and keep things of one type as a hobby.",
+"ex": "I collect old coins.",
+"m": {
+"tr": "koleksiyon yapmak",
+"es": "coleccionar",
+"pt": "colecionar",
+"de": "sammeln",
+"ru": "коллекционировать",
+"uk": "колекціонувати"
+},
+"d": {
+"tr": "Hobi olarak aynı türden şeyleri toplayıp saklamak.",
+"es": "Juntar y guardar cosas de un tipo como afición.",
+"pt": "Juntar e guardar coisas de um tipo como hobby.",
+"de": "Dinge einer Art als Hobby sammeln und behalten.",
+"ru": "Собирать и хранить вещи одного вида как хобби.",
+"uk": "Збирати й зберігати речі одного виду як хобі."
+},
+"e": "🪙",
+"c": "hobbies"
+},
+{
+"id": "a2-motorbike",
+"w": "motorbike",
+"ipa": "ˈməʊ.tə.baɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A vehicle with two wheels and an engine.",
+"ex": "He rides his motorbike to work.",
+"m": {
+"tr": "motosiklet",
+"es": "moto",
+"pt": "moto",
+"de": "Motorrad",
+"ru": "мотоцикл",
+"uk": "мотоцикл"
+},
+"d": {
+"tr": "Motoru olan iki tekerlekli taşıt.",
+"es": "Vehículo de dos ruedas con motor.",
+"pt": "Veículo de duas rodas com motor.",
+"de": "Fahrzeug mit zwei Rädern und Motor.",
+"ru": "Двухколёсный транспорт с мотором.",
+"uk": "Двоколісний транспорт із мотором."
+},
+"e": "🏍️",
+"c": "transport"
+},
+{
+"id": "a2-petrol",
+"w": "petrol",
+"ipa": "ˈpet.rəl",
+"pos": "n",
+"lvl": "A2",
+"def": "The fuel that most cars use.",
+"ex": "Petrol is very expensive now.",
+"m": {
+"tr": "benzin",
+"es": "gasolina",
+"pt": "gasolina",
+"de": "Benzin",
+"ru": "бензин",
+"uk": "бензин"
+},
+"d": {
+"tr": "Çoğu arabanın kullandığı yakıt.",
+"es": "El combustible que usan la mayoría de los coches.",
+"pt": "O combustível que a maioria dos carros usa.",
+"de": "Der Kraftstoff, den die meisten Autos brauchen.",
+"ru": "Топливо, на котором ездит большинство машин.",
+"uk": "Пальне, на якому їздить більшість машин."
+},
+"e": "⛽",
+"c": "transport"
+},
+{
+"id": "a2-timetable",
+"w": "timetable",
+"ipa": "ˈtaɪmˌteɪ.bəl",
+"pos": "n",
+"lvl": "A2",
+"def": "A list of the times when buses or trains leave.",
+"ex": "Check the bus timetable.",
+"m": {
+"tr": "tarife, sefer saatleri",
+"es": "horario",
+"pt": "horário",
+"de": "Fahrplan",
+"ru": "расписание",
+"uk": "розклад"
+},
+"d": {
+"tr": "Otobüslerin ya da trenlerin kalkış saatlerinin listesi.",
+"es": "Lista de las horas de salida de autobuses o trenes.",
+"pt": "Lista dos horários de ônibus ou trens.",
+"de": "Liste der Abfahrtszeiten von Bussen oder Zügen.",
+"ru": "Список времени отправления автобусов или поездов.",
+"uk": "Список часу відправлення автобусів чи потягів."
+},
+"e": "🕒",
+"c": "transport"
+},
+{
+"id": "a2-fog",
+"w": "fog",
+"ipa": "fɒɡ",
+"pos": "n",
+"lvl": "A2",
+"def": "Thick cloud near the ground that is hard to see through.",
+"ex": "The fog was so thick we couldn't drive.",
+"m": {
+"tr": "sis",
+"es": "niebla",
+"pt": "neblina",
+"de": "Nebel",
+"ru": "туман",
+"uk": "туман"
+},
+"d": {
+"tr": "Yerin yakınındaki, içini görmesi zor yoğun bulut.",
+"es": "Nube espesa cerca del suelo que no deja ver.",
+"pt": "Nuvem espessa perto do chão que dificulta a visão.",
+"de": "Dichte Wolke am Boden, durch die man schlecht sieht.",
+"ru": "Густое облако у земли, сквозь которое плохо видно.",
+"uk": "Густа хмара біля землі, крізь яку погано видно."
+},
+"e": "🌫️",
+"c": "weather"
+},
+{
+"id": "a2-thunder",
+"w": "thunder",
+"ipa": "ˈθʌn.dər",
+"pos": "n",
+"lvl": "A2",
+"def": "The loud noise in the sky during a storm.",
+"ex": "The thunder woke the baby.",
+"m": {
+"tr": "gök gürültüsü",
+"es": "trueno",
+"pt": "trovão",
+"de": "Donner",
+"ru": "гром",
+"uk": "грім"
+},
+"d": {
+"tr": "Fırtınada gökyüzünden gelen yüksek ses.",
+"es": "El ruido fuerte del cielo durante una tormenta.",
+"pt": "O barulho forte do céu durante uma tempestade.",
+"de": "Das laute Geräusch am Himmel bei einem Gewitter.",
+"ru": "Громкий звук в небе во время грозы.",
+"uk": "Гучний звук у небі під час грози."
+},
+"e": "🌩️",
+"c": "weather"
+},
+{
+"id": "a2-puppy",
+"w": "puppy",
+"ipa": "ˈpʌp.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A young dog.",
+"ex": "Our puppy chews everything.",
+"m": {
+"tr": "yavru köpek",
+"es": "cachorro (perrito)",
+"pt": "filhote de cachorro",
+"de": "Welpe",
+"ru": "щенок",
+"uk": "цуценя"
+},
+"d": {
+"tr": "Köpeğin bebeği, genç köpek.",
+"es": "Un perro joven.",
+"pt": "Um cachorro jovem.",
+"de": "Ein junger Hund.",
+"ru": "Молодая собака.",
+"uk": "Молодий собака."
+},
+"e": "🐶",
+"c": "animals"
+},
+{
+"id": "a2-kitten",
+"w": "kitten",
+"ipa": "ˈkɪt.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A young cat.",
+"ex": "The kitten is playing with a ball.",
+"m": {
+"tr": "yavru kedi",
+"es": "gatito",
+"pt": "gatinho",
+"de": "Kätzchen",
+"ru": "котёнок",
+"uk": "кошеня"
+},
+"d": {
+"tr": "Kedinin bebeği, genç kedi.",
+"es": "Un gato joven.",
+"pt": "Um gato jovem.",
+"de": "Eine junge Katze.",
+"ru": "Молодая кошка.",
+"uk": "Молода кішка."
+},
+"e": "🐱",
+"c": "animals"
+},
+{
+"id": "a2-parrot",
+"w": "parrot",
+"ipa": "ˈpær.ət",
+"pos": "n",
+"lvl": "A2",
+"def": "A colourful bird that can copy words.",
+"ex": "Our parrot says \"hello\".",
+"m": {
+"tr": "papağan",
+"es": "loro",
+"pt": "papagaio",
+"de": "Papagei",
+"ru": "попугай",
+"uk": "папуга"
+},
+"d": {
+"tr": "Kelimeleri taklit edebilen renkli kuş.",
+"es": "Pájaro de colores que puede imitar palabras.",
+"pt": "Pássaro colorido que imita palavras.",
+"de": "Bunter Vogel, der Wörter nachsprechen kann.",
+"ru": "Яркая птица, которая повторяет слова.",
+"uk": "Яскравий птах, що повторює слова."
+},
+"e": "🦜",
+"c": "animals"
+},
+{
+"id": "a2-balcony",
+"w": "balcony",
+"ipa": "ˈbæl.kə.ni",
+"pos": "n",
+"lvl": "A2",
+"def": "A small area outside an upstairs window or door.",
+"ex": "We drink tea on the balcony.",
+"m": {
+"tr": "balkon",
+"es": "balcón",
+"pt": "varanda",
+"de": "Balkon",
+"ru": "балкон",
+"uk": "балкон"
+},
+"d": {
+"tr": "Üst kattaki pencerenin ya da kapının dışındaki küçük alan.",
+"es": "Pequeño espacio fuera de una ventana o puerta de un piso alto.",
+"pt": "Pequena área fora de uma janela ou porta no andar de cima.",
+"de": "Kleiner Platz draußen vor einem oberen Fenster oder einer Tür.",
+"ru": "Небольшая площадка снаружи окна или двери верхнего этажа.",
+"uk": "Невеликий майданчик назовні вікна чи дверей верхнього поверху."
+},
+"e": "🏢",
+"c": "home"
+},
+{
+"id": "a2-stairs",
+"w": "stairs",
+"ipa": "steəz",
+"pos": "n",
+"lvl": "A2",
+"def": "Steps that go from one floor to another.",
+"ex": "Take the stairs, the lift is broken.",
+"m": {
+"tr": "merdiven",
+"es": "escaleras",
+"pt": "escada",
+"de": "Treppe",
+"ru": "лестница",
+"uk": "сходи"
+},
+"d": {
+"tr": "Bir kattan diğerine çıkan basamaklar.",
+"es": "Escalones que van de un piso a otro.",
+"pt": "Degraus que vão de um andar a outro.",
+"de": "Stufen von einem Stockwerk zum anderen.",
+"ru": "Ступени с одного этажа на другой.",
+"uk": "Сходинки з одного поверху на інший."
+},
+"e": "🪜",
+"c": "home"
+},
+{
+"id": "a2-roof",
+"w": "roof",
+"ipa": "ruːf",
+"pos": "n",
+"lvl": "A2",
+"def": "The top cover of a building.",
+"ex": "There is a cat on the roof.",
+"m": {
+"tr": "çatı",
+"es": "tejado",
+"pt": "telhado",
+"de": "Dach",
+"ru": "крыша",
+"uk": "дах"
+},
+"d": {
+"tr": "Bir binanın üst örtüsü.",
+"es": "La cubierta de arriba de un edificio.",
+"pt": "A cobertura de cima de um prédio.",
+"de": "Die obere Abdeckung eines Gebäudes.",
+"ru": "Верхнее покрытие здания.",
+"uk": "Верхнє покриття будівлі."
+},
+"e": "🏠",
+"c": "home"
+},
+{
+"id": "a2-scarf",
+"w": "scarf",
+"ipa": "skɑːf",
+"pos": "n",
+"lvl": "A2",
+"def": "A long piece of cloth you wear around your neck.",
+"ex": "Wear a scarf, it's windy.",
+"m": {
+"tr": "atkı",
+"es": "bufanda",
+"pt": "cachecol",
+"de": "Schal",
+"ru": "шарф",
+"uk": "шарф"
+},
+"d": {
+"tr": "Boynuna sardığın uzun kumaş.",
+"es": "Tela larga que llevas alrededor del cuello.",
+"pt": "Tecido longo que você usa no pescoço.",
+"de": "Langes Tuch, das man um den Hals trägt.",
+"ru": "Длинная ткань, которую носят на шее.",
+"uk": "Довга тканина, яку носять на шиї."
+},
+"e": "🧣",
+"c": "clothes"
+},
+{
+"id": "a2-gloves",
+"w": "gloves",
+"ipa": "ɡlʌvz",
+"pos": "n",
+"lvl": "A2",
+"def": "Clothing for your hands with a part for each finger.",
+"ex": "My hands are cold, where are my gloves?",
+"m": {
+"tr": "eldiven",
+"es": "guantes",
+"pt": "luvas",
+"de": "Handschuhe",
+"ru": "перчатки",
+"uk": "рукавички"
+},
+"d": {
+"tr": "Her parmak için yeri olan el giysisi.",
+"es": "Prenda para las manos con un sitio para cada dedo.",
+"pt": "Roupa para as mãos com espaço para cada dedo.",
+"de": "Kleidung für die Hände mit einem Teil für jeden Finger.",
+"ru": "Одежда для рук с отделением для каждого пальца.",
+"uk": "Одяг для рук із місцем для кожного пальця."
+},
+"e": "🧤",
+"c": "clothes"
+},
+{
+"id": "a2-belt",
+"w": "belt",
+"ipa": "belt",
+"pos": "n",
+"lvl": "A2",
+"def": "A strip of leather you wear around your waist.",
+"ex": "These jeans need a belt.",
+"m": {
+"tr": "kemer",
+"es": "cinturón",
+"pt": "cinto",
+"de": "Gürtel",
+"ru": "ремень",
+"uk": "ремінь"
+},
+"d": {
+"tr": "Beline taktığın deri şerit.",
+"es": "Tira de cuero que llevas en la cintura.",
+"pt": "Tira de couro que você usa na cintura.",
+"de": "Lederstreifen, den man um die Taille trägt.",
+"ru": "Кожаная полоса, которую носят на талии.",
+"uk": "Шкіряна смуга, яку носять на талії."
+},
+"e": "🪢",
+"c": "clothes"
+},
+{
+"id": "a2-souvenir",
+"w": "souvenir",
+"ipa": "ˌsuː.vəˈnɪər",
+"pos": "n",
+"lvl": "A2",
+"def": "Something you buy on holiday to remember a place.",
+"ex": "I bought a souvenir for my mother.",
+"m": {
+"tr": "hediyelik eşya",
+"es": "recuerdo",
+"pt": "lembrancinha",
+"de": "Andenken",
+"ru": "сувенир",
+"uk": "сувенір"
+},
+"d": {
+"tr": "Bir yeri hatırlamak için tatilde aldığın şey.",
+"es": "Algo que compras de vacaciones para recordar un lugar.",
+"pt": "Algo que você compra nas férias para lembrar um lugar.",
+"de": "Etwas, das man im Urlaub kauft, um sich an einen Ort zu erinnern.",
+"ru": "Вещь, купленная в поездке на память о месте.",
+"uk": "Річ, куплена в поїздці на згадку про місце."
+},
+"e": "🎁",
+"c": "travel"
+},
+{
+"id": "a2-reservation",
+"w": "reservation",
+"ipa": "ˌrez.əˈveɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "An arrangement to keep a room, table or seat for you.",
+"ex": "I have a reservation for two nights.",
+"m": {
+"tr": "rezervasyon",
+"es": "reserva",
+"pt": "reserva",
+"de": "Reservierung",
+"ru": "бронирование",
+"uk": "бронювання"
+},
+"d": {
+"tr": "Senin için bir oda, masa ya da koltuk ayırma.",
+"es": "Acuerdo para guardarte una habitación, mesa o asiento.",
+"pt": "Acordo para guardar um quarto, mesa ou lugar para você.",
+"de": "Abmachung, dass ein Zimmer, Tisch oder Platz für dich frei bleibt.",
+"ru": "Договорённость, что за тобой держат номер, стол или место.",
+"uk": "Домовленість, що за тобою тримають номер, стіл чи місце."
+},
+"e": "📋",
+"c": "travel"
+},
+{
+"id": "a2-sightseeing",
+"w": "sightseeing",
+"ipa": "ˈsaɪtˌsiː.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Visiting famous places as a tourist.",
+"ex": "We went sightseeing in Istanbul.",
+"m": {
+"tr": "gezip görme",
+"es": "turismo, visitas",
+"pt": "passeio turístico",
+"de": "Besichtigung",
+"ru": "осмотр достопримечательностей",
+"uk": "огляд пам'яток"
+},
+"d": {
+"tr": "Turist olarak ünlü yerleri gezmek.",
+"es": "Visitar lugares famosos como turista.",
+"pt": "Visitar lugares famosos como turista.",
+"de": "Als Tourist berühmte Orte besuchen.",
+"ru": "Посещение известных мест как турист.",
+"uk": "Відвідування відомих місць як турист."
+},
+"e": "🗽",
+"c": "travel"
+},
+{
+"id": "a2-guide",
+"w": "guide",
+"ipa": "ɡaɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who shows tourists around a place.",
+"ex": "Our guide spoke three languages.",
+"m": {
+"tr": "rehber",
+"es": "guía",
+"pt": "guia",
+"de": "Reiseführer (Person)",
+"ru": "гид",
+"uk": "гід"
+},
+"d": {
+"tr": "Turistlere bir yeri gezdiren kişi.",
+"es": "Persona que enseña un lugar a los turistas.",
+"pt": "Pessoa que mostra um lugar aos turistas.",
+"de": "Person, die Touristen einen Ort zeigt.",
+"ru": "Человек, который показывает место туристам.",
+"uk": "Людина, яка показує місце туристам."
+},
+"e": "🧑‍🏫",
+"c": "travel"
+},
+{
+"id": "a2-basketball",
+"w": "basketball",
+"ipa": "ˈbɑː.skɪt.bɔːl",
+"pos": "n",
+"lvl": "A2",
+"def": "A game where players throw a ball into a high net.",
+"ex": "He plays basketball at school.",
+"m": {
+"tr": "basketbol",
+"es": "baloncesto",
+"pt": "basquete",
+"de": "Basketball",
+"ru": "баскетбол",
+"uk": "баскетбол"
+},
+"d": {
+"tr": "Oyuncuların topu yüksek bir fileye attığı oyun.",
+"es": "Juego en el que se lanza un balón a una red alta.",
+"pt": "Jogo em que se arremessa uma bola numa cesta alta.",
+"de": "Spiel, bei dem man einen Ball in einen hohen Korb wirft.",
+"ru": "Игра, где мяч бросают в высокую корзину.",
+"uk": "Гра, де м'яч кидають у високий кошик."
+},
+"e": "🏀",
+"c": "sports"
+},
+{
+"id": "a2-player",
+"w": "player",
+"ipa": "ˈpleɪ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who plays a sport or game.",
+"ex": "She is the best player on the team.",
+"m": {
+"tr": "oyuncu",
+"es": "jugador",
+"pt": "jogador",
+"de": "Spieler",
+"ru": "игрок",
+"uk": "гравець"
+},
+"d": {
+"tr": "Bir spor ya da oyun oynayan kişi.",
+"es": "Persona que juega un deporte o un juego.",
+"pt": "Pessoa que pratica um esporte ou jogo.",
+"de": "Person, die einen Sport oder ein Spiel spielt.",
+"ru": "Человек, который играет в спорт или игру.",
+"uk": "Людина, яка грає в спорт чи гру."
+},
+"e": "🤾",
+"c": "sports"
+},
+{
+"id": "a2-coach",
+"w": "coach",
+"ipa": "kəʊtʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who trains a sports team or player.",
+"ex": "The coach was happy with the result.",
+"m": {
+"tr": "antrenör",
+"es": "entrenador",
+"pt": "treinador",
+"de": "Trainer",
+"ru": "тренер",
+"uk": "тренер"
+},
+"d": {
+"tr": "Bir spor takımını ya da oyuncuyu çalıştıran kişi.",
+"es": "Persona que entrena a un equipo o jugador.",
+"pt": "Pessoa que treina um time ou jogador.",
+"de": "Person, die ein Team oder einen Spieler trainiert.",
+"ru": "Человек, который тренирует команду или игрока.",
+"uk": "Людина, яка тренує команду чи гравця."
+},
+"e": "📣",
+"c": "sports"
+},
+{
+"id": "a2-lonely",
+"w": "lonely",
+"ipa": "ˈləʊn.li",
+"pos": "adj",
+"lvl": "A2",
+"def": "Sad because you are alone.",
+"ex": "She felt lonely in the new city.",
+"m": {
+"tr": "yalnız (hisseden)",
+"es": "solo, solitario",
+"pt": "solitário",
+"de": "einsam",
+"ru": "одинокий",
+"uk": "самотній"
+},
+"d": {
+"tr": "Yalnız olduğu için üzgün.",
+"es": "Triste porque está solo.",
+"pt": "Triste porque está sozinho.",
+"de": "Traurig, weil man allein ist.",
+"ru": "Грустный от одиночества.",
+"uk": "Сумний через самотність."
+},
+"e": "🥺",
+"c": "feelings"
+},
+{
+"id": "a2-calm",
+"w": "calm",
+"ipa": "kɑːm",
+"pos": "adj",
+"lvl": "A2",
+"def": "Peaceful, not worried or excited.",
+"ex": "Stay calm and listen.",
+"m": {
+"tr": "sakin",
+"es": "sereno",
+"pt": "calmo",
+"de": "gelassen",
+"ru": "спокойный",
+"uk": "спокійний"
+},
+"d": {
+"tr": "Huzurlu, endişeli ya da heyecanlı olmayan.",
+"es": "Tranquilo, sin preocupación ni nervios.",
+"pt": "Tranquilo, sem preocupação ou agitação.",
+"de": "Friedlich, nicht besorgt oder aufgeregt.",
+"ru": "Мирный, не тревожный и не взволнованный.",
+"uk": "Мирний, не тривожний і не схвильований."
+},
+"e": "😌",
+"c": "feelings"
+},
+{
+"id": "a2-relaxed",
+"w": "relaxed",
+"ipa": "rɪˈlækst",
+"pos": "adj",
+"lvl": "A2",
+"def": "Comfortable and not worried.",
+"ex": "I feel relaxed after a holiday.",
+"m": {
+"tr": "rahat, gevşemiş",
+"es": "relajado",
+"pt": "relaxado",
+"de": "entspannt",
+"ru": "расслабленный",
+"uk": "розслаблений"
+},
+"d": {
+"tr": "Rahat ve endişesiz.",
+"es": "Cómodo y sin preocupaciones.",
+"pt": "Confortável e sem preocupações.",
+"de": "Bequem und ohne Sorgen.",
+"ru": "Удобно и без забот.",
+"uk": "Зручно й без турбот."
+},
+"e": "🧘",
+"c": "feelings"
+},
+{
+"id": "a2-pilot",
+"w": "pilot",
+"ipa": "ˈpaɪ.lət",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who flies a plane.",
+"ex": "The pilot said we would land soon.",
+"m": {
+"tr": "pilot",
+"es": "piloto",
+"pt": "piloto",
+"de": "Pilot",
+"ru": "пилот",
+"uk": "пілот"
+},
+"d": {
+"tr": "Uçak uçuran kişi.",
+"es": "Persona que pilota un avión.",
+"pt": "Pessoa que pilota um avião.",
+"de": "Person, die ein Flugzeug fliegt.",
+"ru": "Человек, который управляет самолётом.",
+"uk": "Людина, яка керує літаком."
+},
+"e": "🧑‍✈️",
+"c": "jobs"
+},
+{
+"id": "a2-mechanic",
+"w": "mechanic",
+"ipa": "məˈkæn.ɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who repairs cars and machines.",
+"ex": "The mechanic fixed my car.",
+"m": {
+"tr": "tamirci",
+"es": "mecánico",
+"pt": "mecânico",
+"de": "Mechaniker",
+"ru": "механик",
+"uk": "механік"
+},
+"d": {
+"tr": "Araba ve makine tamir eden kişi.",
+"es": "Persona que arregla coches y máquinas.",
+"pt": "Pessoa que conserta carros e máquinas.",
+"de": "Person, die Autos und Maschinen repariert.",
+"ru": "Человек, который чинит машины и механизмы.",
+"uk": "Людина, яка ремонтує машини й механізми."
+},
+"e": "🧑‍🔧",
+"c": "jobs"
+},
+{
+"id": "a2-cashier",
+"w": "cashier",
+"ipa": "kæʃˈɪər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who takes money in a shop.",
+"ex": "The cashier gave me my change.",
+"m": {
+"tr": "kasiyer",
+"es": "cajero",
+"pt": "caixa (pessoa)",
+"de": "Kassierer",
+"ru": "кассир",
+"uk": "касир"
+},
+"d": {
+"tr": "Mağazada parayı alan kişi.",
+"es": "Persona que cobra en una tienda.",
+"pt": "Pessoa que recebe o dinheiro numa loja.",
+"de": "Person, die im Laden kassiert.",
+"ru": "Человек, который принимает деньги в магазине.",
+"uk": "Людина, яка приймає гроші в магазині."
+},
+"e": "🧾",
+"c": "jobs"
+},
+{
+"id": "a2-twin",
+"w": "twin",
+"ipa": "twɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "One of two children born at the same time to the same mother.",
+"ex": "She has a twin brother.",
+"m": {
+"tr": "ikiz",
+"es": "gemelo",
+"pt": "gêmeo",
+"de": "Zwilling",
+"ru": "близнец",
+"uk": "близнюк"
+},
+"d": {
+"tr": "Aynı anneden aynı anda doğan iki çocuktan biri.",
+"es": "Uno de dos niños nacidos a la vez de la misma madre.",
+"pt": "Um de dois filhos nascidos ao mesmo tempo da mesma mãe.",
+"de": "Eines von zwei Kindern, die gleichzeitig von derselben Mutter geboren wurden.",
+"ru": "Один из двух детей, рождённых одной матерью одновременно.",
+"uk": "Одна з двох дітей, народжених однією матір'ю одночасно."
+},
+"e": "👯",
+"c": "family"
+},
+{
+"id": "a2-relative",
+"w": "relative",
+"ipa": "ˈrel.ə.tɪv",
+"pos": "n",
+"lvl": "A2",
+"def": "A person in your family.",
+"ex": "All our relatives came for the holiday.",
+"m": {
+"tr": "akraba",
+"es": "pariente",
+"pt": "parente",
+"de": "Verwandter",
+"ru": "родственник",
+"uk": "родич"
+},
+"d": {
+"tr": "Ailendeki bir kişi.",
+"es": "Una persona de tu familia.",
+"pt": "Uma pessoa da sua família.",
+"de": "Eine Person aus deiner Familie.",
+"ru": "Человек из твоей семьи.",
+"uk": "Людина з твоєї родини."
+},
+"e": "👪",
+"c": "family"
 }
 ]

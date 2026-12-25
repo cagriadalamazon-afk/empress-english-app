@@ -152,8 +152,9 @@ enum WordBank {
 
 /// Topics the words are grouped into.
 enum WordCategory: String, CaseIterable, Identifiable, Sendable {
-    case family, numbers, calendar, colours, body, home, furniture, clothes, food, shopping, weather, health,
-         travel, city, work, jobs, school, sports, animals, feelings, time, people, nature, everyday, ideas
+    case family, routine, home, furniture, food, clothes, shopping, weather, animals, hobbies, sports, feelings,
+         transport, travel, city, jobs, work, school, health, body, numbers, calendar, colours, time, people, nature,
+         everyday, ideas
 
     var id: String { rawValue }
 
@@ -169,6 +170,9 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .jobs: "🧑‍🔧"
         case .sports: "⚽"
         case .animals: "🐾"
+        case .routine: "🌅"
+        case .hobbies: "🎸"
+        case .transport: "🚌"
         case .home: "🏠"
         case .food: "🍽️"
         case .shopping: "🛍️"
