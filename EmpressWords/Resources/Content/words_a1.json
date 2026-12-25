@@ -10393,5 +10393,1706 @@
 },
 "e": "🔁",
 "c": "routine"
+},
+{
+"id": "a1-month",
+"w": "month",
+"ipa": "mʌnθ",
+"pos": "n",
+"lvl": "A1",
+"def": "One of the twelve parts of a year.",
+"ex": "My birthday is next month.",
+"m": {
+"tr": "ay (takvim)",
+"es": "mes",
+"pt": "mês",
+"de": "Monat",
+"ru": "месяц",
+"uk": "місяць"
+},
+"d": {
+"tr": "Bir yılın on iki bölümünden biri.",
+"es": "Una de las doce partes del año.",
+"pt": "Uma das doze partes do ano.",
+"de": "Einer der zwölf Teile eines Jahres.",
+"ru": "Одна из двенадцати частей года.",
+"uk": "Одна з дванадцяти частин року."
+},
+"e": "🗓️",
+"c": "time"
+},
+{
+"id": "a1-evening",
+"w": "evening",
+"ipa": "ˈiv.nɪŋ",
+"pos": "n",
+"lvl": "A1",
+"def": "The part of the day between afternoon and night.",
+"ex": "I study in the evening.",
+"m": {
+"tr": "akşam",
+"es": "tarde-noche",
+"pt": "noitinha, fim de tarde",
+"de": "Abend",
+"ru": "вечер",
+"uk": "вечір"
+},
+"d": {
+"tr": "Öğleden sonra ile gece arasındaki zaman.",
+"es": "Parte del día entre la tarde y la noche.",
+"pt": "Parte do dia entre a tarde e a noite.",
+"de": "Teil des Tages zwischen Nachmittag und Nacht.",
+"ru": "Часть дня между днём и ночью.",
+"uk": "Частина дня між днем і ніччю."
+},
+"e": "🌆",
+"c": "time"
+},
+{
+"id": "a1-afternoon",
+"w": "afternoon",
+"ipa": "ˌæf.tərˈnun",
+"pos": "n",
+"lvl": "A1",
+"def": "The part of the day between twelve o'clock and evening.",
+"ex": "See you this afternoon!",
+"m": {
+"tr": "öğleden sonra",
+"es": "tarde",
+"pt": "tarde",
+"de": "Nachmittag",
+"ru": "после обеда",
+"uk": "після обіду"
+},
+"d": {
+"tr": "Saat on iki ile akşam arasındaki zaman.",
+"es": "Parte del día entre las doce y la noche.",
+"pt": "Parte do dia entre o meio-dia e a noite.",
+"de": "Teil des Tages zwischen zwölf Uhr und Abend.",
+"ru": "Время от полудня до вечера.",
+"uk": "Час від полудня до вечора."
+},
+"e": "🌤️",
+"c": "time"
+},
+{
+"id": "a1-noon",
+"w": "noon",
+"ipa": "nun",
+"pos": "n",
+"lvl": "A1",
+"def": "Twelve o'clock in the middle of the day.",
+"ex": "The shop closes at noon.",
+"m": {
+"tr": "öğle vakti",
+"es": "mediodía",
+"pt": "meio-dia",
+"de": "Mittag",
+"ru": "полдень",
+"uk": "полудень"
+},
+"d": {
+"tr": "Günün ortasında saat on iki.",
+"es": "Las doce en medio del día.",
+"pt": "Meio-dia, doze horas.",
+"de": "Zwölf Uhr mitten am Tag.",
+"ru": "Двенадцать часов дня.",
+"uk": "Дванадцята година дня."
+},
+"e": "🕛",
+"c": "time"
+},
+{
+"id": "a1-midnight",
+"w": "midnight",
+"ipa": "ˈmɪd.naɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "Twelve o'clock at night.",
+"ex": "We went to bed at midnight.",
+"m": {
+"tr": "gece yarısı",
+"es": "medianoche",
+"pt": "meia-noite",
+"de": "Mitternacht",
+"ru": "полночь",
+"uk": "опівніч"
+},
+"d": {
+"tr": "Gece saat on iki.",
+"es": "Las doce de la noche.",
+"pt": "Doze horas da noite.",
+"de": "Zwölf Uhr nachts.",
+"ru": "Двенадцать часов ночи.",
+"uk": "Дванадцята година ночі."
+},
+"e": "🌑",
+"c": "time"
+},
+{
+"id": "a1-now",
+"w": "now",
+"ipa": "naʊ",
+"pos": "adv",
+"lvl": "A1",
+"def": "At this moment.",
+"ex": "I'm busy now. Can I call you later?",
+"m": {
+"tr": "şimdi",
+"es": "ahora",
+"pt": "agora",
+"de": "jetzt",
+"ru": "сейчас",
+"uk": "зараз"
+},
+"d": {
+"tr": "Şu anda.",
+"es": "En este momento.",
+"pt": "Neste momento.",
+"de": "In diesem Moment.",
+"ru": "В этот момент.",
+"uk": "У цю мить."
+},
+"e": "⏱️",
+"c": "time"
+},
+{
+"id": "a1-later",
+"w": "later",
+"ipa": "ˈleɪ.tər",
+"pos": "adv",
+"lvl": "A1",
+"def": "At a time after now.",
+"ex": "I'll do it later.",
+"m": {
+"tr": "sonra",
+"es": "más tarde",
+"pt": "mais tarde",
+"de": "später",
+"ru": "позже",
+"uk": "пізніше"
+},
+"d": {
+"tr": "Şu andan sonraki bir zamanda.",
+"es": "En un momento después de ahora.",
+"pt": "Num momento depois de agora.",
+"de": "Zu einer Zeit nach jetzt.",
+"ru": "Во время после настоящего.",
+"uk": "У час після теперішнього."
+},
+"e": "🔜",
+"c": "time"
+},
+{
+"id": "a1-soon",
+"w": "soon",
+"ipa": "sun",
+"pos": "adv",
+"lvl": "A1",
+"def": "In a short time from now.",
+"ex": "The bus will come soon.",
+"m": {
+"tr": "yakında",
+"es": "pronto",
+"pt": "logo, em breve",
+"de": "bald",
+"ru": "скоро",
+"uk": "скоро"
+},
+"d": {
+"tr": "Şu andan kısa bir süre sonra.",
+"es": "Dentro de poco tiempo.",
+"pt": "Daqui a pouco tempo.",
+"de": "In kurzer Zeit.",
+"ru": "Через короткое время.",
+"uk": "Через короткий час."
+},
+"e": "⏳",
+"c": "time"
+},
+{
+"id": "a1-half-past",
+"w": "half past",
+"ipa": "ˌhæf ˈpæst",
+"pos": "phr",
+"lvl": "A1",
+"def": "Thirty minutes after the hour.",
+"ex": "The film starts at half past seven.",
+"m": {
+"tr": "buçuk",
+"es": "y media",
+"pt": "e meia",
+"de": "halb (nach der Stunde)",
+"ru": "половина (часа)",
+"uk": "пів на (годину)"
+},
+"d": {
+"tr": "Saatten otuz dakika sonra.",
+"es": "Treinta minutos después de la hora.",
+"pt": "Trinta minutos depois da hora.",
+"de": "Dreißig Minuten nach der vollen Stunde.",
+"ru": "Тридцать минут после ровного часа.",
+"uk": "Тридцять хвилин після рівної години."
+},
+"e": "🕡",
+"c": "time"
+},
+{
+"id": "a1-quarter-past",
+"w": "quarter past",
+"ipa": "ˌkwɔr.tər ˈpæst",
+"pos": "phr",
+"lvl": "A1",
+"def": "Fifteen minutes after the hour.",
+"ex": "It's quarter past three.",
+"m": {
+"tr": "çeyrek geçe",
+"es": "y cuarto",
+"pt": "e quinze",
+"de": "Viertel nach",
+"ru": "четверть (после часа)",
+"uk": "чверть на (годину)"
+},
+"d": {
+"tr": "Saatten on beş dakika sonra.",
+"es": "Quince minutos después de la hora.",
+"pt": "Quinze minutos depois da hora.",
+"de": "Fünfzehn Minuten nach der vollen Stunde.",
+"ru": "Пятнадцать минут после ровного часа.",
+"uk": "П'ятнадцять хвилин після рівної години."
+},
+"e": "🕒",
+"c": "time"
+},
+{
+"id": "a1-quarter-to",
+"w": "quarter to",
+"ipa": "ˌkwɔr.tər ˈtu",
+"pos": "phr",
+"lvl": "A1",
+"def": "Fifteen minutes before the hour.",
+"ex": "The train leaves at quarter to nine.",
+"m": {
+"tr": "çeyrek kala",
+"es": "menos cuarto",
+"pt": "quinze para",
+"de": "Viertel vor",
+"ru": "без четверти",
+"uk": "за чверть"
+},
+"d": {
+"tr": "Saate on beş dakika kala.",
+"es": "Quince minutos antes de la hora.",
+"pt": "Quinze minutos antes da hora.",
+"de": "Fünfzehn Minuten vor der vollen Stunde.",
+"ru": "За пятнадцать минут до ровного часа.",
+"uk": "За п'ятнадцять хвилин до рівної години."
+},
+"e": "🕘",
+"c": "time"
+},
+{
+"id": "a1-ago",
+"w": "ago",
+"ipa": "əˈɡoʊ",
+"pos": "adv",
+"lvl": "A1",
+"def": "Before now, back in time.",
+"ex": "I came to this city two years ago.",
+"m": {
+"tr": "önce (zaman)",
+"es": "hace (tiempo)",
+"pt": "atrás (tempo)",
+"de": "vor (zeitlich)",
+"ru": "назад (во времени)",
+"uk": "тому (у часі)"
+},
+"d": {
+"tr": "Şu andan geriye doğru.",
+"es": "Antes de ahora, hacia atrás en el tiempo.",
+"pt": "Antes de agora, voltando no tempo.",
+"de": "Vor jetzt, zurück in der Zeit.",
+"ru": "Раньше сейчас, в прошлом.",
+"uk": "Раніше за зараз, у минулому."
+},
+"e": "⏪",
+"c": "time"
+},
+{
+"id": "a1-tonight",
+"w": "tonight",
+"ipa": "təˈnaɪt",
+"pos": "adv",
+"lvl": "A1",
+"def": "This evening or night.",
+"ex": "What are you doing tonight?",
+"m": {
+"tr": "bu gece",
+"es": "esta noche",
+"pt": "hoje à noite",
+"de": "heute Abend",
+"ru": "сегодня вечером",
+"uk": "сьогодні ввечері"
+},
+"d": {
+"tr": "Bu akşam ya da bu gece.",
+"es": "Esta tarde o esta noche.",
+"pt": "Esta noite.",
+"de": "An diesem Abend oder in dieser Nacht.",
+"ru": "Этим вечером или ночью.",
+"uk": "Цього вечора чи ночі."
+},
+"e": "🌙",
+"c": "time"
+},
+{
+"id": "a1-before",
+"w": "before",
+"ipa": "bɪˈfɔr",
+"pos": "prep",
+"lvl": "A1",
+"def": "Earlier than something.",
+"ex": "Wash your hands before lunch.",
+"m": {
+"tr": "önce (bir şeyden)",
+"es": "antes de",
+"pt": "antes de",
+"de": "vor (vor etwas)",
+"ru": "перед, до",
+"uk": "перед, до"
+},
+"d": {
+"tr": "Bir şeyden daha erken.",
+"es": "Más temprano que algo.",
+"pt": "Mais cedo do que algo.",
+"de": "Früher als etwas.",
+"ru": "Раньше чего-то.",
+"uk": "Раніше за щось."
+},
+"e": "⬅️",
+"c": "time"
+},
+{
+"id": "a1-after",
+"w": "after",
+"ipa": "ˈæf.tər",
+"pos": "prep",
+"lvl": "A1",
+"def": "Later than something.",
+"ex": "We play football after school.",
+"m": {
+"tr": "sonra (bir şeyden)",
+"es": "después de",
+"pt": "depois de",
+"de": "nach (zeitlich)",
+"ru": "после",
+"uk": "після"
+},
+"d": {
+"tr": "Bir şeyden daha geç.",
+"es": "Más tarde que algo.",
+"pt": "Mais tarde do que algo.",
+"de": "Später als etwas.",
+"ru": "Позже чего-то.",
+"uk": "Пізніше за щось."
+},
+"e": "➡️",
+"c": "time"
+},
+{
+"id": "a1-next-week",
+"w": "next week",
+"ipa": "ˌnekst ˈwik",
+"pos": "phr",
+"lvl": "A1",
+"def": "The week after this one.",
+"ex": "I have an exam next week.",
+"m": {
+"tr": "gelecek hafta",
+"es": "la semana que viene",
+"pt": "semana que vem",
+"de": "nächste Woche",
+"ru": "на следующей неделе",
+"uk": "наступного тижня"
+},
+"d": {
+"tr": "Bu haftadan sonraki hafta.",
+"es": "La semana después de esta.",
+"pt": "A semana depois desta.",
+"de": "Die Woche nach dieser.",
+"ru": "Неделя после этой.",
+"uk": "Тиждень після цього."
+},
+"e": "📆",
+"c": "time"
+},
+{
+"id": "a1-last-night",
+"w": "last night",
+"ipa": "ˌlæst ˈnaɪt",
+"pos": "phr",
+"lvl": "A1",
+"def": "The night before today.",
+"ex": "I slept very well last night.",
+"m": {
+"tr": "dün gece",
+"es": "anoche",
+"pt": "ontem à noite",
+"de": "gestern Abend",
+"ru": "вчера вечером",
+"uk": "учора ввечері"
+},
+"d": {
+"tr": "Bugünden önceki gece.",
+"es": "La noche antes de hoy.",
+"pt": "A noite antes de hoje.",
+"de": "Die Nacht vor heute.",
+"ru": "Ночь перед сегодняшним днём.",
+"uk": "Ніч перед сьогоднішнім днем."
+},
+"e": "🌃",
+"c": "time"
+},
+{
+"id": "a1-what-time",
+"w": "what time",
+"ipa": "ˌwɑt ˈtaɪm",
+"pos": "phr",
+"lvl": "A1",
+"def": "A question to ask about the hour.",
+"ex": "What time is it?",
+"m": {
+"tr": "saat kaç",
+"es": "qué hora",
+"pt": "que horas",
+"de": "wie spät",
+"ru": "который час",
+"uk": "котра година"
+},
+"d": {
+"tr": "Saati sormak için soru.",
+"es": "Pregunta para saber la hora.",
+"pt": "Pergunta para saber as horas.",
+"de": "Frage nach der Uhrzeit.",
+"ru": "Вопрос о времени.",
+"uk": "Питання про час."
+},
+"e": "❓",
+"c": "time"
+},
+{
+"id": "a1-this-morning",
+"w": "this morning",
+"ipa": "ˌðɪs ˈmɔr.nɪŋ",
+"pos": "phr",
+"lvl": "A1",
+"def": "The morning of today.",
+"ex": "I saw her this morning.",
+"m": {
+"tr": "bu sabah",
+"es": "esta mañana",
+"pt": "hoje de manhã",
+"de": "heute Morgen",
+"ru": "сегодня утром",
+"uk": "сьогодні вранці"
+},
+"d": {
+"tr": "Bugünün sabahı.",
+"es": "La mañana de hoy.",
+"pt": "A manhã de hoje.",
+"de": "Der Morgen von heute.",
+"ru": "Утро сегодняшнего дня.",
+"uk": "Ранок сьогоднішнього дня."
+},
+"e": "🌄",
+"c": "time"
+},
+{
+"id": "a1-pencil",
+"w": "pencil",
+"ipa": "ˈpen.səl",
+"pos": "n",
+"lvl": "A1",
+"def": "A thin wooden thing for writing or drawing.",
+"ex": "Can I borrow your pencil?",
+"m": {
+"tr": "kurşun kalem",
+"es": "lápiz",
+"pt": "lápis",
+"de": "Bleistift",
+"ru": "карандаш",
+"uk": "олівець"
+},
+"d": {
+"tr": "Yazmak ya da çizmek için ince tahta alet.",
+"es": "Objeto fino de madera para escribir o dibujar.",
+"pt": "Objeto fino de madeira para escrever ou desenhar.",
+"de": "Dünner Holzstift zum Schreiben oder Zeichnen.",
+"ru": "Тонкая деревянная палочка для письма.",
+"uk": "Тонка дерев'яна паличка для письма."
+},
+"e": "✏️",
+"c": "school"
+},
+{
+"id": "a1-rubber",
+"w": "rubber",
+"ipa": "ˈrʌb.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "A small thing you use to remove pencil marks.",
+"ex": "Use a rubber to fix your mistake.",
+"m": {
+"tr": "silgi",
+"es": "goma de borrar",
+"pt": "borracha",
+"de": "Radiergummi",
+"ru": "ластик",
+"uk": "гумка"
+},
+"d": {
+"tr": "Kurşun kalem izini silmek için küçük şey.",
+"es": "Cosa pequeña para quitar marcas de lápiz.",
+"pt": "Coisa pequena para apagar marcas de lápis.",
+"de": "Kleines Ding zum Entfernen von Bleistiftstrichen.",
+"ru": "Маленькая вещица, стирающая карандаш.",
+"uk": "Маленька річ, що стирає олівець."
+},
+"e": "🧽",
+"c": "school"
+},
+{
+"id": "a1-ruler",
+"w": "ruler",
+"ipa": "ˈru.lər",
+"pos": "n",
+"lvl": "A1",
+"def": "A long flat thing for drawing straight lines.",
+"ex": "Draw a line with your ruler.",
+"m": {
+"tr": "cetvel",
+"es": "regla",
+"pt": "régua",
+"de": "Lineal",
+"ru": "линейка",
+"uk": "лінійка"
+},
+"d": {
+"tr": "Düz çizgi çizmek için uzun düz araç.",
+"es": "Objeto largo y plano para trazar líneas rectas.",
+"pt": "Objeto longo e plano para traçar linhas retas.",
+"de": "Langes flaches Ding für gerade Linien.",
+"ru": "Длинная плоская вещь для прямых линий.",
+"uk": "Довга плоска річ для прямих ліній."
+},
+"e": "📏",
+"c": "school"
+},
+{
+"id": "a1-notebook",
+"w": "notebook",
+"ipa": "ˈnoʊt.bʊk",
+"pos": "n",
+"lvl": "A1",
+"def": "A book with empty pages for writing in.",
+"ex": "Write the new words in your notebook.",
+"m": {
+"tr": "defter",
+"es": "cuaderno",
+"pt": "caderno",
+"de": "Heft",
+"ru": "тетрадь",
+"uk": "зошит"
+},
+"d": {
+"tr": "İçine yazı yazmak için boş sayfalı kitap.",
+"es": "Libro de páginas en blanco para escribir.",
+"pt": "Livro de páginas em branco para escrever.",
+"de": "Buch mit leeren Seiten zum Schreiben.",
+"ru": "Книжка с чистыми страницами для записей.",
+"uk": "Книжка з чистими сторінками для записів."
+},
+"e": "📓",
+"c": "school"
+},
+{
+"id": "a1-board",
+"w": "board",
+"ipa": "bɔrd",
+"pos": "n",
+"lvl": "A1",
+"def": "A big flat surface at the front of a classroom for writing on.",
+"ex": "The teacher writes on the board.",
+"m": {
+"tr": "tahta (sınıf)",
+"es": "pizarra",
+"pt": "quadro",
+"de": "Tafel",
+"ru": "доска (классная)",
+"uk": "дошка (класна)"
+},
+"d": {
+"tr": "Sınıfın önünde üzerine yazı yazılan büyük düz yüzey.",
+"es": "Superficie grande delante de la clase para escribir.",
+"pt": "Superfície grande na frente da sala para escrever.",
+"de": "Große Fläche vorne im Klassenzimmer zum Schreiben.",
+"ru": "Большая поверхность впереди класса для письма.",
+"uk": "Велика поверхня попереду класу для письма."
+},
+"e": "🧑‍🏫",
+"c": "school"
+},
+{
+"id": "a1-learn",
+"w": "learn",
+"ipa": "lɜrn",
+"pos": "v",
+"lvl": "A1",
+"def": "To get new knowledge or a new skill.",
+"ex": "I want to learn English.",
+"m": {
+"tr": "öğrenmek",
+"es": "aprender",
+"pt": "aprender",
+"de": "lernen",
+"ru": "учить, узнавать",
+"uk": "вивчати, дізнаватися"
+},
+"d": {
+"tr": "Yeni bilgi ya da beceri edinmek.",
+"es": "Conseguir un conocimiento o habilidad nueva.",
+"pt": "Adquirir um conhecimento ou habilidade nova.",
+"de": "Neues Wissen oder Können bekommen.",
+"ru": "Получать новые знания или навыки.",
+"uk": "Здобувати нові знання чи навички."
+},
+"e": "🧠",
+"c": "school"
+},
+{
+"id": "a1-study",
+"w": "study",
+"ipa": "ˈstʌd.i",
+"pos": "v",
+"lvl": "A1",
+"def": "To spend time learning about a subject.",
+"ex": "She studies every evening.",
+"m": {
+"tr": "ders çalışmak",
+"es": "estudiar",
+"pt": "estudar",
+"de": "studieren, lernen",
+"ru": "заниматься, учиться",
+"uk": "навчатися, займатися"
+},
+"d": {
+"tr": "Bir konuyu öğrenmeye zaman ayırmak.",
+"es": "Dedicar tiempo a aprender una materia.",
+"pt": "Dedicar tempo para aprender um assunto.",
+"de": "Zeit mit Lernen über ein Fach verbringen.",
+"ru": "Тратить время на изучение предмета.",
+"uk": "Витрачати час на вивчення предмета."
+},
+"e": "📚",
+"c": "school"
+},
+{
+"id": "a1-spell",
+"w": "spell",
+"ipa": "spel",
+"pos": "v",
+"lvl": "A1",
+"def": "To say or write the letters of a word in order.",
+"ex": "How do you spell your name?",
+"m": {
+"tr": "hecelemek",
+"es": "deletrear",
+"pt": "soletrar",
+"de": "buchstabieren",
+"ru": "произносить по буквам",
+"uk": "вимовляти по літерах"
+},
+"d": {
+"tr": "Bir kelimenin harflerini sırayla söylemek ya da yazmak.",
+"es": "Decir o escribir las letras de una palabra en orden.",
+"pt": "Dizer ou escrever as letras de uma palavra em ordem.",
+"de": "Die Buchstaben eines Wortes der Reihe nach sagen.",
+"ru": "Называть буквы слова по порядку.",
+"uk": "Називати літери слова по черзі."
+},
+"e": "🔤",
+"c": "school"
+},
+{
+"id": "a1-count",
+"w": "count",
+"ipa": "kaʊnt",
+"pos": "v",
+"lvl": "A1",
+"def": "To say numbers in order.",
+"ex": "Can you count to twenty?",
+"m": {
+"tr": "saymak",
+"es": "contar",
+"pt": "contar",
+"de": "zählen",
+"ru": "считать",
+"uk": "рахувати"
+},
+"d": {
+"tr": "Sayıları sırayla söylemek.",
+"es": "Decir los números en orden.",
+"pt": "Dizer os números em ordem.",
+"de": "Zahlen der Reihe nach sagen.",
+"ru": "Называть числа по порядку.",
+"uk": "Називати числа по порядку."
+},
+"e": "🔢",
+"c": "school"
+},
+{
+"id": "a1-test",
+"w": "test",
+"ipa": "test",
+"pos": "n",
+"lvl": "A1",
+"def": "A short exam to check what you know.",
+"ex": "We have a spelling test on Friday.",
+"m": {
+"tr": "sınav, test",
+"es": "prueba, examen corto",
+"pt": "prova, teste",
+"de": "Test",
+"ru": "контрольная",
+"uk": "контрольна"
+},
+"d": {
+"tr": "Ne bildiğini kontrol eden kısa sınav.",
+"es": "Examen corto para comprobar lo que sabes.",
+"pt": "Prova curta para ver o que você sabe.",
+"de": "Kurze Prüfung des Wissens.",
+"ru": "Короткая проверка знаний.",
+"uk": "Коротка перевірка знань."
+},
+"e": "📝",
+"c": "school"
+},
+{
+"id": "a1-page",
+"w": "page",
+"ipa": "peɪdʒ",
+"pos": "n",
+"lvl": "A1",
+"def": "One side of a sheet of paper in a book.",
+"ex": "Open your books at page ten.",
+"m": {
+"tr": "sayfa",
+"es": "página",
+"pt": "página",
+"de": "Seite",
+"ru": "страница",
+"uk": "сторінка"
+},
+"d": {
+"tr": "Bir kitaptaki kâğıdın bir yüzü.",
+"es": "Una cara de una hoja de un libro.",
+"pt": "Um lado de uma folha de um livro.",
+"de": "Eine Seite eines Blattes im Buch.",
+"ru": "Одна сторона листа в книге.",
+"uk": "Один бік аркуша в книжці."
+},
+"e": "📄",
+"c": "school"
+},
+{
+"id": "a1-word",
+"w": "word",
+"ipa": "wɜrd",
+"pos": "n",
+"lvl": "A1",
+"def": "A group of letters with a meaning.",
+"ex": "What does this word mean?",
+"m": {
+"tr": "kelime",
+"es": "palabra",
+"pt": "palavra",
+"de": "Wort",
+"ru": "слово",
+"uk": "слово"
+},
+"d": {
+"tr": "Anlamı olan harf grubu.",
+"es": "Grupo de letras con significado.",
+"pt": "Grupo de letras com significado.",
+"de": "Gruppe von Buchstaben mit Bedeutung.",
+"ru": "Группа букв со значением.",
+"uk": "Група літер зі значенням."
+},
+"e": "💬",
+"c": "school"
+},
+{
+"id": "a1-alphabet",
+"w": "alphabet",
+"ipa": "ˈæl.fə.bet",
+"pos": "n",
+"lvl": "A1",
+"def": "All the letters of a language in order.",
+"ex": "The English alphabet has 26 letters.",
+"m": {
+"tr": "alfabe",
+"es": "alfabeto",
+"pt": "alfabeto",
+"de": "Alphabet",
+"ru": "алфавит",
+"uk": "абетка"
+},
+"d": {
+"tr": "Bir dilin tüm harfleri sırayla.",
+"es": "Todas las letras de un idioma en orden.",
+"pt": "Todas as letras de uma língua em ordem.",
+"de": "Alle Buchstaben einer Sprache der Reihe nach.",
+"ru": "Все буквы языка по порядку.",
+"uk": "Усі літери мови по порядку."
+},
+"e": "🔡",
+"c": "school"
+},
+{
+"id": "a1-scissors",
+"w": "scissors",
+"ipa": "ˈsɪz.ərz",
+"pos": "n",
+"lvl": "A1",
+"def": "A tool with two blades for cutting paper.",
+"ex": "Cut the paper with scissors.",
+"m": {
+"tr": "makas",
+"es": "tijeras",
+"pt": "tesoura",
+"de": "Schere",
+"ru": "ножницы",
+"uk": "ножиці"
+},
+"d": {
+"tr": "Kâğıt kesmek için iki bıçaklı alet.",
+"es": "Herramienta de dos hojas para cortar papel.",
+"pt": "Ferramenta de duas lâminas para cortar papel.",
+"de": "Werkzeug mit zwei Klingen zum Papierschneiden.",
+"ru": "Инструмент с двумя лезвиями для бумаги.",
+"uk": "Інструмент із двома лезами для паперу."
+},
+"e": "✂️",
+"c": "school"
+},
+{
+"id": "a1-schoolbag",
+"w": "schoolbag",
+"ipa": "ˈskul.bæɡ",
+"pos": "n",
+"lvl": "A1",
+"def": "A bag for carrying books to school.",
+"ex": "My schoolbag is very heavy.",
+"m": {
+"tr": "okul çantası",
+"es": "mochila escolar",
+"pt": "mochila escolar",
+"de": "Schultasche",
+"ru": "школьный рюкзак",
+"uk": "шкільний рюкзак"
+},
+"d": {
+"tr": "Okula kitap taşımak için çanta.",
+"es": "Bolsa para llevar libros al colegio.",
+"pt": "Bolsa para levar livros para a escola.",
+"de": "Tasche für Bücher in die Schule.",
+"ru": "Сумка для книг в школу.",
+"uk": "Сумка для книжок до школи."
+},
+"e": "🎒",
+"c": "school"
+},
+{
+"id": "a1-paper",
+"w": "paper",
+"ipa": "ˈpeɪ.pər",
+"pos": "n",
+"lvl": "A1",
+"def": "Thin white material you write on.",
+"ex": "Write your name on the paper.",
+"m": {
+"tr": "kâğıt",
+"es": "papel",
+"pt": "papel",
+"de": "Papier",
+"ru": "бумага",
+"uk": "папір"
+},
+"d": {
+"tr": "Üzerine yazı yazdığın ince beyaz malzeme.",
+"es": "Material fino y blanco para escribir.",
+"pt": "Material fino e branco para escrever.",
+"de": "Dünnes weißes Material zum Schreiben.",
+"ru": "Тонкий белый материал для письма.",
+"uk": "Тонкий білий матеріал для письма."
+},
+"e": "📃",
+"c": "school"
+},
+{
+"id": "a1-sentence",
+"w": "sentence",
+"ipa": "ˈsen.təns",
+"pos": "n",
+"lvl": "A1",
+"def": "A group of words that tells a complete idea.",
+"ex": "Make a sentence with this word.",
+"m": {
+"tr": "cümle",
+"es": "oración",
+"pt": "frase",
+"de": "Satz",
+"ru": "предложение",
+"uk": "речення"
+},
+"d": {
+"tr": "Tam bir fikir anlatan kelime grubu.",
+"es": "Grupo de palabras con una idea completa.",
+"pt": "Grupo de palavras com uma ideia completa.",
+"de": "Gruppe von Wörtern mit vollständigem Gedanken.",
+"ru": "Группа слов с законченной мыслью.",
+"uk": "Група слів із закінченою думкою."
+},
+"e": "✍️",
+"c": "school"
+},
+{
+"id": "a1-maths",
+"w": "maths",
+"ipa": "mæθs",
+"pos": "n",
+"lvl": "A1",
+"def": "The subject about numbers and shapes.",
+"ex": "Maths is my favourite subject.",
+"m": {
+"tr": "matematik",
+"es": "matemáticas",
+"pt": "matemática",
+"de": "Mathe",
+"ru": "математика",
+"uk": "математика"
+},
+"d": {
+"tr": "Sayılar ve şekillerle ilgili ders.",
+"es": "La asignatura de números y formas.",
+"pt": "A matéria de números e formas.",
+"de": "Das Fach über Zahlen und Formen.",
+"ru": "Предмет о числах и фигурах.",
+"uk": "Предмет про числа й фігури."
+},
+"e": "➗",
+"c": "school"
+},
+{
+"id": "a1-shop-assistant",
+"w": "shop assistant",
+"ipa": "ˈʃɑp əˌsɪs.tənt",
+"pos": "n",
+"lvl": "A1",
+"def": "A person who helps customers in a shop.",
+"ex": "Ask the shop assistant for help.",
+"m": {
+"tr": "tezgâhtar",
+"es": "dependiente",
+"pt": "vendedor (de loja)",
+"de": "Verkäufer",
+"ru": "продавец",
+"uk": "продавець"
+},
+"d": {
+"tr": "Dükkânda müşterilere yardım eden kişi.",
+"es": "Persona que atiende a los clientes en una tienda.",
+"pt": "Pessoa que atende os clientes numa loja.",
+"de": "Person, die Kunden im Laden hilft.",
+"ru": "Человек, помогающий покупателям.",
+"uk": "Людина, що допомагає покупцям."
+},
+"e": "🧑‍💼",
+"c": "shopping"
+},
+{
+"id": "a1-closed",
+"w": "closed",
+"ipa": "kloʊzd",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not open for business.",
+"ex": "The shop is closed on Sundays.",
+"m": {
+"tr": "kapalı",
+"es": "cerrado",
+"pt": "fechado",
+"de": "geschlossen",
+"ru": "закрыто",
+"uk": "зачинено"
+},
+"d": {
+"tr": "İşe açık olmayan.",
+"es": "No abierto al público.",
+"pt": "Não aberto ao público.",
+"de": "Nicht geöffnet.",
+"ru": "Не работает, закрыто.",
+"uk": "Не працює, зачинено."
+},
+"e": "🔒",
+"c": "shopping"
+},
+{
+"id": "a1-how-much",
+"w": "how much",
+"ipa": "ˌhaʊ ˈmʌtʃ",
+"pos": "phr",
+"lvl": "A1",
+"def": "A question to ask the price of something.",
+"ex": "How much is this T-shirt?",
+"m": {
+"tr": "ne kadar",
+"es": "cuánto",
+"pt": "quanto",
+"de": "wie viel",
+"ru": "сколько",
+"uk": "скільки"
+},
+"d": {
+"tr": "Bir şeyin fiyatını sormak için soru.",
+"es": "Pregunta para saber el precio.",
+"pt": "Pergunta para saber o preço.",
+"de": "Frage nach dem Preis.",
+"ru": "Вопрос о цене.",
+"uk": "Питання про ціну."
+},
+"e": "💲",
+"c": "shopping"
+},
+{
+"id": "a1-coin",
+"w": "coin",
+"ipa": "kɔɪn",
+"pos": "n",
+"lvl": "A1",
+"def": "A small round piece of metal money.",
+"ex": "I need a coin for the machine.",
+"m": {
+"tr": "madeni para",
+"es": "moneda (pieza)",
+"pt": "moeda (peça)",
+"de": "Münze",
+"ru": "монета",
+"uk": "монета"
+},
+"d": {
+"tr": "Küçük yuvarlak metal para.",
+"es": "Pieza pequeña y redonda de dinero metálico.",
+"pt": "Peça pequena e redonda de dinheiro de metal.",
+"de": "Kleines rundes Geldstück aus Metall.",
+"ru": "Маленькая круглая металлическая деньга.",
+"uk": "Маленька кругла металева грошова одиниця."
+},
+"e": "🪙",
+"c": "shopping"
+},
+{
+"id": "a1-basket",
+"w": "basket",
+"ipa": "ˈbæs.kɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "A container you carry to put things in when you shop.",
+"ex": "Take a basket at the door.",
+"m": {
+"tr": "sepet",
+"es": "cesta",
+"pt": "cesta",
+"de": "Korb",
+"ru": "корзина",
+"uk": "кошик"
+},
+"d": {
+"tr": "Alışverişte eşya koymak için taşıdığın kap.",
+"es": "Recipiente que llevas para meter cosas al comprar.",
+"pt": "Recipiente que você carrega para pôr coisas nas compras.",
+"de": "Behälter, den man beim Einkaufen trägt.",
+"ru": "Ёмкость для покупок, которую носят в руке.",
+"uk": "Ємність для покупок, яку носять у руці."
+},
+"e": "🧺",
+"c": "shopping"
+},
+{
+"id": "a1-trolley",
+"w": "trolley",
+"ipa": "ˈtrɑl.i",
+"pos": "n",
+"lvl": "A1",
+"def": "A big container on wheels you push in a supermarket.",
+"ex": "The trolley is full of food.",
+"m": {
+"tr": "alışveriş arabası",
+"es": "carrito",
+"pt": "carrinho",
+"de": "Einkaufswagen",
+"ru": "тележка",
+"uk": "візок"
+},
+"d": {
+"tr": "Süpermarkette ittiğin tekerlekli büyük kap.",
+"es": "Recipiente grande con ruedas que empujas en el súper.",
+"pt": "Recipiente grande com rodas que se empurra no mercado.",
+"de": "Großer Wagen mit Rädern im Supermarkt.",
+"ru": "Большая тележка на колёсах в супермаркете.",
+"uk": "Великий візок на колесах у супермаркеті."
+},
+"e": "🛒",
+"c": "shopping"
+},
+{
+"id": "a1-change",
+"w": "change",
+"ipa": "tʃeɪndʒ",
+"pos": "n",
+"lvl": "A1",
+"def": "The money you get back when you pay too much.",
+"ex": "Here is your change.",
+"m": {
+"tr": "para üstü",
+"es": "cambio, vuelta",
+"pt": "troco",
+"de": "Wechselgeld",
+"ru": "сдача",
+"uk": "решта"
+},
+"d": {
+"tr": "Fazla ödediğinde geri aldığın para.",
+"es": "El dinero que te devuelven si pagas de más.",
+"pt": "O dinheiro que você recebe de volta.",
+"de": "Geld, das man zurückbekommt, wenn man zu viel zahlt.",
+"ru": "Деньги, возвращаемые при переплате.",
+"uk": "Гроші, які повертають при переплаті."
+},
+"e": "💱",
+"c": "shopping"
+},
+{
+"id": "a1-sale",
+"w": "sale",
+"ipa": "seɪl",
+"pos": "n",
+"lvl": "A1",
+"def": "A time when a shop sells things cheaper.",
+"ex": "I bought these shoes in the sale.",
+"m": {
+"tr": "indirim dönemi",
+"es": "rebajas",
+"pt": "liquidação",
+"de": "Schlussverkauf",
+"ru": "распродажа",
+"uk": "розпродаж"
+},
+"d": {
+"tr": "Dükkânın eşyaları daha ucuza sattığı zaman.",
+"es": "Época en que una tienda vende más barato.",
+"pt": "Época em que a loja vende mais barato.",
+"de": "Zeit, in der ein Laden billiger verkauft.",
+"ru": "Время, когда магазин продаёт дешевле.",
+"uk": "Час, коли магазин продає дешевше."
+},
+"e": "🏷️",
+"c": "shopping"
+},
+{
+"id": "a1-gift",
+"w": "gift",
+"ipa": "ɡɪft",
+"pos": "n",
+"lvl": "A1",
+"def": "Something you give to someone, a present.",
+"ex": "I bought a gift for my mum.",
+"m": {
+"tr": "hediye",
+"es": "regalo",
+"pt": "presente",
+"de": "Geschenk",
+"ru": "подарок",
+"uk": "подарунок"
+},
+"d": {
+"tr": "Birine verdiğin şey.",
+"es": "Algo que le das a alguien.",
+"pt": "Algo que você dá a alguém.",
+"de": "Etwas, das man jemandem schenkt.",
+"ru": "То, что даришь кому-то.",
+"uk": "Те, що даруєш комусь."
+},
+"e": "🎁",
+"c": "shopping"
+},
+{
+"id": "a1-shopping-list",
+"w": "shopping list",
+"ipa": "ˈʃɑp.ɪŋ ˌlɪst",
+"pos": "n",
+"lvl": "A1",
+"def": "A list of things you need to buy.",
+"ex": "Milk is on the shopping list.",
+"m": {
+"tr": "alışveriş listesi",
+"es": "lista de la compra",
+"pt": "lista de compras",
+"de": "Einkaufszettel",
+"ru": "список покупок",
+"uk": "список покупок"
+},
+"d": {
+"tr": "Alman gereken şeylerin listesi.",
+"es": "Lista de cosas que necesitas comprar.",
+"pt": "Lista de coisas que você precisa comprar.",
+"de": "Liste der Dinge, die man kaufen muss.",
+"ru": "Список того, что нужно купить.",
+"uk": "Список того, що треба купити."
+},
+"e": "📝",
+"c": "shopping"
+},
+{
+"id": "a1-market-stall",
+"w": "market stall",
+"ipa": "ˈmɑr.kɪt ˌstɔl",
+"pos": "n",
+"lvl": "A1",
+"def": "A small table where someone sells things at a market.",
+"ex": "She has a fruit market stall.",
+"m": {
+"tr": "pazar tezgâhı",
+"es": "puesto del mercado",
+"pt": "barraca de feira",
+"de": "Marktstand",
+"ru": "прилавок на рынке",
+"uk": "ятка на ринку"
+},
+"d": {
+"tr": "Pazarda birinin mal sattığı küçük masa.",
+"es": "Mesa pequeña donde alguien vende en el mercado.",
+"pt": "Mesa pequena onde alguém vende na feira.",
+"de": "Kleiner Tisch, an dem jemand auf dem Markt verkauft.",
+"ru": "Небольшой прилавок с товаром на рынке.",
+"uk": "Невеликий прилавок із товаром на ринку."
+},
+"e": "🧺",
+"c": "shopping"
+},
+{
+"id": "a1-dollar",
+"w": "dollar",
+"ipa": "ˈdɑl.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "The money used in the USA and some other countries.",
+"ex": "It costs ten dollars.",
+"m": {
+"tr": "dolar",
+"es": "dólar",
+"pt": "dólar",
+"de": "Dollar",
+"ru": "доллар",
+"uk": "долар"
+},
+"d": {
+"tr": "ABD'de ve bazı ülkelerde kullanılan para.",
+"es": "El dinero de EE. UU. y otros países.",
+"pt": "O dinheiro dos EUA e de outros países.",
+"de": "Das Geld der USA und anderer Länder.",
+"ru": "Деньги США и других стран.",
+"uk": "Гроші США та інших країн."
+},
+"e": "💵",
+"c": "shopping"
+},
+{
+"id": "a1-euro",
+"w": "euro",
+"ipa": "ˈjʊr.oʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "The money used in many European countries.",
+"ex": "A coffee is three euros.",
+"m": {
+"tr": "avro",
+"es": "euro",
+"pt": "euro",
+"de": "Euro",
+"ru": "евро",
+"uk": "євро"
+},
+"d": {
+"tr": "Birçok Avrupa ülkesinde kullanılan para.",
+"es": "El dinero de muchos países europeos.",
+"pt": "O dinheiro de muitos países europeus.",
+"de": "Das Geld vieler europäischer Länder.",
+"ru": "Деньги многих европейских стран.",
+"uk": "Гроші багатьох європейських країн."
+},
+"e": "💶",
+"c": "shopping"
+},
+{
+"id": "a1-price-tag",
+"w": "price tag",
+"ipa": "ˈpraɪs ˌtæɡ",
+"pos": "n",
+"lvl": "A1",
+"def": "A small label that shows how much something costs.",
+"ex": "There's no price tag on this bag.",
+"m": {
+"tr": "fiyat etiketi",
+"es": "etiqueta del precio",
+"pt": "etiqueta de preço",
+"de": "Preisschild",
+"ru": "ценник",
+"uk": "цінник"
+},
+"d": {
+"tr": "Bir şeyin ne kadar olduğunu gösteren küçük etiket.",
+"es": "Etiqueta pequeña que muestra cuánto cuesta algo.",
+"pt": "Etiqueta pequena que mostra quanto algo custa.",
+"de": "Kleines Schild, das den Preis zeigt.",
+"ru": "Ярлычок, показывающий цену.",
+"uk": "Ярличок, що показує ціну."
+},
+"e": "🏷️",
+"c": "shopping"
+},
+{
+"id": "a1-try-on",
+"w": "try on",
+"ipa": "ˌtraɪ ˈɑn",
+"pos": "pv",
+"lvl": "A1",
+"def": "To put on clothes to see if they fit.",
+"ex": "Can I try on this jacket?",
+"m": {
+"tr": "denemek (kıyafet)",
+"es": "probarse",
+"pt": "experimentar (roupa)",
+"de": "anprobieren",
+"ru": "примерять",
+"uk": "приміряти"
+},
+"d": {
+"tr": "Uyup uymadığını görmek için kıyafet giymek.",
+"es": "Ponerse ropa para ver si queda bien.",
+"pt": "Vestir roupa para ver se serve.",
+"de": "Kleidung anziehen, um zu sehen, ob sie passt.",
+"ru": "Надевать одежду, чтобы проверить размер.",
+"uk": "Одягати одяг, щоб перевірити розмір."
+},
+"e": "👗",
+"c": "shopping"
+},
+{
+"id": "a1-checkout",
+"w": "checkout",
+"ipa": "ˈtʃek.aʊt",
+"pos": "n",
+"lvl": "A1",
+"def": "The place in a shop where you pay.",
+"ex": "There is a long line at the checkout.",
+"m": {
+"tr": "kasa",
+"es": "caja (para pagar)",
+"pt": "caixa (para pagar)",
+"de": "Kasse",
+"ru": "касса",
+"uk": "каса"
+},
+"d": {
+"tr": "Dükkânda ödeme yaptığın yer.",
+"es": "El sitio de la tienda donde pagas.",
+"pt": "O lugar da loja onde você paga.",
+"de": "Ort im Laden, an dem man bezahlt.",
+"ru": "Место в магазине, где платят.",
+"uk": "Місце в магазині, де платять."
+},
+"e": "🧾",
+"c": "shopping"
+},
+{
+"id": "a1-pay-by-card",
+"w": "pay by card",
+"ipa": "ˌpeɪ baɪ ˈkɑrd",
+"pos": "phr",
+"lvl": "A1",
+"def": "To pay using a bank card, not cash.",
+"ex": "Can I pay by card here?",
+"m": {
+"tr": "kartla ödemek",
+"es": "pagar con tarjeta",
+"pt": "pagar com cartão",
+"de": "mit Karte zahlen",
+"ru": "платить картой",
+"uk": "платити карткою"
+},
+"d": {
+"tr": "Nakit değil banka kartıyla ödemek.",
+"es": "Pagar con tarjeta bancaria, no en efectivo.",
+"pt": "Pagar com cartão, não em dinheiro.",
+"de": "Mit Bankkarte statt bar bezahlen.",
+"ru": "Платить банковской картой, не наличными.",
+"uk": "Платити банківською карткою, не готівкою."
+},
+"e": "💳",
+"c": "shopping"
+},
+{
+"id": "a1-forty",
+"w": "forty",
+"ipa": "ˈfɔr.t̬i",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 40.",
+"ex": "My father is forty years old.",
+"m": {
+"tr": "kırk",
+"es": "cuarenta",
+"pt": "quarenta",
+"de": "vierzig",
+"ru": "сорок",
+"uk": "сорок"
+},
+"d": {
+"tr": "40 sayısı.",
+"es": "El número 40.",
+"pt": "O número 40.",
+"de": "Die Zahl 40.",
+"ru": "Число 40.",
+"uk": "Число 40."
+},
+"e": "4️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-sixty",
+"w": "sixty",
+"ipa": "ˈsɪk.sti",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 60.",
+"ex": "There are sixty minutes in an hour.",
+"m": {
+"tr": "altmış",
+"es": "sesenta",
+"pt": "sessenta",
+"de": "sechzig",
+"ru": "шестьдесят",
+"uk": "шістдесят"
+},
+"d": {
+"tr": "60 sayısı.",
+"es": "El número 60.",
+"pt": "O número 60.",
+"de": "Die Zahl 60.",
+"ru": "Число 60.",
+"uk": "Число 60."
+},
+"e": "6️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-eighty",
+"w": "eighty",
+"ipa": "ˈeɪ.t̬i",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 80.",
+"ex": "My grandmother is eighty.",
+"m": {
+"tr": "seksen",
+"es": "ochenta",
+"pt": "oitenta",
+"de": "achtzig",
+"ru": "восемьдесят",
+"uk": "вісімдесят"
+},
+"d": {
+"tr": "80 sayısı.",
+"es": "El número 80.",
+"pt": "O número 80.",
+"de": "Die Zahl 80.",
+"ru": "Число 80.",
+"uk": "Число 80."
+},
+"e": "8️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-number",
+"w": "number",
+"ipa": "ˈnʌm.bər",
+"pos": "n",
+"lvl": "A1",
+"def": "A word or sign like 1, 2 or 3.",
+"ex": "What's your phone number?",
+"m": {
+"tr": "sayı, numara",
+"es": "número",
+"pt": "número",
+"de": "Zahl, Nummer",
+"ru": "число, номер",
+"uk": "число, номер"
+},
+"d": {
+"tr": "1, 2 ya da 3 gibi bir kelime veya işaret.",
+"es": "Palabra o signo como 1, 2 o 3.",
+"pt": "Palavra ou sinal como 1, 2 ou 3.",
+"de": "Wort oder Zeichen wie 1, 2 oder 3.",
+"ru": "Слово или знак вроде 1, 2, 3.",
+"uk": "Слово чи знак на кшталт 1, 2, 3."
+},
+"e": "#️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-hello",
+"w": "hello",
+"ipa": "həˈloʊ",
+"pos": "phr",
+"lvl": "A1",
+"def": "A word you say when you meet someone.",
+"ex": "Hello! How are you?",
+"m": {
+"tr": "merhaba",
+"es": "hola",
+"pt": "olá",
+"de": "hallo",
+"ru": "привет",
+"uk": "привіт"
+},
+"d": {
+"tr": "Biriyle karşılaşınca söylediğin kelime.",
+"es": "Palabra que dices al ver a alguien.",
+"pt": "Palavra que você diz ao encontrar alguém.",
+"de": "Wort, das man bei einer Begrüßung sagt.",
+"ru": "Слово при встрече с кем-то.",
+"uk": "Слово при зустрічі з кимось."
+},
+"e": "👋",
+"c": "everyday"
+},
+{
+"id": "a1-goodbye",
+"w": "goodbye",
+"ipa": "ˌɡʊdˈbaɪ",
+"pos": "phr",
+"lvl": "A1",
+"def": "A word you say when you leave someone.",
+"ex": "Goodbye! See you tomorrow.",
+"m": {
+"tr": "hoşça kal",
+"es": "adiós",
+"pt": "tchau",
+"de": "auf Wiedersehen",
+"ru": "до свидания",
+"uk": "до побачення"
+},
+"d": {
+"tr": "Birinden ayrılırken söylediğin kelime.",
+"es": "Palabra que dices al irte.",
+"pt": "Palavra que você diz ao ir embora.",
+"de": "Wort, das man beim Abschied sagt.",
+"ru": "Слово при прощании.",
+"uk": "Слово при прощанні."
+},
+"e": "🙋",
+"c": "everyday"
+},
+{
+"id": "a1-please",
+"w": "please",
+"ipa": "pliz",
+"pos": "phr",
+"lvl": "A1",
+"def": "A polite word you use when you ask for something.",
+"ex": "A coffee, please.",
+"m": {
+"tr": "lütfen",
+"es": "por favor",
+"pt": "por favor",
+"de": "bitte",
+"ru": "пожалуйста",
+"uk": "будь ласка"
+},
+"d": {
+"tr": "Bir şey isterken kullandığın kibar kelime.",
+"es": "Palabra amable para pedir algo.",
+"pt": "Palavra educada para pedir algo.",
+"de": "Höfliches Wort, wenn man um etwas bittet.",
+"ru": "Вежливое слово при просьбе.",
+"uk": "Ввічливе слово при проханні."
+},
+"e": "🙏",
+"c": "everyday"
+},
+{
+"id": "a1-thank-you",
+"w": "thank you",
+"ipa": "ˈθæŋk ˌju",
+"pos": "phr",
+"lvl": "A1",
+"def": "Words you say when someone helps you or gives you something.",
+"ex": "Thank you for your help!",
+"m": {
+"tr": "teşekkür ederim",
+"es": "gracias",
+"pt": "obrigado",
+"de": "danke",
+"ru": "спасибо",
+"uk": "дякую"
+},
+"d": {
+"tr": "Biri yardım edince ya da bir şey verince söylediğin söz.",
+"es": "Lo que dices cuando alguien te ayuda o te da algo.",
+"pt": "O que você diz quando alguém ajuda ou dá algo.",
+"de": "Was man sagt, wenn jemand hilft oder etwas gibt.",
+"ru": "Слова, когда тебе помогли или что-то дали.",
+"uk": "Слова, коли тобі допомогли чи щось дали."
+},
+"e": "💐",
+"c": "everyday"
+},
+{
+"id": "a1-sorry",
+"w": "sorry",
+"ipa": "ˈsɑr.i",
+"pos": "phr",
+"lvl": "A1",
+"def": "A word you say when you make a mistake.",
+"ex": "Sorry, I'm late!",
+"m": {
+"tr": "özür dilerim",
+"es": "perdón",
+"pt": "desculpe",
+"de": "Entschuldigung",
+"ru": "извините",
+"uk": "вибачте"
+},
+"d": {
+"tr": "Hata yaptığında söylediğin kelime.",
+"es": "Palabra que dices al cometer un error.",
+"pt": "Palavra que você diz quando erra.",
+"de": "Wort, das man bei einem Fehler sagt.",
+"ru": "Слово, когда ошибся.",
+"uk": "Слово, коли помилився."
+},
+"e": "😔",
+"c": "everyday"
 }
 ]
