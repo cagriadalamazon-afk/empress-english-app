@@ -186,7 +186,7 @@
 "uk": "Людина, яка лікує хворих."
 },
 "e": "🧑‍⚕️",
-"c": "health"
+"c": "jobs"
 },
 {
 "id": "a2-hospital",
@@ -1185,7 +1185,7 @@
 "uk": "Людина, яка керує тобою на роботі."
 },
 "e": "👔",
-"c": "work"
+"c": "jobs"
 },
 {
 "id": "a2-colleague",
@@ -1509,7 +1509,7 @@
 "uk": "Робити щось багато разів, щоб стати кращим."
 },
 "e": "🏋️",
-"c": "school"
+"c": "sports"
 },
 {
 "id": "a2-improve",
@@ -1590,7 +1590,7 @@
 "uk": "Столи, стільці, ліжка й подібні речі."
 },
 "e": "🛋️",
-"c": "home"
+"c": "furniture"
 },
 {
 "id": "a2-bill",
@@ -2265,7 +2265,7 @@
 "uk": "Наскільки щось велике чи мале, наприклад одяг."
 },
 "e": "📐",
-"c": "shopping"
+"c": "clothes"
 },
 {
 "id": "a2-wallet",
@@ -2643,7 +2643,7 @@
 "uk": "Лікар, який лікує зуби."
 },
 "e": "🦷",
-"c": "health"
+"c": "jobs"
 },
 {
 "id": "a2-passport",
@@ -3238,5 +3238,950 @@
 },
 "e": "😊",
 "c": "feelings"
+},
+{
+"id": "a2-finger",
+"w": "finger",
+"ipa": "ˈfɪŋ.ɡər",
+"pos": "n",
+"lvl": "A2",
+"def": "One of the five long parts at the end of your hand.",
+"ex": "I cut my finger.",
+"m": {
+"tr": "parmak",
+"es": "dedo",
+"pt": "dedo",
+"de": "Finger",
+"ru": "палец",
+"uk": "палець"
+},
+"d": {
+"tr": "Elinin ucundaki beş uzun parçadan biri.",
+"es": "Una de las cinco partes largas al final de la mano.",
+"pt": "Uma das cinco partes compridas no fim da mão.",
+"de": "Einer der fünf langen Teile an der Hand.",
+"ru": "Одна из пяти длинных частей кисти.",
+"uk": "Одна з п'яти довгих частин кисті."
+},
+"e": "☝️",
+"c": "body"
+},
+{
+"id": "a2-neck",
+"w": "neck",
+"ipa": "nek",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of your body between your head and shoulders.",
+"ex": "She wears a scarf around her neck.",
+"m": {
+"tr": "boyun",
+"es": "cuello",
+"pt": "pescoço",
+"de": "Hals",
+"ru": "шея",
+"uk": "шия"
+},
+"d": {
+"tr": "Başınla omuzların arasındaki kısım.",
+"es": "La parte entre la cabeza y los hombros.",
+"pt": "A parte entre a cabeça e os ombros.",
+"de": "Der Teil zwischen Kopf und Schultern.",
+"ru": "Часть тела между головой и плечами.",
+"uk": "Частина тіла між головою та плечима."
+},
+"e": "🧣",
+"c": "body"
+},
+{
+"id": "a2-stomach",
+"w": "stomach",
+"ipa": "ˈstʌm.ək",
+"pos": "n",
+"lvl": "A2",
+"def": "The part inside your body where food goes.",
+"ex": "My stomach hurts after lunch.",
+"m": {
+"tr": "mide, karın",
+"es": "estómago",
+"pt": "estômago",
+"de": "Magen",
+"ru": "желудок, живот",
+"uk": "шлунок, живіт"
+},
+"d": {
+"tr": "Vücudunda yemeğin gittiği iç kısım.",
+"es": "La parte del cuerpo adonde va la comida.",
+"pt": "A parte do corpo para onde vai a comida.",
+"de": "Der Teil im Körper, in den das Essen kommt.",
+"ru": "Часть тела, куда попадает еда.",
+"uk": "Частина тіла, куди потрапляє їжа."
+},
+"e": "🫃",
+"c": "body"
+},
+{
+"id": "a2-shoulder",
+"w": "shoulder",
+"ipa": "ˈʃəʊl.dər",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of your body between your neck and arm.",
+"ex": "He carries the bag on his shoulder.",
+"m": {
+"tr": "omuz",
+"es": "hombro",
+"pt": "ombro",
+"de": "Schulter",
+"ru": "плечо",
+"uk": "плече"
+},
+"d": {
+"tr": "Boynunla kolun arasındaki kısım.",
+"es": "La parte entre el cuello y el brazo.",
+"pt": "A parte entre o pescoço e o braço.",
+"de": "Der Teil zwischen Hals und Arm.",
+"ru": "Часть тела между шеей и рукой.",
+"uk": "Частина тіла між шиєю та рукою."
+},
+"e": "🤷‍♂️",
+"c": "body"
+},
+{
+"id": "a2-sofa",
+"w": "sofa",
+"ipa": "ˈsəʊ.fə",
+"pos": "n",
+"lvl": "A2",
+"def": "A long soft seat for two or more people.",
+"ex": "Let's sit on the sofa and watch a film.",
+"m": {
+"tr": "kanepe",
+"es": "sofá",
+"pt": "sofá",
+"de": "Sofa",
+"ru": "диван",
+"uk": "диван"
+},
+"d": {
+"tr": "İki ya da daha fazla kişilik uzun, yumuşak oturak.",
+"es": "Asiento largo y blando para dos o más personas.",
+"pt": "Assento longo e macio para duas ou mais pessoas.",
+"de": "Langer, weicher Sitz für zwei oder mehr Personen.",
+"ru": "Длинное мягкое сиденье для двух и более человек.",
+"uk": "Довге м'яке сидіння для двох і більше людей."
+},
+"e": "🛋️",
+"c": "furniture"
+},
+{
+"id": "a2-lamp",
+"w": "lamp",
+"ipa": "læmp",
+"pos": "n",
+"lvl": "A2",
+"def": "A thing that gives light, often on a table.",
+"ex": "Turn on the lamp, please.",
+"m": {
+"tr": "lamba",
+"es": "lámpara",
+"pt": "luminária",
+"de": "Lampe",
+"ru": "лампа",
+"uk": "лампа"
+},
+"d": {
+"tr": "Genelde masada duran, ışık veren şey.",
+"es": "Objeto que da luz, a menudo sobre una mesa.",
+"pt": "Objeto que dá luz, muitas vezes sobre uma mesa.",
+"de": "Etwas, das Licht gibt, oft auf einem Tisch.",
+"ru": "Предмет, дающий свет, часто на столе.",
+"uk": "Предмет, що дає світло, часто на столі."
+},
+"e": "💡",
+"c": "furniture"
+},
+{
+"id": "a2-shelf",
+"w": "shelf",
+"ipa": "ʃelf",
+"pos": "n",
+"lvl": "A2",
+"def": "A flat board on a wall for putting things on.",
+"ex": "The books are on the top shelf.",
+"m": {
+"tr": "raf",
+"es": "estante",
+"pt": "prateleira",
+"de": "Regal",
+"ru": "полка",
+"uk": "полиця"
+},
+"d": {
+"tr": "Duvarda eşya koymak için yassı tahta.",
+"es": "Tabla plana en la pared para poner cosas.",
+"pt": "Tábua plana na parede para colocar coisas.",
+"de": "Flaches Brett an der Wand zum Abstellen.",
+"ru": "Плоская доска на стене, чтобы ставить вещи.",
+"uk": "Пласка дошка на стіні, щоб ставити речі."
+},
+"e": "📚",
+"c": "furniture"
+},
+{
+"id": "a2-wardrobe",
+"w": "wardrobe",
+"ipa": "ˈwɔː.drəʊb",
+"pos": "n",
+"lvl": "A2",
+"def": "A tall cupboard for clothes.",
+"ex": "Hang your coat in the wardrobe.",
+"m": {
+"tr": "gardırop",
+"es": "armario ropero",
+"pt": "guarda-roupa",
+"de": "Kleiderschrank",
+"ru": "платяной шкаф",
+"uk": "шафа для одягу"
+},
+"d": {
+"tr": "Giysiler için uzun dolap.",
+"es": "Armario alto para la ropa.",
+"pt": "Armário alto para roupas.",
+"de": "Hoher Schrank für Kleidung.",
+"ru": "Высокий шкаф для одежды.",
+"uk": "Висока шафа для одягу."
+},
+"e": "🚪",
+"c": "furniture"
+},
+{
+"id": "a2-desk",
+"w": "desk",
+"ipa": "desk",
+"pos": "n",
+"lvl": "A2",
+"def": "A table you work or study at.",
+"ex": "My laptop is on my desk.",
+"m": {
+"tr": "çalışma masası",
+"es": "escritorio",
+"pt": "escrivaninha",
+"de": "Schreibtisch",
+"ru": "письменный стол",
+"uk": "письмовий стіл"
+},
+"d": {
+"tr": "Çalıştığın ya da ders çalıştığın masa.",
+"es": "Mesa donde trabajas o estudias.",
+"pt": "Mesa onde você trabalha ou estuda.",
+"de": "Tisch zum Arbeiten oder Lernen.",
+"ru": "Стол для работы или учёбы.",
+"uk": "Стіл для роботи чи навчання."
+},
+"e": "🖥️",
+"c": "furniture"
+},
+{
+"id": "a2-mirror",
+"w": "mirror",
+"ipa": "ˈmɪr.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "Glass where you can see yourself.",
+"ex": "She looks in the mirror.",
+"m": {
+"tr": "ayna",
+"es": "espejo",
+"pt": "espelho",
+"de": "Spiegel",
+"ru": "зеркало",
+"uk": "дзеркало"
+},
+"d": {
+"tr": "Kendini görebildiğin cam.",
+"es": "Cristal donde te puedes ver.",
+"pt": "Vidro em que você pode se ver.",
+"de": "Glas, in dem man sich sehen kann.",
+"ru": "Стекло, в котором видно себя.",
+"uk": "Скло, у якому видно себе."
+},
+"e": "🪞",
+"c": "furniture"
+},
+{
+"id": "a2-carpet",
+"w": "carpet",
+"ipa": "ˈkɑː.pɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A thick cloth that covers a floor.",
+"ex": "We bought a Turkish carpet.",
+"m": {
+"tr": "halı",
+"es": "alfombra",
+"pt": "tapete",
+"de": "Teppich",
+"ru": "ковёр",
+"uk": "килим"
+},
+"d": {
+"tr": "Yeri örten kalın kumaş.",
+"es": "Tela gruesa que cubre el suelo.",
+"pt": "Tecido grosso que cobre o chão.",
+"de": "Dicker Stoff, der den Boden bedeckt.",
+"ru": "Толстая ткань, покрывающая пол.",
+"uk": "Товста тканина, що вкриває підлогу."
+},
+"e": "🟥",
+"c": "furniture"
+},
+{
+"id": "a2-curtain",
+"w": "curtain",
+"ipa": "ˈkɜː.tən",
+"pos": "n",
+"lvl": "A2",
+"def": "Cloth that hangs at a window.",
+"ex": "Close the curtains, it's too bright.",
+"m": {
+"tr": "perde",
+"es": "cortina",
+"pt": "cortina",
+"de": "Vorhang",
+"ru": "штора",
+"uk": "штора"
+},
+"d": {
+"tr": "Pencereye asılan kumaş.",
+"es": "Tela que cuelga en la ventana.",
+"pt": "Tecido pendurado na janela.",
+"de": "Stoff, der am Fenster hängt.",
+"ru": "Ткань, висящая на окне.",
+"uk": "Тканина, що висить на вікні."
+},
+"e": "🪟",
+"c": "furniture"
+},
+{
+"id": "a2-cupboard",
+"w": "cupboard",
+"ipa": "ˈkʌb.əd",
+"pos": "n",
+"lvl": "A2",
+"def": "Furniture with doors and shelves to keep things in.",
+"ex": "The cups are in the cupboard.",
+"m": {
+"tr": "dolap",
+"es": "alacena",
+"pt": "armário",
+"de": "Schrank",
+"ru": "шкаф (кухонный)",
+"uk": "шафа (кухонна)"
+},
+"d": {
+"tr": "İçinde eşya saklanan, kapaklı ve raflı mobilya.",
+"es": "Mueble con puertas y estantes para guardar cosas.",
+"pt": "Móvel com portas e prateleiras para guardar coisas.",
+"de": "Möbel mit Türen und Fächern zum Aufbewahren.",
+"ru": "Мебель с дверцами и полками для хранения вещей.",
+"uk": "Меблі з дверцятами й полицями для зберігання речей."
+},
+"e": "🗄️",
+"c": "furniture"
+},
+{
+"id": "a2-coat",
+"w": "coat",
+"ipa": "kəʊt",
+"pos": "n",
+"lvl": "A2",
+"def": "A long warm piece of clothing you wear outside.",
+"ex": "Wear your coat, it's freezing.",
+"m": {
+"tr": "palto, mont",
+"es": "abrigo",
+"pt": "casaco",
+"de": "Mantel",
+"ru": "пальто",
+"uk": "пальто"
+},
+"d": {
+"tr": "Dışarıda giyilen uzun, sıcak giysi.",
+"es": "Prenda larga y abrigada para salir a la calle.",
+"pt": "Roupa longa e quente para usar na rua.",
+"de": "Langes, warmes Kleidungsstück für draußen.",
+"ru": "Длинная тёплая одежда для улицы.",
+"uk": "Довгий теплий одяг для вулиці."
+},
+"e": "🧥",
+"c": "clothes"
+},
+{
+"id": "a2-skirt",
+"w": "skirt",
+"ipa": "skɜːt",
+"pos": "n",
+"lvl": "A2",
+"def": "Clothing for women that hangs from the waist.",
+"ex": "She wears a long skirt.",
+"m": {
+"tr": "etek",
+"es": "falda",
+"pt": "saia",
+"de": "Rock",
+"ru": "юбка",
+"uk": "спідниця"
+},
+"d": {
+"tr": "Kadınların giydiği, belden aşağı sarkan giysi.",
+"es": "Prenda de mujer que cuelga desde la cintura.",
+"pt": "Roupa feminina que pende da cintura.",
+"de": "Kleidungsstück für Frauen, das von der Taille hängt.",
+"ru": "Женская одежда, свисающая от талии.",
+"uk": "Жіночий одяг, що звисає від талії."
+},
+"e": "👘",
+"c": "clothes"
+},
+{
+"id": "a2-jeans",
+"w": "jeans",
+"ipa": "dʒiːnz",
+"pos": "n",
+"lvl": "A2",
+"def": "Trousers made of strong blue cotton.",
+"ex": "I wear jeans every day.",
+"m": {
+"tr": "kot pantolon",
+"es": "vaqueros",
+"pt": "calça jeans",
+"de": "Jeans",
+"ru": "джинсы",
+"uk": "джинси"
+},
+"d": {
+"tr": "Sağlam mavi pamuktan yapılmış pantolon.",
+"es": "Pantalones de algodón azul y resistente.",
+"pt": "Calça de algodão azul e resistente.",
+"de": "Hose aus festem blauem Baumwollstoff.",
+"ru": "Брюки из плотного синего хлопка.",
+"uk": "Штани з цупкої синьої бавовни."
+},
+"e": "👖",
+"c": "clothes"
+},
+{
+"id": "a2-sweater",
+"w": "sweater",
+"ipa": "ˈswet.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A warm piece of clothing for the top of your body.",
+"ex": "My grandmother made this sweater.",
+"m": {
+"tr": "kazak",
+"es": "jersey",
+"pt": "suéter",
+"de": "Pullover",
+"ru": "свитер",
+"uk": "светр"
+},
+"d": {
+"tr": "Vücudun üst kısmı için sıcak giysi.",
+"es": "Prenda abrigada para la parte de arriba del cuerpo.",
+"pt": "Roupa quente para a parte de cima do corpo.",
+"de": "Warmes Kleidungsstück für den Oberkörper.",
+"ru": "Тёплая одежда для верхней части тела.",
+"uk": "Теплий одяг для верхньої частини тіла."
+},
+"e": "🧶",
+"c": "clothes"
+},
+{
+"id": "a2-lion",
+"w": "lion",
+"ipa": "ˈlaɪ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A large wild cat from Africa.",
+"ex": "The lion is the king of the animals.",
+"m": {
+"tr": "aslan",
+"es": "león",
+"pt": "leão",
+"de": "Löwe",
+"ru": "лев",
+"uk": "лев"
+},
+"d": {
+"tr": "Afrika'dan büyük, vahşi bir kedi.",
+"es": "Gran felino salvaje de África.",
+"pt": "Grande felino selvagem da África.",
+"de": "Große wilde Katze aus Afrika.",
+"ru": "Большая дикая кошка из Африки.",
+"uk": "Велика дика кішка з Африки."
+},
+"e": "🦁",
+"c": "animals"
+},
+{
+"id": "a2-bear",
+"w": "bear",
+"ipa": "beər",
+"pos": "n",
+"lvl": "A2",
+"def": "A large, heavy wild animal with thick fur.",
+"ex": "We saw a bear in the forest.",
+"m": {
+"tr": "ayı",
+"es": "oso",
+"pt": "urso",
+"de": "Bär",
+"ru": "медведь",
+"uk": "ведмідь"
+},
+"d": {
+"tr": "Kalın tüylü, büyük ve ağır vahşi hayvan.",
+"es": "Animal salvaje grande y pesado de pelo grueso.",
+"pt": "Animal selvagem grande e pesado de pelo grosso.",
+"de": "Großes, schweres Wildtier mit dickem Fell.",
+"ru": "Большой тяжёлый дикий зверь с густым мехом.",
+"uk": "Великий важкий дикий звір із густим хутром."
+},
+"e": "🐻",
+"c": "animals"
+},
+{
+"id": "a2-sheep",
+"w": "sheep",
+"ipa": "ʃiːp",
+"pos": "n",
+"lvl": "A2",
+"def": "A farm animal with thick wool.",
+"ex": "There are many sheep on the hill.",
+"m": {
+"tr": "koyun",
+"es": "oveja",
+"pt": "ovelha",
+"de": "Schaf",
+"ru": "овца",
+"uk": "вівця"
+},
+"d": {
+"tr": "Kalın yünü olan çiftlik hayvanı.",
+"es": "Animal de granja con mucha lana.",
+"pt": "Animal de fazenda com lã grossa.",
+"de": "Bauernhoftier mit dicker Wolle.",
+"ru": "Домашнее животное с густой шерстью.",
+"uk": "Домашня тварина з густою вовною."
+},
+"e": "🐑",
+"c": "animals"
+},
+{
+"id": "a2-nurse",
+"w": "nurse",
+"ipa": "nɜːs",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who looks after sick people in a hospital.",
+"ex": "The nurse checked my temperature.",
+"m": {
+"tr": "hemşire",
+"es": "enfermero",
+"pt": "enfermeiro",
+"de": "Krankenpfleger",
+"ru": "медсестра",
+"uk": "медсестра"
+},
+"d": {
+"tr": "Hastanede hastalarla ilgilenen kişi.",
+"es": "Persona que cuida a los enfermos en un hospital.",
+"pt": "Pessoa que cuida dos doentes num hospital.",
+"de": "Person, die im Krankenhaus Kranke pflegt.",
+"ru": "Человек, который ухаживает за больными в больнице.",
+"uk": "Людина, яка доглядає хворих у лікарні."
+},
+"e": "👩‍⚕️",
+"c": "jobs"
+},
+{
+"id": "a2-engineer",
+"w": "engineer",
+"ipa": "ˌen.dʒɪˈnɪər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who designs machines, roads or buildings.",
+"ex": "My brother is an engineer.",
+"m": {
+"tr": "mühendis",
+"es": "ingeniero",
+"pt": "engenheiro",
+"de": "Ingenieur",
+"ru": "инженер",
+"uk": "інженер"
+},
+"d": {
+"tr": "Makine, yol ya da bina tasarlayan kişi.",
+"es": "Persona que diseña máquinas, carreteras o edificios.",
+"pt": "Pessoa que projeta máquinas, estradas ou prédios.",
+"de": "Person, die Maschinen, Straßen oder Gebäude plant.",
+"ru": "Человек, который проектирует машины, дороги или здания.",
+"uk": "Людина, яка проєктує машини, дороги чи будівлі."
+},
+"e": "👷",
+"c": "jobs"
+},
+{
+"id": "a2-driver",
+"w": "driver",
+"ipa": "ˈdraɪ.vər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who drives a car, bus or taxi.",
+"ex": "The bus driver was very kind.",
+"m": {
+"tr": "şoför, sürücü",
+"es": "conductor",
+"pt": "motorista",
+"de": "Fahrer",
+"ru": "водитель",
+"uk": "водій"
+},
+"d": {
+"tr": "Araba, otobüs ya da taksi süren kişi.",
+"es": "Persona que conduce un coche, autobús o taxi.",
+"pt": "Pessoa que dirige carro, ônibus ou táxi.",
+"de": "Person, die Auto, Bus oder Taxi fährt.",
+"ru": "Человек, который водит машину, автобус или такси.",
+"uk": "Людина, яка керує машиною, автобусом чи таксі."
+},
+"e": "🚕",
+"c": "jobs"
+},
+{
+"id": "a2-waiter",
+"w": "waiter",
+"ipa": "ˈweɪ.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who brings food in a restaurant.",
+"ex": "The waiter brought our drinks.",
+"m": {
+"tr": "garson",
+"es": "camarero",
+"pt": "garçom",
+"de": "Kellner",
+"ru": "официант",
+"uk": "офіціант"
+},
+"d": {
+"tr": "Restoranda yemekleri getiren kişi.",
+"es": "Persona que trae la comida en un restaurante.",
+"pt": "Pessoa que traz a comida num restaurante.",
+"de": "Person, die im Restaurant das Essen bringt.",
+"ru": "Человек, который приносит еду в ресторане.",
+"uk": "Людина, яка приносить їжу в ресторані."
+},
+"e": "🤵",
+"c": "jobs"
+},
+{
+"id": "a2-farmer",
+"w": "farmer",
+"ipa": "ˈfɑː.mər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who grows food or keeps animals on a farm.",
+"ex": "The farmer gets up very early.",
+"m": {
+"tr": "çiftçi",
+"es": "granjero",
+"pt": "fazendeiro",
+"de": "Bauer",
+"ru": "фермер",
+"uk": "фермер"
+},
+"d": {
+"tr": "Çiftlikte yiyecek yetiştiren ya da hayvan bakan kişi.",
+"es": "Persona que cultiva o cría animales en una granja.",
+"pt": "Pessoa que planta ou cria animais numa fazenda.",
+"de": "Person, die auf einem Hof Essen anbaut oder Tiere hält.",
+"ru": "Человек, который выращивает еду или держит животных на ферме.",
+"uk": "Людина, яка вирощує їжу чи тримає тварин на фермі."
+},
+"e": "🧑‍🌾",
+"c": "jobs"
+},
+{
+"id": "a2-lawyer",
+"w": "lawyer",
+"ipa": "ˈlɔɪ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who helps people with the law.",
+"ex": "You should talk to a lawyer.",
+"m": {
+"tr": "avukat",
+"es": "abogado",
+"pt": "advogado",
+"de": "Anwalt",
+"ru": "юрист, адвокат",
+"uk": "юрист, адвокат"
+},
+"d": {
+"tr": "İnsanlara hukuk konusunda yardım eden kişi.",
+"es": "Persona que ayuda a la gente con la ley.",
+"pt": "Pessoa que ajuda as pessoas com a lei.",
+"de": "Person, die Menschen in Rechtsfragen hilft.",
+"ru": "Человек, который помогает людям с законом.",
+"uk": "Людина, яка допомагає людям із законом."
+},
+"e": "⚖️",
+"c": "jobs"
+},
+{
+"id": "a2-chef",
+"w": "chef",
+"ipa": "ʃef",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who cooks in a restaurant.",
+"ex": "The chef makes amazing kebabs.",
+"m": {
+"tr": "aşçı, şef",
+"es": "chef",
+"pt": "chef de cozinha",
+"de": "Koch",
+"ru": "шеф-повар",
+"uk": "шеф-кухар"
+},
+"d": {
+"tr": "Restoranda yemek pişiren kişi.",
+"es": "Persona que cocina en un restaurante.",
+"pt": "Pessoa que cozinha num restaurante.",
+"de": "Person, die in einem Restaurant kocht.",
+"ru": "Человек, который готовит в ресторане.",
+"uk": "Людина, яка готує в ресторані."
+},
+"e": "👨‍🍳",
+"c": "jobs"
+},
+{
+"id": "a2-police",
+"w": "police",
+"ipa": "pəˈliːs",
+"pos": "n",
+"lvl": "A2",
+"def": "The people whose job is to stop crime.",
+"ex": "Call the police!",
+"m": {
+"tr": "polis",
+"es": "policía",
+"pt": "polícia",
+"de": "Polizei",
+"ru": "полиция",
+"uk": "поліція"
+},
+"d": {
+"tr": "İşi suçu önlemek olan insanlar.",
+"es": "Las personas cuyo trabajo es detener el delito.",
+"pt": "As pessoas cujo trabalho é combater o crime.",
+"de": "Die Menschen, deren Aufgabe es ist, Verbrechen zu stoppen.",
+"ru": "Люди, чья работа — бороться с преступностью.",
+"uk": "Люди, чия робота — боротися зі злочинністю."
+},
+"e": "👮",
+"c": "jobs"
+},
+{
+"id": "a2-football",
+"w": "football",
+"ipa": "ˈfʊt.bɔːl",
+"pos": "n",
+"lvl": "A2",
+"def": "A game where two teams kick a ball.",
+"ex": "We watch football every Sunday.",
+"m": {
+"tr": "futbol",
+"es": "fútbol",
+"pt": "futebol",
+"de": "Fußball",
+"ru": "футбол",
+"uk": "футбол"
+},
+"d": {
+"tr": "İki takımın topa tekme attığı oyun.",
+"es": "Juego en el que dos equipos patean un balón.",
+"pt": "Jogo em que dois times chutam uma bola.",
+"de": "Spiel, bei dem zwei Teams einen Ball treten.",
+"ru": "Игра, где две команды бьют мяч ногами.",
+"uk": "Гра, де дві команди б'ють м'яч ногами."
+},
+"e": "⚽",
+"c": "sports"
+},
+{
+"id": "a2-swim",
+"w": "swim",
+"ipa": "swɪm",
+"pos": "v",
+"lvl": "A2",
+"def": "To move through water using your arms and legs.",
+"ex": "I swim in the sea every morning.",
+"m": {
+"tr": "yüzmek",
+"es": "nadar",
+"pt": "nadar",
+"de": "schwimmen",
+"ru": "плавать",
+"uk": "плавати"
+},
+"d": {
+"tr": "Kol ve bacaklarını kullanarak suda ilerlemek.",
+"es": "Moverse en el agua usando brazos y piernas.",
+"pt": "Mover-se na água usando braços e pernas.",
+"de": "Sich mit Armen und Beinen im Wasser bewegen.",
+"ru": "Двигаться в воде с помощью рук и ног.",
+"uk": "Рухатися у воді за допомогою рук і ніг."
+},
+"e": "🏊",
+"c": "sports"
+},
+{
+"id": "a2-tennis",
+"w": "tennis",
+"ipa": "ˈten.ɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A game where players hit a ball over a net.",
+"ex": "Do you play tennis?",
+"m": {
+"tr": "tenis",
+"es": "tenis",
+"pt": "tênis",
+"de": "Tennis",
+"ru": "теннис",
+"uk": "теніс"
+},
+"d": {
+"tr": "Oyuncuların topu filenin üstünden vurduğu oyun.",
+"es": "Juego en el que se golpea una pelota por encima de una red.",
+"pt": "Jogo em que se bate uma bola por cima de uma rede.",
+"de": "Spiel, bei dem man einen Ball über ein Netz schlägt.",
+"ru": "Игра, где мяч бьют через сетку.",
+"uk": "Гра, де м'яч б'ють через сітку."
+},
+"e": "🎾",
+"c": "sports"
+},
+{
+"id": "a2-team",
+"w": "team",
+"ipa": "tiːm",
+"pos": "n",
+"lvl": "A2",
+"def": "A group of people who play or work together.",
+"ex": "Our team won the match.",
+"m": {
+"tr": "takım",
+"es": "equipo",
+"pt": "time, equipe",
+"de": "Mannschaft",
+"ru": "команда",
+"uk": "команда"
+},
+"d": {
+"tr": "Birlikte oynayan ya da çalışan grup.",
+"es": "Grupo que juega o trabaja junto.",
+"pt": "Grupo que joga ou trabalha junto.",
+"de": "Gruppe, die zusammen spielt oder arbeitet.",
+"ru": "Группа людей, которые играют или работают вместе.",
+"uk": "Група людей, які грають чи працюють разом."
+},
+"e": "👥",
+"c": "sports"
+},
+{
+"id": "a2-gym",
+"w": "gym",
+"ipa": "dʒɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where you go to exercise.",
+"ex": "I go to the gym three times a week.",
+"m": {
+"tr": "spor salonu",
+"es": "gimnasio",
+"pt": "academia",
+"de": "Fitnessstudio",
+"ru": "спортзал",
+"uk": "спортзал"
+},
+"d": {
+"tr": "Spor yapmaya gittiğin yer.",
+"es": "Lugar adonde vas a hacer ejercicio.",
+"pt": "Lugar aonde você vai para se exercitar.",
+"de": "Ort, an dem man trainiert.",
+"ru": "Место, куда ходят тренироваться.",
+"uk": "Місце, куди ходять тренуватися."
+},
+"e": "🏋️",
+"c": "sports"
+},
+{
+"id": "a2-match",
+"w": "match",
+"ipa": "mætʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "A sports game between two teams or players.",
+"ex": "The match starts at eight.",
+"m": {
+"tr": "maç",
+"es": "partido",
+"pt": "partida, jogo",
+"de": "Spiel",
+"ru": "матч",
+"uk": "матч"
+},
+"d": {
+"tr": "İki takım ya da oyuncu arasındaki spor oyunu.",
+"es": "Juego deportivo entre dos equipos o jugadores.",
+"pt": "Jogo esportivo entre dois times ou jogadores.",
+"de": "Sportspiel zwischen zwei Teams oder Spielern.",
+"ru": "Спортивная игра между двумя командами или игроками.",
+"uk": "Спортивна гра між двома командами чи гравцями."
+},
+"e": "🏟️",
+"c": "sports"
+},
+{
+"id": "a2-win",
+"w": "win",
+"ipa": "wɪn",
+"pos": "v",
+"lvl": "A2",
+"def": "To be the best in a game or competition.",
+"ex": "I hope our team wins.",
+"m": {
+"tr": "kazanmak (yarışma)",
+"es": "ganar",
+"pt": "vencer",
+"de": "gewinnen",
+"ru": "выигрывать",
+"uk": "вигравати"
+},
+"d": {
+"tr": "Bir oyunda ya da yarışmada en iyi olmak.",
+"es": "Ser el mejor en un juego o competición.",
+"pt": "Ser o melhor num jogo ou competição.",
+"de": "In einem Spiel oder Wettbewerb der Beste sein.",
+"ru": "Быть лучшим в игре или соревновании.",
+"uk": "Бути найкращим у грі чи змаганні."
+},
+"e": "🏆",
+"c": "sports"
 }
 ]

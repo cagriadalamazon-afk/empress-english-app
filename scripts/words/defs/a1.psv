@@ -119,3 +119,64 @@ flower|Bitkinin renkli kısmı.|La parte de color de una planta.|A parte colorid
 dog|İnsanların sıkça beslediği, havlayan hayvan.|Animal que la gente tiene como mascota; ladra.|Animal que as pessoas têm como bicho de estimação; late.|Haustier, das bellt.|Домашнее животное, которое лает.|Домашня тварина, яка гавкає.
 cat|"Miyav" diyen küçük, tüylü evcil hayvan.|Mascota pequeña y peluda que dice «miau».|Bicho pequeno e peludo que faz «miau».|Kleines, weiches Haustier, das «miau» macht.|Маленькое пушистое животное, говорящее «мяу».|Маленька пухнаста тварина, що каже «няв».
 sea|Tuzlu suyla kaplı büyük alan.|La gran extensión de agua salada.|A grande extensão de água salgada.|Die große Fläche aus Salzwasser.|Большое пространство солёной воды.|Великий простір солоної води.
+one|1 sayısı.|El número 1.|O número 1.|Die Zahl 1.|Число 1.|Число 1.
+two|2 sayısı.|El número 2.|O número 2.|Die Zahl 2.|Число 2.|Число 2.
+three|3 sayısı.|El número 3.|O número 3.|Die Zahl 3.|Число 3.|Число 3.
+four|4 sayısı.|El número 4.|O número 4.|Die Zahl 4.|Число 4.|Число 4.
+five|5 sayısı.|El número 5.|O número 5.|Die Zahl 5.|Число 5.|Число 5.
+six|6 sayısı.|El número 6.|O número 6.|Die Zahl 6.|Число 6.|Число 6.
+seven|7 sayısı.|El número 7.|O número 7.|Die Zahl 7.|Число 7.|Число 7.
+eight|8 sayısı.|El número 8.|O número 8.|Die Zahl 8.|Число 8.|Число 8.
+nine|9 sayısı.|El número 9.|O número 9.|Die Zahl 9.|Число 9.|Число 9.
+ten|10 sayısı.|El número 10.|O número 10.|Die Zahl 10.|Число 10.|Число 10.
+twenty|20 sayısı.|El número 20.|O número 20.|Die Zahl 20.|Число 20.|Число 20.
+hundred|100 sayısı.|El número 100.|O número 100.|Die Zahl 100.|Число 100.|Число 100.
+thousand|1.000 sayısı.|El número 1.000.|O número 1.000.|Die Zahl 1.000.|Число 1000.|Число 1000.
+Monday|Pazardan sonraki gün, haftanın ilk iş günü.|El día después del domingo.|O dia depois do domingo.|Der Tag nach Sonntag.|День после воскресенья.|День після неділі.
+Tuesday|Pazartesiden sonraki gün.|El día después del lunes.|O dia depois da segunda-feira.|Der Tag nach Montag.|День после понедельника.|День після понеділка.
+Wednesday|Salıdan sonraki gün.|El día después del martes.|O dia depois da terça-feira.|Der Tag nach Dienstag.|День после вторника.|День після вівторка.
+Thursday|Çarşambadan sonraki gün.|El día después del miércoles.|O dia depois da quarta-feira.|Der Tag nach Mittwoch.|День после среды.|День після середи.
+Friday|Perşembeden sonraki gün.|El día después del jueves.|O dia depois da quinta-feira.|Der Tag nach Donnerstag.|День после четверга.|День після четверга.
+Saturday|Cumadan sonraki gün.|El día después del viernes.|O dia depois da sexta-feira.|Der Tag nach Freitag.|День после пятницы.|День після п'ятниці.
+Sunday|Cumartesiden sonraki gün.|El día después del sábado.|O dia depois do sábado.|Der Tag nach Samstag.|День после субботы.|День після суботи.
+January|Yılın ilk ayı.|El primer mes del año.|O primeiro mês do ano.|Der erste Monat des Jahres.|Первый месяц года.|Перший місяць року.
+February|Yılın ikinci ayı.|El segundo mes del año.|O segundo mês do ano.|Der zweite Monat des Jahres.|Второй месяц года.|Другий місяць року.
+March|Yılın üçüncü ayı.|El tercer mes del año.|O terceiro mês do ano.|Der dritte Monat des Jahres.|Третий месяц года.|Третій місяць року.
+April|Yılın dördüncü ayı.|El cuarto mes del año.|O quarto mês do ano.|Der vierte Monat des Jahres.|Четвёртый месяц года.|Четвертий місяць року.
+May|Yılın beşinci ayı.|El quinto mes del año.|O quinto mês do ano.|Der fünfte Monat des Jahres.|Пятый месяц года.|П'ятий місяць року.
+June|Yılın altıncı ayı.|El sexto mes del año.|O sexto mês do ano.|Der sechste Monat des Jahres.|Шестой месяц года.|Шостий місяць року.
+July|Yılın yedinci ayı.|El séptimo mes del año.|O sétimo mês do ano.|Der siebte Monat des Jahres.|Седьмой месяц года.|Сьомий місяць року.
+August|Yılın sekizinci ayı.|El octavo mes del año.|O oitavo mês do ano.|Der achte Monat des Jahres.|Восьмой месяц года.|Восьмий місяць року.
+September|Yılın dokuzuncu ayı.|El noveno mes del año.|O nono mês do ano.|Der neunte Monat des Jahres.|Девятый месяц года.|Дев'ятий місяць року.
+October|Yılın onuncu ayı.|El décimo mes del año.|O décimo mês do ano.|Der zehnte Monat des Jahres.|Десятый месяц года.|Десятий місяць року.
+November|Yılın on birinci ayı.|El undécimo mes del año.|O décimo primeiro mês do ano.|Der elfte Monat des Jahres.|Одиннадцатый месяц года.|Одинадцятий місяць року.
+December|Yılın on ikinci ve son ayı.|El duodécimo y último mes del año.|O décimo segundo e último mês do ano.|Der zwölfte und letzte Monat des Jahres.|Двенадцатый и последний месяц года.|Дванадцятий і останній місяць року.
+red|Kanın ya da domatesin rengi.|El color de la sangre o del tomate.|A cor do sangue ou do tomate.|Die Farbe von Blut oder Tomaten.|Цвет крови или помидора.|Колір крові чи помідора.
+blue|Güneşli bir günde gökyüzünün rengi.|El color del cielo en un día de sol.|A cor do céu num dia de sol.|Die Farbe des Himmels an einem sonnigen Tag.|Цвет неба в солнечный день.|Колір неба в сонячний день.
+green|Çimenin rengi.|El color de la hierba.|A cor da grama.|Die Farbe von Gras.|Цвет травы.|Колір трави.
+yellow|Limonun rengi.|El color del limón.|A cor do limão.|Die Farbe einer Zitrone.|Цвет лимона.|Колір лимона.
+black|Gece gibi en koyu renk.|El color más oscuro, como la noche.|A cor mais escura, como a noite.|Die dunkelste Farbe, wie die Nacht.|Самый тёмный цвет, как ночь.|Найтемніший колір, як ніч.
+white|Karın ya da sütün rengi.|El color de la nieve o la leche.|A cor da neve ou do leite.|Die Farbe von Schnee oder Milch.|Цвет снега или молока.|Колір снігу чи молока.
+brown|Çikolatanın ya da tahtanın rengi.|El color del chocolate o la madera.|A cor do chocolate ou da madeira.|Die Farbe von Schokolade oder Holz.|Цвет шоколада или дерева.|Колір шоколаду чи дерева.
+pink|Açık kırmızı renk.|Un rojo claro.|Um vermelho claro.|Ein helles Rot.|Светло-красный цвет.|Світло-червоний колір.
+purple|Kırmızı ve mavinin karışımı renk.|Color hecho de rojo y azul.|Cor feita de vermelho e azul.|Farbe aus Rot und Blau.|Цвет из красного и синего.|Колір із червоного й синього.
+grey|Siyahla beyaz arasındaki renk.|El color entre el negro y el blanco.|A cor entre o preto e o branco.|Die Farbe zwischen Schwarz und Weiß.|Цвет между чёрным и белым.|Колір між чорним і білим.
+face|Başının ön kısmı.|La parte delantera de la cabeza.|A parte da frente da cabeça.|Der vordere Teil des Kopfes.|Передняя часть головы.|Передня частина голови.
+arm|Vücudunda omuzla el arasındaki uzun kısım.|La parte larga entre el hombro y la mano.|A parte longa entre o ombro e a mão.|Der lange Teil zwischen Schulter und Hand.|Длинная часть тела от плеча до кисти.|Довга частина тіла від плеча до кисті.
+leg|Üzerinde yürüdüğün uzun vücut kısmı.|La parte larga del cuerpo con la que caminas.|A parte longa do corpo com que você anda.|Der lange Körperteil, mit dem man geht.|Длинная часть тела, на которой ходят.|Довга частина тіла, на якій ходять.
+foot|Bacağının ucundaki, üzerinde durduğun kısım.|La parte al final de la pierna sobre la que te pones de pie.|A parte no fim da perna em que você fica de pé.|Der Teil am Ende des Beins, auf dem man steht.|Часть в конце ноги, на которой стоят.|Частина в кінці ноги, на якій стоять.
+mouth|Yemek yediğin ve konuştuğun yüz kısmı.|La parte de la cara con la que comes y hablas.|A parte do rosto com que você come e fala.|Der Teil des Gesichts zum Essen und Sprechen.|Часть лица, которой едят и говорят.|Частина обличчя, якою їдять і говорять.
+nose|Koku aldığın yüz kısmı.|La parte de la cara con la que hueles.|A parte do rosto com que você sente cheiros.|Der Teil des Gesichts, mit dem man riecht.|Часть лица, которой чувствуют запах.|Частина обличчя, якою відчувають запах.
+ear|Duyduğun baş kısmı.|La parte de la cabeza con la que oyes.|A parte da cabeça com que você ouve.|Der Teil des Kopfes, mit dem man hört.|Часть головы, которой слышат.|Частина голови, якою чують.
+hair|Başında çıkan telcikler.|Lo que crece en tu cabeza.|O que cresce na sua cabeça.|Das, was auf dem Kopf wächst.|То, что растёт на голове.|Те, що росте на голові.
+teeth|Ağzında ısırmak için olan sert beyaz şeyler.|Las cosas duras y blancas de la boca para morder.|As coisas duras e brancas da boca para morder.|Die harten weißen Dinge im Mund zum Beißen.|Твёрдые белые штуки во рту, чтобы кусать.|Тверді білі штуки в роті, щоб кусати.
+dress|Kadınların giydiği, vücudu ve bacakların bir kısmını örten giysi.|Prenda de mujer que cubre el cuerpo y parte de las piernas.|Roupa feminina que cobre o corpo e parte das pernas.|Kleidungsstück für Frauen, das Körper und Teil der Beine bedeckt.|Женская одежда, закрывающая тело и часть ног.|Жіночий одяг, що закриває тіло й частину ніг.
+trousers|Her bacağı ayrı ayrı örten giysi.|Prenda que cubre cada pierna por separado.|Roupa que cobre cada perna separadamente.|Kleidung, die jedes Bein einzeln bedeckt.|Одежда, закрывающая каждую ногу отдельно.|Одяг, що закриває кожну ногу окремо.
+jacket|Kısa mont.|Un abrigo corto.|Um casaco curto.|Ein kurzer Mantel.|Короткая верхняя одежда.|Короткий верхній одяг.
+hat|Başına giydiğin şey.|Algo que llevas en la cabeza.|Algo que você usa na cabeça.|Etwas, das man auf dem Kopf trägt.|То, что носят на голове.|Те, що носять на голові.
+socks|Ayakkabının altında ayağına giydiğin yumuşak giysi.|Prenda suave que llevas en los pies bajo los zapatos.|Roupa macia que você usa nos pés sob os sapatos.|Weiche Kleidung an den Füßen unter den Schuhen.|Мягкая одежда на ногах под обувью.|М'який одяг на ногах під взуттям.
+horse|İnsanların bindiği büyük hayvan.|Animal grande que la gente monta.|Animal grande que as pessoas montam.|Großes Tier, auf dem Menschen reiten.|Большое животное, на котором ездят верхом.|Велика тварина, на якій їздять верхи.
+cow|Süt veren büyük çiftlik hayvanı.|Animal de granja grande que da leche.|Animal grande de fazenda que dá leite.|Großes Bauernhoftier, das Milch gibt.|Большое домашнее животное, дающее молоко.|Велика домашня тварина, що дає молоко.
+bird|Kanatları ve tüyleri olan, genelde uçabilen hayvan.|Animal con alas y plumas que normalmente vuela.|Animal com asas e penas que geralmente voa.|Tier mit Flügeln und Federn, das meist fliegen kann.|Животное с крыльями и перьями, обычно умеет летать.|Тварина з крилами й пір'ям, зазвичай уміє літати.
+duck|Yassı gagalı bir su kuşu.|Ave acuática con el pico plano.|Ave aquática de bico achatado.|Wasservogel mit flachem Schnabel.|Водоплавающая птица с плоским клювом.|Водоплавний птах із пласким дзьобом.
+rabbit|Uzun kulaklı küçük hayvan.|Animal pequeño de orejas largas.|Animal pequeno de orelhas compridas.|Kleines Tier mit langen Ohren.|Маленькое животное с длинными ушами.|Маленька тварина з довгими вухами.

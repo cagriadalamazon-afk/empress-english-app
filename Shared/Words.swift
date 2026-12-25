@@ -152,13 +152,23 @@ enum WordBank {
 
 /// Topics the words are grouped into.
 enum WordCategory: String, CaseIterable, Identifiable, Sendable {
-    case family, home, food, shopping, weather, health, travel, city, work, school, feelings, time, people, nature, everyday, ideas
+    case family, numbers, calendar, colours, body, home, furniture, clothes, food, shopping, weather, health,
+         travel, city, work, jobs, school, sports, animals, feelings, time, people, nature, everyday, ideas
 
     var id: String { rawValue }
 
     var emoji: String {
         switch self {
         case .family: "👨‍👩‍👧"
+        case .numbers: "🔢"
+        case .calendar: "📅"
+        case .colours: "🎨"
+        case .body: "🧍"
+        case .furniture: "🛋️"
+        case .clothes: "👕"
+        case .jobs: "🧑‍🔧"
+        case .sports: "⚽"
+        case .animals: "🐾"
         case .home: "🏠"
         case .food: "🍽️"
         case .shopping: "🛍️"

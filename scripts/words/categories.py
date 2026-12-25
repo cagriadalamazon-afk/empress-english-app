@@ -1,5 +1,14 @@
 # Topic categories. Words not listed fall back to "everyday" (A1–A2) or "ideas" (B1–C1).
 CATEGORIES = {
+ "numbers": "one two three four five six seven eight nine ten twenty hundred thousand",
+ "calendar": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August September October November December day week year today tomorrow yesterday",
+ "colours": "red blue green yellow black white brown pink purple grey",
+ "body": "head hand eye face arm leg foot mouth nose ear hair teeth finger neck stomach shoulder",
+ "furniture": "bed table chair furniture sofa lamp shelf wardrobe desk mirror carpet curtain cupboard",
+ "clothes": "shoes shirt dress trousers jacket hat socks coat skirt jeans sweater size",
+ "animals": "dog cat horse cow bird duck rabbit lion bear sheep",
+ "jobs": "teacher doctor dentist nurse engineer driver waiter farmer lawyer chef police boss",
+ "sports": "football swim tennis team gym match win practice",
  "family": "family mother father child sister brother son daughter baby grandmother husband wife cousin uncle aunt parents married grandchild relationship",
  "home": "house door window table chair kitchen bed bathroom room garden key furniture rent neighbour clean fridge towel",
  "food": "apple water eat drink food bread coffee hungry egg milk rice chicken fish cheese orange banana tea cook breakfast lunch dinner vegetables fruit salt sugar meat dessert recipe",

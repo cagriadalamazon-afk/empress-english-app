@@ -348,7 +348,7 @@
 "uk": "Людина, яка навчає інших."
 },
 "e": "🧑‍🏫",
-"c": "school"
+"c": "jobs"
 },
 {
 "id": "a1-morning",
@@ -699,7 +699,7 @@
 "uk": "Період у 24 години."
 },
 "e": "☀️",
-"c": "time"
+"c": "calendar"
 },
 {
 "id": "a1-week",
@@ -726,7 +726,7 @@
 "uk": "Сім днів."
 },
 "e": "🗓️",
-"c": "time"
+"c": "calendar"
 },
 {
 "id": "a1-year",
@@ -753,7 +753,7 @@
 "uk": "Дванадцять місяців."
 },
 "e": "📅",
-"c": "time"
+"c": "calendar"
 },
 {
 "id": "a1-mother",
@@ -1266,7 +1266,7 @@
 "uk": "Меблі з рівною стільницею та ніжками."
 },
 "e": "🍽️",
-"c": "home"
+"c": "furniture"
 },
 {
 "id": "a1-chair",
@@ -1293,7 +1293,7 @@
 "uk": "Сидіння для однієї людини."
 },
 "e": "🪑",
-"c": "home"
+"c": "furniture"
 },
 {
 "id": "a1-kitchen",
@@ -1860,7 +1860,7 @@
 "uk": "Меблі, на яких сплять."
 },
 "e": "🛏️",
-"c": "home"
+"c": "furniture"
 },
 {
 "id": "a1-bathroom",
@@ -2346,7 +2346,7 @@
 "uk": "Те, що носять на ногах."
 },
 "e": "👟",
-"c": "shopping"
+"c": "clothes"
 },
 {
 "id": "a1-shirt",
@@ -2373,7 +2373,7 @@
 "uk": "Одяг для верхньої частини тіла."
 },
 "e": "👕",
-"c": "shopping"
+"c": "clothes"
 },
 {
 "id": "a1-sun",
@@ -2535,7 +2535,7 @@
 "uk": "Верхня частина тіла, де обличчя."
 },
 "e": "🙂",
-"c": "health"
+"c": "body"
 },
 {
 "id": "a1-hand",
@@ -2562,7 +2562,7 @@
 "uk": "Частина тіла на кінці руки."
 },
 "e": "✋",
-"c": "health"
+"c": "body"
 },
 {
 "id": "a1-eye",
@@ -2589,7 +2589,7 @@
 "uk": "Частина обличчя, якою бачать."
 },
 "e": "👁️",
-"c": "health"
+"c": "body"
 },
 {
 "id": "a1-sick",
@@ -3048,7 +3048,7 @@
 "uk": "У цей день."
 },
 "e": "📍",
-"c": "time"
+"c": "calendar"
 },
 {
 "id": "a1-tomorrow",
@@ -3075,7 +3075,7 @@
 "uk": "Наступного дня після сьогодні."
 },
 "e": "➡️",
-"c": "time"
+"c": "calendar"
 },
 {
 "id": "a1-yesterday",
@@ -3102,7 +3102,7 @@
 "uk": "У день перед сьогоднішнім."
 },
 "e": "⬅️",
-"c": "time"
+"c": "calendar"
 },
 {
 "id": "a1-tree",
@@ -3183,7 +3183,7 @@
 "uk": "Домашня тварина, яка гавкає."
 },
 "e": "🐕",
-"c": "nature"
+"c": "animals"
 },
 {
 "id": "a1-cat",
@@ -3210,7 +3210,7 @@
 "uk": "Маленька пухнаста тварина, що каже «няв»."
 },
 "e": "🐈",
-"c": "nature"
+"c": "animals"
 },
 {
 "id": "a1-sea",
@@ -3238,5 +3238,1652 @@
 },
 "e": "🌊",
 "c": "nature"
+},
+{
+"id": "a1-one",
+"w": "one",
+"ipa": "wʌn",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 1.",
+"ex": "I have one brother.",
+"m": {
+"tr": "bir",
+"es": "uno",
+"pt": "um",
+"de": "eins",
+"ru": "один",
+"uk": "один"
+},
+"d": {
+"tr": "1 sayısı.",
+"es": "El número 1.",
+"pt": "O número 1.",
+"de": "Die Zahl 1.",
+"ru": "Число 1.",
+"uk": "Число 1."
+},
+"e": "1️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-two",
+"w": "two",
+"ipa": "tuː",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 2.",
+"ex": "We have two cats.",
+"m": {
+"tr": "iki",
+"es": "dos",
+"pt": "dois",
+"de": "zwei",
+"ru": "два",
+"uk": "два"
+},
+"d": {
+"tr": "2 sayısı.",
+"es": "El número 2.",
+"pt": "O número 2.",
+"de": "Die Zahl 2.",
+"ru": "Число 2.",
+"uk": "Число 2."
+},
+"e": "2️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-three",
+"w": "three",
+"ipa": "θriː",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 3.",
+"ex": "The train leaves in three minutes.",
+"m": {
+"tr": "üç",
+"es": "tres",
+"pt": "três",
+"de": "drei",
+"ru": "три",
+"uk": "три"
+},
+"d": {
+"tr": "3 sayısı.",
+"es": "El número 3.",
+"pt": "O número 3.",
+"de": "Die Zahl 3.",
+"ru": "Число 3.",
+"uk": "Число 3."
+},
+"e": "3️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-four",
+"w": "four",
+"ipa": "fɔːr",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 4.",
+"ex": "A car has four wheels.",
+"m": {
+"tr": "dört",
+"es": "cuatro",
+"pt": "quatro",
+"de": "vier",
+"ru": "четыре",
+"uk": "чотири"
+},
+"d": {
+"tr": "4 sayısı.",
+"es": "El número 4.",
+"pt": "O número 4.",
+"de": "Die Zahl 4.",
+"ru": "Число 4.",
+"uk": "Число 4."
+},
+"e": "4️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-five",
+"w": "five",
+"ipa": "faɪv",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 5.",
+"ex": "I work five days a week.",
+"m": {
+"tr": "beş",
+"es": "cinco",
+"pt": "cinco",
+"de": "fünf",
+"ru": "пять",
+"uk": "п'ять"
+},
+"d": {
+"tr": "5 sayısı.",
+"es": "El número 5.",
+"pt": "O número 5.",
+"de": "Die Zahl 5.",
+"ru": "Число 5.",
+"uk": "Число 5."
+},
+"e": "5️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-six",
+"w": "six",
+"ipa": "sɪks",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 6.",
+"ex": "I get up at six.",
+"m": {
+"tr": "altı",
+"es": "seis",
+"pt": "seis",
+"de": "sechs",
+"ru": "шесть",
+"uk": "шість"
+},
+"d": {
+"tr": "6 sayısı.",
+"es": "El número 6.",
+"pt": "O número 6.",
+"de": "Die Zahl 6.",
+"ru": "Число 6.",
+"uk": "Число 6."
+},
+"e": "6️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-seven",
+"w": "seven",
+"ipa": "ˈsev.ən",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 7.",
+"ex": "There are seven days in a week.",
+"m": {
+"tr": "yedi",
+"es": "siete",
+"pt": "sete",
+"de": "sieben",
+"ru": "семь",
+"uk": "сім"
+},
+"d": {
+"tr": "7 sayısı.",
+"es": "El número 7.",
+"pt": "O número 7.",
+"de": "Die Zahl 7.",
+"ru": "Число 7.",
+"uk": "Число 7."
+},
+"e": "7️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-eight",
+"w": "eight",
+"ipa": "eɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 8.",
+"ex": "The shop opens at eight.",
+"m": {
+"tr": "sekiz",
+"es": "ocho",
+"pt": "oito",
+"de": "acht",
+"ru": "восемь",
+"uk": "вісім"
+},
+"d": {
+"tr": "8 sayısı.",
+"es": "El número 8.",
+"pt": "O número 8.",
+"de": "Die Zahl 8.",
+"ru": "Число 8.",
+"uk": "Число 8."
+},
+"e": "8️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-nine",
+"w": "nine",
+"ipa": "naɪn",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 9.",
+"ex": "My son is nine years old.",
+"m": {
+"tr": "dokuz",
+"es": "nueve",
+"pt": "nove",
+"de": "neun",
+"ru": "девять",
+"uk": "дев'ять"
+},
+"d": {
+"tr": "9 sayısı.",
+"es": "El número 9.",
+"pt": "O número 9.",
+"de": "Die Zahl 9.",
+"ru": "Число 9.",
+"uk": "Число 9."
+},
+"e": "9️⃣",
+"c": "numbers"
+},
+{
+"id": "a1-ten",
+"w": "ten",
+"ipa": "ten",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 10.",
+"ex": "It costs ten lira.",
+"m": {
+"tr": "on",
+"es": "diez",
+"pt": "dez",
+"de": "zehn",
+"ru": "десять",
+"uk": "десять"
+},
+"d": {
+"tr": "10 sayısı.",
+"es": "El número 10.",
+"pt": "O número 10.",
+"de": "Die Zahl 10.",
+"ru": "Число 10.",
+"uk": "Число 10."
+},
+"e": "🔟",
+"c": "numbers"
+},
+{
+"id": "a1-twenty",
+"w": "twenty",
+"ipa": "ˈtwen.ti",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 20.",
+"ex": "She is twenty years old.",
+"m": {
+"tr": "yirmi",
+"es": "veinte",
+"pt": "vinte",
+"de": "zwanzig",
+"ru": "двадцать",
+"uk": "двадцять"
+},
+"d": {
+"tr": "20 sayısı.",
+"es": "El número 20.",
+"pt": "O número 20.",
+"de": "Die Zahl 20.",
+"ru": "Число 20.",
+"uk": "Число 20."
+},
+"e": "🔢",
+"c": "numbers"
+},
+{
+"id": "a1-hundred",
+"w": "hundred",
+"ipa": "ˈhʌn.drəd",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 100.",
+"ex": "A hundred people came to the wedding.",
+"m": {
+"tr": "yüz (sayı)",
+"es": "cien",
+"pt": "cem",
+"de": "hundert",
+"ru": "сто",
+"uk": "сто"
+},
+"d": {
+"tr": "100 sayısı.",
+"es": "El número 100.",
+"pt": "O número 100.",
+"de": "Die Zahl 100.",
+"ru": "Число 100.",
+"uk": "Число 100."
+},
+"e": "💯",
+"c": "numbers"
+},
+{
+"id": "a1-thousand",
+"w": "thousand",
+"ipa": "ˈθaʊ.zənd",
+"pos": "n",
+"lvl": "A1",
+"def": "The number 1,000.",
+"ex": "The phone costs a thousand euros.",
+"m": {
+"tr": "bin",
+"es": "mil",
+"pt": "mil",
+"de": "tausend",
+"ru": "тысяча",
+"uk": "тисяча"
+},
+"d": {
+"tr": "1.000 sayısı.",
+"es": "El número 1.000.",
+"pt": "O número 1.000.",
+"de": "Die Zahl 1.000.",
+"ru": "Число 1000.",
+"uk": "Число 1000."
+},
+"e": "🧮",
+"c": "numbers"
+},
+{
+"id": "a1-monday",
+"w": "Monday",
+"ipa": "ˈmʌn.deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The day after Sunday.",
+"ex": "I start work on Monday.",
+"m": {
+"tr": "pazartesi",
+"es": "lunes",
+"pt": "segunda-feira",
+"de": "Montag",
+"ru": "понедельник",
+"uk": "понеділок"
+},
+"d": {
+"tr": "Pazardan sonraki gün, haftanın ilk iş günü.",
+"es": "El día después del domingo.",
+"pt": "O dia depois do domingo.",
+"de": "Der Tag nach Sonntag.",
+"ru": "День после воскресенья.",
+"uk": "День після неділі."
+},
+"e": "😩",
+"c": "calendar"
+},
+{
+"id": "a1-tuesday",
+"w": "Tuesday",
+"ipa": "ˈtʃuːz.deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The day after Monday.",
+"ex": "We have English on Tuesday.",
+"m": {
+"tr": "salı",
+"es": "martes",
+"pt": "terça-feira",
+"de": "Dienstag",
+"ru": "вторник",
+"uk": "вівторок"
+},
+"d": {
+"tr": "Pazartesiden sonraki gün.",
+"es": "El día después del lunes.",
+"pt": "O dia depois da segunda-feira.",
+"de": "Der Tag nach Montag.",
+"ru": "День после понедельника.",
+"uk": "День після понеділка."
+},
+"e": "📆",
+"c": "calendar"
+},
+{
+"id": "a1-wednesday",
+"w": "Wednesday",
+"ipa": "ˈwenz.deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The day after Tuesday.",
+"ex": "The market is on Wednesday.",
+"m": {
+"tr": "çarşamba",
+"es": "miércoles",
+"pt": "quarta-feira",
+"de": "Mittwoch",
+"ru": "среда",
+"uk": "середа"
+},
+"d": {
+"tr": "Salıdan sonraki gün.",
+"es": "El día después del martes.",
+"pt": "O dia depois da terça-feira.",
+"de": "Der Tag nach Dienstag.",
+"ru": "День после вторника.",
+"uk": "День після вівторка."
+},
+"e": "🐪",
+"c": "calendar"
+},
+{
+"id": "a1-thursday",
+"w": "Thursday",
+"ipa": "ˈθɜːz.deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The day after Wednesday.",
+"ex": "See you on Thursday.",
+"m": {
+"tr": "perşembe",
+"es": "jueves",
+"pt": "quinta-feira",
+"de": "Donnerstag",
+"ru": "четверг",
+"uk": "четвер"
+},
+"d": {
+"tr": "Çarşambadan sonraki gün.",
+"es": "El día después del miércoles.",
+"pt": "O dia depois da quarta-feira.",
+"de": "Der Tag nach Mittwoch.",
+"ru": "День после среды.",
+"uk": "День після середи."
+},
+"e": "⚡",
+"c": "calendar"
+},
+{
+"id": "a1-friday",
+"w": "Friday",
+"ipa": "ˈfraɪ.deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The day after Thursday.",
+"ex": "Friday is my favourite day.",
+"m": {
+"tr": "cuma",
+"es": "viernes",
+"pt": "sexta-feira",
+"de": "Freitag",
+"ru": "пятница",
+"uk": "п'ятниця"
+},
+"d": {
+"tr": "Perşembeden sonraki gün.",
+"es": "El día después del jueves.",
+"pt": "O dia depois da quinta-feira.",
+"de": "Der Tag nach Donnerstag.",
+"ru": "День после четверга.",
+"uk": "День після четверга."
+},
+"e": "🎉",
+"c": "calendar"
+},
+{
+"id": "a1-saturday",
+"w": "Saturday",
+"ipa": "ˈsæt.ə.deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The day after Friday.",
+"ex": "We go shopping on Saturday.",
+"m": {
+"tr": "cumartesi",
+"es": "sábado",
+"pt": "sábado",
+"de": "Samstag",
+"ru": "суббота",
+"uk": "субота"
+},
+"d": {
+"tr": "Cumadan sonraki gün.",
+"es": "El día después del viernes.",
+"pt": "O dia depois da sexta-feira.",
+"de": "Der Tag nach Freitag.",
+"ru": "День после пятницы.",
+"uk": "День після п'ятниці."
+},
+"e": "🎈",
+"c": "calendar"
+},
+{
+"id": "a1-sunday",
+"w": "Sunday",
+"ipa": "ˈsʌn.deɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The day after Saturday.",
+"ex": "On Sunday I sleep late.",
+"m": {
+"tr": "pazar",
+"es": "domingo",
+"pt": "domingo",
+"de": "Sonntag",
+"ru": "воскресенье",
+"uk": "неділя"
+},
+"d": {
+"tr": "Cumartesiden sonraki gün.",
+"es": "El día después del sábado.",
+"pt": "O dia depois do sábado.",
+"de": "Der Tag nach Samstag.",
+"ru": "День после субботы.",
+"uk": "День після суботи."
+},
+"e": "🛋️",
+"c": "calendar"
+},
+{
+"id": "a1-january",
+"w": "January",
+"ipa": "ˈdʒæn.ju.ər.i",
+"pos": "n",
+"lvl": "A1",
+"def": "The first month of the year.",
+"ex": "It snows a lot in January.",
+"m": {
+"tr": "ocak",
+"es": "enero",
+"pt": "janeiro",
+"de": "Januar",
+"ru": "январь",
+"uk": "січень"
+},
+"d": {
+"tr": "Yılın ilk ayı.",
+"es": "El primer mes del año.",
+"pt": "O primeiro mês do ano.",
+"de": "Der erste Monat des Jahres.",
+"ru": "Первый месяц года.",
+"uk": "Перший місяць року."
+},
+"e": "⛄",
+"c": "calendar"
+},
+{
+"id": "a1-february",
+"w": "February",
+"ipa": "ˈfeb.ru.ər.i",
+"pos": "n",
+"lvl": "A1",
+"def": "The second month of the year.",
+"ex": "February is a short month.",
+"m": {
+"tr": "şubat",
+"es": "febrero",
+"pt": "fevereiro",
+"de": "Februar",
+"ru": "февраль",
+"uk": "лютий"
+},
+"d": {
+"tr": "Yılın ikinci ayı.",
+"es": "El segundo mes del año.",
+"pt": "O segundo mês do ano.",
+"de": "Der zweite Monat des Jahres.",
+"ru": "Второй месяц года.",
+"uk": "Другий місяць року."
+},
+"e": "💘",
+"c": "calendar"
+},
+{
+"id": "a1-march",
+"w": "March",
+"ipa": "mɑːtʃ",
+"pos": "n",
+"lvl": "A1",
+"def": "The third month of the year.",
+"ex": "Spring starts in March.",
+"m": {
+"tr": "mart",
+"es": "marzo",
+"pt": "março",
+"de": "März",
+"ru": "март",
+"uk": "березень"
+},
+"d": {
+"tr": "Yılın üçüncü ayı.",
+"es": "El tercer mes del año.",
+"pt": "O terceiro mês do ano.",
+"de": "Der dritte Monat des Jahres.",
+"ru": "Третий месяц года.",
+"uk": "Третій місяць року."
+},
+"e": "🌱",
+"c": "calendar"
+},
+{
+"id": "a1-april",
+"w": "April",
+"ipa": "ˈeɪ.prəl",
+"pos": "n",
+"lvl": "A1",
+"def": "The fourth month of the year.",
+"ex": "My birthday is in April.",
+"m": {
+"tr": "nisan",
+"es": "abril",
+"pt": "abril",
+"de": "April",
+"ru": "апрель",
+"uk": "квітень"
+},
+"d": {
+"tr": "Yılın dördüncü ayı.",
+"es": "El cuarto mes del año.",
+"pt": "O quarto mês do ano.",
+"de": "Der vierte Monat des Jahres.",
+"ru": "Четвёртый месяц года.",
+"uk": "Четвертий місяць року."
+},
+"e": "🌷",
+"c": "calendar"
+},
+{
+"id": "a1-may",
+"w": "May",
+"ipa": "meɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The fifth month of the year.",
+"ex": "The weather is lovely in May.",
+"m": {
+"tr": "mayıs",
+"es": "mayo",
+"pt": "maio",
+"de": "Mai",
+"ru": "май",
+"uk": "травень"
+},
+"d": {
+"tr": "Yılın beşinci ayı.",
+"es": "El quinto mes del año.",
+"pt": "O quinto mês do ano.",
+"de": "Der fünfte Monat des Jahres.",
+"ru": "Пятый месяц года.",
+"uk": "П'ятий місяць року."
+},
+"e": "🌼",
+"c": "calendar"
+},
+{
+"id": "a1-june",
+"w": "June",
+"ipa": "dʒuːn",
+"pos": "n",
+"lvl": "A1",
+"def": "The sixth month of the year.",
+"ex": "School finishes in June.",
+"m": {
+"tr": "haziran",
+"es": "junio",
+"pt": "junho",
+"de": "Juni",
+"ru": "июнь",
+"uk": "червень"
+},
+"d": {
+"tr": "Yılın altıncı ayı.",
+"es": "El sexto mes del año.",
+"pt": "O sexto mês do ano.",
+"de": "Der sechste Monat des Jahres.",
+"ru": "Шестой месяц года.",
+"uk": "Шостий місяць року."
+},
+"e": "🌞",
+"c": "calendar"
+},
+{
+"id": "a1-july",
+"w": "July",
+"ipa": "dʒuˈlaɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The seventh month of the year.",
+"ex": "We go on holiday in July.",
+"m": {
+"tr": "temmuz",
+"es": "julio",
+"pt": "julho",
+"de": "Juli",
+"ru": "июль",
+"uk": "липень"
+},
+"d": {
+"tr": "Yılın yedinci ayı.",
+"es": "El séptimo mes del año.",
+"pt": "O sétimo mês do ano.",
+"de": "Der siebte Monat des Jahres.",
+"ru": "Седьмой месяц года.",
+"uk": "Сьомий місяць року."
+},
+"e": "🍦",
+"c": "calendar"
+},
+{
+"id": "a1-august",
+"w": "August",
+"ipa": "ˈɔː.ɡəst",
+"pos": "n",
+"lvl": "A1",
+"def": "The eighth month of the year.",
+"ex": "August is very hot here.",
+"m": {
+"tr": "ağustos",
+"es": "agosto",
+"pt": "agosto",
+"de": "August",
+"ru": "август",
+"uk": "серпень"
+},
+"d": {
+"tr": "Yılın sekizinci ayı.",
+"es": "El octavo mes del año.",
+"pt": "O oitavo mês do ano.",
+"de": "Der achte Monat des Jahres.",
+"ru": "Восьмой месяц года.",
+"uk": "Восьмий місяць року."
+},
+"e": "🍉",
+"c": "calendar"
+},
+{
+"id": "a1-september",
+"w": "September",
+"ipa": "sepˈtem.bər",
+"pos": "n",
+"lvl": "A1",
+"def": "The ninth month of the year.",
+"ex": "Children go back to school in September.",
+"m": {
+"tr": "eylül",
+"es": "septiembre",
+"pt": "setembro",
+"de": "September",
+"ru": "сентябрь",
+"uk": "вересень"
+},
+"d": {
+"tr": "Yılın dokuzuncu ayı.",
+"es": "El noveno mes del año.",
+"pt": "O nono mês do ano.",
+"de": "Der neunte Monat des Jahres.",
+"ru": "Девятый месяц года.",
+"uk": "Дев'ятий місяць року."
+},
+"e": "🍂",
+"c": "calendar"
+},
+{
+"id": "a1-october",
+"w": "October",
+"ipa": "ɒkˈtəʊ.bər",
+"pos": "n",
+"lvl": "A1",
+"def": "The tenth month of the year.",
+"ex": "The leaves fall in October.",
+"m": {
+"tr": "ekim",
+"es": "octubre",
+"pt": "outubro",
+"de": "Oktober",
+"ru": "октябрь",
+"uk": "жовтень"
+},
+"d": {
+"tr": "Yılın onuncu ayı.",
+"es": "El décimo mes del año.",
+"pt": "O décimo mês do ano.",
+"de": "Der zehnte Monat des Jahres.",
+"ru": "Десятый месяц года.",
+"uk": "Десятий місяць року."
+},
+"e": "🎃",
+"c": "calendar"
+},
+{
+"id": "a1-november",
+"w": "November",
+"ipa": "nəʊˈvem.bər",
+"pos": "n",
+"lvl": "A1",
+"def": "The eleventh month of the year.",
+"ex": "It often rains in November.",
+"m": {
+"tr": "kasım",
+"es": "noviembre",
+"pt": "novembro",
+"de": "November",
+"ru": "ноябрь",
+"uk": "листопад"
+},
+"d": {
+"tr": "Yılın on birinci ayı.",
+"es": "El undécimo mes del año.",
+"pt": "O décimo primeiro mês do ano.",
+"de": "Der elfte Monat des Jahres.",
+"ru": "Одиннадцатый месяц года.",
+"uk": "Одинадцятий місяць року."
+},
+"e": "🍁",
+"c": "calendar"
+},
+{
+"id": "a1-december",
+"w": "December",
+"ipa": "dɪˈsem.bər",
+"pos": "n",
+"lvl": "A1",
+"def": "The twelfth and last month of the year.",
+"ex": "The year ends in December.",
+"m": {
+"tr": "aralık",
+"es": "diciembre",
+"pt": "dezembro",
+"de": "Dezember",
+"ru": "декабрь",
+"uk": "грудень"
+},
+"d": {
+"tr": "Yılın on ikinci ve son ayı.",
+"es": "El duodécimo y último mes del año.",
+"pt": "O décimo segundo e último mês do ano.",
+"de": "Der zwölfte und letzte Monat des Jahres.",
+"ru": "Двенадцатый и последний месяц года.",
+"uk": "Дванадцятий і останній місяць року."
+},
+"e": "🎄",
+"c": "calendar"
+},
+{
+"id": "a1-red",
+"w": "red",
+"ipa": "red",
+"pos": "adj",
+"lvl": "A1",
+"def": "The colour of blood or a tomato.",
+"ex": "She has a red car.",
+"m": {
+"tr": "kırmızı",
+"es": "rojo",
+"pt": "vermelho",
+"de": "rot",
+"ru": "красный",
+"uk": "червоний"
+},
+"d": {
+"tr": "Kanın ya da domatesin rengi.",
+"es": "El color de la sangre o del tomate.",
+"pt": "A cor do sangue ou do tomate.",
+"de": "Die Farbe von Blut oder Tomaten.",
+"ru": "Цвет крови или помидора.",
+"uk": "Колір крові чи помідора."
+},
+"e": "🟥",
+"c": "colours"
+},
+{
+"id": "a1-blue",
+"w": "blue",
+"ipa": "bluː",
+"pos": "adj",
+"lvl": "A1",
+"def": "The colour of the sky on a sunny day.",
+"ex": "He wears a blue shirt.",
+"m": {
+"tr": "mavi",
+"es": "azul",
+"pt": "azul",
+"de": "blau",
+"ru": "синий",
+"uk": "синій"
+},
+"d": {
+"tr": "Güneşli bir günde gökyüzünün rengi.",
+"es": "El color del cielo en un día de sol.",
+"pt": "A cor do céu num dia de sol.",
+"de": "Die Farbe des Himmels an einem sonnigen Tag.",
+"ru": "Цвет неба в солнечный день.",
+"uk": "Колір неба в сонячний день."
+},
+"e": "🟦",
+"c": "colours"
+},
+{
+"id": "a1-green",
+"w": "green",
+"ipa": "ɡriːn",
+"pos": "adj",
+"lvl": "A1",
+"def": "The colour of grass.",
+"ex": "The park is very green.",
+"m": {
+"tr": "yeşil",
+"es": "verde",
+"pt": "verde",
+"de": "grün",
+"ru": "зелёный",
+"uk": "зелений"
+},
+"d": {
+"tr": "Çimenin rengi.",
+"es": "El color de la hierba.",
+"pt": "A cor da grama.",
+"de": "Die Farbe von Gras.",
+"ru": "Цвет травы.",
+"uk": "Колір трави."
+},
+"e": "🟩",
+"c": "colours"
+},
+{
+"id": "a1-yellow",
+"w": "yellow",
+"ipa": "ˈjel.əʊ",
+"pos": "adj",
+"lvl": "A1",
+"def": "The colour of a lemon.",
+"ex": "Taxis in New York are yellow.",
+"m": {
+"tr": "sarı",
+"es": "amarillo",
+"pt": "amarelo",
+"de": "gelb",
+"ru": "жёлтый",
+"uk": "жовтий"
+},
+"d": {
+"tr": "Limonun rengi.",
+"es": "El color del limón.",
+"pt": "A cor do limão.",
+"de": "Die Farbe einer Zitrone.",
+"ru": "Цвет лимона.",
+"uk": "Колір лимона."
+},
+"e": "🟨",
+"c": "colours"
+},
+{
+"id": "a1-black",
+"w": "black",
+"ipa": "blæk",
+"pos": "adj",
+"lvl": "A1",
+"def": "The darkest colour, like the night.",
+"ex": "I drink black coffee.",
+"m": {
+"tr": "siyah",
+"es": "negro",
+"pt": "preto",
+"de": "schwarz",
+"ru": "чёрный",
+"uk": "чорний"
+},
+"d": {
+"tr": "Gece gibi en koyu renk.",
+"es": "El color más oscuro, como la noche.",
+"pt": "A cor mais escura, como a noite.",
+"de": "Die dunkelste Farbe, wie die Nacht.",
+"ru": "Самый тёмный цвет, как ночь.",
+"uk": "Найтемніший колір, як ніч."
+},
+"e": "⬛",
+"c": "colours"
+},
+{
+"id": "a1-white",
+"w": "white",
+"ipa": "waɪt",
+"pos": "adj",
+"lvl": "A1",
+"def": "The colour of snow or milk.",
+"ex": "The walls are white.",
+"m": {
+"tr": "beyaz",
+"es": "blanco",
+"pt": "branco",
+"de": "weiß",
+"ru": "белый",
+"uk": "білий"
+},
+"d": {
+"tr": "Karın ya da sütün rengi.",
+"es": "El color de la nieve o la leche.",
+"pt": "A cor da neve ou do leite.",
+"de": "Die Farbe von Schnee oder Milch.",
+"ru": "Цвет снега или молока.",
+"uk": "Колір снігу чи молока."
+},
+"e": "⬜",
+"c": "colours"
+},
+{
+"id": "a1-brown",
+"w": "brown",
+"ipa": "braʊn",
+"pos": "adj",
+"lvl": "A1",
+"def": "The colour of chocolate or wood.",
+"ex": "My dog has brown eyes.",
+"m": {
+"tr": "kahverengi",
+"es": "marrón",
+"pt": "marrom",
+"de": "braun",
+"ru": "коричневый",
+"uk": "коричневий"
+},
+"d": {
+"tr": "Çikolatanın ya da tahtanın rengi.",
+"es": "El color del chocolate o la madera.",
+"pt": "A cor do chocolate ou da madeira.",
+"de": "Die Farbe von Schokolade oder Holz.",
+"ru": "Цвет шоколада или дерева.",
+"uk": "Колір шоколаду чи дерева."
+},
+"e": "🟫",
+"c": "colours"
+},
+{
+"id": "a1-pink",
+"w": "pink",
+"ipa": "pɪŋk",
+"pos": "adj",
+"lvl": "A1",
+"def": "A light red colour.",
+"ex": "She loves pink flowers.",
+"m": {
+"tr": "pembe",
+"es": "rosa",
+"pt": "rosa",
+"de": "rosa",
+"ru": "розовый",
+"uk": "рожевий"
+},
+"d": {
+"tr": "Açık kırmızı renk.",
+"es": "Un rojo claro.",
+"pt": "Um vermelho claro.",
+"de": "Ein helles Rot.",
+"ru": "Светло-красный цвет.",
+"uk": "Світло-червоний колір."
+},
+"e": "🩷",
+"c": "colours"
+},
+{
+"id": "a1-purple",
+"w": "purple",
+"ipa": "ˈpɜː.pəl",
+"pos": "adj",
+"lvl": "A1",
+"def": "A colour made of red and blue.",
+"ex": "Our logo is purple.",
+"m": {
+"tr": "mor",
+"es": "morado",
+"pt": "roxo",
+"de": "lila",
+"ru": "фиолетовый",
+"uk": "фіолетовий"
+},
+"d": {
+"tr": "Kırmızı ve mavinin karışımı renk.",
+"es": "Color hecho de rojo y azul.",
+"pt": "Cor feita de vermelho e azul.",
+"de": "Farbe aus Rot und Blau.",
+"ru": "Цвет из красного и синего.",
+"uk": "Колір із червоного й синього."
+},
+"e": "🟪",
+"c": "colours"
+},
+{
+"id": "a1-grey",
+"w": "grey",
+"ipa": "ɡreɪ",
+"pos": "adj",
+"lvl": "A1",
+"def": "The colour between black and white.",
+"ex": "The sky is grey today.",
+"m": {
+"tr": "gri",
+"es": "gris",
+"pt": "cinza",
+"de": "grau",
+"ru": "серый",
+"uk": "сірий"
+},
+"d": {
+"tr": "Siyahla beyaz arasındaki renk.",
+"es": "El color entre el negro y el blanco.",
+"pt": "A cor entre o preto e o branco.",
+"de": "Die Farbe zwischen Schwarz und Weiß.",
+"ru": "Цвет между чёрным и белым.",
+"uk": "Колір між чорним і білим."
+},
+"e": "🩶",
+"c": "colours"
+},
+{
+"id": "a1-face",
+"w": "face",
+"ipa": "feɪs",
+"pos": "n",
+"lvl": "A1",
+"def": "The front part of your head.",
+"ex": "Wash your face.",
+"m": {
+"tr": "yüz (surat)",
+"es": "cara",
+"pt": "rosto",
+"de": "Gesicht",
+"ru": "лицо",
+"uk": "обличчя"
+},
+"d": {
+"tr": "Başının ön kısmı.",
+"es": "La parte delantera de la cabeza.",
+"pt": "A parte da frente da cabeça.",
+"de": "Der vordere Teil des Kopfes.",
+"ru": "Передняя часть головы.",
+"uk": "Передня частина голови."
+},
+"e": "😀",
+"c": "body"
+},
+{
+"id": "a1-arm",
+"w": "arm",
+"ipa": "ɑːm",
+"pos": "n",
+"lvl": "A1",
+"def": "The long part of your body between your shoulder and hand.",
+"ex": "I broke my arm.",
+"m": {
+"tr": "kol",
+"es": "brazo",
+"pt": "braço",
+"de": "Arm",
+"ru": "рука (от плеча)",
+"uk": "рука (від плеча)"
+},
+"d": {
+"tr": "Vücudunda omuzla el arasındaki uzun kısım.",
+"es": "La parte larga entre el hombro y la mano.",
+"pt": "A parte longa entre o ombro e a mão.",
+"de": "Der lange Teil zwischen Schulter und Hand.",
+"ru": "Длинная часть тела от плеча до кисти.",
+"uk": "Довга частина тіла від плеча до кисті."
+},
+"e": "💪",
+"c": "body"
+},
+{
+"id": "a1-leg",
+"w": "leg",
+"ipa": "leɡ",
+"pos": "n",
+"lvl": "A1",
+"def": "The long part of your body you walk on.",
+"ex": "My legs are tired after the run.",
+"m": {
+"tr": "bacak",
+"es": "pierna",
+"pt": "perna",
+"de": "Bein",
+"ru": "нога",
+"uk": "нога"
+},
+"d": {
+"tr": "Üzerinde yürüdüğün uzun vücut kısmı.",
+"es": "La parte larga del cuerpo con la que caminas.",
+"pt": "A parte longa do corpo com que você anda.",
+"de": "Der lange Körperteil, mit dem man geht.",
+"ru": "Длинная часть тела, на которой ходят.",
+"uk": "Довга частина тіла, на якій ходять."
+},
+"e": "🦵",
+"c": "body"
+},
+{
+"id": "a1-foot",
+"w": "foot",
+"ipa": "fʊt",
+"pos": "n",
+"lvl": "A1",
+"def": "The part at the end of your leg that you stand on.",
+"ex": "My left foot hurts.",
+"m": {
+"tr": "ayak",
+"es": "pie",
+"pt": "pé",
+"de": "Fuß",
+"ru": "ступня",
+"uk": "стопа"
+},
+"d": {
+"tr": "Bacağının ucundaki, üzerinde durduğun kısım.",
+"es": "La parte al final de la pierna sobre la que te pones de pie.",
+"pt": "A parte no fim da perna em que você fica de pé.",
+"de": "Der Teil am Ende des Beins, auf dem man steht.",
+"ru": "Часть в конце ноги, на которой стоят.",
+"uk": "Частина в кінці ноги, на якій стоять."
+},
+"e": "🦶",
+"c": "body"
+},
+{
+"id": "a1-mouth",
+"w": "mouth",
+"ipa": "maʊθ",
+"pos": "n",
+"lvl": "A1",
+"def": "The part of your face you eat and speak with.",
+"ex": "Open your mouth, please.",
+"m": {
+"tr": "ağız",
+"es": "boca",
+"pt": "boca",
+"de": "Mund",
+"ru": "рот",
+"uk": "рот"
+},
+"d": {
+"tr": "Yemek yediğin ve konuştuğun yüz kısmı.",
+"es": "La parte de la cara con la que comes y hablas.",
+"pt": "A parte do rosto com que você come e fala.",
+"de": "Der Teil des Gesichts zum Essen und Sprechen.",
+"ru": "Часть лица, которой едят и говорят.",
+"uk": "Частина обличчя, якою їдять і говорять."
+},
+"e": "👄",
+"c": "body"
+},
+{
+"id": "a1-nose",
+"w": "nose",
+"ipa": "nəʊz",
+"pos": "n",
+"lvl": "A1",
+"def": "The part of your face you smell with.",
+"ex": "He has a big nose.",
+"m": {
+"tr": "burun",
+"es": "nariz",
+"pt": "nariz",
+"de": "Nase",
+"ru": "нос",
+"uk": "ніс"
+},
+"d": {
+"tr": "Koku aldığın yüz kısmı.",
+"es": "La parte de la cara con la que hueles.",
+"pt": "A parte do rosto com que você sente cheiros.",
+"de": "Der Teil des Gesichts, mit dem man riecht.",
+"ru": "Часть лица, которой чувствуют запах.",
+"uk": "Частина обличчя, якою відчувають запах."
+},
+"e": "👃",
+"c": "body"
+},
+{
+"id": "a1-ear",
+"w": "ear",
+"ipa": "ɪər",
+"pos": "n",
+"lvl": "A1",
+"def": "The part of your head you hear with.",
+"ex": "She has small ears.",
+"m": {
+"tr": "kulak",
+"es": "oreja",
+"pt": "orelha",
+"de": "Ohr",
+"ru": "ухо",
+"uk": "вухо"
+},
+"d": {
+"tr": "Duyduğun baş kısmı.",
+"es": "La parte de la cabeza con la que oyes.",
+"pt": "A parte da cabeça com que você ouve.",
+"de": "Der Teil des Kopfes, mit dem man hört.",
+"ru": "Часть головы, которой слышат.",
+"uk": "Частина голови, якою чують."
+},
+"e": "👂",
+"c": "body"
+},
+{
+"id": "a1-hair",
+"w": "hair",
+"ipa": "heər",
+"pos": "n",
+"lvl": "A1",
+"def": "What grows on your head.",
+"ex": "She has long black hair.",
+"m": {
+"tr": "saç",
+"es": "pelo",
+"pt": "cabelo",
+"de": "Haare",
+"ru": "волосы",
+"uk": "волосся"
+},
+"d": {
+"tr": "Başında çıkan telcikler.",
+"es": "Lo que crece en tu cabeza.",
+"pt": "O que cresce na sua cabeça.",
+"de": "Das, was auf dem Kopf wächst.",
+"ru": "То, что растёт на голове.",
+"uk": "Те, що росте на голові."
+},
+"e": "💇",
+"c": "body"
+},
+{
+"id": "a1-teeth",
+"w": "teeth",
+"ipa": "tiːθ",
+"pos": "n",
+"lvl": "A1",
+"def": "The hard white things in your mouth for biting.",
+"ex": "Brush your teeth twice a day.",
+"m": {
+"tr": "dişler",
+"es": "dientes",
+"pt": "dentes",
+"de": "Zähne",
+"ru": "зубы",
+"uk": "зуби"
+},
+"d": {
+"tr": "Ağzında ısırmak için olan sert beyaz şeyler.",
+"es": "Las cosas duras y blancas de la boca para morder.",
+"pt": "As coisas duras e brancas da boca para morder.",
+"de": "Die harten weißen Dinge im Mund zum Beißen.",
+"ru": "Твёрдые белые штуки во рту, чтобы кусать.",
+"uk": "Тверді білі штуки в роті, щоб кусати."
+},
+"e": "🦷",
+"c": "body"
+},
+{
+"id": "a1-dress",
+"w": "dress",
+"ipa": "dres",
+"pos": "n",
+"lvl": "A1",
+"def": "A piece of clothing for women that covers the body and part of the legs.",
+"ex": "She bought a new dress.",
+"m": {
+"tr": "elbise",
+"es": "vestido",
+"pt": "vestido",
+"de": "Kleid",
+"ru": "платье",
+"uk": "сукня"
+},
+"d": {
+"tr": "Kadınların giydiği, vücudu ve bacakların bir kısmını örten giysi.",
+"es": "Prenda de mujer que cubre el cuerpo y parte de las piernas.",
+"pt": "Roupa feminina que cobre o corpo e parte das pernas.",
+"de": "Kleidungsstück für Frauen, das Körper und Teil der Beine bedeckt.",
+"ru": "Женская одежда, закрывающая тело и часть ног.",
+"uk": "Жіночий одяг, що закриває тіло й частину ніг."
+},
+"e": "👗",
+"c": "clothes"
+},
+{
+"id": "a1-trousers",
+"w": "trousers",
+"ipa": "ˈtraʊ.zəz",
+"pos": "n",
+"lvl": "A1",
+"def": "Clothing that covers each leg separately.",
+"ex": "These trousers are too long.",
+"m": {
+"tr": "pantolon",
+"es": "pantalones",
+"pt": "calça",
+"de": "Hose",
+"ru": "брюки",
+"uk": "штани"
+},
+"d": {
+"tr": "Her bacağı ayrı ayrı örten giysi.",
+"es": "Prenda que cubre cada pierna por separado.",
+"pt": "Roupa que cobre cada perna separadamente.",
+"de": "Kleidung, die jedes Bein einzeln bedeckt.",
+"ru": "Одежда, закрывающая каждую ногу отдельно.",
+"uk": "Одяг, що закриває кожну ногу окремо."
+},
+"e": "👖",
+"c": "clothes"
+},
+{
+"id": "a1-jacket",
+"w": "jacket",
+"ipa": "ˈdʒæk.ɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "A short coat.",
+"ex": "Take a jacket, it's cool tonight.",
+"m": {
+"tr": "ceket",
+"es": "chaqueta",
+"pt": "jaqueta",
+"de": "Jacke",
+"ru": "куртка",
+"uk": "куртка"
+},
+"d": {
+"tr": "Kısa mont.",
+"es": "Un abrigo corto.",
+"pt": "Um casaco curto.",
+"de": "Ein kurzer Mantel.",
+"ru": "Короткая верхняя одежда.",
+"uk": "Короткий верхній одяг."
+},
+"e": "🧥",
+"c": "clothes"
+},
+{
+"id": "a1-hat",
+"w": "hat",
+"ipa": "hæt",
+"pos": "n",
+"lvl": "A1",
+"def": "Something you wear on your head.",
+"ex": "He always wears a hat in summer.",
+"m": {
+"tr": "şapka",
+"es": "sombrero",
+"pt": "chapéu",
+"de": "Hut",
+"ru": "шляпа",
+"uk": "капелюх"
+},
+"d": {
+"tr": "Başına giydiğin şey.",
+"es": "Algo que llevas en la cabeza.",
+"pt": "Algo que você usa na cabeça.",
+"de": "Etwas, das man auf dem Kopf trägt.",
+"ru": "То, что носят на голове.",
+"uk": "Те, що носять на голові."
+},
+"e": "👒",
+"c": "clothes"
+},
+{
+"id": "a1-socks",
+"w": "socks",
+"ipa": "sɒks",
+"pos": "n",
+"lvl": "A1",
+"def": "Soft clothing you wear on your feet under shoes.",
+"ex": "I need clean socks.",
+"m": {
+"tr": "çorap",
+"es": "calcetines",
+"pt": "meias",
+"de": "Socken",
+"ru": "носки",
+"uk": "шкарпетки"
+},
+"d": {
+"tr": "Ayakkabının altında ayağına giydiğin yumuşak giysi.",
+"es": "Prenda suave que llevas en los pies bajo los zapatos.",
+"pt": "Roupa macia que você usa nos pés sob os sapatos.",
+"de": "Weiche Kleidung an den Füßen unter den Schuhen.",
+"ru": "Мягкая одежда на ногах под обувью.",
+"uk": "М'який одяг на ногах під взуттям."
+},
+"e": "🧦",
+"c": "clothes"
+},
+{
+"id": "a1-horse",
+"w": "horse",
+"ipa": "hɔːs",
+"pos": "n",
+"lvl": "A1",
+"def": "A large animal people ride.",
+"ex": "She rides a horse every weekend.",
+"m": {
+"tr": "at",
+"es": "caballo",
+"pt": "cavalo",
+"de": "Pferd",
+"ru": "лошадь",
+"uk": "кінь"
+},
+"d": {
+"tr": "İnsanların bindiği büyük hayvan.",
+"es": "Animal grande que la gente monta.",
+"pt": "Animal grande que as pessoas montam.",
+"de": "Großes Tier, auf dem Menschen reiten.",
+"ru": "Большое животное, на котором ездят верхом.",
+"uk": "Велика тварина, на якій їздять верхи."
+},
+"e": "🐎",
+"c": "animals"
+},
+{
+"id": "a1-cow",
+"w": "cow",
+"ipa": "kaʊ",
+"pos": "n",
+"lvl": "A1",
+"def": "A large farm animal that gives milk.",
+"ex": "The cow is eating grass.",
+"m": {
+"tr": "inek",
+"es": "vaca",
+"pt": "vaca",
+"de": "Kuh",
+"ru": "корова",
+"uk": "корова"
+},
+"d": {
+"tr": "Süt veren büyük çiftlik hayvanı.",
+"es": "Animal de granja grande que da leche.",
+"pt": "Animal grande de fazenda que dá leite.",
+"de": "Großes Bauernhoftier, das Milch gibt.",
+"ru": "Большое домашнее животное, дающее молоко.",
+"uk": "Велика домашня тварина, що дає молоко."
+},
+"e": "🐄",
+"c": "animals"
+},
+{
+"id": "a1-bird",
+"w": "bird",
+"ipa": "bɜːd",
+"pos": "n",
+"lvl": "A1",
+"def": "An animal with wings and feathers that can usually fly.",
+"ex": "A bird is singing outside.",
+"m": {
+"tr": "kuş",
+"es": "pájaro",
+"pt": "pássaro",
+"de": "Vogel",
+"ru": "птица",
+"uk": "птах"
+},
+"d": {
+"tr": "Kanatları ve tüyleri olan, genelde uçabilen hayvan.",
+"es": "Animal con alas y plumas que normalmente vuela.",
+"pt": "Animal com asas e penas que geralmente voa.",
+"de": "Tier mit Flügeln und Federn, das meist fliegen kann.",
+"ru": "Животное с крыльями и перьями, обычно умеет летать.",
+"uk": "Тварина з крилами й пір'ям, зазвичай уміє літати."
+},
+"e": "🐦",
+"c": "animals"
+},
+{
+"id": "a1-duck",
+"w": "duck",
+"ipa": "dʌk",
+"pos": "n",
+"lvl": "A1",
+"def": "A water bird with a flat beak.",
+"ex": "The children feed the ducks.",
+"m": {
+"tr": "ördek",
+"es": "pato",
+"pt": "pato",
+"de": "Ente",
+"ru": "утка",
+"uk": "качка"
+},
+"d": {
+"tr": "Yassı gagalı bir su kuşu.",
+"es": "Ave acuática con el pico plano.",
+"pt": "Ave aquática de bico achatado.",
+"de": "Wasservogel mit flachem Schnabel.",
+"ru": "Водоплавающая птица с плоским клювом.",
+"uk": "Водоплавний птах із пласким дзьобом."
+},
+"e": "🦆",
+"c": "animals"
+},
+{
+"id": "a1-rabbit",
+"w": "rabbit",
+"ipa": "ˈræb.ɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "A small animal with long ears.",
+"ex": "My daughter has a white rabbit.",
+"m": {
+"tr": "tavşan",
+"es": "conejo",
+"pt": "coelho",
+"de": "Kaninchen",
+"ru": "кролик",
+"uk": "кролик"
+},
+"d": {
+"tr": "Uzun kulaklı küçük hayvan.",
+"es": "Animal pequeño de orejas largas.",
+"pt": "Animal pequeno de orelhas compridas.",
+"de": "Kleines Tier mit langen Ohren.",
+"ru": "Маленькое животное с длинными ушами.",
+"uk": "Маленька тварина з довгими вухами."
+},
+"e": "🐇",
+"c": "animals"
 }
 ]
