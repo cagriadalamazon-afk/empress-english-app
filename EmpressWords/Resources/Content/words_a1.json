@@ -6289,5 +6289,86 @@
 },
 "e": "🛌",
 "c": "routine"
+},
+{
+"id": "a1-hour",
+"w": "hour",
+"ipa": "ˈaʊ.ər",
+"pos": "n",
+"lvl": "A1",
+"def": "Sixty minutes.",
+"ex": "The film is two hours long.",
+"m": {
+"tr": "saat (süre)",
+"es": "hora",
+"pt": "hora",
+"de": "Stunde",
+"ru": "час (60 минут)",
+"uk": "година"
+},
+"d": {
+"tr": "Altmış dakika.",
+"es": "Sesenta minutos.",
+"pt": "Sessenta minutos.",
+"de": "Sechzig Minuten.",
+"ru": "Шестьдесят минут.",
+"uk": "Шістдесят хвилин."
+},
+"e": "⏳",
+"c": "time"
+},
+{
+"id": "a1-minute",
+"w": "minute",
+"ipa": "ˈmɪn.ɪt",
+"pos": "n",
+"lvl": "A1",
+"def": "Sixty seconds.",
+"ex": "Wait a minute, please.",
+"m": {
+"tr": "dakika",
+"es": "minuto",
+"pt": "minuto",
+"de": "Minute",
+"ru": "минута",
+"uk": "хвилина"
+},
+"d": {
+"tr": "Altmış saniye.",
+"es": "Sesenta segundos.",
+"pt": "Sessenta segundos.",
+"de": "Sechzig Sekunden.",
+"ru": "Шестьдесят секунд.",
+"uk": "Шістдесят секунд."
+},
+"e": "⏱️",
+"c": "time"
+},
+{
+"id": "a1-o-clock",
+"w": "o'clock",
+"ipa": "əˈklɑk",
+"pos": "adv",
+"lvl": "A1",
+"def": "Used to say an exact hour, like 8 o'clock.",
+"ex": "School starts at eight o'clock.",
+"m": {
+"tr": "saat … (tam)",
+"es": "en punto",
+"pt": "em ponto",
+"de": "Uhr",
+"ru": "ровно (о времени)",
+"uk": "рівно (про час)"
+},
+"d": {
+"tr": "Saat sekiz gibi tam saati söylemek için kullanılır.",
+"es": "Se usa para decir una hora exacta, como las ocho.",
+"pt": "Usado para dizer uma hora exata, como oito horas.",
+"de": "Für eine volle Stunde, wie acht Uhr.",
+"ru": "Используется для точного часа, например восемь часов.",
+"uk": "Уживається для точної години, наприклад восьма."
+},
+"e": "🕗",
+"c": "time"
 }
 ]

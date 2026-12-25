@@ -4831,5 +4831,1085 @@
 },
 "e": "📰",
 "c": "jobs"
+},
+{
+"id": "b1-insect",
+"w": "insect",
+"ipa": "ˈɪn.sekt",
+"pos": "n",
+"lvl": "B1",
+"def": "A very small animal with six legs, like an ant or a fly.",
+"ex": "There are many insects in summer.",
+"m": {
+"tr": "böcek",
+"es": "insecto",
+"pt": "inseto",
+"de": "Insekt",
+"ru": "насекомое",
+"uk": "комаха"
+},
+"d": {
+"tr": "Karınca ya da sinek gibi altı bacaklı çok küçük hayvan.",
+"es": "Animal muy pequeño de seis patas, como una hormiga.",
+"pt": "Animal muito pequeno de seis patas, como uma formiga.",
+"de": "Sehr kleines Tier mit sechs Beinen, wie eine Ameise.",
+"ru": "Очень маленькое животное с шестью ногами.",
+"uk": "Дуже маленька тварина з шістьма ногами."
+},
+"e": "🐞",
+"c": "animals"
+},
+{
+"id": "b1-mammal",
+"w": "mammal",
+"ipa": "ˈmæm.əl",
+"pos": "n",
+"lvl": "B1",
+"def": "An animal that feeds its babies with milk.",
+"ex": "Whales are mammals, not fish.",
+"m": {
+"tr": "memeli",
+"es": "mamífero",
+"pt": "mamífero",
+"de": "Säugetier",
+"ru": "млекопитающее",
+"uk": "ссавець"
+},
+"d": {
+"tr": "Yavrularını sütle besleyen hayvan.",
+"es": "Animal que alimenta a sus crías con leche.",
+"pt": "Animal que alimenta os filhotes com leite.",
+"de": "Tier, das seine Jungen mit Milch füttert.",
+"ru": "Животное, кормящее детёнышей молоком.",
+"uk": "Тварина, що годує дитинчат молоком."
+},
+"e": "🐋",
+"c": "animals"
+},
+{
+"id": "b1-decade",
+"w": "decade",
+"ipa": "ˈdek.eɪd",
+"pos": "n",
+"lvl": "B1",
+"def": "A period of ten years.",
+"ex": "Prices have doubled in a decade.",
+"m": {
+"tr": "on yıl",
+"es": "década",
+"pt": "década",
+"de": "Jahrzehnt",
+"ru": "десятилетие",
+"uk": "десятиліття"
+},
+"d": {
+"tr": "On yıllık dönem.",
+"es": "Un periodo de diez años.",
+"pt": "Um período de dez anos.",
+"de": "Ein Zeitraum von zehn Jahren.",
+"ru": "Период в десять лет.",
+"uk": "Період у десять років."
+},
+"e": "🔟",
+"c": "time"
+},
+{
+"id": "b1-century",
+"w": "century",
+"ipa": "ˈsen.tʃər.i",
+"pos": "n",
+"lvl": "B1",
+"def": "A period of one hundred years.",
+"ex": "This castle is five centuries old.",
+"m": {
+"tr": "yüzyıl",
+"es": "siglo",
+"pt": "século",
+"de": "Jahrhundert",
+"ru": "век",
+"uk": "століття"
+},
+"d": {
+"tr": "Yüz yıllık dönem.",
+"es": "Un periodo de cien años.",
+"pt": "Um período de cem anos.",
+"de": "Ein Zeitraum von hundert Jahren.",
+"ru": "Период в сто лет.",
+"uk": "Період у сто років."
+},
+"e": "💯",
+"c": "time"
+},
+{
+"id": "b1-elbow",
+"w": "elbow",
+"ipa": "ˈel.boʊ",
+"pos": "n",
+"lvl": "B1",
+"def": "The joint in the middle of your arm.",
+"ex": "He hit his elbow on the door.",
+"m": {
+"tr": "dirsek",
+"es": "codo",
+"pt": "cotovelo",
+"de": "Ellbogen",
+"ru": "локоть",
+"uk": "лікоть"
+},
+"d": {
+"tr": "Kolunun ortasındaki eklem.",
+"es": "La articulación en medio del brazo.",
+"pt": "A articulação no meio do braço.",
+"de": "Das Gelenk in der Mitte des Arms.",
+"ru": "Сустав посередине руки.",
+"uk": "Суглоб посередині руки."
+},
+"e": "💪",
+"c": "body"
+},
+{
+"id": "b1-ankle",
+"w": "ankle",
+"ipa": "ˈæŋ.kəl",
+"pos": "n",
+"lvl": "B1",
+"def": "The joint between your foot and your leg.",
+"ex": "She twisted her ankle running.",
+"m": {
+"tr": "ayak bileği",
+"es": "tobillo",
+"pt": "tornozelo",
+"de": "Knöchel",
+"ru": "лодыжка",
+"uk": "щиколотка"
+},
+"d": {
+"tr": "Ayağınla bacağın arasındaki eklem.",
+"es": "La articulación entre el pie y la pierna.",
+"pt": "A articulação entre o pé e a perna.",
+"de": "Das Gelenk zwischen Fuß und Bein.",
+"ru": "Сустав между стопой и ногой.",
+"uk": "Суглоб між стопою й ногою."
+},
+"e": "🦶",
+"c": "body"
+},
+{
+"id": "b1-wrist",
+"w": "wrist",
+"ipa": "rɪst",
+"pos": "n",
+"lvl": "B1",
+"def": "The joint between your hand and your arm.",
+"ex": "He wears a watch on his left wrist.",
+"m": {
+"tr": "bilek",
+"es": "muñeca (cuerpo)",
+"pt": "pulso",
+"de": "Handgelenk",
+"ru": "запястье",
+"uk": "зап'ясток"
+},
+"d": {
+"tr": "Elinle kolun arasındaki eklem.",
+"es": "La articulación entre la mano y el brazo.",
+"pt": "A articulação entre a mão e o braço.",
+"de": "Das Gelenk zwischen Hand und Arm.",
+"ru": "Сустав между кистью и рукой.",
+"uk": "Суглоб між кистю й рукою."
+},
+"e": "⌚",
+"c": "body"
+},
+{
+"id": "b1-muscle",
+"w": "muscle",
+"ipa": "ˈmʌs.əl",
+"pos": "n",
+"lvl": "B1",
+"def": "The parts of your body that make you move and give you strength.",
+"ex": "My muscles hurt after the gym.",
+"m": {
+"tr": "kas",
+"es": "músculo",
+"pt": "músculo",
+"de": "Muskel",
+"ru": "мышца",
+"uk": "м'яз"
+},
+"d": {
+"tr": "Hareket etmeni sağlayan ve güç veren vücut parçaları.",
+"es": "Las partes del cuerpo que te hacen moverte y te dan fuerza.",
+"pt": "As partes do corpo que fazem você se mexer e dão força.",
+"de": "Körperteile, die Bewegung und Kraft geben.",
+"ru": "Части тела, которые дают движение и силу.",
+"uk": "Частини тіла, що дають рух і силу."
+},
+"e": "🏋️",
+"c": "body"
+},
+{
+"id": "b1-passenger",
+"w": "passenger",
+"ipa": "ˈpæs.ən.dʒər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person travelling in a car, bus, train or plane who is not driving.",
+"ex": "The bus had twenty passengers.",
+"m": {
+"tr": "yolcu",
+"es": "pasajero",
+"pt": "passageiro",
+"de": "Fahrgast",
+"ru": "пассажир",
+"uk": "пасажир"
+},
+"d": {
+"tr": "Arabada, otobüste, trende ya da uçakta olan ama sürmeyen kişi.",
+"es": "Persona que viaja en un vehículo sin conducirlo.",
+"pt": "Pessoa que viaja num veículo sem dirigir.",
+"de": "Person im Fahrzeug, die nicht fährt.",
+"ru": "Человек в транспорте, который им не управляет.",
+"uk": "Людина в транспорті, яка ним не керує."
+},
+"e": "🧍",
+"c": "transport"
+},
+{
+"id": "b1-vehicle",
+"w": "vehicle",
+"ipa": "ˈvi.ə.kəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine that carries people or things, like a car or bus.",
+"ex": "No vehicles are allowed in the old town.",
+"m": {
+"tr": "taşıt",
+"es": "vehículo",
+"pt": "veículo",
+"de": "Fahrzeug",
+"ru": "транспортное средство",
+"uk": "транспортний засіб"
+},
+"d": {
+"tr": "Araba ya da otobüs gibi insan veya eşya taşıyan makine.",
+"es": "Máquina que lleva personas o cosas, como un coche.",
+"pt": "Máquina que leva pessoas ou coisas, como um carro.",
+"de": "Maschine, die Menschen oder Dinge befördert.",
+"ru": "Машина, перевозящая людей или грузы.",
+"uk": "Машина, що перевозить людей чи вантажі."
+},
+"e": "🚙",
+"c": "transport"
+},
+{
+"id": "b1-motorway",
+"w": "motorway",
+"ipa": "ˈmoʊ.tər.weɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "A big, fast road between cities.",
+"ex": "We drove to Ankara on the motorway.",
+"m": {
+"tr": "otoyol",
+"es": "autopista",
+"pt": "rodovia",
+"de": "Autobahn",
+"ru": "автомагистраль",
+"uk": "автомагістраль"
+},
+"d": {
+"tr": "Şehirler arası büyük, hızlı yol.",
+"es": "Carretera grande y rápida entre ciudades.",
+"pt": "Estrada grande e rápida entre cidades.",
+"de": "Große, schnelle Straße zwischen Städten.",
+"ru": "Большая скоростная дорога между городами.",
+"uk": "Велика швидкісна дорога між містами."
+},
+"e": "🛣️",
+"c": "transport"
+},
+{
+"id": "b1-roundabout",
+"w": "roundabout",
+"ipa": "ˈraʊnd.ə.baʊt",
+"pos": "n",
+"lvl": "B1",
+"def": "A round place where roads meet and cars go around.",
+"ex": "Take the second exit at the roundabout.",
+"m": {
+"tr": "göbek, döner kavşak",
+"es": "rotonda",
+"pt": "rotatória",
+"de": "Kreisverkehr",
+"ru": "круговая развязка",
+"uk": "кільцева розв'язка"
+},
+"d": {
+"tr": "Yolların buluştuğu ve arabaların etrafında döndüğü yuvarlak yer.",
+"es": "Lugar redondo donde se cruzan carreteras.",
+"pt": "Lugar redondo onde estradas se encontram.",
+"de": "Runder Platz, an dem Straßen zusammentreffen.",
+"ru": "Круглое место, где сходятся дороги.",
+"uk": "Кругле місце, де сходяться дороги."
+},
+"e": "🔄",
+"c": "transport"
+},
+{
+"id": "b1-crash",
+"w": "crash",
+"ipa": "kræʃ",
+"pos": "v",
+"lvl": "B1",
+"def": "When a vehicle hits something hard.",
+"ex": "The car crashed into a tree.",
+"m": {
+"tr": "çarpmak (araç)",
+"es": "chocar",
+"pt": "bater (carro)",
+"de": "zusammenstoßen",
+"ru": "разбиться, врезаться",
+"uk": "розбитися, врізатися"
+},
+"d": {
+"tr": "Bir aracın sert bir şeye çarpması.",
+"es": "Cuando un vehículo golpea algo con fuerza.",
+"pt": "Quando um veículo bate em algo com força.",
+"de": "Wenn ein Fahrzeug gegen etwas prallt.",
+"ru": "Когда транспорт врезается во что-то.",
+"uk": "Коли транспорт врізається в щось."
+},
+"e": "💥",
+"c": "transport"
+},
+{
+"id": "b1-suit",
+"w": "suit",
+"ipa": "sut",
+"pos": "n",
+"lvl": "B1",
+"def": "A jacket and trousers made from the same cloth.",
+"ex": "He wears a suit to work.",
+"m": {
+"tr": "takım elbise",
+"es": "traje",
+"pt": "terno",
+"de": "Anzug",
+"ru": "костюм",
+"uk": "костюм"
+},
+"d": {
+"tr": "Aynı kumaştan ceket ve pantolon.",
+"es": "Chaqueta y pantalón de la misma tela.",
+"pt": "Paletó e calça do mesmo tecido.",
+"de": "Jacke und Hose aus demselben Stoff.",
+"ru": "Пиджак и брюки из одной ткани.",
+"uk": "Піджак і штани з однієї тканини."
+},
+"e": "🤵",
+"c": "clothes"
+},
+{
+"id": "b1-tie",
+"w": "tie",
+"ipa": "taɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "A long piece of cloth men wear around the neck with a shirt.",
+"ex": "You don't need a tie for the interview.",
+"m": {
+"tr": "kravat",
+"es": "corbata",
+"pt": "gravata",
+"de": "Krawatte",
+"ru": "галстук",
+"uk": "краватка"
+},
+"d": {
+"tr": "Erkeklerin gömlekle boyunlarına taktığı uzun kumaş.",
+"es": "Tela larga que se lleva al cuello con camisa.",
+"pt": "Tecido longo usado no pescoço com camisa.",
+"de": "Langes Stoffband, das man mit Hemd um den Hals trägt.",
+"ru": "Длинная полоса ткани на шее с рубашкой.",
+"uk": "Довга смужка тканини на шиї із сорочкою."
+},
+"e": "👔",
+"c": "clothes"
+},
+{
+"id": "b1-sleeve",
+"w": "sleeve",
+"ipa": "sliv",
+"pos": "n",
+"lvl": "B1",
+"def": "The part of a shirt or coat that covers your arm.",
+"ex": "The sleeves are too long.",
+"m": {
+"tr": "kol (giysi)",
+"es": "manga",
+"pt": "manga",
+"de": "Ärmel",
+"ru": "рукав",
+"uk": "рукав"
+},
+"d": {
+"tr": "Gömleğin ya da paltonun kolunu örten kısmı.",
+"es": "La parte de la camisa que cubre el brazo.",
+"pt": "A parte da camisa que cobre o braço.",
+"de": "Der Teil des Hemdes, der den Arm bedeckt.",
+"ru": "Часть рубашки, закрывающая руку.",
+"uk": "Частина сорочки, що закриває руку."
+},
+"e": "🧥",
+"c": "clothes"
+},
+{
+"id": "b1-fashionable",
+"w": "fashionable",
+"ipa": "ˈfæʃ.ən.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Popular now, in the latest style.",
+"ex": "She always wears fashionable clothes.",
+"m": {
+"tr": "moda olan",
+"es": "de moda",
+"pt": "na moda",
+"de": "modisch",
+"ru": "модный",
+"uk": "модний"
+},
+"d": {
+"tr": "Şu an popüler, en son tarzda.",
+"es": "Popular ahora, del estilo más nuevo.",
+"pt": "Popular agora, no estilo mais recente.",
+"de": "Gerade beliebt, im neuesten Stil.",
+"ru": "Популярный сейчас, по последней моде.",
+"uk": "Популярний зараз, за останньою модою."
+},
+"e": "💃",
+"c": "clothes"
+},
+{
+"id": "b1-outfit",
+"w": "outfit",
+"ipa": "ˈaʊt.fɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A set of clothes you wear together.",
+"ex": "I love your outfit!",
+"m": {
+"tr": "kıyafet",
+"es": "conjunto",
+"pt": "look, roupa",
+"de": "Outfit",
+"ru": "наряд",
+"uk": "вбрання"
+},
+"d": {
+"tr": "Birlikte giydiğin giysiler.",
+"es": "Ropa que llevas combinada.",
+"pt": "Conjunto de roupas que você usa junto.",
+"de": "Kleidung, die man zusammen trägt.",
+"ru": "Комплект одежды, который носят вместе.",
+"uk": "Комплект одягу, який носять разом."
+},
+"e": "👗",
+"c": "clothes"
+},
+{
+"id": "b1-injury",
+"w": "injury",
+"ipa": "ˈɪn.dʒər.i",
+"pos": "n",
+"lvl": "B1",
+"def": "Damage to your body in an accident.",
+"ex": "He missed the match because of an injury.",
+"m": {
+"tr": "yaralanma, sakatlık",
+"es": "lesión",
+"pt": "lesão",
+"de": "Verletzung",
+"ru": "травма",
+"uk": "травма"
+},
+"d": {
+"tr": "Bir kazada vücudunun zarar görmesi.",
+"es": "Daño al cuerpo en un accidente.",
+"pt": "Dano ao corpo num acidente.",
+"de": "Schaden am Körper durch einen Unfall.",
+"ru": "Повреждение тела в результате несчастного случая.",
+"uk": "Пошкодження тіла внаслідок нещасного випадку."
+},
+"e": "🤕",
+"c": "health"
+},
+{
+"id": "b1-recover",
+"w": "recover",
+"ipa": "rɪˈkʌv.ər",
+"pos": "v",
+"lvl": "B1",
+"def": "To become healthy again after an illness.",
+"ex": "She recovered quickly after the operation.",
+"m": {
+"tr": "iyileşmek",
+"es": "recuperarse",
+"pt": "recuperar-se",
+"de": "sich erholen",
+"ru": "выздоравливать",
+"uk": "одужувати"
+},
+"d": {
+"tr": "Bir hastalıktan sonra yeniden sağlıklı olmak.",
+"es": "Volver a estar sano después de una enfermedad.",
+"pt": "Ficar saudável de novo depois de uma doença.",
+"de": "Nach einer Krankheit wieder gesund werden.",
+"ru": "Снова стать здоровым после болезни.",
+"uk": "Знову стати здоровим після хвороби."
+},
+"e": "🛌",
+"c": "health"
+},
+{
+"id": "b1-diet",
+"w": "diet",
+"ipa": "ˈdaɪ.ət",
+"pos": "n",
+"lvl": "B1",
+"def": "The food you usually eat.",
+"ex": "A healthy diet has lots of vegetables.",
+"m": {
+"tr": "beslenme düzeni, diyet",
+"es": "dieta",
+"pt": "dieta",
+"de": "Ernährung",
+"ru": "рацион, диета",
+"uk": "раціон, дієта"
+},
+"d": {
+"tr": "Genelde yediğin yiyecekler.",
+"es": "La comida que sueles comer.",
+"pt": "A comida que você costuma comer.",
+"de": "Das Essen, das man gewöhnlich isst.",
+"ru": "Еда, которую обычно ешь.",
+"uk": "Їжа, яку зазвичай їси."
+},
+"e": "🥗",
+"c": "health"
+},
+{
+"id": "b1-fit",
+"w": "fit",
+"ipa": "fɪt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Healthy and strong because you exercise.",
+"ex": "He runs every day to stay fit.",
+"m": {
+"tr": "formda",
+"es": "en forma",
+"pt": "em forma",
+"de": "fit",
+"ru": "в хорошей форме",
+"uk": "у гарній формі"
+},
+"d": {
+"tr": "Spor yaptığı için sağlıklı ve güçlü.",
+"es": "Sano y fuerte porque haces ejercicio.",
+"pt": "Saudável e forte porque se exercita.",
+"de": "Gesund und stark durch Sport.",
+"ru": "Здоровый и сильный благодаря спорту.",
+"uk": "Здоровий і сильний завдяки спорту."
+},
+"e": "🏃",
+"c": "health"
+},
+{
+"id": "b1-cure",
+"w": "cure",
+"ipa": "kjʊr",
+"pos": "v",
+"lvl": "B1",
+"def": "To make an ill person healthy again.",
+"ex": "This medicine can cure the infection.",
+"m": {
+"tr": "tedavi edip iyileştirmek",
+"es": "curar",
+"pt": "curar",
+"de": "heilen",
+"ru": "вылечить",
+"uk": "вилікувати"
+},
+"d": {
+"tr": "Hasta birini yeniden sağlıklı yapmak.",
+"es": "Hacer que un enfermo vuelva a estar sano.",
+"pt": "Fazer um doente ficar saudável de novo.",
+"de": "Einen Kranken wieder gesund machen.",
+"ru": "Сделать больного снова здоровым.",
+"uk": "Зробити хворого знову здоровим."
+},
+"e": "💉",
+"c": "health"
+},
+{
+"id": "b1-subject",
+"w": "subject",
+"ipa": "ˈsʌb.dʒɪkt",
+"pos": "n",
+"lvl": "B1",
+"def": "Something you study at school, like maths or history.",
+"ex": "My favourite subject is biology.",
+"m": {
+"tr": "ders (konu)",
+"es": "asignatura",
+"pt": "matéria",
+"de": "Schulfach",
+"ru": "предмет (школьный)",
+"uk": "предмет (шкільний)"
+},
+"d": {
+"tr": "Okulda okuduğun matematik ya da tarih gibi alan.",
+"es": "Lo que estudias en la escuela, como mates o historia.",
+"pt": "O que você estuda na escola, como matemática ou história.",
+"de": "Etwas, das man in der Schule lernt, wie Mathe.",
+"ru": "То, что изучаешь в школе, например математика.",
+"uk": "Те, що вивчаєш у школі, наприклад математика."
+},
+"e": "📘",
+"c": "school"
+},
+{
+"id": "b1-grade",
+"w": "grade",
+"ipa": "ɡreɪd",
+"pos": "n",
+"lvl": "B1",
+"def": "A mark that shows how good your work is.",
+"ex": "She got a good grade in the exam.",
+"m": {
+"tr": "not",
+"es": "nota",
+"pt": "nota",
+"de": "Note",
+"ru": "оценка",
+"uk": "оцінка"
+},
+"d": {
+"tr": "Çalışmanın ne kadar iyi olduğunu gösteren not.",
+"es": "Nota que muestra lo bueno que es tu trabajo.",
+"pt": "Nota que mostra o quanto seu trabalho é bom.",
+"de": "Zeichen, wie gut deine Arbeit ist.",
+"ru": "Отметка, показывающая качество работы.",
+"uk": "Позначка, що показує якість роботи."
+},
+"e": "🅰️",
+"c": "school"
+},
+{
+"id": "b1-term",
+"w": "term",
+"ipa": "tɜrm",
+"pos": "n",
+"lvl": "B1",
+"def": "One of the periods the school year is divided into.",
+"ex": "The new term starts in September.",
+"m": {
+"tr": "dönem (okul)",
+"es": "trimestre",
+"pt": "período letivo",
+"de": "Halbjahr, Trimester",
+"ru": "четверть, семестр",
+"uk": "чверть, семестр"
+},
+"d": {
+"tr": "Okul yılının bölündüğü dönemlerden biri.",
+"es": "Uno de los periodos en que se divide el curso.",
+"pt": "Um dos períodos em que o ano escolar se divide.",
+"de": "Einer der Abschnitte des Schuljahres.",
+"ru": "Один из периодов учебного года.",
+"uk": "Один із періодів навчального року."
+},
+"e": "🍂",
+"c": "school"
+},
+{
+"id": "b1-revise",
+"w": "revise",
+"ipa": "rɪˈvaɪz",
+"pos": "v",
+"lvl": "B1",
+"def": "To study again what you learned before an exam.",
+"ex": "I need to revise for my test.",
+"m": {
+"tr": "sınava tekrar çalışmak",
+"es": "repasar",
+"pt": "revisar a matéria",
+"de": "wiederholen (lernen)",
+"ru": "повторять материал",
+"uk": "повторювати матеріал"
+},
+"d": {
+"tr": "Sınavdan önce öğrendiklerini yeniden çalışmak.",
+"es": "Estudiar otra vez lo aprendido antes de un examen.",
+"pt": "Estudar de novo o que aprendeu antes de uma prova.",
+"de": "Vor einer Prüfung das Gelernte wiederholen.",
+"ru": "Повторять выученное перед экзаменом.",
+"uk": "Повторювати вивчене перед іспитом."
+},
+"e": "📖",
+"c": "school"
+},
+{
+"id": "b1-tidy",
+"w": "tidy",
+"ipa": "ˈtaɪ.di",
+"pos": "adj",
+"lvl": "B1",
+"def": "Neat, with everything in its place.",
+"ex": "Keep your room tidy.",
+"m": {
+"tr": "derli toplu",
+"es": "ordenado",
+"pt": "arrumado",
+"de": "ordentlich",
+"ru": "опрятный, убранный",
+"uk": "охайний, прибраний"
+},
+"d": {
+"tr": "Her şeyi yerinde olan, düzenli.",
+"es": "Ordenado, con todo en su sitio.",
+"pt": "Arrumado, com tudo no lugar.",
+"de": "Ordentlich, alles an seinem Platz.",
+"ru": "Аккуратный, всё на своих местах.",
+"uk": "Охайний, усе на своїх місцях."
+},
+"e": "🧹",
+"c": "home"
+},
+{
+"id": "b1-messy",
+"w": "messy",
+"ipa": "ˈmes.i",
+"pos": "adj",
+"lvl": "B1",
+"def": "Untidy and dirty.",
+"ex": "The kitchen is messy after the party.",
+"m": {
+"tr": "dağınık",
+"es": "desordenado",
+"pt": "bagunçado",
+"de": "unordentlich",
+"ru": "неубранный",
+"uk": "безладний"
+},
+"d": {
+"tr": "Dağınık ve kirli.",
+"es": "Desordenado y sucio.",
+"pt": "Bagunçado e sujo.",
+"de": "Unordentlich und schmutzig.",
+"ru": "Неопрятный и грязный.",
+"uk": "Неохайний і брудний."
+},
+"e": "🌪️",
+"c": "home"
+},
+{
+"id": "b1-garage",
+"w": "garage",
+"ipa": "ɡəˈrɑʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "A building where you keep a car.",
+"ex": "Dad parks the car in the garage.",
+"m": {
+"tr": "garaj",
+"es": "garaje",
+"pt": "garagem",
+"de": "Garage",
+"ru": "гараж",
+"uk": "гараж"
+},
+"d": {
+"tr": "Arabanın durduğu yapı.",
+"es": "Edificio donde guardas el coche.",
+"pt": "Lugar onde você guarda o carro.",
+"de": "Gebäude, in dem man ein Auto abstellt.",
+"ru": "Помещение, где держат машину.",
+"uk": "Приміщення, де тримають машину."
+},
+"e": "🚘",
+"c": "home"
+},
+{
+"id": "b1-attic",
+"w": "attic",
+"ipa": "ˈæt.ɪk",
+"pos": "n",
+"lvl": "B1",
+"def": "The room or space under the roof of a house.",
+"ex": "Old toys are in the attic.",
+"m": {
+"tr": "çatı katı",
+"es": "desván",
+"pt": "sótão",
+"de": "Dachboden",
+"ru": "чердак",
+"uk": "горище"
+},
+"d": {
+"tr": "Evin çatısının altındaki oda ya da alan.",
+"es": "La habitación bajo el tejado de una casa.",
+"pt": "O cômodo sob o telhado de uma casa.",
+"de": "Der Raum unter dem Dach eines Hauses.",
+"ru": "Помещение под крышей дома.",
+"uk": "Приміщення під дахом будинку."
+},
+"e": "🏚️",
+"c": "home"
+},
+{
+"id": "b1-basement",
+"w": "basement",
+"ipa": "ˈbeɪs.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "The rooms below the ground floor of a building.",
+"ex": "The washing machine is in the basement.",
+"m": {
+"tr": "bodrum",
+"es": "sótano",
+"pt": "porão",
+"de": "Keller",
+"ru": "подвал",
+"uk": "підвал"
+},
+"d": {
+"tr": "Bir binanın zemin katının altındaki odalar.",
+"es": "Las habitaciones bajo la planta baja.",
+"pt": "Os cômodos abaixo do térreo.",
+"de": "Die Räume unter dem Erdgeschoss.",
+"ru": "Помещения ниже первого этажа.",
+"uk": "Приміщення нижче першого поверху."
+},
+"e": "🔦",
+"c": "home"
+},
+{
+"id": "b1-stepmother",
+"w": "stepmother",
+"ipa": "ˈstepˌmʌð.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "The woman who is married to your father but is not your mother.",
+"ex": "My stepmother is very kind.",
+"m": {
+"tr": "üvey anne",
+"es": "madrastra",
+"pt": "madrasta",
+"de": "Stiefmutter",
+"ru": "мачеха",
+"uk": "мачуха"
+},
+"d": {
+"tr": "Babanla evli olan ama annen olmayan kadın.",
+"es": "La mujer casada con tu padre que no es tu madre.",
+"pt": "A mulher casada com seu pai que não é sua mãe.",
+"de": "Frau, die mit deinem Vater verheiratet, aber nicht deine Mutter ist.",
+"ru": "Жена отца, которая не является твоей матерью.",
+"uk": "Дружина батька, яка не є твоєю матір'ю."
+},
+"e": "👩‍👦",
+"c": "family"
+},
+{
+"id": "b1-in-laws",
+"w": "in-laws",
+"ipa": "ˈɪn.lɔz",
+"pos": "n",
+"lvl": "B1",
+"def": "The parents and family of your husband or wife.",
+"ex": "We visit my in-laws every Sunday.",
+"m": {
+"tr": "kayınpeder ve kayınvalide, dünürler",
+"es": "suegros",
+"pt": "sogros",
+"de": "Schwiegereltern",
+"ru": "родственники мужа или жены",
+"uk": "родичі чоловіка чи дружини"
+},
+"d": {
+"tr": "Kocanın ya da karının anne babası ve ailesi.",
+"es": "Los padres y la familia de tu pareja.",
+"pt": "Os pais e a família do seu cônjuge.",
+"de": "Eltern und Familie deines Ehepartners.",
+"ru": "Родители и семья супруга.",
+"uk": "Батьки й родина подружжя."
+},
+"e": "👪",
+"c": "family"
+},
+{
+"id": "b1-forecast",
+"w": "forecast",
+"ipa": "ˈfɔr.kæst",
+"pos": "n",
+"lvl": "B1",
+"def": "A report about what the weather will be like.",
+"ex": "The forecast says it will rain tomorrow.",
+"m": {
+"tr": "hava tahmini",
+"es": "pronóstico",
+"pt": "previsão do tempo",
+"de": "Wettervorhersage",
+"ru": "прогноз погоды",
+"uk": "прогноз погоди"
+},
+"d": {
+"tr": "Havanın nasıl olacağına dair rapor.",
+"es": "Informe de cómo será el tiempo.",
+"pt": "Relatório de como será o tempo.",
+"de": "Bericht, wie das Wetter wird.",
+"ru": "Сообщение о том, какой будет погода.",
+"uk": "Повідомлення про те, якою буде погода."
+},
+"e": "📺",
+"c": "weather"
+},
+{
+"id": "b1-freezing",
+"w": "freezing",
+"ipa": "ˈfri.zɪŋ",
+"pos": "adj",
+"lvl": "B1",
+"def": "Extremely cold.",
+"ex": "It's freezing outside — wear a hat.",
+"m": {
+"tr": "buz gibi, dondurucu",
+"es": "helador",
+"pt": "congelante",
+"de": "eiskalt",
+"ru": "очень холодный",
+"uk": "дуже холодний"
+},
+"d": {
+"tr": "Aşırı soğuk.",
+"es": "Muy, muy frío.",
+"pt": "Muito, muito frio.",
+"de": "Äußerst kalt.",
+"ru": "Ужасно холодный.",
+"uk": "Страшенно холодний."
+},
+"e": "🥶",
+"c": "weather"
+},
+{
+"id": "b1-destination",
+"w": "destination",
+"ipa": "ˌdes.təˈneɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "The place you are travelling to.",
+"ex": "We reached our destination at midnight.",
+"m": {
+"tr": "varış yeri",
+"es": "destino",
+"pt": "destino",
+"de": "Reiseziel",
+"ru": "место назначения",
+"uk": "пункт призначення"
+},
+"d": {
+"tr": "Gitmekte olduğun yer.",
+"es": "El lugar al que viajas.",
+"pt": "O lugar para onde você viaja.",
+"de": "Der Ort, zu dem man reist.",
+"ru": "Место, куда едешь.",
+"uk": "Місце, куди їдеш."
+},
+"e": "📍",
+"c": "travel"
+},
+{
+"id": "b1-abroad",
+"w": "abroad",
+"ipa": "əˈbrɔd",
+"pos": "adv",
+"lvl": "B1",
+"def": "In or to another country.",
+"ex": "She wants to study abroad.",
+"m": {
+"tr": "yurt dışında",
+"es": "en el extranjero",
+"pt": "no exterior",
+"de": "im Ausland",
+"ru": "за границей",
+"uk": "за кордоном"
+},
+"d": {
+"tr": "Başka bir ülkede ya da başka bir ülkeye.",
+"es": "En otro país o hacia otro país.",
+"pt": "Em outro país ou para outro país.",
+"de": "In einem anderen Land.",
+"ru": "В другой стране или в другую страну.",
+"uk": "В іншій країні чи до іншої країни."
+},
+"e": "🌐",
+"c": "travel"
+},
+{
+"id": "b1-bargain",
+"w": "bargain",
+"ipa": "ˈbɑr.ɡən",
+"pos": "n",
+"lvl": "B1",
+"def": "Something you buy for a lower price than usual.",
+"ex": "This coat was a real bargain.",
+"m": {
+"tr": "kelepir",
+"es": "ganga",
+"pt": "pechincha",
+"de": "Schnäppchen",
+"ru": "выгодная покупка",
+"uk": "вигідна покупка"
+},
+"d": {
+"tr": "Normalden düşük fiyata aldığın şey.",
+"es": "Algo que compras más barato de lo normal.",
+"pt": "Algo que você compra mais barato que o normal.",
+"de": "Etwas, das man billiger als sonst kauft.",
+"ru": "То, что купил дешевле обычного.",
+"uk": "Те, що купив дешевше, ніж зазвичай."
+},
+"e": "🛍️",
+"c": "shopping"
+},
+{
+"id": "b1-refund",
+"w": "refund",
+"ipa": "ˈri.fʌnd",
+"pos": "n",
+"lvl": "B1",
+"def": "Money that a shop gives back to you.",
+"ex": "I took the shoes back and got a refund.",
+"m": {
+"tr": "para iadesi",
+"es": "reembolso",
+"pt": "reembolso",
+"de": "Rückerstattung",
+"ru": "возврат денег",
+"uk": "повернення грошей"
+},
+"d": {
+"tr": "Bir mağazanın sana geri verdiği para.",
+"es": "Dinero que una tienda te devuelve.",
+"pt": "Dinheiro que uma loja te devolve.",
+"de": "Geld, das ein Geschäft zurückgibt.",
+"ru": "Деньги, которые магазин возвращает тебе.",
+"uk": "Гроші, які магазин повертає тобі."
+},
+"e": "💸",
+"c": "shopping"
 }
 ]

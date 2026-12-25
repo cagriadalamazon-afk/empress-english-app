@@ -8368,5 +8368,248 @@
 },
 "e": "🧑‍🚒",
 "c": "jobs"
+},
+{
+"id": "a2-monkey",
+"w": "monkey",
+"ipa": "ˈmʌŋ.ki",
+"pos": "n",
+"lvl": "A2",
+"def": "A clever animal with a long tail that climbs trees.",
+"ex": "The monkey is eating a banana.",
+"m": {
+"tr": "maymun",
+"es": "mono",
+"pt": "macaco",
+"de": "Affe",
+"ru": "обезьяна",
+"uk": "мавпа"
+},
+"d": {
+"tr": "Ağaçlara tırmanan, uzun kuyruklu akıllı hayvan.",
+"es": "Animal listo de cola larga que trepa árboles.",
+"pt": "Animal esperto de cauda longa que sobe em árvores.",
+"de": "Kluges Tier mit langem Schwanz, das auf Bäume klettert.",
+"ru": "Умное животное с длинным хвостом, лазающее по деревьям.",
+"uk": "Розумна тварина з довгим хвостом, що лазить по деревах."
+},
+"e": "🐒",
+"c": "animals"
+},
+{
+"id": "a2-elephant",
+"w": "elephant",
+"ipa": "ˈel.ə.fənt",
+"pos": "n",
+"lvl": "A2",
+"def": "A very large grey animal with a long nose.",
+"ex": "Elephants live in Africa and Asia.",
+"m": {
+"tr": "fil",
+"es": "elefante",
+"pt": "elefante",
+"de": "Elefant",
+"ru": "слон",
+"uk": "слон"
+},
+"d": {
+"tr": "Uzun burunlu, çok büyük gri hayvan.",
+"es": "Animal gris muy grande con una nariz larga.",
+"pt": "Animal cinza muito grande com nariz comprido.",
+"de": "Sehr großes graues Tier mit langem Rüssel.",
+"ru": "Очень большое серое животное с длинным хоботом.",
+"uk": "Дуже велика сіра тварина з довгим хоботом."
+},
+"e": "🐘",
+"c": "animals"
+},
+{
+"id": "a2-tiger",
+"w": "tiger",
+"ipa": "ˈtaɪ.ɡər",
+"pos": "n",
+"lvl": "A2",
+"def": "A large wild cat with orange and black stripes.",
+"ex": "The tiger is a dangerous animal.",
+"m": {
+"tr": "kaplan",
+"es": "tigre",
+"pt": "tigre",
+"de": "Tiger",
+"ru": "тигр",
+"uk": "тигр"
+},
+"d": {
+"tr": "Turuncu ve siyah çizgili büyük, vahşi kedi.",
+"es": "Gran felino salvaje con rayas naranjas y negras.",
+"pt": "Grande felino selvagem com listras laranja e pretas.",
+"de": "Große Wildkatze mit orange-schwarzen Streifen.",
+"ru": "Большая дикая кошка с оранжево-чёрными полосами.",
+"uk": "Велика дика кішка з помаранчево-чорними смугами."
+},
+"e": "🐅",
+"c": "animals"
+},
+{
+"id": "a2-snake",
+"w": "snake",
+"ipa": "sneɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A long animal with no legs.",
+"ex": "There was a snake in the garden.",
+"m": {
+"tr": "yılan",
+"es": "serpiente",
+"pt": "cobra",
+"de": "Schlange",
+"ru": "змея",
+"uk": "змія"
+},
+"d": {
+"tr": "Bacakları olmayan uzun hayvan.",
+"es": "Animal largo sin patas.",
+"pt": "Animal comprido sem patas.",
+"de": "Langes Tier ohne Beine.",
+"ru": "Длинное животное без ног.",
+"uk": "Довга тварина без ніг."
+},
+"e": "🐍",
+"c": "animals"
+},
+{
+"id": "a2-spider",
+"w": "spider",
+"ipa": "ˈspaɪ.dər",
+"pos": "n",
+"lvl": "A2",
+"def": "A small animal with eight legs.",
+"ex": "I'm afraid of spiders.",
+"m": {
+"tr": "örümcek",
+"es": "araña",
+"pt": "aranha",
+"de": "Spinne",
+"ru": "паук",
+"uk": "павук"
+},
+"d": {
+"tr": "Sekiz bacaklı küçük hayvan.",
+"es": "Animal pequeño con ocho patas.",
+"pt": "Animal pequeno com oito patas.",
+"de": "Kleines Tier mit acht Beinen.",
+"ru": "Маленькое животное с восемью ногами.",
+"uk": "Маленька тварина з вісьмома ногами."
+},
+"e": "🕷️",
+"c": "animals"
+},
+{
+"id": "a2-zoo",
+"w": "zoo",
+"ipa": "zu",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where people can see wild animals.",
+"ex": "We took the kids to the zoo.",
+"m": {
+"tr": "hayvanat bahçesi",
+"es": "zoológico",
+"pt": "zoológico",
+"de": "Zoo",
+"ru": "зоопарк",
+"uk": "зоопарк"
+},
+"d": {
+"tr": "İnsanların vahşi hayvanları görebildiği yer.",
+"es": "Lugar donde ves animales salvajes.",
+"pt": "Lugar onde se veem animais selvagens.",
+"de": "Ort, an dem man wilde Tiere sehen kann.",
+"ru": "Место, где можно увидеть диких животных.",
+"uk": "Місце, де можна побачити диких тварин."
+},
+"e": "🦓",
+"c": "animals"
+},
+{
+"id": "a2-knee",
+"w": "knee",
+"ipa": "ni",
+"pos": "n",
+"lvl": "A2",
+"def": "The joint in the middle of your leg.",
+"ex": "I hurt my knee playing football.",
+"m": {
+"tr": "diz",
+"es": "rodilla",
+"pt": "joelho",
+"de": "Knie",
+"ru": "колено",
+"uk": "коліно"
+},
+"d": {
+"tr": "Bacağının ortasındaki eklem.",
+"es": "La articulación en medio de la pierna.",
+"pt": "A articulação no meio da perna.",
+"de": "Das Gelenk in der Mitte des Beins.",
+"ru": "Сустав посередине ноги.",
+"uk": "Суглоб посередині ноги."
+},
+"e": "🦵",
+"c": "body"
+},
+{
+"id": "a2-heart",
+"w": "heart",
+"ipa": "hɑrt",
+"pos": "n",
+"lvl": "A2",
+"def": "The organ that pumps blood around your body.",
+"ex": "Exercise is good for your heart.",
+"m": {
+"tr": "kalp",
+"es": "corazón",
+"pt": "coração",
+"de": "Herz",
+"ru": "сердце",
+"uk": "серце"
+},
+"d": {
+"tr": "Kanı vücuduna pompalayan organ.",
+"es": "El órgano que bombea la sangre por el cuerpo.",
+"pt": "O órgão que bombeia o sangue pelo corpo.",
+"de": "Das Organ, das Blut durch den Körper pumpt.",
+"ru": "Орган, который качает кровь по телу.",
+"uk": "Орган, що качає кров тілом."
+},
+"e": "❤️",
+"c": "body"
+},
+{
+"id": "a2-skin",
+"w": "skin",
+"ipa": "skɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "The outer cover of your body.",
+"ex": "Use sun cream to protect your skin.",
+"m": {
+"tr": "cilt, deri",
+"es": "piel",
+"pt": "pele",
+"de": "Haut",
+"ru": "кожа",
+"uk": "шкіра"
+},
+"d": {
+"tr": "Vücudunun dış örtüsü.",
+"es": "La capa exterior del cuerpo.",
+"pt": "A camada externa do corpo.",
+"de": "Die äußere Hülle des Körpers.",
+"ru": "Наружный покров тела.",
+"uk": "Зовнішній покрив тіла."
+},
+"e": "🖐️",
+"c": "body"
 }
 ]

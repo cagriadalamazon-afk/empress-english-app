@@ -2482,5 +2482,518 @@
 },
 "e": "🩻",
 "c": "jobs"
+},
+{
+"id": "b2-endangered",
+"w": "endangered",
+"ipa": "ɪnˈdeɪn.dʒərd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Likely to disappear from the world soon.",
+"ex": "Pandas are an endangered species.",
+"m": {
+"tr": "nesli tükenmekte olan",
+"es": "en peligro de extinción",
+"pt": "ameaçado de extinção",
+"de": "vom Aussterben bedroht",
+"ru": "находящийся под угрозой исчезновения",
+"uk": "зникаючий"
+},
+"d": {
+"tr": "Yakında dünyadan yok olabilecek.",
+"es": "Que puede desaparecer pronto del mundo.",
+"pt": "Que pode desaparecer do mundo em breve.",
+"de": "Bald von der Erde verschwunden sein könnend.",
+"ru": "Который может скоро исчезнуть с Земли.",
+"uk": "Який може скоро зникнути з Землі."
+},
+"e": "🐼",
+"c": "animals"
+},
+{
+"id": "b2-predator",
+"w": "predator",
+"ipa": "ˈpred.ə.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "An animal that hunts and eats other animals.",
+"ex": "The shark is a dangerous predator.",
+"m": {
+"tr": "yırtıcı hayvan",
+"es": "depredador",
+"pt": "predador",
+"de": "Raubtier",
+"ru": "хищник",
+"uk": "хижак"
+},
+"d": {
+"tr": "Başka hayvanları avlayıp yiyen hayvan.",
+"es": "Animal que caza y come a otros animales.",
+"pt": "Animal que caça e come outros animais.",
+"de": "Tier, das andere Tiere jagt und frisst.",
+"ru": "Животное, которое охотится на других.",
+"uk": "Тварина, що полює на інших."
+},
+"e": "🦈",
+"c": "animals"
+},
+{
+"id": "b2-meanwhile",
+"w": "meanwhile",
+"ipa": "ˈmin.waɪl",
+"pos": "adv",
+"lvl": "B2",
+"def": "At the same time as something else happens.",
+"ex": "I cooked dinner; meanwhile, she set the table.",
+"m": {
+"tr": "bu arada",
+"es": "mientras tanto",
+"pt": "enquanto isso",
+"de": "inzwischen",
+"ru": "тем временем",
+"uk": "тим часом"
+},
+"d": {
+"tr": "Başka bir şey olurken aynı anda.",
+"es": "Al mismo tiempo que pasa otra cosa.",
+"pt": "Ao mesmo tempo em que outra coisa acontece.",
+"de": "Zur gleichen Zeit, während etwas anderes passiert.",
+"ru": "В то же время, пока происходит другое.",
+"uk": "У той самий час, поки відбувається інше."
+},
+"e": "🔀",
+"c": "time"
+},
+{
+"id": "b2-temporary",
+"w": "temporary",
+"ipa": "ˈtem.pə.rer.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Lasting only for a short time.",
+"ex": "This is only a temporary job.",
+"m": {
+"tr": "geçici",
+"es": "temporal",
+"pt": "temporário",
+"de": "vorübergehend",
+"ru": "временный",
+"uk": "тимчасовий"
+},
+"d": {
+"tr": "Sadece kısa bir süre devam eden.",
+"es": "Que dura solo poco tiempo.",
+"pt": "Que dura só pouco tempo.",
+"de": "Nur kurze Zeit dauernd.",
+"ru": "Длящийся лишь короткое время.",
+"uk": "Що триває лише короткий час."
+},
+"e": "⌛",
+"c": "time"
+},
+{
+"id": "b2-permanent",
+"w": "permanent",
+"ipa": "ˈpɜr.mə.nənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Lasting for a very long time or forever.",
+"ex": "She got a permanent job at the bank.",
+"m": {
+"tr": "kalıcı",
+"es": "permanente",
+"pt": "permanente",
+"de": "dauerhaft",
+"ru": "постоянный",
+"uk": "постійний"
+},
+"d": {
+"tr": "Çok uzun süre ya da sonsuza kadar süren.",
+"es": "Que dura mucho tiempo o para siempre.",
+"pt": "Que dura muito tempo ou para sempre.",
+"de": "Sehr lange oder für immer dauernd.",
+"ru": "Длящийся очень долго или всегда.",
+"uk": "Що триває дуже довго або завжди."
+},
+"e": "🗿",
+"c": "time"
+},
+{
+"id": "b2-spine",
+"w": "spine",
+"ipa": "spaɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "The line of bones down the middle of your back.",
+"ex": "Sitting badly can hurt your spine.",
+"m": {
+"tr": "omurga",
+"es": "columna vertebral",
+"pt": "coluna vertebral",
+"de": "Wirbelsäule",
+"ru": "позвоночник",
+"uk": "хребет"
+},
+"d": {
+"tr": "Sırtının ortasından aşağı inen kemik dizisi.",
+"es": "La fila de huesos en el centro de la espalda.",
+"pt": "A fileira de ossos no meio das costas.",
+"de": "Die Knochenreihe in der Mitte des Rückens.",
+"ru": "Ряд костей посередине спины.",
+"uk": "Ряд кісток посередині спини."
+},
+"e": "🦴",
+"c": "body"
+},
+{
+"id": "b2-lungs",
+"w": "lungs",
+"ipa": "lʌŋz",
+"pos": "n",
+"lvl": "B2",
+"def": "The two organs in your chest that you breathe with.",
+"ex": "Smoking damages your lungs.",
+"m": {
+"tr": "akciğerler",
+"es": "pulmones",
+"pt": "pulmões",
+"de": "Lunge",
+"ru": "лёгкие",
+"uk": "легені"
+},
+"d": {
+"tr": "Göğsünde nefes almanı sağlayan iki organ.",
+"es": "Los dos órganos del pecho con los que respiras.",
+"pt": "Os dois órgãos do peito com que você respira.",
+"de": "Die zwei Organe in der Brust zum Atmen.",
+"ru": "Два органа в груди, которыми дышат.",
+"uk": "Два органи в грудях, якими дихають."
+},
+"e": "🫁",
+"c": "body"
+},
+{
+"id": "b2-pedestrian",
+"w": "pedestrian",
+"ipa": "pəˈdes.tri.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who is walking, not driving.",
+"ex": "This street is only for pedestrians.",
+"m": {
+"tr": "yaya",
+"es": "peatón",
+"pt": "pedestre",
+"de": "Fußgänger",
+"ru": "пешеход",
+"uk": "пішохід"
+},
+"d": {
+"tr": "Araba kullanmayıp yürüyen kişi.",
+"es": "Persona que va andando, no conduciendo.",
+"pt": "Pessoa que está andando, não dirigindo.",
+"de": "Person, die zu Fuß geht.",
+"ru": "Человек, идущий пешком.",
+"uk": "Людина, що йде пішки."
+},
+"e": "🚶‍♀️",
+"c": "transport"
+},
+{
+"id": "b2-toll",
+"w": "toll",
+"ipa": "toʊl",
+"pos": "n",
+"lvl": "B2",
+"def": "Money you pay to use a road or bridge.",
+"ex": "There is a toll on the bridge.",
+"m": {
+"tr": "geçiş ücreti",
+"es": "peaje",
+"pt": "pedágio",
+"de": "Maut",
+"ru": "плата за проезд",
+"uk": "плата за проїзд"
+},
+"d": {
+"tr": "Bir yolu ya da köprüyü kullanmak için ödediğin para.",
+"es": "Dinero que pagas por usar una carretera o puente.",
+"pt": "Dinheiro pago para usar uma estrada ou ponte.",
+"de": "Geld für die Nutzung einer Straße oder Brücke.",
+"ru": "Деньги за пользование дорогой или мостом.",
+"uk": "Гроші за користування дорогою чи мостом."
+},
+"e": "🛂",
+"c": "transport"
+},
+{
+"id": "b2-casual",
+"w": "casual",
+"ipa": "ˈkæʒ.u.əl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Relaxed and comfortable, not for special occasions.",
+"ex": "We wear casual clothes on Fridays.",
+"m": {
+"tr": "günlük, rahat",
+"es": "informal",
+"pt": "casual",
+"de": "lässig",
+"ru": "повседневный",
+"uk": "повсякденний"
+},
+"d": {
+"tr": "Rahat ve özel durumlar için olmayan.",
+"es": "Cómodo y relajado, no para ocasiones especiales.",
+"pt": "Confortável, não para ocasiões especiais.",
+"de": "Bequem, nicht für besondere Anlässe.",
+"ru": "Удобный, не для особых случаев.",
+"uk": "Зручний, не для особливих випадків."
+},
+"e": "👕",
+"c": "clothes"
+},
+{
+"id": "b2-formal",
+"w": "formal",
+"ipa": "ˈfɔr.məl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Right for serious or official events.",
+"ex": "The wedding invitation says formal dress.",
+"m": {
+"tr": "resmi",
+"es": "formal",
+"pt": "formal",
+"de": "förmlich",
+"ru": "официальный",
+"uk": "офіційний"
+},
+"d": {
+"tr": "Ciddi ya da resmî etkinliklere uygun.",
+"es": "Adecuado para eventos serios u oficiales.",
+"pt": "Adequado para eventos sérios ou oficiais.",
+"de": "Passend für ernste oder offizielle Anlässe.",
+"ru": "Подходящий для серьёзных или официальных событий.",
+"uk": "Придатний для серйозних чи офіційних подій."
+},
+"e": "🎩",
+"c": "clothes"
+},
+{
+"id": "b2-treatment",
+"w": "treatment",
+"ipa": "ˈtrit.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "The care a doctor gives to make you better.",
+"ex": "She is having treatment for her back.",
+"m": {
+"tr": "tedavi",
+"es": "tratamiento",
+"pt": "tratamento",
+"de": "Behandlung",
+"ru": "лечение",
+"uk": "лікування"
+},
+"d": {
+"tr": "Doktorun seni iyileştirmek için verdiği bakım.",
+"es": "El cuidado que da un médico para curarte.",
+"pt": "O cuidado que um médico dá para você melhorar.",
+"de": "Die Pflege, die ein Arzt gibt, damit es dir besser geht.",
+"ru": "Помощь врача, чтобы ты поправился.",
+"uk": "Допомога лікаря, щоб ти одужав."
+},
+"e": "🏥",
+"c": "health"
+},
+{
+"id": "b2-wellbeing",
+"w": "wellbeing",
+"ipa": "ˌwelˈbi.ɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Feeling healthy and happy.",
+"ex": "Sleep is important for your wellbeing.",
+"m": {
+"tr": "esenlik, iyi oluş",
+"es": "bienestar",
+"pt": "bem-estar",
+"de": "Wohlbefinden",
+"ru": "благополучие, самочувствие",
+"uk": "добробут, самопочуття"
+},
+"d": {
+"tr": "Sağlıklı ve mutlu hissetmek.",
+"es": "Sentirse sano y feliz.",
+"pt": "Sentir-se saudável e feliz.",
+"de": "Sich gesund und glücklich fühlen.",
+"ru": "Ощущение здоровья и счастья.",
+"uk": "Відчуття здоров'я й щастя."
+},
+"e": "🌿",
+"c": "health"
+},
+{
+"id": "b2-assignment",
+"w": "assignment",
+"ipa": "əˈsaɪn.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A piece of work a teacher gives you to do.",
+"ex": "The assignment is due on Monday.",
+"m": {
+"tr": "ödev (proje)",
+"es": "tarea, trabajo",
+"pt": "trabalho escolar",
+"de": "Aufgabe",
+"ru": "задание",
+"uk": "завдання"
+},
+"d": {
+"tr": "Öğretmenin yapman için verdiği çalışma.",
+"es": "Trabajo que te pone el profesor.",
+"pt": "Trabalho que o professor passa para você.",
+"de": "Arbeit, die der Lehrer aufgibt.",
+"ru": "Работа, которую задаёт учитель.",
+"uk": "Робота, яку задає вчитель."
+},
+"e": "📝",
+"c": "school"
+},
+{
+"id": "b2-lecture",
+"w": "lecture",
+"ipa": "ˈlek.tʃər",
+"pos": "n",
+"lvl": "B2",
+"def": "A long talk to students about a subject.",
+"ex": "The lecture starts at nine.",
+"m": {
+"tr": "ders (konferans)",
+"es": "clase magistral",
+"pt": "palestra, aula",
+"de": "Vorlesung",
+"ru": "лекция",
+"uk": "лекція"
+},
+"d": {
+"tr": "Öğrencilere bir konuda yapılan uzun konuşma.",
+"es": "Charla larga a estudiantes sobre un tema.",
+"pt": "Fala longa para alunos sobre um assunto.",
+"de": "Langer Vortrag vor Studenten über ein Thema.",
+"ru": "Долгий рассказ студентам по предмету.",
+"uk": "Довга розповідь студентам із предмета."
+},
+"e": "🎙️",
+"c": "school"
+},
+{
+"id": "b2-persuasive",
+"w": "persuasive",
+"ipa": "pərˈsweɪ.sɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Good at making people agree with you.",
+"ex": "She made a persuasive argument.",
+"m": {
+"tr": "ikna edici",
+"es": "persuasivo",
+"pt": "persuasivo",
+"de": "überzeugend",
+"ru": "убедительный",
+"uk": "переконливий"
+},
+"d": {
+"tr": "İnsanları seninle aynı fikre getirmekte başarılı.",
+"es": "Bueno para que la gente esté de acuerdo contigo.",
+"pt": "Bom em fazer as pessoas concordarem com você.",
+"de": "Gut darin, andere zu überzeugen.",
+"ru": "Умеющий убеждать людей.",
+"uk": "Здатний переконувати людей."
+},
+"e": "🗣️",
+"c": "communication"
+},
+{
+"id": "b2-sibling",
+"w": "sibling",
+"ipa": "ˈsɪb.lɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "A brother or sister.",
+"ex": "I have three siblings.",
+"m": {
+"tr": "kardeş",
+"es": "hermano o hermana",
+"pt": "irmão ou irmã",
+"de": "Geschwister",
+"ru": "брат или сестра",
+"uk": "брат чи сестра"
+},
+"d": {
+"tr": "Erkek ya da kız kardeş.",
+"es": "Un hermano o una hermana.",
+"pt": "Um irmão ou uma irmã.",
+"de": "Ein Bruder oder eine Schwester.",
+"ru": "Ребёнок тех же родителей, брат или сестра.",
+"uk": "Дитина тих самих батьків, брат чи сестра."
+},
+"e": "👫",
+"c": "family"
+},
+{
+"id": "b2-drizzle",
+"w": "drizzle",
+"ipa": "ˈdrɪz.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "Light rain with very small drops.",
+"ex": "There was a light drizzle all morning.",
+"m": {
+"tr": "çisenti",
+"es": "llovizna",
+"pt": "garoa",
+"de": "Nieselregen",
+"ru": "морось",
+"uk": "мряка"
+},
+"d": {
+"tr": "Çok küçük damlalı hafif yağmur.",
+"es": "Lluvia suave de gotas muy pequeñas.",
+"pt": "Chuva fraca de gotas muito pequenas.",
+"de": "Leichter Regen mit sehr kleinen Tropfen.",
+"ru": "Лёгкий дождь с мелкими каплями.",
+"uk": "Легкий дощ із дрібними краплями."
+},
+"e": "🌦️",
+"c": "weather"
+},
+{
+"id": "b2-accommodation",
+"w": "accommodation",
+"ipa": "əˌkɑm.əˈdeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A place to stay, like a hotel or flat.",
+"ex": "The price includes flights and accommodation.",
+"m": {
+"tr": "konaklama",
+"es": "alojamiento",
+"pt": "hospedagem",
+"de": "Unterkunft",
+"ru": "жильё (для проживания)",
+"uk": "житло (для проживання)"
+},
+"d": {
+"tr": "Otel ya da daire gibi kalınacak yer.",
+"es": "Lugar donde alojarse, como un hotel.",
+"pt": "Lugar para ficar, como hotel ou apartamento.",
+"de": "Ort zum Übernachten, wie ein Hotel.",
+"ru": "Место, где остановиться, например отель.",
+"uk": "Місце, де зупинитися, наприклад готель."
+},
+"e": "🏨",
+"c": "travel"
 }
 ]

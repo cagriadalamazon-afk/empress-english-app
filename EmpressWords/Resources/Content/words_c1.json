@@ -3319,5 +3319,167 @@
 },
 "e": "🧵",
 "c": "furniture"
+},
+{
+"id": "c1-simultaneously",
+"w": "simultaneously",
+"ipa": "ˌsaɪ.məlˈteɪ.ni.əs.li",
+"pos": "adv",
+"lvl": "C1",
+"def": "At exactly the same time.",
+"ex": "Two phones rang simultaneously.",
+"m": {
+"tr": "eş zamanlı olarak",
+"es": "simultáneamente",
+"pt": "simultaneamente",
+"de": "gleichzeitig",
+"ru": "одновременно",
+"uk": "одночасно"
+},
+"d": {
+"tr": "Tam olarak aynı anda.",
+"es": "Exactamente al mismo tiempo.",
+"pt": "Exatamente ao mesmo tempo.",
+"de": "Genau zur selben Zeit.",
+"ru": "Ровно в одно и то же время.",
+"uk": "Рівно в один і той самий час."
+},
+"e": "🎭",
+"c": "time"
+},
+{
+"id": "c1-articulate",
+"w": "articulate",
+"ipa": "ɑrˈtɪk.jə.lət",
+"pos": "adj",
+"lvl": "C1",
+"def": "Able to express ideas clearly in words.",
+"ex": "She is an articulate speaker.",
+"m": {
+"tr": "derdini iyi anlatan",
+"es": "elocuente, claro",
+"pt": "que se expressa bem",
+"de": "ausdrucksstark",
+"ru": "чётко выражающий мысли",
+"uk": "чітко висловлює думки"
+},
+"d": {
+"tr": "Fikirlerini kelimelerle açıkça ifade edebilen.",
+"es": "Capaz de expresar ideas con claridad.",
+"pt": "Capaz de expressar ideias com clareza.",
+"de": "Fähig, Gedanken klar auszudrücken.",
+"ru": "Умеющий ясно выражать мысли словами.",
+"uk": "Здатний ясно висловлювати думки словами."
+},
+"e": "🎤",
+"c": "communication"
+},
+{
+"id": "c1-convey",
+"w": "convey",
+"ipa": "kənˈveɪ",
+"pos": "v",
+"lvl": "C1",
+"def": "To make ideas or feelings known to someone.",
+"ex": "It's hard to convey emotion in an email.",
+"m": {
+"tr": "aktarmak, iletmek",
+"es": "transmitir",
+"pt": "transmitir",
+"de": "vermitteln",
+"ru": "передавать (смысл)",
+"uk": "передавати (зміст)"
+},
+"d": {
+"tr": "Fikirleri ya da duyguları birine iletmek.",
+"es": "Hacer saber a alguien ideas o sentimientos.",
+"pt": "Fazer alguém conhecer ideias ou sentimentos.",
+"de": "Gedanken oder Gefühle jemandem vermitteln.",
+"ru": "Донести мысли или чувства до кого-то.",
+"uk": "Донести думки чи почуття до когось."
+},
+"e": "📨",
+"c": "communication"
+},
+{
+"id": "c1-rapport",
+"w": "rapport",
+"ipa": "ræˈpɔr",
+"pos": "n",
+"lvl": "C1",
+"def": "A friendly relationship where people understand each other.",
+"ex": "A good teacher builds rapport with students.",
+"m": {
+"tr": "yakın ilişki, uyum",
+"es": "buena relación",
+"pt": "boa relação, sintonia",
+"de": "guter Draht",
+"ru": "взаимопонимание",
+"uk": "порозуміння"
+},
+"d": {
+"tr": "İnsanların birbirini anladığı dostça ilişki.",
+"es": "Relación amistosa en la que la gente se entiende.",
+"pt": "Relação amigável em que as pessoas se entendem.",
+"de": "Freundliche Beziehung mit gegenseitigem Verständnis.",
+"ru": "Дружеские отношения с взаимопониманием.",
+"uk": "Дружні стосунки з порозумінням."
+},
+"e": "🤝",
+"c": "communication"
+},
+{
+"id": "c1-concise",
+"w": "concise",
+"ipa": "kənˈsaɪs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Short and clear, with no extra words.",
+"ex": "Keep your answers concise.",
+"m": {
+"tr": "özlü, kısa ve net",
+"es": "conciso",
+"pt": "conciso",
+"de": "knapp, prägnant",
+"ru": "краткий, сжатый",
+"uk": "стислий, лаконічний"
+},
+"d": {
+"tr": "Fazla kelimesi olmayan, kısa ve net.",
+"es": "Corto y claro, sin palabras de más.",
+"pt": "Curto e claro, sem palavras a mais.",
+"de": "Kurz und klar, ohne überflüssige Wörter.",
+"ru": "Краткий и ясный, без лишних слов.",
+"uk": "Короткий і ясний, без зайвих слів."
+},
+"e": "✂️",
+"c": "communication"
+},
+{
+"id": "c1-digress",
+"w": "digress",
+"ipa": "daɪˈɡres",
+"pos": "v",
+"lvl": "C1",
+"def": "To start talking about something not connected to the main subject.",
+"ex": "Sorry, I digress — back to the plan.",
+"m": {
+"tr": "konudan sapmak",
+"es": "desviarse del tema",
+"pt": "fugir do assunto",
+"de": "abschweifen",
+"ru": "отклоняться от темы",
+"uk": "відхилятися від теми"
+},
+"d": {
+"tr": "Ana konuyla ilgisi olmayan bir şeyden bahsetmeye başlamak.",
+"es": "Empezar a hablar de algo que no es el tema.",
+"pt": "Começar a falar de algo fora do assunto.",
+"de": "Vom Hauptthema abkommen.",
+"ru": "Начать говорить о чём-то не по теме.",
+"uk": "Почати говорити про щось не за темою."
+},
+"e": "↪️",
+"c": "communication"
 }
 ]
