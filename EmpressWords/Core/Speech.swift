@@ -34,8 +34,6 @@ final class Voice: NSObject, ObservableObject {
             guard current == self.request else { return }
             AudioSessionConfigurator.configure()
             try? AVAudioSession.sharedInstance().setActive(true)
-            // Make sure sound goes to the loudspeaker, not the earpiece, after the microphone was used.
-            try? AVAudioSession.sharedInstance().overrideOutputAudioPort(.speaker)
             let utterance = AVSpeechUtterance(string: text)
             utterance.voice = Self.bestVoice
             let base = Double(AVSpeechUtteranceDefaultSpeechRate) * 0.92
