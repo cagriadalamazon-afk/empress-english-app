@@ -20,7 +20,13 @@ workflows:
         # Codemagic counts from 1; GitHub already used build numbers up to 14.
         BUILD_OFFSET: 100
     triggering:
-      events: []   # manual start only (Start new build), to save free minutes
+      # Every push to main builds and uploads to TestFlight automatically.
+      events:
+        - push
+      branch_patterns:
+        - pattern: main
+          include: true
+      cancel_previous_builds: true
     scripts:
       - name: Check word and text files
         script: |
