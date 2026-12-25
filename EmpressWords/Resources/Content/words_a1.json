@@ -12094,5 +12094,734 @@
 },
 "e": "😔",
 "c": "everyday"
+},
+{
+"id": "a1-ship",
+"w": "ship",
+"ipa": "ʃɪp",
+"pos": "n",
+"lvl": "A1",
+"def": "A very big boat that carries people or things.",
+"ex": "The ship crossed the ocean.",
+"m": {
+"tr": "gemi",
+"es": "barco grande, buque",
+"pt": "navio",
+"de": "Schiff",
+"ru": "корабль",
+"uk": "корабель"
+},
+"d": {
+"tr": "İnsan ya da yük taşıyan çok büyük tekne.",
+"es": "Barco muy grande que lleva personas o cosas.",
+"pt": "Barco muito grande que leva pessoas ou coisas.",
+"de": "Sehr großes Boot für Menschen oder Waren.",
+"ru": "Очень большое судно для людей или грузов.",
+"uk": "Дуже велике судно для людей чи вантажів."
+},
+"e": "🚢",
+"c": "transport"
+},
+{
+"id": "a1-lorry",
+"w": "lorry",
+"ipa": "ˈlɔr.i",
+"pos": "n",
+"lvl": "A1",
+"def": "A big vehicle that carries goods.",
+"ex": "A lorry is blocking the road.",
+"m": {
+"tr": "kamyon",
+"es": "camión",
+"pt": "caminhão",
+"de": "Lastwagen",
+"ru": "грузовик",
+"uk": "вантажівка"
+},
+"d": {
+"tr": "Mal taşıyan büyük araç.",
+"es": "Vehículo grande que lleva mercancías.",
+"pt": "Veículo grande que leva mercadorias.",
+"de": "Großes Fahrzeug für Waren.",
+"ru": "Большая машина для грузов.",
+"uk": "Велика машина для вантажів."
+},
+"e": "🚚",
+"c": "transport"
+},
+{
+"id": "a1-van",
+"w": "van",
+"ipa": "væn",
+"pos": "n",
+"lvl": "A1",
+"def": "A vehicle bigger than a car for carrying things.",
+"ex": "The builder has a white van.",
+"m": {
+"tr": "minibüs, kamyonet",
+"es": "furgoneta",
+"pt": "van",
+"de": "Lieferwagen",
+"ru": "фургон",
+"uk": "фургон"
+},
+"d": {
+"tr": "Eşya taşımak için arabadan büyük araç.",
+"es": "Vehículo más grande que un coche para llevar cosas.",
+"pt": "Veículo maior que um carro para levar coisas.",
+"de": "Fahrzeug, größer als ein Auto, für Dinge.",
+"ru": "Машина больше легковой для перевозки вещей.",
+"uk": "Машина більша за легкову для перевезення речей."
+},
+"e": "🚐",
+"c": "transport"
+},
+{
+"id": "a1-bus-driver",
+"w": "bus driver",
+"ipa": "ˈbʌs ˌdraɪ.vər",
+"pos": "n",
+"lvl": "A1",
+"def": "A person whose job is to drive a bus.",
+"ex": "The bus driver said good morning.",
+"m": {
+"tr": "otobüs şoförü",
+"es": "conductor de autobús",
+"pt": "motorista de ônibus",
+"de": "Busfahrer",
+"ru": "водитель автобуса",
+"uk": "водій автобуса"
+},
+"d": {
+"tr": "İşi otobüs sürmek olan kişi.",
+"es": "Persona cuyo trabajo es conducir un autobús.",
+"pt": "Pessoa cujo trabalho é dirigir ônibus.",
+"de": "Person, die beruflich Bus fährt.",
+"ru": "Человек, который водит автобус.",
+"uk": "Людина, що водить автобус."
+},
+"e": "🚌",
+"c": "transport"
+},
+{
+"id": "a1-underground",
+"w": "underground",
+"ipa": "ˈʌn.dər.ɡraʊnd",
+"pos": "n",
+"lvl": "A1",
+"def": "A train system that runs under a city.",
+"ex": "I take the underground to work.",
+"m": {
+"tr": "metro",
+"es": "metro",
+"pt": "metrô",
+"de": "U-Bahn",
+"ru": "метро",
+"uk": "метро"
+},
+"d": {
+"tr": "Şehrin altında çalışan tren sistemi.",
+"es": "Tren que circula bajo la ciudad.",
+"pt": "Trem que circula debaixo da cidade.",
+"de": "Zugsystem unter der Stadt.",
+"ru": "Поезда, которые ходят под городом.",
+"uk": "Поїзди, що ходять під містом."
+},
+"e": "🚇",
+"c": "transport"
+},
+{
+"id": "a1-helicopter",
+"w": "helicopter",
+"ipa": "ˈhel.ɪˌkɑp.tər",
+"pos": "n",
+"lvl": "A1",
+"def": "An aircraft with long blades on top that turn.",
+"ex": "The helicopter landed on the hospital roof.",
+"m": {
+"tr": "helikopter",
+"es": "helicóptero",
+"pt": "helicóptero",
+"de": "Hubschrauber",
+"ru": "вертолёт",
+"uk": "гелікоптер"
+},
+"d": {
+"tr": "Üstünde dönen uzun pervaneleri olan hava aracı.",
+"es": "Aeronave con aspas largas arriba que giran.",
+"pt": "Aeronave com hélices compridas em cima que giram.",
+"de": "Luftfahrzeug mit langen Rotorblättern oben.",
+"ru": "Летательный аппарат с винтом сверху.",
+"uk": "Літальний апарат із гвинтом зверху."
+},
+"e": "🚁",
+"c": "transport"
+},
+{
+"id": "a1-ride",
+"w": "ride",
+"ipa": "raɪd",
+"pos": "v",
+"lvl": "A1",
+"def": "To sit on a bike or horse and make it move.",
+"ex": "I ride my bike to school.",
+"m": {
+"tr": "binmek, sürmek (bisiklet)",
+"es": "montar",
+"pt": "andar de (bicicleta)",
+"de": "fahren (Rad), reiten",
+"ru": "ехать (на велосипеде), кататься",
+"uk": "їздити (на велосипеді), кататися"
+},
+"d": {
+"tr": "Bisiklete ya da ata oturup hareket ettirmek.",
+"es": "Ir sentado en una bici o un caballo.",
+"pt": "Ir sentado numa bicicleta ou cavalo.",
+"de": "Auf Rad oder Pferd sitzen und es bewegen.",
+"ru": "Ехать верхом или на велосипеде.",
+"uk": "Їхати верхи чи на велосипеді."
+},
+"e": "🚲",
+"c": "transport"
+},
+{
+"id": "a1-fly",
+"w": "fly",
+"ipa": "flaɪ",
+"pos": "v",
+"lvl": "A1",
+"def": "To travel by plane.",
+"ex": "We fly to Istanbul tomorrow.",
+"m": {
+"tr": "uçmak",
+"es": "volar",
+"pt": "voar",
+"de": "fliegen",
+"ru": "лететь",
+"uk": "летіти"
+},
+"d": {
+"tr": "Uçakla seyahat etmek.",
+"es": "Viajar en avión.",
+"pt": "Viajar de avião.",
+"de": "Mit dem Flugzeug reisen.",
+"ru": "Путешествовать самолётом.",
+"uk": "Подорожувати літаком."
+},
+"e": "🛫",
+"c": "transport"
+},
+{
+"id": "a1-wheel",
+"w": "wheel",
+"ipa": "wil",
+"pos": "n",
+"lvl": "A1",
+"def": "A round thing that turns under a car or bike.",
+"ex": "A car has four wheels.",
+"m": {
+"tr": "tekerlek",
+"es": "rueda",
+"pt": "roda",
+"de": "Rad",
+"ru": "колесо",
+"uk": "колесо"
+},
+"d": {
+"tr": "Arabanın ya da bisikletin altında dönen yuvarlak parça.",
+"es": "Pieza redonda que gira bajo un coche o bici.",
+"pt": "Peça redonda que gira sob um carro ou bicicleta.",
+"de": "Rundes Teil, das sich unter Auto oder Rad dreht.",
+"ru": "Круглая деталь, что крутится под машиной.",
+"uk": "Кругла деталь, що крутиться під машиною."
+},
+"e": "☸️",
+"c": "transport"
+},
+{
+"id": "a1-scooter",
+"w": "scooter",
+"ipa": "ˈsku.tər",
+"pos": "n",
+"lvl": "A1",
+"def": "A small vehicle with two wheels that you stand on.",
+"ex": "My son goes to school on his scooter.",
+"m": {
+"tr": "scooter, trotinet",
+"es": "patinete",
+"pt": "patinete",
+"de": "Roller",
+"ru": "самокат",
+"uk": "самокат"
+},
+"d": {
+"tr": "Üzerinde ayakta durduğun iki tekerlekli küçük araç.",
+"es": "Vehículo pequeño de dos ruedas en el que vas de pie.",
+"pt": "Veículo pequeno de duas rodas em que se fica de pé.",
+"de": "Kleines Fahrzeug mit zwei Rädern zum Stehen.",
+"ru": "Маленький двухколёсный транспорт, на котором стоят.",
+"uk": "Малий двоколісний транспорт, на якому стоять."
+},
+"e": "🛴",
+"c": "transport"
+},
+{
+"id": "a1-sail",
+"w": "sail",
+"ipa": "seɪl",
+"pos": "v",
+"lvl": "A1",
+"def": "To travel on water in a boat.",
+"ex": "We sailed to a small island.",
+"m": {
+"tr": "yelkenle gitmek",
+"es": "navegar",
+"pt": "velejar",
+"de": "segeln",
+"ru": "плыть под парусом",
+"uk": "плисти під вітрилом"
+},
+"d": {
+"tr": "Teknede su üzerinde yolculuk etmek.",
+"es": "Viajar por el agua en barco.",
+"pt": "Viajar pela água de barco.",
+"de": "Mit einem Boot auf dem Wasser fahren.",
+"ru": "Путешествовать по воде на лодке.",
+"uk": "Подорожувати водою на човні."
+},
+"e": "⛵",
+"c": "transport"
+},
+{
+"id": "a1-railway",
+"w": "railway",
+"ipa": "ˈreɪl.weɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "The metal track that trains run on.",
+"ex": "Don't walk on the railway.",
+"m": {
+"tr": "demiryolu",
+"es": "vía del tren",
+"pt": "ferrovia",
+"de": "Eisenbahn, Gleis",
+"ru": "железная дорога",
+"uk": "залізниця"
+},
+"d": {
+"tr": "Trenlerin üzerinde gittiği metal yol.",
+"es": "La vía metálica por la que van los trenes.",
+"pt": "Os trilhos de metal por onde passam os trens.",
+"de": "Metallgleis, auf dem Züge fahren.",
+"ru": "Металлический путь для поездов.",
+"uk": "Металева колія для поїздів."
+},
+"e": "🛤️",
+"c": "transport"
+},
+{
+"id": "a1-on-foot",
+"w": "on foot",
+"ipa": "ˌɑn ˈfʊt",
+"pos": "phr",
+"lvl": "A1",
+"def": "Walking, not using a vehicle.",
+"ex": "I go to work on foot.",
+"m": {
+"tr": "yürüyerek",
+"es": "a pie",
+"pt": "a pé",
+"de": "zu Fuß",
+"ru": "пешком",
+"uk": "пішки"
+},
+"d": {
+"tr": "Araç kullanmadan yürüyerek.",
+"es": "Caminando, sin vehículo.",
+"pt": "Andando, sem veículo.",
+"de": "Gehend, ohne Fahrzeug.",
+"ru": "Идя ногами, без транспорта.",
+"uk": "Ідучи ногами, без транспорту."
+},
+"e": "🚶",
+"c": "transport"
+},
+{
+"id": "a1-ice",
+"w": "ice",
+"ipa": "aɪs",
+"pos": "n",
+"lvl": "A1",
+"def": "Water that is so cold that it is hard.",
+"ex": "There is ice on the road.",
+"m": {
+"tr": "buz",
+"es": "hielo",
+"pt": "gelo",
+"de": "Eis",
+"ru": "лёд",
+"uk": "лід"
+},
+"d": {
+"tr": "Çok soğuk olduğu için sertleşmiş su.",
+"es": "Agua tan fría que está dura.",
+"pt": "Água tão fria que fica dura.",
+"de": "Wasser, das vor Kälte hart ist.",
+"ru": "Вода, затвердевшая от холода.",
+"uk": "Вода, що затверділа від холоду."
+},
+"e": "🧊",
+"c": "weather"
+},
+{
+"id": "a1-warm",
+"w": "warm",
+"ipa": "wɔrm",
+"pos": "adj",
+"lvl": "A1",
+"def": "A little hot, in a nice way.",
+"ex": "It's warm today, let's go out.",
+"m": {
+"tr": "ılık",
+"es": "templado, cálido",
+"pt": "morno, quente",
+"de": "warm",
+"ru": "тёплый",
+"uk": "теплий"
+},
+"d": {
+"tr": "Hoş bir şekilde biraz sıcak.",
+"es": "Un poco caliente, de forma agradable.",
+"pt": "Um pouco quente, de forma agradável.",
+"de": "Angenehm leicht heiß.",
+"ru": "Немного горячий, приятно.",
+"uk": "Трохи гарячий, приємно."
+},
+"e": "🌡️",
+"c": "weather"
+},
+{
+"id": "a1-cool",
+"w": "cool",
+"ipa": "kul",
+"pos": "adj",
+"lvl": "A1",
+"def": "A little cold, in a nice way.",
+"ex": "The evening is cool and quiet.",
+"m": {
+"tr": "serin",
+"es": "fresco",
+"pt": "fresco",
+"de": "kühl",
+"ru": "прохладный",
+"uk": "прохолодний"
+},
+"d": {
+"tr": "Hoş bir şekilde biraz soğuk.",
+"es": "Un poco frío, de forma agradable.",
+"pt": "Um pouco frio, de forma agradável.",
+"de": "Angenehm leicht kalt.",
+"ru": "Немного холодный, приятно.",
+"uk": "Трохи холодний, приємно."
+},
+"e": "🍃",
+"c": "weather"
+},
+{
+"id": "a1-wet",
+"w": "wet",
+"ipa": "wet",
+"pos": "adj",
+"lvl": "A1",
+"def": "Covered with water.",
+"ex": "My shoes are wet from the rain.",
+"m": {
+"tr": "ıslak",
+"es": "mojado",
+"pt": "molhado",
+"de": "nass",
+"ru": "мокрый",
+"uk": "мокрий"
+},
+"d": {
+"tr": "Suyla kaplı.",
+"es": "Cubierto de agua.",
+"pt": "Coberto de água.",
+"de": "Mit Wasser bedeckt.",
+"ru": "Покрытый водой.",
+"uk": "Вкритий водою."
+},
+"e": "💦",
+"c": "weather"
+},
+{
+"id": "a1-dry",
+"w": "dry",
+"ipa": "draɪ",
+"pos": "adj",
+"lvl": "A1",
+"def": "With no water or rain.",
+"ex": "The weather is dry this week.",
+"m": {
+"tr": "kuru",
+"es": "seco",
+"pt": "seco",
+"de": "trocken",
+"ru": "сухой",
+"uk": "сухий"
+},
+"d": {
+"tr": "Su ya da yağmur olmayan.",
+"es": "Sin agua ni lluvia.",
+"pt": "Sem água nem chuva.",
+"de": "Ohne Wasser oder Regen.",
+"ru": "Без воды и дождя.",
+"uk": "Без води й дощу."
+},
+"e": "🏜️",
+"c": "weather"
+},
+{
+"id": "a1-snowman",
+"w": "snowman",
+"ipa": "ˈsnoʊ.mæn",
+"pos": "n",
+"lvl": "A1",
+"def": "A figure of a person made of snow.",
+"ex": "The children made a big snowman.",
+"m": {
+"tr": "kardan adam",
+"es": "muñeco de nieve",
+"pt": "boneco de neve",
+"de": "Schneemann",
+"ru": "снеговик",
+"uk": "сніговик"
+},
+"d": {
+"tr": "Kardan yapılmış insan şekli.",
+"es": "Figura de persona hecha de nieve.",
+"pt": "Figura de pessoa feita de neve.",
+"de": "Figur eines Menschen aus Schnee.",
+"ru": "Фигура человека из снега.",
+"uk": "Фігура людини зі снігу."
+},
+"e": "⛄",
+"c": "weather"
+},
+{
+"id": "a1-sunshine",
+"w": "sunshine",
+"ipa": "ˈsʌn.ʃaɪn",
+"pos": "n",
+"lvl": "A1",
+"def": "The light and heat of the sun.",
+"ex": "We sat in the sunshine.",
+"m": {
+"tr": "güneş ışığı",
+"es": "luz del sol",
+"pt": "luz do sol",
+"de": "Sonnenschein",
+"ru": "солнечный свет",
+"uk": "сонячне світло"
+},
+"d": {
+"tr": "Güneşin ışığı ve sıcaklığı.",
+"es": "La luz y el calor del sol.",
+"pt": "A luz e o calor do sol.",
+"de": "Licht und Wärme der Sonne.",
+"ru": "Свет и тепло солнца.",
+"uk": "Світло й тепло сонця."
+},
+"e": "☀️",
+"c": "weather"
+},
+{
+"id": "a1-puddle",
+"w": "puddle",
+"ipa": "ˈpʌd.əl",
+"pos": "n",
+"lvl": "A1",
+"def": "A small pool of rain water on the ground.",
+"ex": "The boy jumped in the puddle.",
+"m": {
+"tr": "su birikintisi",
+"es": "charco",
+"pt": "poça",
+"de": "Pfütze",
+"ru": "лужа",
+"uk": "калюжа"
+},
+"d": {
+"tr": "Yerde küçük yağmur suyu birikintisi.",
+"es": "Pequeña acumulación de agua de lluvia en el suelo.",
+"pt": "Pequena acumulação de água de chuva no chão.",
+"de": "Kleine Regenwasserlache am Boden.",
+"ru": "Небольшое скопление дождевой воды на земле.",
+"uk": "Невелике скупчення дощової води на землі."
+},
+"e": "🫧",
+"c": "weather"
+},
+{
+"id": "a1-hail",
+"w": "hail",
+"ipa": "heɪl",
+"pos": "n",
+"lvl": "A1",
+"def": "Small balls of ice that fall from the sky.",
+"ex": "The hail broke our car window.",
+"m": {
+"tr": "dolu (yağış)",
+"es": "granizo",
+"pt": "granizo",
+"de": "Hagel",
+"ru": "град",
+"uk": "град"
+},
+"d": {
+"tr": "Gökten düşen küçük buz topları.",
+"es": "Bolitas de hielo que caen del cielo.",
+"pt": "Bolinhas de gelo que caem do céu.",
+"de": "Kleine Eiskugeln, die vom Himmel fallen.",
+"ru": "Маленькие ледяные шарики с неба.",
+"uk": "Маленькі крижані кульки з неба."
+},
+"e": "🌨️",
+"c": "weather"
+},
+{
+"id": "a1-lightning",
+"w": "lightning",
+"ipa": "ˈlaɪt.nɪŋ",
+"pos": "n",
+"lvl": "A1",
+"def": "A bright flash of light in the sky in a storm.",
+"ex": "The lightning hit a tree.",
+"m": {
+"tr": "şimşek",
+"es": "relámpago",
+"pt": "relâmpago",
+"de": "Blitz",
+"ru": "молния",
+"uk": "блискавка"
+},
+"d": {
+"tr": "Fırtınada gökyüzündeki parlak ışık.",
+"es": "Luz brillante en el cielo durante una tormenta.",
+"pt": "Luz forte no céu durante uma tempestade.",
+"de": "Heller Lichtblitz am Himmel bei Gewitter.",
+"ru": "Яркая вспышка в небе во время грозы.",
+"uk": "Яскравий спалах у небі під час грози."
+},
+"e": "⚡",
+"c": "weather"
+},
+{
+"id": "a1-snowy",
+"w": "snowy",
+"ipa": "ˈsnoʊ.i",
+"pos": "adj",
+"lvl": "A1",
+"def": "With a lot of snow.",
+"ex": "It was a snowy day in January.",
+"m": {
+"tr": "karlı",
+"es": "nevado, con nieve",
+"pt": "com neve",
+"de": "schneereich, verschneit",
+"ru": "снежный",
+"uk": "сніжний"
+},
+"d": {
+"tr": "Çok kar olan.",
+"es": "Con mucha nieve.",
+"pt": "Com muita neve.",
+"de": "Mit viel Schnee.",
+"ru": "С большим количеством снега.",
+"uk": "З великою кількістю снігу."
+},
+"e": "🌨️",
+"c": "weather"
+},
+{
+"id": "a1-foggy",
+"w": "foggy",
+"ipa": "ˈfɑɡ.i",
+"pos": "adj",
+"lvl": "A1",
+"def": "With thick cloud near the ground so you can't see far.",
+"ex": "Drive slowly, it's foggy.",
+"m": {
+"tr": "sisli",
+"es": "con niebla",
+"pt": "com neblina",
+"de": "neblig",
+"ru": "туманный",
+"uk": "туманний"
+},
+"d": {
+"tr": "Uzağı göremeyeceğin kadar yere yakın kalın bulut olan.",
+"es": "Con nube espesa cerca del suelo, no se ve lejos.",
+"pt": "Com nuvem espessa perto do chão, não se vê longe.",
+"de": "Mit dichtem Dunst, man sieht nicht weit.",
+"ru": "С густой дымкой, плохо видно вдаль.",
+"uk": "З густою імлою, погано видно вдалину."
+},
+"e": "🌫️",
+"c": "weather"
+},
+{
+"id": "a1-icy",
+"w": "icy",
+"ipa": "ˈaɪ.si",
+"pos": "adj",
+"lvl": "A1",
+"def": "Very cold, or covered with ice.",
+"ex": "Be careful, the road is icy.",
+"m": {
+"tr": "buzlu",
+"es": "con hielo",
+"pt": "gelado, com gelo",
+"de": "eisig, vereist",
+"ru": "ледяной, скользкий",
+"uk": "крижаний, слизький"
+},
+"d": {
+"tr": "Çok soğuk ya da buzla kaplı.",
+"es": "Muy frío o cubierto de hielo.",
+"pt": "Muito frio ou coberto de gelo.",
+"de": "Sehr kalt oder mit Eis bedeckt.",
+"ru": "Очень холодный или покрытый льдом.",
+"uk": "Дуже холодний або вкритий льодом."
+},
+"e": "🥶",
+"c": "weather"
+},
+{
+"id": "a1-blue-sky",
+"w": "blue sky",
+"ipa": "ˌblu ˈskaɪ",
+"pos": "n",
+"lvl": "A1",
+"def": "A sky with no clouds.",
+"ex": "There's a blue sky today, no rain.",
+"m": {
+"tr": "mavi gökyüzü",
+"es": "cielo azul",
+"pt": "céu azul",
+"de": "blauer Himmel",
+"ru": "голубое небо",
+"uk": "блакитне небо"
+},
+"d": {
+"tr": "Bulutsuz gökyüzü.",
+"es": "Cielo sin nubes.",
+"pt": "Céu sem nuvens.",
+"de": "Himmel ohne Wolken.",
+"ru": "Небо без облаков.",
+"uk": "Небо без хмар."
+},
+"e": "🔵",
+"c": "weather"
 }
 ]

@@ -10447,5 +10447,1382 @@
 },
 "e": "📤",
 "c": "onlineSafety"
+},
+{
+"id": "a2-deer",
+"w": "deer",
+"ipa": "dɪr",
+"pos": "n",
+"lvl": "A2",
+"def": "A wild animal that runs fast; the male has horns like branches.",
+"ex": "We saw a deer in the forest.",
+"m": {
+"tr": "geyik",
+"es": "ciervo",
+"pt": "veado",
+"de": "Hirsch, Reh",
+"ru": "олень",
+"uk": "олень"
+},
+"d": {
+"tr": "Hızlı koşan vahşi hayvan; erkeğinin dal gibi boynuzları var.",
+"es": "Animal salvaje rápido; el macho tiene cuernos como ramas.",
+"pt": "Animal selvagem rápido; o macho tem chifres como galhos.",
+"de": "Schnelles Wildtier; das Männchen hat Geweih.",
+"ru": "Быстрое дикое животное, у самца ветвистые рога.",
+"uk": "Швидка дика тварина, у самця гіллясті роги."
+},
+"e": "🦌",
+"c": "animals"
+},
+{
+"id": "a2-camel",
+"w": "camel",
+"ipa": "ˈkæm.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A desert animal with one or two humps on its back.",
+"ex": "You can ride a camel in the desert.",
+"m": {
+"tr": "deve",
+"es": "camello",
+"pt": "camelo",
+"de": "Kamel",
+"ru": "верблюд",
+"uk": "верблюд"
+},
+"d": {
+"tr": "Sırtında bir ya da iki hörgücü olan çöl hayvanı.",
+"es": "Animal del desierto con una o dos jorobas.",
+"pt": "Animal do deserto com uma ou duas corcovas.",
+"de": "Wüstentier mit einem oder zwei Höckern.",
+"ru": "Животное пустыни с одним или двумя горбами.",
+"uk": "Тварина пустелі з одним чи двома горбами."
+},
+"e": "🐫",
+"c": "animals"
+},
+{
+"id": "a2-hamster",
+"w": "hamster",
+"ipa": "ˈhæm.stər",
+"pos": "n",
+"lvl": "A2",
+"def": "A small furry pet that lives in a cage.",
+"ex": "My daughter has a hamster.",
+"m": {
+"tr": "hamster",
+"es": "hámster",
+"pt": "hamster",
+"de": "Hamster",
+"ru": "хомяк",
+"uk": "хом'як"
+},
+"d": {
+"tr": "Kafeste yaşayan küçük tüylü evcil hayvan.",
+"es": "Mascota pequeña y peluda que vive en una jaula.",
+"pt": "Bicho de estimação pequeno e peludo que vive numa gaiola.",
+"de": "Kleines pelziges Haustier im Käfig.",
+"ru": "Маленький пушистый питомец в клетке.",
+"uk": "Маленький пухнастий улюбленець у клітці."
+},
+"e": "🐹",
+"c": "animals"
+},
+{
+"id": "a2-goldfish",
+"w": "goldfish",
+"ipa": "ˈɡoʊld.fɪʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "A small orange fish people keep as a pet.",
+"ex": "The goldfish swims in a bowl.",
+"m": {
+"tr": "japon balığı",
+"es": "pez de colores",
+"pt": "peixe-dourado",
+"de": "Goldfisch",
+"ru": "золотая рыбка",
+"uk": "золота рибка"
+},
+"d": {
+"tr": "İnsanların evde beslediği küçük turuncu balık.",
+"es": "Pez naranja pequeño que se tiene como mascota.",
+"pt": "Peixe pequeno laranja criado como bicho de estimação.",
+"de": "Kleiner orangefarbener Fisch als Haustier.",
+"ru": "Маленькая оранжевая рыбка, домашний питомец.",
+"uk": "Маленька помаранчева рибка, домашній улюбленець."
+},
+"e": "🐠",
+"c": "animals"
+},
+{
+"id": "a2-tail",
+"w": "tail",
+"ipa": "teɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "The long part at the back of an animal's body.",
+"ex": "The dog is wagging its tail.",
+"m": {
+"tr": "kuyruk",
+"es": "cola, rabo",
+"pt": "rabo",
+"de": "Schwanz",
+"ru": "хвост",
+"uk": "хвіст"
+},
+"d": {
+"tr": "Hayvan vücudunun arkasındaki uzun kısım.",
+"es": "La parte larga al final del cuerpo de un animal.",
+"pt": "A parte comprida no fim do corpo de um animal.",
+"de": "Langer Teil am hinteren Ende eines Tieres.",
+"ru": "Длинная часть сзади у животного.",
+"uk": "Довга частина ззаду у тварини."
+},
+"e": "🐕",
+"c": "animals"
+},
+{
+"id": "a2-wing",
+"w": "wing",
+"ipa": "wɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "One of the two parts a bird uses to fly.",
+"ex": "The bird hurt its wing.",
+"m": {
+"tr": "kanat",
+"es": "ala",
+"pt": "asa",
+"de": "Flügel",
+"ru": "крыло",
+"uk": "крило"
+},
+"d": {
+"tr": "Bir kuşun uçmak için kullandığı iki parçadan biri.",
+"es": "Una de las dos partes que usa un pájaro para volar.",
+"pt": "Uma das duas partes que a ave usa para voar.",
+"de": "Einer der zwei Teile, mit denen ein Vogel fliegt.",
+"ru": "Одна из двух частей, которыми птица летает.",
+"uk": "Одна з двох частин, якими птах літає."
+},
+"e": "🪽",
+"c": "animals"
+},
+{
+"id": "a2-feather",
+"w": "feather",
+"ipa": "ˈfeð.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "One of the soft light things that cover a bird.",
+"ex": "I found a white feather in the park.",
+"m": {
+"tr": "tüy (kuş)",
+"es": "pluma",
+"pt": "pena",
+"de": "Feder",
+"ru": "перо",
+"uk": "перо"
+},
+"d": {
+"tr": "Kuşun üstünü kaplayan yumuşak hafif parçalardan biri.",
+"es": "Una de las cosas suaves que cubren a un pájaro.",
+"pt": "Uma das coisas macias que cobrem uma ave.",
+"de": "Eines der weichen Teile, die einen Vogel bedecken.",
+"ru": "Одно из мягких лёгких покрытий птицы.",
+"uk": "Одне з м'яких легких покривів птаха."
+},
+"e": "🪶",
+"c": "animals"
+},
+{
+"id": "a2-fur",
+"w": "fur",
+"ipa": "fɜr",
+"pos": "n",
+"lvl": "A2",
+"def": "The thick soft hair on some animals.",
+"ex": "The cat has soft black fur.",
+"m": {
+"tr": "kürk, post",
+"es": "pelaje",
+"pt": "pelo (de animal)",
+"de": "Fell",
+"ru": "мех, шерсть",
+"uk": "хутро, шерсть"
+},
+"d": {
+"tr": "Bazı hayvanların üstündeki kalın yumuşak kıl.",
+"es": "El pelo espeso y suave de algunos animales.",
+"pt": "O pelo grosso e macio de alguns animais.",
+"de": "Dichtes weiches Haar mancher Tiere.",
+"ru": "Густая мягкая шерсть некоторых животных.",
+"uk": "Густа м'яка шерсть деяких тварин."
+},
+"e": "🐻",
+"c": "animals"
+},
+{
+"id": "a2-paw",
+"w": "paw",
+"ipa": "pɔ",
+"pos": "n",
+"lvl": "A2",
+"def": "The foot of an animal like a cat or dog.",
+"ex": "The dog gave me its paw.",
+"m": {
+"tr": "pati",
+"es": "pata",
+"pt": "pata",
+"de": "Pfote",
+"ru": "лапа",
+"uk": "лапа"
+},
+"d": {
+"tr": "Kedi ya da köpek gibi hayvanların ayağı.",
+"es": "El pie de un animal como un gato o perro.",
+"pt": "O pé de um animal como gato ou cão.",
+"de": "Fuß eines Tieres wie Katze oder Hund.",
+"ru": "Нога животного, как у кошки или собаки.",
+"uk": "Нога тварини, як у кота чи собаки."
+},
+"e": "🐾",
+"c": "animals"
+},
+{
+"id": "a2-cage",
+"w": "cage",
+"ipa": "keɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "A box with metal bars where you keep birds or animals.",
+"ex": "The parrot is in its cage.",
+"m": {
+"tr": "kafes",
+"es": "jaula",
+"pt": "gaiola",
+"de": "Käfig",
+"ru": "клетка",
+"uk": "клітка"
+},
+"d": {
+"tr": "Kuş ya da hayvan tuttuğun metal çubuklu kutu.",
+"es": "Caja con barrotes donde se tienen pájaros o animales.",
+"pt": "Caixa com grades onde se guardam aves ou animais.",
+"de": "Kasten mit Gitterstäben für Vögel oder Tiere.",
+"ru": "Ящик с прутьями для птиц или зверей.",
+"uk": "Ящик із прутами для птахів чи звірів."
+},
+"e": "🪺",
+"c": "animals"
+},
+{
+"id": "a2-farm",
+"w": "farm",
+"ipa": "fɑrm",
+"pos": "n",
+"lvl": "A2",
+"def": "Land and buildings where people keep animals and grow food.",
+"ex": "My uncle has a farm with cows.",
+"m": {
+"tr": "çiftlik",
+"es": "granja",
+"pt": "fazenda",
+"de": "Bauernhof",
+"ru": "ферма",
+"uk": "ферма"
+},
+"d": {
+"tr": "Hayvan beslenen ve yiyecek yetiştirilen arazi ve binalar.",
+"es": "Tierra y edificios donde se crían animales y cultivos.",
+"pt": "Terra e prédios onde se criam animais e plantações.",
+"de": "Land und Gebäude mit Tieren und Feldern.",
+"ru": "Земля и постройки, где держат скот и растят еду.",
+"uk": "Земля й будівлі, де тримають худобу й вирощують їжу."
+},
+"e": "🚜",
+"c": "animals"
+},
+{
+"id": "a2-nest",
+"w": "nest",
+"ipa": "nest",
+"pos": "n",
+"lvl": "A2",
+"def": "The home a bird makes for its eggs.",
+"ex": "There is a nest in that tree.",
+"m": {
+"tr": "yuva (kuş)",
+"es": "nido",
+"pt": "ninho",
+"de": "Nest",
+"ru": "гнездо",
+"uk": "гніздо"
+},
+"d": {
+"tr": "Kuşun yumurtaları için yaptığı ev.",
+"es": "La casa que hace un pájaro para sus huevos.",
+"pt": "A casa que a ave faz para os ovos.",
+"de": "Das Zuhause, das ein Vogel für seine Eier baut.",
+"ru": "Домик, который птица делает для яиц.",
+"uk": "Домівка, яку птах робить для яєць."
+},
+"e": "🪹",
+"c": "animals"
+},
+{
+"id": "a2-penguin",
+"w": "penguin",
+"ipa": "ˈpeŋ.ɡwɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A black and white bird that swims but can't fly.",
+"ex": "Penguins live in very cold places.",
+"m": {
+"tr": "penguen",
+"es": "pingüino",
+"pt": "pinguim",
+"de": "Pinguin",
+"ru": "пингвин",
+"uk": "пінгвін"
+},
+"d": {
+"tr": "Yüzen ama uçamayan siyah beyaz kuş.",
+"es": "Ave blanca y negra que nada pero no vuela.",
+"pt": "Ave preta e branca que nada mas não voa.",
+"de": "Schwarz-weißer Vogel, der schwimmt, aber nicht fliegt.",
+"ru": "Чёрно-белая птица, которая плавает, но не летает.",
+"uk": "Чорно-біла птаха, що плаває, але не літає."
+},
+"e": "🐧",
+"c": "animals"
+},
+{
+"id": "a2-throat",
+"w": "throat",
+"ipa": "θroʊt",
+"pos": "n",
+"lvl": "A2",
+"def": "The inside of your neck, where food goes down.",
+"ex": "I have a sore throat.",
+"m": {
+"tr": "boğaz",
+"es": "garganta",
+"pt": "garganta",
+"de": "Hals (innen), Kehle",
+"ru": "горло",
+"uk": "горло"
+},
+"d": {
+"tr": "Boynunun içi, yiyeceğin indiği yer.",
+"es": "El interior del cuello, por donde baja la comida.",
+"pt": "O interior do pescoço, por onde desce a comida.",
+"de": "Das Innere des Halses, wo das Essen hinunter geht.",
+"ru": "Внутренняя часть шеи, куда идёт еда.",
+"uk": "Внутрішня частина шиї, куди йде їжа."
+},
+"e": "🗣️",
+"c": "body"
+},
+{
+"id": "a2-tooth",
+"w": "tooth",
+"ipa": "tuθ",
+"pos": "n",
+"lvl": "A2",
+"def": "One of the hard white things in your mouth for biting.",
+"ex": "My little brother lost his first tooth.",
+"m": {
+"tr": "diş",
+"es": "diente",
+"pt": "dente",
+"de": "Zahn",
+"ru": "зуб",
+"uk": "зуб"
+},
+"d": {
+"tr": "Ağzında ısırmak için olan sert beyaz şeylerden biri.",
+"es": "Una de las piezas duras y blancas de la boca.",
+"pt": "Uma das peças duras e brancas da boca.",
+"de": "Eines der harten weißen Dinge im Mund zum Beißen.",
+"ru": "Одна из твёрдых белых частей во рту.",
+"uk": "Одна з твердих білих частин у роті."
+},
+"e": "🦷",
+"c": "body"
+},
+{
+"id": "a2-nail",
+"w": "nail",
+"ipa": "neɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "The hard part at the end of your finger or toe.",
+"ex": "She paints her nails red.",
+"m": {
+"tr": "tırnak",
+"es": "uña",
+"pt": "unha",
+"de": "Nagel (Finger)",
+"ru": "ноготь",
+"uk": "ніготь"
+},
+"d": {
+"tr": "Parmağının ucundaki sert kısım.",
+"es": "La parte dura al final del dedo.",
+"pt": "A parte dura na ponta do dedo.",
+"de": "Der harte Teil am Ende des Fingers.",
+"ru": "Твёрдая часть на конце пальца.",
+"uk": "Тверда частина на кінці пальця."
+},
+"e": "💅",
+"c": "body"
+},
+{
+"id": "a2-forehead",
+"w": "forehead",
+"ipa": "ˈfɔr.hed",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of your face above your eyes.",
+"ex": "He touched his forehead; it was hot.",
+"m": {
+"tr": "alın",
+"es": "frente (cara)",
+"pt": "testa",
+"de": "Stirn",
+"ru": "лоб",
+"uk": "лоб"
+},
+"d": {
+"tr": "Yüzünün gözlerinin üstündeki kısmı.",
+"es": "La parte de la cara encima de los ojos.",
+"pt": "A parte do rosto acima dos olhos.",
+"de": "Teil des Gesichts über den Augen.",
+"ru": "Часть лица над глазами.",
+"uk": "Частина обличчя над очима."
+},
+"e": "🤕",
+"c": "body"
+},
+{
+"id": "a2-waist",
+"w": "waist",
+"ipa": "weɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "The middle part of your body, above your hips.",
+"ex": "These trousers are too big at the waist.",
+"m": {
+"tr": "bel",
+"es": "cintura",
+"pt": "cintura",
+"de": "Taille",
+"ru": "талия",
+"uk": "талія"
+},
+"d": {
+"tr": "Vücudunun kalçalarının üstündeki orta kısmı.",
+"es": "La parte media del cuerpo, encima de las caderas.",
+"pt": "A parte do meio do corpo, acima dos quadris.",
+"de": "Mittlerer Teil des Körpers über den Hüften.",
+"ru": "Средняя часть тела над бёдрами.",
+"uk": "Середня частина тіла над стегнами."
+},
+"e": "⌛",
+"c": "body"
+},
+{
+"id": "a2-bottom",
+"w": "bottom",
+"ipa": "ˈbɑt.əm",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of your body you sit on.",
+"ex": "The baby fell on his bottom.",
+"m": {
+"tr": "popo",
+"es": "trasero",
+"pt": "bumbum",
+"de": "Po",
+"ru": "попа",
+"uk": "сідниці"
+},
+"d": {
+"tr": "Vücudunun üzerine oturduğun kısmı.",
+"es": "La parte del cuerpo en la que te sientas.",
+"pt": "A parte do corpo em que você senta.",
+"de": "Der Körperteil, auf dem man sitzt.",
+"ru": "Часть тела, на которой сидят.",
+"uk": "Частина тіла, на якій сидять."
+},
+"e": "🍑",
+"c": "body"
+},
+{
+"id": "a2-palm",
+"w": "palm",
+"ipa": "pɑm",
+"pos": "n",
+"lvl": "A2",
+"def": "The inside part of your hand.",
+"ex": "She held the coin in her palm.",
+"m": {
+"tr": "avuç içi",
+"es": "palma (de la mano)",
+"pt": "palma (da mão)",
+"de": "Handfläche",
+"ru": "ладонь",
+"uk": "долоня"
+},
+"d": {
+"tr": "Elinin iç kısmı.",
+"es": "La parte interior de la mano.",
+"pt": "A parte de dentro da mão.",
+"de": "Die Innenseite der Hand.",
+"ru": "Внутренняя сторона руки.",
+"uk": "Внутрішній бік руки."
+},
+"e": "🤚",
+"c": "body"
+},
+{
+"id": "a2-heel",
+"w": "heel",
+"ipa": "hil",
+"pos": "n",
+"lvl": "A2",
+"def": "The back part of your foot.",
+"ex": "My new shoes hurt my heel.",
+"m": {
+"tr": "topuk",
+"es": "talón",
+"pt": "calcanhar",
+"de": "Ferse",
+"ru": "пятка",
+"uk": "п'ята"
+},
+"d": {
+"tr": "Ayağının arka kısmı.",
+"es": "La parte de atrás del pie.",
+"pt": "A parte de trás do pé.",
+"de": "Der hintere Teil des Fußes.",
+"ru": "Задняя часть стопы.",
+"uk": "Задня частина стопи."
+},
+"e": "🦶",
+"c": "body"
+},
+{
+"id": "a2-eyelash",
+"w": "eyelash",
+"ipa": "ˈaɪ.læʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "One of the small hairs on the edge of your eye.",
+"ex": "She has long eyelashes.",
+"m": {
+"tr": "kirpik",
+"es": "pestaña",
+"pt": "cílio",
+"de": "Wimper",
+"ru": "ресница",
+"uk": "вія"
+},
+"d": {
+"tr": "Gözünün kenarındaki küçük kıllardan biri.",
+"es": "Uno de los pelos pequeños del borde del ojo.",
+"pt": "Um dos pelinhos na borda do olho.",
+"de": "Eines der kleinen Haare am Augenrand.",
+"ru": "Один из маленьких волосков на краю глаза.",
+"uk": "Одна з маленьких волосин на краю ока."
+},
+"e": "👁️",
+"c": "body"
+},
+{
+"id": "a2-jaw",
+"w": "jaw",
+"ipa": "dʒɔ",
+"pos": "n",
+"lvl": "A2",
+"def": "The bones at the bottom of your face that move when you eat.",
+"ex": "He hit his jaw on the table.",
+"m": {
+"tr": "çene",
+"es": "mandíbula",
+"pt": "mandíbula",
+"de": "Kiefer",
+"ru": "челюсть",
+"uk": "щелепа"
+},
+"d": {
+"tr": "Yemek yerken hareket eden yüzün alt kısmındaki kemikler.",
+"es": "Los huesos de abajo de la cara que se mueven al comer.",
+"pt": "Os ossos da parte de baixo do rosto que se mexem ao comer.",
+"de": "Die Knochen unten im Gesicht, die sich beim Essen bewegen.",
+"ru": "Кости внизу лица, двигающиеся при еде.",
+"uk": "Кістки внизу обличчя, що рухаються під час їжі."
+},
+"e": "😬",
+"c": "body"
+},
+{
+"id": "a2-brain",
+"w": "brain",
+"ipa": "breɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "The part inside your head that you think with.",
+"ex": "The brain controls the body.",
+"m": {
+"tr": "beyin",
+"es": "cerebro",
+"pt": "cérebro",
+"de": "Gehirn",
+"ru": "мозг",
+"uk": "мозок"
+},
+"d": {
+"tr": "Kafanın içinde düşünmeni sağlayan organ.",
+"es": "La parte dentro de la cabeza con la que piensas.",
+"pt": "A parte dentro da cabeça com que você pensa.",
+"de": "Der Teil im Kopf, mit dem man denkt.",
+"ru": "Орган в голове, которым думают.",
+"uk": "Орган у голові, яким думають."
+},
+"e": "🧠",
+"c": "body"
+},
+{
+"id": "a2-hip",
+"w": "hip",
+"ipa": "hɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "The part at each side of your body below your waist.",
+"ex": "My grandmother has a bad hip.",
+"m": {
+"tr": "kalça",
+"es": "cadera",
+"pt": "quadril",
+"de": "Hüfte",
+"ru": "бедро (тазобедренный сустав)",
+"uk": "стегно (кульшовий суглоб)"
+},
+"d": {
+"tr": "Vücudunun belinin altında her iki yandaki kısım.",
+"es": "La parte a cada lado del cuerpo bajo la cintura.",
+"pt": "A parte de cada lado do corpo abaixo da cintura.",
+"de": "Der Teil an jeder Seite unter der Taille.",
+"ru": "Часть тела по бокам ниже талии.",
+"uk": "Частина тіла з боків нижче талії."
+},
+"e": "🦴",
+"c": "body"
+},
+{
+"id": "a2-thigh",
+"w": "thigh",
+"ipa": "θaɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "The top part of your leg, above your knee.",
+"ex": "The runner hurt his thigh.",
+"m": {
+"tr": "uyluk",
+"es": "muslo",
+"pt": "coxa",
+"de": "Oberschenkel",
+"ru": "бедро (верх ноги)",
+"uk": "стегно (верх ноги)"
+},
+"d": {
+"tr": "Bacağının dizinin üstündeki kısmı.",
+"es": "La parte de arriba de la pierna, encima de la rodilla.",
+"pt": "A parte de cima da perna, acima do joelho.",
+"de": "Oberer Teil des Beins über dem Knie.",
+"ru": "Верхняя часть ноги выше колена.",
+"uk": "Верхня частина ноги вище коліна."
+},
+"e": "🦵",
+"c": "body"
+},
+{
+"id": "a2-fist",
+"w": "fist",
+"ipa": "fɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "A hand with the fingers closed tightly.",
+"ex": "He hit the table with his fist.",
+"m": {
+"tr": "yumruk",
+"es": "puño",
+"pt": "punho",
+"de": "Faust",
+"ru": "кулак",
+"uk": "кулак"
+},
+"d": {
+"tr": "Parmakları sıkıca kapalı el.",
+"es": "Mano con los dedos muy cerrados.",
+"pt": "Mão com os dedos bem fechados.",
+"de": "Hand mit fest geschlossenen Fingern.",
+"ru": "Рука с крепко сжатыми пальцами.",
+"uk": "Рука з міцно стиснутими пальцями."
+},
+"e": "✊",
+"c": "body"
+},
+{
+"id": "a2-skeleton",
+"w": "skeleton",
+"ipa": "ˈskel.ə.tən",
+"pos": "n",
+"lvl": "A2",
+"def": "All the bones of a body together.",
+"ex": "We saw a dinosaur skeleton in the museum.",
+"m": {
+"tr": "iskelet",
+"es": "esqueleto",
+"pt": "esqueleto",
+"de": "Skelett",
+"ru": "скелет",
+"uk": "скелет"
+},
+"d": {
+"tr": "Bir vücudun bütün kemikleri.",
+"es": "Todos los huesos de un cuerpo juntos.",
+"pt": "Todos os ossos de um corpo juntos.",
+"de": "Alle Knochen eines Körpers zusammen.",
+"ru": "Все кости тела вместе.",
+"uk": "Усі кістки тіла разом."
+},
+"e": "💀",
+"c": "body"
+},
+{
+"id": "a2-sweat",
+"w": "sweat",
+"ipa": "swet",
+"pos": "v",
+"lvl": "A2",
+"def": "To lose water through your skin when you are hot.",
+"ex": "I sweat a lot at the gym.",
+"m": {
+"tr": "terlemek",
+"es": "sudar",
+"pt": "suar",
+"de": "schwitzen",
+"ru": "потеть",
+"uk": "пітніти"
+},
+"d": {
+"tr": "Sıcakken derinden su kaybetmek.",
+"es": "Perder agua por la piel cuando tienes calor.",
+"pt": "Perder água pela pele quando está calor.",
+"de": "Bei Hitze Wasser durch die Haut verlieren.",
+"ru": "Выделять влагу через кожу от жары.",
+"uk": "Виділяти вологу через шкіру від спеки."
+},
+"e": "💧",
+"c": "body"
+},
+{
+"id": "a2-eyelid",
+"w": "eyelid",
+"ipa": "ˈaɪ.lɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "The skin that closes over your eye.",
+"ex": "Close your eyelids and relax.",
+"m": {
+"tr": "göz kapağı",
+"es": "párpado",
+"pt": "pálpebra",
+"de": "Augenlid",
+"ru": "веко",
+"uk": "повіка"
+},
+"d": {
+"tr": "Gözünün üstüne kapanan deri.",
+"es": "La piel que cierra el ojo.",
+"pt": "A pele que fecha o olho.",
+"de": "Haut, die sich über das Auge schließt.",
+"ru": "Кожа, закрывающая глаз.",
+"uk": "Шкіра, що закриває око."
+},
+"e": "😑",
+"c": "body"
+},
+{
+"id": "a2-nostril",
+"w": "nostril",
+"ipa": "ˈnɑs.trəl",
+"pos": "n",
+"lvl": "A2",
+"def": "One of the two holes in your nose.",
+"ex": "Breathe in through your nostrils.",
+"m": {
+"tr": "burun deliği",
+"es": "fosa nasal",
+"pt": "narina",
+"de": "Nasenloch",
+"ru": "ноздря",
+"uk": "ніздря"
+},
+"d": {
+"tr": "Burnundaki iki delikten biri.",
+"es": "Uno de los dos agujeros de la nariz.",
+"pt": "Um dos dois buracos do nariz.",
+"de": "Eines der zwei Löcher in der Nase.",
+"ru": "Одно из двух отверстий носа.",
+"uk": "Один із двох отворів носа."
+},
+"e": "👃",
+"c": "body"
+},
+{
+"id": "a2-fountain",
+"w": "fountain",
+"ipa": "ˈfaʊn.tən",
+"pos": "n",
+"lvl": "A2",
+"def": "A structure in a park or square that sends water into the air.",
+"ex": "We sat by the fountain.",
+"m": {
+"tr": "çeşme, fıskiye",
+"es": "fuente",
+"pt": "chafariz",
+"de": "Brunnen",
+"ru": "фонтан",
+"uk": "фонтан"
+},
+"d": {
+"tr": "Parkta ya da meydanda suyu havaya fışkırtan yapı.",
+"es": "Construcción en un parque que lanza agua al aire.",
+"pt": "Estrutura numa praça que joga água para o alto.",
+"de": "Anlage im Park, die Wasser in die Luft spritzt.",
+"ru": "Сооружение в парке, бросающее воду вверх.",
+"uk": "Споруда в парку, що викидає воду вгору."
+},
+"e": "⛲",
+"c": "city"
+},
+{
+"id": "a2-bus-station",
+"w": "bus station",
+"ipa": "ˈbʌs ˌsteɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "A building where many buses start and stop.",
+"ex": "The bus station is in the centre.",
+"m": {
+"tr": "otogar",
+"es": "estación de autobuses",
+"pt": "rodoviária",
+"de": "Busbahnhof",
+"ru": "автовокзал",
+"uk": "автовокзал"
+},
+"d": {
+"tr": "Birçok otobüsün kalkıp durduğu bina.",
+"es": "Edificio donde salen y llegan muchos autobuses.",
+"pt": "Prédio de onde saem e chegam muitos ônibus.",
+"de": "Gebäude, an dem viele Busse abfahren.",
+"ru": "Здание, откуда отправляются автобусы.",
+"uk": "Будівля, звідки відправляються автобуси."
+},
+"e": "🚏",
+"c": "city"
+},
+{
+"id": "a2-train-station",
+"w": "train station",
+"ipa": "ˈtreɪn ˌsteɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where trains stop for passengers.",
+"ex": "Meet me at the train station at six.",
+"m": {
+"tr": "tren istasyonu",
+"es": "estación de tren",
+"pt": "estação de trem",
+"de": "Zugbahnhof",
+"ru": "вокзал",
+"uk": "вокзал"
+},
+"d": {
+"tr": "Trenlerin yolcular için durduğu yer.",
+"es": "Lugar donde paran los trenes para los pasajeros.",
+"pt": "Lugar onde os trens param para os passageiros.",
+"de": "Ort, an dem Züge für Fahrgäste halten.",
+"ru": "Место остановки поездов для пассажиров.",
+"uk": "Місце зупинки поїздів для пасажирів."
+},
+"e": "🚉",
+"c": "city"
+},
+{
+"id": "a2-bike-lane",
+"w": "bike lane",
+"ipa": "ˈbaɪk ˌleɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A part of a road only for bicycles.",
+"ex": "Please ride in the bike lane.",
+"m": {
+"tr": "bisiklet yolu",
+"es": "carril bici",
+"pt": "ciclovia",
+"de": "Radweg",
+"ru": "велодорожка",
+"uk": "велодоріжка"
+},
+"d": {
+"tr": "Yolun sadece bisikletler için olan kısmı.",
+"es": "Parte de la calzada solo para bicicletas.",
+"pt": "Parte da rua só para bicicletas.",
+"de": "Teil der Straße nur für Fahrräder.",
+"ru": "Часть дороги только для велосипедов.",
+"uk": "Частина дороги лише для велосипедів."
+},
+"e": "🚴",
+"c": "city"
+},
+{
+"id": "a2-high-street",
+"w": "high street",
+"ipa": "ˈhaɪ ˌstrit",
+"pos": "n",
+"lvl": "A2",
+"def": "The main street of a town with many shops.",
+"ex": "The bank is on the high street.",
+"m": {
+"tr": "ana cadde, çarşı",
+"es": "calle principal",
+"pt": "rua principal",
+"de": "Hauptstraße",
+"ru": "главная улица",
+"uk": "головна вулиця"
+},
+"d": {
+"tr": "Bir kasabanın birçok dükkânı olan ana caddesi.",
+"es": "La calle principal de un pueblo con muchas tiendas.",
+"pt": "A rua principal de uma cidade com muitas lojas.",
+"de": "Hauptstraße einer Stadt mit vielen Geschäften.",
+"ru": "Главная улица города с магазинами.",
+"uk": "Головна вулиця міста з магазинами."
+},
+"e": "🛍️",
+"c": "city"
+},
+{
+"id": "a2-crossroads",
+"w": "crossroads",
+"ipa": "ˈkrɔs.roʊdz",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where two roads cross each other.",
+"ex": "Turn right at the crossroads.",
+"m": {
+"tr": "kavşak",
+"es": "cruce",
+"pt": "cruzamento",
+"de": "Kreuzung",
+"ru": "перекрёсток",
+"uk": "перехрестя"
+},
+"d": {
+"tr": "İki yolun birbirini kestiği yer.",
+"es": "Lugar donde se cruzan dos carreteras.",
+"pt": "Lugar onde duas estradas se cruzam.",
+"de": "Ort, an dem sich zwei Straßen kreuzen.",
+"ru": "Место пересечения двух дорог.",
+"uk": "Місце перетину двох доріг."
+},
+"e": "✖️",
+"c": "city"
+},
+{
+"id": "a2-statue",
+"w": "statue",
+"ipa": "ˈstætʃ.u",
+"pos": "n",
+"lvl": "A2",
+"def": "A figure of a person or animal made of stone or metal.",
+"ex": "There is a statue of a king in the square.",
+"m": {
+"tr": "heykel",
+"es": "estatua",
+"pt": "estátua",
+"de": "Statue",
+"ru": "статуя",
+"uk": "статуя"
+},
+"d": {
+"tr": "Taştan ya da metalden yapılmış insan ya da hayvan figürü.",
+"es": "Figura de persona o animal de piedra o metal.",
+"pt": "Figura de pessoa ou animal de pedra ou metal.",
+"de": "Figur aus Stein oder Metall.",
+"ru": "Фигура человека или животного из камня.",
+"uk": "Фігура людини чи тварини з каменю."
+},
+"e": "🗽",
+"c": "city"
+},
+{
+"id": "a2-tower",
+"w": "tower",
+"ipa": "ˈtaʊ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A tall narrow building.",
+"ex": "You can see the city from the tower.",
+"m": {
+"tr": "kule",
+"es": "torre",
+"pt": "torre",
+"de": "Turm",
+"ru": "башня",
+"uk": "вежа"
+},
+"d": {
+"tr": "Uzun dar yapı.",
+"es": "Edificio alto y estrecho.",
+"pt": "Construção alta e estreita.",
+"de": "Hohes schmales Gebäude.",
+"ru": "Высокое узкое строение.",
+"uk": "Висока вузька споруда."
+},
+"e": "🗼",
+"c": "city"
+},
+{
+"id": "a2-castle",
+"w": "castle",
+"ipa": "ˈkæs.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A big old building with thick walls, built to keep people safe.",
+"ex": "We visited an old castle on the hill.",
+"m": {
+"tr": "kale, şato",
+"es": "castillo",
+"pt": "castelo",
+"de": "Burg, Schloss",
+"ru": "замок (здание)",
+"uk": "замок (будівля)"
+},
+"d": {
+"tr": "İnsanları korumak için yapılmış kalın duvarlı büyük eski bina.",
+"es": "Edificio grande y antiguo con muros gruesos para protegerse.",
+"pt": "Construção grande e antiga com muralhas grossas.",
+"de": "Großes altes Gebäude mit dicken Mauern zum Schutz.",
+"ru": "Большое старое здание с толстыми стенами для защиты.",
+"uk": "Велика стара будівля з товстими стінами для захисту."
+},
+"e": "🏰",
+"c": "city"
+},
+{
+"id": "a2-palace",
+"w": "palace",
+"ipa": "ˈpæl.ɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A very big beautiful house where a king or queen lives.",
+"ex": "Topkapı Palace is in Istanbul.",
+"m": {
+"tr": "saray",
+"es": "palacio",
+"pt": "palácio",
+"de": "Palast",
+"ru": "дворец",
+"uk": "палац"
+},
+"d": {
+"tr": "Bir kral ya da kraliçenin yaşadığı çok büyük güzel ev.",
+"es": "Casa enorme y bonita donde vive un rey o una reina.",
+"pt": "Casa enorme e bonita onde vive um rei ou rainha.",
+"de": "Sehr großes schönes Haus eines Königs.",
+"ru": "Огромный красивый дом короля или королевы.",
+"uk": "Величезний гарний будинок короля чи королеви."
+},
+"e": "👑",
+"c": "city"
+},
+{
+"id": "a2-port",
+"w": "port",
+"ipa": "pɔrt",
+"pos": "n",
+"lvl": "A2",
+"def": "A town or place where ships stop.",
+"ex": "The ship arrived at the port.",
+"m": {
+"tr": "liman",
+"es": "puerto",
+"pt": "porto",
+"de": "Hafen",
+"ru": "порт",
+"uk": "порт"
+},
+"d": {
+"tr": "Gemilerin durduğu kasaba ya da yer.",
+"es": "Ciudad o lugar donde paran los barcos.",
+"pt": "Cidade ou lugar onde os navios param.",
+"de": "Stadt oder Ort, wo Schiffe anlegen.",
+"ru": "Город или место стоянки кораблей.",
+"uk": "Місто чи місце стоянки кораблів."
+},
+"e": "⚓",
+"c": "city"
+},
+{
+"id": "a2-cathedral",
+"w": "cathedral",
+"ipa": "kəˈθi.drəl",
+"pos": "n",
+"lvl": "A2",
+"def": "A very big and important church.",
+"ex": "The cathedral is 800 years old.",
+"m": {
+"tr": "katedral",
+"es": "catedral",
+"pt": "catedral",
+"de": "Kathedrale, Dom",
+"ru": "собор",
+"uk": "собор"
+},
+"d": {
+"tr": "Çok büyük ve önemli kilise.",
+"es": "Iglesia muy grande e importante.",
+"pt": "Igreja muito grande e importante.",
+"de": "Sehr große und wichtige Kirche.",
+"ru": "Очень большая и важная церковь.",
+"uk": "Дуже велика й важлива церква."
+},
+"e": "⛪",
+"c": "city"
+},
+{
+"id": "a2-block-of-flats",
+"w": "block of flats",
+"ipa": "ˌblɑk əv ˈflæts",
+"pos": "n",
+"lvl": "A2",
+"def": "A tall building with many homes in it.",
+"ex": "We live in a block of flats near the park.",
+"m": {
+"tr": "apartman",
+"es": "bloque de pisos",
+"pt": "prédio de apartamentos",
+"de": "Wohnblock",
+"ru": "многоквартирный дом",
+"uk": "багатоквартирний будинок"
+},
+"d": {
+"tr": "İçinde birçok ev olan uzun bina.",
+"es": "Edificio alto con muchas viviendas.",
+"pt": "Prédio alto com muitas moradias.",
+"de": "Hohes Gebäude mit vielen Wohnungen.",
+"ru": "Высокое здание со многими квартирами.",
+"uk": "Висока будівля з багатьма квартирами."
+},
+"e": "🏬",
+"c": "city"
+},
+{
+"id": "a2-avenue",
+"w": "avenue",
+"ipa": "ˈæv.ə.nu",
+"pos": "n",
+"lvl": "A2",
+"def": "A wide street in a town, often with trees.",
+"ex": "The hotel is on Fifth Avenue.",
+"m": {
+"tr": "bulvar",
+"es": "avenida",
+"pt": "avenida",
+"de": "Allee, Boulevard",
+"ru": "проспект",
+"uk": "проспект"
+},
+"d": {
+"tr": "Bir şehirde genelde ağaçlı geniş cadde.",
+"es": "Calle ancha en una ciudad, a menudo con árboles.",
+"pt": "Rua larga numa cidade, muitas vezes com árvores.",
+"de": "Breite Straße in der Stadt, oft mit Bäumen.",
+"ru": "Широкая улица в городе, часто с деревьями.",
+"uk": "Широка вулиця в місті, часто з деревами."
+},
+"e": "🌳",
+"c": "city"
+},
+{
+"id": "a2-alley",
+"w": "alley",
+"ipa": "ˈæl.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A narrow street between buildings.",
+"ex": "The cat ran into a dark alley.",
+"m": {
+"tr": "ara sokak",
+"es": "callejón",
+"pt": "beco",
+"de": "Gasse",
+"ru": "переулок",
+"uk": "провулок"
+},
+"d": {
+"tr": "Binalar arasındaki dar sokak.",
+"es": "Calle estrecha entre edificios.",
+"pt": "Rua estreita entre prédios.",
+"de": "Enge Straße zwischen Gebäuden.",
+"ru": "Узкая улица между зданиями.",
+"uk": "Вузька вулиця між будинками."
+},
+"e": "🏚️",
+"c": "city"
+},
+{
+"id": "a2-street-sign",
+"w": "street sign",
+"ipa": "ˈstrit ˌsaɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A sign that shows the name of a street.",
+"ex": "I can't read the street sign from here.",
+"m": {
+"tr": "sokak tabelası",
+"es": "letrero de la calle",
+"pt": "placa de rua",
+"de": "Straßenschild",
+"ru": "табличка с названием улицы",
+"uk": "табличка з назвою вулиці"
+},
+"d": {
+"tr": "Bir sokağın adını gösteren tabela.",
+"es": "Cartel que muestra el nombre de la calle.",
+"pt": "Placa que mostra o nome da rua.",
+"de": "Schild mit dem Namen einer Straße.",
+"ru": "Знак на доме, где написано имя улицы.",
+"uk": "Знак на будинку, де написано ім'я вулиці."
+},
+"e": "🪧",
+"c": "city"
+},
+{
+"id": "a2-underpass",
+"w": "underpass",
+"ipa": "ˈʌn.dər.pæs",
+"pos": "n",
+"lvl": "A2",
+"def": "A path that goes under a road.",
+"ex": "Use the underpass to cross the motorway.",
+"m": {
+"tr": "alt geçit",
+"es": "paso subterráneo",
+"pt": "passagem subterrânea",
+"de": "Unterführung",
+"ru": "подземный переход",
+"uk": "підземний перехід"
+},
+"d": {
+"tr": "Bir yolun altından geçen yol.",
+"es": "Camino que pasa por debajo de una carretera.",
+"pt": "Caminho que passa por baixo de uma estrada.",
+"de": "Weg unter einer Straße hindurch.",
+"ru": "Проход под дорогой.",
+"uk": "Прохід під дорогою."
+},
+"e": "🚇",
+"c": "city"
+},
+{
+"id": "a2-monument",
+"w": "monument",
+"ipa": "ˈmɑn.jə.mənt",
+"pos": "n",
+"lvl": "A2",
+"def": "A building or statue that helps people remember someone or something.",
+"ex": "There is a war monument in the park.",
+"m": {
+"tr": "anıt",
+"es": "monumento",
+"pt": "monumento",
+"de": "Denkmal",
+"ru": "памятник",
+"uk": "пам'ятник"
+},
+"d": {
+"tr": "İnsanların birini ya da bir şeyi hatırlamasını sağlayan yapı ya da heykel.",
+"es": "Edificio o estatua para recordar a alguien o algo.",
+"pt": "Construção ou estátua para lembrar alguém ou algo.",
+"de": "Bauwerk oder Statue zur Erinnerung.",
+"ru": "Сооружение в память о ком-то или чём-то.",
+"uk": "Споруда на згадку про когось чи щось."
+},
+"e": "🗿",
+"c": "city"
+},
+{
+"id": "a2-art-gallery",
+"w": "art gallery",
+"ipa": "ˈɑrt ˌɡæl.ər.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A building where you can look at paintings.",
+"ex": "The art gallery is free on Sundays.",
+"m": {
+"tr": "sanat galerisi",
+"es": "galería de arte",
+"pt": "galeria de arte",
+"de": "Kunstgalerie",
+"ru": "художественная галерея",
+"uk": "художня галерея"
+},
+"d": {
+"tr": "Tablolara bakabileceğin bina.",
+"es": "Edificio donde puedes ver cuadros.",
+"pt": "Prédio onde você pode ver quadros.",
+"de": "Gebäude, in dem man Bilder ansehen kann.",
+"ru": "Здание, где можно смотреть картины.",
+"uk": "Будівля, де можна дивитися картини."
+},
+"e": "🖼️",
+"c": "city"
+},
+{
+"id": "a2-petrol-station",
+"w": "petrol station",
+"ipa": "ˈpet.rəl ˌsteɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where you buy fuel for your car.",
+"ex": "Stop at the petrol station, please.",
+"m": {
+"tr": "benzin istasyonu",
+"es": "gasolinera",
+"pt": "posto de gasolina",
+"de": "Tankstelle",
+"ru": "заправка",
+"uk": "заправка"
+},
+"d": {
+"tr": "Arabana yakıt aldığın yer.",
+"es": "Lugar donde compras gasolina para el coche.",
+"pt": "Lugar onde se compra combustível para o carro.",
+"de": "Ort, an dem man Benzin kauft.",
+"ru": "Место, где заправляют машину.",
+"uk": "Місце, де заправляють машину."
+},
+"e": "⛽",
+"c": "city"
 }
 ]
