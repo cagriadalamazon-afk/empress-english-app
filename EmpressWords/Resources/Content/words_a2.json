@@ -16954,5 +16954,1814 @@
 },
 "e": "👞",
 "c": "furniture"
+},
+{
+"id": "a2-swimming",
+"w": "swimming",
+"ipa": "ˈswɪm.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The activity of moving through water using your arms and legs.",
+"ex": "I go swimming twice a week.",
+"m": {
+"tr": "yüzme",
+"es": "natación",
+"pt": "natação",
+"de": "Schwimmsport",
+"ru": "плавание",
+"uk": "плавання"
+},
+"d": {
+"tr": "Kol ve bacaklarını kullanarak suda ilerleme etkinliği.",
+"es": "Actividad de moverse en el agua con brazos y piernas.",
+"pt": "Atividade de se mover na água com braços e pernas.",
+"de": "Sich mit Armen und Beinen im Wasser bewegen.",
+"ru": "Передвижение в воде руками и ногами.",
+"uk": "Пересування у воді руками й ногами."
+},
+"e": "🏊‍♀️",
+"c": "hobbies"
+},
+{
+"id": "a2-roller-skating",
+"w": "roller skating",
+"ipa": "ˈroʊ.lər ˌskeɪ.tɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Moving on shoes with small wheels.",
+"ex": "Roller skating in the park is fun.",
+"m": {
+"tr": "paten kaymak",
+"es": "patinaje sobre ruedas",
+"pt": "patinação",
+"de": "Rollschuhlaufen",
+"ru": "катание на роликах",
+"uk": "катання на роликах"
+},
+"d": {
+"tr": "Küçük tekerlekli ayakkabılarla kaymak.",
+"es": "Moverse con zapatos de ruedas pequeñas.",
+"pt": "Mover-se com sapatos de rodinhas.",
+"de": "Sich auf Schuhen mit kleinen Rädern bewegen.",
+"ru": "Катание на обуви с колёсиками.",
+"uk": "Катання на взутті з коліщатками."
+},
+"e": "🛼",
+"c": "hobbies"
+},
+{
+"id": "a2-video-game",
+"w": "video game",
+"ipa": "ˈvɪd.i.oʊ ˌɡeɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "A game you play on a screen.",
+"ex": "My son plays video games after school.",
+"m": {
+"tr": "video oyunu",
+"es": "videojuego",
+"pt": "videogame",
+"de": "Videospiel",
+"ru": "видеоигра",
+"uk": "відеогра"
+},
+"d": {
+"tr": "Ekranda oynadığın oyun.",
+"es": "Juego que juegas en una pantalla.",
+"pt": "Jogo que se joga numa tela.",
+"de": "Spiel, das man auf einem Bildschirm spielt.",
+"ru": "Игра на экране.",
+"uk": "Гра на екрані."
+},
+"e": "🎮",
+"c": "hobbies"
+},
+{
+"id": "a2-sewing",
+"w": "sewing",
+"ipa": "ˈsoʊ.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Making or fixing clothes with a needle and thread.",
+"ex": "My grandmother taught me sewing.",
+"m": {
+"tr": "dikiş",
+"es": "costura",
+"pt": "costura",
+"de": "Nähen",
+"ru": "шитьё",
+"uk": "шиття"
+},
+"d": {
+"tr": "İğne ve iplikle kıyafet yapmak ya da onarmak.",
+"es": "Hacer o arreglar ropa con aguja e hilo.",
+"pt": "Fazer ou consertar roupa com agulha e linha.",
+"de": "Kleidung mit Nadel und Faden machen.",
+"ru": "Изготовление одежды иглой и ниткой.",
+"uk": "Виготовлення одягу голкою й ниткою."
+},
+"e": "🪡",
+"c": "hobbies"
+},
+{
+"id": "a2-surfing",
+"w": "surfing",
+"ipa": "ˈsɜr.fɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Riding on waves standing on a board.",
+"ex": "We went surfing in Portugal.",
+"m": {
+"tr": "sörf",
+"es": "surf",
+"pt": "surfe",
+"de": "Surfen",
+"ru": "сёрфинг",
+"uk": "серфінг"
+},
+"d": {
+"tr": "Bir tahtanın üstünde durup dalgalarda kaymak.",
+"es": "Ir sobre las olas de pie en una tabla.",
+"pt": "Andar nas ondas de pé numa prancha.",
+"de": "Auf einem Brett stehend Wellen reiten.",
+"ru": "Катание по волнам стоя на доске.",
+"uk": "Катання по хвилях стоячи на дошці."
+},
+"e": "🏄",
+"c": "hobbies"
+},
+{
+"id": "a2-ice-skating",
+"w": "ice skating",
+"ipa": "ˈaɪs ˌskeɪ.tɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Moving on ice in special boots with blades.",
+"ex": "We went ice skating at the weekend.",
+"m": {
+"tr": "buz pateni",
+"es": "patinaje sobre hielo",
+"pt": "patinação no gelo",
+"de": "Eislaufen",
+"ru": "катание на коньках",
+"uk": "катання на ковзанах"
+},
+"d": {
+"tr": "Bıçaklı özel botlarla buz üstünde kaymak.",
+"es": "Deslizarse sobre hielo con botas de cuchillas.",
+"pt": "Deslizar no gelo com botas de lâmina.",
+"de": "Mit Kufenschuhen auf Eis gleiten.",
+"ru": "Катание по льду на коньках.",
+"uk": "Катання по льоду на ковзанах."
+},
+"e": "⛸️",
+"c": "hobbies"
+},
+{
+"id": "a2-jigsaw-puzzle",
+"w": "jigsaw puzzle",
+"ipa": "ˈdʒɪɡ.sɔ ˌpʌz.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A picture in many pieces that you put together.",
+"ex": "We did a 1,000-piece jigsaw puzzle.",
+"m": {
+"tr": "yapboz",
+"es": "rompecabezas",
+"pt": "quebra-cabeça",
+"de": "Puzzle",
+"ru": "пазл",
+"uk": "пазл"
+},
+"d": {
+"tr": "Birleştirdiğin birçok parçadan oluşan resim.",
+"es": "Imagen en muchas piezas que unes.",
+"pt": "Imagem em muitas peças que você junta.",
+"de": "Bild aus vielen Teilen zum Zusammensetzen.",
+"ru": "Картинка из множества деталей.",
+"uk": "Картинка з багатьох деталей."
+},
+"e": "🧩",
+"c": "hobbies"
+},
+{
+"id": "a2-play-the-piano",
+"w": "play the piano",
+"ipa": "ˌpleɪ ðə piˈæn.oʊ",
+"pos": "phr",
+"lvl": "A2",
+"def": "To make music on a piano.",
+"ex": "My sister can play the piano.",
+"m": {
+"tr": "piyano çalmak",
+"es": "tocar el piano",
+"pt": "tocar piano",
+"de": "Klavier spielen",
+"ru": "играть на пианино",
+"uk": "грати на піаніно"
+},
+"d": {
+"tr": "Piyanoda müzik yapmak.",
+"es": "Hacer música con un piano.",
+"pt": "Fazer música num piano.",
+"de": "Auf einem Klavier Musik machen.",
+"ru": "Исполнять музыку на пианино.",
+"uk": "Виконувати музику на піаніно."
+},
+"e": "🎹",
+"c": "hobbies"
+},
+{
+"id": "a2-karaoke",
+"w": "karaoke",
+"ipa": "ˌker.iˈoʊ.ki",
+"pos": "n",
+"lvl": "A2",
+"def": "Singing songs to music with the words on a screen.",
+"ex": "We sang karaoke on her birthday.",
+"m": {
+"tr": "karaoke",
+"es": "karaoke",
+"pt": "karaokê",
+"de": "Karaoke",
+"ru": "караоке",
+"uk": "караоке"
+},
+"d": {
+"tr": "Ekrandaki sözlerle müziğe eşlik ederek şarkı söylemek.",
+"es": "Cantar con música y la letra en una pantalla.",
+"pt": "Cantar com música e a letra numa tela.",
+"de": "Zu Musik mit Text auf dem Bildschirm singen.",
+"ru": "Пение под музыку с текстом на экране.",
+"uk": "Спів під музику з текстом на екрані."
+},
+"e": "🎤",
+"c": "hobbies"
+},
+{
+"id": "a2-bird-watching",
+"w": "bird watching",
+"ipa": "ˈbɜrd ˌwɑtʃ.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Looking at wild birds as a hobby.",
+"ex": "My dad loves bird watching.",
+"m": {
+"tr": "kuş gözlemi",
+"es": "observación de aves",
+"pt": "observação de pássaros",
+"de": "Vogelbeobachtung",
+"ru": "наблюдение за птицами",
+"uk": "спостереження за птахами"
+},
+"d": {
+"tr": "Hobi olarak vahşi kuşları izlemek.",
+"es": "Mirar aves salvajes como afición.",
+"pt": "Observar aves selvagens como hobby.",
+"de": "Wilde Vögel als Hobby beobachten.",
+"ru": "Наблюдение за дикими птицами как хобби.",
+"uk": "Спостереження за дикими птахами як хобі."
+},
+"e": "🐦",
+"c": "hobbies"
+},
+{
+"id": "a2-crossword",
+"w": "crossword",
+"ipa": "ˈkrɔs.wɜrd",
+"pos": "n",
+"lvl": "A2",
+"def": "A word game where you write answers in small squares.",
+"ex": "She does the crossword every morning.",
+"m": {
+"tr": "bulmaca",
+"es": "crucigrama",
+"pt": "palavras cruzadas",
+"de": "Kreuzworträtsel",
+"ru": "кроссворд",
+"uk": "кросворд"
+},
+"d": {
+"tr": "Cevapları küçük karelere yazdığın kelime oyunu.",
+"es": "Juego de palabras con respuestas en cuadros.",
+"pt": "Jogo de palavras com respostas em quadradinhos.",
+"de": "Worträtsel mit Antworten in Kästchen.",
+"ru": "Игра со словами в клеточках.",
+"uk": "Гра зі словами в клітинках."
+},
+"e": "🔲",
+"c": "hobbies"
+},
+{
+"id": "a2-school-year",
+"w": "school year",
+"ipa": "ˈskul ˌjɪr",
+"pos": "n",
+"lvl": "A2",
+"def": "The months each year when students go to school.",
+"ex": "The school year starts in September.",
+"m": {
+"tr": "öğretim yılı",
+"es": "año escolar",
+"pt": "ano letivo",
+"de": "Schuljahr",
+"ru": "учебный год",
+"uk": "навчальний рік"
+},
+"d": {
+"tr": "Öğrencilerin her yıl okula gittiği aylar.",
+"es": "Los meses de cada año en que se va al colegio.",
+"pt": "Os meses de cada ano em que se vai à escola.",
+"de": "Die Monate im Jahr, in denen man zur Schule geht.",
+"ru": "Месяцы в году, когда ходят в школу.",
+"uk": "Місяці в році, коли ходять до школи."
+},
+"e": "📅",
+"c": "atSchool"
+},
+{
+"id": "a2-hand-in",
+"w": "hand in",
+"ipa": "ˌhænd ˈɪn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To give your work to a teacher.",
+"ex": "Hand in your homework on Monday.",
+"m": {
+"tr": "teslim etmek",
+"es": "entregar",
+"pt": "entregar",
+"de": "abgeben",
+"ru": "сдавать (работу)",
+"uk": "здавати (роботу)"
+},
+"d": {
+"tr": "Çalışmanı öğretmene vermek.",
+"es": "Darle tu trabajo al profesor.",
+"pt": "Dar seu trabalho ao professor.",
+"de": "Seine Arbeit dem Lehrer geben.",
+"ru": "Отдавать работу учителю.",
+"uk": "Віддавати роботу вчителю."
+},
+"e": "📥",
+"c": "atSchool"
+},
+{
+"id": "a2-school-rules",
+"w": "school rules",
+"ipa": "ˌskul ˈrulz",
+"pos": "n",
+"lvl": "A2",
+"def": "What students must and must not do at school.",
+"ex": "Running in the hall is against the school rules.",
+"m": {
+"tr": "okul kuralları",
+"es": "normas del colegio",
+"pt": "regras da escola",
+"de": "Schulordnung",
+"ru": "школьные правила",
+"uk": "шкільні правила"
+},
+"d": {
+"tr": "Öğrencilerin okulda yapması ve yapmaması gerekenler.",
+"es": "Lo que los alumnos deben y no deben hacer.",
+"pt": "O que os alunos devem e não devem fazer.",
+"de": "Was Schüler tun und nicht tun dürfen.",
+"ru": "Что ученикам можно и нельзя.",
+"uk": "Що учням можна й не можна."
+},
+"e": "📜",
+"c": "atSchool"
+},
+{
+"id": "a2-permission-slip",
+"w": "permission slip",
+"ipa": "pərˈmɪʃ.ən ˌslɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "A form a parent signs to say a child can do something.",
+"ex": "Sign the permission slip for the trip.",
+"m": {
+"tr": "veli izin formu",
+"es": "autorización de los padres",
+"pt": "autorização dos pais",
+"de": "Einverständniserklärung",
+"ru": "разрешение от родителей",
+"uk": "дозвіл від батьків"
+},
+"d": {
+"tr": "Ebeveynin çocuğun bir şey yapabileceğini imzaladığı form.",
+"es": "Papel que firma un padre para dar permiso a su hijo.",
+"pt": "Formulário que o pai assina para autorizar o filho.",
+"de": "Formular, das Eltern unterschreiben.",
+"ru": "Бланк, который подписывают родители.",
+"uk": "Бланк, який підписують батьки."
+},
+"e": "📝",
+"c": "atSchool"
+},
+{
+"id": "a2-sports-day",
+"w": "sports day",
+"ipa": "ˈspɔrts ˌdeɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "A day when students do races and games.",
+"ex": "Parents can come to sports day.",
+"m": {
+"tr": "spor günü",
+"es": "día del deporte",
+"pt": "dia de esportes",
+"de": "Sportfest",
+"ru": "день спорта",
+"uk": "день спорту"
+},
+"d": {
+"tr": "Öğrencilerin yarış ve oyun yaptığı gün.",
+"es": "Día en que los alumnos hacen carreras y juegos.",
+"pt": "Dia em que os alunos fazem corridas e jogos.",
+"de": "Tag mit Wettrennen und Spielen in der Schule.",
+"ru": "День соревнований в школе.",
+"uk": "День змагань у школі."
+},
+"e": "🏅",
+"c": "atSchool"
+},
+{
+"id": "a2-school-library",
+"w": "school library",
+"ipa": "ˌskul ˈlaɪ.brer.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A room in a school with books to borrow.",
+"ex": "I borrowed this book from the school library.",
+"m": {
+"tr": "okul kütüphanesi",
+"es": "biblioteca escolar",
+"pt": "biblioteca da escola",
+"de": "Schulbibliothek",
+"ru": "школьная библиотека",
+"uk": "шкільна бібліотека"
+},
+"d": {
+"tr": "Okulda ödünç alınacak kitapların olduğu oda.",
+"es": "Sala del colegio con libros para prestar.",
+"pt": "Sala da escola com livros para emprestar.",
+"de": "Raum in der Schule mit Büchern zum Ausleihen.",
+"ru": "Комната в школе с книгами на выдачу.",
+"uk": "Кімната в школі з книжками на видачу."
+},
+"e": "📚",
+"c": "atSchool"
+},
+{
+"id": "a2-after-school-club",
+"w": "after-school club",
+"ipa": "ˌæf.tər ˌskul ˈklʌb",
+"pos": "n",
+"lvl": "A2",
+"def": "An activity for children at school after lessons end.",
+"ex": "She goes to the art after-school club.",
+"m": {
+"tr": "okul sonrası kulüp",
+"es": "actividad extraescolar",
+"pt": "atividade depois da aula",
+"de": "AG (nach der Schule)",
+"ru": "кружок после уроков",
+"uk": "гурток після уроків"
+},
+"d": {
+"tr": "Dersler bitince okulda çocuklar için etkinlik.",
+"es": "Actividad en el colegio después de clase.",
+"pt": "Atividade na escola depois das aulas.",
+"de": "Aktivität in der Schule nach dem Unterricht.",
+"ru": "Занятие в школе после уроков.",
+"uk": "Заняття в школі після уроків."
+},
+"e": "⚽",
+"c": "atSchool"
+},
+{
+"id": "a2-lunchbox",
+"w": "lunchbox",
+"ipa": "ˈlʌntʃ.bɑks",
+"pos": "n",
+"lvl": "A2",
+"def": "A box for carrying your lunch to school.",
+"ex": "I put a sandwich in his lunchbox.",
+"m": {
+"tr": "beslenme çantası",
+"es": "fiambrera",
+"pt": "lancheira",
+"de": "Brotdose",
+"ru": "ланч-бокс",
+"uk": "ланч-бокс"
+},
+"d": {
+"tr": "Öğle yemeğini okula taşımak için kutu.",
+"es": "Caja para llevar la comida al colegio.",
+"pt": "Caixa para levar o lanche à escola.",
+"de": "Dose für das Mittagessen in der Schule.",
+"ru": "Коробка для обеда в школу.",
+"uk": "Коробка для обіду до школи."
+},
+"e": "🍱",
+"c": "atSchool"
+},
+{
+"id": "a2-assembly",
+"w": "assembly",
+"ipa": "əˈsem.bli",
+"pos": "n",
+"lvl": "A2",
+"def": "A meeting of all the students in a school.",
+"ex": "We have assembly every Monday morning.",
+"m": {
+"tr": "tören (okul toplantısı)",
+"es": "asamblea escolar",
+"pt": "reunião geral da escola",
+"de": "Schulversammlung",
+"ru": "школьная линейка",
+"uk": "шкільна лінійка"
+},
+"d": {
+"tr": "Okuldaki tüm öğrencilerin toplantısı.",
+"es": "Reunión de todos los alumnos del colegio.",
+"pt": "Reunião de todos os alunos da escola.",
+"de": "Treffen aller Schüler einer Schule.",
+"ru": "Собрание всех учеников школы.",
+"uk": "Збори всіх учнів школи."
+},
+"e": "🧑‍🤝‍🧑",
+"c": "atSchool"
+},
+{
+"id": "a2-patient",
+"w": "patient",
+"ipa": "ˈpeɪ.ʃənt",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who gets help from a doctor.",
+"ex": "The doctor has ten patients this morning.",
+"m": {
+"tr": "hasta (doktorun)",
+"es": "paciente",
+"pt": "paciente",
+"de": "Patient",
+"ru": "пациент",
+"uk": "пацієнт"
+},
+"d": {
+"tr": "Doktordan yardım alan kişi.",
+"es": "Persona que recibe ayuda de un médico.",
+"pt": "Pessoa que recebe ajuda de um médico.",
+"de": "Person, die vom Arzt behandelt wird.",
+"ru": "Человек, которого лечит врач.",
+"uk": "Людина, яку лікує лікар."
+},
+"e": "🛌",
+"c": "doctor"
+},
+{
+"id": "a2-ill",
+"w": "ill",
+"ipa": "ɪl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not well; having a sickness.",
+"ex": "I can't come to work, I'm ill.",
+"m": {
+"tr": "hasta (rahatsız)",
+"es": "enfermo",
+"pt": "doente",
+"de": "krank",
+"ru": "больной",
+"uk": "хворий"
+},
+"d": {
+"tr": "İyi olmayan; hastalığı olan.",
+"es": "Que no está bien; con una enfermedad.",
+"pt": "Que não está bem; com uma doença.",
+"de": "Nicht gesund; mit einer Krankheit.",
+"ru": "Нездоровый; с болезнью.",
+"uk": "Нездоровий; із хворобою."
+},
+"e": "🤒",
+"c": "doctor"
+},
+{
+"id": "a2-have-a-cold",
+"w": "have a cold",
+"ipa": "ˌhæv ə ˈkoʊld",
+"pos": "phr",
+"lvl": "A2",
+"def": "To have a common illness with a runny nose and cough.",
+"ex": "I have a cold, so I'm staying home.",
+"m": {
+"tr": "nezle olmak",
+"es": "estar resfriado",
+"pt": "estar resfriado",
+"de": "erkältet sein",
+"ru": "быть простуженным",
+"uk": "бути застудженим"
+},
+"d": {
+"tr": "Burun akıntısı ve öksürüklü yaygın bir hastalık geçirmek.",
+"es": "Tener una enfermedad común con mocos y tos.",
+"pt": "Ter uma doença comum com coriza e tosse.",
+"de": "Eine leichte Krankheit mit Schnupfen und Husten haben.",
+"ru": "Болеть простудой с насморком и кашлем.",
+"uk": "Хворіти на застуду з нежиттю й кашлем."
+},
+"e": "🤧",
+"c": "doctor"
+},
+{
+"id": "a2-ache",
+"w": "ache",
+"ipa": "eɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A pain that continues for a long time.",
+"ex": "I have an ache in my back.",
+"m": {
+"tr": "sızı, ağrı",
+"es": "dolor sordo",
+"pt": "dor contínua",
+"de": "Schmerz (dumpf)",
+"ru": "ноющая боль",
+"uk": "ниючий біль"
+},
+"d": {
+"tr": "Uzun süre devam eden ağrı.",
+"es": "Dolor que dura mucho tiempo.",
+"pt": "Dor que dura muito tempo.",
+"de": "Schmerz, der lange anhält.",
+"ru": "Боль, которая длится долго.",
+"uk": "Біль, що триває довго."
+},
+"e": "😣",
+"c": "doctor"
+},
+{
+"id": "a2-flu",
+"w": "flu",
+"ipa": "flu",
+"pos": "n",
+"lvl": "A2",
+"def": "An illness like a bad cold with a high temperature.",
+"ex": "Half the class is off with flu.",
+"m": {
+"tr": "grip",
+"es": "gripe",
+"pt": "gripe",
+"de": "Grippe",
+"ru": "грипп",
+"uk": "грип"
+},
+"d": {
+"tr": "Yüksek ateşli, ağır soğuk algınlığına benzer hastalık.",
+"es": "Enfermedad como un resfriado fuerte con fiebre alta.",
+"pt": "Doença como um resfriado forte com febre alta.",
+"de": "Krankheit wie eine starke Erkältung mit Fieber.",
+"ru": "Болезнь как сильная простуда с жаром.",
+"uk": "Хвороба як сильна застуда з жаром."
+},
+"e": "🤢",
+"c": "doctor"
+},
+{
+"id": "a2-feel-better",
+"w": "feel better",
+"ipa": "ˌfil ˈbet.ər",
+"pos": "phr",
+"lvl": "A2",
+"def": "To be less ill than before.",
+"ex": "I feel better after a good sleep.",
+"m": {
+"tr": "daha iyi hissetmek",
+"es": "sentirse mejor",
+"pt": "sentir-se melhor",
+"de": "sich besser fühlen",
+"ru": "чувствовать себя лучше",
+"uk": "почуватися краще"
+},
+"d": {
+"tr": "Önceye göre daha az hasta olmak.",
+"es": "Estar menos enfermo que antes.",
+"pt": "Estar menos doente que antes.",
+"de": "Weniger krank sein als vorher.",
+"ru": "Болеть меньше, чем раньше.",
+"uk": "Хворіти менше, ніж раніше."
+},
+"e": "🙂",
+"c": "doctor"
+},
+{
+"id": "a2-clinic",
+"w": "clinic",
+"ipa": "ˈklɪn.ɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A small place where you see a doctor.",
+"ex": "The clinic opens at 8 a.m.",
+"m": {
+"tr": "klinik",
+"es": "clínica",
+"pt": "clínica",
+"de": "Klinik, Praxis",
+"ru": "поликлиника",
+"uk": "поліклініка"
+},
+"d": {
+"tr": "Doktora göründüğün küçük yer.",
+"es": "Lugar pequeño donde ves a un médico.",
+"pt": "Lugar pequeno onde se consulta um médico.",
+"de": "Kleiner Ort, wo man einen Arzt sieht.",
+"ru": "Небольшое место приёма врача.",
+"uk": "Невелике місце прийому лікаря."
+},
+"e": "🏥",
+"c": "doctor"
+},
+{
+"id": "a2-get-better",
+"w": "get better",
+"ipa": "ˌɡet ˈbet.ər",
+"pos": "phr",
+"lvl": "A2",
+"def": "To become healthy again after an illness.",
+"ex": "Rest and you'll get better soon.",
+"m": {
+"tr": "iyileşmek",
+"es": "recuperarse",
+"pt": "sarar",
+"de": "gesund werden",
+"ru": "выздоравливать",
+"uk": "одужувати"
+},
+"d": {
+"tr": "Bir hastalıktan sonra yeniden sağlıklı olmak.",
+"es": "Volver a estar sano tras una enfermedad.",
+"pt": "Ficar saudável de novo após uma doença.",
+"de": "Nach einer Krankheit wieder gesund werden.",
+"ru": "Снова становиться здоровым после болезни.",
+"uk": "Знову ставати здоровим після хвороби."
+},
+"e": "📈",
+"c": "doctor"
+},
+{
+"id": "a2-breathe-in",
+"w": "breathe in",
+"ipa": "ˌbrið ˈɪn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To take air into your body.",
+"ex": "Breathe in deeply, please.",
+"m": {
+"tr": "nefes almak (içeri)",
+"es": "inspirar",
+"pt": "inspirar",
+"de": "einatmen",
+"ru": "вдыхать",
+"uk": "вдихати"
+},
+"d": {
+"tr": "Vücuduna hava çekmek.",
+"es": "Meter aire en el cuerpo.",
+"pt": "Puxar ar para dentro do corpo.",
+"de": "Luft in den Körper holen.",
+"ru": "Втягивать воздух внутрь.",
+"uk": "Втягувати повітря всередину."
+},
+"e": "🌬️",
+"c": "doctor"
+},
+{
+"id": "a2-take-a-seat",
+"w": "take a seat",
+"ipa": "ˌteɪk ə ˈsit",
+"pos": "phr",
+"lvl": "A2",
+"def": "A polite way to say \"sit down\".",
+"ex": "Please take a seat, the doctor will see you soon.",
+"m": {
+"tr": "buyrun oturun",
+"es": "tome asiento",
+"pt": "sente-se",
+"de": "Nehmen Sie Platz",
+"ru": "присаживайтесь",
+"uk": "сідайте, будь ласка"
+},
+"d": {
+"tr": "\"Oturun\" demenin kibar yolu.",
+"es": "Forma educada de decir \"siéntese\".",
+"pt": "Forma educada de dizer \"sente-se\".",
+"de": "Höflich für \"setzen Sie sich\".",
+"ru": "Вежливая просьба сесть.",
+"uk": "Ввічливе прохання сісти."
+},
+"e": "💺",
+"c": "doctor"
+},
+{
+"id": "a2-health-centre",
+"w": "health centre",
+"ipa": "ˈhelθ ˌsen.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A building where local doctors and nurses work.",
+"ex": "Go to the health centre for your test.",
+"m": {
+"tr": "sağlık ocağı",
+"es": "centro de salud",
+"pt": "posto de saúde",
+"de": "Gesundheitszentrum",
+"ru": "медицинский центр",
+"uk": "медичний центр"
+},
+"d": {
+"tr": "Yerel doktorların ve hemşirelerin çalıştığı bina.",
+"es": "Edificio donde trabajan médicos y enfermeros del barrio.",
+"pt": "Prédio onde trabalham médicos e enfermeiros do bairro.",
+"de": "Gebäude, in dem örtliche Ärzte arbeiten.",
+"ru": "Здание, где работают местные врачи.",
+"uk": "Будівля, де працюють місцеві лікарі."
+},
+"e": "🏨",
+"c": "doctor"
+},
+{
+"id": "a2-see-a-doctor",
+"w": "see a doctor",
+"ipa": "ˌsi ə ˈdɑk.tər",
+"pos": "phr",
+"lvl": "A2",
+"def": "To visit a doctor about a health problem.",
+"ex": "You should see a doctor about that cough.",
+"m": {
+"tr": "doktora görünmek",
+"es": "ir al médico",
+"pt": "ir ao médico",
+"de": "zum Arzt gehen",
+"ru": "сходить к врачу",
+"uk": "сходити до лікаря"
+},
+"d": {
+"tr": "Bir sağlık sorunu için doktora gitmek.",
+"es": "Visitar a un médico por un problema de salud.",
+"pt": "Visitar um médico por um problema de saúde.",
+"de": "Wegen eines Problems einen Arzt besuchen.",
+"ru": "Обратиться к врачу с проблемой.",
+"uk": "Звернутися до лікаря з проблемою."
+},
+"e": "👨‍⚕️",
+"c": "doctor"
+},
+{
+"id": "a2-health-problem",
+"w": "health problem",
+"ipa": "ˈhelθ ˌprɑb.ləm",
+"pos": "n",
+"lvl": "A2",
+"def": "Something wrong with your body or mind.",
+"ex": "Do you have any health problems?",
+"m": {
+"tr": "sağlık sorunu",
+"es": "problema de salud",
+"pt": "problema de saúde",
+"de": "gesundheitliches Problem",
+"ru": "проблема со здоровьем",
+"uk": "проблема зі здоров'ям"
+},
+"d": {
+"tr": "Vücudunda ya da zihninde yanlış olan bir şey.",
+"es": "Algo que va mal en tu cuerpo o mente.",
+"pt": "Algo errado no seu corpo ou mente.",
+"de": "Etwas, das mit Körper oder Geist nicht stimmt.",
+"ru": "Что-то не в порядке с телом или психикой.",
+"uk": "Щось не так із тілом чи психікою."
+},
+"e": "⚕️",
+"c": "doctor"
+},
+{
+"id": "a2-sore",
+"w": "sore",
+"ipa": "sɔr",
+"pos": "adj",
+"lvl": "A2",
+"def": "Painful, especially when you touch it.",
+"ex": "My legs are sore after the run.",
+"m": {
+"tr": "ağrılı, sızlayan",
+"es": "dolorido",
+"pt": "dolorido",
+"de": "wund, schmerzend",
+"ru": "болезненный, ноющий",
+"uk": "болючий, що ниє"
+},
+"d": {
+"tr": "Özellikle dokununca acıyan.",
+"es": "Que duele, sobre todo al tocarlo.",
+"pt": "Que dói, principalmente ao tocar.",
+"de": "Schmerzhaft, besonders bei Berührung.",
+"ru": "Болящий, особенно при касании.",
+"uk": "Болючий, особливо при дотику."
+},
+"e": "😖",
+"c": "doctor"
+},
+{
+"id": "a2-itchy",
+"w": "itchy",
+"ipa": "ˈɪtʃ.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "Making you want to scratch your skin.",
+"ex": "My eyes are red and itchy.",
+"m": {
+"tr": "kaşıntılı",
+"es": "que pica",
+"pt": "coçando",
+"de": "juckend",
+"ru": "зудящий",
+"uk": "свербливий"
+},
+"d": {
+"tr": "Derini kaşımak istemene neden olan.",
+"es": "Que te hace querer rascarte.",
+"pt": "Que faz você querer se coçar.",
+"de": "So, dass man sich kratzen will.",
+"ru": "Вызывающий желание почесаться.",
+"uk": "Що викликає бажання почухатися."
+},
+"e": "🦟",
+"c": "doctor"
+},
+{
+"id": "a2-chest-pain",
+"w": "chest pain",
+"ipa": "ˈtʃest ˌpeɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A hurting feeling in the front of your body.",
+"ex": "Call a doctor if you have chest pain.",
+"m": {
+"tr": "göğüs ağrısı",
+"es": "dolor de pecho",
+"pt": "dor no peito",
+"de": "Brustschmerzen",
+"ru": "боль в груди",
+"uk": "біль у грудях"
+},
+"d": {
+"tr": "Vücudunun önünde acı hissi.",
+"es": "Sensación de dolor en la parte delantera del cuerpo.",
+"pt": "Sensação de dor na frente do corpo.",
+"de": "Schmerzgefühl vorne am Oberkörper.",
+"ru": "Болезненное ощущение в груди.",
+"uk": "Болісне відчуття в грудях."
+},
+"e": "💔",
+"c": "doctor"
+},
+{
+"id": "a2-back-pain",
+"w": "back pain",
+"ipa": "ˈbæk ˌpeɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A hurting feeling in your back.",
+"ex": "Many office workers have back pain.",
+"m": {
+"tr": "sırt ağrısı",
+"es": "dolor de espalda",
+"pt": "dor nas costas",
+"de": "Rückenschmerzen",
+"ru": "боль в спине",
+"uk": "біль у спині"
+},
+"d": {
+"tr": "Sırtında acı hissi.",
+"es": "Sensación de dolor en la espalda.",
+"pt": "Sensação de dor nas costas.",
+"de": "Schmerzgefühl im Rücken.",
+"ru": "Болезненное ощущение в спине.",
+"uk": "Болісне відчуття в спині."
+},
+"e": "🧍‍♂️",
+"c": "doctor"
+},
+{
+"id": "a2-stomach-bug",
+"w": "stomach bug",
+"ipa": "ˈstʌm.ək ˌbʌɡ",
+"pos": "n",
+"lvl": "A2",
+"def": "A short illness that makes you sick in your stomach.",
+"ex": "He missed school with a stomach bug.",
+"m": {
+"tr": "mide virüsü",
+"es": "virus estomacal",
+"pt": "virose estomacal",
+"de": "Magen-Darm-Virus",
+"ru": "кишечная инфекция",
+"uk": "кишкова інфекція"
+},
+"d": {
+"tr": "Midende rahatsızlık yapan kısa süreli hastalık.",
+"es": "Enfermedad corta que te revuelve el estómago.",
+"pt": "Doença curta que dá mal-estar no estômago.",
+"de": "Kurze Krankheit mit Magenbeschwerden.",
+"ru": "Короткая болезнь с расстройством желудка.",
+"uk": "Коротка хвороба з розладом шлунка."
+},
+"e": "🦠",
+"c": "doctor"
+},
+{
+"id": "a2-get-well-soon",
+"w": "get well soon",
+"ipa": "ˌɡet ˌwel ˈsun",
+"pos": "phr",
+"lvl": "A2",
+"def": "Words you say to someone who is ill.",
+"ex": "Get well soon, we miss you!",
+"m": {
+"tr": "geçmiş olsun",
+"es": "que te mejores",
+"pt": "melhoras",
+"de": "gute Besserung",
+"ru": "выздоравливай",
+"uk": "одужуй"
+},
+"d": {
+"tr": "Hasta birine söylediğin söz.",
+"es": "Lo que dices a alguien que está enfermo.",
+"pt": "O que se diz a alguém doente.",
+"de": "Was man zu jemandem sagt, der krank ist.",
+"ru": "Пожелание больному человеку.",
+"uk": "Побажання хворій людині."
+},
+"e": "💐",
+"c": "doctor"
+},
+{
+"id": "a2-weigh",
+"w": "weigh",
+"ipa": "weɪ",
+"pos": "v",
+"lvl": "A2",
+"def": "To measure how heavy someone or something is.",
+"ex": "The nurse weighed the baby.",
+"m": {
+"tr": "tartmak",
+"es": "pesar",
+"pt": "pesar",
+"de": "wiegen",
+"ru": "взвешивать",
+"uk": "зважувати"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin ne kadar ağır olduğunu ölçmek.",
+"es": "Medir cuánto pesa alguien o algo.",
+"pt": "Medir quanto pesa alguém ou algo.",
+"de": "Messen, wie schwer jemand ist.",
+"ru": "Измерять, сколько весит кто-то.",
+"uk": "Вимірювати, скільки важить хтось."
+},
+"e": "⚖️",
+"c": "doctor"
+},
+{
+"id": "a2-measure",
+"w": "measure",
+"ipa": "ˈmeʒ.ər",
+"pos": "v",
+"lvl": "A2",
+"def": "To find the size or amount of something.",
+"ex": "The doctor measured my height.",
+"m": {
+"tr": "ölçmek",
+"es": "medir",
+"pt": "medir",
+"de": "messen",
+"ru": "измерять",
+"uk": "вимірювати"
+},
+"d": {
+"tr": "Bir şeyin boyutunu ya da miktarını bulmak.",
+"es": "Averiguar el tamaño o la cantidad de algo.",
+"pt": "Descobrir o tamanho ou a quantidade de algo.",
+"de": "Größe oder Menge von etwas feststellen.",
+"ru": "Определять размер или количество.",
+"uk": "Визначати розмір чи кількість."
+},
+"e": "📏",
+"c": "doctor"
+},
+{
+"id": "a2-medical-card",
+"w": "medical card",
+"ipa": "ˈmed.ɪ.kəl ˌkɑrd",
+"pos": "n",
+"lvl": "A2",
+"def": "A card that shows you can use health services.",
+"ex": "Bring your medical card to the appointment.",
+"m": {
+"tr": "sağlık kartı",
+"es": "tarjeta sanitaria",
+"pt": "cartão de saúde",
+"de": "Krankenkassenkarte",
+"ru": "медицинский полис",
+"uk": "медична картка"
+},
+"d": {
+"tr": "Sağlık hizmetlerini kullanabildiğini gösteren kart.",
+"es": "Tarjeta que muestra que puedes usar la sanidad.",
+"pt": "Cartão que mostra que você pode usar a saúde pública.",
+"de": "Karte, mit der man Gesundheitsleistungen nutzt.",
+"ru": "Карточка для пользования медуслугами.",
+"uk": "Картка для користування медпослугами."
+},
+"e": "💳",
+"c": "doctor"
+},
+{
+"id": "a2-painful",
+"w": "painful",
+"ipa": "ˈpeɪn.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Causing pain.",
+"ex": "My knee is very painful today.",
+"m": {
+"tr": "acı veren, ağrılı",
+"es": "doloroso",
+"pt": "doloroso",
+"de": "schmerzhaft",
+"ru": "болезненный",
+"uk": "болісний"
+},
+"d": {
+"tr": "Acıya neden olan.",
+"es": "Que causa dolor.",
+"pt": "Que causa dor.",
+"de": "Schmerzen verursachend.",
+"ru": "Причиняющий боль.",
+"uk": "Що завдає болю."
+},
+"e": "😫",
+"c": "doctor"
+},
+{
+"id": "a2-sleep-well",
+"w": "sleep well",
+"ipa": "ˌslip ˈwel",
+"pos": "phr",
+"lvl": "A2",
+"def": "To have a good, long sleep.",
+"ex": "Do you sleep well at night?",
+"m": {
+"tr": "iyi uyumak",
+"es": "dormir bien",
+"pt": "dormir bem",
+"de": "gut schlafen",
+"ru": "хорошо спать",
+"uk": "добре спати"
+},
+"d": {
+"tr": "İyi ve uzun uyumak.",
+"es": "Tener un sueño bueno y largo.",
+"pt": "Ter um sono bom e longo.",
+"de": "Einen guten, langen Schlaf haben.",
+"ru": "Спать крепко и долго.",
+"uk": "Спати міцно й довго."
+},
+"e": "😴",
+"c": "doctor"
+},
+{
+"id": "a2-emergency-number",
+"w": "emergency number",
+"ipa": "ɪˈmɜr.dʒən.si ˌnʌm.bər",
+"pos": "n",
+"lvl": "A2",
+"def": "The phone number for police, fire or ambulance.",
+"ex": "The emergency number in Turkey is 112.",
+"m": {
+"tr": "acil durum numarası",
+"es": "número de emergencias",
+"pt": "número de emergência",
+"de": "Notrufnummer",
+"ru": "номер экстренных служб",
+"uk": "номер екстрених служб"
+},
+"d": {
+"tr": "Polis, itfaiye ya da ambulansın telefon numarası.",
+"es": "El teléfono de la policía, bomberos o ambulancia.",
+"pt": "O telefone da polícia, bombeiros ou ambulância.",
+"de": "Telefonnummer für Polizei, Feuerwehr oder Notarzt.",
+"ru": "Телефон полиции, пожарных или скорой.",
+"uk": "Телефон поліції, пожежників чи швидкої."
+},
+"e": "☎️",
+"c": "emergency"
+},
+{
+"id": "a2-fire-brigade",
+"w": "fire brigade",
+"ipa": "ˈfaɪr brɪˌɡeɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "The group of people whose job is to stop fires.",
+"ex": "Call the fire brigade!",
+"m": {
+"tr": "itfaiye",
+"es": "cuerpo de bomberos",
+"pt": "corpo de bombeiros",
+"de": "Feuerwehr",
+"ru": "пожарная служба",
+"uk": "пожежна служба"
+},
+"d": {
+"tr": "İşi yangınları söndürmek olan grup.",
+"es": "El grupo de personas que apaga incendios.",
+"pt": "O grupo de pessoas que apaga incêndios.",
+"de": "Gruppe, deren Aufgabe es ist, Brände zu löschen.",
+"ru": "Служба, которая тушит пожары.",
+"uk": "Служба, що гасить пожежі."
+},
+"e": "🚒",
+"c": "emergency"
+},
+{
+"id": "a2-police-officer",
+"w": "police officer",
+"ipa": "pəˈlis ˌɔ.fɪ.sər",
+"pos": "n",
+"lvl": "A2",
+"def": "A member of the police.",
+"ex": "A police officer helped the lost child.",
+"m": {
+"tr": "polis memuru",
+"es": "agente de policía",
+"pt": "policial",
+"de": "Polizist",
+"ru": "полицейский",
+"uk": "поліцейський"
+},
+"d": {
+"tr": "Polis teşkilatının bir üyesi.",
+"es": "Miembro de la policía.",
+"pt": "Membro da polícia.",
+"de": "Mitglied der Polizei.",
+"ru": "Сотрудник полиции.",
+"uk": "Співробітник поліції."
+},
+"e": "👮",
+"c": "emergency"
+},
+{
+"id": "a2-fall-down",
+"w": "fall down",
+"ipa": "ˌfɔl ˈdaʊn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To drop to the ground by accident.",
+"ex": "Be careful or you will fall down!",
+"m": {
+"tr": "düşmek",
+"es": "caerse",
+"pt": "cair",
+"de": "hinfallen",
+"ru": "падать",
+"uk": "падати"
+},
+"d": {
+"tr": "Kazara yere düşmek.",
+"es": "Caer al suelo sin querer.",
+"pt": "Cair no chão sem querer.",
+"de": "Aus Versehen zu Boden fallen.",
+"ru": "Случайно упасть на землю.",
+"uk": "Випадково впасти на землю."
+},
+"e": "🤕",
+"c": "emergency"
+},
+{
+"id": "a2-broken",
+"w": "broken",
+"ipa": "ˈbroʊ.kən",
+"pos": "adj",
+"lvl": "A2",
+"def": "Damaged and in pieces, or not working.",
+"ex": "I think his leg is broken.",
+"m": {
+"tr": "kırık",
+"es": "roto",
+"pt": "quebrado",
+"de": "gebrochen, kaputt",
+"ru": "сломанный",
+"uk": "зламаний"
+},
+"d": {
+"tr": "Hasar görmüş ve parçalanmış ya da çalışmayan.",
+"es": "Dañado y en pedazos, o que no funciona.",
+"pt": "Danificado e em pedaços, ou que não funciona.",
+"de": "Beschädigt oder nicht funktionierend.",
+"ru": "Повреждённый или неработающий.",
+"uk": "Пошкоджений або непрацюючий."
+},
+"e": "🦴",
+"c": "emergency"
+},
+{
+"id": "a2-stuck",
+"w": "stuck",
+"ipa": "stʌk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not able to move or get out.",
+"ex": "We are stuck in the lift!",
+"m": {
+"tr": "sıkışmış, mahsur",
+"es": "atrapado",
+"pt": "preso, entalado",
+"de": "feststecken",
+"ru": "застрявший",
+"uk": "застряглий"
+},
+"d": {
+"tr": "Hareket edemeyen ya da çıkamayan.",
+"es": "Que no puede moverse ni salir.",
+"pt": "Que não consegue se mover nem sair.",
+"de": "Nicht in der Lage, sich zu bewegen oder herauszukommen.",
+"ru": "Не способный двигаться или выбраться.",
+"uk": "Нездатний рухатися чи вибратися."
+},
+"e": "🛗",
+"c": "emergency"
+},
+{
+"id": "a2-thief",
+"w": "thief",
+"ipa": "θif",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who steals.",
+"ex": "A thief took my bag on the bus.",
+"m": {
+"tr": "hırsız",
+"es": "ladrón",
+"pt": "ladrão",
+"de": "Dieb",
+"ru": "вор",
+"uk": "злодій"
+},
+"d": {
+"tr": "Hırsızlık yapan kişi.",
+"es": "Persona que roba.",
+"pt": "Pessoa que rouba.",
+"de": "Person, die stiehlt.",
+"ru": "Человек, который ворует.",
+"uk": "Людина, що краде."
+},
+"e": "🦹",
+"c": "emergency"
+},
+{
+"id": "a2-be-careful",
+"w": "be careful",
+"ipa": "ˌbi ˈker.fəl",
+"pos": "phr",
+"lvl": "A2",
+"def": "Words to tell someone to watch out for danger.",
+"ex": "Be careful, the floor is wet!",
+"m": {
+"tr": "dikkat et",
+"es": "ten cuidado",
+"pt": "tenha cuidado",
+"de": "pass auf",
+"ru": "будь осторожен",
+"uk": "будь обережний"
+},
+"d": {
+"tr": "Birine tehlikeye dikkat etmesini söyleyen söz.",
+"es": "Palabras para avisar a alguien de un peligro.",
+"pt": "Palavras para avisar alguém de um perigo.",
+"de": "Worte, mit denen man vor Gefahr warnt.",
+"ru": "Слова, предупреждающие об опасности.",
+"uk": "Слова, що попереджають про небезпеку."
+},
+"e": "⚠️",
+"c": "emergency"
+},
+{
+"id": "a2-safe-place",
+"w": "safe place",
+"ipa": "ˌseɪf ˈpleɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where you can't be hurt.",
+"ex": "Go to a safe place during an earthquake.",
+"m": {
+"tr": "güvenli yer",
+"es": "lugar seguro",
+"pt": "lugar seguro",
+"de": "sicherer Ort",
+"ru": "безопасное место",
+"uk": "безпечне місце"
+},
+"d": {
+"tr": "Zarar göremeyeceğin yer.",
+"es": "Lugar donde no te pueden hacer daño.",
+"pt": "Lugar onde você não pode se machucar.",
+"de": "Ort, an dem man nicht verletzt werden kann.",
+"ru": "Место, где ничего не угрожает.",
+"uk": "Місце, де нічого не загрожує."
+},
+"e": "🛡️",
+"c": "emergency"
+},
+{
+"id": "a2-fire-escape",
+"w": "fire escape",
+"ipa": "ˈfaɪr ɪˌskeɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "Stairs outside a building to leave it in a fire.",
+"ex": "Use the fire escape, not the lift.",
+"m": {
+"tr": "yangın merdiveni",
+"es": "escalera de incendios",
+"pt": "escada de incêndio",
+"de": "Feuertreppe",
+"ru": "пожарная лестница",
+"uk": "пожежні сходи"
+},
+"d": {
+"tr": "Yangında binadan çıkmak için dış merdiven.",
+"es": "Escalera exterior para salir en caso de incendio.",
+"pt": "Escada externa para sair em caso de incêndio.",
+"de": "Außentreppe zum Verlassen bei Feuer.",
+"ru": "Наружная лестница для выхода при пожаре.",
+"uk": "Зовнішні сходи для виходу під час пожежі."
+},
+"e": "🪜",
+"c": "emergency"
+},
+{
+"id": "a2-glad",
+"w": "glad",
+"ipa": "ɡlæd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happy about something.",
+"ex": "I'm glad you came!",
+"m": {
+"tr": "memnun",
+"es": "contento",
+"pt": "contente",
+"de": "froh",
+"ru": "рад",
+"uk": "радий"
+},
+"d": {
+"tr": "Bir şey için mutlu.",
+"es": "Feliz por algo.",
+"pt": "Feliz por algo.",
+"de": "Über etwas fröhlich.",
+"ru": "Счастлив из-за чего-то.",
+"uk": "Щасливий через щось."
+},
+"e": "😃",
+"c": "feelings"
+},
+{
+"id": "a2-upset",
+"w": "upset",
+"ipa": "ʌpˈset",
+"pos": "adj",
+"lvl": "A2",
+"def": "Unhappy and worried because something bad happened.",
+"ex": "She was upset about the news.",
+"m": {
+"tr": "üzgün (bir şeye)",
+"es": "disgustado",
+"pt": "chateado",
+"de": "aufgebracht, betrübt",
+"ru": "расстроенный",
+"uk": "засмучений"
+},
+"d": {
+"tr": "Kötü bir şey olduğu için mutsuz ve endişeli.",
+"es": "Triste y preocupado porque pasó algo malo.",
+"pt": "Triste e preocupado porque algo ruim aconteceu.",
+"de": "Unglücklich, weil etwas Schlechtes passiert ist.",
+"ru": "Огорчённый из-за плохого события.",
+"uk": "Засмучений через погану подію."
+},
+"e": "😢",
+"c": "feelings"
+},
+{
+"id": "a2-scared",
+"w": "scared",
+"ipa": "skerd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Afraid.",
+"ex": "My son is scared of dogs.",
+"m": {
+"tr": "korkmuş",
+"es": "asustado",
+"pt": "assustado",
+"de": "verängstigt",
+"ru": "испуганный",
+"uk": "наляканий"
+},
+"d": {
+"tr": "Korku duyan.",
+"es": "Que tiene miedo.",
+"pt": "Que está com medo.",
+"de": "Ängstlich.",
+"ru": "Испытывающий страх.",
+"uk": "Який відчуває страх."
+},
+"e": "😨",
+"c": "feelings"
+},
+{
+"id": "a2-shy",
+"w": "shy",
+"ipa": "ʃaɪ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Nervous about talking to people you don't know.",
+"ex": "She's shy at parties.",
+"m": {
+"tr": "utangaç",
+"es": "tímido",
+"pt": "tímido",
+"de": "schüchtern",
+"ru": "застенчивый",
+"uk": "сором'язливий"
+},
+"d": {
+"tr": "Tanımadığı insanlarla konuşmaktan çekinen.",
+"es": "Nervioso al hablar con desconocidos.",
+"pt": "Nervoso ao falar com desconhecidos.",
+"de": "Unsicher beim Reden mit Fremden.",
+"ru": "Робеющий говорить с незнакомыми.",
+"uk": "Що соромиться говорити з незнайомими."
+},
+"e": "🙈",
+"c": "feelings"
+},
+{
+"id": "a2-jealous",
+"w": "jealous",
+"ipa": "ˈdʒel.əs",
+"pos": "adj",
+"lvl": "A2",
+"def": "Unhappy because someone has something you want.",
+"ex": "He's jealous of his brother's new car.",
+"m": {
+"tr": "kıskanç",
+"es": "celoso",
+"pt": "com ciúmes",
+"de": "eifersüchtig, neidisch",
+"ru": "ревнивый, завистливый",
+"uk": "заздрісний, ревнивий"
+},
+"d": {
+"tr": "Başkasında istediği bir şey olduğu için mutsuz.",
+"es": "Infeliz porque otro tiene lo que tú quieres.",
+"pt": "Infeliz porque outro tem o que você quer.",
+"de": "Unglücklich, weil ein anderer etwas Gewünschtes hat.",
+"ru": "Несчастный, потому что у другого есть желаемое.",
+"uk": "Нещасний, бо в іншого є бажане."
+},
+"e": "😒",
+"c": "feelings"
+},
+{
+"id": "a2-cheerful",
+"w": "cheerful",
+"ipa": "ˈtʃɪr.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happy and positive.",
+"ex": "Our teacher is always cheerful.",
+"m": {
+"tr": "neşeli",
+"es": "alegre",
+"pt": "alegre",
+"de": "fröhlich",
+"ru": "весёлый",
+"uk": "веселий"
+},
+"d": {
+"tr": "Mutlu ve olumlu.",
+"es": "Feliz y positivo.",
+"pt": "Feliz e positivo.",
+"de": "Glücklich und positiv.",
+"ru": "Радостный и позитивный.",
+"uk": "Радісний і позитивний."
+},
+"e": "😁",
+"c": "feelings"
+},
+{
+"id": "a2-sleepy",
+"w": "sleepy",
+"ipa": "ˈsli.pi",
+"pos": "adj",
+"lvl": "A2",
+"def": "Wanting to sleep.",
+"ex": "I feel sleepy after lunch.",
+"m": {
+"tr": "uykulu",
+"es": "somnoliento",
+"pt": "sonolento",
+"de": "schläfrig",
+"ru": "сонный",
+"uk": "сонний"
+},
+"d": {
+"tr": "Uyumak isteyen.",
+"es": "Que tiene ganas de dormir.",
+"pt": "Com vontade de dormir.",
+"de": "Müde, man möchte schlafen.",
+"ru": "Желающий спать.",
+"uk": "Який хоче спати."
+},
+"e": "🥱",
+"c": "feelings"
+},
+{
+"id": "a2-fed-up",
+"w": "fed up",
+"ipa": "ˌfed ˈʌp",
+"pos": "adj",
+"lvl": "A2",
+"def": "Bored or annoyed because something continues too long.",
+"ex": "I'm fed up with this rain.",
+"m": {
+"tr": "bıkmış",
+"es": "harto",
+"pt": "de saco cheio",
+"de": "die Nase voll haben",
+"ru": "сыт по горло",
+"uk": "набридло"
+},
+"d": {
+"tr": "Bir şey çok uzun sürdüğü için sıkılmış ya da sinirlenmiş.",
+"es": "Aburrido o molesto porque algo dura demasiado.",
+"pt": "Entediado ou irritado porque algo dura demais.",
+"de": "Gelangweilt, weil etwas zu lange dauert.",
+"ru": "Уставший от того, что что-то тянется.",
+"uk": "Втомлений від того, що щось триває."
+},
+"e": "😤",
+"c": "feelings"
+},
+{
+"id": "a2-pleased",
+"w": "pleased",
+"ipa": "plizd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happy and satisfied.",
+"ex": "We are very pleased with the hotel.",
+"m": {
+"tr": "hoşnut",
+"es": "satisfecho",
+"pt": "satisfeito",
+"de": "zufrieden",
+"ru": "довольный",
+"uk": "задоволений"
+},
+"d": {
+"tr": "Mutlu ve tatmin olmuş.",
+"es": "Feliz y conforme.",
+"pt": "Feliz e contente com algo.",
+"de": "Glücklich und zufrieden.",
+"ru": "Счастливый и удовлетворённый.",
+"uk": "Щасливий і вдоволений."
+},
+"e": "😊",
+"c": "feelings"
+},
+{
+"id": "a2-disappointed",
+"w": "disappointed",
+"ipa": "ˌdɪs.əˈpɔɪn.tɪd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Sad because something was not as good as you hoped.",
+"ex": "I was disappointed with my exam result.",
+"m": {
+"tr": "hayal kırıklığına uğramış",
+"es": "decepcionado",
+"pt": "decepcionado",
+"de": "enttäuscht",
+"ru": "разочарованный",
+"uk": "розчарований"
+},
+"d": {
+"tr": "Bir şey umduğu kadar iyi olmadığı için üzgün.",
+"es": "Triste porque algo no fue tan bueno como esperabas.",
+"pt": "Triste porque algo não foi tão bom quanto esperava.",
+"de": "Traurig, weil etwas nicht so gut war wie erhofft.",
+"ru": "Грустный из-за несбывшихся ожиданий.",
+"uk": "Сумний через нездійснені очікування."
+},
+"e": "😞",
+"c": "feelings"
+},
+{
+"id": "a2-homesick",
+"w": "homesick",
+"ipa": "ˈhoʊm.sɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Sad because you are far from your home and family.",
+"ex": "She felt homesick in her first month abroad.",
+"m": {
+"tr": "sıla hasreti çeken",
+"es": "nostálgico (de casa)",
+"pt": "com saudades de casa",
+"de": "Heimweh haben",
+"ru": "тоскующий по дому",
+"uk": "сумуючий за домом"
+},
+"d": {
+"tr": "Evinden ve ailesinden uzak olduğu için üzgün.",
+"es": "Triste por estar lejos de casa y de la familia.",
+"pt": "Triste por estar longe de casa e da família.",
+"de": "Traurig, weil man fern von Zuhause ist.",
+"ru": "Грустный вдали от дома и семьи.",
+"uk": "Сумний далеко від дому й родини."
+},
+"e": "🏠",
+"c": "feelings"
+},
+{
+"id": "a2-annoyed",
+"w": "annoyed",
+"ipa": "əˈnɔɪd",
+"pos": "adj",
+"lvl": "A2",
+"def": "A little angry.",
+"ex": "I was annoyed because the bus was late.",
+"m": {
+"tr": "sinirli, canı sıkkın",
+"es": "molesto",
+"pt": "irritado",
+"de": "verärgert",
+"ru": "раздражённый",
+"uk": "роздратований"
+},
+"d": {
+"tr": "Biraz kızgın.",
+"es": "Un poco enfadado.",
+"pt": "Um pouco bravo.",
+"de": "Ein bisschen wütend.",
+"ru": "Немного сердитый.",
+"uk": "Трохи сердитий."
+},
+"e": "😠",
+"c": "feelings"
+},
+{
+"id": "a2-unhappy",
+"w": "unhappy",
+"ipa": "ʌnˈhæp.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not happy.",
+"ex": "He looks unhappy today.",
+"m": {
+"tr": "mutsuz",
+"es": "infeliz",
+"pt": "infeliz",
+"de": "unglücklich",
+"ru": "несчастный",
+"uk": "нещасний"
+},
+"d": {
+"tr": "Mutlu olmayan.",
+"es": "Que no es feliz.",
+"pt": "Que não está feliz.",
+"de": "Nicht glücklich.",
+"ru": "Не счастливый.",
+"uk": "Не щасливий."
+},
+"e": "☹️",
+"c": "feelings"
 }
 ]
