@@ -2,7 +2,7 @@
 CATEGORY_LEVELS = {
     "animals": "A1 A2", "body": "A1 A2", "calendar": "A1", "city": "A1 A2", "clothes": "A1 A2",
     "colours": "A1", "everyday": "A1 A2", "family": "A1 A2", "food": "A1 A2", "home": "A1 A2",
-    "nature": "A1 A2", "numbers": "A1", "routine": "A1 A2", "school": "A1 A2", "shopping": "A1 A2",
+    "nature": "A1 A2", "numbers": "A1", "routine": "A1 A2", "school": "A1 A2 B1", "shopping": "A1 A2",
     "time": "A1 A2", "transport": "A1 A2", "weather": "A1 A2",
     "furniture": "A2", "hobbies": "A1 A2",
     "atSchool": "A2 B1", "doctor": "A2 B1", "emergency": "A2 B1", "feelings": "A2 B1", "health": "A2 B1",
@@ -11,8 +11,8 @@ CATEGORY_LEVELS = {
     "travel": "A2 B1",
     "apartment": "B1 B2", "bank": "B1 B2", "bills": "B1 B2", "license": "B1 B2", "support": "B1 B2",
     "townServices": "B1 B2",
-    "college": "B2 C1", "communication": "B2 C1", "describing": "B2 C1", "goals": "B2 C1",
-    "people": "B2 C1", "problems": "B2 C1", "thinking": "B2 C1", "work": "B2 C1",
+    "college": "B2 C1", "communication": "B1 B2 C1", "describing": "B1 B2 C1", "goals": "B1 B2 C1",
+    "people": "B1 B2 C1", "problems": "B2 C1", "thinking": "B1 B2 C1", "work": "B1 B2 C1",
     "bizMeetings": "B1", "bizEmails": "B1", "bizPresentations": "B2", "bizMarketing": "B2", "bizSales": "B2",
     "bizManagement": "B2", "bizFinance": "C1", "bizNegotiation": "C1",
 }
