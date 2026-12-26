@@ -15280,5 +15280,1679 @@
 },
 "e": "🧳",
 "c": "travel"
+},
+{
+"id": "b1-dripping-tap",
+"w": "dripping tap",
+"ipa": "ˌdrɪp.ɪŋ ˈtæp",
+"pos": "n",
+"lvl": "B1",
+"def": "A tap that lets water fall out in drops when it's off.",
+"ex": "The dripping tap kept me awake.",
+"m": {
+"tr": "damlatan musluk",
+"es": "grifo que gotea",
+"pt": "torneira pingando",
+"de": "tropfender Wasserhahn",
+"ru": "капающий кран",
+"uk": "кран, що капає"
+},
+"d": {
+"tr": "Kapalıyken damla damla su akıtan musluk.",
+"es": "Grifo que suelta gotas aunque esté cerrado.",
+"pt": "Torneira que solta gotas mesmo fechada.",
+"de": "Wasserhahn, der tropft, obwohl er zu ist.",
+"ru": "Кран, из которого капает вода.",
+"uk": "Кран, із якого капає вода."
+},
+"e": "💧",
+"c": "apartment"
+},
+{
+"id": "b1-furnished",
+"w": "furnished",
+"ipa": "ˈfɜr.nɪʃt",
+"pos": "adj",
+"lvl": "B1",
+"def": "With furniture already in it.",
+"ex": "We're looking for a furnished flat.",
+"m": {
+"tr": "eşyalı",
+"es": "amueblado",
+"pt": "mobiliado",
+"de": "möbliert",
+"ru": "меблированный",
+"uk": "мебльований"
+},
+"d": {
+"tr": "İçinde mobilyası olan.",
+"es": "Con muebles ya dentro.",
+"pt": "Com móveis já dentro.",
+"de": "Mit Möbeln ausgestattet.",
+"ru": "С мебелью внутри.",
+"uk": "З меблями всередині."
+},
+"e": "🛋️",
+"c": "apartment"
+},
+{
+"id": "b1-unfurnished",
+"w": "unfurnished",
+"ipa": "ʌnˈfɜr.nɪʃt",
+"pos": "adj",
+"lvl": "B1",
+"def": "With no furniture in it.",
+"ex": "The flat is unfurnished, so we need a bed.",
+"m": {
+"tr": "eşyasız",
+"es": "sin amueblar",
+"pt": "sem mobília",
+"de": "unmöbliert",
+"ru": "без мебели",
+"uk": "без меблів"
+},
+"d": {
+"tr": "İçinde mobilya olmayan.",
+"es": "Sin muebles dentro.",
+"pt": "Sem móveis dentro.",
+"de": "Ohne Möbel.",
+"ru": "Без мебели внутри.",
+"uk": "Без меблів усередині."
+},
+"e": "📦",
+"c": "apartment"
+},
+{
+"id": "b1-move-in",
+"w": "move in",
+"ipa": "ˌmuv ˈɪn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To start living in a new home.",
+"ex": "We move in next Saturday.",
+"m": {
+"tr": "taşınmak (yeni eve)",
+"es": "mudarse (a una casa)",
+"pt": "mudar-se para",
+"de": "einziehen",
+"ru": "въезжать",
+"uk": "в'їжджати"
+},
+"d": {
+"tr": "Yeni bir evde yaşamaya başlamak.",
+"es": "Empezar a vivir en una casa nueva.",
+"pt": "Começar a morar numa casa nova.",
+"de": "Anfangen, in einer neuen Wohnung zu wohnen.",
+"ru": "Начинать жить в новом жилье.",
+"uk": "Починати жити в новому житлі."
+},
+"e": "📥",
+"c": "apartment"
+},
+{
+"id": "b1-move-out",
+"w": "move out",
+"ipa": "ˌmuv ˈaʊt",
+"pos": "pv",
+"lvl": "B1",
+"def": "To leave the home where you live.",
+"ex": "They moved out last month.",
+"m": {
+"tr": "taşınıp çıkmak",
+"es": "irse de una casa",
+"pt": "sair de casa",
+"de": "ausziehen",
+"ru": "съезжать",
+"uk": "з'їжджати"
+},
+"d": {
+"tr": "Yaşadığın evden ayrılmak.",
+"es": "Dejar la casa donde vives.",
+"pt": "Deixar a casa onde mora.",
+"de": "Die eigene Wohnung verlassen.",
+"ru": "Покидать своё жильё.",
+"uk": "Залишати своє житло."
+},
+"e": "📤",
+"c": "apartment"
+},
+{
+"id": "b1-pest-control",
+"w": "pest control",
+"ipa": "ˈpest kənˌtroʊl",
+"pos": "n",
+"lvl": "B1",
+"def": "A service that gets rid of insects or mice in a building.",
+"ex": "We called pest control about the mice.",
+"m": {
+"tr": "ilaçlama servisi",
+"es": "control de plagas",
+"pt": "dedetização",
+"de": "Schädlingsbekämpfung",
+"ru": "дезинсекция",
+"uk": "дезінсекція"
+},
+"d": {
+"tr": "Binadaki böcek ya da fareleri yok eden hizmet.",
+"es": "Servicio que elimina insectos o ratones de un edificio.",
+"pt": "Serviço que elimina insetos ou ratos de um prédio.",
+"de": "Dienst gegen Ungeziefer im Gebäude.",
+"ru": "Служба по уничтожению насекомых и грызунов.",
+"uk": "Служба зі знищення комах і гризунів."
+},
+"e": "🐀",
+"c": "apartment"
+},
+{
+"id": "b1-peeling-paint",
+"w": "peeling paint",
+"ipa": "ˌpi.lɪŋ ˈpeɪnt",
+"pos": "n",
+"lvl": "B1",
+"def": "Paint that is coming off the wall in small pieces.",
+"ex": "There's peeling paint in the bathroom.",
+"m": {
+"tr": "dökülen boya",
+"es": "pintura que se desconcha",
+"pt": "tinta descascando",
+"de": "abblätternde Farbe",
+"ru": "облупившаяся краска",
+"uk": "облізла фарба"
+},
+"d": {
+"tr": "Duvardan küçük parçalar halinde dökülen boya.",
+"es": "Pintura que se cae de la pared en trozos.",
+"pt": "Tinta que sai da parede em pedacinhos.",
+"de": "Farbe, die in Stücken von der Wand fällt.",
+"ru": "Краска, отслаивающаяся от стены.",
+"uk": "Фарба, що відшаровується від стіни."
+},
+"e": "🎨",
+"c": "apartment"
+},
+{
+"id": "b1-lightbulb",
+"w": "lightbulb",
+"ipa": "ˈlaɪt.bʌlb",
+"pos": "n",
+"lvl": "B1",
+"def": "The glass part of a lamp that gives light.",
+"ex": "The lightbulb in the hall needs changing.",
+"m": {
+"tr": "ampul",
+"es": "bombilla",
+"pt": "lâmpada",
+"de": "Glühbirne",
+"ru": "лампочка",
+"uk": "лампочка"
+},
+"d": {
+"tr": "Lambanın ışık veren cam kısmı.",
+"es": "La parte de cristal de la lámpara que da luz.",
+"pt": "A parte de vidro da luminária que dá luz.",
+"de": "Glasteil einer Lampe, das leuchtet.",
+"ru": "Стеклянная часть лампы, дающая свет.",
+"uk": "Скляна частина лампи, що дає світло."
+},
+"e": "💡",
+"c": "apartment"
+},
+{
+"id": "b1-intercom",
+"w": "intercom",
+"ipa": "ˈɪn.tər.kɑm",
+"pos": "n",
+"lvl": "B1",
+"def": "A system to speak to people at the building's front door.",
+"ex": "Press the intercom for flat 6.",
+"m": {
+"tr": "diafon",
+"es": "portero automático",
+"pt": "interfone",
+"de": "Gegensprechanlage",
+"ru": "домофон",
+"uk": "домофон"
+},
+"d": {
+"tr": "Binanın ön kapısındaki kişilerle konuşma sistemi.",
+"es": "Sistema para hablar con quien está en la puerta del edificio.",
+"pt": "Sistema para falar com quem está na porta do prédio.",
+"de": "Anlage, um mit Leuten an der Haustür zu sprechen.",
+"ru": "Система связи с входной дверью дома.",
+"uk": "Система зв'язку з вхідними дверима будинку."
+},
+"e": "📟",
+"c": "apartment"
+},
+{
+"id": "b1-rent-increase",
+"w": "rent increase",
+"ipa": "ˈrent ˌɪn.kris",
+"pos": "n",
+"lvl": "B1",
+"def": "When the landlord asks for more rent.",
+"ex": "We got a letter about a rent increase.",
+"m": {
+"tr": "kira artışı",
+"es": "subida del alquiler",
+"pt": "aumento do aluguel",
+"de": "Mieterhöhung",
+"ru": "повышение арендной платы",
+"uk": "підвищення орендної плати"
+},
+"d": {
+"tr": "Ev sahibinin daha fazla kira istemesi.",
+"es": "Cuando el casero pide más alquiler.",
+"pt": "Quando o proprietário pede mais aluguel.",
+"de": "Wenn der Vermieter mehr Miete verlangt.",
+"ru": "Когда хозяин просит больше денег за жильё.",
+"uk": "Коли власник просить більше грошей за житло."
+},
+"e": "📈",
+"c": "apartment"
+},
+{
+"id": "b1-broken-lock",
+"w": "broken lock",
+"ipa": "ˌbroʊ.kən ˈlɑk",
+"pos": "n",
+"lvl": "B1",
+"def": "A lock that doesn't work.",
+"ex": "The front door has a broken lock.",
+"m": {
+"tr": "bozuk kilit",
+"es": "cerradura rota",
+"pt": "fechadura quebrada",
+"de": "kaputtes Schloss",
+"ru": "сломанный замок",
+"uk": "зламаний замок"
+},
+"d": {
+"tr": "Çalışmayan kilit.",
+"es": "Cerradura que no funciona.",
+"pt": "Fechadura que não funciona.",
+"de": "Schloss, das nicht funktioniert.",
+"ru": "Замок, который не работает.",
+"uk": "Замок, що не працює."
+},
+"e": "🔓",
+"c": "apartment"
+},
+{
+"id": "b1-account-number",
+"w": "account number",
+"ipa": "əˈkaʊnt ˌnʌm.bər",
+"pos": "n",
+"lvl": "B1",
+"def": "The number of your bank account.",
+"ex": "Write your account number on the form.",
+"m": {
+"tr": "hesap numarası",
+"es": "número de cuenta",
+"pt": "número da conta",
+"de": "Kontonummer",
+"ru": "номер счёта",
+"uk": "номер рахунку"
+},
+"d": {
+"tr": "Banka hesabının numarası.",
+"es": "El número de tu cuenta bancaria.",
+"pt": "O número da sua conta bancária.",
+"de": "Die Nummer des Bankkontos.",
+"ru": "Номер банковского счёта.",
+"uk": "Номер банківського рахунку."
+},
+"e": "🔢",
+"c": "bank"
+},
+{
+"id": "b1-card-reader",
+"w": "card reader",
+"ipa": "ˈkɑrd ˌri.dər",
+"pos": "n",
+"lvl": "B1",
+"def": "A small machine that reads a bank card when you pay.",
+"ex": "Put your card in the card reader.",
+"m": {
+"tr": "kart okuyucu",
+"es": "datáfono",
+"pt": "maquininha de cartão",
+"de": "Kartenlesegerät",
+"ru": "терминал оплаты",
+"uk": "термінал оплати"
+},
+"d": {
+"tr": "Ödeme yaparken banka kartını okuyan küçük makine.",
+"es": "Máquina pequeña que lee la tarjeta al pagar.",
+"pt": "Máquina pequena que lê o cartão ao pagar.",
+"de": "Kleines Gerät, das die Karte beim Zahlen liest.",
+"ru": "Устройство, считывающее карту при оплате.",
+"uk": "Пристрій, що зчитує картку під час оплати."
+},
+"e": "📠",
+"c": "bank"
+},
+{
+"id": "b1-cashback",
+"w": "cashback",
+"ipa": "ˈkæʃ.bæk",
+"pos": "n",
+"lvl": "B1",
+"def": "Money you get back after you buy something.",
+"ex": "This card gives 1% cashback.",
+"m": {
+"tr": "nakit iade (kampanya)",
+"es": "reembolso (cashback)",
+"pt": "cashback",
+"de": "Cashback",
+"ru": "кэшбэк",
+"uk": "кешбек"
+},
+"d": {
+"tr": "Bir şey aldıktan sonra geri aldığın para.",
+"es": "Dinero que te devuelven después de comprar.",
+"pt": "Dinheiro que volta para você depois de comprar.",
+"de": "Geld, das man nach dem Kauf zurückbekommt.",
+"ru": "Деньги, возвращаемые после покупки.",
+"uk": "Гроші, що повертаються після покупки."
+},
+"e": "💸",
+"c": "bank"
+},
+{
+"id": "b1-open-an-account",
+"w": "open an account",
+"ipa": "ˌoʊ.pən ən əˈkaʊnt",
+"pos": "phr",
+"lvl": "B1",
+"def": "To start a new bank account.",
+"ex": "I want to open an account for my son.",
+"m": {
+"tr": "hesap açmak",
+"es": "abrir una cuenta",
+"pt": "abrir uma conta",
+"de": "ein Konto eröffnen",
+"ru": "открыть счёт",
+"uk": "відкрити рахунок"
+},
+"d": {
+"tr": "Yeni bir banka hesabı başlatmak.",
+"es": "Empezar una cuenta bancaria nueva.",
+"pt": "Começar uma conta bancária nova.",
+"de": "Ein neues Bankkonto anlegen.",
+"ru": "Завести новый банковский счёт.",
+"uk": "Завести новий банківський рахунок."
+},
+"e": "🆕",
+"c": "bank"
+},
+{
+"id": "b1-savings",
+"w": "savings",
+"ipa": "ˈseɪ.vɪŋz",
+"pos": "n",
+"lvl": "B1",
+"def": "Money you keep and don't spend.",
+"ex": "We used our savings to buy a car.",
+"m": {
+"tr": "birikim",
+"es": "ahorros",
+"pt": "economias",
+"de": "Ersparnisse",
+"ru": "сбережения",
+"uk": "заощадження"
+},
+"d": {
+"tr": "Biriktirip harcamadığın para.",
+"es": "Dinero que guardas y no gastas.",
+"pt": "Dinheiro que você guarda e não gasta.",
+"de": "Geld, das man aufhebt und nicht ausgibt.",
+"ru": "Деньги, которые копишь и не тратишь.",
+"uk": "Гроші, які відкладаєш і не витрачаєш."
+},
+"e": "🐷",
+"c": "bank"
+},
+{
+"id": "b1-interest-rate",
+"w": "interest rate",
+"ipa": "ˈɪn.trəst ˌreɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "The percentage a bank charges or pays for money.",
+"ex": "The interest rate on this loan is 3%.",
+"m": {
+"tr": "faiz oranı",
+"es": "tipo de interés",
+"pt": "taxa de juros",
+"de": "Zinssatz",
+"ru": "процентная ставка",
+"uk": "відсоткова ставка"
+},
+"d": {
+"tr": "Bir bankanın para için aldığı ya da ödediği yüzde.",
+"es": "El porcentaje que cobra o paga un banco por el dinero.",
+"pt": "A porcentagem que o banco cobra ou paga pelo dinheiro.",
+"de": "Prozentsatz, den eine Bank verlangt oder zahlt.",
+"ru": "Процент, который банк берёт или платит.",
+"uk": "Відсоток, який банк бере чи платить."
+},
+"e": "📊",
+"c": "bank"
+},
+{
+"id": "b1-repay",
+"w": "repay",
+"ipa": "rɪˈpeɪ",
+"pos": "v",
+"lvl": "B1",
+"def": "To pay back money you borrowed.",
+"ex": "You must repay the loan in five years.",
+"m": {
+"tr": "geri ödemek",
+"es": "devolver (dinero)",
+"pt": "reembolsar",
+"de": "zurückzahlen",
+"ru": "возвращать (долг)",
+"uk": "повертати (борг)"
+},
+"d": {
+"tr": "Borç aldığın parayı geri ödemek.",
+"es": "Devolver el dinero que pediste prestado.",
+"pt": "Pagar de volta o dinheiro emprestado.",
+"de": "Geliehenes Geld zurückzahlen.",
+"ru": "Отдавать взятые в долг деньги.",
+"uk": "Віддавати позичені гроші."
+},
+"e": "↩️",
+"c": "bank"
+},
+{
+"id": "b1-debt",
+"w": "debt",
+"ipa": "det",
+"pos": "n",
+"lvl": "B1",
+"def": "Money that you owe to someone.",
+"ex": "They are trying to pay off their debt.",
+"m": {
+"tr": "borç",
+"es": "deuda",
+"pt": "dívida",
+"de": "Schulden",
+"ru": "долг",
+"uk": "борг"
+},
+"d": {
+"tr": "Birine borçlu olduğun para.",
+"es": "Dinero que le debes a alguien.",
+"pt": "Dinheiro que você deve a alguém.",
+"de": "Geld, das man jemandem schuldet.",
+"ru": "Деньги, которые ты должен.",
+"uk": "Гроші, які ти винен."
+},
+"e": "🧾",
+"c": "bank"
+},
+{
+"id": "b1-bank-holiday",
+"w": "bank holiday",
+"ipa": "ˌbæŋk ˈhɑl.ə.deɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "A public holiday when banks and many offices are closed.",
+"ex": "The bank is closed on Monday, it's a bank holiday.",
+"m": {
+"tr": "resmî tatil",
+"es": "día festivo",
+"pt": "feriado bancário",
+"de": "Feiertag",
+"ru": "выходной (праздничный)",
+"uk": "вихідний (святковий)"
+},
+"d": {
+"tr": "Bankaların ve birçok ofisin kapalı olduğu resmî tatil.",
+"es": "Festivo en que cierran los bancos y muchas oficinas.",
+"pt": "Feriado em que bancos e escritórios fecham.",
+"de": "Gesetzlicher Feiertag, an dem Banken zu sind.",
+"ru": "Праздник, когда банки закрыты.",
+"uk": "Свято, коли банки зачинені."
+},
+"e": "🏖️",
+"c": "bank"
+},
+{
+"id": "b1-teller",
+"w": "teller",
+"ipa": "ˈtel.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who works at the counter in a bank.",
+"ex": "The teller counted the money twice.",
+"m": {
+"tr": "veznedar",
+"es": "cajero (de banco)",
+"pt": "caixa (de banco)",
+"de": "Bankangestellter am Schalter",
+"ru": "кассир (в банке)",
+"uk": "касир (у банку)"
+},
+"d": {
+"tr": "Bankada gişede çalışan kişi.",
+"es": "Persona que atiende en la ventanilla del banco.",
+"pt": "Pessoa que atende no guichê do banco.",
+"de": "Person am Schalter einer Bank.",
+"ru": "Сотрудник у окна в банке.",
+"uk": "Працівник біля віконця в банку."
+},
+"e": "🧑‍💼",
+"c": "bank"
+},
+{
+"id": "b1-gas-bill",
+"w": "gas bill",
+"ipa": "ˈɡæs ˌbɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "The bill for the gas you use.",
+"ex": "Our gas bill was high in January.",
+"m": {
+"tr": "doğalgaz faturası",
+"es": "factura del gas",
+"pt": "conta de gás",
+"de": "Gasrechnung",
+"ru": "счёт за газ",
+"uk": "рахунок за газ"
+},
+"d": {
+"tr": "Kullandığın gaz için gelen fatura.",
+"es": "La factura del gas que usas.",
+"pt": "A conta do gás que você usa.",
+"de": "Die Rechnung für das verbrauchte Gas.",
+"ru": "Счёт за израсходованный газ.",
+"uk": "Рахунок за використаний газ."
+},
+"e": "🔥",
+"c": "bills"
+},
+{
+"id": "b1-electricity-bill",
+"w": "electricity bill",
+"ipa": "ˌɪl.ekˈtrɪs.ə.ti ˌbɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "The bill for the electricity you use.",
+"ex": "Turn off the lights to save on the electricity bill.",
+"m": {
+"tr": "elektrik faturası",
+"es": "factura de la luz",
+"pt": "conta de luz",
+"de": "Stromrechnung",
+"ru": "счёт за электричество",
+"uk": "рахунок за електрику"
+},
+"d": {
+"tr": "Kullandığın elektrik için gelen fatura.",
+"es": "La factura de la electricidad que usas.",
+"pt": "A conta da luz que você usa.",
+"de": "Die Rechnung für den verbrauchten Strom.",
+"ru": "Счёт за израсходованное электричество.",
+"uk": "Рахунок за використану електрику."
+},
+"e": "⚡",
+"c": "bills"
+},
+{
+"id": "b1-energy-supplier",
+"w": "energy supplier",
+"ipa": "ˈen.ər.dʒi səˌplaɪ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "The company that sells you gas and electricity.",
+"ex": "We changed our energy supplier.",
+"m": {
+"tr": "enerji şirketi",
+"es": "compañía eléctrica",
+"pt": "fornecedora de energia",
+"de": "Energieversorger",
+"ru": "энергоснабжающая компания",
+"uk": "енергопостачальник"
+},
+"d": {
+"tr": "Sana gaz ve elektrik satan şirket.",
+"es": "La empresa que te vende gas y luz.",
+"pt": "A empresa que vende gás e luz para você.",
+"de": "Firma, die Gas und Strom liefert.",
+"ru": "Компания, продающая газ и электричество.",
+"uk": "Компанія, що продає газ і електрику."
+},
+"e": "🏭",
+"c": "bills"
+},
+{
+"id": "b1-provider",
+"w": "provider",
+"ipa": "prəˈvaɪ.dər",
+"pos": "n",
+"lvl": "B1",
+"def": "A company that gives a service like internet or phone.",
+"ex": "Call your internet provider about the problem.",
+"m": {
+"tr": "hizmet sağlayıcı",
+"es": "proveedor",
+"pt": "provedor",
+"de": "Anbieter",
+"ru": "провайдер",
+"uk": "провайдер"
+},
+"d": {
+"tr": "İnternet ya da telefon gibi hizmet veren şirket.",
+"es": "Empresa que da un servicio como internet o teléfono.",
+"pt": "Empresa que oferece um serviço como internet ou telefone.",
+"de": "Firma, die Internet oder Telefon anbietet.",
+"ru": "Компания, предоставляющая интернет или связь.",
+"uk": "Компанія, що надає інтернет чи зв'язок."
+},
+"e": "📡",
+"c": "bills"
+},
+{
+"id": "b1-contract",
+"w": "contract",
+"ipa": "ˈkɑn.trækt",
+"pos": "n",
+"lvl": "B1",
+"def": "A legal agreement you sign.",
+"ex": "The phone contract is for two years.",
+"m": {
+"tr": "sözleşme",
+"es": "contrato",
+"pt": "contrato",
+"de": "Vertrag",
+"ru": "договор, контракт",
+"uk": "договір, контракт"
+},
+"d": {
+"tr": "İmzaladığın yasal anlaşma.",
+"es": "Acuerdo legal que firmas.",
+"pt": "Acordo legal que você assina.",
+"de": "Rechtliche Vereinbarung, die man unterschreibt.",
+"ru": "Юридическое соглашение, которое подписываешь.",
+"uk": "Юридична угода, яку підписуєш."
+},
+"e": "📝",
+"c": "bills"
+},
+{
+"id": "b1-unpaid",
+"w": "unpaid",
+"ipa": "ʌnˈpeɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not paid yet.",
+"ex": "You have two unpaid bills.",
+"m": {
+"tr": "ödenmemiş",
+"es": "impagado",
+"pt": "não pago",
+"de": "unbezahlt",
+"ru": "неоплаченный",
+"uk": "неоплачений"
+},
+"d": {
+"tr": "Henüz ödenmemiş.",
+"es": "Que aún no se ha pagado.",
+"pt": "Que ainda não foi pago.",
+"de": "Noch nicht bezahlt.",
+"ru": "Ещё не оплаченный.",
+"uk": "Ще не оплачений."
+},
+"e": "❗",
+"c": "bills"
+},
+{
+"id": "b1-reminder",
+"w": "reminder",
+"ipa": "rɪˈmaɪn.dər",
+"pos": "n",
+"lvl": "B1",
+"def": "A letter or message to help you remember to do something.",
+"ex": "I got a reminder to pay the water bill.",
+"m": {
+"tr": "hatırlatma",
+"es": "recordatorio",
+"pt": "lembrete",
+"de": "Erinnerung, Mahnung",
+"ru": "напоминание",
+"uk": "нагадування"
+},
+"d": {
+"tr": "Bir şeyi yapmayı hatırlaman için mektup ya da mesaj.",
+"es": "Carta o mensaje para que recuerdes hacer algo.",
+"pt": "Carta ou mensagem para lembrar de fazer algo.",
+"de": "Brief oder Nachricht, die an etwas erinnert.",
+"ru": "Письмо или сообщение-напоминание.",
+"uk": "Лист чи повідомлення-нагадування."
+},
+"e": "🔔",
+"c": "bills"
+},
+{
+"id": "b1-cut-off",
+"w": "cut off",
+"ipa": "ˌkʌt ˈɔf",
+"pos": "pv",
+"lvl": "B1",
+"def": "To stop a service like gas or electricity.",
+"ex": "They cut off our electricity because we didn't pay.",
+"m": {
+"tr": "kesmek (hizmet)",
+"es": "cortar (el suministro)",
+"pt": "cortar (o fornecimento)",
+"de": "abstellen, sperren",
+"ru": "отключить",
+"uk": "відключити"
+},
+"d": {
+"tr": "Gaz ya da elektrik gibi bir hizmeti durdurmak.",
+"es": "Parar un servicio como el gas o la luz.",
+"pt": "Parar um serviço como gás ou luz.",
+"de": "Einen Dienst wie Gas oder Strom abstellen.",
+"ru": "Прекратить подачу газа или электричества.",
+"uk": "Припинити подачу газу чи електрики."
+},
+"e": "✂️",
+"c": "bills"
+},
+{
+"id": "b1-quarterly",
+"w": "quarterly",
+"ipa": "ˈkwɔr.tər.li",
+"pos": "adj",
+"lvl": "B1",
+"def": "Happening every three months.",
+"ex": "We pay the water bill quarterly.",
+"m": {
+"tr": "üç aylık",
+"es": "trimestral",
+"pt": "trimestral",
+"de": "vierteljährlich",
+"ru": "ежеквартальный",
+"uk": "щоквартальний"
+},
+"d": {
+"tr": "Her üç ayda bir olan.",
+"es": "Que pasa cada tres meses.",
+"pt": "Que acontece a cada três meses.",
+"de": "Alle drei Monate.",
+"ru": "Происходящий каждые три месяца.",
+"uk": "Що відбувається кожні три місяці."
+},
+"e": "📆",
+"c": "bills"
+},
+{
+"id": "b1-heating-bill",
+"w": "heating bill",
+"ipa": "ˈhi.tɪŋ ˌbɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "The bill for keeping your home warm.",
+"ex": "Our heating bill doubled this winter.",
+"m": {
+"tr": "ısınma faturası",
+"es": "factura de la calefacción",
+"pt": "conta de aquecimento",
+"de": "Heizkostenabrechnung",
+"ru": "счёт за отопление",
+"uk": "рахунок за опалення"
+},
+"d": {
+"tr": "Evini sıcak tutmak için gelen fatura.",
+"es": "La factura por calentar tu casa.",
+"pt": "A conta por aquecer a casa.",
+"de": "Die Rechnung für das Heizen.",
+"ru": "Счёт за обогрев жилья.",
+"uk": "Рахунок за обігрів житла."
+},
+"e": "♨️",
+"c": "bills"
+},
+{
+"id": "b1-water-meter",
+"w": "water meter",
+"ipa": "ˈwɔ.tər ˌmi.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine that measures how much water you use.",
+"ex": "Someone came to read the water meter.",
+"m": {
+"tr": "su sayacı",
+"es": "contador del agua",
+"pt": "hidrômetro",
+"de": "Wasserzähler",
+"ru": "счётчик воды",
+"uk": "лічильник води"
+},
+"d": {
+"tr": "Ne kadar su kullandığını ölçen alet.",
+"es": "Aparato que mide cuánta agua usas.",
+"pt": "Aparelho que mede quanta água você usa.",
+"de": "Gerät, das den Wasserverbrauch misst.",
+"ru": "Прибор, измеряющий расход воды.",
+"uk": "Прилад, що вимірює витрату води."
+},
+"e": "🚰",
+"c": "bills"
+},
+{
+"id": "b1-driving-school",
+"w": "driving school",
+"ipa": "ˈdraɪ.vɪŋ ˌskul",
+"pos": "n",
+"lvl": "B1",
+"def": "A company that teaches people to drive.",
+"ex": "I signed up at a driving school.",
+"m": {
+"tr": "sürücü kursu",
+"es": "autoescuela",
+"pt": "autoescola",
+"de": "Fahrschule",
+"ru": "автошкола",
+"uk": "автошкола"
+},
+"d": {
+"tr": "İnsanlara araba kullanmayı öğreten şirket.",
+"es": "Empresa que enseña a conducir.",
+"pt": "Empresa que ensina a dirigir.",
+"de": "Firma, die das Autofahren lehrt.",
+"ru": "Компания, обучающая вождению.",
+"uk": "Компанія, що навчає водінню."
+},
+"e": "🏫",
+"c": "license"
+},
+{
+"id": "b1-handbrake",
+"w": "handbrake",
+"ipa": "ˈhænd.breɪk",
+"pos": "n",
+"lvl": "B1",
+"def": "A brake you pull with your hand to keep a car still.",
+"ex": "Put the handbrake on when you park.",
+"m": {
+"tr": "el freni",
+"es": "freno de mano",
+"pt": "freio de mão",
+"de": "Handbremse",
+"ru": "ручной тормоз",
+"uk": "ручне гальмо"
+},
+"d": {
+"tr": "Arabayı sabit tutmak için elinle çektiğin fren.",
+"es": "Freno que tiras con la mano para que el coche no se mueva.",
+"pt": "Freio que se puxa com a mão para o carro não se mexer.",
+"de": "Bremse, die man mit der Hand zieht.",
+"ru": "Тормоз, который тянут рукой.",
+"uk": "Гальмо, яке тягнуть рукою."
+},
+"e": "🅿️",
+"c": "license"
+},
+{
+"id": "b1-pull-over",
+"w": "pull over",
+"ipa": "ˌpʊl ˈoʊ.vər",
+"pos": "pv",
+"lvl": "B1",
+"def": "To drive to the side of the road and stop.",
+"ex": "The police told us to pull over.",
+"m": {
+"tr": "kenara çekmek",
+"es": "parar a un lado",
+"pt": "encostar",
+"de": "rechts ranfahren",
+"ru": "прижаться к обочине",
+"uk": "з'їхати на узбіччя"
+},
+"d": {
+"tr": "Yolun kenarına gidip durmak.",
+"es": "Ir al lado de la carretera y parar.",
+"pt": "Ir para o lado da estrada e parar.",
+"de": "An den Straßenrand fahren und anhalten.",
+"ru": "Съехать к краю дороги и остановиться.",
+"uk": "З'їхати до краю дороги й зупинитися."
+},
+"e": "↘️",
+"c": "license"
+},
+{
+"id": "b1-signal",
+"w": "signal",
+"ipa": "ˈsɪɡ.nəl",
+"pos": "v",
+"lvl": "B1",
+"def": "To show other drivers which way you will turn.",
+"ex": "Always signal before you change lanes.",
+"m": {
+"tr": "sinyal vermek",
+"es": "señalizar",
+"pt": "sinalizar",
+"de": "blinken",
+"ru": "подавать сигнал",
+"uk": "подавати сигнал"
+},
+"d": {
+"tr": "Diğer sürücülere hangi yöne döneceğini göstermek.",
+"es": "Indicar a otros conductores hacia dónde girarás.",
+"pt": "Mostrar aos outros motoristas para onde vai virar.",
+"de": "Anderen Fahrern die Richtung anzeigen.",
+"ru": "Показывать другим водителям поворот.",
+"uk": "Показувати іншим водіям поворот."
+},
+"e": "🔆",
+"c": "license"
+},
+{
+"id": "b1-ignition",
+"w": "ignition",
+"ipa": "ɪɡˈnɪʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "The place where you put the key to start the engine.",
+"ex": "Turn the key in the ignition.",
+"m": {
+"tr": "kontak",
+"es": "contacto (encendido)",
+"pt": "ignição",
+"de": "Zündung",
+"ru": "зажигание",
+"uk": "запалювання"
+},
+"d": {
+"tr": "Motoru çalıştırmak için anahtarı taktığın yer.",
+"es": "El sitio donde metes la llave para arrancar.",
+"pt": "O lugar onde se põe a chave para ligar o motor.",
+"de": "Wo man den Schlüssel zum Starten steckt.",
+"ru": "Место для ключа, чтобы завести мотор.",
+"uk": "Місце для ключа, щоб завести мотор."
+},
+"e": "🔑",
+"c": "license"
+},
+{
+"id": "b1-wing-mirror",
+"w": "wing mirror",
+"ipa": "ˈwɪŋ ˌmɪr.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A mirror on the side of a car.",
+"ex": "Check your wing mirror before you turn.",
+"m": {
+"tr": "yan ayna",
+"es": "retrovisor lateral",
+"pt": "retrovisor lateral",
+"de": "Außenspiegel",
+"ru": "боковое зеркало",
+"uk": "бокове дзеркало"
+},
+"d": {
+"tr": "Arabanın yanındaki ayna.",
+"es": "Espejo en el lado del coche.",
+"pt": "Espelho na lateral do carro.",
+"de": "Spiegel an der Seite des Autos.",
+"ru": "Зеркало сбоку машины.",
+"uk": "Дзеркало збоку машини."
+},
+"e": "🪞",
+"c": "license"
+},
+{
+"id": "b1-highway-code",
+"w": "highway code",
+"ipa": "ˌhaɪ.weɪ ˈkoʊd",
+"pos": "n",
+"lvl": "B1",
+"def": "The official rules for people using roads.",
+"ex": "Learn the highway code for the theory test.",
+"m": {
+"tr": "trafik kuralları kitabı",
+"es": "código de circulación",
+"pt": "código de trânsito",
+"de": "Straßenverkehrsordnung",
+"ru": "правила дорожного движения",
+"uk": "правила дорожнього руху"
+},
+"d": {
+"tr": "Yolu kullananlar için resmî kurallar.",
+"es": "Las reglas oficiales para quien usa la carretera.",
+"pt": "As regras oficiais para quem usa as estradas.",
+"de": "Offizielle Regeln für den Straßenverkehr.",
+"ru": "Официальные правила для участников движения.",
+"uk": "Офіційні правила для учасників руху."
+},
+"e": "📕",
+"c": "license"
+},
+{
+"id": "b1-fail-the-test",
+"w": "fail the test",
+"ipa": "ˌfeɪl ðə ˈtest",
+"pos": "phr",
+"lvl": "B1",
+"def": "To not pass the driving test.",
+"ex": "He failed the test because he didn't stop.",
+"m": {
+"tr": "sınavdan kalmak",
+"es": "suspender el examen",
+"pt": "reprovar no exame",
+"de": "durch die Prüfung fallen",
+"ru": "провалить экзамен",
+"uk": "провалити іспит"
+},
+"d": {
+"tr": "Sürüş sınavını geçememek.",
+"es": "No aprobar el examen de conducir.",
+"pt": "Não passar no exame de direção.",
+"de": "Die Fahrprüfung nicht bestehen.",
+"ru": "Не сдать экзамен по вождению.",
+"uk": "Не скласти іспит із водіння."
+},
+"e": "❌",
+"c": "license"
+},
+{
+"id": "b1-examiner",
+"w": "examiner",
+"ipa": "ɪɡˈzæm.ɪ.nər",
+"pos": "n",
+"lvl": "B1",
+"def": "The person who watches you and decides if you pass.",
+"ex": "The examiner was very calm.",
+"m": {
+"tr": "sınav görevlisi",
+"es": "examinador",
+"pt": "examinador",
+"de": "Prüfer",
+"ru": "экзаменатор",
+"uk": "екзаменатор"
+},
+"d": {
+"tr": "Seni izleyip geçip geçmediğine karar veren kişi.",
+"es": "La persona que te observa y decide si apruebas.",
+"pt": "A pessoa que observa e decide se você passa.",
+"de": "Person, die zusieht und über das Bestehen entscheidet.",
+"ru": "Человек, решающий, сдал ли ты.",
+"uk": "Людина, що вирішує, чи ти склав."
+},
+"e": "📋",
+"c": "license"
+},
+{
+"id": "b1-donation",
+"w": "donation",
+"ipa": "doʊˈneɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Money or things you give to help others.",
+"ex": "We made a donation to the food bank.",
+"m": {
+"tr": "bağış",
+"es": "donativo",
+"pt": "doação",
+"de": "Spende",
+"ru": "пожертвование",
+"uk": "пожертва"
+},
+"d": {
+"tr": "Başkalarına yardım için verdiğin para ya da eşya.",
+"es": "Dinero o cosas que das para ayudar.",
+"pt": "Dinheiro ou coisas que se dá para ajudar.",
+"de": "Geld oder Dinge, die man zum Helfen gibt.",
+"ru": "Деньги или вещи для помощи другим.",
+"uk": "Гроші чи речі для допомоги іншим."
+},
+"e": "💝",
+"c": "support"
+},
+{
+"id": "b1-community",
+"w": "community",
+"ipa": "kəˈmju.nə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "The people who live in one area.",
+"ex": "The whole community helped after the flood.",
+"m": {
+"tr": "topluluk, mahalle halkı",
+"es": "comunidad",
+"pt": "comunidade",
+"de": "Gemeinschaft",
+"ru": "сообщество, община",
+"uk": "громада"
+},
+"d": {
+"tr": "Bir bölgede yaşayan insanlar.",
+"es": "Las personas que viven en una zona.",
+"pt": "As pessoas que moram numa área.",
+"de": "Die Menschen, die in einem Gebiet leben.",
+"ru": "Люди, живущие в одном районе.",
+"uk": "Люди, що живуть в одному районі."
+},
+"e": "🏘️",
+"c": "support"
+},
+{
+"id": "b1-childcare",
+"w": "childcare",
+"ipa": "ˈtʃaɪld.ker",
+"pos": "n",
+"lvl": "B1",
+"def": "Looking after children while parents work.",
+"ex": "Childcare is very expensive here.",
+"m": {
+"tr": "çocuk bakımı",
+"es": "cuidado infantil",
+"pt": "cuidado infantil",
+"de": "Kinderbetreuung",
+"ru": "присмотр за детьми",
+"uk": "догляд за дітьми"
+},
+"d": {
+"tr": "Ebeveynler çalışırken çocuklara bakmak.",
+"es": "Cuidar a los niños mientras los padres trabajan.",
+"pt": "Cuidar das crianças enquanto os pais trabalham.",
+"de": "Kinder betreuen, während Eltern arbeiten.",
+"ru": "Уход за детьми, пока родители работают.",
+"uk": "Догляд за дітьми, поки батьки працюють."
+},
+"e": "🧸",
+"c": "support"
+},
+{
+"id": "b1-single-parent",
+"w": "single parent",
+"ipa": "ˌsɪŋ.ɡəl ˈper.ənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A mother or father who looks after a child alone.",
+"ex": "There is extra help for single parents.",
+"m": {
+"tr": "bekâr ebeveyn",
+"es": "padre o madre soltero",
+"pt": "pai ou mãe solo",
+"de": "Alleinerziehende",
+"ru": "родитель-одиночка",
+"uk": "одинокий батько чи мати"
+},
+"d": {
+"tr": "Çocuğa tek başına bakan anne ya da baba.",
+"es": "Madre o padre que cría a un hijo solo.",
+"pt": "Mãe ou pai que cria um filho sozinho.",
+"de": "Mutter oder Vater, die allein erziehen.",
+"ru": "Мать или отец, растящие ребёнка одни.",
+"uk": "Мати чи батько, що виховують дитину самі."
+},
+"e": "👩‍👧",
+"c": "support"
+},
+{
+"id": "b1-wheelchair",
+"w": "wheelchair",
+"ipa": "ˈwil.tʃer",
+"pos": "n",
+"lvl": "B1",
+"def": "A chair with wheels for people who can't walk.",
+"ex": "The building has a ramp for wheelchairs.",
+"m": {
+"tr": "tekerlekli sandalye",
+"es": "silla de ruedas",
+"pt": "cadeira de rodas",
+"de": "Rollstuhl",
+"ru": "инвалидная коляска",
+"uk": "інвалідний візок"
+},
+"d": {
+"tr": "Yürüyemeyen insanlar için tekerlekli sandalye.",
+"es": "Silla con ruedas para quien no puede caminar.",
+"pt": "Cadeira com rodas para quem não pode andar.",
+"de": "Stuhl mit Rädern für Menschen, die nicht gehen können.",
+"ru": "Кресло на колёсах для тех, кто не ходит.",
+"uk": "Крісло на колесах для тих, хто не ходить."
+},
+"e": "♿",
+"c": "support"
+},
+{
+"id": "b1-adviser",
+"w": "adviser",
+"ipa": "ədˈvaɪ.zər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to give advice.",
+"ex": "Speak to an adviser about your benefits.",
+"m": {
+"tr": "danışman",
+"es": "asesor",
+"pt": "consultor",
+"de": "Ratgeber (Person), Fachberater",
+"ru": "консультант",
+"uk": "консультант"
+},
+"d": {
+"tr": "İşi tavsiye vermek olan kişi.",
+"es": "Persona cuyo trabajo es aconsejar.",
+"pt": "Pessoa cujo trabalho é aconselhar.",
+"de": "Person, die beruflich berät.",
+"ru": "Человек, который даёт советы по работе.",
+"uk": "Людина, що дає поради за фахом."
+},
+"e": "🧑‍💼",
+"c": "support"
+},
+{
+"id": "b1-housing",
+"w": "housing",
+"ipa": "ˈhaʊ.zɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Homes for people to live in.",
+"ex": "The council helps families find housing.",
+"m": {
+"tr": "konut",
+"es": "vivienda",
+"pt": "moradia",
+"de": "Wohnraum",
+"ru": "жильё",
+"uk": "житло"
+},
+"d": {
+"tr": "İnsanların yaşaması için evler.",
+"es": "Casas para que viva la gente.",
+"pt": "Casas para as pessoas morarem.",
+"de": "Wohnungen für Menschen.",
+"ru": "Дома для проживания людей.",
+"uk": "Будинки для проживання людей."
+},
+"e": "🏠",
+"c": "support"
+},
+{
+"id": "b1-crisis",
+"w": "crisis",
+"ipa": "ˈkraɪ.sɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "A time of great danger or difficulty.",
+"ex": "Call the helpline if you are in crisis.",
+"m": {
+"tr": "kriz",
+"es": "crisis",
+"pt": "crise",
+"de": "Krise",
+"ru": "кризис",
+"uk": "криза"
+},
+"d": {
+"tr": "Büyük tehlike ya da zorluk dönemi.",
+"es": "Momento de mucho peligro o dificultad.",
+"pt": "Momento de grande perigo ou dificuldade.",
+"de": "Zeit großer Gefahr oder Schwierigkeit.",
+"ru": "Время большой опасности или трудностей.",
+"uk": "Час великої небезпеки чи труднощів."
+},
+"e": "🆘",
+"c": "support"
+},
+{
+"id": "b1-free-meals",
+"w": "free meals",
+"ipa": "ˌfri ˈmilz",
+"pos": "n",
+"lvl": "B1",
+"def": "Food given without payment to people who need it.",
+"ex": "The centre offers free meals on Sundays.",
+"m": {
+"tr": "ücretsiz yemek",
+"es": "comidas gratuitas",
+"pt": "refeições gratuitas",
+"de": "kostenlose Mahlzeiten",
+"ru": "бесплатное питание",
+"uk": "безкоштовне харчування"
+},
+"d": {
+"tr": "İhtiyacı olanlara ücretsiz verilen yemek.",
+"es": "Comida que se da sin pagar a quien la necesita.",
+"pt": "Comida dada de graça a quem precisa.",
+"de": "Essen, das Bedürftige ohne Bezahlung bekommen.",
+"ru": "Еда, которую бесплатно дают нуждающимся.",
+"uk": "Їжа, яку безкоштовно дають тим, хто потребує."
+},
+"e": "🍲",
+"c": "support"
+},
+{
+"id": "b1-citizen",
+"w": "citizen",
+"ipa": "ˈsɪt.ɪ.zən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who legally belongs to a country or city.",
+"ex": "Every citizen can vote.",
+"m": {
+"tr": "vatandaş",
+"es": "ciudadano",
+"pt": "cidadão",
+"de": "Bürger",
+"ru": "гражданин",
+"uk": "громадянин"
+},
+"d": {
+"tr": "Yasal olarak bir ülkeye ya da şehre ait olan kişi.",
+"es": "Persona que pertenece legalmente a un país.",
+"pt": "Pessoa que pertence legalmente a um país.",
+"de": "Person, die rechtlich zu einem Land gehört.",
+"ru": "Человек, законно принадлежащий стране.",
+"uk": "Людина, що законно належить країні."
+},
+"e": "🧑",
+"c": "townServices"
+},
+{
+"id": "b1-resident",
+"w": "resident",
+"ipa": "ˈrez.ɪ.dənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who lives in a place.",
+"ex": "Parking is only for residents.",
+"m": {
+"tr": "sakin",
+"es": "residente",
+"pt": "morador",
+"de": "Anwohner",
+"ru": "житель",
+"uk": "мешканець"
+},
+"d": {
+"tr": "Bir yerde yaşayan kişi.",
+"es": "Persona que vive en un lugar.",
+"pt": "Pessoa que mora num lugar.",
+"de": "Person, die an einem Ort wohnt.",
+"ru": "Человек, живущий в каком-то месте.",
+"uk": "Людина, що живе в певному місці."
+},
+"e": "🏡",
+"c": "townServices"
+},
+{
+"id": "b1-park-and-ride",
+"w": "park and ride",
+"ipa": "ˌpɑrk ən ˈraɪd",
+"pos": "n",
+"lvl": "B1",
+"def": "Leaving your car outside town and taking a bus in.",
+"ex": "Use the park and ride on match days.",
+"m": {
+"tr": "park et ve devam et",
+"es": "aparcamiento disuasorio",
+"pt": "estacionamento integrado",
+"de": "Park-and-ride",
+"ru": "перехватывающая парковка",
+"uk": "перехоплююча парковка"
+},
+"d": {
+"tr": "Arabanı şehir dışında bırakıp otobüsle merkeze gitmek.",
+"es": "Dejar el coche fuera y entrar en bus a la ciudad.",
+"pt": "Deixar o carro fora e entrar de ônibus na cidade.",
+"de": "Auto am Stadtrand parken und Bus nehmen.",
+"ru": "Оставить машину на окраине и ехать автобусом.",
+"uk": "Залишити машину на околиці й їхати автобусом."
+},
+"e": "🅿️",
+"c": "townServices"
+},
+{
+"id": "b1-bin-day",
+"w": "bin day",
+"ipa": "ˈbɪn ˌdeɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "The day when rubbish is collected from your street.",
+"ex": "Bin day is Thursday.",
+"m": {
+"tr": "çöp toplama günü",
+"es": "día de recogida de basura",
+"pt": "dia da coleta de lixo",
+"de": "Müllabfuhrtag",
+"ru": "день вывоза мусора",
+"uk": "день вивезення сміття"
+},
+"d": {
+"tr": "Sokağından çöplerin toplandığı gün.",
+"es": "El día que recogen la basura de tu calle.",
+"pt": "O dia em que recolhem o lixo da sua rua.",
+"de": "Der Tag, an dem der Müll abgeholt wird.",
+"ru": "День, когда забирают мусор.",
+"uk": "День, коли забирають сміття."
+},
+"e": "🗓️",
+"c": "townServices"
+},
+{
+"id": "b1-bulky-waste",
+"w": "bulky waste",
+"ipa": "ˌbʌl.ki ˈweɪst",
+"pos": "n",
+"lvl": "B1",
+"def": "Big things like old sofas that you throw away.",
+"ex": "Book a bulky waste collection for the old fridge.",
+"m": {
+"tr": "büyük hacimli atık",
+"es": "residuos voluminosos",
+"pt": "lixo volumoso",
+"de": "Sperrmüll",
+"ru": "крупногабаритный мусор",
+"uk": "великогабаритне сміття"
+},
+"d": {
+"tr": "Eski kanepe gibi attığın büyük eşyalar.",
+"es": "Cosas grandes como sofás viejos que tiras.",
+"pt": "Coisas grandes como sofás velhos que se jogam fora.",
+"de": "Große Dinge wie alte Sofas, die man wegwirft.",
+"ru": "Крупные выброшенные вещи, как старый диван.",
+"uk": "Великі викинуті речі, як старий диван."
+},
+"e": "🛋️",
+"c": "townServices"
+},
+{
+"id": "b1-leisure-centre",
+"w": "leisure centre",
+"ipa": "ˈleʒ.ər ˌsen.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A public building with a gym, pool and sports rooms.",
+"ex": "The leisure centre has a new pool.",
+"m": {
+"tr": "spor ve eğlence merkezi",
+"es": "centro de ocio",
+"pt": "centro de lazer",
+"de": "Freizeitzentrum",
+"ru": "досуговый центр",
+"uk": "центр дозвілля"
+},
+"d": {
+"tr": "Spor salonu, havuzu ve spor odaları olan kamu binası.",
+"es": "Edificio público con gimnasio, piscina y salas deportivas.",
+"pt": "Prédio público com academia, piscina e salas de esporte.",
+"de": "Öffentliches Gebäude mit Fitness, Pool und Sporträumen.",
+"ru": "Здание с залом, бассейном и спортзалами.",
+"uk": "Будівля із залом, басейном і спортзалами."
+},
+"e": "🏊",
+"c": "townServices"
+},
+{
+"id": "b1-street-cleaning",
+"w": "street cleaning",
+"ipa": "ˈstrit ˌkli.nɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Cleaning the streets of a town.",
+"ex": "Don't park here during street cleaning.",
+"m": {
+"tr": "sokak temizliği",
+"es": "limpieza de calles",
+"pt": "limpeza urbana",
+"de": "Straßenreinigung",
+"ru": "уборка улиц",
+"uk": "прибирання вулиць"
+},
+"d": {
+"tr": "Bir kasabanın sokaklarını temizlemek.",
+"es": "Limpiar las calles de una ciudad.",
+"pt": "Limpar as ruas de uma cidade.",
+"de": "Die Straßen einer Stadt reinigen.",
+"ru": "Уборка городских улиц.",
+"uk": "Прибирання міських вулиць."
+},
+"e": "🧹",
+"c": "townServices"
+},
+{
+"id": "b1-notice-board",
+"w": "notice board",
+"ipa": "ˈnoʊ.tɪs ˌbɔrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A board where people put up information.",
+"ex": "Check the notice board for events.",
+"m": {
+"tr": "ilan panosu",
+"es": "tablón de anuncios",
+"pt": "mural de avisos",
+"de": "Anschlagbrett",
+"ru": "доска объявлений",
+"uk": "дошка оголошень"
+},
+"d": {
+"tr": "İnsanların bilgi astığı pano.",
+"es": "Tablero donde la gente cuelga información.",
+"pt": "Quadro onde as pessoas colocam informações.",
+"de": "Brett, an dem Informationen hängen.",
+"ru": "Доска для объявлений.",
+"uk": "Дошка для оголошень."
+},
+"e": "📌",
+"c": "townServices"
+},
+{
+"id": "b1-apply-online",
+"w": "apply online",
+"ipa": "əˌplaɪ ɑnˈlaɪn",
+"pos": "phr",
+"lvl": "B1",
+"def": "To ask for something officially using the internet.",
+"ex": "You can apply online for a parking permit.",
+"m": {
+"tr": "internetten başvurmak",
+"es": "solicitar por internet",
+"pt": "solicitar online",
+"de": "online beantragen",
+"ru": "подать заявку онлайн",
+"uk": "подати заявку онлайн"
+},
+"d": {
+"tr": "İnternet kullanarak resmî olarak bir şey istemek.",
+"es": "Pedir algo oficialmente por internet.",
+"pt": "Pedir algo oficialmente pela internet.",
+"de": "Etwas offiziell über das Internet beantragen.",
+"ru": "Официально просить что-то через интернет.",
+"uk": "Офіційно просити щось через інтернет."
+},
+"e": "💻",
+"c": "townServices"
+},
+{
+"id": "b1-public-park",
+"w": "public park",
+"ipa": "ˌpʌb.lɪk ˈpɑrk",
+"pos": "n",
+"lvl": "B1",
+"def": "A park that anyone can visit for free.",
+"ex": "The town has three public parks.",
+"m": {
+"tr": "halk parkı",
+"es": "parque público",
+"pt": "parque público",
+"de": "öffentlicher Park",
+"ru": "общественный парк",
+"uk": "громадський парк"
+},
+"d": {
+"tr": "Herkesin ücretsiz ziyaret edebildiği park.",
+"es": "Parque que cualquiera puede visitar gratis.",
+"pt": "Parque que qualquer um pode visitar de graça.",
+"de": "Park, den jeder kostenlos besuchen kann.",
+"ru": "Парк, открытый для всех бесплатно.",
+"uk": "Парк, відкритий для всіх безкоштовно."
+},
+"e": "🌳",
+"c": "townServices"
+},
+{
+"id": "b1-community-garden",
+"w": "community garden",
+"ipa": "kəˌmju.nə.ti ˈɡɑr.dən",
+"pos": "n",
+"lvl": "B1",
+"def": "A garden where local people grow plants together.",
+"ex": "We grow tomatoes at the community garden.",
+"m": {
+"tr": "mahalle bahçesi",
+"es": "huerto comunitario",
+"pt": "horta comunitária",
+"de": "Gemeinschaftsgarten",
+"ru": "общественный огород",
+"uk": "громадський город"
+},
+"d": {
+"tr": "Yerel halkın birlikte bitki yetiştirdiği bahçe.",
+"es": "Jardín donde los vecinos cultivan juntos.",
+"pt": "Jardim onde os moradores cultivam juntos.",
+"de": "Garten, in dem Nachbarn gemeinsam gärtnern.",
+"ru": "Сад, где жители вместе выращивают растения.",
+"uk": "Сад, де мешканці разом вирощують рослини."
+},
+"e": "🌻",
+"c": "townServices"
+},
+{
+"id": "b1-marriage-certificate",
+"w": "marriage certificate",
+"ipa": "ˈmer.ɪdʒ sərˌtɪf.ɪ.kət",
+"pos": "n",
+"lvl": "B1",
+"def": "An official paper that shows two people are married.",
+"ex": "Bring your marriage certificate to the office.",
+"m": {
+"tr": "evlilik cüzdanı",
+"es": "certificado de matrimonio",
+"pt": "certidão de casamento",
+"de": "Heiratsurkunde",
+"ru": "свидетельство о браке",
+"uk": "свідоцтво про шлюб"
+},
+"d": {
+"tr": "İki kişinin evli olduğunu gösteren resmî belge.",
+"es": "Documento oficial que muestra que dos personas están casadas.",
+"pt": "Documento oficial que mostra que duas pessoas são casadas.",
+"de": "Amtliches Papier über eine Ehe.",
+"ru": "Официальный документ о браке.",
+"uk": "Офіційний документ про шлюб."
+},
+"e": "📜",
+"c": "townServices"
 }
 ]
