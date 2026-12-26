@@ -15091,5 +15091,2813 @@
 },
 "e": "😏",
 "c": "communication"
+},
+{
+"id": "c1-flattery",
+"w": "flattery",
+"ipa": "ˈflæt.ər.i",
+"pos": "n",
+"lvl": "C1",
+"def": "Praise that is too much or not true.",
+"ex": "Flattery will get you nowhere.",
+"m": {
+"tr": "dalkavukluk",
+"es": "halagos",
+"pt": "lisonja",
+"de": "Schmeichelei",
+"ru": "лесть",
+"uk": "лестощі"
+},
+"d": {
+"tr": "Fazla ya da gerçek olmayan övgü.",
+"es": "Elogios exagerados o falsos.",
+"pt": "Elogios exagerados ou falsos.",
+"de": "Übertriebenes Lob.",
+"ru": "Чрезмерная похвала.",
+"uk": "Надмірна похвала."
+},
+"e": "🌹",
+"c": "communication"
+},
+{
+"id": "c1-flick",
+"w": "flick",
+"ipa": "flɪk",
+"pos": "v",
+"lvl": "C1",
+"def": "To move something quickly with your finger.",
+"ex": "Flick through the photos on your phone.",
+"m": {
+"tr": "hızlıca kaydırmak (fiske vurmak)",
+"es": "pasar rápido (dar un toque)",
+"pt": "passar rápido (dar um toque)",
+"de": "schnipsen (wischen)",
+"ru": "щёлкать (листать)",
+"uk": "клацати (гортати)"
+},
+"d": {
+"tr": "Bir şeyi parmağınla hızla hareket ettirmek.",
+"es": "Mover algo rápido con el dedo.",
+"pt": "Mover algo depressa com o dedo.",
+"de": "Schnell mit dem Finger bewegen.",
+"ru": "Быстро двигать пальцем.",
+"uk": "Швидко рухати пальцем."
+},
+"e": "👆",
+"c": "support"
+},
+{
+"id": "c1-flicker",
+"w": "flicker",
+"ipa": "ˈflɪk.ər",
+"pos": "v",
+"lvl": "C1",
+"def": "To shine on and off quickly.",
+"ex": "The lights flicker during storms.",
+"m": {
+"tr": "titreşmek (ışık)",
+"es": "parpadear",
+"pt": "tremeluzir",
+"de": "flackern",
+"ru": "мигать",
+"uk": "блимати"
+},
+"d": {
+"tr": "Hızla yanıp sönmek.",
+"es": "Brillar y apagarse rápido.",
+"pt": "Acender e apagar depressa.",
+"de": "Schnell an und aus leuchten.",
+"ru": "Быстро вспыхивать и гаснуть.",
+"uk": "Швидко спалахувати й гаснути."
+},
+"e": "🕯️",
+"c": "home"
+},
+{
+"id": "c1-flourish",
+"w": "flourish",
+"ipa": "ˈflɜr.ɪʃ",
+"pos": "v",
+"lvl": "C1",
+"def": "To grow or develop well.",
+"ex": "Plants flourish in the sun.",
+"m": {
+"tr": "gelişmek (serpilmek)",
+"es": "florecer (prosperar)",
+"pt": "florescer (prosperar)",
+"de": "gedeihen",
+"ru": "процветать (расцветать)",
+"uk": "розквітати"
+},
+"d": {
+"tr": "İyi büyümek ya da gelişmek.",
+"es": "Crecer bien.",
+"pt": "Crescer bem.",
+"de": "Gut wachsen.",
+"ru": "Хорошо развиваться.",
+"uk": "Добре розвиватися."
+},
+"e": "🌳",
+"c": "goals"
+},
+{
+"id": "c1-folktale",
+"w": "folktale",
+"ipa": "ˈfoʊk.teɪl",
+"pos": "n",
+"lvl": "C1",
+"def": "An old story passed down by people.",
+"ex": "My grandma told me folktales.",
+"m": {
+"tr": "halk masalı",
+"es": "cuento popular",
+"pt": "conto popular",
+"de": "Volksmärchen",
+"ru": "народная сказка",
+"uk": "народна казка"
+},
+"d": {
+"tr": "Halk arasında aktarılan eski hikâye.",
+"es": "Historia antigua contada de boca en boca.",
+"pt": "História antiga contada de boca em boca.",
+"de": "Alte, weitererzählte Geschichte.",
+"ru": "Старая история из уст в уста.",
+"uk": "Стара історія з уст в уста."
+},
+"e": "📕",
+"c": "college"
+},
+{
+"id": "c1-forfeit",
+"w": "forfeit",
+"ipa": "ˈfɔr.fɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To lose something because you broke a rule.",
+"ex": "They had to forfeit the game.",
+"m": {
+"tr": "kaybetmek (hükmen)",
+"es": "perder (por sanción)",
+"pt": "perder (por sanção)",
+"de": "verwirken",
+"ru": "лишиться (по правилам)",
+"uk": "втратити (через правила)"
+},
+"d": {
+"tr": "Bir kuralı çiğnediğin için bir şeyi kaybetmek.",
+"es": "Perder algo por romper una regla.",
+"pt": "Perder algo por quebrar uma regra.",
+"de": "Durch Regelbruch verlieren.",
+"ru": "Терять из-за нарушения правил.",
+"uk": "Втрачати через порушення правил."
+},
+"e": "🏳️",
+"c": "problems"
+},
+{
+"id": "c1-formality",
+"w": "formality",
+"ipa": "fɔrˈmæl.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "Something you must do because of rules.",
+"ex": "The interview is just a formality.",
+"m": {
+"tr": "formalite",
+"es": "formalidad",
+"pt": "formalidade",
+"de": "Formalität",
+"ru": "формальность",
+"uk": "формальність"
+},
+"d": {
+"tr": "Kurallar gereği yapılması gereken şey.",
+"es": "Algo que se hace por las normas.",
+"pt": "Algo que se faz pelas regras.",
+"de": "Etwas, das Regeln verlangen.",
+"ru": "То, что делают по правилам.",
+"uk": "Те, що роблять за правилами."
+},
+"e": "📄",
+"c": "work"
+},
+{
+"id": "c1-formulate",
+"w": "formulate",
+"ipa": "ˈfɔr.mjə.leɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To create a plan or idea carefully.",
+"ex": "We need to formulate a plan.",
+"m": {
+"tr": "formüle etmek (oluşturmak)",
+"es": "formular",
+"pt": "formular",
+"de": "formulieren",
+"ru": "формулировать",
+"uk": "формулювати"
+},
+"d": {
+"tr": "Bir plan ya da fikri dikkatle oluşturmak.",
+"es": "Crear un plan con cuidado.",
+"pt": "Criar um plano com cuidado.",
+"de": "Sorgfältig ausarbeiten.",
+"ru": "Тщательно составлять план.",
+"uk": "Ретельно складати план."
+},
+"e": "🧪",
+"c": "thinking"
+},
+{
+"id": "c1-fossil",
+"w": "fossil",
+"ipa": "ˈfɑs.əl",
+"pos": "n",
+"lvl": "C1",
+"def": "Remains of an ancient animal or plant in rock.",
+"ex": "We found a fossil on the beach.",
+"m": {
+"tr": "fosil",
+"es": "fósil",
+"pt": "fóssil",
+"de": "Fossil",
+"ru": "окаменелость",
+"uk": "скам'янілість"
+},
+"d": {
+"tr": "Kayadaki eski bir hayvan ya da bitki kalıntısı.",
+"es": "Restos antiguos en una roca.",
+"pt": "Restos antigos numa rocha.",
+"de": "Uralter Rest im Stein.",
+"ru": "Древние остатки в камне.",
+"uk": "Давні рештки в камені."
+},
+"e": "🦴",
+"c": "college"
+},
+{
+"id": "c1-fraction",
+"w": "fraction",
+"ipa": "ˈfræk.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A small part, or a number like ½.",
+"ex": "Prices are a fraction of the old ones.",
+"m": {
+"tr": "kesir, küçük kısım",
+"es": "fracción",
+"pt": "fração",
+"de": "Bruchteil (Bruch)",
+"ru": "доля (дробь)",
+"uk": "частка (дріб)"
+},
+"d": {
+"tr": "Küçük bir kısım ya da ½ gibi sayı.",
+"es": "Parte pequeña o número como ½.",
+"pt": "Parte pequena ou número como ½.",
+"de": "Kleiner Teil oder Bruch.",
+"ru": "Малая часть или дробь.",
+"uk": "Мала частина або дріб."
+},
+"e": "➗",
+"c": "school"
+},
+{
+"id": "c1-fragmentation",
+"w": "fragmentation",
+"ipa": "ˌfræɡ.mənˈteɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "Breaking into small parts.",
+"ex": "The fragmentation of the market is a problem.",
+"m": {
+"tr": "parçalanma",
+"es": "fragmentación",
+"pt": "fragmentação",
+"de": "Zersplitterung",
+"ru": "раздробленность",
+"uk": "роздробленість"
+},
+"d": {
+"tr": "Küçük parçalara ayrılma.",
+"es": "Separarse en partes pequeñas.",
+"pt": "Separar-se em partes pequenas.",
+"de": "In Teile zerfallen.",
+"ru": "Распад на части.",
+"uk": "Розпад на частини."
+},
+"e": "🧩",
+"c": "problems"
+},
+{
+"id": "c1-frosty",
+"w": "frosty",
+"ipa": "ˈfrɔs.ti",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very cold, or unfriendly.",
+"ex": "It was a frosty morning.",
+"m": {
+"tr": "ayazlı, soğuk (tavır)",
+"es": "helado (gélido)",
+"pt": "gelado (gélido)",
+"de": "frostig",
+"ru": "морозный (холодный)",
+"uk": "морозний (холодний)"
+},
+"d": {
+"tr": "Çok soğuk ya da dostça olmayan.",
+"es": "Muy frío o poco amable.",
+"pt": "Muito frio ou pouco amável.",
+"de": "Sehr kalt oder kühl.",
+"ru": "Очень холодный или сухой.",
+"uk": "Дуже холодний або сухий."
+},
+"e": "❄️",
+"c": "nature"
+},
+{
+"id": "c1-fuse",
+"w": "fuse",
+"ipa": "fjuz",
+"pos": "v",
+"lvl": "C1",
+"def": "To join together, or a part that stops electricity.",
+"ex": "The styles fuse well.",
+"m": {
+"tr": "kaynaşmak, sigorta",
+"es": "fusionar, fusible",
+"pt": "fundir, fusível",
+"de": "verschmelzen, Sicherung",
+"ru": "сливаться, предохранитель",
+"uk": "зливатися, запобіжник"
+},
+"d": {
+"tr": "Birleşmek ya da elektriği kesen parça.",
+"es": "Unirse o pieza eléctrica de seguridad.",
+"pt": "Unir-se ou peça elétrica de segurança.",
+"de": "Zusammenfügen oder Sicherung.",
+"ru": "Соединяться или предохранитель.",
+"uk": "З'єднуватися або запобіжник."
+},
+"e": "🔌",
+"c": "support"
+},
+{
+"id": "c1-fusion",
+"w": "fusion",
+"ipa": "ˈfju.ʒən",
+"pos": "n",
+"lvl": "C1",
+"def": "A mix of different things.",
+"ex": "They serve Asian fusion food.",
+"m": {
+"tr": "füzyon (karışım)",
+"es": "fusión (de estilos)",
+"pt": "fusão (de estilos)",
+"de": "Fusion (Mischung)",
+"ru": "фьюжн (слияние)",
+"uk": "ф'южн (злиття)"
+},
+"d": {
+"tr": "Farklı şeylerin karışımı.",
+"es": "Mezcla de cosas distintas.",
+"pt": "Mistura de coisas diferentes.",
+"de": "Mischung verschiedener Dinge.",
+"ru": "Смешение разного.",
+"uk": "Змішування різного."
+},
+"e": "🍜",
+"c": "food"
+},
+{
+"id": "c1-gadget",
+"w": "gadget",
+"ipa": "ˈɡædʒ.ɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "A small useful machine or tool.",
+"ex": "He loves new kitchen gadgets.",
+"m": {
+"tr": "alet (pratik cihaz)",
+"es": "aparato (cachivache)",
+"pt": "engenhoca",
+"de": "Gerät (Gadget)",
+"ru": "гаджет",
+"uk": "гаджет"
+},
+"d": {
+"tr": "Küçük, işe yarar makine ya da alet.",
+"es": "Aparato pequeño y útil.",
+"pt": "Aparelho pequeno e útil.",
+"de": "Kleines nützliches Gerät.",
+"ru": "Маленькое полезное устройство.",
+"uk": "Маленький корисний пристрій."
+},
+"e": "📱",
+"c": "support"
+},
+{
+"id": "c1-gem",
+"w": "gem",
+"ipa": "dʒɛm",
+"pos": "n",
+"lvl": "C1",
+"def": "A jewel, or something very special.",
+"ex": "This café is a hidden gem.",
+"m": {
+"tr": "mücevher, cevher",
+"es": "joya (gema)",
+"pt": "joia (gema)",
+"de": "Juwel",
+"ru": "драгоценный камень, жемчужина",
+"uk": "коштовний камінь, перлина"
+},
+"d": {
+"tr": "Mücevher ya da çok özel bir şey.",
+"es": "Piedra preciosa o algo especial.",
+"pt": "Pedra preciosa ou algo especial.",
+"de": "Edelstein oder etwas Besonderes.",
+"ru": "Самоцвет или что-то особое.",
+"uk": "Самоцвіт або щось особливе."
+},
+"e": "💎",
+"c": "describing"
+},
+{
+"id": "c1-geological",
+"w": "geological",
+"ipa": "ˌdʒi.əˈlɑdʒ.ɪ.kəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "About rocks and the Earth.",
+"ex": "It's a geological survey.",
+"m": {
+"tr": "jeolojik",
+"es": "geológico",
+"pt": "geológico",
+"de": "geologisch",
+"ru": "геологический",
+"uk": "геологічний"
+},
+"d": {
+"tr": "Kayalar ve Dünya ile ilgili.",
+"es": "Relacionado con las rocas y la Tierra.",
+"pt": "Relacionado com as rochas e a Terra.",
+"de": "Gestein und Erde betreffend.",
+"ru": "Связанный с горными породами.",
+"uk": "Пов'язаний з гірськими породами."
+},
+"e": "🪨",
+"c": "college"
+},
+{
+"id": "c1-gig",
+"w": "gig",
+"ipa": "ɡɪɡ",
+"pos": "n",
+"lvl": "C1",
+"def": "A music show, or a short job.",
+"ex": "The band has a gig tonight.",
+"m": {
+"tr": "konser (sahne), geçici iş",
+"es": "bolo (concierto)",
+"pt": "concerto (atuação)",
+"de": "Auftritt (Gig)",
+"ru": "выступление (концерт)",
+"uk": "виступ (концерт)"
+},
+"d": {
+"tr": "Müzik gösterisi ya da kısa iş.",
+"es": "Actuación musical o trabajo corto.",
+"pt": "Atuação musical ou trabalho curto.",
+"de": "Musikauftritt oder Kurzjob.",
+"ru": "Музыкальное выступление.",
+"uk": "Музичний виступ."
+},
+"e": "🎤",
+"c": "hobbies"
+},
+{
+"id": "c1-glean",
+"w": "glean",
+"ipa": "ɡlin",
+"pos": "v",
+"lvl": "C1",
+"def": "To collect information slowly.",
+"ex": "I gleaned some facts from the article.",
+"m": {
+"tr": "toplamak (bilgi)",
+"es": "recabar (información)",
+"pt": "recolher (informação)",
+"de": "zusammentragen",
+"ru": "собирать (по крупицам)",
+"uk": "збирати (по крихтах)"
+},
+"d": {
+"tr": "Yavaş yavaş bilgi toplamak.",
+"es": "Reunir información poco a poco.",
+"pt": "Reunir informação aos poucos.",
+"de": "Infos nach und nach sammeln.",
+"ru": "Постепенно собирать сведения.",
+"uk": "Поступово збирати відомості."
+},
+"e": "🔍",
+"c": "college"
+},
+{
+"id": "c1-glum",
+"w": "glum",
+"ipa": "ɡlʌm",
+"pos": "adj",
+"lvl": "C1",
+"def": "Sad and quiet.",
+"ex": "Why do you look so glum?",
+"m": {
+"tr": "suratsız (keyifsiz)",
+"es": "abatido",
+"pt": "abatido",
+"de": "bedrückt",
+"ru": "угрюмый",
+"uk": "похмурий (сумний)"
+},
+"d": {
+"tr": "Üzgün ve sessiz.",
+"es": "Triste y callado.",
+"pt": "Triste e calado.",
+"de": "Traurig und still.",
+"ru": "Грустный и молчаливый.",
+"uk": "Сумний і мовчазний."
+},
+"e": "😔",
+"c": "feelings"
+},
+{
+"id": "c1-gnaw",
+"w": "gnaw",
+"ipa": "nɔ",
+"pos": "v",
+"lvl": "C1",
+"def": "To bite something again and again.",
+"ex": "The dog gnaws on a bone.",
+"m": {
+"tr": "kemirmek",
+"es": "roer",
+"pt": "roer",
+"de": "nagen",
+"ru": "грызть",
+"uk": "гризти"
+},
+"d": {
+"tr": "Bir şeyi tekrar tekrar ısırmak.",
+"es": "Morder algo una y otra vez.",
+"pt": "Morder algo vezes sem conta.",
+"de": "Immer wieder beißen.",
+"ru": "Постоянно кусать.",
+"uk": "Постійно кусати."
+},
+"e": "🐭",
+"c": "nature"
+},
+{
+"id": "c1-goose",
+"w": "goose",
+"ipa": "ɡus",
+"pos": "n",
+"lvl": "C1",
+"def": "A large water bird.",
+"ex": "A goose swam on the lake.",
+"m": {
+"tr": "kaz",
+"es": "ganso",
+"pt": "ganso",
+"de": "Gans",
+"ru": "гусь",
+"uk": "гуска"
+},
+"d": {
+"tr": "Büyük bir su kuşu.",
+"es": "Ave acuática grande.",
+"pt": "Ave aquática grande.",
+"de": "Großer Wasservogel.",
+"ru": "Большая водоплавающая птица.",
+"uk": "Великий водоплавний птах."
+},
+"e": "🪿",
+"c": "nature"
+},
+{
+"id": "c1-gourmet",
+"w": "gourmet",
+"ipa": "ɡʊrˈmeɪ",
+"pos": "adj",
+"lvl": "C1",
+"def": "High-quality food.",
+"ex": "They sell gourmet burgers.",
+"m": {
+"tr": "gurme",
+"es": "gourmet",
+"pt": "gourmet",
+"de": "Gourmet-",
+"ru": "изысканный (гурманский)",
+"uk": "вишуканий (для гурманів)"
+},
+"d": {
+"tr": "Yüksek kaliteli yemek.",
+"es": "Comida de alta calidad.",
+"pt": "Comida de alta qualidade.",
+"de": "Hochwertiges Essen.",
+"ru": "Высококачественная еда.",
+"uk": "Високоякісна їжа."
+},
+"e": "🍽️",
+"c": "food"
+},
+{
+"id": "c1-grapefruit",
+"w": "grapefruit",
+"ipa": "ˈɡreɪp.frut",
+"pos": "n",
+"lvl": "C1",
+"def": "A large sour citrus fruit.",
+"ex": "I eat grapefruit for breakfast.",
+"m": {
+"tr": "greyfurt",
+"es": "pomelo (toronja)",
+"pt": "toranja",
+"de": "Grapefruit",
+"ru": "грейпфрут",
+"uk": "грейпфрут"
+},
+"d": {
+"tr": "Büyük ekşi turunçgil meyvesi.",
+"es": "Cítrico grande y ácido.",
+"pt": "Citrino grande e ácido.",
+"de": "Große saure Zitrusfrucht.",
+"ru": "Крупный кислый цитрус.",
+"uk": "Великий кислий цитрус."
+},
+"e": "🍊",
+"c": "food"
+},
+{
+"id": "c1-gruelling",
+"w": "gruelling",
+"ipa": "ˈɡru.ə.lɪŋ",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very tiring and difficult.",
+"ex": "It was a gruelling day at work.",
+"m": {
+"tr": "yorucu (zahmetli)",
+"es": "agotador",
+"pt": "extenuante",
+"de": "zermürbend",
+"ru": "изнурительный",
+"uk": "виснажливий (каторжний)"
+},
+"d": {
+"tr": "Çok yorucu ve zor.",
+"es": "Muy cansado y difícil.",
+"pt": "Muito cansativo e difícil.",
+"de": "Sehr anstrengend.",
+"ru": "Очень тяжёлый и утомительный.",
+"uk": "Дуже важкий і стомливий."
+},
+"e": "🥵",
+"c": "work"
+},
+{
+"id": "c1-grumble",
+"w": "grumble",
+"ipa": "ˈɡrʌm.bəl",
+"pos": "v",
+"lvl": "C1",
+"def": "To complain quietly.",
+"ex": "He always grumbles about work.",
+"m": {
+"tr": "söylenmek (homurdanmak)",
+"es": "refunfuñar",
+"pt": "resmungar",
+"de": "murren",
+"ru": "ворчать",
+"uk": "бурчати"
+},
+"d": {
+"tr": "Sessizce şikâyet etmek.",
+"es": "Quejarse en voz baja.",
+"pt": "Queixar-se baixinho.",
+"de": "Leise klagen.",
+"ru": "Тихо жаловаться.",
+"uk": "Тихо скаржитися."
+},
+"e": "😤",
+"c": "communication"
+},
+{
+"id": "c1-gush",
+"w": "gush",
+"ipa": "ɡʌʃ",
+"pos": "v",
+"lvl": "C1",
+"def": "To flow out fast, or to praise too much.",
+"ex": "Water gushed from the pipe.",
+"m": {
+"tr": "fışkırmak",
+"es": "brotar (a chorros)",
+"pt": "jorrar",
+"de": "herausströmen",
+"ru": "хлынуть",
+"uk": "ринути"
+},
+"d": {
+"tr": "Hızla akmak ya da aşırı övmek.",
+"es": "Salir con fuerza un líquido.",
+"pt": "Sair com força um líquido.",
+"de": "Schnell herausfließen.",
+"ru": "Сильно вытекать.",
+"uk": "Сильно витікати."
+},
+"e": "🌊",
+"c": "nature"
+},
+{
+"id": "c1-gusto",
+"w": "gusto",
+"ipa": "ˈɡʌs.toʊ",
+"pos": "n",
+"lvl": "C1",
+"def": "Great enjoyment and energy.",
+"ex": "She sang with gusto.",
+"m": {
+"tr": "zevk (şevk)",
+"es": "entusiasmo (ganas)",
+"pt": "entusiasmo (gosto)",
+"de": "Genuss (Schwung)",
+"ru": "задор (смак)",
+"uk": "запал (смак)"
+},
+"d": {
+"tr": "Büyük keyif ve enerji.",
+"es": "Mucho disfrute y energía.",
+"pt": "Muito prazer e energia.",
+"de": "Viel Freude und Elan.",
+"ru": "Большое удовольствие.",
+"uk": "Велике задоволення."
+},
+"e": "😋",
+"c": "feelings"
+},
+{
+"id": "c1-gutsy",
+"w": "gutsy",
+"ipa": "ˈɡʌt.si",
+"pos": "adj",
+"lvl": "C1",
+"def": "Brave (informal).",
+"ex": "That was a gutsy decision.",
+"m": {
+"tr": "cesur (yürekli)",
+"es": "valiente (con agallas)",
+"pt": "corajoso",
+"de": "mutig (beherzt)",
+"ru": "смелый",
+"uk": "сміливий"
+},
+"d": {
+"tr": "Cesur.",
+"es": "Que tiene valor.",
+"pt": "Que tem coragem.",
+"de": "Hat Mut.",
+"ru": "Решительный.",
+"uk": "Рішучий."
+},
+"e": "🦁",
+"c": "people"
+},
+{
+"id": "c1-harvest",
+"w": "harvest",
+"ipa": "ˈhɑr.vɪst",
+"pos": "n",
+"lvl": "C1",
+"def": "Collecting crops, or the crops collected.",
+"ex": "The harvest was good this year.",
+"m": {
+"tr": "hasat",
+"es": "cosecha",
+"pt": "colheita",
+"de": "Ernte",
+"ru": "урожай",
+"uk": "урожай"
+},
+"d": {
+"tr": "Ürün toplama ya da toplanan ürünler.",
+"es": "Recoger los cultivos.",
+"pt": "Recolher as culturas.",
+"de": "Einbringen der Feldfrüchte.",
+"ru": "Сбор плодов.",
+"uk": "Збирання плодів."
+},
+"e": "🌾",
+"c": "nature"
+},
+{
+"id": "c1-hedgehog",
+"w": "hedgehog",
+"ipa": "ˈhɛdʒ.hɔɡ",
+"pos": "n",
+"lvl": "C1",
+"def": "A small animal covered in spikes.",
+"ex": "A hedgehog lives in our garden.",
+"m": {
+"tr": "kirpi",
+"es": "erizo",
+"pt": "ouriço",
+"de": "Igel",
+"ru": "ёж",
+"uk": "їжак"
+},
+"d": {
+"tr": "Dikenlerle kaplı küçük hayvan.",
+"es": "Animal pequeño con púas.",
+"pt": "Animal pequeno com picos.",
+"de": "Kleines Tier mit Stacheln.",
+"ru": "Маленький зверёк с иголками.",
+"uk": "Маленька тварина з голками."
+},
+"e": "🦔",
+"c": "nature"
+},
+{
+"id": "c1-heighten",
+"w": "heighten",
+"ipa": "ˈhaɪ.tən",
+"pos": "v",
+"lvl": "C1",
+"def": "To make stronger.",
+"ex": "The music heightened the tension.",
+"m": {
+"tr": "artırmak (yoğunlaştırmak)",
+"es": "intensificar",
+"pt": "intensificar",
+"de": "verstärken (erhöhen)",
+"ru": "усиливать",
+"uk": "посилювати"
+},
+"d": {
+"tr": "Daha güçlü yapmak.",
+"es": "Hacer más fuerte.",
+"pt": "Tornar mais forte.",
+"de": "Stärker machen.",
+"ru": "Делать сильнее.",
+"uk": "Робити сильнішим."
+},
+"e": "📈",
+"c": "feelings"
+},
+{
+"id": "c1-hence",
+"w": "hence",
+"ipa": "hɛns",
+"pos": "adv",
+"lvl": "C1",
+"def": "For this reason.",
+"ex": "It's late, hence the rush.",
+"m": {
+"tr": "bu yüzden",
+"es": "por eso (de ahí)",
+"pt": "daí (por isso)",
+"de": "daher",
+"ru": "отсюда (поэтому)",
+"uk": "звідси (тому)"
+},
+"d": {
+"tr": "Bu sebeple.",
+"es": "Por esta razón.",
+"pt": "Por esta razão.",
+"de": "Aus diesem Grund.",
+"ru": "По этой причине.",
+"uk": "З цієї причини."
+},
+"e": "➡️",
+"c": "thinking"
+},
+{
+"id": "c1-heroine",
+"w": "heroine",
+"ipa": "ˈhɛr.oʊ.ɪn",
+"pos": "n",
+"lvl": "C1",
+"def": "The main female character, or a brave woman.",
+"ex": "The heroine of the story is a girl.",
+"m": {
+"tr": "kadın kahraman",
+"es": "heroína (protagonista)",
+"pt": "heroína (protagonista)",
+"de": "Heldin",
+"ru": "героиня",
+"uk": "героїня"
+},
+"d": {
+"tr": "Ana kadın karakter ya da cesur kadın.",
+"es": "Protagonista femenina.",
+"pt": "Protagonista feminina.",
+"de": "Weibliche Hauptfigur.",
+"ru": "Главный женский персонаж.",
+"uk": "Головна жіноча персонажка."
+},
+"e": "🦸‍♀️",
+"c": "college"
+},
+{
+"id": "c1-hibernate",
+"w": "hibernate",
+"ipa": "ˈhaɪ.bər.neɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To sleep through the winter.",
+"ex": "Bears hibernate in winter.",
+"m": {
+"tr": "kış uykusuna yatmak",
+"es": "hibernar",
+"pt": "hibernar",
+"de": "Winterschlaf halten",
+"ru": "впадать в спячку",
+"uk": "впадати в сплячку"
+},
+"d": {
+"tr": "Kışı uyuyarak geçirmek.",
+"es": "Dormir todo el invierno.",
+"pt": "Dormir todo o inverno.",
+"de": "Den Winter verschlafen.",
+"ru": "Спать всю зиму.",
+"uk": "Спати всю зиму."
+},
+"e": "🐻",
+"c": "nature"
+},
+{
+"id": "c1-honk",
+"w": "honk",
+"ipa": "hɑŋk",
+"pos": "v",
+"lvl": "C1",
+"def": "To make a car horn sound.",
+"ex": "Don't honk at night.",
+"m": {
+"tr": "korna çalmak",
+"es": "tocar el claxon",
+"pt": "buzinar",
+"de": "hupen",
+"ru": "сигналить",
+"uk": "сигналити"
+},
+"d": {
+"tr": "Araba kornasını çalmak.",
+"es": "Hacer sonar la bocina.",
+"pt": "Fazer soar a buzina.",
+"de": "Die Hupe drücken.",
+"ru": "Давить на клаксон.",
+"uk": "Натискати клаксон."
+},
+"e": "📯",
+"c": "license"
+},
+{
+"id": "c1-hypocrisy",
+"w": "hypocrisy",
+"ipa": "hɪˈpɑk.rə.si",
+"pos": "n",
+"lvl": "C1",
+"def": "Saying one thing but doing another.",
+"ex": "I hate hypocrisy.",
+"m": {
+"tr": "ikiyüzlülük",
+"es": "hipocresía",
+"pt": "hipocrisia",
+"de": "Heuchelei",
+"ru": "лицемерие",
+"uk": "лицемірство"
+},
+"d": {
+"tr": "Bir şey söyleyip başka bir şey yapma.",
+"es": "Decir una cosa y hacer otra.",
+"pt": "Dizer uma coisa e fazer outra.",
+"de": "Anders reden als handeln.",
+"ru": "Говорить одно, делать другое.",
+"uk": "Казати одне, робити інше."
+},
+"e": "🎭",
+"c": "people"
+},
+{
+"id": "c1-hypocrite",
+"w": "hypocrite",
+"ipa": "ˈhɪp.ə.krɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "A person who says one thing and does another.",
+"ex": "He's such a hypocrite!",
+"m": {
+"tr": "ikiyüzlü (kişi)",
+"es": "hipócrita (persona)",
+"pt": "hipócrita (pessoa)",
+"de": "Heuchler",
+"ru": "лицемер",
+"uk": "лицемір"
+},
+"d": {
+"tr": "Bir şey söyleyip başka şey yapan kişi.",
+"es": "Persona que no hace lo que dice.",
+"pt": "Pessoa que não faz o que diz.",
+"de": "Wer anders handelt als redet.",
+"ru": "Тот, кто не делает, что говорит.",
+"uk": "Той, хто не робить, що каже."
+},
+"e": "🤥",
+"c": "people"
+},
+{
+"id": "c1-hypocritical",
+"w": "hypocritical",
+"ipa": "ˌhɪp.əˈkrɪt.ɪ.kəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Saying one thing but doing another.",
+"ex": "It's hypocritical to complain.",
+"m": {
+"tr": "ikiyüzlü (davranış)",
+"es": "hipócrita (actitud)",
+"pt": "hipócrita (atitude)",
+"de": "heuchlerisch",
+"ru": "лицемерный",
+"uk": "лицемірний"
+},
+"d": {
+"tr": "Bir şey söyleyip başka şey yapan.",
+"es": "Que actúa contra lo que dice.",
+"pt": "Que age contra o que diz.",
+"de": "Handelt gegen das Gesagte.",
+"ru": "Поступающий не по словам.",
+"uk": "Що чинить не за словами."
+},
+"e": "🙃",
+"c": "people"
+},
+{
+"id": "c1-immense",
+"w": "immense",
+"ipa": "ɪˈmɛns",
+"pos": "adj",
+"lvl": "C1",
+"def": "Extremely big.",
+"ex": "The house is immense.",
+"m": {
+"tr": "muazzam",
+"es": "inmenso",
+"pt": "imenso",
+"de": "immens",
+"ru": "огромный (необъятный)",
+"uk": "величезний (неосяжний)"
+},
+"d": {
+"tr": "Son derece büyük.",
+"es": "Enormemente grande.",
+"pt": "Enormemente grande.",
+"de": "Riesig groß.",
+"ru": "Чрезвычайно большой.",
+"uk": "Надзвичайно великий."
+},
+"e": "🌌",
+"c": "describing"
+},
+{
+"id": "c1-impediment",
+"w": "impediment",
+"ipa": "ɪmˈpɛd.ə.mənt",
+"pos": "n",
+"lvl": "C1",
+"def": "Something that makes progress difficult.",
+"ex": "Cost is the main impediment.",
+"m": {
+"tr": "engel (aksaklık)",
+"es": "impedimento",
+"pt": "impedimento",
+"de": "Hindernis (Hemmnis)",
+"ru": "препятствие (помеха)",
+"uk": "перешкода (завада)"
+},
+"d": {
+"tr": "İlerlemeyi zorlaştıran şey.",
+"es": "Algo que dificulta avanzar.",
+"pt": "Algo que dificulta avançar.",
+"de": "Was den Fortschritt hemmt.",
+"ru": "То, что мешает продвинуться.",
+"uk": "Те, що заважає просунутися."
+},
+"e": "🚧",
+"c": "problems"
+},
+{
+"id": "c1-impersonal",
+"w": "impersonal",
+"ipa": "ɪmˈpɜr.sə.nəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not friendly or warm.",
+"ex": "The hotel felt impersonal.",
+"m": {
+"tr": "kişiliksiz (soğuk)",
+"es": "impersonal",
+"pt": "impessoal",
+"de": "unpersönlich",
+"ru": "безличный",
+"uk": "безособовий"
+},
+"d": {
+"tr": "Dostça ya da sıcak olmayan.",
+"es": "Sin calidez.",
+"pt": "Sem calor humano.",
+"de": "Ohne Wärme.",
+"ru": "Без теплоты.",
+"uk": "Без теплоти."
+},
+"e": "🤖",
+"c": "people"
+},
+{
+"id": "c1-impersonate",
+"w": "impersonate",
+"ipa": "ɪmˈpɜr.sə.neɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To copy how someone talks or acts.",
+"ex": "He can impersonate famous singers.",
+"m": {
+"tr": "taklit etmek (birini)",
+"es": "imitar (hacerse pasar)",
+"pt": "imitar (fazer-se passar)",
+"de": "nachahmen (imitieren)",
+"ru": "изображать (подражать)",
+"uk": "імітувати (наслідувати)"
+},
+"d": {
+"tr": "Birinin konuşmasını ya da davranışını taklit etmek.",
+"es": "Copiar la voz o forma de alguien.",
+"pt": "Copiar a voz ou forma de alguém.",
+"de": "Jemanden nachmachen.",
+"ru": "Копировать чью-то манеру.",
+"uk": "Копіювати чиюсь манеру."
+},
+"e": "🎭",
+"c": "hobbies"
+},
+{
+"id": "c1-impervious",
+"w": "impervious",
+"ipa": "ɪmˈpɜr.vi.əs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not affected by something.",
+"ex": "He seems impervious to criticism.",
+"m": {
+"tr": "etkilenmez (geçirmez)",
+"es": "impermeable (inmune)",
+"pt": "impermeável (imune)",
+"de": "unempfänglich (undurchlässig)",
+"ru": "невосприимчивый",
+"uk": "несприйнятливий"
+},
+"d": {
+"tr": "Bir şeyden etkilenmeyen.",
+"es": "Que no se ve afectado.",
+"pt": "Que não é afetado.",
+"de": "Nicht beeinflusst.",
+"ru": "Не поддающийся влиянию.",
+"uk": "Що не піддається впливу."
+},
+"e": "🛡️",
+"c": "describing"
+},
+{
+"id": "c1-impoverished",
+"w": "impoverished",
+"ipa": "ɪmˈpɑv.ər.ɪʃt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very poor.",
+"ex": "It's an impoverished area.",
+"m": {
+"tr": "yoksullaşmış",
+"es": "empobrecido",
+"pt": "empobrecido",
+"de": "verarmt",
+"ru": "обнищавший",
+"uk": "збіднілий"
+},
+"d": {
+"tr": "Çok yoksul.",
+"es": "Muy pobre.",
+"pt": "Muito pobre.",
+"de": "Sehr arm.",
+"ru": "Очень бедный.",
+"uk": "Дуже бідний."
+},
+"e": "🏚️",
+"c": "townServices"
+},
+{
+"id": "c1-inclusion",
+"w": "inclusion",
+"ipa": "ɪnˈklu.ʒən",
+"pos": "n",
+"lvl": "C1",
+"def": "Including someone or something.",
+"ex": "We value inclusion at work.",
+"m": {
+"tr": "dahil etme (kapsayıcılık)",
+"es": "inclusión",
+"pt": "inclusão",
+"de": "Einbeziehung (Inklusion)",
+"ru": "включение (инклюзия)",
+"uk": "включення (інклюзія)"
+},
+"d": {
+"tr": "Birini ya da bir şeyi dahil etme.",
+"es": "Incluir a alguien o algo.",
+"pt": "Incluir alguém ou algo.",
+"de": "Einschließen von jemandem.",
+"ru": "Привлечение в состав.",
+"uk": "Залучення до складу."
+},
+"e": "🤝",
+"c": "people"
+},
+{
+"id": "c1-inclusive",
+"w": "inclusive",
+"ipa": "ɪnˈklu.sɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Including everything, or everyone.",
+"ex": "The price is inclusive of tax.",
+"m": {
+"tr": "dahil, kapsayıcı",
+"es": "incluido (inclusivo)",
+"pt": "incluído (inclusivo)",
+"de": "inklusive",
+"ru": "включительно (инклюзивный)",
+"uk": "включно (інклюзивний)"
+},
+"d": {
+"tr": "Her şeyi ya da herkesi içeren.",
+"es": "Que incluye todo o a todos.",
+"pt": "Que inclui tudo ou todos.",
+"de": "Alles einschließend.",
+"ru": "Включающий всё.",
+"uk": "Що включає все."
+},
+"e": "➕",
+"c": "bills"
+},
+{
+"id": "c1-indefinite",
+"w": "indefinite",
+"ipa": "ɪnˈdɛf.ə.nət",
+"pos": "adj",
+"lvl": "C1",
+"def": "Without a fixed end.",
+"ex": "The shop is closed for an indefinite time.",
+"m": {
+"tr": "belirsiz (süresiz)",
+"es": "indefinido",
+"pt": "indefinido",
+"de": "unbestimmt",
+"ru": "неопределённый (бессрочный)",
+"uk": "невизначений (безстроковий)"
+},
+"d": {
+"tr": "Belli bir sonu olmayan.",
+"es": "Sin un final fijo.",
+"pt": "Sem um fim fixo.",
+"de": "Ohne festes Ende.",
+"ru": "Без определённого конца.",
+"uk": "Без визначеного кінця."
+},
+"e": "♾️",
+"c": "time"
+},
+{
+"id": "c1-inexcusable",
+"w": "inexcusable",
+"ipa": "ˌɪn.ɪkˈskju.zə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Too bad to forgive.",
+"ex": "His behavior was inexcusable.",
+"m": {
+"tr": "affedilemez",
+"es": "imperdonable",
+"pt": "imperdoável",
+"de": "unentschuldbar",
+"ru": "непростительный",
+"uk": "непробачний"
+},
+"d": {
+"tr": "Affedilemeyecek kadar kötü.",
+"es": "Demasiado malo para perdonar.",
+"pt": "Demasiado mau para perdoar.",
+"de": "Nicht zu entschuldigen.",
+"ru": "Нельзя простить.",
+"uk": "Не можна пробачити."
+},
+"e": "🙅",
+"c": "problems"
+},
+{
+"id": "c1-inexhaustible",
+"w": "inexhaustible",
+"ipa": "ˌɪn.ɪɡˈzɔ.stə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Never ending.",
+"ex": "Kids have inexhaustible energy.",
+"m": {
+"tr": "tükenmez",
+"es": "inagotable",
+"pt": "inesgotável",
+"de": "unerschöpflich",
+"ru": "неисчерпаемый",
+"uk": "невичерпний"
+},
+"d": {
+"tr": "Hiç bitmeyen.",
+"es": "Que nunca se acaba.",
+"pt": "Que nunca se acaba.",
+"de": "Geht nie aus.",
+"ru": "Никогда не кончающийся.",
+"uk": "Що ніколи не закінчується."
+},
+"e": "🔋",
+"c": "describing"
+},
+{
+"id": "c1-inexplicable",
+"w": "inexplicable",
+"ipa": "ˌɪn.ɪkˈsplɪk.ə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Impossible to explain.",
+"ex": "It was an inexplicable mistake.",
+"m": {
+"tr": "açıklanamaz",
+"es": "inexplicable",
+"pt": "inexplicável",
+"de": "unerklärlich",
+"ru": "необъяснимый",
+"uk": "незбагненний (непоясненний)"
+},
+"d": {
+"tr": "Açıklanması imkânsız.",
+"es": "Que no se puede explicar.",
+"pt": "Que não se pode explicar.",
+"de": "Nicht zu erklären.",
+"ru": "Нельзя объяснить.",
+"uk": "Не можна пояснити."
+},
+"e": "❓",
+"c": "thinking"
+},
+{
+"id": "c1-ingenious",
+"w": "ingenious",
+"ipa": "ɪnˈdʒin.jəs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very clever and new.",
+"ex": "What an ingenious idea!",
+"m": {
+"tr": "dâhice",
+"es": "ingenioso (genial)",
+"pt": "genial (engenhoso)",
+"de": "genial (einfallsreich)",
+"ru": "гениальный (хитроумный)",
+"uk": "геніальний (хитромудрий)"
+},
+"d": {
+"tr": "Çok zekice ve yeni.",
+"es": "Muy listo y original.",
+"pt": "Muito esperto e original.",
+"de": "Sehr klug und neu.",
+"ru": "Очень умный и новый.",
+"uk": "Дуже розумний і новий."
+},
+"e": "💡",
+"c": "thinking"
+},
+{
+"id": "c1-ingenuity",
+"w": "ingenuity",
+"ipa": "ˌɪn.dʒəˈnu.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "Skill in finding new solutions.",
+"ex": "The task needs some ingenuity.",
+"m": {
+"tr": "yaratıcılık (beceriklilik)",
+"es": "ingenio",
+"pt": "engenho",
+"de": "Erfindungsgeist",
+"ru": "изобретательность",
+"uk": "винахідливість"
+},
+"d": {
+"tr": "Yeni çözümler bulma becerisi.",
+"es": "Habilidad para hallar soluciones.",
+"pt": "Habilidade para achar soluções.",
+"de": "Geschick für neue Lösungen.",
+"ru": "Умение находить решения.",
+"uk": "Уміння знаходити рішення."
+},
+"e": "🛠️",
+"c": "thinking"
+},
+{
+"id": "c1-inheritance",
+"w": "inheritance",
+"ipa": "ɪnˈhɛr.ɪ.təns",
+"pos": "n",
+"lvl": "C1",
+"def": "Money or things you get when someone dies.",
+"ex": "He spent his inheritance on a house.",
+"m": {
+"tr": "miras",
+"es": "herencia",
+"pt": "herança",
+"de": "Erbe (Erbschaft)",
+"ru": "наследство",
+"uk": "спадщина"
+},
+"d": {
+"tr": "Biri öldüğünde aldığın para ya da eşya.",
+"es": "Bienes que recibes al morir alguien.",
+"pt": "Bens que recebes quando alguém morre.",
+"de": "Was man nach einem Tod erhält.",
+"ru": "Полученное после чьей-то смерти.",
+"uk": "Отримане після чиєїсь смерті."
+},
+"e": "🏦",
+"c": "bank"
+},
+{
+"id": "c1-injustice",
+"w": "injustice",
+"ipa": "ɪnˈdʒʌs.tɪs",
+"pos": "n",
+"lvl": "C1",
+"def": "Unfair treatment.",
+"ex": "They fought against injustice.",
+"m": {
+"tr": "adaletsizlik",
+"es": "injusticia",
+"pt": "injustiça",
+"de": "Ungerechtigkeit",
+"ru": "несправедливость",
+"uk": "несправедливість"
+},
+"d": {
+"tr": "Haksız muamele.",
+"es": "Trato injusto.",
+"pt": "Tratamento injusto.",
+"de": "Ungerechte Behandlung.",
+"ru": "Нечестное обращение.",
+"uk": "Нечесне ставлення."
+},
+"e": "⚖️",
+"c": "problems"
+},
+{
+"id": "c1-innovate",
+"w": "innovate",
+"ipa": "ˈɪn.ə.veɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To create new ideas or methods.",
+"ex": "Companies must innovate to survive.",
+"m": {
+"tr": "yenilik yapmak",
+"es": "innovar",
+"pt": "inovar",
+"de": "innovieren",
+"ru": "внедрять новшества",
+"uk": "впроваджувати нововведення"
+},
+"d": {
+"tr": "Yeni fikirler ya da yöntemler yaratmak.",
+"es": "Crear ideas o métodos nuevos.",
+"pt": "Criar ideias ou métodos novos.",
+"de": "Neues schaffen.",
+"ru": "Создавать новое.",
+"uk": "Створювати нове."
+},
+"e": "🚀",
+"c": "work"
+},
+{
+"id": "c1-insecure",
+"w": "insecure",
+"ipa": "ˌɪn.səˈkjʊr",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not confident, or not safe.",
+"ex": "She feels insecure about her looks.",
+"m": {
+"tr": "güvensiz (kendine)",
+"es": "inseguro (de sí mismo)",
+"pt": "inseguro (de si)",
+"de": "unsicher (selbst)",
+"ru": "неуверенный в себе",
+"uk": "невпевнений у собі"
+},
+"d": {
+"tr": "Kendine güvenmeyen ya da güvenli olmayan.",
+"es": "Que no confía en sí.",
+"pt": "Que não confia em si.",
+"de": "Ohne Selbstvertrauen.",
+"ru": "Без уверенности в себе.",
+"uk": "Без упевненості в собі."
+},
+"e": "😟",
+"c": "feelings"
+},
+{
+"id": "c1-insensitive",
+"w": "insensitive",
+"ipa": "ɪnˈsɛn.sə.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not caring about others' feelings.",
+"ex": "That joke was insensitive.",
+"m": {
+"tr": "duyarsız",
+"es": "insensible",
+"pt": "insensível",
+"de": "unsensibel",
+"ru": "бесчувственный",
+"uk": "нечутливий"
+},
+"d": {
+"tr": "Başkalarının duygularını önemsemeyen.",
+"es": "Que no cuida los sentimientos ajenos.",
+"pt": "Que não cuida dos sentimentos alheios.",
+"de": "Achtet nicht auf Gefühle.",
+"ru": "Не думающий о чувствах других.",
+"uk": "Що не зважає на почуття інших."
+},
+"e": "😶",
+"c": "people"
+},
+{
+"id": "c1-instinctive",
+"w": "instinctive",
+"ipa": "ɪnˈstɪŋk.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Done without thinking, naturally.",
+"ex": "My instinctive reaction was to run.",
+"m": {
+"tr": "içgüdüsel",
+"es": "instintivo",
+"pt": "instintivo",
+"de": "instinktiv",
+"ru": "инстинктивный",
+"uk": "інстинктивний"
+},
+"d": {
+"tr": "Düşünmeden, doğal olarak yapılan.",
+"es": "Hecho sin pensar.",
+"pt": "Feito sem pensar.",
+"de": "Ohne Nachdenken.",
+"ru": "Сделанный не думая.",
+"uk": "Зроблений не думаючи."
+},
+"e": "⚡",
+"c": "thinking"
+},
+{
+"id": "c1-intellect",
+"w": "intellect",
+"ipa": "ˈɪn.tə.lɛkt",
+"pos": "n",
+"lvl": "C1",
+"def": "The ability to think and understand.",
+"ex": "She has a sharp intellect.",
+"m": {
+"tr": "akıl (zihin gücü)",
+"es": "intelecto",
+"pt": "intelecto",
+"de": "Intellekt",
+"ru": "интеллект",
+"uk": "інтелект"
+},
+"d": {
+"tr": "Düşünme ve anlama yeteneği.",
+"es": "Capacidad de pensar y entender.",
+"pt": "Capacidade de pensar e entender.",
+"de": "Denkvermögen.",
+"ru": "Способность мыслить.",
+"uk": "Здатність мислити."
+},
+"e": "🧠",
+"c": "thinking"
+},
+{
+"id": "c1-interject",
+"w": "interject",
+"ipa": "ˌɪn.tərˈdʒɛkt",
+"pos": "v",
+"lvl": "C1",
+"def": "To say something while another person is talking.",
+"ex": "May I interject a question?",
+"m": {
+"tr": "söze karışmak",
+"es": "intervenir (interrumpir)",
+"pt": "intervir (interromper)",
+"de": "einwerfen",
+"ru": "вставлять (реплику)",
+"uk": "вставляти (репліку)"
+},
+"d": {
+"tr": "Başkası konuşurken bir şey söylemek.",
+"es": "Decir algo mientras otro habla.",
+"pt": "Dizer algo enquanto outro fala.",
+"de": "Dazwischenreden.",
+"ru": "Говорить, перебивая.",
+"uk": "Говорити, перебиваючи."
+},
+"e": "🗨️",
+"c": "communication"
+},
+{
+"id": "c1-intuitive",
+"w": "intuitive",
+"ipa": "ɪnˈtu.ɪ.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Easy to use without learning.",
+"ex": "The app is very intuitive.",
+"m": {
+"tr": "sezgisel (kolay kullanımlı)",
+"es": "intuitivo",
+"pt": "intuitivo",
+"de": "intuitiv",
+"ru": "интуитивный",
+"uk": "інтуїтивний"
+},
+"d": {
+"tr": "Öğrenmeden kullanması kolay.",
+"es": "Fácil de usar sin aprender.",
+"pt": "Fácil de usar sem aprender.",
+"de": "Ohne Lernen bedienbar.",
+"ru": "Понятный без обучения.",
+"uk": "Зрозумілий без навчання."
+},
+"e": "📲",
+"c": "support"
+},
+{
+"id": "c1-irate",
+"w": "irate",
+"ipa": "aɪˈreɪt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very angry.",
+"ex": "An irate customer called.",
+"m": {
+"tr": "öfkeli (kızgın)",
+"es": "furioso (iracundo)",
+"pt": "irado",
+"de": "wütend (aufgebracht)",
+"ru": "разгневанный",
+"uk": "розгніваний"
+},
+"d": {
+"tr": "Çok kızgın.",
+"es": "Muy enfadado.",
+"pt": "Muito zangado.",
+"de": "Sehr wütend.",
+"ru": "Очень злой.",
+"uk": "Дуже злий."
+},
+"e": "😡",
+"c": "feelings"
+},
+{
+"id": "c1-irony",
+"w": "irony",
+"ipa": "ˈaɪ.rə.ni",
+"pos": "n",
+"lvl": "C1",
+"def": "When the opposite of what you expect happens.",
+"ex": "The irony is that he hates water but became a sailor.",
+"m": {
+"tr": "ironi",
+"es": "ironía",
+"pt": "ironia",
+"de": "Ironie",
+"ru": "ирония",
+"uk": "іронія"
+},
+"d": {
+"tr": "Beklenenin tersinin olması.",
+"es": "Que pase lo contrario de lo esperado.",
+"pt": "Que aconteça o contrário do esperado.",
+"de": "Gegenteil des Erwarteten.",
+"ru": "Противоположность ожидаемому.",
+"uk": "Протилежність очікуваному."
+},
+"e": "🙃",
+"c": "communication"
+},
+{
+"id": "c1-isolate",
+"w": "isolate",
+"ipa": "ˈaɪ.sə.leɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To separate from others.",
+"ex": "The village was isolated by snow.",
+"m": {
+"tr": "yalıtmak (ayırmak)",
+"es": "aislar",
+"pt": "isolar",
+"de": "isolieren",
+"ru": "изолировать",
+"uk": "ізолювати"
+},
+"d": {
+"tr": "Başkalarından ayırmak.",
+"es": "Separar de los demás.",
+"pt": "Separar dos outros.",
+"de": "Von anderen trennen.",
+"ru": "Отделять от других.",
+"uk": "Відокремлювати від інших."
+},
+"e": "🏝️",
+"c": "people"
+},
+{
+"id": "c1-jersey",
+"w": "jersey",
+"ipa": "ˈdʒɜr.zi",
+"pos": "n",
+"lvl": "C1",
+"def": "A knitted top, or a sports shirt.",
+"ex": "He wore his team's jersey.",
+"m": {
+"tr": "forma (spor)",
+"es": "camiseta (deportiva)",
+"pt": "camisola (desportiva)",
+"de": "Trikot",
+"ru": "майка (спортивная)",
+"uk": "футболка (спортивна)"
+},
+"d": {
+"tr": "Örgü üst ya da spor forması.",
+"es": "Camiseta de deporte.",
+"pt": "Camisola de desporto.",
+"de": "Sporthemd.",
+"ru": "Спортивная рубашка.",
+"uk": "Спортивна сорочка."
+},
+"e": "👕",
+"c": "hobbies"
+},
+{
+"id": "c1-knowledgeable",
+"w": "knowledgeable",
+"ipa": "ˈnɑl.ɪdʒ.ə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Knowing a lot.",
+"ex": "The guide was very knowledgeable.",
+"m": {
+"tr": "bilgili",
+"es": "entendido",
+"pt": "bem informado",
+"de": "sachkundig",
+"ru": "знающий (сведущий)",
+"uk": "обізнаний"
+},
+"d": {
+"tr": "Çok şey bilen.",
+"es": "Que sabe mucho.",
+"pt": "Que sabe muito.",
+"de": "Weiß viel.",
+"ru": "Много знающий.",
+"uk": "Що багато знає."
+},
+"e": "🎓",
+"c": "people"
+},
+{
+"id": "c1-lackluster",
+"w": "lackluster",
+"ipa": "ˈlækˌlʌs.tər",
+"pos": "adj",
+"lvl": "C1",
+"def": "Dull and not exciting.",
+"ex": "It was a lackluster performance.",
+"m": {
+"tr": "sönük",
+"es": "deslucido",
+"pt": "sem brilho",
+"de": "glanzlos",
+"ru": "тусклый (вялый)",
+"uk": "тьмяний (млявий)"
+},
+"d": {
+"tr": "Donuk ve heyecansız.",
+"es": "Aburrido y sin brillo.",
+"pt": "Aborrecido e sem brilho.",
+"de": "Matt und langweilig.",
+"ru": "Скучный и вялый.",
+"uk": "Нудний і млявий."
+},
+"e": "😑",
+"c": "describing"
+},
+{
+"id": "c1-lapse",
+"w": "lapse",
+"ipa": "læps",
+"pos": "n",
+"lvl": "C1",
+"def": "A short failure, or a period of time.",
+"ex": "A lapse in focus caused the mistake.",
+"m": {
+"tr": "anlık hata (gaflet)",
+"es": "lapso (descuido)",
+"pt": "lapso (descuido)",
+"de": "Aussetzer (Versehen)",
+"ru": "промах (оплошность)",
+"uk": "прогалина (недогляд)"
+},
+"d": {
+"tr": "Kısa bir başarısızlık ya da zaman dilimi.",
+"es": "Fallo breve o periodo de tiempo.",
+"pt": "Falha breve ou período de tempo.",
+"de": "Kurzer Fehler.",
+"ru": "Краткий сбой.",
+"uk": "Короткий збій."
+},
+"e": "⏸️",
+"c": "problems"
+},
+{
+"id": "c1-latent",
+"w": "latent",
+"ipa": "ˈleɪ.tənt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Present but hidden.",
+"ex": "She has latent talent.",
+"m": {
+"tr": "gizli (örtük)",
+"es": "latente",
+"pt": "latente",
+"de": "latent (verborgen)",
+"ru": "скрытый",
+"uk": "прихований"
+},
+"d": {
+"tr": "Var ama gizli.",
+"es": "Presente pero oculto.",
+"pt": "Presente mas oculto.",
+"de": "Vorhanden, aber verborgen.",
+"ru": "Присутствующий, но незаметный.",
+"uk": "Присутній, але непомітний."
+},
+"e": "🫥",
+"c": "thinking"
+},
+{
+"id": "c1-legacy",
+"w": "legacy",
+"ipa": "ˈlɛɡ.ə.si",
+"pos": "n",
+"lvl": "C1",
+"def": "Something left by someone from the past.",
+"ex": "His legacy lives on.",
+"m": {
+"tr": "miras (kalıcı iz)",
+"es": "legado",
+"pt": "legado",
+"de": "Vermächtnis",
+"ru": "наследие",
+"uk": "спадок (надбання)"
+},
+"d": {
+"tr": "Geçmişten birinin bıraktığı şey.",
+"es": "Lo que deja alguien del pasado.",
+"pt": "O que deixa alguém do passado.",
+"de": "Was jemand hinterlässt.",
+"ru": "То, что оставил кто-то.",
+"uk": "Те, що залишив хтось."
+},
+"e": "🏛️",
+"c": "goals"
+},
+{
+"id": "c1-lethargic",
+"w": "lethargic",
+"ipa": "ləˈθɑr.dʒɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Tired and without energy.",
+"ex": "I feel lethargic today.",
+"m": {
+"tr": "uyuşuk (halsiz)",
+"es": "aletargado",
+"pt": "letárgico",
+"de": "träge",
+"ru": "вялый (сонный)",
+"uk": "млявий (сонний)"
+},
+"d": {
+"tr": "Yorgun ve enerjisiz.",
+"es": "Cansado y sin energía.",
+"pt": "Cansado e sem energia.",
+"de": "Müde und kraftlos.",
+"ru": "Усталый и без сил.",
+"uk": "Втомлений і без сил."
+},
+"e": "🦥",
+"c": "feelings"
+},
+{
+"id": "c1-lethargy",
+"w": "lethargy",
+"ipa": "ˈlɛθ.ər.dʒi",
+"pos": "n",
+"lvl": "C1",
+"def": "Feeling tired with no energy.",
+"ex": "Hot weather causes lethargy.",
+"m": {
+"tr": "uyuşukluk",
+"es": "letargo",
+"pt": "letargia",
+"de": "Trägheit",
+"ru": "вялость",
+"uk": "млявість"
+},
+"d": {
+"tr": "Enerjisiz ve yorgun hissetme.",
+"es": "Sentirse sin energía.",
+"pt": "Sentir-se sem energia.",
+"de": "Gefühl ohne Energie.",
+"ru": "Чувство бессилия.",
+"uk": "Відчуття безсилля."
+},
+"e": "😪",
+"c": "feelings"
+},
+{
+"id": "c1-liaison",
+"w": "liaison",
+"ipa": "liˈeɪ.zɑn",
+"pos": "n",
+"lvl": "C1",
+"def": "A person who connects groups, or communication.",
+"ex": "She is our liaison with the client.",
+"m": {
+"tr": "irtibat (bağlantı kişisi)",
+"es": "enlace",
+"pt": "elo de ligação",
+"de": "Verbindungsperson",
+"ru": "связной (представитель)",
+"uk": "зв'язківець (представник)"
+},
+"d": {
+"tr": "Grupları birleştiren kişi ya da iletişim.",
+"es": "Persona que conecta grupos.",
+"pt": "Pessoa que liga grupos.",
+"de": "Wer Gruppen verbindet.",
+"ru": "Тот, кто связывает группы.",
+"uk": "Той, хто поєднує групи."
+},
+"e": "🔗",
+"c": "work"
+},
+{
+"id": "c1-likelihood",
+"w": "likelihood",
+"ipa": "ˈlaɪk.li.hʊd",
+"pos": "n",
+"lvl": "C1",
+"def": "How likely something is.",
+"ex": "There's a strong likelihood of rain.",
+"m": {
+"tr": "ihtimal",
+"es": "probabilidad",
+"pt": "probabilidade",
+"de": "Wahrscheinlichkeit",
+"ru": "вероятность",
+"uk": "імовірність"
+},
+"d": {
+"tr": "Bir şeyin ne kadar olası olduğu.",
+"es": "Lo probable que es algo.",
+"pt": "O quão provável é algo.",
+"de": "Wie wahrscheinlich etwas ist.",
+"ru": "Мера возможности.",
+"uk": "Міра можливості."
+},
+"e": "📊",
+"c": "thinking"
+},
+{
+"id": "c1-limitless",
+"w": "limitless",
+"ipa": "ˈlɪm.ɪt.ləs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Without limits.",
+"ex": "The possibilities are limitless.",
+"m": {
+"tr": "sonsuz (sınırsız)",
+"es": "ilimitado (sin fin)",
+"pt": "infinito (sem limites)",
+"de": "grenzenlos",
+"ru": "безграничный",
+"uk": "безмежний"
+},
+"d": {
+"tr": "Sınırı olmayan.",
+"es": "Que no tiene fin.",
+"pt": "Que não tem fim.",
+"de": "Ohne Grenzen.",
+"ru": "Не имеющий границ.",
+"uk": "Що не має меж."
+},
+"e": "🌠",
+"c": "goals"
+},
+{
+"id": "c1-linear",
+"w": "linear",
+"ipa": "ˈlɪn.i.ər",
+"pos": "adj",
+"lvl": "C1",
+"def": "In a straight line, or step by step.",
+"ex": "The story is not linear.",
+"m": {
+"tr": "doğrusal",
+"es": "lineal",
+"pt": "linear",
+"de": "linear",
+"ru": "линейный",
+"uk": "лінійний"
+},
+"d": {
+"tr": "Düz bir çizgide ya da adım adım.",
+"es": "En línea recta o paso a paso.",
+"pt": "Em linha reta ou passo a passo.",
+"de": "In gerader Linie.",
+"ru": "По прямой линии.",
+"uk": "По прямій лінії."
+},
+"e": "📏",
+"c": "school"
+},
+{
+"id": "c1-loom",
+"w": "loom",
+"ipa": "lum",
+"pos": "v",
+"lvl": "C1",
+"def": "To appear as something big or worrying.",
+"ex": "Exams loom ahead.",
+"m": {
+"tr": "yaklaşmak (tehditkâr)",
+"es": "cernirse",
+"pt": "pairar (ameaçar)",
+"de": "drohend bevorstehen",
+"ru": "надвигаться",
+"uk": "насуватися"
+},
+"d": {
+"tr": "Büyük ya da endişe verici şekilde belirmek.",
+"es": "Aparecer como algo amenazante.",
+"pt": "Aparecer como algo ameaçador.",
+"de": "Bedrohlich näher kommen.",
+"ru": "Угрожающе приближаться.",
+"uk": "Загрозливо наближатися."
+},
+"e": "⛈️",
+"c": "problems"
+},
+{
+"id": "c1-ludicrous",
+"w": "ludicrous",
+"ipa": "ˈlu.dɪ.krəs",
+"pos": "adj",
+"lvl": "C1",
+"def": "So silly it is funny.",
+"ex": "That's a ludicrous idea.",
+"m": {
+"tr": "gülünç (saçma)",
+"es": "ridículo (absurdo)",
+"pt": "ridículo (absurdo)",
+"de": "lächerlich",
+"ru": "нелепый",
+"uk": "безглуздий"
+},
+"d": {
+"tr": "Komik olacak kadar saçma.",
+"es": "Tan absurdo que da risa.",
+"pt": "Tão absurdo que dá riso.",
+"de": "So albern, dass es lustig ist.",
+"ru": "Настолько глупый, что смешно.",
+"uk": "Настільки дурний, що смішно."
+},
+"e": "🤪",
+"c": "thinking"
+},
+{
+"id": "c1-magnetic",
+"w": "magnetic",
+"ipa": "mæɡˈnɛt.ɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Having the power of a magnet, or very attractive.",
+"ex": "She has a magnetic personality.",
+"m": {
+"tr": "manyetik (çekici)",
+"es": "magnético",
+"pt": "magnético",
+"de": "magnetisch (anziehend)",
+"ru": "магнетический",
+"uk": "магнетичний"
+},
+"d": {
+"tr": "Mıknatıs gücü olan ya da çok çekici.",
+"es": "Con poder de imán o muy atractivo.",
+"pt": "Com poder de íman ou muito atraente.",
+"de": "Wie ein Magnet.",
+"ru": "Притягивающий как магнит.",
+"uk": "Що притягує як магніт."
+},
+"e": "🧲",
+"c": "describing"
+},
+{
+"id": "c1-malfunction",
+"w": "malfunction",
+"ipa": "mælˈfʌŋk.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A failure to work correctly.",
+"ex": "There was a system malfunction.",
+"m": {
+"tr": "arıza",
+"es": "fallo (avería)",
+"pt": "avaria (mau funcionamento)",
+"de": "Fehlfunktion",
+"ru": "неисправность",
+"uk": "несправність"
+},
+"d": {
+"tr": "Doğru çalışmama.",
+"es": "Fallo en el funcionamiento.",
+"pt": "Falha no funcionamento.",
+"de": "Fehler im Ablauf.",
+"ru": "Сбой в работе.",
+"uk": "Збій у роботі."
+},
+"e": "⚠️",
+"c": "support"
+},
+{
+"id": "c1-maneuver",
+"w": "maneuver",
+"ipa": "məˈnu.vər",
+"pos": "v",
+"lvl": "C1",
+"def": "To move carefully, like a car into a space.",
+"ex": "She maneuvered the car into the spot.",
+"m": {
+"tr": "manevra yapmak",
+"es": "maniobrar",
+"pt": "manobrar",
+"de": "manövrieren",
+"ru": "маневрировать",
+"uk": "маневрувати"
+},
+"d": {
+"tr": "Bir şeyi dikkatle hareket ettirmek.",
+"es": "Mover con cuidado, como un coche.",
+"pt": "Mover com cuidado, como um carro.",
+"de": "Vorsichtig bewegen.",
+"ru": "Аккуратно передвигать.",
+"uk": "Обережно пересувати."
+},
+"e": "🚗",
+"c": "license"
+},
+{
+"id": "c1-manicure",
+"w": "manicure",
+"ipa": "ˈmæn.ɪ.kjʊr",
+"pos": "n",
+"lvl": "C1",
+"def": "Care for the hands and nails.",
+"ex": "She got a manicure for the party.",
+"m": {
+"tr": "manikür",
+"es": "manicura",
+"pt": "manicura",
+"de": "Maniküre",
+"ru": "маникюр",
+"uk": "манікюр"
+},
+"d": {
+"tr": "El ve tırnak bakımı.",
+"es": "Cuidado de manos y uñas.",
+"pt": "Cuidado de mãos e unhas.",
+"de": "Pflege von Händen und Nägeln.",
+"ru": "Уход за руками и ногтями.",
+"uk": "Догляд за руками і нігтями."
+},
+"e": "💅",
+"c": "people"
+},
+{
+"id": "c1-marginal",
+"w": "marginal",
+"ipa": "ˈmɑr.dʒə.nəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Very small or not important.",
+"ex": "There was only a marginal increase.",
+"m": {
+"tr": "marjinal (çok az)",
+"es": "marginal (mínimo)",
+"pt": "marginal (mínimo)",
+"de": "geringfügig",
+"ru": "незначительный",
+"uk": "незначний (мізерний)"
+},
+"d": {
+"tr": "Çok küçük ya da önemsiz.",
+"es": "Muy pequeño o sin importancia.",
+"pt": "Muito pequeno ou sem importância.",
+"de": "Sehr klein.",
+"ru": "Очень малый.",
+"uk": "Дуже малий."
+},
+"e": "🤏",
+"c": "describing"
+},
+{
+"id": "c1-mark-up",
+"w": "mark-up",
+"ipa": "ˈmɑrk.ʌp",
+"pos": "n",
+"lvl": "C1",
+"def": "The amount added to a cost to make a price.",
+"ex": "The mark-up on drinks is high.",
+"m": {
+"tr": "kâr payı (fiyat farkı)",
+"es": "recargo (sobre el coste)",
+"pt": "acréscimo (sobre o custo)",
+"de": "Aufschlag",
+"ru": "наценка",
+"uk": "націнка"
+},
+"d": {
+"tr": "Fiyat için maliyete eklenen miktar.",
+"es": "Lo que se suma al coste para el precio.",
+"pt": "O que se soma ao custo para o preço.",
+"de": "Zuschlag zum Preis.",
+"ru": "Добавка к цене.",
+"uk": "Додаток до ціни."
+},
+"e": "🏷️",
+"c": "bank"
+},
+{
+"id": "c1-maternal",
+"w": "maternal",
+"ipa": "məˈtɜr.nəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "About a mother.",
+"ex": "She has a strong maternal instinct.",
+"m": {
+"tr": "annelik (anne tarafı)",
+"es": "maternal (materno)",
+"pt": "maternal (materno)",
+"de": "mütterlich",
+"ru": "материнский",
+"uk": "материнський"
+},
+"d": {
+"tr": "Anneyle ilgili.",
+"es": "Relacionado con la madre.",
+"pt": "Relacionado com a mãe.",
+"de": "Die Mutter betreffend.",
+"ru": "Связанный с матерью.",
+"uk": "Пов'язаний з матір'ю."
+},
+"e": "🤱",
+"c": "people"
+},
+{
+"id": "c1-meaningless",
+"w": "meaningless",
+"ipa": "ˈmi.nɪŋ.ləs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Without meaning or purpose.",
+"ex": "The words were meaningless.",
+"m": {
+"tr": "anlamsız",
+"es": "sin sentido",
+"pt": "sem sentido",
+"de": "bedeutungslos",
+"ru": "бессмысленный",
+"uk": "безглуздий (беззмістовний)"
+},
+"d": {
+"tr": "Anlamı ya da amacı olmayan.",
+"es": "Sin significado o propósito.",
+"pt": "Sem significado ou propósito.",
+"de": "Ohne Bedeutung.",
+"ru": "Не имеющий смысла.",
+"uk": "Що не має сенсу."
+},
+"e": "🫥",
+"c": "thinking"
+},
+{
+"id": "c1-mechanism",
+"w": "mechanism",
+"ipa": "ˈmɛk.ə.nɪz.əm",
+"pos": "n",
+"lvl": "C1",
+"def": "Parts of a machine, or a way of doing something.",
+"ex": "The lock mechanism is broken.",
+"m": {
+"tr": "mekanizma",
+"es": "mecanismo",
+"pt": "mecanismo",
+"de": "Mechanismus",
+"ru": "механизм",
+"uk": "механізм"
+},
+"d": {
+"tr": "Bir makinenin parçaları ya da bir yöntem.",
+"es": "Partes de una máquina o un método.",
+"pt": "Partes de uma máquina ou um método.",
+"de": "Maschinenteile oder Methode.",
+"ru": "Устройство или способ.",
+"uk": "Пристрій або спосіб."
+},
+"e": "⚙️",
+"c": "support"
+},
+{
+"id": "c1-mingle",
+"w": "mingle",
+"ipa": "ˈmɪŋ.ɡəl",
+"pos": "v",
+"lvl": "C1",
+"def": "To move around and talk with people.",
+"ex": "Let's mingle with the guests.",
+"m": {
+"tr": "kaynaşmak (sohbet etmek)",
+"es": "mezclarse (alternar)",
+"pt": "misturar-se (conviver)",
+"de": "sich unter die Leute mischen",
+"ru": "общаться (смешиваться)",
+"uk": "спілкуватися (змішуватися)"
+},
+"d": {
+"tr": "İnsanlar arasında dolaşıp sohbet etmek.",
+"es": "Moverse y hablar con la gente.",
+"pt": "Circular e falar com as pessoas.",
+"de": "Mit Leuten plaudern.",
+"ru": "Ходить и общаться с людьми.",
+"uk": "Ходити та спілкуватися з людьми."
+},
+"e": "🥂",
+"c": "people"
+},
+{
+"id": "c1-misplace",
+"w": "misplace",
+"ipa": "ˌmɪsˈpleɪs",
+"pos": "v",
+"lvl": "C1",
+"def": "To lose something for a short time.",
+"ex": "I misplaced my keys again.",
+"m": {
+"tr": "yanlış yere koymak",
+"es": "extraviar",
+"pt": "perder (pôr fora do lugar)",
+"de": "verlegen",
+"ru": "засунуть куда-то",
+"uk": "загубити (кудись покласти)"
+},
+"d": {
+"tr": "Bir şeyi kısa süreliğine kaybetmek.",
+"es": "Perder algo por un rato.",
+"pt": "Perder algo por um tempo.",
+"de": "Kurz nicht finden.",
+"ru": "Временно потерять.",
+"uk": "Тимчасово загубити."
+},
+"e": "🔍",
+"c": "problems"
+},
+{
+"id": "c1-monotonous",
+"w": "monotonous",
+"ipa": "məˈnɑt.ən.əs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Boring because always the same.",
+"ex": "The work is monotonous.",
+"m": {
+"tr": "monoton",
+"es": "monótono",
+"pt": "monótono",
+"de": "eintönig",
+"ru": "монотонный",
+"uk": "монотонний"
+},
+"d": {
+"tr": "Hep aynı olduğu için sıkıcı.",
+"es": "Aburrido por ser siempre igual.",
+"pt": "Aborrecido por ser sempre igual.",
+"de": "Langweilig, immer gleich.",
+"ru": "Скучный из-за однообразия.",
+"uk": "Нудний через одноманітність."
+},
+"e": "😴",
+"c": "work"
+},
+{
+"id": "c1-monotony",
+"w": "monotony",
+"ipa": "məˈnɑt.ən.i",
+"pos": "n",
+"lvl": "C1",
+"def": "Boring sameness.",
+"ex": "I need a break from the monotony.",
+"m": {
+"tr": "tekdüzelik",
+"es": "monotonía",
+"pt": "monotonia",
+"de": "Eintönigkeit",
+"ru": "однообразие",
+"uk": "одноманітність"
+},
+"d": {
+"tr": "Sıkıcı aynılık.",
+"es": "Igualdad aburrida.",
+"pt": "Igualdade aborrecida.",
+"de": "Langweilige Gleichheit.",
+"ru": "Скучная одинаковость.",
+"uk": "Нудна однаковість."
+},
+"e": "🔁",
+"c": "work"
+},
+{
+"id": "c1-mountaineer",
+"w": "mountaineer",
+"ipa": "ˌmaʊn.təˈnɪr",
+"pos": "n",
+"lvl": "C1",
+"def": "A person who climbs mountains.",
+"ex": "He is an experienced mountaineer.",
+"m": {
+"tr": "dağcı",
+"es": "alpinista",
+"pt": "alpinista",
+"de": "Bergsteiger",
+"ru": "альпинист",
+"uk": "альпініст"
+},
+"d": {
+"tr": "Dağa tırmanan kişi.",
+"es": "Persona que escala montañas.",
+"pt": "Pessoa que escala montanhas.",
+"de": "Wer Berge besteigt.",
+"ru": "Тот, кто покоряет горы.",
+"uk": "Той, хто підкорює гори."
+},
+"e": "🧗",
+"c": "hobbies"
+},
+{
+"id": "c1-muscular",
+"w": "muscular",
+"ipa": "ˈmʌs.kjə.lər",
+"pos": "adj",
+"lvl": "C1",
+"def": "With big muscles.",
+"ex": "He has a muscular body.",
+"m": {
+"tr": "kaslı",
+"es": "musculoso",
+"pt": "musculado",
+"de": "muskulös",
+"ru": "мускулистый",
+"uk": "м'язистий"
+},
+"d": {
+"tr": "Büyük kasları olan.",
+"es": "Con músculos grandes.",
+"pt": "Com músculos grandes.",
+"de": "Mit großen Muskeln.",
+"ru": "С большими мышцами.",
+"uk": "З великими м'язами."
+},
+"e": "💪",
+"c": "people"
+},
+{
+"id": "c1-mythology",
+"w": "mythology",
+"ipa": "mɪˈθɑl.ə.dʒi",
+"pos": "n",
+"lvl": "C1",
+"def": "Old stories about gods and heroes.",
+"ex": "I love Greek mythology.",
+"m": {
+"tr": "mitoloji",
+"es": "mitología",
+"pt": "mitologia",
+"de": "Mythologie",
+"ru": "мифология",
+"uk": "міфологія"
+},
+"d": {
+"tr": "Tanrılar ve kahramanlar hakkında eski hikâyeler.",
+"es": "Relatos antiguos de dioses y héroes.",
+"pt": "Relatos antigos de deuses e heróis.",
+"de": "Alte Sagen von Göttern.",
+"ru": "Древние сказания о богах.",
+"uk": "Давні перекази про богів."
+},
+"e": "🏺",
+"c": "college"
+},
+{
+"id": "c1-naivety",
+"w": "naivety",
+"ipa": "naɪˈiv.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "Lack of experience, believing things too easily.",
+"ex": "His naivety surprised me.",
+"m": {
+"tr": "saflık",
+"es": "ingenuidad",
+"pt": "ingenuidade",
+"de": "Naivität",
+"ru": "наивность",
+"uk": "наївність"
+},
+"d": {
+"tr": "Deneyimsizlik, her şeye kolay inanma.",
+"es": "Creer todo con facilidad.",
+"pt": "Acreditar em tudo com facilidade.",
+"de": "Leichtgläubigkeit.",
+"ru": "Лёгкая доверчивость.",
+"uk": "Легка довірливість."
+},
+"e": "🐣",
+"c": "people"
+},
+{
+"id": "c1-neglectful",
+"w": "neglectful",
+"ipa": "nɪˈɡlɛkt.fəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not giving enough care.",
+"ex": "He was neglectful of his duties.",
+"m": {
+"tr": "ihmalkâr",
+"es": "descuidado (negligente)",
+"pt": "negligente (descuidado)",
+"de": "nachlässig",
+"ru": "невнимательный (небрежный)",
+"uk": "недбайливий"
+},
+"d": {
+"tr": "Yeterince özen göstermeyen.",
+"es": "Que no cuida lo suficiente.",
+"pt": "Que não cuida o suficiente.",
+"de": "Kümmert sich zu wenig.",
+"ru": "Не уделяющий заботы.",
+"uk": "Що не приділяє уваги."
+},
+"e": "🙈",
+"c": "people"
+},
+{
+"id": "c1-negligible",
+"w": "negligible",
+"ipa": "ˈnɛɡ.lɪ.dʒə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Too small to matter.",
+"ex": "The difference is negligible.",
+"m": {
+"tr": "ihmal edilebilir",
+"es": "insignificante",
+"pt": "insignificante",
+"de": "vernachlässigbar",
+"ru": "ничтожный",
+"uk": "мізерний"
+},
+"d": {
+"tr": "Önemsenmeyecek kadar küçük.",
+"es": "Tan pequeño que no importa.",
+"pt": "Tão pequeno que não importa.",
+"de": "Zu klein, um zu zählen.",
+"ru": "Слишком мал, чтобы учитывать.",
+"uk": "Надто малий, щоб зважати."
+},
+"e": "🔬",
+"c": "describing"
+},
+{
+"id": "c1-neutralize",
+"w": "neutralize",
+"ipa": "ˈnu.trə.laɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To stop something from having an effect.",
+"ex": "Lemon can neutralize smells.",
+"m": {
+"tr": "etkisiz hâle getirmek",
+"es": "neutralizar",
+"pt": "neutralizar",
+"de": "neutralisieren",
+"ru": "нейтрализовать",
+"uk": "нейтралізувати"
+},
+"d": {
+"tr": "Bir şeyin etkisini durdurmak.",
+"es": "Quitar el efecto de algo.",
+"pt": "Tirar o efeito de algo.",
+"de": "Wirkung aufheben.",
+"ru": "Лишать действия.",
+"uk": "Позбавляти дії."
+},
+"e": "⚗️",
+"c": "support"
+},
+{
+"id": "c1-nocturnal",
+"w": "nocturnal",
+"ipa": "nɑkˈtɜr.nəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Active at night.",
+"ex": "Owls are nocturnal.",
+"m": {
+"tr": "gece aktif",
+"es": "nocturno",
+"pt": "noturno",
+"de": "nachtaktiv",
+"ru": "ночной (активный ночью)",
+"uk": "нічний (активний уночі)"
+},
+"d": {
+"tr": "Gece aktif olan.",
+"es": "Activo de noche.",
+"pt": "Ativo à noite.",
+"de": "In der Nacht aktiv.",
+"ru": "Бодрствующий в темноте.",
+"uk": "Що не спить уночі."
+},
+"e": "🦉",
+"c": "nature"
+},
+{
+"id": "c1-nondescript",
+"w": "nondescript",
+"ipa": "ˌnɑn.dɪˈskrɪpt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Plain and not interesting.",
+"ex": "It's a nondescript building.",
+"m": {
+"tr": "sıradan (silik)",
+"es": "anodino",
+"pt": "banal (sem graça)",
+"de": "unscheinbar",
+"ru": "невзрачный",
+"uk": "непримітний"
+},
+"d": {
+"tr": "Sade ve ilgi çekmeyen.",
+"es": "Sencillo y sin interés.",
+"pt": "Simples e sem interesse.",
+"de": "Schlicht und reizlos.",
+"ru": "Простой и неинтересный.",
+"uk": "Простий і нецікавий."
+},
+"e": "⬜",
+"c": "describing"
+},
+{
+"id": "c1-norms",
+"w": "norms",
+"ipa": "nɔrmz",
+"pos": "n",
+"lvl": "C1",
+"def": "Usual rules of behavior.",
+"ex": "Social norms differ by country.",
+"m": {
+"tr": "normlar",
+"es": "normas (sociales)",
+"pt": "normas (sociais)",
+"de": "Normen",
+"ru": "нормы (поведения)",
+"uk": "норми (поведінки)"
+},
+"d": {
+"tr": "Alışılmış davranış kuralları.",
+"es": "Reglas habituales de conducta.",
+"pt": "Regras habituais de conduta.",
+"de": "Übliche Verhaltensregeln.",
+"ru": "Обычные правила поведения.",
+"uk": "Звичні правила поведінки."
+},
+"e": "📏",
+"c": "people"
+},
+{
+"id": "c1-notable",
+"w": "notable",
+"ipa": "ˈnoʊ.tə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Important or worth noticing.",
+"ex": "There's a notable change.",
+"m": {
+"tr": "kayda değer",
+"es": "notable",
+"pt": "notável",
+"de": "bemerkenswert",
+"ru": "заметный (примечательный)",
+"uk": "помітний (примітний)"
+},
+"d": {
+"tr": "Önemli ya da dikkat çekmeye değer.",
+"es": "Importante o digno de atención.",
+"pt": "Importante ou digno de atenção.",
+"de": "Wichtig oder auffällig.",
+"ru": "Важный, достойный внимания.",
+"uk": "Важливий, вартий уваги."
+},
+"e": "⭐",
+"c": "describing"
+},
+{
+"id": "c1-notwithstanding",
+"w": "notwithstanding",
+"ipa": "ˌnɑt.wɪθˈstæn.dɪŋ",
+"pos": "prep",
+"lvl": "C1",
+"def": "Despite.",
+"ex": "Notwithstanding the rain, we went out.",
+"m": {
+"tr": "-e rağmen (resmî)",
+"es": "no obstante",
+"pt": "não obstante",
+"de": "ungeachtet (trotz)",
+"ru": "несмотря на (официально)",
+"uk": "попри (офіційно)"
+},
+"d": {
+"tr": "Bir şeye rağmen.",
+"es": "Sin importar algo.",
+"pt": "Sem importar algo.",
+"de": "Ohne Rücksicht auf.",
+"ru": "Вопреки чему-то.",
+"uk": "Усупереч чомусь."
+},
+"e": "🔄",
+"c": "communication"
 }
 ]
