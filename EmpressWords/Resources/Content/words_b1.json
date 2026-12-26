@@ -17116,5 +17116,1355 @@
 },
 "e": "🏋️",
 "c": "sports"
+},
+{
+"id": "b1-chairperson",
+"w": "chairperson",
+"ipa": "ˈtʃerˌpɜr.sən",
+"pos": "n",
+"lvl": "B1",
+"def": "The person who leads a meeting.",
+"ex": "The chairperson opened the meeting at nine.",
+"m": {
+"tr": "toplantı başkanı",
+"es": "presidente (de la reunión)",
+"pt": "presidente (da reunião)",
+"de": "Vorsitzende(r)",
+"ru": "председатель",
+"uk": "голова (зборів)"
+},
+"d": {
+"tr": "Bir toplantıyı yöneten kişi.",
+"es": "La persona que dirige una reunión.",
+"pt": "A pessoa que conduz uma reunião.",
+"de": "Die Person, die ein Treffen leitet.",
+"ru": "Человек, ведущий совещание.",
+"uk": "Людина, що веде нараду."
+},
+"e": "🪑",
+"c": "bizMeetings"
+},
+{
+"id": "b1-attendee",
+"w": "attendee",
+"ipa": "əˌtenˈdi",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who is at a meeting or event.",
+"ex": "All attendees received the slides by email.",
+"m": {
+"tr": "katılımcı (toplantı)",
+"es": "asistente",
+"pt": "participante (presente)",
+"de": "Teilnehmer (anwesend)",
+"ru": "присутствующий",
+"uk": "присутній"
+},
+"d": {
+"tr": "Bir toplantıda ya da etkinlikte bulunan kişi.",
+"es": "Persona que está en una reunión o evento.",
+"pt": "Pessoa presente numa reunião ou evento.",
+"de": "Person, die bei einem Treffen ist.",
+"ru": "Человек, присутствующий на встрече.",
+"uk": "Людина, присутня на зустрічі."
+},
+"e": "🧑‍💼",
+"c": "bizMeetings"
+},
+{
+"id": "b1-participant",
+"w": "participant",
+"ipa": "pɑrˈtɪs.ə.pənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who takes part in something.",
+"ex": "Each participant will speak for five minutes.",
+"m": {
+"tr": "katılımcı",
+"es": "participante",
+"pt": "participante",
+"de": "Teilnehmer",
+"ru": "участник",
+"uk": "учасник"
+},
+"d": {
+"tr": "Bir şeye katılan kişi.",
+"es": "Persona que toma parte en algo.",
+"pt": "Pessoa que participa de algo.",
+"de": "Person, die an etwas teilnimmt.",
+"ru": "Человек, принимающий участие.",
+"uk": "Людина, що бере участь."
+},
+"e": "🙋‍♀️",
+"c": "bizMeetings"
+},
+{
+"id": "b1-conference-call",
+"w": "conference call",
+"ipa": "ˈkɑn.fər.əns ˌkɔl",
+"pos": "n",
+"lvl": "B1",
+"def": "A phone call with several people at the same time.",
+"ex": "We have a conference call with the US team at four.",
+"m": {
+"tr": "konferans görüşmesi",
+"es": "multiconferencia",
+"pt": "teleconferência",
+"de": "Telefonkonferenz",
+"ru": "конференц-звонок",
+"uk": "конференц-дзвінок"
+},
+"d": {
+"tr": "Aynı anda birkaç kişiyle telefon görüşmesi.",
+"es": "Llamada con varias personas a la vez.",
+"pt": "Ligação com várias pessoas ao mesmo tempo.",
+"de": "Anruf mit mehreren Personen gleichzeitig.",
+"ru": "Звонок сразу с несколькими людьми.",
+"uk": "Дзвінок одразу з кількома людьми."
+},
+"e": "☎️",
+"c": "bizMeetings"
+},
+{
+"id": "b1-video-call",
+"w": "video call",
+"ipa": "ˈvɪd.i.oʊ ˌkɔl",
+"pos": "n",
+"lvl": "B1",
+"def": "A call where people can see each other on screens.",
+"ex": "Let's have a quick video call tomorrow.",
+"m": {
+"tr": "görüntülü görüşme",
+"es": "videollamada",
+"pt": "chamada de vídeo",
+"de": "Videoanruf",
+"ru": "видеозвонок",
+"uk": "відеодзвінок"
+},
+"d": {
+"tr": "İnsanların birbirini ekranda görebildiği görüşme.",
+"es": "Llamada en la que la gente se ve en pantalla.",
+"pt": "Ligação em que as pessoas se veem na tela.",
+"de": "Anruf, bei dem man sich auf dem Bildschirm sieht.",
+"ru": "Звонок, где люди видят друг друга.",
+"uk": "Дзвінок, де люди бачать одне одного."
+},
+"e": "💻",
+"c": "bizMeetings"
+},
+{
+"id": "b1-take-notes",
+"w": "take notes",
+"ipa": "ˌteɪk ˈnoʊts",
+"pos": "phr",
+"lvl": "B1",
+"def": "To write down the important points while someone speaks.",
+"ex": "Can you take notes in today's meeting?",
+"m": {
+"tr": "not almak",
+"es": "tomar apuntes",
+"pt": "fazer anotações",
+"de": "Notizen machen",
+"ru": "делать заметки",
+"uk": "робити нотатки"
+},
+"d": {
+"tr": "Biri konuşurken önemli noktaları yazmak.",
+"es": "Escribir los puntos importantes mientras alguien habla.",
+"pt": "Anotar os pontos importantes enquanto alguém fala.",
+"de": "Wichtige Punkte mitschreiben.",
+"ru": "Записывать главное во время речи.",
+"uk": "Записувати головне під час промови."
+},
+"e": "📝",
+"c": "bizMeetings"
+},
+{
+"id": "b1-action-point",
+"w": "action point",
+"ipa": "ˈæk.ʃən ˌpɔɪnt",
+"pos": "n",
+"lvl": "B1",
+"def": "A task that someone must do after a meeting.",
+"ex": "There are three action points for the sales team.",
+"m": {
+"tr": "yapılacak madde",
+"es": "tarea pendiente",
+"pt": "item de ação",
+"de": "Maßnahme (aus dem Meeting)",
+"ru": "пункт к исполнению",
+"uk": "пункт до виконання"
+},
+"d": {
+"tr": "Bir toplantıdan sonra birinin yapması gereken görev.",
+"es": "Tarea que alguien debe hacer tras una reunión.",
+"pt": "Tarefa que alguém deve fazer depois da reunião.",
+"de": "Aufgabe, die nach einem Treffen zu erledigen ist.",
+"ru": "Задача после совещания.",
+"uk": "Завдання після наради."
+},
+"e": "✅",
+"c": "bizMeetings"
+},
+{
+"id": "b1-any-other-business",
+"w": "any other business",
+"ipa": "ˌen.i ˌʌð.ər ˈbɪz.nəs",
+"pos": "phr",
+"lvl": "B1",
+"def": "The last part of a meeting for extra topics.",
+"ex": "Is there any other business before we finish?",
+"m": {
+"tr": "diğer konular",
+"es": "ruegos y preguntas",
+"pt": "outros assuntos",
+"de": "Verschiedenes",
+"ru": "разное (в повестке)",
+"uk": "різне (у порядку денному)"
+},
+"d": {
+"tr": "Ek konular için toplantının son bölümü.",
+"es": "Última parte de la reunión para otros temas.",
+"pt": "Última parte da reunião para outros assuntos.",
+"de": "Letzter Punkt einer Sitzung für weitere Themen.",
+"ru": "Последний пункт для прочих вопросов.",
+"uk": "Останній пункт для інших питань."
+},
+"e": "💬",
+"c": "bizMeetings"
+},
+{
+"id": "b1-item",
+"w": "item",
+"ipa": "ˈaɪ.təm",
+"pos": "n",
+"lvl": "B1",
+"def": "One topic on a list, like an agenda.",
+"ex": "Let's move to the next item on the agenda.",
+"m": {
+"tr": "madde (gündem)",
+"es": "punto (del orden del día)",
+"pt": "item (da pauta)",
+"de": "Tagesordnungspunkt",
+"ru": "пункт (повестки)",
+"uk": "пункт (порядку денного)"
+},
+"d": {
+"tr": "Gündem gibi bir listedeki konulardan biri.",
+"es": "Un tema de una lista, como el orden del día.",
+"pt": "Um assunto de uma lista, como a pauta.",
+"de": "Ein Punkt auf einer Liste.",
+"ru": "Один вопрос из списка.",
+"uk": "Одне питання зі списку."
+},
+"e": "📌",
+"c": "bizMeetings"
+},
+{
+"id": "b1-show-of-hands",
+"w": "show of hands",
+"ipa": "ˌʃoʊ əv ˈhændz",
+"pos": "n",
+"lvl": "B1",
+"def": "A vote where people raise their hands.",
+"ex": "Let's decide by a show of hands.",
+"m": {
+"tr": "el kaldırarak oylama",
+"es": "votación a mano alzada",
+"pt": "votação com as mãos",
+"de": "Abstimmung per Handzeichen",
+"ru": "голосование поднятием рук",
+"uk": "голосування підняттям рук"
+},
+"d": {
+"tr": "İnsanların el kaldırarak yaptığı oylama.",
+"es": "Votación levantando la mano.",
+"pt": "Votação levantando as mãos.",
+"de": "Abstimmung durch Heben der Hand.",
+"ru": "Голосование поднятыми руками.",
+"uk": "Голосування піднятими руками."
+},
+"e": "✋",
+"c": "bizMeetings"
+},
+{
+"id": "b1-vote",
+"w": "vote",
+"ipa": "voʊt",
+"pos": "v",
+"lvl": "B1",
+"def": "To choose officially, for example by raising your hand.",
+"ex": "We voted to accept the new plan.",
+"m": {
+"tr": "oy vermek",
+"es": "votar",
+"pt": "votar",
+"de": "abstimmen",
+"ru": "голосовать",
+"uk": "голосувати"
+},
+"d": {
+"tr": "Örneğin el kaldırarak resmî olarak seçim yapmak.",
+"es": "Elegir oficialmente, por ejemplo levantando la mano.",
+"pt": "Escolher oficialmente, por exemplo levantando a mão.",
+"de": "Offiziell wählen, z. B. per Handzeichen.",
+"ru": "Официально выбирать, например руками.",
+"uk": "Офіційно обирати, наприклад руками."
+},
+"e": "🗳️",
+"c": "bizMeetings"
+},
+{
+"id": "b1-summarise",
+"w": "summarise",
+"ipa": "ˈsʌm.ə.raɪz",
+"pos": "v",
+"lvl": "B1",
+"def": "To give the main points in a short way.",
+"ex": "Could you summarise what we agreed?",
+"m": {
+"tr": "özetlemek",
+"es": "resumir",
+"pt": "resumir",
+"de": "zusammenfassen",
+"ru": "подводить итог",
+"uk": "підсумовувати"
+},
+"d": {
+"tr": "Ana noktaları kısaca vermek.",
+"es": "Dar los puntos principales de forma breve.",
+"pt": "Dar os pontos principais de forma breve.",
+"de": "Die Hauptpunkte kurz nennen.",
+"ru": "Кратко излагать главное.",
+"uk": "Коротко викладати головне."
+},
+"e": "🧾",
+"c": "bizMeetings"
+},
+{
+"id": "b1-move-on",
+"w": "move on",
+"ipa": "ˌmuv ˈɑn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To start talking about the next topic.",
+"ex": "If there are no questions, let's move on.",
+"m": {
+"tr": "geçmek (sonraki konuya)",
+"es": "pasar a otro tema",
+"pt": "passar adiante",
+"de": "weitergehen (zum nächsten Punkt)",
+"ru": "переходить дальше",
+"uk": "переходити далі"
+},
+"d": {
+"tr": "Bir sonraki konudan bahsetmeye başlamak.",
+"es": "Empezar a hablar del siguiente tema.",
+"pt": "Começar a falar do próximo assunto.",
+"de": "Mit dem nächsten Thema beginnen.",
+"ru": "Переходить к следующей теме.",
+"uk": "Переходити до наступної теми."
+},
+"e": "⏭️",
+"c": "bizMeetings"
+},
+{
+"id": "b1-get-started",
+"w": "get started",
+"ipa": "ˌɡet ˈstɑr.tɪd",
+"pos": "phr",
+"lvl": "B1",
+"def": "To begin.",
+"ex": "Everyone's here, so let's get started.",
+"m": {
+"tr": "başlamak",
+"es": "empezar",
+"pt": "começar",
+"de": "anfangen",
+"ru": "начинать",
+"uk": "починати"
+},
+"d": {
+"tr": "Başlangıç yapmak.",
+"es": "Comenzar.",
+"pt": "Dar início.",
+"de": "Beginnen.",
+"ru": "Приступать.",
+"uk": "Розпочинати."
+},
+"e": "▶️",
+"c": "bizMeetings"
+},
+{
+"id": "b1-on-the-same-page",
+"w": "on the same page",
+"ipa": "ˌɑn ðə ˌseɪm ˈpeɪdʒ",
+"pos": "phr",
+"lvl": "B1",
+"def": "Agreeing and understanding things in the same way.",
+"ex": "Let's make sure we're all on the same page.",
+"m": {
+"tr": "aynı fikirde",
+"es": "en sintonía",
+"pt": "na mesma página",
+"de": "auf dem gleichen Stand",
+"ru": "на одной волне",
+"uk": "на одній хвилі"
+},
+"d": {
+"tr": "Anlaşıp şeyleri aynı şekilde anlamak.",
+"es": "De acuerdo y entendiendo lo mismo.",
+"pt": "Concordando e entendendo igual.",
+"de": "Sich einig sein und gleich verstehen.",
+"ru": "Согласны и понимают одинаково.",
+"uk": "Згодні й розуміють однаково."
+},
+"e": "📄",
+"c": "bizMeetings"
+},
+{
+"id": "b1-input",
+"w": "input",
+"ipa": "ˈɪn.pʊt",
+"pos": "n",
+"lvl": "B1",
+"def": "Ideas or advice you give to help a project.",
+"ex": "Thanks for your input on the budget.",
+"m": {
+"tr": "katkı, görüş",
+"es": "aportación",
+"pt": "contribuição",
+"de": "Beitrag (Ideen)",
+"ru": "вклад (идеи)",
+"uk": "внесок (ідеї)"
+},
+"d": {
+"tr": "Bir projeye yardım için verdiğin fikir ya da tavsiye.",
+"es": "Ideas o consejos que das para ayudar.",
+"pt": "Ideias ou conselhos para ajudar um projeto.",
+"de": "Ideen oder Rat für ein Projekt.",
+"ru": "Идеи или советы для проекта.",
+"uk": "Ідеї чи поради для проєкту."
+},
+"e": "🗨️",
+"c": "bizMeetings"
+},
+{
+"id": "b1-objection",
+"w": "objection",
+"ipa": "əbˈdʒek.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A reason you give for not agreeing.",
+"ex": "Does anyone have any objections?",
+"m": {
+"tr": "itiraz",
+"es": "objeción",
+"pt": "objeção",
+"de": "Einwand",
+"ru": "возражение",
+"uk": "заперечення"
+},
+"d": {
+"tr": "Katılmamak için verdiğin neden.",
+"es": "Razón que das para no estar de acuerdo.",
+"pt": "Motivo que você dá para não concordar.",
+"de": "Grund, warum man nicht zustimmt.",
+"ru": "Причина несогласия.",
+"uk": "Причина незгоди."
+},
+"e": "🙅‍♂️",
+"c": "bizMeetings"
+},
+{
+"id": "b1-unanimous",
+"w": "unanimous",
+"ipa": "juˈnæn.ə.məs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Agreed by everyone.",
+"ex": "The decision was unanimous.",
+"m": {
+"tr": "oybirliğiyle",
+"es": "unánime",
+"pt": "unânime",
+"de": "einstimmig",
+"ru": "единогласный",
+"uk": "одностайний"
+},
+"d": {
+"tr": "Herkesin kabul ettiği.",
+"es": "Aceptado por todos.",
+"pt": "Aceito por todos.",
+"de": "Von allen beschlossen.",
+"ru": "Принятый всеми.",
+"uk": "Прийнятий усіма."
+},
+"e": "🤝",
+"c": "bizMeetings"
+},
+{
+"id": "b1-consensus",
+"w": "consensus",
+"ipa": "kənˈsen.səs",
+"pos": "n",
+"lvl": "B1",
+"def": "General agreement among a group.",
+"ex": "We reached a consensus after a long discussion.",
+"m": {
+"tr": "fikir birliği",
+"es": "consenso",
+"pt": "consenso",
+"de": "Konsens",
+"ru": "консенсус",
+"uk": "консенсус"
+},
+"d": {
+"tr": "Bir grup arasında genel anlaşma.",
+"es": "Acuerdo general en un grupo.",
+"pt": "Acordo geral num grupo.",
+"de": "Allgemeine Einigkeit in einer Gruppe.",
+"ru": "Общее согласие группы.",
+"uk": "Загальна згода групи."
+},
+"e": "🟢",
+"c": "bizMeetings"
+},
+{
+"id": "b1-adjourn",
+"w": "adjourn",
+"ipa": "əˈdʒɜrn",
+"pos": "v",
+"lvl": "B1",
+"def": "To stop a meeting and continue it later.",
+"ex": "The meeting was adjourned until Monday.",
+"m": {
+"tr": "ertelemek (toplantıya ara vermek)",
+"es": "aplazar (la sesión)",
+"pt": "suspender (a sessão)",
+"de": "vertagen",
+"ru": "прервать (заседание)",
+"uk": "перервати (засідання)"
+},
+"d": {
+"tr": "Bir toplantıyı durdurup sonra devam ettirmek.",
+"es": "Parar una reunión y seguir más tarde.",
+"pt": "Interromper a reunião e continuar depois.",
+"de": "Eine Sitzung unterbrechen und später fortsetzen.",
+"ru": "Прерывать заседание до другого раза.",
+"uk": "Переривати засідання до іншого разу."
+},
+"e": "⏸️",
+"c": "bizMeetings"
+},
+{
+"id": "b1-kick-off-meeting",
+"w": "kick-off meeting",
+"ipa": "ˈkɪk.ɔf ˌmi.tɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "The first meeting at the start of a project.",
+"ex": "The kick-off meeting is next Tuesday.",
+"m": {
+"tr": "başlangıç toplantısı",
+"es": "reunión de lanzamiento",
+"pt": "reunião de abertura",
+"de": "Kick-off-Meeting",
+"ru": "стартовое совещание",
+"uk": "стартова нарада"
+},
+"d": {
+"tr": "Bir projenin başındaki ilk toplantı.",
+"es": "Primera reunión al empezar un proyecto.",
+"pt": "Primeira reunião no início de um projeto.",
+"de": "Erstes Treffen zu Projektbeginn.",
+"ru": "Первая встреча в начале проекта.",
+"uk": "Перша зустріч на початку проєкту."
+},
+"e": "🚀",
+"c": "bizMeetings"
+},
+{
+"id": "b1-catch-up",
+"w": "catch-up",
+"ipa": "ˈkætʃ.ʌp",
+"pos": "n",
+"lvl": "B1",
+"def": "An informal meeting to share news.",
+"ex": "Let's have a quick catch-up on Friday.",
+"m": {
+"tr": "durum görüşmesi",
+"es": "puesta al día",
+"pt": "reunião rápida de atualização",
+"de": "kurzes Update-Treffen",
+"ru": "короткая встреча для обновлений",
+"uk": "коротка зустріч для оновлень"
+},
+"d": {
+"tr": "Haber paylaşmak için resmî olmayan toplantı.",
+"es": "Reunión informal para ponerse al día.",
+"pt": "Reunião informal para trocar novidades.",
+"de": "Informelles Treffen für Neuigkeiten.",
+"ru": "Неформальная встреча, чтобы обменяться новостями.",
+"uk": "Неформальна зустріч, щоб обмінятися новинами."
+},
+"e": "☕",
+"c": "bizMeetings"
+},
+{
+"id": "b1-status-update",
+"w": "status update",
+"ipa": "ˈsteɪ.təs ˌʌp.deɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "Information about how a project is going.",
+"ex": "Please send a status update by Thursday.",
+"m": {
+"tr": "durum güncellemesi",
+"es": "informe de situación",
+"pt": "atualização de status",
+"de": "Statusbericht",
+"ru": "отчёт о ходе работ",
+"uk": "звіт про хід робіт"
+},
+"d": {
+"tr": "Bir projenin nasıl gittiğine dair bilgi.",
+"es": "Información sobre cómo va un proyecto.",
+"pt": "Informação sobre como vai um projeto.",
+"de": "Information über den Projektstand.",
+"ru": "Сведения о ходе проекта.",
+"uk": "Відомості про хід проєкту."
+},
+"e": "📢",
+"c": "bizMeetings"
+},
+{
+"id": "b1-wrap-up",
+"w": "wrap up",
+"ipa": "ˌræp ˈʌp",
+"pos": "pv",
+"lvl": "B1",
+"def": "To finish a meeting or piece of work.",
+"ex": "Let's wrap up the meeting here.",
+"m": {
+"tr": "toparlamak, bitirmek",
+"es": "concluir, cerrar",
+"pt": "encerrar",
+"de": "abschließen",
+"ru": "подводить к концу",
+"uk": "завершувати"
+},
+"d": {
+"tr": "Bir toplantıyı ya da işi bitirmek.",
+"es": "Terminar una reunión o un trabajo.",
+"pt": "Terminar uma reunião ou trabalho.",
+"de": "Ein Treffen oder eine Arbeit beenden.",
+"ru": "Заканчивать встречу или работу.",
+"uk": "Закінчувати зустріч чи роботу."
+},
+"e": "🎁",
+"c": "bizMeetings"
+},
+{
+"id": "b1-time-slot",
+"w": "time slot",
+"ipa": "ˈtaɪm ˌslɑt",
+"pos": "n",
+"lvl": "B1",
+"def": "A period of time kept for something.",
+"ex": "Is the 3 p.m. time slot free?",
+"m": {
+"tr": "zaman dilimi",
+"es": "franja horaria",
+"pt": "horário disponível",
+"de": "Zeitfenster",
+"ru": "временной интервал",
+"uk": "часовий проміжок"
+},
+"d": {
+"tr": "Bir şey için ayrılmış zaman aralığı.",
+"es": "Periodo de tiempo reservado para algo.",
+"pt": "Período reservado para algo.",
+"de": "Für etwas reservierte Zeit.",
+"ru": "Отрезок времени для чего-то.",
+"uk": "Відрізок часу для чогось."
+},
+"e": "🕒",
+"c": "bizMeetings"
+},
+{
+"id": "b1-dear-sir-or-madam",
+"w": "dear sir or madam",
+"ipa": "ˌdɪr ˌsɜr ɔr ˈmæd.əm",
+"pos": "phr",
+"lvl": "B1",
+"def": "A formal way to start a letter when you don't know the name.",
+"ex": "Dear Sir or Madam, I am writing to complain.",
+"m": {
+"tr": "sayın yetkili",
+"es": "estimado señor o señora",
+"pt": "prezado(a) senhor(a)",
+"de": "sehr geehrte Damen und Herren",
+"ru": "уважаемые господа",
+"uk": "шановні пані та панове"
+},
+"d": {
+"tr": "İsmi bilmediğinde mektuba resmî başlama şekli.",
+"es": "Forma formal de empezar una carta sin saber el nombre.",
+"pt": "Forma formal de começar uma carta sem saber o nome.",
+"de": "Formeller Briefanfang ohne Namen.",
+"ru": "Официальное начало письма без имени.",
+"uk": "Офіційний початок листа без імені."
+},
+"e": "✉️",
+"c": "bizEmails"
+},
+{
+"id": "b1-kind-regards",
+"w": "kind regards",
+"ipa": "ˌkaɪnd rɪˈɡɑrdz",
+"pos": "phr",
+"lvl": "B1",
+"def": "A polite way to end an email.",
+"ex": "Kind regards, Chagri",
+"m": {
+"tr": "saygılarımla",
+"es": "un saludo cordial",
+"pt": "atenciosamente",
+"de": "mit freundlichen Grüßen",
+"ru": "с уважением",
+"uk": "з повагою"
+},
+"d": {
+"tr": "Bir e-postayı bitirmenin kibar yolu.",
+"es": "Forma educada de terminar un correo.",
+"pt": "Forma educada de terminar um e-mail.",
+"de": "Höflicher E-Mail-Schluss.",
+"ru": "Вежливое окончание письма.",
+"uk": "Ввічливе закінчення листа."
+},
+"e": "🖋️",
+"c": "bizEmails"
+},
+{
+"id": "b1-attach",
+"w": "attach",
+"ipa": "əˈtætʃ",
+"pos": "v",
+"lvl": "B1",
+"def": "To add a file to an email.",
+"ex": "I'll attach the report to the email.",
+"m": {
+"tr": "eklemek (dosya)",
+"es": "adjuntar",
+"pt": "anexar",
+"de": "anhängen",
+"ru": "прикреплять",
+"uk": "прикріплювати"
+},
+"d": {
+"tr": "Bir e-postaya dosya eklemek.",
+"es": "Añadir un archivo a un correo.",
+"pt": "Adicionar um arquivo a um e-mail.",
+"de": "Eine Datei an eine E-Mail hängen.",
+"ru": "Добавлять файл к письму.",
+"uk": "Додавати файл до листа."
+},
+"e": "📎",
+"c": "bizEmails"
+},
+{
+"id": "b1-cc",
+"w": "cc",
+"ipa": "ˌsiˈsi",
+"pos": "v",
+"lvl": "B1",
+"def": "To send a copy of an email to another person.",
+"ex": "Please cc your manager on the email.",
+"m": {
+"tr": "bilgi olarak eklemek (cc)",
+"es": "poner en copia",
+"pt": "copiar (no e-mail)",
+"de": "in Kopie setzen",
+"ru": "поставить в копию",
+"uk": "поставити в копію"
+},
+"d": {
+"tr": "Bir e-postanın kopyasını başka birine göndermek.",
+"es": "Enviar copia de un correo a otra persona.",
+"pt": "Mandar cópia de um e-mail a outra pessoa.",
+"de": "Eine Kopie der E-Mail an jemanden schicken.",
+"ru": "Отправлять копию письма кому-то ещё.",
+"uk": "Надсилати копію листа комусь іще."
+},
+"e": "👥",
+"c": "bizEmails"
+},
+{
+"id": "b1-forward",
+"w": "forward",
+"ipa": "ˈfɔr.wərd",
+"pos": "v",
+"lvl": "B1",
+"def": "To send an email you received to someone else.",
+"ex": "Can you forward me his message?",
+"m": {
+"tr": "iletmek",
+"es": "reenviar",
+"pt": "encaminhar",
+"de": "weiterleiten",
+"ru": "пересылать",
+"uk": "пересилати"
+},
+"d": {
+"tr": "Aldığın bir e-postayı başkasına göndermek.",
+"es": "Mandar a otro un correo que recibiste.",
+"pt": "Mandar a outra pessoa um e-mail recebido.",
+"de": "Eine erhaltene E-Mail weiterschicken.",
+"ru": "Отправлять полученное письмо дальше.",
+"uk": "Надсилати отриманий лист далі."
+},
+"e": "➡️",
+"c": "bizEmails"
+},
+{
+"id": "b1-reply-all",
+"w": "reply all",
+"ipa": "rɪˌplaɪ ˈɔl",
+"pos": "phr",
+"lvl": "B1",
+"def": "To answer an email to everyone who received it.",
+"ex": "Don't reply all unless everyone needs to know.",
+"m": {
+"tr": "tümünü yanıtla",
+"es": "responder a todos",
+"pt": "responder a todos",
+"de": "allen antworten",
+"ru": "ответить всем",
+"uk": "відповісти всім"
+},
+"d": {
+"tr": "Bir e-postayı alan herkese yanıt vermek.",
+"es": "Contestar un correo a todos los que lo recibieron.",
+"pt": "Responder um e-mail para todos que receberam.",
+"de": "Allen Empfängern antworten.",
+"ru": "Отвечать всем получателям.",
+"uk": "Відповідати всім отримувачам."
+},
+"e": "↩️",
+"c": "bizEmails"
+},
+{
+"id": "b1-subject-line",
+"w": "subject line",
+"ipa": "ˈsʌb.dʒɪkt ˌlaɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "The short title of an email.",
+"ex": "Write a clear subject line.",
+"m": {
+"tr": "konu satırı",
+"es": "asunto",
+"pt": "linha de assunto",
+"de": "Betreffzeile",
+"ru": "тема письма",
+"uk": "тема листа"
+},
+"d": {
+"tr": "Bir e-postanın kısa başlığı.",
+"es": "El título corto de un correo.",
+"pt": "O título curto de um e-mail.",
+"de": "Kurzer Titel einer E-Mail.",
+"ru": "Краткий заголовок письма.",
+"uk": "Короткий заголовок листа."
+},
+"e": "🔠",
+"c": "bizEmails"
+},
+{
+"id": "b1-out-of-office",
+"w": "out of office",
+"ipa": "ˌaʊt əv ˈɔ.fɪs",
+"pos": "phr",
+"lvl": "B1",
+"def": "Not at work; an automatic email reply when you are away.",
+"ex": "I'm out of office until Monday.",
+"m": {
+"tr": "ofis dışında",
+"es": "fuera de la oficina",
+"pt": "fora do escritório",
+"de": "nicht im Büro",
+"ru": "вне офиса",
+"uk": "поза офісом"
+},
+"d": {
+"tr": "İşte değil; uzaktayken otomatik e-posta yanıtı.",
+"es": "No en el trabajo; respuesta automática cuando no estás.",
+"pt": "Fora do trabalho; resposta automática quando ausente.",
+"de": "Nicht bei der Arbeit; automatische Abwesenheitsnotiz.",
+"ru": "Не на работе; автоответ во время отсутствия.",
+"uk": "Не на роботі; автовідповідь під час відсутності."
+},
+"e": "🏝️",
+"c": "bizEmails"
+},
+{
+"id": "b1-get-back-to",
+"w": "get back to",
+"ipa": "ˌɡet ˈbæk tu",
+"pos": "pv",
+"lvl": "B1",
+"def": "To reply to someone later.",
+"ex": "I'll get back to you tomorrow.",
+"m": {
+"tr": "dönüş yapmak",
+"es": "volver a contactar con",
+"pt": "retornar o contato",
+"de": "sich wieder melden bei",
+"ru": "ответить позже",
+"uk": "відповісти пізніше"
+},
+"d": {
+"tr": "Birine daha sonra cevap vermek.",
+"es": "Responder a alguien más tarde.",
+"pt": "Responder alguém mais tarde.",
+"de": "Jemandem später antworten.",
+"ru": "Отвечать кому-то позже.",
+"uk": "Відповідати комусь пізніше."
+},
+"e": "🔁",
+"c": "bizEmails"
+},
+{
+"id": "b1-hold-the-line",
+"w": "hold the line",
+"ipa": "ˌhoʊld ðə ˈlaɪn",
+"pos": "phr",
+"lvl": "B1",
+"def": "To wait on the phone.",
+"ex": "Please hold the line, I'll connect you.",
+"m": {
+"tr": "hatta kalmak",
+"es": "no cuelgue",
+"pt": "aguarde na linha",
+"de": "bleiben Sie dran",
+"ru": "оставайтесь на линии",
+"uk": "залишайтеся на лінії"
+},
+"d": {
+"tr": "Telefonda beklemek.",
+"es": "Esperar al teléfono.",
+"pt": "Esperar ao telefone.",
+"de": "Am Telefon warten.",
+"ru": "Ждать у телефона.",
+"uk": "Чекати біля телефона."
+},
+"e": "📞",
+"c": "bizEmails"
+},
+{
+"id": "b1-put-through",
+"w": "put through",
+"ipa": "ˌpʊt ˈθru",
+"pos": "pv",
+"lvl": "B1",
+"def": "To connect a caller to another person.",
+"ex": "Could you put me through to sales?",
+"m": {
+"tr": "bağlamak (telefonla)",
+"es": "pasar (una llamada)",
+"pt": "transferir (ligação)",
+"de": "durchstellen",
+"ru": "соединять (по телефону)",
+"uk": "з'єднувати (телефоном)"
+},
+"d": {
+"tr": "Arayanı başka birine bağlamak.",
+"es": "Conectar a quien llama con otra persona.",
+"pt": "Conectar quem liga com outra pessoa.",
+"de": "Einen Anrufer weiterverbinden.",
+"ru": "Соединять звонящего с другим.",
+"uk": "З'єднувати того, хто телефонує, з іншим."
+},
+"e": "🔌",
+"c": "bizEmails"
+},
+{
+"id": "b1-voicemail",
+"w": "voicemail",
+"ipa": "ˈvɔɪs.meɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "A recorded phone message.",
+"ex": "I left you a voicemail this morning.",
+"m": {
+"tr": "sesli mesaj",
+"es": "buzón de voz",
+"pt": "correio de voz",
+"de": "Mailbox-Nachricht",
+"ru": "голосовое сообщение",
+"uk": "голосове повідомлення"
+},
+"d": {
+"tr": "Kaydedilmiş telefon mesajı.",
+"es": "Mensaje de teléfono grabado.",
+"pt": "Mensagem de telefone gravada.",
+"de": "Aufgezeichnete Telefonnachricht.",
+"ru": "Записанное телефонное сообщение.",
+"uk": "Записане телефонне повідомлення."
+},
+"e": "📳",
+"c": "bizEmails"
+},
+{
+"id": "b1-leave-a-message",
+"w": "leave a message",
+"ipa": "ˌliv ə ˈmes.ɪdʒ",
+"pos": "phr",
+"lvl": "B1",
+"def": "To give information for someone who is not there.",
+"ex": "She's not here. Would you like to leave a message?",
+"m": {
+"tr": "mesaj bırakmak",
+"es": "dejar un recado",
+"pt": "deixar recado",
+"de": "eine Nachricht hinterlassen",
+"ru": "оставить сообщение",
+"uk": "залишити повідомлення"
+},
+"d": {
+"tr": "Orada olmayan biri için bilgi bırakmak.",
+"es": "Dar información para alguien que no está.",
+"pt": "Deixar informação para quem não está.",
+"de": "Informationen für jemanden hinterlassen.",
+"ru": "Передать сведения для отсутствующего.",
+"uk": "Передати відомості для відсутнього."
+},
+"e": "🗣️",
+"c": "bizEmails"
+},
+{
+"id": "b1-call-back",
+"w": "call back",
+"ipa": "ˌkɔl ˈbæk",
+"pos": "pv",
+"lvl": "B1",
+"def": "To phone someone again or return their call.",
+"ex": "Can I call you back in ten minutes?",
+"m": {
+"tr": "geri aramak",
+"es": "devolver la llamada",
+"pt": "retornar a ligação",
+"de": "zurückrufen",
+"ru": "перезвонить",
+"uk": "передзвонити"
+},
+"d": {
+"tr": "Birini yeniden aramak ya da aramasına karşılık vermek.",
+"es": "Volver a llamar a alguien.",
+"pt": "Ligar de novo para alguém.",
+"de": "Jemanden zurückrufen.",
+"ru": "Снова позвонить кому-то.",
+"uk": "Знову зателефонувати комусь."
+},
+"e": "📲",
+"c": "bizEmails"
+},
+{
+"id": "b1-urgent",
+"w": "urgent",
+"ipa": "ˈɜr.dʒənt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Needing attention immediately.",
+"ex": "This is urgent, please reply today.",
+"m": {
+"tr": "acil",
+"es": "urgente",
+"pt": "urgente",
+"de": "dringend",
+"ru": "срочный",
+"uk": "терміновий"
+},
+"d": {
+"tr": "Hemen ilgilenilmesi gereken.",
+"es": "Que necesita atención inmediata.",
+"pt": "Que precisa de atenção imediata.",
+"de": "Sofortige Aufmerksamkeit nötig.",
+"ru": "Требующий немедленного внимания.",
+"uk": "Що потребує негайної уваги."
+},
+"e": "🚨",
+"c": "bizEmails"
+},
+{
+"id": "b1-asap",
+"w": "ASAP",
+"ipa": "ˌeɪ.es.eɪˈpi",
+"pos": "phr",
+"lvl": "B1",
+"def": "As soon as possible.",
+"ex": "Please send the invoice ASAP.",
+"m": {
+"tr": "en kısa sürede",
+"es": "lo antes posible",
+"pt": "o quanto antes",
+"de": "so bald wie möglich",
+"ru": "как можно скорее",
+"uk": "якнайшвидше"
+},
+"d": {
+"tr": "Mümkün olan en kısa zamanda.",
+"es": "En cuanto sea posible.",
+"pt": "Assim que possível.",
+"de": "Sobald es geht.",
+"ru": "При первой возможности.",
+"uk": "За першої нагоди."
+},
+"e": "⏱️",
+"c": "bizEmails"
+},
+{
+"id": "b1-follow-up-on",
+"w": "follow up on",
+"ipa": "ˌfɑl.oʊ ˈʌp ɑn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To check what has happened after an earlier action.",
+"ex": "I'm writing to follow up on my last email.",
+"m": {
+"tr": "takip etmek (konuyu)",
+"es": "dar seguimiento a",
+"pt": "dar seguimento a",
+"de": "nachfassen",
+"ru": "напомнить о (деле)",
+"uk": "нагадати про (справу)"
+},
+"d": {
+"tr": "Önceki bir eylemden sonra ne olduğunu kontrol etmek.",
+"es": "Comprobar qué pasó tras una acción anterior.",
+"pt": "Verificar o que aconteceu após uma ação anterior.",
+"de": "Nachfragen, was nach etwas passiert ist.",
+"ru": "Уточнять, что стало после прошлого шага.",
+"uk": "Уточнювати, що сталося після попереднього кроку."
+},
+"e": "🔄",
+"c": "bizEmails"
+},
+{
+"id": "b1-recipient",
+"w": "recipient",
+"ipa": "rɪˈsɪp.i.ənt",
+"pos": "n",
+"lvl": "B1",
+"def": "The person who receives a message.",
+"ex": "Check the recipient's address before sending.",
+"m": {
+"tr": "alıcı (mesaj)",
+"es": "destinatario",
+"pt": "destinatário",
+"de": "Empfänger",
+"ru": "получатель",
+"uk": "одержувач"
+},
+"d": {
+"tr": "Bir mesajı alan kişi.",
+"es": "La persona que recibe un mensaje.",
+"pt": "A pessoa que recebe uma mensagem.",
+"de": "Person, die eine Nachricht bekommt.",
+"ru": "Человек, получающий сообщение.",
+"uk": "Людина, що отримує повідомлення."
+},
+"e": "📥",
+"c": "bizEmails"
+},
+{
+"id": "b1-sender",
+"w": "sender",
+"ipa": "ˈsen.dər",
+"pos": "n",
+"lvl": "B1",
+"def": "The person who sends a message.",
+"ex": "I don't know the sender of this email.",
+"m": {
+"tr": "gönderen",
+"es": "remitente",
+"pt": "remetente",
+"de": "Absender",
+"ru": "отправитель",
+"uk": "відправник"
+},
+"d": {
+"tr": "Bir mesajı gönderen kişi.",
+"es": "La persona que envía un mensaje.",
+"pt": "A pessoa que envia uma mensagem.",
+"de": "Person, die eine Nachricht schickt.",
+"ru": "Человек, отправляющий сообщение.",
+"uk": "Людина, що надсилає повідомлення."
+},
+"e": "📤",
+"c": "bizEmails"
+},
+{
+"id": "b1-enquiry",
+"w": "enquiry",
+"ipa": "ɪnˈkwaɪr.i",
+"pos": "n",
+"lvl": "B1",
+"def": "A question asking for information.",
+"ex": "Thank you for your enquiry about our prices.",
+"m": {
+"tr": "bilgi talebi",
+"es": "consulta",
+"pt": "consulta",
+"de": "Anfrage",
+"ru": "запрос",
+"uk": "запит"
+},
+"d": {
+"tr": "Bilgi isteyen soru.",
+"es": "Pregunta para pedir información.",
+"pt": "Pergunta pedindo informação.",
+"de": "Frage nach Informationen.",
+"ru": "Вопрос с просьбой о сведениях.",
+"uk": "Питання з проханням про відомості."
+},
+"e": "❓",
+"c": "bizEmails"
+},
+{
+"id": "b1-confirm",
+"w": "confirm",
+"ipa": "kənˈfɜrm",
+"pos": "v",
+"lvl": "B1",
+"def": "To say that something is true or will happen.",
+"ex": "Please confirm your attendance by Friday.",
+"m": {
+"tr": "teyit etmek",
+"es": "confirmar",
+"pt": "confirmar",
+"de": "bestätigen",
+"ru": "подтверждать",
+"uk": "підтверджувати"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğunu ya da olacağını söylemek.",
+"es": "Decir que algo es cierto o va a pasar.",
+"pt": "Dizer que algo é verdade ou vai acontecer.",
+"de": "Sagen, dass etwas stimmt oder stattfindet.",
+"ru": "Говорить, что что-то верно или будет.",
+"uk": "Казати, що щось правда чи буде."
+},
+"e": "✔️",
+"c": "bizEmails"
+},
+{
+"id": "b1-as-discussed",
+"w": "as discussed",
+"ipa": "əz dɪˈskʌst",
+"pos": "phr",
+"lvl": "B1",
+"def": "Words meaning \"as we talked about before\".",
+"ex": "As discussed, here is the contract.",
+"m": {
+"tr": "konuştuğumuz gibi",
+"es": "según lo hablado",
+"pt": "conforme conversamos",
+"de": "wie besprochen",
+"ru": "как договаривались",
+"uk": "як домовлялися"
+},
+"d": {
+"tr": "\"Daha önce konuştuğumuz gibi\" anlamına gelen söz.",
+"es": "Palabras que significan \"como hablamos antes\".",
+"pt": "Palavras que significam \"como falamos antes\".",
+"de": "Bedeutet \"wie wir vorher gesprochen haben\".",
+"ru": "Значит «как мы обсуждали раньше».",
+"uk": "Означає «як ми обговорювали раніше»."
+},
+"e": "🗂️",
+"c": "bizEmails"
+},
+{
+"id": "b1-to-whom-it-may-concern",
+"w": "to whom it may concern",
+"ipa": "tə ˌhum ɪt meɪ kənˈsɜrn",
+"pos": "phr",
+"lvl": "B1",
+"def": "A formal way to start a letter to an unknown reader.",
+"ex": "To whom it may concern, this letter confirms her job.",
+"m": {
+"tr": "ilgili makama",
+"es": "a quien corresponda",
+"pt": "a quem possa interessar",
+"de": "an die zuständige Stelle",
+"ru": "для предъявления по месту требования",
+"uk": "за місцем вимоги"
+},
+"d": {
+"tr": "Bilinmeyen bir okuyucuya mektuba resmî başlama şekli.",
+"es": "Forma formal de empezar una carta a un lector desconocido.",
+"pt": "Forma formal de começar uma carta a um leitor desconhecido.",
+"de": "Formeller Briefanfang an unbekannte Leser.",
+"ru": "Официальное начало письма неизвестному.",
+"uk": "Офіційний початок листа до невідомого."
+},
+"e": "📨",
+"c": "bizEmails"
+},
+{
+"id": "b1-look-forward-to-hearing-from-you",
+"w": "look forward to hearing from you",
+"ipa": "ˌlʊk ˈfɔr.wərd tə ˈhɪr.ɪŋ frəm ju",
+"pos": "phr",
+"lvl": "B1",
+"def": "A polite way to say you hope for a reply.",
+"ex": "I look forward to hearing from you soon.",
+"m": {
+"tr": "yanıtınızı bekliyorum",
+"es": "quedo a la espera de su respuesta",
+"pt": "aguardo seu retorno",
+"de": "ich freue mich auf Ihre Antwort",
+"ru": "жду вашего ответа",
+"uk": "чекаю на вашу відповідь"
+},
+"d": {
+"tr": "Yanıt umduğunu söylemenin kibar yolu.",
+"es": "Forma educada de decir que esperas respuesta.",
+"pt": "Forma educada de dizer que espera resposta.",
+"de": "Höflich sagen, dass man auf Antwort hofft.",
+"ru": "Вежливо сказать, что ждёшь ответа.",
+"uk": "Ввічливо сказати, що чекаєш відповіді."
+},
+"e": "🙏",
+"c": "bizEmails"
+},
+{
+"id": "b1-draft",
+"w": "draft",
+"ipa": "dræft",
+"pos": "n",
+"lvl": "B1",
+"def": "A first version of a document that is not finished.",
+"ex": "Can you check my draft before I send it?",
+"m": {
+"tr": "taslak",
+"es": "borrador",
+"pt": "rascunho",
+"de": "Entwurf",
+"ru": "черновик",
+"uk": "чернетка"
+},
+"d": {
+"tr": "Bitmemiş bir belgenin ilk hali.",
+"es": "Primera versión de un documento sin terminar.",
+"pt": "Primeira versão de um documento inacabado.",
+"de": "Erste, unfertige Version eines Dokuments.",
+"ru": "Первая незаконченная версия документа.",
+"uk": "Перша незавершена версія документа."
+},
+"e": "📝",
+"c": "bizEmails"
 }
 ]
