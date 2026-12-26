@@ -142,32 +142,43 @@ struct WelcomeStep: View {
     let onChoose: () -> Void
 
     var body: some View {
-        VStack(spacing: 20) {
-            Spacer()
-            CrownMark(size: 64)
-            Text("EMPRESS ENGLISH")
-                .font(.system(size: 15, weight: .heavy)).tracking(4).foregroundStyle(Theme.amber)
-            Text(language.t("onb.welcome.title"))
-                .font(.system(size: 34, weight: .bold, design: .serif))
-                .foregroundStyle(Theme.cream).multilineTextAlignment(.center)
-            Text(language.t("onb.welcome.body")).font(.title3).foregroundStyle(Theme.muted).multilineTextAlignment(.center)
-            HStack(alignment: .top, spacing: 12) {
-                Text("💛").font(.title2)
-                Text(language.t("onb.welcome.banner"))
-                    .font(.headline).foregroundStyle(Theme.cream).multilineTextAlignment(.leading)
-                Spacer(minLength: 0)
+        VStack(spacing: 0) {
+            // Scrolls on small screens so no text is ever cut short.
+            ScrollView {
+                VStack(spacing: 18) {
+                    CrownMark(size: 56).padding(.top, 36)
+                    Text("EMPRESS ENGLISH")
+                        .font(.system(size: 15, weight: .heavy)).tracking(4).foregroundStyle(Theme.amber)
+                    Text(language.t("onb.welcome.title"))
+                        .font(.system(size: 30, weight: .bold, design: .serif))
+                        .foregroundStyle(Theme.cream).multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Text(language.t("onb.welcome.body")).font(.body).foregroundStyle(Theme.muted)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                    HStack(alignment: .top, spacing: 12) {
+                        Text("💛").font(.title2)
+                        Text(language.t("onb.welcome.banner"))
+                            .font(.headline).foregroundStyle(Theme.cream).multilineTextAlignment(.leading)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Spacer(minLength: 0)
+                    }
+                    .padding(18)
+                    .background(LinearGradient(colors: [Theme.magenta.opacity(0.45), Theme.surfaceHigh],
+                                               startPoint: .topLeading, endPoint: .bottomTrailing),
+                                in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Theme.amber.opacity(0.35)))
+                }
+                .padding(.horizontal, 28).padding(.bottom, 16)
             }
-            .padding(18)
-            .background(LinearGradient(colors: [Theme.magenta.opacity(0.45), Theme.surfaceHigh],
-                                       startPoint: .topLeading, endPoint: .bottomTrailing),
-                        in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Theme.amber.opacity(0.35)))
-            Spacer()
-            Button(language.t("onb.welcome.start"), action: onTest).buttonStyle(PrimaryButtonStyle())
-            Button(language.t("onb.welcome.choose"), action: onChoose)
-                .font(.headline).foregroundStyle(Theme.muted).padding(.top, 2)
+            .scrollBounceBehavior(.basedOnSize)
+            VStack(spacing: 10) {
+                Button(language.t("onb.welcome.start"), action: onTest).buttonStyle(PrimaryButtonStyle())
+                Button(language.t("onb.welcome.choose"), action: onChoose)
+                    .font(.headline).foregroundStyle(Theme.muted)
+            }
+            .padding(.horizontal, 28).padding(.bottom, 20).padding(.top, 8)
         }
-        .padding(28)
     }
 }
 
@@ -262,7 +273,7 @@ struct PlacementResultView: View {
             CrownMark(size: 48)
             Text(language.t("onb.result.level", level.rawValue))
                 .font(.system(size: 34, weight: .bold, design: .serif)).foregroundStyle(Theme.cream)
-                .multilineTextAlignment(.center)
+                .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
             Text(language.t("level.\(level.rawValue.lowercased())"))
                 .font(.title3.weight(.semibold)).foregroundStyle(Theme.amber)
             VStack(spacing: 6) {
@@ -270,7 +281,7 @@ struct PlacementResultView: View {
                     .font(.system(size: 56, weight: .heavy, design: .rounded)).foregroundStyle(Theme.amber)
                     .monospacedDigit()
                 Text(language.t("onb.result.vocab")).font(.headline).foregroundStyle(Theme.muted)
-                    .multilineTextAlignment(.center)
+                    .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
             }
             .cardStyle()
             Text(language.t("onb.result.score", engine.correctCount, engine.answers.count))
