@@ -4,6 +4,14 @@
 "cat.atSchool" = "Okulda";
 "cat.bank" = "Bankada";
 "cat.bills" = "Faturalar ve abonelikler";
+"cat.bizEmails" = "E-posta ve aramalar";
+"cat.bizFinance" = "Finans";
+"cat.bizManagement" = "Yönetim ve İK";
+"cat.bizMarketing" = "Pazarlama";
+"cat.bizMeetings" = "Toplantılar";
+"cat.bizNegotiation" = "Müzakere ve sözleşmeler";
+"cat.bizPresentations" = "Sunumlar";
+"cat.bizSales" = "Satış ve müşteriler";
 "cat.body" = "Vücut";
 "cat.calendar" = "Günler ve aylar";
 "cat.city" = "Şehir";
@@ -141,6 +149,7 @@
 "say.tryAgain" = "Dinle ve tekrar dene";
 "say.unavailable" = "Konuşma tanıma şu an kullanılamıyor. İnternet bağlantını kontrol et.";
 "section.adjectives" = "Sıfatlar";
+"section.business" = "İş İngilizcesi";
 "section.emptyLevel" = "Bu seviyede henüz kelime yok. Başka bir seviye seç.";
 "section.everyday" = "Günlük İngilizce";
 "section.phrasal" = "Phrasal verb'ler";

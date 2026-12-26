@@ -4,6 +4,14 @@
 "cat.atSchool" = "En la escuela";
 "cat.bank" = "En el banco";
 "cat.bills" = "Facturas y suministros";
+"cat.bizEmails" = "Correos y llamadas";
+"cat.bizFinance" = "Finanzas";
+"cat.bizManagement" = "Gestión y RR. HH.";
+"cat.bizMarketing" = "Marketing";
+"cat.bizMeetings" = "Reuniones";
+"cat.bizNegotiation" = "Negociación y contratos";
+"cat.bizPresentations" = "Presentaciones";
+"cat.bizSales" = "Ventas y clientes";
 "cat.body" = "Cuerpo";
 "cat.calendar" = "Días y meses";
 "cat.city" = "Ciudad";
@@ -141,6 +149,7 @@
 "say.tryAgain" = "Escucha e inténtalo otra vez";
 "say.unavailable" = "El reconocimiento de voz no está disponible ahora. Revisa tu conexión.";
 "section.adjectives" = "Adjetivos";
+"section.business" = "Inglés de negocios";
 "section.emptyLevel" = "Aún no hay palabras en este nivel. Prueba otro nivel.";
 "section.everyday" = "Inglés cotidiano";
 "section.phrasal" = "Phrasal verbs";

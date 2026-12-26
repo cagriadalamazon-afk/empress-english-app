@@ -4,6 +4,14 @@
 "cat.atSchool" = "В школе";
 "cat.bank" = "В банке";
 "cat.bills" = "Счета и коммунальные услуги";
+"cat.bizEmails" = "Письма и звонки";
+"cat.bizFinance" = "Финансы";
+"cat.bizManagement" = "Управление и кадры";
+"cat.bizMarketing" = "Маркетинг";
+"cat.bizMeetings" = "Совещания";
+"cat.bizNegotiation" = "Переговоры и контракты";
+"cat.bizPresentations" = "Презентации";
+"cat.bizSales" = "Продажи и клиенты";
 "cat.body" = "Тело";
 "cat.calendar" = "Дни и месяцы";
 "cat.city" = "Город";
@@ -141,6 +149,7 @@
 "say.tryAgain" = "Послушай и попробуй ещё раз";
 "say.unavailable" = "Распознавание речи сейчас недоступно. Проверь подключение к интернету.";
 "section.adjectives" = "Прилагательные";
+"section.business" = "Деловой английский";
 "section.emptyLevel" = "На этом уровне пока нет слов. Выбери другой уровень.";
 "section.everyday" = "Английский на каждый день";
 "section.phrasal" = "Фразовые глаголы";

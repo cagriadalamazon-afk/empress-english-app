@@ -159,12 +159,17 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
     // Everyday English (life-skills situations)
     case personal, doctor, schoolNurse, pharmacy, emergency, apartment, bills, trafficSafety,
          license, publicTransport, bank, townServices, atSchool, support, onlineSafety, college
+    // Business English
+    case bizMeetings, bizEmails, bizPresentations, bizMarketing, bizSales, bizManagement, bizFinance, bizNegotiation
 
     var section: WordSection {
         switch self {
         case .personal, .doctor, .schoolNurse, .pharmacy, .emergency, .apartment, .bills, .trafficSafety,
              .license, .publicTransport, .bank, .townServices, .atSchool, .support, .onlineSafety, .college:
             return .everyday
+        case .bizMeetings, .bizEmails, .bizPresentations, .bizMarketing, .bizSales, .bizManagement, .bizFinance,
+             .bizNegotiation:
+            return .business
         default:
             return .topics
         }
@@ -223,6 +228,14 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .goals: "🎯"
         case .problems: "🧩"
         case .describing: "🔍"
+        case .bizMeetings: "📅"
+        case .bizEmails: "📧"
+        case .bizPresentations: "📊"
+        case .bizMarketing: "📣"
+        case .bizSales: "🤝"
+        case .bizManagement: "👔"
+        case .bizFinance: "💹"
+        case .bizNegotiation: "⚖️"
         }
     }
 
@@ -232,13 +245,14 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
 
 /// The four main parts of the word list.
 enum WordSection: String, CaseIterable, Identifiable, Sendable {
-    case topics, everyday, adjectives, phrasal
+    case topics, everyday, business, adjectives, phrasal
 
     var id: String { rawValue }
     var emoji: String {
         switch self {
         case .topics: "🗂️"
         case .everyday: "🏙️"
+        case .business: "💼"
         case .adjectives: "🎨"
         case .phrasal: "🧩"
         }
@@ -246,12 +260,13 @@ enum WordSection: String, CaseIterable, Identifiable, Sendable {
     var key: String { "section.\(rawValue)" }
 
     /// Whether this section is split into subsections (category chips).
-    var hasCategories: Bool { self == .topics || self == .everyday }
+    var hasCategories: Bool { self == .topics || self == .everyday || self == .business }
 
     func contains(_ word: Word) -> Bool {
         switch self {
         case .topics: word.category.section == .topics
         case .everyday: word.category.section == .everyday
+        case .business: word.category.section == .business
         case .adjectives: word.pos == "adj"
         case .phrasal: word.pos == "pv"
         }
@@ -259,6 +274,14 @@ enum WordSection: String, CaseIterable, Identifiable, Sendable {
 }
 
 extension WordBank {
+    /// Fewest words a level needs in a section before its level button is shown.
+    static let minimumPerLevel = 25
+
+    /// Levels that have enough words in a section to be offered.
+    static func levels(with section: WordSection) -> [WordLevel] {
+        WordLevel.allCases.filter { words(level: $0, section: section, category: nil).count >= minimumPerLevel }
+    }
+
     /// Words of one level in a section, optionally narrowed to one subsection.
     static func words(level: WordLevel, section: WordSection, category: WordCategory?) -> [Word] {
         words(levels: level...level, section: section, category: category)

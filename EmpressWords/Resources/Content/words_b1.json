@@ -16954,5 +16954,167 @@
 },
 "e": "📜",
 "c": "townServices"
+},
+{
+"id": "b1-look-up",
+"w": "look up",
+"ipa": "ˌlʊk ˈʌp",
+"pos": "pv",
+"lvl": "B1",
+"def": "To find information in a book or online.",
+"ex": "Look up the word in a dictionary.",
+"m": {
+"tr": "bakmak (sözlükte)",
+"es": "buscar (en un diccionario)",
+"pt": "procurar (no dicionário)",
+"de": "nachschlagen",
+"ru": "искать (в словаре)",
+"uk": "шукати (у словнику)"
+},
+"d": {
+"tr": "Bir kitapta ya da internette bilgi bulmak.",
+"es": "Buscar información en un libro o en internet.",
+"pt": "Procurar informação num livro ou online.",
+"de": "Informationen in einem Buch suchen.",
+"ru": "Находить сведения в книге или сети.",
+"uk": "Знаходити відомості в книжці чи мережі."
+},
+"e": "🔎",
+"c": "school"
+},
+{
+"id": "b1-set-up",
+"w": "set up",
+"ipa": "ˌset ˈʌp",
+"pos": "pv",
+"lvl": "B1",
+"def": "To start a business or prepare something.",
+"ex": "She wants to set up her own company.",
+"m": {
+"tr": "kurmak",
+"es": "montar, establecer",
+"pt": "montar, abrir",
+"de": "gründen, einrichten",
+"ru": "основать, настроить",
+"uk": "заснувати, налаштувати"
+},
+"d": {
+"tr": "Bir işletme kurmak ya da bir şey hazırlamak.",
+"es": "Empezar un negocio o preparar algo.",
+"pt": "Abrir um negócio ou preparar algo.",
+"de": "Ein Geschäft gründen oder etwas vorbereiten.",
+"ru": "Основать дело или подготовить что-то.",
+"uk": "Заснувати справу чи підготувати щось."
+},
+"e": "🛠️",
+"c": "jobs"
+},
+{
+"id": "b1-take-up",
+"w": "take up",
+"ipa": "ˌteɪk ˈʌp",
+"pos": "pv",
+"lvl": "B1",
+"def": "To start a new hobby or activity.",
+"ex": "I want to take up tennis this year.",
+"m": {
+"tr": "başlamak (hobiye)",
+"es": "empezar (una afición)",
+"pt": "começar (um hobby)",
+"de": "anfangen (Hobby)",
+"ru": "начать заниматься",
+"uk": "почати займатися"
+},
+"d": {
+"tr": "Yeni bir hobiye ya da etkinliğe başlamak.",
+"es": "Empezar una afición o actividad.",
+"pt": "Começar um hobby ou atividade.",
+"de": "Ein neues Hobby beginnen.",
+"ru": "Начать новое хобби.",
+"uk": "Почати нове хобі."
+},
+"e": "🎾",
+"c": "sports"
+},
+{
+"id": "b1-run-into",
+"w": "run into",
+"ipa": "ˌrʌn ˈɪn.tu",
+"pos": "pv",
+"lvl": "B1",
+"def": "To meet someone by chance.",
+"ex": "I sometimes run into my old teacher.",
+"m": {
+"tr": "tesadüfen karşılaşmak",
+"es": "encontrarse con",
+"pt": "esbarrar em",
+"de": "zufällig treffen",
+"ru": "случайно встретить",
+"uk": "випадково зустріти"
+},
+"d": {
+"tr": "Biriyle tesadüfen karşılaşmak.",
+"es": "Encontrarse con alguien por casualidad.",
+"pt": "Encontrar alguém por acaso.",
+"de": "Jemanden zufällig treffen.",
+"ru": "Встретить кого-то случайно.",
+"uk": "Зустріти когось випадково."
+},
+"e": "😲",
+"c": "people"
+},
+{
+"id": "b1-show-off",
+"w": "show off",
+"ipa": "ˌʃoʊ ˈɔf",
+"pos": "pv",
+"lvl": "B1",
+"def": "To try to make people admire you.",
+"ex": "He likes to show off his new car.",
+"m": {
+"tr": "hava atmak",
+"es": "presumir",
+"pt": "exibir-se",
+"de": "angeben",
+"ru": "хвастаться",
+"uk": "хизуватися"
+},
+"d": {
+"tr": "İnsanların sana hayran kalmasını sağlamaya çalışmak.",
+"es": "Intentar que la gente te admire.",
+"pt": "Tentar fazer as pessoas te admirarem.",
+"de": "Versuchen, bewundert zu werden.",
+"ru": "Стараться вызвать восхищение.",
+"uk": "Намагатися викликати захоплення."
+},
+"e": "🦚",
+"c": "people"
+},
+{
+"id": "b1-work-out",
+"w": "work out",
+"ipa": "ˌwɜrk ˈaʊt",
+"pos": "pv",
+"lvl": "B1",
+"def": "To exercise to make your body strong.",
+"ex": "I work out at the gym three times a week.",
+"m": {
+"tr": "spor yapmak",
+"es": "hacer ejercicio",
+"pt": "malhar",
+"de": "trainieren",
+"ru": "тренироваться",
+"uk": "тренуватися"
+},
+"d": {
+"tr": "Vücudunu güçlendirmek için egzersiz yapmak.",
+"es": "Hacer ejercicio para fortalecer el cuerpo.",
+"pt": "Fazer exercício para fortalecer o corpo.",
+"de": "Sport machen, um den Körper zu stärken.",
+"ru": "Заниматься спортом для силы.",
+"uk": "Займатися спортом для сили."
+},
+"e": "🏋️",
+"c": "sports"
 }
 ]

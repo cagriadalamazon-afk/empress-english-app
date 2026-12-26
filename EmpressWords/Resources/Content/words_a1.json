@@ -12823,5 +12823,599 @@
 },
 "e": "🔵",
 "c": "weather"
+},
+{
+"id": "a1-come-in",
+"w": "come in",
+"ipa": "ˌkʌm ˈɪn",
+"pos": "pv",
+"lvl": "A1",
+"def": "To enter a room or building.",
+"ex": "Please come in and sit down.",
+"m": {
+"tr": "içeri girmek",
+"es": "entrar, pasar",
+"pt": "entrar",
+"de": "hereinkommen",
+"ru": "входить",
+"uk": "заходити"
+},
+"d": {
+"tr": "Bir odaya ya da binaya girmek.",
+"es": "Entrar en una habitación o edificio.",
+"pt": "Entrar num cômodo ou prédio.",
+"de": "In einen Raum oder ein Gebäude gehen.",
+"ru": "Заходить в комнату или здание.",
+"uk": "Заходити до кімнати чи будівлі."
+},
+"e": "🚪",
+"c": "everyday"
+},
+{
+"id": "a1-come-on",
+"w": "come on",
+"ipa": "ˌkʌm ˈɑn",
+"pos": "pv",
+"lvl": "A1",
+"def": "Words to tell someone to hurry or try harder.",
+"ex": "Come on, we're late!",
+"m": {
+"tr": "hadi",
+"es": "vamos, venga",
+"pt": "vamos, anda",
+"de": "komm schon",
+"ru": "давай, ну же",
+"uk": "давай, ну ж бо"
+},
+"d": {
+"tr": "Birine acele etmesini ya da daha çok denemesini söyleyen söz.",
+"es": "Palabras para que alguien se dé prisa o lo intente más.",
+"pt": "Palavras para alguém se apressar ou se esforçar mais.",
+"de": "Worte, damit sich jemand beeilt.",
+"ru": "Слова, чтобы поторопить или подбодрить.",
+"uk": "Слова, щоб поквапити чи підбадьорити."
+},
+"e": "👉",
+"c": "everyday"
+},
+{
+"id": "a1-go-away",
+"w": "go away",
+"ipa": "ˌɡoʊ əˈweɪ",
+"pos": "pv",
+"lvl": "A1",
+"def": "To leave a person or place.",
+"ex": "Go away, I'm busy!",
+"m": {
+"tr": "gitmek, uzaklaşmak",
+"es": "irse, marcharse",
+"pt": "ir embora",
+"de": "weggehen",
+"ru": "уходить",
+"uk": "йти геть"
+},
+"d": {
+"tr": "Bir kişiden ya da yerden ayrılmak.",
+"es": "Dejar a una persona o un lugar.",
+"pt": "Deixar uma pessoa ou lugar.",
+"de": "Eine Person oder einen Ort verlassen.",
+"ru": "Покидать человека или место.",
+"uk": "Залишати людину чи місце."
+},
+"e": "🏃",
+"c": "everyday"
+},
+{
+"id": "a1-go-back",
+"w": "go back",
+"ipa": "ˌɡoʊ ˈbæk",
+"pos": "pv",
+"lvl": "A1",
+"def": "To return to a place.",
+"ex": "I want to go back to Paris one day.",
+"m": {
+"tr": "geri dönmek",
+"es": "volver",
+"pt": "voltar",
+"de": "zurückgehen",
+"ru": "возвращаться",
+"uk": "повертатися"
+},
+"d": {
+"tr": "Bir yere geri gitmek.",
+"es": "Regresar a un lugar.",
+"pt": "Retornar a um lugar.",
+"de": "An einen Ort zurückkehren.",
+"ru": "Снова идти в какое-то место.",
+"uk": "Знову йти в якесь місце."
+},
+"e": "🔙",
+"c": "everyday"
+},
+{
+"id": "a1-get-in",
+"w": "get in",
+"ipa": "ˌɡet ˈɪn",
+"pos": "pv",
+"lvl": "A1",
+"def": "To enter a car or taxi.",
+"ex": "Get in the car, it's raining.",
+"m": {
+"tr": "binmek (arabaya)",
+"es": "subir (al coche)",
+"pt": "entrar (no carro)",
+"de": "einsteigen (Auto)",
+"ru": "садиться (в машину)",
+"uk": "сідати (в машину)"
+},
+"d": {
+"tr": "Bir arabaya ya da taksiye girmek.",
+"es": "Entrar en un coche o taxi.",
+"pt": "Entrar num carro ou táxi.",
+"de": "In ein Auto oder Taxi steigen.",
+"ru": "Залезать в машину или такси.",
+"uk": "Залазити в машину чи таксі."
+},
+"e": "🚗",
+"c": "transport"
+},
+{
+"id": "a1-get-out",
+"w": "get out",
+"ipa": "ˌɡet ˈaʊt",
+"pos": "pv",
+"lvl": "A1",
+"def": "To leave a car or a place.",
+"ex": "Get out of the car carefully.",
+"m": {
+"tr": "inmek, çıkmak",
+"es": "salir, bajar",
+"pt": "sair, descer",
+"de": "aussteigen",
+"ru": "выходить, вылезать",
+"uk": "виходити, вилазити"
+},
+"d": {
+"tr": "Bir arabadan ya da yerden ayrılmak.",
+"es": "Salir de un coche o lugar.",
+"pt": "Sair de um carro ou lugar.",
+"de": "Ein Auto oder einen Ort verlassen.",
+"ru": "Покидать машину или место.",
+"uk": "Залишати машину чи місце."
+},
+"e": "🚪",
+"c": "transport"
+},
+{
+"id": "a1-look-at",
+"w": "look at",
+"ipa": "ˈlʊk æt",
+"pos": "pv",
+"lvl": "A1",
+"def": "To turn your eyes towards something.",
+"ex": "Look at that beautiful bird!",
+"m": {
+"tr": "bakmak",
+"es": "mirar",
+"pt": "olhar para",
+"de": "ansehen",
+"ru": "смотреть на",
+"uk": "дивитися на"
+},
+"d": {
+"tr": "Gözlerini bir şeye çevirmek.",
+"es": "Dirigir los ojos hacia algo.",
+"pt": "Voltar os olhos para algo.",
+"de": "Die Augen auf etwas richten.",
+"ru": "Направлять взгляд на что-то.",
+"uk": "Спрямовувати погляд на щось."
+},
+"e": "👀",
+"c": "everyday"
+},
+{
+"id": "a1-turn-around",
+"w": "turn around",
+"ipa": "ˌtɜrn əˈraʊnd",
+"pos": "pv",
+"lvl": "A1",
+"def": "To move your body so you face the other way.",
+"ex": "Turn around and look behind you.",
+"m": {
+"tr": "arkasını dönmek",
+"es": "darse la vuelta",
+"pt": "virar-se",
+"de": "sich umdrehen",
+"ru": "поворачиваться",
+"uk": "обертатися"
+},
+"d": {
+"tr": "Vücudunu diğer yöne bakacak şekilde çevirmek.",
+"es": "Girar el cuerpo para mirar al otro lado.",
+"pt": "Girar o corpo para o outro lado.",
+"de": "Den Körper in die andere Richtung drehen.",
+"ru": "Поворачиваться в другую сторону.",
+"uk": "Повертатися в інший бік."
+},
+"e": "🔄",
+"c": "everyday"
+},
+{
+"id": "a1-hurry-up",
+"w": "hurry up",
+"ipa": "ˌhɜr.i ˈʌp",
+"pos": "pv",
+"lvl": "A1",
+"def": "To do something more quickly.",
+"ex": "Hurry up, the bus is coming!",
+"m": {
+"tr": "acele etmek",
+"es": "darse prisa",
+"pt": "apressar-se",
+"de": "sich beeilen",
+"ru": "торопиться",
+"uk": "поспішати"
+},
+"d": {
+"tr": "Bir şeyi daha hızlı yapmak.",
+"es": "Hacer algo más rápido.",
+"pt": "Fazer algo mais rápido.",
+"de": "Etwas schneller tun.",
+"ru": "Делать что-то быстрее.",
+"uk": "Робити щось швидше."
+},
+"e": "⏩",
+"c": "time"
+},
+{
+"id": "a1-clean-up",
+"w": "clean up",
+"ipa": "ˌklin ˈʌp",
+"pos": "pv",
+"lvl": "A1",
+"def": "To make a place clean and tidy.",
+"ex": "Let's clean up the kitchen after dinner.",
+"m": {
+"tr": "temizlemek, toparlamak",
+"es": "limpiar, recoger",
+"pt": "limpar, arrumar",
+"de": "aufräumen, sauber machen",
+"ru": "убирать",
+"uk": "прибирати"
+},
+"d": {
+"tr": "Bir yeri temiz ve düzenli hale getirmek.",
+"es": "Dejar un sitio limpio y ordenado.",
+"pt": "Deixar um lugar limpo e arrumado.",
+"de": "Einen Ort sauber und ordentlich machen.",
+"ru": "Наводить чистоту и порядок.",
+"uk": "Наводити чистоту й лад."
+},
+"e": "🧽",
+"c": "home"
+},
+{
+"id": "a1-give-back",
+"w": "give back",
+"ipa": "ˌɡɪv ˈbæk",
+"pos": "pv",
+"lvl": "A1",
+"def": "To return something to its owner.",
+"ex": "Please give back my pen.",
+"m": {
+"tr": "geri vermek",
+"es": "devolver",
+"pt": "devolver",
+"de": "zurückgeben",
+"ru": "возвращать (вещь)",
+"uk": "віддавати назад"
+},
+"d": {
+"tr": "Bir şeyi sahibine geri vermek.",
+"es": "Devolver algo a su dueño.",
+"pt": "Devolver algo ao dono.",
+"de": "Etwas dem Besitzer zurückgeben.",
+"ru": "Отдавать вещь владельцу.",
+"uk": "Віддавати річ власнику."
+},
+"e": "🤲",
+"c": "everyday"
+},
+{
+"id": "a1-put-down",
+"w": "put down",
+"ipa": "ˌpʊt ˈdaʊn",
+"pos": "pv",
+"lvl": "A1",
+"def": "To place something on a surface.",
+"ex": "Put down your bags and relax.",
+"m": {
+"tr": "yere koymak, bırakmak",
+"es": "dejar (en el suelo)",
+"pt": "pousar",
+"de": "hinlegen, abstellen",
+"ru": "класть, ставить",
+"uk": "класти, ставити"
+},
+"d": {
+"tr": "Bir şeyi bir yüzeye koymak.",
+"es": "Poner algo sobre una superficie.",
+"pt": "Colocar algo sobre uma superfície.",
+"de": "Etwas auf eine Fläche legen.",
+"ru": "Класть что-то на поверхность.",
+"uk": "Класти щось на поверхню."
+},
+"e": "⬇️",
+"c": "everyday"
+},
+{
+"id": "a1-write-down",
+"w": "write down",
+"ipa": "ˌraɪt ˈdaʊn",
+"pos": "pv",
+"lvl": "A1",
+"def": "To write something on paper so you remember it.",
+"ex": "Write down the new words.",
+"m": {
+"tr": "not etmek, yazmak",
+"es": "apuntar",
+"pt": "anotar",
+"de": "aufschreiben",
+"ru": "записывать",
+"uk": "записувати"
+},
+"d": {
+"tr": "Hatırlamak için bir şeyi kâğıda yazmak.",
+"es": "Escribir algo para recordarlo.",
+"pt": "Escrever algo para lembrar.",
+"de": "Etwas aufschreiben, um es zu behalten.",
+"ru": "Писать что-то, чтобы запомнить.",
+"uk": "Писати щось, щоб запам'ятати."
+},
+"e": "✍️",
+"c": "school"
+},
+{
+"id": "a1-throw-away",
+"w": "throw away",
+"ipa": "ˌθroʊ əˈweɪ",
+"pos": "pv",
+"lvl": "A1",
+"def": "To put something you don't want in the bin.",
+"ex": "Don't throw away the box.",
+"m": {
+"tr": "atmak (çöpe)",
+"es": "tirar (a la basura)",
+"pt": "jogar fora",
+"de": "wegwerfen",
+"ru": "выбрасывать",
+"uk": "викидати"
+},
+"d": {
+"tr": "İstemediğin bir şeyi çöpe atmak.",
+"es": "Echar algo que no quieres a la basura.",
+"pt": "Pôr no lixo algo que não quer.",
+"de": "Etwas Ungewolltes in den Müll tun.",
+"ru": "Отправлять ненужное в мусор.",
+"uk": "Відправляти непотрібне у смітник."
+},
+"e": "🗑️",
+"c": "home"
+},
+{
+"id": "a1-put-away",
+"w": "put away",
+"ipa": "ˌpʊt əˈweɪ",
+"pos": "pv",
+"lvl": "A1",
+"def": "To put something back in its usual place.",
+"ex": "Put away your toys, please.",
+"m": {
+"tr": "yerine kaldırmak",
+"es": "guardar",
+"pt": "guardar",
+"de": "wegräumen",
+"ru": "убирать на место",
+"uk": "прибирати на місце"
+},
+"d": {
+"tr": "Bir şeyi her zamanki yerine geri koymak.",
+"es": "Poner algo en su sitio habitual.",
+"pt": "Colocar algo no lugar de sempre.",
+"de": "Etwas an seinen Platz zurücklegen.",
+"ru": "Класть вещь на её обычное место.",
+"uk": "Класти річ на її звичне місце."
+},
+"e": "📦",
+"c": "home"
+},
+{
+"id": "a1-get-back",
+"w": "get back",
+"ipa": "ˌɡet ˈbæk",
+"pos": "pv",
+"lvl": "A1",
+"def": "To arrive home or return.",
+"ex": "What time do you get back from work?",
+"m": {
+"tr": "dönmek, varmak",
+"es": "regresar",
+"pt": "chegar de volta",
+"de": "zurückkommen",
+"ru": "возвращаться (приходить)",
+"uk": "повертатися (приходити)"
+},
+"d": {
+"tr": "Eve varmak ya da geri dönmek.",
+"es": "Llegar a casa o regresar.",
+"pt": "Chegar em casa ou retornar.",
+"de": "Nach Hause zurückkommen.",
+"ru": "Приходить домой, возвращаться.",
+"uk": "Приходити додому, повертатися."
+},
+"e": "🏠",
+"c": "routine"
+},
+{
+"id": "a1-come-over",
+"w": "come over",
+"ipa": "ˌkʌm ˈoʊ.vər",
+"pos": "pv",
+"lvl": "A1",
+"def": "To visit someone at their home.",
+"ex": "Come over to my house on Saturday.",
+"m": {
+"tr": "uğramak, ziyarete gelmek",
+"es": "venir a casa",
+"pt": "vir visitar",
+"de": "vorbeikommen",
+"ru": "заходить в гости",
+"uk": "заходити в гості"
+},
+"d": {
+"tr": "Birini evinde ziyaret etmek.",
+"es": "Visitar a alguien en su casa.",
+"pt": "Visitar alguém em casa.",
+"de": "Jemanden zu Hause besuchen.",
+"ru": "Приходить к кому-то домой.",
+"uk": "Приходити до когось додому."
+},
+"e": "🏡",
+"c": "family"
+},
+{
+"id": "a1-go-up",
+"w": "go up",
+"ipa": "ˌɡoʊ ˈʌp",
+"pos": "pv",
+"lvl": "A1",
+"def": "To move to a higher place.",
+"ex": "Go up the stairs to the second floor.",
+"m": {
+"tr": "çıkmak (yukarı)",
+"es": "subir",
+"pt": "subir",
+"de": "hinaufgehen",
+"ru": "подниматься",
+"uk": "підніматися"
+},
+"d": {
+"tr": "Daha yüksek bir yere gitmek.",
+"es": "Moverse a un lugar más alto.",
+"pt": "Ir para um lugar mais alto.",
+"de": "Nach oben gehen.",
+"ru": "Перемещаться выше.",
+"uk": "Переміщатися вище."
+},
+"e": "⬆️",
+"c": "home"
+},
+{
+"id": "a1-go-down",
+"w": "go down",
+"ipa": "ˌɡoʊ ˈdaʊn",
+"pos": "pv",
+"lvl": "A1",
+"def": "To move to a lower place.",
+"ex": "Go down the stairs and turn left.",
+"m": {
+"tr": "inmek (aşağı)",
+"es": "bajar",
+"pt": "descer",
+"de": "hinuntergehen",
+"ru": "спускаться",
+"uk": "спускатися"
+},
+"d": {
+"tr": "Daha alçak bir yere gitmek.",
+"es": "Moverse a un lugar más bajo.",
+"pt": "Ir para um lugar mais baixo.",
+"de": "Nach unten gehen.",
+"ru": "Перемещаться ниже.",
+"uk": "Переміщатися нижче."
+},
+"e": "⬇️",
+"c": "home"
+},
+{
+"id": "a1-read-out",
+"w": "read out",
+"ipa": "ˌrid ˈaʊt",
+"pos": "pv",
+"lvl": "A1",
+"def": "To say written words aloud.",
+"ex": "Read out your answer to the class.",
+"m": {
+"tr": "sesli okumak",
+"es": "leer en voz alta",
+"pt": "ler em voz alta",
+"de": "vorlesen",
+"ru": "зачитывать вслух",
+"uk": "читати вголос"
+},
+"d": {
+"tr": "Yazılı kelimeleri yüksek sesle söylemek.",
+"es": "Decir en voz alta lo escrito.",
+"pt": "Dizer em voz alta o que está escrito.",
+"de": "Geschriebenes laut sagen.",
+"ru": "Произносить написанное вслух.",
+"uk": "Вимовляти написане вголос."
+},
+"e": "📢",
+"c": "school"
+},
+{
+"id": "a1-eat-out",
+"w": "eat out",
+"ipa": "ˌit ˈaʊt",
+"pos": "pv",
+"lvl": "A1",
+"def": "To eat in a restaurant.",
+"ex": "We eat out on Fridays.",
+"m": {
+"tr": "dışarıda yemek",
+"es": "comer fuera",
+"pt": "comer fora",
+"de": "essen gehen",
+"ru": "есть вне дома",
+"uk": "їсти поза домом"
+},
+"d": {
+"tr": "Restoranda yemek yemek.",
+"es": "Comer en un restaurante.",
+"pt": "Comer num restaurante.",
+"de": "Im Restaurant essen.",
+"ru": "Есть в ресторане.",
+"uk": "Їсти в ресторані."
+},
+"e": "🍽️",
+"c": "food"
+},
+{
+"id": "a1-dress-up",
+"w": "dress up",
+"ipa": "ˌdres ˈʌp",
+"pos": "pv",
+"lvl": "A1",
+"def": "To wear special or smart clothes.",
+"ex": "The children dress up for the party.",
+"m": {
+"tr": "şık giyinmek, kostüm giymek",
+"es": "disfrazarse, arreglarse",
+"pt": "fantasiar-se, arrumar-se",
+"de": "sich verkleiden, sich schick machen",
+"ru": "наряжаться",
+"uk": "наряджатися"
+},
+"d": {
+"tr": "Özel ya da şık kıyafetler giymek.",
+"es": "Ponerse ropa especial o elegante.",
+"pt": "Usar roupa especial ou elegante.",
+"de": "Besondere oder schicke Kleidung tragen.",
+"ru": "Надевать особую или нарядную одежду.",
+"uk": "Одягати особливий чи святковий одяг."
+},
+"e": "🎭",
+"c": "clothes"
 }
 ]

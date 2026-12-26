@@ -6991,5 +6991,248 @@
 },
 "e": "🪟",
 "c": "work"
+},
+{
+"id": "c1-bounce-back",
+"w": "bounce back",
+"ipa": "ˌbaʊns ˈbæk",
+"pos": "pv",
+"lvl": "C1",
+"def": "To recover quickly after a problem.",
+"ex": "The company will bounce back next year.",
+"m": {
+"tr": "toparlanmak",
+"es": "recuperarse rápido",
+"pt": "se recuperar rápido",
+"de": "sich schnell erholen",
+"ru": "быстро оправиться",
+"uk": "швидко оговтатися"
+},
+"d": {
+"tr": "Bir sorundan sonra hızla düzelmek.",
+"es": "Recuperarse rápido tras un problema.",
+"pt": "Recuperar-se rápido depois de um problema.",
+"de": "Sich nach einem Problem schnell erholen.",
+"ru": "Быстро восстанавливаться после проблемы.",
+"uk": "Швидко відновлюватися після проблеми."
+},
+"e": "🏀",
+"c": "problems"
+},
+{
+"id": "c1-factor-in",
+"w": "factor in",
+"ipa": "ˌfæk.tər ˈɪn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To include something when you plan or calculate.",
+"ex": "Factor in the cost of travel.",
+"m": {
+"tr": "hesaba katmak",
+"es": "tener en cuenta",
+"pt": "levar em conta",
+"de": "einkalkulieren",
+"ru": "учитывать",
+"uk": "враховувати"
+},
+"d": {
+"tr": "Planlarken ya da hesaplarken bir şeyi dahil etmek.",
+"es": "Incluir algo al planear o calcular.",
+"pt": "Incluir algo ao planejar ou calcular.",
+"de": "Etwas beim Planen einrechnen.",
+"ru": "Включать что-то в расчёт.",
+"uk": "Включати щось у розрахунок."
+},
+"e": "➕",
+"c": "thinking"
+},
+{
+"id": "c1-gloss-over",
+"w": "gloss over",
+"ipa": "ˌɡlɑs ˈoʊ.vər",
+"pos": "pv",
+"lvl": "C1",
+"def": "To talk about a problem quickly to hide it.",
+"ex": "The report tends to gloss over the risks.",
+"m": {
+"tr": "geçiştirmek",
+"es": "pasar por alto",
+"pt": "passar por cima",
+"de": "beschönigen",
+"ru": "замалчивать",
+"uk": "замовчувати"
+},
+"d": {
+"tr": "Gizlemek için bir sorundan hızlıca bahsetmek.",
+"es": "Mencionar un problema de pasada para ocultarlo.",
+"pt": "Falar rápido de um problema para escondê-lo.",
+"de": "Ein Problem schnell übergehen.",
+"ru": "Вскользь упоминать проблему, скрывая её.",
+"uk": "Мимохідь згадувати проблему, приховуючи її."
+},
+"e": "🫥",
+"c": "communication"
+},
+{
+"id": "c1-hinge-on",
+"w": "hinge on",
+"ipa": "ˈhɪndʒ ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To depend completely on something.",
+"ex": "Everything will hinge on the final exam.",
+"m": {
+"tr": "tamamen bağlı olmak",
+"es": "depender de",
+"pt": "depender de",
+"de": "abhängen von",
+"ru": "целиком зависеть от",
+"uk": "повністю залежати від"
+},
+"d": {
+"tr": "Tamamen bir şeye bağlı olmak.",
+"es": "Depender por completo de algo.",
+"pt": "Depender totalmente de algo.",
+"de": "Völlig von etwas abhängen.",
+"ru": "Полностью зависеть от чего-то.",
+"uk": "Повністю залежати від чогось."
+},
+"e": "🚪",
+"c": "thinking"
+},
+{
+"id": "c1-mull-over",
+"w": "mull over",
+"ipa": "ˌmʌl ˈoʊ.vər",
+"pos": "pv",
+"lvl": "C1",
+"def": "To think carefully about something for a long time.",
+"ex": "Let me mull over your offer.",
+"m": {
+"tr": "uzun uzun düşünmek",
+"es": "darle vueltas a",
+"pt": "ponderar",
+"de": "überdenken",
+"ru": "размышлять над",
+"uk": "роздумувати над"
+},
+"d": {
+"tr": "Bir şeyi uzun süre dikkatlice düşünmek.",
+"es": "Pensar algo detenidamente mucho tiempo.",
+"pt": "Pensar com calma por muito tempo.",
+"de": "Lange über etwas nachdenken.",
+"ru": "Долго и тщательно обдумывать.",
+"uk": "Довго й ретельно обмірковувати."
+},
+"e": "🤔",
+"c": "thinking"
+},
+{
+"id": "c1-opt-out",
+"w": "opt out",
+"ipa": "ˌɑpt ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To choose not to take part in something.",
+"ex": "You can opt out of the emails.",
+"m": {
+"tr": "katılmamayı seçmek",
+"es": "darse de baja",
+"pt": "optar por sair",
+"de": "sich abmelden, aussteigen",
+"ru": "отказаться (от участия)",
+"uk": "відмовитися (від участі)"
+},
+"d": {
+"tr": "Bir şeye katılmamayı seçmek.",
+"es": "Elegir no participar en algo.",
+"pt": "Escolher não participar de algo.",
+"de": "Sich entscheiden, nicht teilzunehmen.",
+"ru": "Решить не участвовать.",
+"uk": "Вирішити не брати участі."
+},
+"e": "🚫",
+"c": "goals"
+},
+{
+"id": "c1-spell-out",
+"w": "spell out",
+"ipa": "ˌspel ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To explain something very clearly and in detail.",
+"ex": "Let me spell out the rules.",
+"m": {
+"tr": "açık açık anlatmak",
+"es": "explicar con detalle",
+"pt": "explicar tim-tim por tim-tim",
+"de": "genau erklären",
+"ru": "растолковывать",
+"uk": "розтлумачувати"
+},
+"d": {
+"tr": "Bir şeyi çok açık ve ayrıntılı açıklamak.",
+"es": "Explicar algo muy claramente y con detalle.",
+"pt": "Explicar algo bem claro e com detalhes.",
+"de": "Etwas sehr klar und genau erklären.",
+"ru": "Объяснять очень ясно и подробно.",
+"uk": "Пояснювати дуже ясно й докладно."
+},
+"e": "🔤",
+"c": "communication"
+},
+{
+"id": "c1-weigh-up",
+"w": "weigh up",
+"ipa": "ˌweɪ ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To think about the good and bad sides before deciding.",
+"ex": "Weigh up the pros and cons.",
+"m": {
+"tr": "tartmak (artı eksi)",
+"es": "sopesar",
+"pt": "pesar (prós e contras)",
+"de": "abwägen",
+"ru": "взвешивать (за и против)",
+"uk": "зважувати (за і проти)"
+},
+"d": {
+"tr": "Karar vermeden önce iyi ve kötü yanları düşünmek.",
+"es": "Pensar lo bueno y lo malo antes de decidir.",
+"pt": "Pensar nos prós e contras antes de decidir.",
+"de": "Vor- und Nachteile vor einer Entscheidung bedenken.",
+"ru": "Обдумывать плюсы и минусы.",
+"uk": "Обмірковувати плюси й мінуси."
+},
+"e": "⚖️",
+"c": "thinking"
+},
+{
+"id": "c1-zero-in-on",
+"w": "zero in on",
+"ipa": "ˌzɪr.oʊ ˈɪn ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To give all your attention to one thing.",
+"ex": "Let's zero in on the main problem.",
+"m": {
+"tr": "odaklanmak",
+"es": "centrarse en",
+"pt": "concentrar-se em",
+"de": "sich konzentrieren auf",
+"ru": "сосредоточиться на",
+"uk": "зосередитися на"
+},
+"d": {
+"tr": "Tüm dikkatini tek bir şeye vermek.",
+"es": "Prestar toda la atención a una sola cosa.",
+"pt": "Dar toda a atenção a uma só coisa.",
+"de": "Die ganze Aufmerksamkeit auf eine Sache richten.",
+"ru": "Направить всё внимание на одно.",
+"uk": "Спрямувати всю увагу на одне."
+},
+"e": "🎯",
+"c": "goals"
 }
 ]

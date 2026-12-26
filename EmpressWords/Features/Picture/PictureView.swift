@@ -59,11 +59,10 @@ struct PictureCardsView: View {
                 SectionChips(selection: $section)
                     .onChange(of: section) { _, _ in
                         category = nil
-                        allLevels = section == .everyday
-                        // Jump to the first level that has words in this section (e.g. Everyday English starts at A2).
-                        if deck.isEmpty, let first = WordLevel.allCases.first(where: {
-                            !WordBank.words(level: $0, section: section, category: nil).isEmpty
-                        }) { level = first }
+                        allLevels = section == .everyday || section == .business
+                        // Only levels with enough words are offered; move to the first one if needed.
+                        let offered = WordBank.levels(with: section)
+                        if !offered.contains(level), let first = offered.first { level = first }
                         index = 0; flipped = false
                     }
                 levelPicker
@@ -116,7 +115,7 @@ struct PictureCardsView: View {
                     .foregroundStyle(allLevels ? Theme.background : Theme.cream)
                     .background(allLevels ? Theme.amber : Theme.surfaceHigh, in: Capsule())
             }
-            ForEach(WordLevel.allCases) { item in
+            ForEach(WordBank.levels(with: section)) { item in
                 Button {
                     allLevels = false; level = item; index = 0; flipped = false
                 } label: {

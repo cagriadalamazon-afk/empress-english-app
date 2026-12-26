@@ -4,6 +4,14 @@
 "cat.atSchool" = "У школі";
 "cat.bank" = "У банку";
 "cat.bills" = "Рахунки й комунальні послуги";
+"cat.bizEmails" = "Листи й дзвінки";
+"cat.bizFinance" = "Фінанси";
+"cat.bizManagement" = "Управління й кадри";
+"cat.bizMarketing" = "Маркетинг";
+"cat.bizMeetings" = "Наради";
+"cat.bizNegotiation" = "Переговори й контракти";
+"cat.bizPresentations" = "Презентації";
+"cat.bizSales" = "Продажі й клієнти";
 "cat.body" = "Тіло";
 "cat.calendar" = "Дні й місяці";
 "cat.city" = "Місто";
@@ -141,6 +149,7 @@
 "say.tryAgain" = "Послухай і спробуй ще раз";
 "say.unavailable" = "Розпізнавання мовлення зараз недоступне. Перевір інтернет.";
 "section.adjectives" = "Прикметники";
+"section.business" = "Ділова англійська";
 "section.emptyLevel" = "На цьому рівні поки немає слів. Обери інший рівень.";
 "section.everyday" = "Англійська на кожен день";
 "section.phrasal" = "Фразові дієслова";

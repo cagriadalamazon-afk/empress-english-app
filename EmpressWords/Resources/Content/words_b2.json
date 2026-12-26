@@ -11230,5 +11230,275 @@
 },
 "e": "🏢",
 "c": "work"
+},
+{
+"id": "b2-get-round-to",
+"w": "get round to",
+"ipa": "ˌɡet ˈraʊnd tu",
+"pos": "pv",
+"lvl": "B2",
+"def": "To finally do something after a delay.",
+"ex": "I never get round to cleaning the car.",
+"m": {
+"tr": "sonunda fırsat bulmak",
+"es": "sacar tiempo para",
+"pt": "arranjar tempo para",
+"de": "endlich dazu kommen",
+"ru": "наконец добраться до",
+"uk": "нарешті взятися за"
+},
+"d": {
+"tr": "Bir gecikmeden sonra sonunda bir şeyi yapmak.",
+"es": "Hacer algo por fin tras un retraso.",
+"pt": "Finalmente fazer algo depois de adiar.",
+"de": "Etwas nach einer Verzögerung endlich tun.",
+"ru": "Наконец сделать отложенное.",
+"uk": "Нарешті зробити відкладене."
+},
+"e": "⏰",
+"c": "goals"
+},
+{
+"id": "b2-take-on",
+"w": "take on",
+"ipa": "ˌteɪk ˈɑn",
+"pos": "pv",
+"lvl": "B2",
+"def": "To accept work or responsibility.",
+"ex": "Don't take on too much work.",
+"m": {
+"tr": "üstlenmek",
+"es": "asumir",
+"pt": "assumir",
+"de": "auf sich nehmen",
+"ru": "брать на себя",
+"uk": "брати на себе"
+},
+"d": {
+"tr": "Bir işi ya da sorumluluğu kabul etmek.",
+"es": "Aceptar un trabajo o responsabilidad.",
+"pt": "Aceitar um trabalho ou responsabilidade.",
+"de": "Arbeit oder Verantwortung annehmen.",
+"ru": "Принимать работу или ответственность.",
+"uk": "Приймати роботу чи відповідальність."
+},
+"e": "🏋️",
+"c": "work"
+},
+{
+"id": "b2-put-forward",
+"w": "put forward",
+"ipa": "ˌpʊt ˈfɔr.wərd",
+"pos": "pv",
+"lvl": "B2",
+"def": "To suggest an idea or plan.",
+"ex": "She wants to put forward a new plan.",
+"m": {
+"tr": "öne sürmek",
+"es": "proponer",
+"pt": "apresentar (uma ideia)",
+"de": "vorschlagen",
+"ru": "выдвигать (идею)",
+"uk": "висувати (ідею)"
+},
+"d": {
+"tr": "Bir fikir ya da plan önermek.",
+"es": "Sugerir una idea o plan.",
+"pt": "Sugerir uma ideia ou plano.",
+"de": "Eine Idee oder einen Plan vorbringen.",
+"ru": "Предлагать идею или план.",
+"uk": "Пропонувати ідею чи план."
+},
+"e": "🙋",
+"c": "communication"
+},
+{
+"id": "b2-set-off",
+"w": "set off",
+"ipa": "ˌset ˈɔf",
+"pos": "pv",
+"lvl": "B2",
+"def": "To start a journey.",
+"ex": "We set off early in the morning.",
+"m": {
+"tr": "yola çıkmak",
+"es": "ponerse en camino",
+"pt": "partir (viagem)",
+"de": "aufbrechen",
+"ru": "отправляться в путь",
+"uk": "вирушати в дорогу"
+},
+"d": {
+"tr": "Bir yolculuğa başlamak.",
+"es": "Empezar un viaje.",
+"pt": "Começar uma viagem.",
+"de": "Eine Reise beginnen.",
+"ru": "Начинать путешествие.",
+"uk": "Починати подорож."
+},
+"e": "🚀",
+"c": "travel"
+},
+{
+"id": "b2-call-off",
+"w": "call off",
+"ipa": "ˌkɔl ˈɔf",
+"pos": "pv",
+"lvl": "B2",
+"def": "To decide that a planned event will not happen.",
+"ex": "They had to call off the match because of rain.",
+"m": {
+"tr": "iptal etmek (etkinlik)",
+"es": "suspender",
+"pt": "cancelar (evento)",
+"de": "absagen",
+"ru": "отменять (мероприятие)",
+"uk": "скасовувати (захід)"
+},
+"d": {
+"tr": "Planlanan bir etkinliğin olmayacağına karar vermek.",
+"es": "Decidir que un evento previsto no se hará.",
+"pt": "Decidir que um evento planejado não vai acontecer.",
+"de": "Beschließen, dass etwas nicht stattfindet.",
+"ru": "Решать, что событие не состоится.",
+"uk": "Вирішувати, що подія не відбудеться."
+},
+"e": "❎",
+"c": "problems"
+},
+{
+"id": "b2-hold-up",
+"w": "hold up",
+"ipa": "ˌhoʊld ˈʌp",
+"pos": "pv",
+"lvl": "B2",
+"def": "To make someone or something late.",
+"ex": "Accidents often hold up traffic here.",
+"m": {
+"tr": "geciktirmek",
+"es": "retrasar",
+"pt": "atrasar",
+"de": "aufhalten",
+"ru": "задерживать",
+"uk": "затримувати"
+},
+"d": {
+"tr": "Birini ya da bir şeyi geciktirmek.",
+"es": "Hacer que alguien o algo llegue tarde.",
+"pt": "Fazer alguém ou algo se atrasar.",
+"de": "Jemanden oder etwas verzögern.",
+"ru": "Вызывать опоздание.",
+"uk": "Спричиняти запізнення."
+},
+"e": "🚧",
+"c": "problems"
+},
+{
+"id": "b2-keep-up-with",
+"w": "keep up with",
+"ipa": "ˌkip ˈʌp wɪð",
+"pos": "pv",
+"lvl": "B2",
+"def": "To move or learn at the same speed as others.",
+"ex": "It's hard to keep up with the class.",
+"m": {
+"tr": "yetişmek, ayak uydurmak",
+"es": "seguir el ritmo de",
+"pt": "acompanhar",
+"de": "mithalten mit",
+"ru": "поспевать за",
+"uk": "встигати за"
+},
+"d": {
+"tr": "Başkalarıyla aynı hızda ilerlemek ya da öğrenmek.",
+"es": "Avanzar o aprender al mismo ritmo que otros.",
+"pt": "Acompanhar o ritmo dos outros.",
+"de": "Im gleichen Tempo wie andere mitkommen.",
+"ru": "Двигаться или учиться в том же темпе.",
+"uk": "Рухатися чи вчитися в тому ж темпі."
+},
+"e": "🏃‍♂️",
+"c": "goals"
+},
+{
+"id": "b2-fall-behind",
+"w": "fall behind",
+"ipa": "ˌfɔl bɪˈhaɪnd",
+"pos": "pv",
+"lvl": "B2",
+"def": "To do less than you should and be late.",
+"ex": "If you miss classes, you'll fall behind.",
+"m": {
+"tr": "geride kalmak",
+"es": "quedarse atrás",
+"pt": "ficar para trás",
+"de": "zurückfallen",
+"ru": "отставать",
+"uk": "відставати"
+},
+"d": {
+"tr": "Yapman gerekenden az yapıp geride kalmak.",
+"es": "Hacer menos de lo debido y retrasarse.",
+"pt": "Fazer menos que o devido e se atrasar.",
+"de": "Weniger schaffen als nötig und zurückbleiben.",
+"ru": "Не успевать и отставать.",
+"uk": "Не встигати й відставати."
+},
+"e": "🐌",
+"c": "problems"
+},
+{
+"id": "b2-look-down-on",
+"w": "look down on",
+"ipa": "ˌlʊk ˈdaʊn ɑn",
+"pos": "pv",
+"lvl": "B2",
+"def": "To think you are better than someone.",
+"ex": "Don't look down on people with less money.",
+"m": {
+"tr": "küçümsemek",
+"es": "menospreciar",
+"pt": "desprezar",
+"de": "herabsehen auf",
+"ru": "смотреть свысока на",
+"uk": "дивитися зверхньо на"
+},
+"d": {
+"tr": "Birinden daha iyi olduğunu düşünmek.",
+"es": "Creerse mejor que alguien.",
+"pt": "Achar-se melhor que alguém.",
+"de": "Sich für besser halten als jemand.",
+"ru": "Считать себя лучше кого-то.",
+"uk": "Вважати себе кращим за когось."
+},
+"e": "🧐",
+"c": "people"
+},
+{
+"id": "b2-stand-out",
+"w": "stand out",
+"ipa": "ˌstænd ˈaʊt",
+"pos": "pv",
+"lvl": "B2",
+"def": "To be easy to see or better than others.",
+"ex": "Her bright coat makes her stand out.",
+"m": {
+"tr": "göze çarpmak",
+"es": "destacar",
+"pt": "destacar-se",
+"de": "herausstechen",
+"ru": "выделяться",
+"uk": "вирізнятися"
+},
+"d": {
+"tr": "Kolay görülmek ya da diğerlerinden iyi olmak.",
+"es": "Ser fácil de ver o mejor que otros.",
+"pt": "Ser fácil de ver ou melhor que os outros.",
+"de": "Leicht zu sehen oder besser sein.",
+"ru": "Быть заметным или лучше других.",
+"uk": "Бути помітним чи кращим за інших."
+},
+"e": "🌟",
+"c": "describing"
 }
 ]

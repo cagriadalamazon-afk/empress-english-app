@@ -52,6 +52,14 @@ extension WordCategory {
         case .problems: [.b2, .c1]
         case .thinking: [.b2, .c1]
         case .work: [.b2, .c1]
+        case .bizMeetings: [.b1]
+        case .bizEmails: [.b1]
+        case .bizPresentations: [.b2]
+        case .bizMarketing: [.b2]
+        case .bizSales: [.b2]
+        case .bizManagement: [.b2]
+        case .bizFinance: [.c1]
+        case .bizNegotiation: [.c1]
         default: Set(WordLevel.allCases)
         }
     }

@@ -4,6 +4,14 @@
 "cat.atSchool" = "At school";
 "cat.bank" = "At the bank";
 "cat.bills" = "Bills and utilities";
+"cat.bizEmails" = "Emails & calls";
+"cat.bizFinance" = "Finance";
+"cat.bizManagement" = "Management & HR";
+"cat.bizMarketing" = "Marketing";
+"cat.bizMeetings" = "Meetings";
+"cat.bizNegotiation" = "Negotiation & contracts";
+"cat.bizPresentations" = "Presentations";
+"cat.bizSales" = "Sales & customers";
 "cat.body" = "Body";
 "cat.calendar" = "Days & months";
 "cat.city" = "City";
@@ -141,6 +149,7 @@
 "say.tryAgain" = "Listen and try again";
 "say.unavailable" = "Speech recognition is not available right now. Check your internet connection.";
 "section.adjectives" = "Adjectives";
+"section.business" = "Business English";
 "section.emptyLevel" = "No words at this level yet. Try another level.";
 "section.everyday" = "Everyday English";
 "section.phrasal" = "Phrasal verbs";

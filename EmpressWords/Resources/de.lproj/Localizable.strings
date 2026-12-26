@@ -4,6 +4,14 @@
 "cat.atSchool" = "In der Schule";
 "cat.bank" = "In der Bank";
 "cat.bills" = "Rechnungen & Nebenkosten";
+"cat.bizEmails" = "E-Mails & Anrufe";
+"cat.bizFinance" = "Finanzen";
+"cat.bizManagement" = "Management & Personal";
+"cat.bizMarketing" = "Marketing";
+"cat.bizMeetings" = "Meetings";
+"cat.bizNegotiation" = "Verhandlung & Verträge";
+"cat.bizPresentations" = "Präsentationen";
+"cat.bizSales" = "Vertrieb & Kunden";
 "cat.body" = "Körper";
 "cat.calendar" = "Tage & Monate";
 "cat.city" = "Stadt";
@@ -141,6 +149,7 @@
 "say.tryAgain" = "Hör zu und versuch es noch mal";
 "say.unavailable" = "Spracherkennung ist gerade nicht verfügbar. Prüfe deine Internetverbindung.";
 "section.adjectives" = "Adjektive";
+"section.business" = "Business-Englisch";
 "section.emptyLevel" = "Auf diesem Niveau gibt es noch keine Wörter. Wähle ein anderes.";
 "section.everyday" = "Alltagsenglisch";
 "section.phrasal" = "Phrasal Verbs";
