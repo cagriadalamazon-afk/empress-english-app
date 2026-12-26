@@ -51676,5 +51676,1490 @@
 },
 "e": "🥟",
 "c": "hospitality"
+},
+{
+"id": "b1-co-pilot",
+"w": "co-pilot",
+"ipa": "ˈkoʊˌpaɪ.lət",
+"pos": "n",
+"lvl": "B1",
+"def": "The second pilot who helps the captain.",
+"ex": "The co-pilot checked the instruments.",
+"m": {
+"tr": "yardımcı pilot",
+"es": "copiloto",
+"pt": "copiloto",
+"de": "Kopilot",
+"ru": "второй пилот",
+"uk": "другий пілот"
+},
+"d": {
+"tr": "Kaptana yardım eden ikinci pilot.",
+"es": "Segundo piloto que ayuda al capitán.",
+"pt": "Segundo piloto que ajuda o comandante.",
+"de": "Zweiter Pilot.",
+"ru": "Помощник командира.",
+"uk": "Помічник командира."
+},
+"e": "👨‍✈️",
+"c": "aviation"
+},
+{
+"id": "b1-cabin-crew",
+"w": "cabin crew",
+"ipa": "ˈkæb.ɪn kru",
+"pos": "n",
+"lvl": "B1",
+"def": "The people who look after passengers on a plane.",
+"ex": "The cabin crew served drinks.",
+"m": {
+"tr": "kabin ekibi",
+"es": "tripulación de cabina",
+"pt": "tripulação de cabine",
+"de": "Kabinenpersonal",
+"ru": "бортпроводники",
+"uk": "бортпровідники"
+},
+"d": {
+"tr": "Uçakta yolculara bakan kişiler.",
+"es": "Personal que atiende en el avión.",
+"pt": "Pessoal que atende no avião.",
+"de": "Personal für Passagiere.",
+"ru": "Персонал для пассажиров.",
+"uk": "Персонал для пасажирів."
+},
+"e": "👩‍✈️",
+"c": "aviation"
+},
+{
+"id": "b1-cockpit",
+"w": "cockpit",
+"ipa": "ˈkɑk.pɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "The front part of a plane where pilots sit.",
+"ex": "Passengers cannot enter the cockpit.",
+"m": {
+"tr": "kokpit (pilot kabini)",
+"es": "cabina de mando",
+"pt": "cabine de pilotagem",
+"de": "Cockpit",
+"ru": "кабина пилота",
+"uk": "кабіна пілота"
+},
+"d": {
+"tr": "Uçağın pilotların oturduğu ön kısmı.",
+"es": "Parte delantera donde van los pilotos.",
+"pt": "Parte da frente onde vão os pilotos.",
+"de": "Platz der Piloten.",
+"ru": "Место пилотов.",
+"uk": "Місце пілотів."
+},
+"e": "🛩️",
+"c": "aviation"
+},
+{
+"id": "b1-overhead-locker",
+"w": "overhead locker",
+"ipa": "ˌoʊ.vər.hɛd ˈlɑk.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A space above the seats for bags.",
+"ex": "Put your bag in the overhead locker.",
+"m": {
+"tr": "bagaj dolabı (koltuk üstü)",
+"es": "compartimento superior",
+"pt": "compartimento superior",
+"de": "Gepäckfach",
+"ru": "верхний отсек для багажа",
+"uk": "верхній відсік для багажу"
+},
+"d": {
+"tr": "Koltukların üstündeki çanta yeri.",
+"es": "Hueco para maletas encima de los asientos.",
+"pt": "Espaço para malas acima dos lugares.",
+"de": "Fach über den Sitzen.",
+"ru": "Место для сумок над креслами.",
+"uk": "Місце для сумок над кріслами."
+},
+"e": "🧳",
+"c": "aviation"
+},
+{
+"id": "b1-checked-baggage",
+"w": "checked baggage",
+"ipa": "ˌtʃɛkt ˈbæɡ.ɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "Bags that travel under the plane.",
+"ex": "Checked baggage costs extra.",
+"m": {
+"tr": "teslim edilen bagaj",
+"es": "equipaje facturado",
+"pt": "bagagem de porão",
+"de": "aufgegebenes Gepäck",
+"ru": "багаж (сдаваемый)",
+"uk": "багаж (зданий)"
+},
+"d": {
+"tr": "Uçağın altında giden çantalar.",
+"es": "Maletas que van en la bodega.",
+"pt": "Malas que vão no porão.",
+"de": "Koffer im Frachtraum.",
+"ru": "Чемоданы в багажном отсеке.",
+"uk": "Валізи в багажному відсіку."
+},
+"e": "🧳",
+"c": "aviation"
+},
+{
+"id": "b1-baggage-claim",
+"w": "baggage claim",
+"ipa": "ˈbæɡ.ɪdʒ kleɪm",
+"pos": "n",
+"lvl": "B1",
+"def": "The place where you collect your bags.",
+"ex": "Meet me at baggage claim.",
+"m": {
+"tr": "bagaj teslim alanı",
+"es": "recogida de equipaje",
+"pt": "recolha de bagagem",
+"de": "Gepäckausgabe",
+"ru": "выдача багажа",
+"uk": "видача багажу"
+},
+"d": {
+"tr": "Çantalarını aldığın yer.",
+"es": "Lugar para recoger maletas.",
+"pt": "Lugar para recolher malas.",
+"de": "Ort zum Kofferabholen.",
+"ru": "Место получения багажа.",
+"uk": "Місце отримання багажу."
+},
+"e": "🛄",
+"c": "aviation"
+},
+{
+"id": "b1-delayed",
+"w": "delayed",
+"ipa": "dɪˈleɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Late, not on time.",
+"ex": "Our flight is delayed by two hours.",
+"m": {
+"tr": "rötarlı",
+"es": "retrasado",
+"pt": "atrasado",
+"de": "verspätet",
+"ru": "задержанный",
+"uk": "затриманий"
+},
+"d": {
+"tr": "Geç, zamanında değil.",
+"es": "Que llega tarde.",
+"pt": "Que chega tarde.",
+"de": "Später als geplant.",
+"ru": "Опаздывающий.",
+"uk": "Що запізнюється."
+},
+"e": "⏳",
+"c": "aviation"
+},
+{
+"id": "b1-cancelled",
+"w": "cancelled",
+"ipa": "ˈkæn.səld",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not going to happen.",
+"ex": "The flight was cancelled because of snow.",
+"m": {
+"tr": "iptal edilmiş",
+"es": "cancelado",
+"pt": "cancelado",
+"de": "annulliert",
+"ru": "отменённый",
+"uk": "скасований"
+},
+"d": {
+"tr": "Olmayacak olan.",
+"es": "Que no va a ocurrir.",
+"pt": "Que não vai acontecer.",
+"de": "Findet nicht statt.",
+"ru": "Не состоится.",
+"uk": "Не відбудеться."
+},
+"e": "❌",
+"c": "aviation"
+},
+{
+"id": "b1-connecting-flight",
+"w": "connecting flight",
+"ipa": "kəˌnɛk.tɪŋ ˈflaɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A second flight you take to reach your final city.",
+"ex": "I have a connecting flight in Istanbul.",
+"m": {
+"tr": "aktarmalı uçuş",
+"es": "vuelo de conexión",
+"pt": "voo de ligação",
+"de": "Anschlussflug",
+"ru": "стыковочный рейс",
+"uk": "пересадковий рейс"
+},
+"d": {
+"tr": "Son şehrine ulaşmak için aldığın ikinci uçuş.",
+"es": "Segundo vuelo para llegar al destino.",
+"pt": "Segundo voo para chegar ao destino.",
+"de": "Zweiter Flug zum Ziel.",
+"ru": "Второй рейс до цели.",
+"uk": "Другий рейс до мети."
+},
+"e": "🔁",
+"c": "aviation"
+},
+{
+"id": "b1-direct-flight",
+"w": "direct flight",
+"ipa": "dəˌrɛkt ˈflaɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A flight with no stops.",
+"ex": "Is there a direct flight to London?",
+"m": {
+"tr": "direkt uçuş",
+"es": "vuelo directo",
+"pt": "voo direto",
+"de": "Direktflug",
+"ru": "прямой рейс",
+"uk": "прямий рейс"
+},
+"d": {
+"tr": "Hiç durmayan uçuş.",
+"es": "Vuelo sin paradas.",
+"pt": "Voo sem paragens.",
+"de": "Flug ohne Halt.",
+"ru": "Рейс без посадок.",
+"uk": "Рейс без посадок."
+},
+"e": "➡️",
+"c": "aviation"
+},
+{
+"id": "b1-turbulence",
+"w": "turbulence",
+"ipa": "ˈtɜr.bjə.ləns",
+"pos": "n",
+"lvl": "B1",
+"def": "Sudden rough movement of a plane in the air.",
+"ex": "Fasten your seatbelt during turbulence.",
+"m": {
+"tr": "türbülans",
+"es": "turbulencia",
+"pt": "turbulência",
+"de": "Turbulenzen",
+"ru": "турбулентность",
+"uk": "турбулентність"
+},
+"d": {
+"tr": "Uçağın havadaki ani sarsıntısı.",
+"es": "Movimientos bruscos del avión.",
+"pt": "Movimentos bruscos do avião.",
+"de": "Schütteln des Flugzeugs.",
+"ru": "Тряска самолёта.",
+"uk": "Трясіння літака."
+},
+"e": "🌪️",
+"c": "aviation"
+},
+{
+"id": "b1-seatbelt",
+"w": "seatbelt",
+"ipa": "ˈsit.bɛlt",
+"pos": "n",
+"lvl": "B1",
+"def": "A belt that holds you in your seat.",
+"ex": "Keep your seatbelt fastened.",
+"m": {
+"tr": "emniyet kemeri",
+"es": "cinturón de seguridad",
+"pt": "cinto de segurança",
+"de": "Sicherheitsgurt",
+"ru": "ремень безопасности",
+"uk": "пасок безпеки"
+},
+"d": {
+"tr": "Seni koltuğunda tutan kemer.",
+"es": "Cinturón que te sujeta al asiento.",
+"pt": "Cinto que te prende ao lugar.",
+"de": "Gurt im Sitz.",
+"ru": "Ремень на сиденье.",
+"uk": "Пасок на сидінні."
+},
+"e": "💺",
+"c": "aviation"
+},
+{
+"id": "b1-life-jacket",
+"w": "life jacket",
+"ipa": "ˈlaɪf ˌdʒæk.ɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A jacket that keeps you floating in water.",
+"ex": "Your life jacket is under your seat.",
+"m": {
+"tr": "can yeleği",
+"es": "chaleco salvavidas",
+"pt": "colete salva-vidas",
+"de": "Schwimmweste",
+"ru": "спасательный жилет",
+"uk": "рятувальний жилет"
+},
+"d": {
+"tr": "Seni suda yüzdüren yelek.",
+"es": "Chaleco que te hace flotar.",
+"pt": "Colete que te faz flutuar.",
+"de": "Weste zum Schwimmen.",
+"ru": "Жилет, держащий на воде.",
+"uk": "Жилет, що тримає на воді."
+},
+"e": "🦺",
+"c": "aviation"
+},
+{
+"id": "b1-oxygen-mask",
+"w": "oxygen mask",
+"ipa": "ˈɑk.sɪ.dʒən mæsk",
+"pos": "n",
+"lvl": "B1",
+"def": "A mask that gives you air to breathe.",
+"ex": "Put on your own oxygen mask first.",
+"m": {
+"tr": "oksijen maskesi",
+"es": "mascarilla de oxígeno",
+"pt": "máscara de oxigénio",
+"de": "Sauerstoffmaske",
+"ru": "кислородная маска",
+"uk": "киснева маска"
+},
+"d": {
+"tr": "Solumak için hava veren maske.",
+"es": "Máscara que da aire.",
+"pt": "Máscara que dá ar.",
+"de": "Maske mit Atemluft.",
+"ru": "Маска с воздухом.",
+"uk": "Маска з повітрям."
+},
+"e": "😷",
+"c": "aviation"
+},
+{
+"id": "b1-control-tower",
+"w": "control tower",
+"ipa": "kənˈtroʊl ˌtaʊ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A tall building where planes are directed.",
+"ex": "The pilot called the control tower.",
+"m": {
+"tr": "kontrol kulesi",
+"es": "torre de control",
+"pt": "torre de controlo",
+"de": "Kontrollturm (Tower)",
+"ru": "диспетчерская вышка",
+"uk": "диспетчерська вежа"
+},
+"d": {
+"tr": "Uçakların yönlendirildiği yüksek bina.",
+"es": "Edificio desde donde se guían aviones.",
+"pt": "Edifício de onde se guiam aviões.",
+"de": "Turm zur Flugsteuerung.",
+"ru": "Здание для управления полётами.",
+"uk": "Будівля для керування польотами."
+},
+"e": "🗼",
+"c": "aviation"
+},
+{
+"id": "b1-flight-number",
+"w": "flight number",
+"ipa": "ˈflaɪt ˌnʌm.bər",
+"pos": "n",
+"lvl": "B1",
+"def": "The code of a flight, like TK1234.",
+"ex": "What is your flight number?",
+"m": {
+"tr": "uçuş numarası",
+"es": "número de vuelo",
+"pt": "número do voo",
+"de": "Flugnummer",
+"ru": "номер рейса",
+"uk": "номер рейсу"
+},
+"d": {
+"tr": "TK1234 gibi bir uçuşun kodu.",
+"es": "Código de un vuelo.",
+"pt": "Código de um voo.",
+"de": "Code eines Flugs.",
+"ru": "Код рейса.",
+"uk": "Код рейсу."
+},
+"e": "🔢",
+"c": "aviation"
+},
+{
+"id": "b1-boarding-time",
+"w": "boarding time",
+"ipa": "ˈbɔr.dɪŋ taɪm",
+"pos": "n",
+"lvl": "B1",
+"def": "The time you can get on the plane.",
+"ex": "Boarding time is 9:30.",
+"m": {
+"tr": "biniş saati",
+"es": "hora de embarque",
+"pt": "hora de embarque",
+"de": "Boardingzeit",
+"ru": "время посадки",
+"uk": "час посадки"
+},
+"d": {
+"tr": "Uçağa binebileceğin saat.",
+"es": "Hora de subir al avión.",
+"pt": "Hora de entrar no avião.",
+"de": "Zeit zum Einsteigen.",
+"ru": "Время входа в самолёт.",
+"uk": "Час входу до літака."
+},
+"e": "🕒",
+"c": "aviation"
+},
+{
+"id": "b1-final-call",
+"w": "final call",
+"ipa": "ˌfaɪ.nəl ˈkɔl",
+"pos": "n",
+"lvl": "B1",
+"def": "The last message telling passengers to board.",
+"ex": "This is the final call for flight 202.",
+"m": {
+"tr": "son çağrı",
+"es": "última llamada",
+"pt": "última chamada",
+"de": "letzter Aufruf",
+"ru": "последнее приглашение на посадку",
+"uk": "останнє запрошення на посадку"
+},
+"d": {
+"tr": "Yolculara binmelerini söyleyen son mesaj.",
+"es": "Último aviso para embarcar.",
+"pt": "Último aviso para embarcar.",
+"de": "Letzte Aufforderung.",
+"ru": "Последний вызов на борт.",
+"uk": "Останній виклик на борт."
+},
+"e": "📢",
+"c": "aviation"
+},
+{
+"id": "b1-economy-class",
+"w": "economy class",
+"ipa": "ɪˈkɑn.ə.mi klæs",
+"pos": "n",
+"lvl": "B1",
+"def": "The cheapest seats on a plane.",
+"ex": "We flew economy class.",
+"m": {
+"tr": "ekonomi sınıfı",
+"es": "clase turista",
+"pt": "classe económica",
+"de": "Economyclass",
+"ru": "эконом-класс",
+"uk": "економ-клас"
+},
+"d": {
+"tr": "Uçaktaki en ucuz koltuklar.",
+"es": "Asientos más baratos del avión.",
+"pt": "Lugares mais baratos do avião.",
+"de": "Günstigste Sitze.",
+"ru": "Самые дешёвые места.",
+"uk": "Найдешевші місця."
+},
+"e": "💺",
+"c": "aviation"
+},
+{
+"id": "b1-business-class",
+"w": "business class",
+"ipa": "ˈbɪz.nəs klæs",
+"pos": "n",
+"lvl": "B1",
+"def": "More comfortable, expensive seats on a plane.",
+"ex": "Business class has bigger seats.",
+"m": {
+"tr": "business sınıfı",
+"es": "clase business",
+"pt": "classe executiva",
+"de": "Businessclass",
+"ru": "бизнес-класс",
+"uk": "бізнес-клас"
+},
+"d": {
+"tr": "Uçakta daha rahat, pahalı koltuklar.",
+"es": "Asientos caros y cómodos.",
+"pt": "Lugares caros e confortáveis.",
+"de": "Bequeme teure Sitze.",
+"ru": "Удобные дорогие места.",
+"uk": "Зручні дорогі місця."
+},
+"e": "🥂",
+"c": "aviation"
+},
+{
+"id": "b1-first-class",
+"w": "first class",
+"ipa": "ˌfɜrst ˈklæs",
+"pos": "n",
+"lvl": "B1",
+"def": "The best and most expensive seats.",
+"ex": "She always flies first class.",
+"m": {
+"tr": "birinci sınıf",
+"es": "primera clase",
+"pt": "primeira classe",
+"de": "erste Klasse",
+"ru": "первый класс",
+"uk": "перший клас"
+},
+"d": {
+"tr": "En iyi ve en pahalı koltuklar.",
+"es": "Los asientos mejores y más caros.",
+"pt": "Os lugares melhores e mais caros.",
+"de": "Beste, teuerste Sitze.",
+"ru": "Лучшие и самые дорогие места.",
+"uk": "Найкращі й найдорожчі місця."
+},
+"e": "👑",
+"c": "aviation"
+},
+{
+"id": "b1-check-in-desk",
+"w": "check-in desk",
+"ipa": "ˈtʃɛk.ɪn dɛsk",
+"pos": "n",
+"lvl": "B1",
+"def": "Where you show your ticket and leave bags.",
+"ex": "Go to the check-in desk first.",
+"m": {
+"tr": "check-in bankosu",
+"es": "mostrador de facturación",
+"pt": "balcão de check-in",
+"de": "Check-in-Schalter",
+"ru": "стойка регистрации (в аэропорту)",
+"uk": "стійка реєстрації (в аеропорту)"
+},
+"d": {
+"tr": "Biletini gösterip çantanı bıraktığın yer.",
+"es": "Donde dejas maletas y muestras billete.",
+"pt": "Onde deixas malas e mostras o bilhete.",
+"de": "Schalter für Gepäck.",
+"ru": "Место сдачи багажа.",
+"uk": "Місце здачі багажу."
+},
+"e": "🧾",
+"c": "aviation"
+},
+{
+"id": "b1-online-check-in",
+"w": "online check-in",
+"ipa": "ˌɑn.laɪn ˈtʃɛk.ɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "Checking in for a flight on the internet.",
+"ex": "Online check-in opens 24 hours before.",
+"m": {
+"tr": "çevrimiçi check-in",
+"es": "facturación en línea",
+"pt": "check-in online",
+"de": "Online-Check-in",
+"ru": "онлайн-регистрация",
+"uk": "онлайн-реєстрація"
+},
+"d": {
+"tr": "Uçuşa internetten kayıt olma.",
+"es": "Registrarse para el vuelo por internet.",
+"pt": "Fazer o check-in na internet.",
+"de": "Im Internet einchecken.",
+"ru": "Регистрация на рейс в сети.",
+"uk": "Реєстрація на рейс у мережі."
+},
+"e": "📲",
+"c": "aviation"
+},
+{
+"id": "b1-e-ticket",
+"w": "e-ticket",
+"ipa": "ˈi.tɪk.ɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A ticket you get by email or app.",
+"ex": "Show your e-ticket on your phone.",
+"m": {
+"tr": "elektronik bilet",
+"es": "billete electrónico",
+"pt": "bilhete eletrónico",
+"de": "E-Ticket",
+"ru": "электронный билет",
+"uk": "електронний квиток"
+},
+"d": {
+"tr": "E-posta ya da uygulamayla aldığın bilet.",
+"es": "Billete que recibes por correo.",
+"pt": "Bilhete que recebes por email.",
+"de": "Ticket per E-Mail.",
+"ru": "Билет по почте.",
+"uk": "Квиток на пошту."
+},
+"e": "📧",
+"c": "aviation"
+},
+{
+"id": "b1-frequent-flyer",
+"w": "frequent flyer",
+"ipa": "ˌfri.kwənt ˈflaɪ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who flies often and gets rewards.",
+"ex": "Join the frequent flyer program.",
+"m": {
+"tr": "sık uçan yolcu",
+"es": "viajero frecuente",
+"pt": "passageiro frequente",
+"de": "Vielflieger",
+"ru": "часто летающий пассажир",
+"uk": "часто літаючий пасажир"
+},
+"d": {
+"tr": "Sık uçan ve ödül alan kişi.",
+"es": "Persona que vuela mucho.",
+"pt": "Pessoa que voa muito.",
+"de": "Wer oft fliegt.",
+"ru": "Тот, кто часто летает.",
+"uk": "Той, хто часто літає."
+},
+"e": "✈️",
+"c": "aviation"
+},
+{
+"id": "b1-jet",
+"w": "jet",
+"ipa": "dʒɛt",
+"pos": "n",
+"lvl": "B1",
+"def": "A fast plane with jet engines.",
+"ex": "A private jet landed.",
+"m": {
+"tr": "jet (uçak)",
+"es": "avión a reacción",
+"pt": "jato",
+"de": "Jet (Düsenflugzeug)",
+"ru": "реактивный самолёт",
+"uk": "реактивний літак"
+},
+"d": {
+"tr": "Jet motorlu hızlı uçak.",
+"es": "Avión rápido a reacción.",
+"pt": "Avião rápido a jato.",
+"de": "Schnelles Düsenflugzeug.",
+"ru": "Быстрый реактивный самолёт.",
+"uk": "Швидкий реактивний літак."
+},
+"e": "🛫",
+"c": "aviation"
+},
+{
+"id": "b1-propeller",
+"w": "propeller",
+"ipa": "prəˈpɛl.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "Turning blades that move a plane or boat.",
+"ex": "Small planes have a propeller.",
+"m": {
+"tr": "pervane",
+"es": "hélice",
+"pt": "hélice",
+"de": "Propeller",
+"ru": "пропеллер (винт)",
+"uk": "пропелер (гвинт)"
+},
+"d": {
+"tr": "Uçağı ya da tekneyi hareket ettiren dönen kanatlar.",
+"es": "Aspas que giran y mueven el avión.",
+"pt": "Pás que giram e movem o avião.",
+"de": "Drehende Flügel.",
+"ru": "Вращающиеся лопасти.",
+"uk": "Обертові лопаті."
+},
+"e": "🌀",
+"c": "aviation"
+},
+{
+"id": "b1-truck-driver",
+"w": "truck driver",
+"ipa": "ˈtrʌk ˌdraɪ.vər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is driving a truck.",
+"ex": "He has been a truck driver for ten years.",
+"m": {
+"tr": "kamyon şoförü",
+"es": "camionero",
+"pt": "camionista",
+"de": "Lkw-Fahrer",
+"ru": "водитель грузовика",
+"uk": "водій вантажівки"
+},
+"d": {
+"tr": "İşi kamyon sürmek olan kişi.",
+"es": "Persona que conduce camiones.",
+"pt": "Pessoa que conduz camiões.",
+"de": "Wer Lkw fährt.",
+"ru": "Тот, кто водит грузовик.",
+"uk": "Той, хто водить вантажівку."
+},
+"e": "🚚",
+"c": "trucking"
+},
+{
+"id": "b1-trucker",
+"w": "trucker",
+"ipa": "ˈtrʌk.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A truck driver (informal, US).",
+"ex": "Truckers often eat at truck stops.",
+"m": {
+"tr": "kamyoncu",
+"es": "camionero (coloquial)",
+"pt": "camionista (informal)",
+"de": "Trucker",
+"ru": "дальнобойщик",
+"uk": "далекобійник"
+},
+"d": {
+"tr": "Kamyon şoförü, gündelik dilde.",
+"es": "Camionero, de forma coloquial.",
+"pt": "Camionista, de forma informal.",
+"de": "Umgangssprachlich: Lkw-Fahrer.",
+"ru": "Водитель грузовика (разг.).",
+"uk": "Водій вантажівки (розм.)."
+},
+"e": "🧢",
+"c": "trucking"
+},
+{
+"id": "b1-semi-truck",
+"w": "semi-truck",
+"ipa": "ˈsɛm.i trʌk",
+"pos": "n",
+"lvl": "B1",
+"def": "A big truck with a cab and a long trailer.",
+"ex": "A semi-truck can carry 20 tons.",
+"m": {
+"tr": "tır",
+"es": "tráiler (camión articulado)",
+"pt": "camião TIR (semirreboque)",
+"de": "Sattelzug",
+"ru": "фура (седельный тягач)",
+"uk": "фура (сідловий тягач)"
+},
+"d": {
+"tr": "Kabinli ve uzun römorklu büyük kamyon.",
+"es": "Camión grande con remolque largo.",
+"pt": "Camião grande com reboque longo.",
+"de": "Großer Lkw mit Auflieger.",
+"ru": "Большой грузовик с прицепом.",
+"uk": "Велика вантажівка з причепом."
+},
+"e": "🚛",
+"c": "trucking"
+},
+{
+"id": "b1-cab",
+"w": "cab",
+"ipa": "kæb",
+"pos": "n",
+"lvl": "B1",
+"def": "The front part of a truck where the driver sits.",
+"ex": "He keeps his cab very clean.",
+"m": {
+"tr": "şoför kabini",
+"es": "cabina (del camión)",
+"pt": "cabine (do camião)",
+"de": "Fahrerhaus",
+"ru": "кабина (грузовика)",
+"uk": "кабіна (вантажівки)"
+},
+"d": {
+"tr": "Kamyonun şoförün oturduğu ön kısmı.",
+"es": "Parte delantera donde va el conductor.",
+"pt": "Parte da frente onde vai o condutor.",
+"de": "Vorderteil für den Fahrer.",
+"ru": "Передняя часть для водителя.",
+"uk": "Передня частина для водія."
+},
+"e": "🪟",
+"c": "trucking"
+},
+{
+"id": "b1-sleeper-cab",
+"w": "sleeper cab",
+"ipa": "ˈsli.pər kæb",
+"pos": "n",
+"lvl": "B1",
+"def": "A truck cab with a bed behind the seats.",
+"ex": "The sleeper cab has a small fridge.",
+"m": {
+"tr": "yataklı kabin",
+"es": "cabina con litera",
+"pt": "cabine-cama",
+"de": "Schlafkabine",
+"ru": "кабина со спальником",
+"uk": "кабіна зі спальником"
+},
+"d": {
+"tr": "Koltukların arkasında yatak olan kabin.",
+"es": "Cabina con cama detrás.",
+"pt": "Cabine com cama atrás.",
+"de": "Kabine mit Bett.",
+"ru": "Кабина с кроватью.",
+"uk": "Кабіна з ліжком."
+},
+"e": "🛏️",
+"c": "trucking"
+},
+{
+"id": "b1-cargo",
+"w": "cargo",
+"ipa": "ˈkɑr.ɡoʊ",
+"pos": "n",
+"lvl": "B1",
+"def": "Goods carried by a truck, ship or plane.",
+"ex": "The cargo was fruit and vegetables.",
+"m": {
+"tr": "kargo (yük)",
+"es": "carga (mercancía)",
+"pt": "carga (mercadoria)",
+"de": "Fracht (Ladung)",
+"ru": "груз",
+"uk": "вантаж"
+},
+"d": {
+"tr": "Kamyon, gemi ya da uçakla taşınan mallar.",
+"es": "Mercancía que se transporta.",
+"pt": "Mercadoria que se transporta.",
+"de": "Transportierte Ware.",
+"ru": "Перевозимый товар.",
+"uk": "Перевезений товар."
+},
+"e": "📦",
+"c": "trucking"
+},
+{
+"id": "b1-freight",
+"w": "freight",
+"ipa": "freɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "Goods moved by trucks or trains.",
+"ex": "They move freight across the country.",
+"m": {
+"tr": "navlun (taşınan mal)",
+"es": "mercancía (flete)",
+"pt": "frete (mercadoria)",
+"de": "Fracht (Güter)",
+"ru": "грузы (фрахт)",
+"uk": "вантажі (фрахт)"
+},
+"d": {
+"tr": "Kamyon ya da trenle taşınan mallar.",
+"es": "Bienes llevados en camión o tren.",
+"pt": "Bens levados em camião ou comboio.",
+"de": "Güter im Transport.",
+"ru": "Товары в перевозке.",
+"uk": "Товари в перевезенні."
+},
+"e": "🚛",
+"c": "trucking"
+},
+{
+"id": "b1-shipment",
+"w": "shipment",
+"ipa": "ˈʃɪp.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A group of goods sent together.",
+"ex": "The shipment arrives on Monday.",
+"m": {
+"tr": "sevkiyat",
+"es": "envío",
+"pt": "remessa",
+"de": "Lieferung (Sendung)",
+"ru": "партия груза",
+"uk": "партія вантажу"
+},
+"d": {
+"tr": "Birlikte gönderilen mallar.",
+"es": "Grupo de productos enviados juntos.",
+"pt": "Grupo de produtos enviados juntos.",
+"de": "Zusammen verschickte Waren.",
+"ru": "Товар, отправленный вместе.",
+"uk": "Товар, відправлений разом."
+},
+"e": "📦",
+"c": "trucking"
+},
+{
+"id": "b1-dispatcher",
+"w": "dispatcher",
+"ipa": "dɪˈspætʃ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "The person who plans drivers' routes and loads.",
+"ex": "Call the dispatcher if you are late.",
+"m": {
+"tr": "sevk sorumlusu (dispeçer)",
+"es": "despachador (operador)",
+"pt": "despachante (operador)",
+"de": "Disponent",
+"ru": "диспетчер (перевозок)",
+"uk": "диспетчер (перевезень)"
+},
+"d": {
+"tr": "Şoförlerin rota ve yüklerini planlayan kişi.",
+"es": "Persona que organiza rutas y cargas.",
+"pt": "Pessoa que organiza rotas e cargas.",
+"de": "Plant Touren und Ladungen.",
+"ru": "Планирует рейсы и грузы.",
+"uk": "Планує рейси та вантажі."
+},
+"e": "🎧",
+"c": "trucking"
+},
+{
+"id": "b1-rest-area",
+"w": "rest area",
+"ipa": "ˈrɛst ˌɛr.i.ə",
+"pos": "n",
+"lvl": "B1",
+"def": "A place by the highway to stop and rest.",
+"ex": "We stopped at a rest area.",
+"m": {
+"tr": "dinlenme tesisi",
+"es": "área de descanso",
+"pt": "área de serviço",
+"de": "Rastplatz",
+"ru": "зона отдыха (у трассы)",
+"uk": "зона відпочинку (біля траси)"
+},
+"d": {
+"tr": "Otoyol kenarında durup dinlenecek yer.",
+"es": "Sitio en la autopista para descansar.",
+"pt": "Sítio na autoestrada para descansar.",
+"de": "Platz zum Ausruhen.",
+"ru": "Место отдыха у трассы.",
+"uk": "Місце відпочинку біля траси."
+},
+"e": "🅿️",
+"c": "trucking"
+},
+{
+"id": "b1-truck-stop",
+"w": "truck stop",
+"ipa": "ˈtrʌk stɑp",
+"pos": "n",
+"lvl": "B1",
+"def": "A place with fuel, food and showers for truckers.",
+"ex": "There's a truck stop at the next exit.",
+"m": {
+"tr": "kamyon mola yeri",
+"es": "parada de camiones",
+"pt": "área para camionistas",
+"de": "Autohof",
+"ru": "стоянка для дальнобойщиков",
+"uk": "стоянка для далекобійників"
+},
+"d": {
+"tr": "Kamyoncular için yakıt, yemek ve duş yeri.",
+"es": "Lugar con gasolina y comida para camioneros.",
+"pt": "Lugar com combustível e comida para camionistas.",
+"de": "Raststätte für Lkw.",
+"ru": "Стоянка с едой и душем.",
+"uk": "Стоянка з їжею та душем."
+},
+"e": "⛽",
+"c": "trucking"
+},
+{
+"id": "b1-weigh-station",
+"w": "weigh station",
+"ipa": "ˈweɪ ˌsteɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A place where trucks are weighed.",
+"ex": "All trucks must enter the weigh station.",
+"m": {
+"tr": "tartı istasyonu (kantar)",
+"es": "báscula de pesaje",
+"pt": "estação de pesagem",
+"de": "Waage (Kontrollstelle)",
+"ru": "весовой пункт",
+"uk": "ваговий пункт"
+},
+"d": {
+"tr": "Kamyonların tartıldığı yer.",
+"es": "Lugar donde se pesan camiones.",
+"pt": "Lugar onde se pesam camiões.",
+"de": "Ort zum Wiegen.",
+"ru": "Пункт взвешивания.",
+"uk": "Пункт зважування."
+},
+"e": "⚖️",
+"c": "trucking"
+},
+{
+"id": "b1-toll-road",
+"w": "toll road",
+"ipa": "ˈtoʊl roʊd",
+"pos": "n",
+"lvl": "B1",
+"def": "A road you pay to use.",
+"ex": "We took the toll road to save time.",
+"m": {
+"tr": "paralı yol",
+"es": "carretera de peaje",
+"pt": "estrada com portagem",
+"de": "Mautstraße",
+"ru": "платная дорога",
+"uk": "платна дорога"
+},
+"d": {
+"tr": "Kullanmak için ödeme yaptığın yol.",
+"es": "Carretera que se paga.",
+"pt": "Estrada que se paga.",
+"de": "Straße mit Gebühr.",
+"ru": "Дорога за плату.",
+"uk": "Дорога за плату."
+},
+"e": "🛣️",
+"c": "trucking"
+},
+{
+"id": "b1-logbook",
+"w": "logbook",
+"ipa": "ˈlɔɡ.bʊk",
+"pos": "n",
+"lvl": "B1",
+"def": "A book where drivers write their hours.",
+"ex": "Keep your logbook up to date.",
+"m": {
+"tr": "sürüş defteri (seyir kaydı)",
+"es": "libro de registro",
+"pt": "livro de registo",
+"de": "Fahrtenbuch",
+"ru": "путевой журнал",
+"uk": "бортовий журнал"
+},
+"d": {
+"tr": "Şoförlerin saatlerini yazdığı defter.",
+"es": "Libro donde anotas tus horas.",
+"pt": "Livro onde registas as horas.",
+"de": "Buch für Fahrzeiten.",
+"ru": "Журнал часов работы.",
+"uk": "Журнал годин роботи."
+},
+"e": "📒",
+"c": "trucking"
+},
+{
+"id": "b1-brakes",
+"w": "brakes",
+"ipa": "breɪks",
+"pos": "n",
+"lvl": "B1",
+"def": "The parts that slow or stop a vehicle.",
+"ex": "Check the brakes every morning.",
+"m": {
+"tr": "frenler",
+"es": "frenos",
+"pt": "travões",
+"de": "Bremsen",
+"ru": "тормоза",
+"uk": "гальма"
+},
+"d": {
+"tr": "Aracı yavaşlatan ya da durduran parçalar.",
+"es": "Piezas que paran el vehículo.",
+"pt": "Peças que param o veículo.",
+"de": "Teile zum Anhalten.",
+"ru": "Детали для остановки.",
+"uk": "Деталі для зупинки."
+},
+"e": "🛑",
+"c": "trucking"
+},
+{
+"id": "b1-tire-pressure",
+"w": "tire pressure",
+"ipa": "ˈtaɪər ˌprɛʃ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "How much air is in a tire.",
+"ex": "Check the tire pressure before you go.",
+"m": {
+"tr": "lastik basıncı",
+"es": "presión de los neumáticos",
+"pt": "pressão dos pneus",
+"de": "Reifendruck",
+"ru": "давление в шинах",
+"uk": "тиск у шинах"
+},
+"d": {
+"tr": "Lastikteki hava miktarı.",
+"es": "Aire dentro del neumático.",
+"pt": "Ar dentro do pneu.",
+"de": "Luft im Reifen.",
+"ru": "Воздух в шине.",
+"uk": "Повітря в шині."
+},
+"e": "🛞",
+"c": "trucking"
+},
+{
+"id": "b1-gps",
+"w": "GPS",
+"ipa": "ˌdʒi.piˈɛs",
+"pos": "n",
+"lvl": "B1",
+"def": "A system that shows where you are and the way.",
+"ex": "Use a truck GPS to avoid low bridges.",
+"m": {
+"tr": "GPS (navigasyon)",
+"es": "GPS (navegador)",
+"pt": "GPS (navegador)",
+"de": "Navi (GPS)",
+"ru": "GPS-навигатор",
+"uk": "GPS-навігатор"
+},
+"d": {
+"tr": "Nerede olduğunu ve yolu gösteren sistem.",
+"es": "Sistema que muestra el camino.",
+"pt": "Sistema que mostra o caminho.",
+"de": "Zeigt Ort und Weg.",
+"ru": "Показывает место и путь.",
+"uk": "Показує місце і шлях."
+},
+"e": "🛰️",
+"c": "trucking"
+},
+{
+"id": "b1-fuel-card",
+"w": "fuel card",
+"ipa": "ˈfju.əl kɑrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A card for paying for fuel at work.",
+"ex": "Use the company fuel card.",
+"m": {
+"tr": "yakıt kartı",
+"es": "tarjeta de combustible",
+"pt": "cartão de combustível",
+"de": "Tankkarte",
+"ru": "топливная карта",
+"uk": "паливна картка"
+},
+"d": {
+"tr": "İş için yakıt ödeme kartı.",
+"es": "Tarjeta para pagar el combustible.",
+"pt": "Cartão para pagar combustível.",
+"de": "Karte zum Tanken.",
+"ru": "Карта для оплаты топлива.",
+"uk": "Картка для оплати пального."
+},
+"e": "💳",
+"c": "trucking"
+},
+{
+"id": "b1-diesel",
+"w": "diesel",
+"ipa": "ˈdi.zəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A heavy fuel used by trucks.",
+"ex": "Trucks run on diesel.",
+"m": {
+"tr": "dizel (mazot)",
+"es": "gasóleo (diésel)",
+"pt": "gasóleo",
+"de": "Diesel",
+"ru": "дизельное топливо",
+"uk": "дизельне пальне"
+},
+"d": {
+"tr": "Kamyonların kullandığı ağır yakıt.",
+"es": "Combustible pesado de camiones.",
+"pt": "Combustível pesado de camiões.",
+"de": "Treibstoff für Lkw.",
+"ru": "Топливо для грузовиков.",
+"uk": "Пальне для вантажівок."
+},
+"e": "⛽",
+"c": "trucking"
+},
+{
+"id": "b1-pallet",
+"w": "pallet",
+"ipa": "ˈpæl.ɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A flat wooden frame for carrying goods.",
+"ex": "The truck carries 26 pallets.",
+"m": {
+"tr": "palet",
+"es": "palé",
+"pt": "palete",
+"de": "Palette",
+"ru": "паллета (поддон)",
+"uk": "палета (піддон)"
+},
+"d": {
+"tr": "Mal taşımak için düz ahşap çerçeve.",
+"es": "Base de madera para cargar productos.",
+"pt": "Base de madeira para levar produtos.",
+"de": "Holzrahmen für Waren.",
+"ru": "Деревянный поддон для груза.",
+"uk": "Дерев'яний піддон для вантажу."
+},
+"e": "🪵",
+"c": "trucking"
+},
+{
+"id": "b1-loading-dock",
+"w": "loading dock",
+"ipa": "ˈloʊ.dɪŋ dɑk",
+"pos": "n",
+"lvl": "B1",
+"def": "A platform where trucks are loaded.",
+"ex": "Back the truck up to the loading dock.",
+"m": {
+"tr": "yükleme rampası",
+"es": "muelle de carga",
+"pt": "cais de carga",
+"de": "Laderampe",
+"ru": "погрузочная платформа (рампа)",
+"uk": "вантажна платформа (рампа)"
+},
+"d": {
+"tr": "Kamyonların yüklendiği platform.",
+"es": "Plataforma para cargar camiones.",
+"pt": "Plataforma para carregar camiões.",
+"de": "Rampe zum Beladen.",
+"ru": "Платформа для погрузки.",
+"uk": "Платформа для навантаження."
+},
+"e": "🏭",
+"c": "trucking"
+},
+{
+"id": "b1-pickup",
+"w": "pickup",
+"ipa": "ˈpɪk.ʌp",
+"pos": "n",
+"lvl": "B1",
+"def": "Collecting a load from a place.",
+"ex": "The pickup is at 6 a.m.",
+"m": {
+"tr": "yük alma (teslim alma)",
+"es": "recogida",
+"pt": "recolha",
+"de": "Abholung",
+"ru": "забор груза",
+"uk": "забирання вантажу"
+},
+"d": {
+"tr": "Bir yerden yük alma.",
+"es": "Recoger una carga.",
+"pt": "Recolher uma carga.",
+"de": "Ladung abholen.",
+"ru": "Получение груза.",
+"uk": "Отримання вантажу."
+},
+"e": "📥",
+"c": "trucking"
+},
+{
+"id": "b1-drop-off",
+"w": "drop-off",
+"ipa": "ˈdrɑp.ɔf",
+"pos": "n",
+"lvl": "B1",
+"def": "Leaving a load at a place.",
+"ex": "The drop-off is in Dallas.",
+"m": {
+"tr": "yük bırakma (teslim)",
+"es": "entrega (descarga)",
+"pt": "entrega (descarga)",
+"de": "Ablieferung",
+"ru": "доставка груза (сдача)",
+"uk": "доставка вантажу (здача)"
+},
+"d": {
+"tr": "Bir yere yük bırakma.",
+"es": "Dejar una carga.",
+"pt": "Deixar uma carga.",
+"de": "Ladung abgeben.",
+"ru": "Сдача груза.",
+"uk": "Здача вантажу."
+},
+"e": "📤",
+"c": "trucking"
+},
+{
+"id": "b1-on-schedule",
+"w": "on schedule",
+"ipa": "ˌɑn ˈskɛdʒ.ul",
+"pos": "adv",
+"lvl": "B1",
+"def": "At the planned time.",
+"ex": "We are on schedule for delivery.",
+"m": {
+"tr": "programa uygun (zamanında)",
+"es": "a tiempo (según lo previsto)",
+"pt": "dentro do horário",
+"de": "im Zeitplan",
+"ru": "по графику",
+"uk": "за графіком"
+},
+"d": {
+"tr": "Planlanan zamanda.",
+"es": "A la hora prevista.",
+"pt": "À hora prevista.",
+"de": "Zur geplanten Zeit.",
+"ru": "В запланированное время.",
+"uk": "У запланований час."
+},
+"e": "✅",
+"c": "trucking"
+},
+{
+"id": "b1-behind-schedule",
+"w": "behind schedule",
+"ipa": "bɪˌhaɪnd ˈskɛdʒ.ul",
+"pos": "adv",
+"lvl": "B1",
+"def": "Later than planned.",
+"ex": "The load is behind schedule.",
+"m": {
+"tr": "programın gerisinde",
+"es": "con retraso",
+"pt": "atrasado (em relação ao plano)",
+"de": "im Verzug",
+"ru": "с отставанием от графика",
+"uk": "із відставанням від графіка"
+},
+"d": {
+"tr": "Planlanandan geç.",
+"es": "Más tarde de lo previsto.",
+"pt": "Mais tarde do que previsto.",
+"de": "Später als geplant.",
+"ru": "Позже плана.",
+"uk": "Пізніше плану."
+},
+"e": "⏰",
+"c": "trucking"
+},
+{
+"id": "b1-mileage",
+"w": "mileage",
+"ipa": "ˈmaɪ.lɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "The number of miles driven.",
+"ex": "The truck has high mileage.",
+"m": {
+"tr": "kilometre (mil sayısı)",
+"es": "kilometraje",
+"pt": "quilometragem",
+"de": "Kilometerstand (Laufleistung)",
+"ru": "пробег",
+"uk": "пробіг"
+},
+"d": {
+"tr": "Sürülen mil sayısı.",
+"es": "Distancia recorrida.",
+"pt": "Distância percorrida.",
+"de": "Gefahrene Strecke.",
+"ru": "Пройденное расстояние.",
+"uk": "Пройдена відстань."
+},
+"e": "📏",
+"c": "trucking"
+},
+{
+"id": "b1-warehouse",
+"w": "warehouse",
+"ipa": "ˈwɛr.haʊs",
+"pos": "n",
+"lvl": "B1",
+"def": "A large building where goods are stored.",
+"ex": "We picked up the load at the warehouse.",
+"m": {
+"tr": "depo (antrepo)",
+"es": "almacén",
+"pt": "armazém",
+"de": "Lagerhaus",
+"ru": "склад",
+"uk": "склад"
+},
+"d": {
+"tr": "Malların saklandığı büyük bina.",
+"es": "Edificio donde se guardan productos.",
+"pt": "Edifício onde se guardam produtos.",
+"de": "Gebäude für Waren.",
+"ru": "Здание для хранения товаров.",
+"uk": "Будівля для зберігання товарів."
+},
+"e": "🏬",
+"c": "trucking"
+},
+{
+"id": "b1-long-haul",
+"w": "long-haul",
+"ipa": "ˌlɔŋˈhɔl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Over long distances.",
+"ex": "He is a long-haul driver.",
+"m": {
+"tr": "uzun yol",
+"es": "de larga distancia",
+"pt": "de longo curso",
+"de": "Fernverkehr-",
+"ru": "дальний (рейс)",
+"uk": "далекий (рейс)"
+},
+"d": {
+"tr": "Uzun mesafeli.",
+"es": "De largas distancias.",
+"pt": "De longas distâncias.",
+"de": "Über weite Strecken.",
+"ru": "На большие расстояния.",
+"uk": "На великі відстані."
+},
+"e": "🛣️",
+"c": "trucking"
 }
 ]

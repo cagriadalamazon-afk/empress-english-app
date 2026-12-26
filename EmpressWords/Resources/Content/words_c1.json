@@ -28645,5 +28645,1625 @@
 },
 "e": "🔄",
 "c": "hospitality"
+},
+{
+"id": "c1-airworthy",
+"w": "airworthy",
+"ipa": "ˈɛrˌwɜr.ði",
+"pos": "adj",
+"lvl": "C1",
+"def": "Safe to fly.",
+"ex": "The plane was declared airworthy.",
+"m": {
+"tr": "uçuşa elverişli",
+"es": "en condiciones de vuelo",
+"pt": "em condições de voo",
+"de": "lufttüchtig",
+"ru": "годный к полётам",
+"uk": "придатний до польотів"
+},
+"d": {
+"tr": "Uçmak için güvenli.",
+"es": "Seguro para volar.",
+"pt": "Seguro para voar.",
+"de": "Sicher zum Fliegen.",
+"ru": "Безопасный для полёта.",
+"uk": "Безпечний для польоту."
+},
+"e": "✅",
+"c": "aviation"
+},
+{
+"id": "c1-crash-landing",
+"w": "crash landing",
+"ipa": "ˈkræʃ ˌlæn.dɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "A landing where the plane is damaged.",
+"ex": "The pilot made a crash landing in a field.",
+"m": {
+"tr": "zorunlu sert iniş (gövde üstü)",
+"es": "aterrizaje forzoso",
+"pt": "aterragem forçada",
+"de": "Bruchlandung",
+"ru": "аварийная посадка (жёсткая)",
+"uk": "аварійне приземлення (жорстке)"
+},
+"d": {
+"tr": "Uçağın hasar gördüğü iniş.",
+"es": "Aterrizaje con daños.",
+"pt": "Aterragem com danos.",
+"de": "Landung mit Schaden.",
+"ru": "Посадка с повреждениями.",
+"uk": "Посадка з пошкодженнями."
+},
+"e": "💥",
+"c": "aviation"
+},
+{
+"id": "c1-flight-simulator",
+"w": "flight simulator",
+"ipa": "ˈflaɪt ˌsɪm.jə.leɪ.tər",
+"pos": "n",
+"lvl": "C1",
+"def": "A machine that copies flying for training.",
+"ex": "Pilots train in a flight simulator.",
+"m": {
+"tr": "uçuş simülatörü",
+"es": "simulador de vuelo",
+"pt": "simulador de voo",
+"de": "Flugsimulator",
+"ru": "авиатренажёр",
+"uk": "авіатренажер"
+},
+"d": {
+"tr": "Eğitim için uçmayı taklit eden makine.",
+"es": "Máquina que imita volar.",
+"pt": "Máquina que imita voar.",
+"de": "Nachbildung des Fliegens.",
+"ru": "Тренажёр для пилотов.",
+"uk": "Тренажер для пілотів."
+},
+"e": "🎮",
+"c": "aviation"
+},
+{
+"id": "c1-air-traffic-controller",
+"w": "air traffic controller",
+"ipa": "ˌɛr ˈtræf.ɪk kənˌtroʊ.lər",
+"pos": "n",
+"lvl": "C1",
+"def": "A person who guides planes from the ground.",
+"ex": "She works as an air traffic controller.",
+"m": {
+"tr": "hava trafik kontrolörü",
+"es": "controlador aéreo",
+"pt": "controlador de tráfego aéreo",
+"de": "Fluglotse",
+"ru": "авиадиспетчер",
+"uk": "авіадиспетчер"
+},
+"d": {
+"tr": "Uçakları yerden yönlendiren kişi.",
+"es": "Persona que guía aviones.",
+"pt": "Pessoa que guia aviões.",
+"de": "Leitet Flugzeuge.",
+"ru": "Тот, кто ведёт самолёты.",
+"uk": "Той, хто веде літаки."
+},
+"e": "🎧",
+"c": "aviation"
+},
+{
+"id": "c1-call-sign",
+"w": "call sign",
+"ipa": "ˈkɔl saɪn",
+"pos": "n",
+"lvl": "C1",
+"def": "The name a plane uses on the radio.",
+"ex": "The call sign was \"Turkish 52\".",
+"m": {
+"tr": "çağrı adı",
+"es": "indicativo",
+"pt": "indicativo de chamada",
+"de": "Rufzeichen",
+"ru": "позывной",
+"uk": "позивний"
+},
+"d": {
+"tr": "Uçağın telsizde kullandığı isim.",
+"es": "Nombre del avión en la radio.",
+"pt": "Nome do avião no rádio.",
+"de": "Funkname.",
+"ru": "Имя самолёта по радио.",
+"uk": "Ім'я літака по радіо."
+},
+"e": "📻",
+"c": "aviation"
+},
+{
+"id": "c1-transponder",
+"w": "transponder",
+"ipa": "trænˈspɑn.dər",
+"pos": "n",
+"lvl": "C1",
+"def": "A device that sends a plane's position.",
+"ex": "The transponder stopped working.",
+"m": {
+"tr": "transponder (sinyal cihazı)",
+"es": "transpondedor",
+"pt": "transponder",
+"de": "Transponder",
+"ru": "транспондер",
+"uk": "транспондер"
+},
+"d": {
+"tr": "Uçağın konumunu gönderen cihaz.",
+"es": "Aparato que envía la posición.",
+"pt": "Aparelho que envia a posição.",
+"de": "Sendet die Position.",
+"ru": "Передаёт положение самолёта.",
+"uk": "Передає положення літака."
+},
+"e": "📡",
+"c": "aviation"
+},
+{
+"id": "c1-altimeter",
+"w": "altimeter",
+"ipa": "ælˈtɪm.ə.tər",
+"pos": "n",
+"lvl": "C1",
+"def": "A tool that shows height.",
+"ex": "Check the altimeter before landing.",
+"m": {
+"tr": "altimetre",
+"es": "altímetro",
+"pt": "altímetro",
+"de": "Höhenmesser",
+"ru": "высотомер",
+"uk": "висотомір"
+},
+"d": {
+"tr": "Yüksekliği gösteren alet.",
+"es": "Aparato que mide la altura.",
+"pt": "Aparelho que mede a altura.",
+"de": "Zeigt die Höhe.",
+"ru": "Прибор высоты.",
+"uk": "Прилад висоти."
+},
+"e": "📏",
+"c": "aviation"
+},
+{
+"id": "c1-rudder",
+"w": "rudder",
+"ipa": "ˈrʌd.ər",
+"pos": "n",
+"lvl": "C1",
+"def": "A flat part at the back that turns a plane or boat.",
+"ex": "The pilot moved the rudder.",
+"m": {
+"tr": "dümen (kuyruk)",
+"es": "timón (de dirección)",
+"pt": "leme (de direção)",
+"de": "Seitenruder",
+"ru": "руль направления",
+"uk": "кермо напрямку"
+},
+"d": {
+"tr": "Uçağı ya da tekneyi döndüren arka parça.",
+"es": "Pieza trasera para girar.",
+"pt": "Peça traseira para virar.",
+"de": "Teil zum Lenken.",
+"ru": "Задняя деталь для поворота.",
+"uk": "Задня деталь для повороту."
+},
+"e": "🎛️",
+"c": "aviation"
+},
+{
+"id": "c1-aileron",
+"w": "aileron",
+"ipa": "ˈeɪ.lə.rɑn",
+"pos": "n",
+"lvl": "C1",
+"def": "A moving part on a wing that tilts the plane.",
+"ex": "The ailerons help the plane turn.",
+"m": {
+"tr": "kanatçık (eleron)",
+"es": "alerón",
+"pt": "aileron (aileron)",
+"de": "Querruder",
+"ru": "элерон",
+"uk": "елерон"
+},
+"d": {
+"tr": "Uçağı yatıran kanattaki hareketli parça.",
+"es": "Pieza del ala que inclina el avión.",
+"pt": "Peça da asa que inclina o avião.",
+"de": "Teil am Flügel.",
+"ru": "Подвижная часть крыла.",
+"uk": "Рухома частина крила."
+},
+"e": "🛩️",
+"c": "aviation"
+},
+{
+"id": "c1-flaps",
+"w": "flaps",
+"ipa": "flæps",
+"pos": "n",
+"lvl": "C1",
+"def": "Moving parts on wings used for landing.",
+"ex": "The pilot lowered the flaps.",
+"m": {
+"tr": "flaplar",
+"es": "flaps",
+"pt": "flaps",
+"de": "Landeklappen",
+"ru": "закрылки",
+"uk": "закрилки"
+},
+"d": {
+"tr": "İniş için kullanılan kanat parçaları.",
+"es": "Partes del ala para aterrizar.",
+"pt": "Partes da asa para aterrar.",
+"de": "Klappen zum Landen.",
+"ru": "Части крыла для посадки.",
+"uk": "Частини крила для посадки."
+},
+"e": "🪽",
+"c": "aviation"
+},
+{
+"id": "c1-thrust",
+"w": "thrust",
+"ipa": "θrʌst",
+"pos": "n",
+"lvl": "C1",
+"def": "The force that pushes a plane forward.",
+"ex": "The engines give more thrust.",
+"m": {
+"tr": "itki (itme gücü)",
+"es": "empuje",
+"pt": "propulsão (empuxo)",
+"de": "Schub",
+"ru": "тяга",
+"uk": "тяга"
+},
+"d": {
+"tr": "Uçağı ileri iten kuvvet.",
+"es": "Fuerza que empuja el avión.",
+"pt": "Força que empurra o avião.",
+"de": "Kraft nach vorn.",
+"ru": "Сила, толкающая вперёд.",
+"uk": "Сила, що штовхає вперед."
+},
+"e": "🚀",
+"c": "aviation"
+},
+{
+"id": "c1-air-pocket",
+"w": "air pocket",
+"ipa": "ˈɛr ˌpɑk.ɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "An area of air that makes a plane drop suddenly.",
+"ex": "We hit an air pocket.",
+"m": {
+"tr": "hava boşluğu",
+"es": "bache de aire",
+"pt": "poço de ar",
+"de": "Luftloch",
+"ru": "воздушная яма",
+"uk": "повітряна яма"
+},
+"d": {
+"tr": "Uçağın aniden düşmesine yol açan hava alanı.",
+"es": "Zona que hace caer el avión.",
+"pt": "Zona que faz cair o avião.",
+"de": "Bereich, wo man absackt.",
+"ru": "Место, где самолёт проваливается.",
+"uk": "Місце, де літак провалюється."
+},
+"e": "🕳️",
+"c": "aviation"
+},
+{
+"id": "c1-jet-stream",
+"w": "jet stream",
+"ipa": "ˈdʒɛt strim",
+"pos": "n",
+"lvl": "C1",
+"def": "A fast, strong wind high in the sky.",
+"ex": "The jet stream made the flight shorter.",
+"m": {
+"tr": "jet akımı",
+"es": "corriente en chorro",
+"pt": "corrente de jato",
+"de": "Jetstream",
+"ru": "струйное течение",
+"uk": "струменева течія"
+},
+"d": {
+"tr": "Gökyüzünde yüksekte hızlı, güçlü rüzgâr.",
+"es": "Viento fuerte en lo alto.",
+"pt": "Vento forte lá no alto.",
+"de": "Starker Höhenwind.",
+"ru": "Сильный ветер на высоте.",
+"uk": "Сильний вітер на висоті."
+},
+"e": "🌀",
+"c": "aviation"
+},
+{
+"id": "c1-wind-shear",
+"w": "wind shear",
+"ipa": "ˈwɪnd ʃɪr",
+"pos": "n",
+"lvl": "C1",
+"def": "A sudden change in wind speed or direction.",
+"ex": "Wind shear is dangerous during landing.",
+"m": {
+"tr": "rüzgâr kesmesi",
+"es": "cizalladura del viento",
+"pt": "tesoura de vento",
+"de": "Windscherung",
+"ru": "сдвиг ветра",
+"uk": "зсув вітру"
+},
+"d": {
+"tr": "Rüzgâr hızı ya da yönünde ani değişim.",
+"es": "Cambio brusco del viento.",
+"pt": "Mudança brusca do vento.",
+"de": "Plötzlicher Windwechsel.",
+"ru": "Резкая смена ветра.",
+"uk": "Різка зміна вітру."
+},
+"e": "🌪️",
+"c": "aviation"
+},
+{
+"id": "c1-instrument-landing-system",
+"w": "instrument landing system",
+"ipa": "ˈɪn.strə.mənt ˈlæn.dɪŋ ˌsɪs.təm",
+"pos": "n",
+"lvl": "C1",
+"def": "Radio signals that guide a plane to the runway.",
+"ex": "The instrument landing system helps in fog.",
+"m": {
+"tr": "aletli iniş sistemi (ILS)",
+"es": "sistema de aterrizaje por instrumentos",
+"pt": "sistema de aterragem por instrumentos",
+"de": "Instrumentenlandesystem",
+"ru": "система посадки по приборам",
+"uk": "система посадки за приладами"
+},
+"d": {
+"tr": "Uçağı piste yönlendiren radyo sinyalleri.",
+"es": "Señales que guían al avión a la pista.",
+"pt": "Sinais que guiam o avião à pista.",
+"de": "Funksignale zur Landebahn.",
+"ru": "Радиосигналы для посадки.",
+"uk": "Радіосигнали для посадки."
+},
+"e": "📡",
+"c": "aviation"
+},
+{
+"id": "c1-runway-incursion",
+"w": "runway incursion",
+"ipa": "ˈrʌn.weɪ ɪnˌkɜr.ʒən",
+"pos": "n",
+"lvl": "C1",
+"def": "When something enters a runway by mistake.",
+"ex": "The runway incursion caused a delay.",
+"m": {
+"tr": "pist ihlali",
+"es": "incursión en pista",
+"pt": "incursão na pista",
+"de": "Start- und Landebahnverletzung",
+"ru": "несанкционированный выезд на ВПП",
+"uk": "несанкціонований виїзд на ЗПС"
+},
+"d": {
+"tr": "Bir şeyin yanlışlıkla piste girmesi.",
+"es": "Entrada indebida en la pista.",
+"pt": "Entrada indevida na pista.",
+"de": "Unerlaubtes Betreten der Bahn.",
+"ru": "Ошибочный выезд на полосу.",
+"uk": "Помилковий виїзд на смугу."
+},
+"e": "🚧",
+"c": "aviation"
+},
+{
+"id": "c1-takeoff-slot",
+"w": "takeoff slot",
+"ipa": "ˈteɪk.ɔf slɑt",
+"pos": "n",
+"lvl": "C1",
+"def": "A planned time a plane is allowed to take off.",
+"ex": "We missed our takeoff slot.",
+"m": {
+"tr": "kalkış slotu",
+"es": "franja de despegue",
+"pt": "slot de descolagem",
+"de": "Startslot",
+"ru": "слот на вылет",
+"uk": "слот на виліт"
+},
+"d": {
+"tr": "Uçağın kalkmasına izin verilen planlı saat.",
+"es": "Hora asignada para despegar.",
+"pt": "Hora atribuída para descolar.",
+"de": "Geplante Startzeit.",
+"ru": "Назначенное время взлёта.",
+"uk": "Призначений час злету."
+},
+"e": "🕗",
+"c": "aviation"
+},
+{
+"id": "c1-jet-bridge",
+"w": "jet bridge",
+"ipa": "ˈdʒɛt brɪdʒ",
+"pos": "n",
+"lvl": "C1",
+"def": "A covered walkway from the gate to the plane.",
+"ex": "We walked through the jet bridge.",
+"m": {
+"tr": "körük (yolcu köprüsü)",
+"es": "pasarela de embarque (finger)",
+"pt": "manga (ponte de embarque)",
+"de": "Fluggastbrücke",
+"ru": "телетрап",
+"uk": "телетрап"
+},
+"d": {
+"tr": "Kapıdan uçağa üstü kapalı geçit.",
+"es": "Pasillo cubierto hasta el avión.",
+"pt": "Corredor coberto até ao avião.",
+"de": "Gang zum Flugzeug.",
+"ru": "Крытый переход в самолёт.",
+"uk": "Критий перехід до літака."
+},
+"e": "🌉",
+"c": "aviation"
+},
+{
+"id": "c1-taxiway",
+"w": "taxiway",
+"ipa": "ˈtæk.si.weɪ",
+"pos": "n",
+"lvl": "C1",
+"def": "A path planes use to move to the runway.",
+"ex": "The plane waited on the taxiway.",
+"m": {
+"tr": "taksi yolu",
+"es": "calle de rodaje",
+"pt": "caminho de circulação",
+"de": "Rollweg",
+"ru": "рулёжная дорожка",
+"uk": "руліжна доріжка"
+},
+"d": {
+"tr": "Uçakların piste gitmek için kullandığı yol.",
+"es": "Camino del avión hacia la pista.",
+"pt": "Caminho do avião para a pista.",
+"de": "Weg zur Startbahn.",
+"ru": "Дорожка к полосе.",
+"uk": "Доріжка до смуги."
+},
+"e": "🛣️",
+"c": "aviation"
+},
+{
+"id": "c1-pushback",
+"w": "pushback",
+"ipa": "ˈpʊʃ.bæk",
+"pos": "n",
+"lvl": "C1",
+"def": "Pushing a plane back from the gate.",
+"ex": "Pushback will start in two minutes.",
+"m": {
+"tr": "geri itme (pushback)",
+"es": "remolque hacia atrás",
+"pt": "reboque para trás (pushback)",
+"de": "Zurückschieben (Pushback)",
+"ru": "буксировка назад",
+"uk": "буксирування назад"
+},
+"d": {
+"tr": "Uçağı kapıdan geri itme.",
+"es": "Empujar el avión hacia atrás.",
+"pt": "Empurrar o avião para trás.",
+"de": "Flugzeug zurückschieben.",
+"ru": "Отталкивание от гейта.",
+"uk": "Відштовхування від гейта."
+},
+"e": "🚜",
+"c": "aviation"
+},
+{
+"id": "c1-airside",
+"w": "airside",
+"ipa": "ˈɛr.saɪd",
+"pos": "n",
+"lvl": "C1",
+"def": "The part of an airport after security.",
+"ex": "Shops airside are duty-free.",
+"m": {
+"tr": "güvenlik sonrası alan",
+"es": "zona de embarque (lado aire)",
+"pt": "zona restrita (lado ar)",
+"de": "Luftseite",
+"ru": "чистая зона",
+"uk": "чиста зона"
+},
+"d": {
+"tr": "Havalimanının güvenlikten sonraki kısmı.",
+"es": "Parte del aeropuerto tras el control.",
+"pt": "Parte do aeroporto após o controlo.",
+"de": "Bereich nach der Kontrolle.",
+"ru": "Зона после досмотра.",
+"uk": "Зона після огляду."
+},
+"e": "🛂",
+"c": "aviation"
+},
+{
+"id": "c1-landside",
+"w": "landside",
+"ipa": "ˈlænd.saɪd",
+"pos": "n",
+"lvl": "C1",
+"def": "The public part of an airport before security.",
+"ex": "The café is landside.",
+"m": {
+"tr": "güvenlik öncesi alan",
+"es": "zona pública (lado tierra)",
+"pt": "zona pública (lado terra)",
+"de": "Landseite",
+"ru": "общая зона",
+"uk": "загальна зона"
+},
+"d": {
+"tr": "Havalimanının güvenlikten önceki halka açık kısmı.",
+"es": "Parte pública antes del control.",
+"pt": "Parte pública antes do controlo.",
+"de": "Bereich vor der Kontrolle.",
+"ru": "Зона до досмотра.",
+"uk": "Зона до огляду."
+},
+"e": "🚕",
+"c": "aviation"
+},
+{
+"id": "c1-flight-plan",
+"w": "flight plan",
+"ipa": "ˈflaɪt plæn",
+"pos": "n",
+"lvl": "C1",
+"def": "The official plan of a flight's route.",
+"ex": "The pilot filed a flight plan.",
+"m": {
+"tr": "uçuş planı",
+"es": "plan de vuelo",
+"pt": "plano de voo",
+"de": "Flugplan",
+"ru": "план полёта",
+"uk": "план польоту"
+},
+"d": {
+"tr": "Bir uçuşun rotasının resmî planı.",
+"es": "Plan oficial de la ruta.",
+"pt": "Plano oficial da rota.",
+"de": "Offizieller Routenplan.",
+"ru": "Официальный маршрут полёта.",
+"uk": "Офіційний маршрут польоту."
+},
+"e": "🗺️",
+"c": "aviation"
+},
+{
+"id": "c1-decompression",
+"w": "decompression",
+"ipa": "ˌdi.kəmˈprɛʃ.ən",
+"pos": "n",
+"lvl": "C1",
+"def": "A sudden loss of air pressure.",
+"ex": "Oxygen masks drop in a decompression.",
+"m": {
+"tr": "basınç kaybı (dekompresyon)",
+"es": "despresurización",
+"pt": "descompressão",
+"de": "Druckabfall",
+"ru": "разгерметизация",
+"uk": "розгерметизація"
+},
+"d": {
+"tr": "Ani hava basıncı kaybı.",
+"es": "Pérdida brusca de presión.",
+"pt": "Perda brusca de pressão.",
+"de": "Plötzlicher Druckverlust.",
+"ru": "Внезапная потеря давления.",
+"uk": "Раптова втрата тиску."
+},
+"e": "💨",
+"c": "aviation"
+},
+{
+"id": "c1-glide-path",
+"w": "glide path",
+"ipa": "ˈɡlaɪd pæθ",
+"pos": "n",
+"lvl": "C1",
+"def": "The line a plane follows down to land.",
+"ex": "The plane is on the glide path.",
+"m": {
+"tr": "süzülüş yolu",
+"es": "senda de planeo",
+"pt": "rampa de descida",
+"de": "Gleitpfad",
+"ru": "глиссада",
+"uk": "глісада"
+},
+"d": {
+"tr": "Uçağın inerken izlediği çizgi.",
+"es": "Línea de descenso del avión.",
+"pt": "Linha de descida do avião.",
+"de": "Linie zur Landung.",
+"ru": "Линия снижения.",
+"uk": "Лінія зниження."
+},
+"e": "📉",
+"c": "aviation"
+},
+{
+"id": "c1-first-officer",
+"w": "first officer",
+"ipa": "ˈfɜrst ˌɔf.ɪ.sər",
+"pos": "n",
+"lvl": "C1",
+"def": "The official title of the co-pilot.",
+"ex": "The first officer will fly today.",
+"m": {
+"tr": "ikinci kaptan",
+"es": "primer oficial",
+"pt": "primeiro-oficial",
+"de": "Erster Offizier",
+"ru": "второй пилот (первый офицер)",
+"uk": "другий пілот (перший офіцер)"
+},
+"d": {
+"tr": "Yardımcı pilotun resmî unvanı.",
+"es": "Título oficial del copiloto.",
+"pt": "Título oficial do copiloto.",
+"de": "Titel des Kopiloten.",
+"ru": "Звание второго пилота.",
+"uk": "Звання другого пілота."
+},
+"e": "🧑‍✈️",
+"c": "aviation"
+},
+{
+"id": "c1-ground-speed",
+"w": "ground speed",
+"ipa": "ˈɡraʊnd spid",
+"pos": "n",
+"lvl": "C1",
+"def": "How fast a plane moves over the ground.",
+"ex": "Our ground speed is 900 km/h.",
+"m": {
+"tr": "yer hızı",
+"es": "velocidad respecto al suelo",
+"pt": "velocidade em relação ao solo",
+"de": "Geschwindigkeit über Grund",
+"ru": "путевая скорость",
+"uk": "шляхова швидкість"
+},
+"d": {
+"tr": "Uçağın yere göre ne kadar hızlı gittiği.",
+"es": "Velocidad sobre el suelo.",
+"pt": "Velocidade sobre o solo.",
+"de": "Tempo über dem Boden.",
+"ru": "Скорость над землёй.",
+"uk": "Швидкість над землею."
+},
+"e": "🏁",
+"c": "aviation"
+},
+{
+"id": "c1-airspeed",
+"w": "airspeed",
+"ipa": "ˈɛr.spid",
+"pos": "n",
+"lvl": "C1",
+"def": "How fast a plane moves through the air.",
+"ex": "Keep the airspeed steady.",
+"m": {
+"tr": "hava hızı",
+"es": "velocidad aerodinámica",
+"pt": "velocidade do ar",
+"de": "Fluggeschwindigkeit",
+"ru": "воздушная скорость",
+"uk": "повітряна швидкість"
+},
+"d": {
+"tr": "Uçağın havada ne kadar hızlı gittiği.",
+"es": "Velocidad en el aire.",
+"pt": "Velocidade no ar.",
+"de": "Tempo in der Luft.",
+"ru": "Скорость в воздухе.",
+"uk": "Швидкість у повітрі."
+},
+"e": "💨",
+"c": "aviation"
+},
+{
+"id": "c1-aviation-authority",
+"w": "aviation authority",
+"ipa": "ˌeɪ.viˈeɪ.ʃən əˌθɔr.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "The government office that controls flying.",
+"ex": "The aviation authority checked the airline.",
+"m": {
+"tr": "sivil havacılık otoritesi",
+"es": "autoridad de aviación",
+"pt": "autoridade da aviação",
+"de": "Luftfahrtbehörde",
+"ru": "авиационные власти",
+"uk": "авіаційна влада"
+},
+"d": {
+"tr": "Uçuşları denetleyen devlet kurumu.",
+"es": "Oficina del gobierno para la aviación.",
+"pt": "Gabinete do governo para a aviação.",
+"de": "Behörde fürs Fliegen.",
+"ru": "Ведомство по полётам.",
+"uk": "Відомство з польотів."
+},
+"e": "🏛️",
+"c": "aviation"
+},
+{
+"id": "c1-cabin-pressure",
+"w": "cabin pressure",
+"ipa": "ˈkæb.ɪn ˌprɛʃ.ər",
+"pos": "n",
+"lvl": "C1",
+"def": "The air pressure inside a plane.",
+"ex": "Cabin pressure makes your ears pop.",
+"m": {
+"tr": "kabin basıncı",
+"es": "presión de cabina",
+"pt": "pressão da cabine",
+"de": "Kabinendruck",
+"ru": "давление в салоне",
+"uk": "тиск у салоні"
+},
+"d": {
+"tr": "Uçağın içindeki hava basıncı.",
+"es": "Presión del aire dentro del avión.",
+"pt": "Pressão do ar dentro do avião.",
+"de": "Luftdruck im Flugzeug.",
+"ru": "Давление воздуха в самолёте.",
+"uk": "Тиск повітря в літаку."
+},
+"e": "🌡️",
+"c": "aviation"
+},
+{
+"id": "c1-eld",
+"w": "ELD",
+"ipa": "ˌi.ɛlˈdi",
+"pos": "n",
+"lvl": "C1",
+"def": "An electronic logging device that records driving hours.",
+"ex": "The ELD records your hours.",
+"m": {
+"tr": "elektronik sürüş kaydedici",
+"es": "registrador electrónico (ELD)",
+"pt": "registador eletrónico (ELD)",
+"de": "elektronischer Fahrtenschreiber",
+"ru": "электронный тахограф (ELD)",
+"uk": "електронний тахограф (ELD)"
+},
+"d": {
+"tr": "Sürüş saatlerini kaydeden elektronik cihaz.",
+"es": "Aparato que registra las horas.",
+"pt": "Aparelho que regista as horas.",
+"de": "Gerät für Fahrzeiten.",
+"ru": "Прибор учёта часов.",
+"uk": "Прилад обліку годин."
+},
+"e": "📟",
+"c": "trucking"
+},
+{
+"id": "c1-manifest",
+"w": "manifest",
+"ipa": "ˈmæn.ə.fɛst",
+"pos": "n",
+"lvl": "C1",
+"def": "An official list of all cargo.",
+"ex": "The manifest lists every pallet.",
+"m": {
+"tr": "yük manifestosu",
+"es": "manifiesto de carga",
+"pt": "manifesto de carga",
+"de": "Ladeliste (Manifest)",
+"ru": "грузовой манифест",
+"uk": "вантажний маніфест"
+},
+"d": {
+"tr": "Tüm yükün resmî listesi.",
+"es": "Lista oficial de toda la carga.",
+"pt": "Lista oficial de toda a carga.",
+"de": "Amtliche Frachtliste.",
+"ru": "Официальный список груза.",
+"uk": "Офіційний список вантажу."
+},
+"e": "🗒️",
+"c": "trucking"
+},
+{
+"id": "c1-fifth-wheel",
+"w": "fifth wheel",
+"ipa": "ˌfɪfθ ˈwil",
+"pos": "n",
+"lvl": "C1",
+"def": "The round plate on a truck that holds the trailer.",
+"ex": "Grease the fifth wheel regularly.",
+"m": {
+"tr": "beşinci teker (çeki pleytı)",
+"es": "quinta rueda",
+"pt": "prato de engate (quinta roda)",
+"de": "Sattelkupplung",
+"ru": "седельно-сцепное устройство",
+"uk": "сідельно-зчіпний пристрій"
+},
+"d": {
+"tr": "Kamyonda römorku tutan yuvarlak plaka.",
+"es": "Placa que sujeta el remolque.",
+"pt": "Placa que segura o reboque.",
+"de": "Platte für den Auflieger.",
+"ru": "Круг для крепления прицепа.",
+"uk": "Круг для кріплення причепа."
+},
+"e": "⚙️",
+"c": "trucking"
+},
+{
+"id": "c1-kingpin",
+"w": "kingpin",
+"ipa": "ˈkɪŋ.pɪn",
+"pos": "n",
+"lvl": "C1",
+"def": "The pin on a trailer that locks into the fifth wheel.",
+"ex": "The kingpin locks into place.",
+"m": {
+"tr": "çeki pimi (kingpin)",
+"es": "perno rey",
+"pt": "cavilha mestra (kingpin)",
+"de": "Königszapfen",
+"ru": "шкворень",
+"uk": "шкворінь"
+},
+"d": {
+"tr": "Römorkun beşinci tekere kilitlenen pimi.",
+"es": "Perno del remolque que se engancha.",
+"pt": "Cavilha do reboque que engata.",
+"de": "Zapfen am Auflieger.",
+"ru": "Штырь прицепа для сцепки.",
+"uk": "Штир причепа для зчеплення."
+},
+"e": "📍",
+"c": "trucking"
+},
+{
+"id": "c1-axle-weight",
+"w": "axle weight",
+"ipa": "ˈæk.səl weɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "How much weight is on each axle.",
+"ex": "The axle weight was over the limit.",
+"m": {
+"tr": "dingil ağırlığı",
+"es": "peso por eje",
+"pt": "peso por eixo",
+"de": "Achslast",
+"ru": "нагрузка на ось",
+"uk": "навантаження на вісь"
+},
+"d": {
+"tr": "Her dingile düşen ağırlık.",
+"es": "Peso sobre cada eje.",
+"pt": "Peso sobre cada eixo.",
+"de": "Gewicht pro Achse.",
+"ru": "Вес на каждую ось.",
+"uk": "Вага на кожну вісь."
+},
+"e": "⚖️",
+"c": "trucking"
+},
+{
+"id": "c1-gross-weight",
+"w": "gross weight",
+"ipa": "ˈɡroʊs weɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "The total weight of the truck and cargo.",
+"ex": "The gross weight is 80,000 pounds.",
+"m": {
+"tr": "brüt ağırlık",
+"es": "peso bruto",
+"pt": "peso bruto",
+"de": "Gesamtgewicht",
+"ru": "полная масса",
+"uk": "повна маса"
+},
+"d": {
+"tr": "Kamyon ve yükün toplam ağırlığı.",
+"es": "Peso total del camión con carga.",
+"pt": "Peso total do camião com carga.",
+"de": "Gewicht mit Ladung.",
+"ru": "Общий вес машины с грузом.",
+"uk": "Загальна вага машини з вантажем."
+},
+"e": "🏋️",
+"c": "trucking"
+},
+{
+"id": "c1-payload",
+"w": "payload",
+"ipa": "ˈpeɪ.loʊd",
+"pos": "n",
+"lvl": "C1",
+"def": "The weight of the cargo only.",
+"ex": "The payload is 20 tons.",
+"m": {
+"tr": "faydalı yük",
+"es": "carga útil",
+"pt": "carga útil",
+"de": "Nutzlast",
+"ru": "полезная нагрузка",
+"uk": "корисне навантаження"
+},
+"d": {
+"tr": "Sadece yükün ağırlığı.",
+"es": "Peso solo de la carga.",
+"pt": "Peso só da carga.",
+"de": "Gewicht nur der Ladung.",
+"ru": "Вес одного груза.",
+"uk": "Вага лише вантажу."
+},
+"e": "📦",
+"c": "trucking"
+},
+{
+"id": "c1-dot-officer",
+"w": "DOT officer",
+"ipa": "ˌdi.oʊˈti ˌɔf.ɪ.sər",
+"pos": "n",
+"lvl": "C1",
+"def": "An officer who checks trucks for safety rules (US).",
+"ex": "The DOT officer asked for my logbook.",
+"m": {
+"tr": "ulaştırma denetim memuru (DOT)",
+"es": "agente del DOT",
+"pt": "agente do DOT",
+"de": "DOT-Kontrolleur",
+"ru": "инспектор DOT",
+"uk": "інспектор DOT"
+},
+"d": {
+"tr": "Kamyonları güvenlik kurallarına göre kontrol eden memur.",
+"es": "Agente que revisa camiones en EE. UU.",
+"pt": "Agente que verifica camiões nos EUA.",
+"de": "Prüfer für Lkw in den USA.",
+"ru": "Инспектор грузовиков в США.",
+"uk": "Інспектор вантажівок у США."
+},
+"e": "👮‍♂️",
+"c": "trucking"
+},
+{
+"id": "c1-hazardous-materials",
+"w": "hazardous materials",
+"ipa": "ˈhæz.ər.dəs məˌtɪr.i.əlz",
+"pos": "n",
+"lvl": "C1",
+"def": "Substances that can cause harm.",
+"ex": "Hazardous materials need special signs.",
+"m": {
+"tr": "tehlikeli maddeler (resmî)",
+"es": "materiales peligrosos",
+"pt": "materiais perigosos",
+"de": "gefährliche Stoffe",
+"ru": "опасные материалы",
+"uk": "небезпечні матеріали"
+},
+"d": {
+"tr": "Zarara yol açabilen maddeler.",
+"es": "Sustancias que pueden dañar.",
+"pt": "Substâncias que podem causar dano.",
+"de": "Stoffe, die schaden.",
+"ru": "Вещества, способные навредить.",
+"uk": "Речовини, що можуть зашкодити."
+},
+"e": "⚠️",
+"c": "trucking"
+},
+{
+"id": "c1-scale-ticket",
+"w": "scale ticket",
+"ipa": "ˈskeɪl ˌtɪk.ɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "A paper showing a truck's weight.",
+"ex": "Keep the scale ticket for your records.",
+"m": {
+"tr": "tartı fişi",
+"es": "ticket de báscula",
+"pt": "talão de pesagem",
+"de": "Wiegeschein",
+"ru": "талон взвешивания",
+"uk": "талон зважування"
+},
+"d": {
+"tr": "Kamyonun ağırlığını gösteren kâğıt.",
+"es": "Papel con el peso del camión.",
+"pt": "Papel com o peso do camião.",
+"de": "Beleg über das Gewicht.",
+"ru": "Чек с весом машины.",
+"uk": "Чек із вагою машини."
+},
+"e": "🧾",
+"c": "trucking"
+},
+{
+"id": "c1-deadhead",
+"w": "deadhead",
+"ipa": "ˈdɛd.hɛd",
+"pos": "v",
+"lvl": "C1",
+"def": "To drive with an empty trailer.",
+"ex": "I had to deadhead back home.",
+"m": {
+"tr": "boş dönmek",
+"es": "ir en vacío",
+"pt": "circular vazio",
+"de": "leer fahren",
+"ru": "ехать порожняком",
+"uk": "їхати порожняком"
+},
+"d": {
+"tr": "Boş römorkla sürmek.",
+"es": "Conducir con el remolque vacío.",
+"pt": "Conduzir com o reboque vazio.",
+"de": "Ohne Ladung fahren.",
+"ru": "Ехать без груза.",
+"uk": "Їхати без вантажу."
+},
+"e": "🔙",
+"c": "trucking"
+},
+{
+"id": "c1-backhaul",
+"w": "backhaul",
+"ipa": "ˈbæk.hɔl",
+"pos": "n",
+"lvl": "C1",
+"def": "A load carried on the way back.",
+"ex": "We found a backhaul to Chicago.",
+"m": {
+"tr": "dönüş yükü",
+"es": "carga de retorno",
+"pt": "carga de retorno",
+"de": "Rückfracht",
+"ru": "обратный груз",
+"uk": "зворотний вантаж"
+},
+"d": {
+"tr": "Dönüş yolunda taşınan yük.",
+"es": "Carga en el viaje de vuelta.",
+"pt": "Carga na viagem de regresso.",
+"de": "Ladung für die Rückfahrt.",
+"ru": "Груз на обратный путь.",
+"uk": "Вантаж на зворотний шлях."
+},
+"e": "🔁",
+"c": "trucking"
+},
+{
+"id": "c1-freight-broker",
+"w": "freight broker",
+"ipa": "ˈfreɪt ˌbroʊ.kər",
+"pos": "n",
+"lvl": "C1",
+"def": "A person who connects shippers with truckers.",
+"ex": "The freight broker found us a load.",
+"m": {
+"tr": "nakliye komisyoncusu",
+"es": "intermediario de carga",
+"pt": "corretor de fretes",
+"de": "Frachtmakler",
+"ru": "брокер грузоперевозок",
+"uk": "брокер вантажоперевезень"
+},
+"d": {
+"tr": "Göndericileri kamyoncularla buluşturan kişi.",
+"es": "Persona que une cargadores y camioneros.",
+"pt": "Pessoa que liga expedidores e camionistas.",
+"de": "Vermittelt Fracht und Fahrer.",
+"ru": "Посредник между грузом и водителем.",
+"uk": "Посередник між вантажем і водієм."
+},
+"e": "🤝",
+"c": "trucking"
+},
+{
+"id": "c1-load-board",
+"w": "load board",
+"ipa": "ˈloʊd bɔrd",
+"pos": "n",
+"lvl": "C1",
+"def": "A website that lists loads to carry.",
+"ex": "He checks the load board every morning.",
+"m": {
+"tr": "yük ilan panosu",
+"es": "bolsa de cargas",
+"pt": "bolsa de cargas",
+"de": "Frachtbörse",
+"ru": "биржа грузов",
+"uk": "біржа вантажів"
+},
+"d": {
+"tr": "Taşınacak yükleri listeleyen site.",
+"es": "Web con cargas disponibles.",
+"pt": "Site com cargas disponíveis.",
+"de": "Seite mit Frachten.",
+"ru": "Сайт с грузами.",
+"uk": "Сайт із вантажами."
+},
+"e": "📋",
+"c": "trucking"
+},
+{
+"id": "c1-detention-time",
+"w": "detention time",
+"ipa": "dɪˈtɛn.ʃən taɪm",
+"pos": "n",
+"lvl": "C1",
+"def": "Time a driver waits at a dock to load or unload.",
+"ex": "We get paid for detention time.",
+"m": {
+"tr": "bekleme süresi (yükleme)",
+"es": "tiempo de espera (en muelle)",
+"pt": "tempo de espera (no cais)",
+"de": "Standzeit",
+"ru": "время простоя",
+"uk": "час простою"
+},
+"d": {
+"tr": "Şoförün yükleme için rampada beklediği süre.",
+"es": "Tiempo de espera para cargar.",
+"pt": "Tempo de espera para carregar.",
+"de": "Wartezeit an der Rampe.",
+"ru": "Ожидание на погрузке.",
+"uk": "Очікування на навантаженні."
+},
+"e": "⏳",
+"c": "trucking"
+},
+{
+"id": "c1-lumper",
+"w": "lumper",
+"ipa": "ˈlʌm.pər",
+"pos": "n",
+"lvl": "C1",
+"def": "A worker paid to unload a truck.",
+"ex": "We paid a lumper to unload.",
+"m": {
+"tr": "yük boşaltma işçisi",
+"es": "descargador",
+"pt": "descarregador",
+"de": "Entlader",
+"ru": "грузчик (на разгрузке)",
+"uk": "вантажник (на розвантаженні)"
+},
+"d": {
+"tr": "Kamyonu boşaltmak için para alan işçi.",
+"es": "Trabajador que descarga camiones.",
+"pt": "Trabalhador que descarrega camiões.",
+"de": "Arbeiter zum Entladen.",
+"ru": "Рабочий для разгрузки.",
+"uk": "Робітник для розвантаження."
+},
+"e": "💪",
+"c": "trucking"
+},
+{
+"id": "c1-dry-van",
+"w": "dry van",
+"ipa": "ˈdraɪ væn",
+"pos": "n",
+"lvl": "C1",
+"def": "A closed trailer with no cooling.",
+"ex": "Boxes go in a dry van.",
+"m": {
+"tr": "kapalı kasa römork",
+"es": "remolque cerrado (seco)",
+"pt": "reboque fechado (seco)",
+"de": "Planen- (Koffer-)auflieger",
+"ru": "сухой фургон",
+"uk": "сухий фургон"
+},
+"d": {
+"tr": "Soğutması olmayan kapalı römork.",
+"es": "Remolque cerrado sin frío.",
+"pt": "Reboque fechado sem frio.",
+"de": "Geschlossener Anhänger.",
+"ru": "Закрытый прицеп без холода.",
+"uk": "Закритий причіп без холоду."
+},
+"e": "📦",
+"c": "trucking"
+},
+{
+"id": "c1-intermodal",
+"w": "intermodal",
+"ipa": "ˌɪn.tərˈmoʊ.dəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Using more than one type of transport.",
+"ex": "It's an intermodal container.",
+"m": {
+"tr": "çok modlu (kombine taşımacılık)",
+"es": "intermodal",
+"pt": "intermodal",
+"de": "intermodal",
+"ru": "интермодальный",
+"uk": "інтермодальний"
+},
+"d": {
+"tr": "Birden fazla taşıma türü kullanan.",
+"es": "Que usa varios tipos de transporte.",
+"pt": "Que usa vários tipos de transporte.",
+"de": "Mit mehreren Transportarten.",
+"ru": "С несколькими видами транспорта.",
+"uk": "З кількома видами транспорту."
+},
+"e": "🚢",
+"c": "trucking"
+},
+{
+"id": "c1-chassis",
+"w": "chassis",
+"ipa": "ˈtʃæs.i",
+"pos": "n",
+"lvl": "C1",
+"def": "The metal frame of a vehicle, or a frame for a container.",
+"ex": "The container sits on a chassis.",
+"m": {
+"tr": "şasi",
+"es": "chasis",
+"pt": "chassis",
+"de": "Fahrgestell",
+"ru": "шасси (рама)",
+"uk": "шасі (рама)"
+},
+"d": {
+"tr": "Aracın metal iskeleti ya da konteyner çerçevesi.",
+"es": "Estructura metálica del vehículo.",
+"pt": "Estrutura metálica do veículo.",
+"de": "Metallrahmen des Fahrzeugs.",
+"ru": "Металлическая рама машины.",
+"uk": "Металева рама машини."
+},
+"e": "🛻",
+"c": "trucking"
+},
+{
+"id": "c1-sleeper-berth",
+"w": "sleeper berth",
+"ipa": "ˈsli.pər bɜrθ",
+"pos": "n",
+"lvl": "C1",
+"def": "The bed area in a truck cab.",
+"ex": "He rested in the sleeper berth.",
+"m": {
+"tr": "kabin yatağı",
+"es": "litera (de cabina)",
+"pt": "beliche (da cabine)",
+"de": "Schlafkoje",
+"ru": "спальное место",
+"uk": "спальне місце"
+},
+"d": {
+"tr": "Kamyon kabinindeki yatak alanı.",
+"es": "Zona de cama de la cabina.",
+"pt": "Zona de cama da cabine.",
+"de": "Bett im Fahrerhaus.",
+"ru": "Спальное место в кабине.",
+"uk": "Спальне місце в кабіні."
+},
+"e": "🛌",
+"c": "trucking"
+},
+{
+"id": "c1-jake-brake",
+"w": "jake brake",
+"ipa": "ˈdʒeɪk breɪk",
+"pos": "n",
+"lvl": "C1",
+"def": "An engine brake that slows a truck loudly.",
+"ex": "No jake brakes in town.",
+"m": {
+"tr": "motor freni (jake)",
+"es": "freno motor",
+"pt": "travão-motor",
+"de": "Motorbremse",
+"ru": "моторный тормоз",
+"uk": "моторне гальмо"
+},
+"d": {
+"tr": "Kamyonu gürültüyle yavaşlatan motor freni.",
+"es": "Freno del motor ruidoso.",
+"pt": "Travão do motor ruidoso.",
+"de": "Laute Motorbremse.",
+"ru": "Шумный тормоз двигателем.",
+"uk": "Гучне гальмо двигуном."
+},
+"e": "🔊",
+"c": "trucking"
+},
+{
+"id": "c1-bobtail",
+"w": "bobtail",
+"ipa": "ˈbɑb.teɪl",
+"pos": "v",
+"lvl": "C1",
+"def": "To drive a truck with no trailer.",
+"ex": "I bobtailed back to the yard.",
+"m": {
+"tr": "römorksuz sürmek",
+"es": "circular sin remolque",
+"pt": "circular sem reboque",
+"de": "ohne Auflieger fahren",
+"ru": "ехать без прицепа",
+"uk": "їхати без причепа"
+},
+"d": {
+"tr": "Römorksuz kamyon sürmek.",
+"es": "Conducir sin remolque.",
+"pt": "Conduzir sem reboque.",
+"de": "Ohne Anhänger fahren.",
+"ru": "Ехать одним тягачом.",
+"uk": "Їхати лише тягачем."
+},
+"e": "🚚",
+"c": "trucking"
+},
+{
+"id": "c1-lowboy",
+"w": "lowboy",
+"ipa": "ˈloʊ.bɔɪ",
+"pos": "n",
+"lvl": "C1",
+"def": "A very low trailer for heavy machines.",
+"ex": "The digger went on a lowboy.",
+"m": {
+"tr": "lowbed römork (alçak römork)",
+"es": "góndola (remolque bajo)",
+"pt": "reboque rebaixado",
+"de": "Tieflader",
+"ru": "низкорамный трал",
+"uk": "низькорамний трал"
+},
+"d": {
+"tr": "Ağır makineler için çok alçak römork.",
+"es": "Remolque muy bajo para máquinas.",
+"pt": "Reboque muito baixo para máquinas.",
+"de": "Sehr flacher Anhänger.",
+"ru": "Очень низкий прицеп.",
+"uk": "Дуже низький причіп."
+},
+"e": "🚜",
+"c": "trucking"
+},
+{
+"id": "c1-cross-docking",
+"w": "cross-docking",
+"ipa": "ˈkrɔs ˌdɑk.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Moving goods from one truck to another without storing them.",
+"ex": "Cross-docking saves warehouse space.",
+"m": {
+"tr": "çapraz sevkiyat",
+"es": "cross-docking (transbordo directo)",
+"pt": "cross-docking (transbordo direto)",
+"de": "Cross-Docking",
+"ru": "кросс-докинг",
+"uk": "крос-докінг"
+},
+"d": {
+"tr": "Malları depolamadan bir kamyondan diğerine aktarma.",
+"es": "Pasar carga sin almacenarla.",
+"pt": "Passar carga sem armazenar.",
+"de": "Umladen ohne Lagerung.",
+"ru": "Перегрузка без хранения.",
+"uk": "Перевантаження без зберігання."
+},
+"e": "🔀",
+"c": "trucking"
+},
+{
+"id": "c1-last-mile-delivery",
+"w": "last-mile delivery",
+"ipa": "ˌlæst.maɪl dɪˈlɪv.ə.ri",
+"pos": "n",
+"lvl": "C1",
+"def": "The final part of delivery to the customer's door.",
+"ex": "Vans handle last-mile delivery.",
+"m": {
+"tr": "son kilometre teslimatı",
+"es": "entrega de última milla",
+"pt": "entrega de última milha",
+"de": "Zustellung auf der letzten Meile",
+"ru": "доставка последней мили",
+"uk": "доставка останньої милі"
+},
+"d": {
+"tr": "Teslimatın müşterinin kapısına son kısmı.",
+"es": "Último tramo hasta el cliente.",
+"pt": "Último troço até ao cliente.",
+"de": "Letzter Weg zum Kunden.",
+"ru": "Последний отрезок до клиента.",
+"uk": "Останній відрізок до клієнта."
+},
+"e": "🏠",
+"c": "trucking"
+},
+{
+"id": "c1-rate-per-mile",
+"w": "rate per mile",
+"ipa": "ˌreɪt pər ˈmaɪl",
+"pos": "n",
+"lvl": "C1",
+"def": "How much a driver earns for each mile.",
+"ex": "The rate per mile is good on this load.",
+"m": {
+"tr": "mil başı ücret",
+"es": "tarifa por milla",
+"pt": "tarifa por milha",
+"de": "Satz pro Meile",
+"ru": "ставка за милю",
+"uk": "ставка за милю"
+},
+"d": {
+"tr": "Şoförün her mil için kazandığı.",
+"es": "Lo que se gana por milla.",
+"pt": "O que se ganha por milha.",
+"de": "Lohn pro Meile.",
+"ru": "Заработок за милю.",
+"uk": "Заробіток за милю."
+},
+"e": "💲",
+"c": "trucking"
+},
+{
+"id": "c1-out-of-route-miles",
+"w": "out-of-route miles",
+"ipa": "ˌaʊt.əv.rut ˈmaɪlz",
+"pos": "n",
+"lvl": "C1",
+"def": "Extra miles driven off the planned route.",
+"ex": "Out-of-route miles cost fuel.",
+"m": {
+"tr": "rota dışı mesafe",
+"es": "millas fuera de ruta",
+"pt": "milhas fora da rota",
+"de": "Umwegmeilen",
+"ru": "перепробег (вне маршрута)",
+"uk": "перепробіг (поза маршрутом)"
+},
+"d": {
+"tr": "Planlanan rota dışında sürülen ek mesafe.",
+"es": "Millas extra fuera de la ruta.",
+"pt": "Milhas extra fora da rota.",
+"de": "Zusätzliche Umwegmeilen.",
+"ru": "Лишние мили вне маршрута.",
+"uk": "Зайві милі поза маршрутом."
+},
+"e": "🗺️",
+"c": "trucking"
+},
+{
+"id": "c1-trip-planning",
+"w": "trip planning",
+"ipa": "ˈtrɪp ˌplæn.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Planning the route, stops and fuel for a trip.",
+"ex": "Good trip planning saves hours.",
+"m": {
+"tr": "sefer planlama",
+"es": "planificación de rutas",
+"pt": "planeamento da viagem",
+"de": "Tourenplanung",
+"ru": "планирование рейса",
+"uk": "планування рейсу"
+},
+"d": {
+"tr": "Bir sefer için rota, mola ve yakıt planlama.",
+"es": "Planear la ruta y las paradas.",
+"pt": "Planear a rota e as paragens.",
+"de": "Route und Stopps planen.",
+"ru": "Планирование пути и остановок.",
+"uk": "Планування шляху й зупинок."
+},
+"e": "🧭",
+"c": "trucking"
+},
+{
+"id": "c1-safety-rating",
+"w": "safety rating",
+"ipa": "ˈseɪf.ti ˌreɪ.tɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "An official score for how safe a company is.",
+"ex": "The company has a good safety rating.",
+"m": {
+"tr": "güvenlik puanı",
+"es": "calificación de seguridad",
+"pt": "classificação de segurança",
+"de": "Sicherheitsbewertung",
+"ru": "рейтинг безопасности",
+"uk": "рейтинг безпеки"
+},
+"d": {
+"tr": "Bir şirketin ne kadar güvenli olduğunun resmî puanı.",
+"es": "Nota oficial de seguridad.",
+"pt": "Nota oficial de segurança.",
+"de": "Amtliche Sicherheitsnote.",
+"ru": "Официальная оценка безопасности.",
+"uk": "Офіційна оцінка безпеки."
+},
+"e": "🛡️",
+"c": "trucking"
+},
+{
+"id": "c1-weigh-in",
+"w": "weigh-in",
+"ipa": "ˈweɪ.ɪn",
+"pos": "n",
+"lvl": "C1",
+"def": "The act of weighing a truck at a station.",
+"ex": "The weigh-in took ten minutes.",
+"m": {
+"tr": "tartım",
+"es": "pesaje",
+"pt": "pesagem",
+"de": "Wiegen",
+"ru": "взвешивание",
+"uk": "зважування"
+},
+"d": {
+"tr": "Kamyonun istasyonda tartılması.",
+"es": "Acto de pesar un camión.",
+"pt": "Ato de pesar um camião.",
+"de": "Wiegen des Lkw.",
+"ru": "Процедура взвешивания.",
+"uk": "Процедура зважування."
+},
+"e": "⚖️",
+"c": "trucking"
 }
 ]
