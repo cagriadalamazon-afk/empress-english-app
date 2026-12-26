@@ -159,7 +159,7 @@
 "uk": "Наявний у великій кількості."
 },
 "e": "🌾",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-accrue",
@@ -402,7 +402,7 @@
 "uk": "Розповідь із прихованим змістом."
 },
 "e": "📖",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-allot",
@@ -591,7 +591,7 @@
 "uk": "Зібрання оповідань."
 },
 "e": "📚",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-antidote",
@@ -753,7 +753,7 @@
 "uk": "Типовий зразок."
 },
 "e": "🗿",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-ardor",
@@ -861,7 +861,7 @@
 "uk": "Давній предмет."
 },
 "e": "🏺",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-artifice",
@@ -1320,7 +1320,7 @@
 "uk": "Пишний стиль XVII століття."
 },
 "e": "🎼",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-bauble",
@@ -1914,7 +1914,7 @@
 "uk": "Падаюча вода."
 },
 "e": "💦",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-catastrophic",
@@ -2130,7 +2130,7 @@
 "uk": "Оболонка комахи."
 },
 "e": "🐛",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-cogent",
@@ -2616,7 +2616,7 @@
 "uk": "Велике зібрання текстів."
 },
 "e": "🗃️",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-correlate",
@@ -2643,7 +2643,7 @@
 "uk": "Бути у взаємозв'язку."
 },
 "e": "📊",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-cosmic",
@@ -2670,7 +2670,7 @@
 "uk": "Пов'язаний із всесвітом."
 },
 "e": "🌌",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-cosset",
@@ -3534,7 +3534,7 @@
 "uk": "Спадати, як відплив."
 },
 "e": "🌊",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-eccentricity",
@@ -3615,7 +3615,7 @@
 "uk": "Подорожі, дбайливі до природи."
 },
 "e": "🌿",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-edifice",
@@ -4047,7 +4047,7 @@
 "uk": "Стан балансу."
 },
 "e": "⚖️",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-ethos",
@@ -4209,7 +4209,7 @@
 "uk": "Що дійшов до наших днів."
 },
 "e": "📜",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-exude",
@@ -4290,7 +4290,7 @@
 "uk": "Точне відтворення."
 },
 "e": "🖨️",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-fallacy",
@@ -4425,7 +4425,7 @@
 "uk": "Шалена сила."
 },
 "e": "🐯",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-flagging",
@@ -4479,7 +4479,7 @@
 "uk": "Легко й швидко рухатися."
 },
 "e": "🦋",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-floodgates",
@@ -4614,7 +4614,7 @@
 "uk": "Весело гратися."
 },
 "e": "🐶",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-fruition",
@@ -4668,7 +4668,7 @@
 "uk": "Дуже сильний вітер."
 },
 "e": "🌬️",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-gambit",
@@ -4965,7 +4965,7 @@
 "uk": "Безпечне тихе місце."
 },
 "e": "🏝️",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-helm",
@@ -5289,7 +5289,7 @@
 "uk": "Пропонувати ідею для перевірки."
 },
 "e": "🔬",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-hypothetical",
@@ -6153,7 +6153,7 @@
 "uk": "Пов'язаний із рухом."
 },
 "e": "⚙️",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-knack",
@@ -6342,7 +6342,7 @@
 "uk": "Гарно виражає почуття."
 },
 "e": "🎶",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-maelstrom",
@@ -6828,7 +6828,7 @@
 "uk": "Методи дослідження."
 },
 "e": "🧪",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-milieu",
@@ -7368,7 +7368,7 @@
 "uk": "Коротка повчальна розповідь."
 },
 "e": "📜",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-paradoxical",
@@ -7881,7 +7881,7 @@
 "uk": "З найдавніших часів."
 },
 "e": "🌲",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-procedural",
@@ -8205,7 +8205,7 @@
 "uk": "Про властивості, а не кількість."
 },
 "e": "🔍",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-qualm",
@@ -8826,7 +8826,7 @@
 "uk": "Тварина, що їсть падло."
 },
 "e": "🦅",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-seedy",
@@ -8880,7 +8880,7 @@
 "uk": "Пов'язаний із землетрусами."
 },
 "e": "🌋",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-shimmer",
@@ -8907,7 +8907,7 @@
 "uk": "М'яко блищати."
 },
 "e": "✨",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-skew",
@@ -9069,7 +9069,7 @@
 "uk": "Пов'язаний із простором."
 },
 "e": "📦",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-spontaneity",
@@ -9339,7 +9339,7 @@
 "uk": "Поєднання в ціле."
 },
 "e": "🧬",
-"c": "moreEveryday"
+"c": "college"
 },
 {
 "id": "c2-tacit",
@@ -9474,7 +9474,7 @@
 "uk": "Дуже сильний дощ."
 },
 "e": "⛈️",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-trifle",
@@ -9933,7 +9933,7 @@
 "uk": "Кружляючий потік."
 },
 "e": "🌪️",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-wane",
@@ -10068,7 +10068,7 @@
 "uk": "Сохнути й слабнути."
 },
 "e": "🥀",
-"c": "moreTopics"
+"c": "nature"
 },
 {
 "id": "c2-wordsmith",
@@ -10096,5 +10096,3083 @@
 },
 "e": "✍️",
 "c": "communication"
+},
+{
+"id": "c2-acreage",
+"w": "acreage",
+"ipa": "ˈeɪ.kər.ɪdʒ",
+"pos": "n",
+"lvl": "C2",
+"def": "An area of land measured in acres.",
+"ex": "The farm has a large acreage.",
+"m": {
+"tr": "arazi büyüklüğü (dönüm)",
+"es": "superficie (en acres)",
+"pt": "área (em acres)",
+"de": "Fläche (in Acres)",
+"ru": "площадь (в акрах)",
+"uk": "площа (в акрах)"
+},
+"d": {
+"tr": "Akre ile ölçülen arazi alanı.",
+"es": "Terreno medido en acres.",
+"pt": "Terreno medido em acres.",
+"de": "Landfläche in Acres.",
+"ru": "Земля, измеренная в акрах.",
+"uk": "Земля, виміряна в акрах."
+},
+"e": "🌾",
+"c": "nature"
+},
+{
+"id": "c2-acrobatic",
+"w": "acrobatic",
+"ipa": "ˌæk.rəˈbæt.ɪk",
+"pos": "adj",
+"lvl": "C2",
+"def": "Moving the body in difficult, skillful ways.",
+"ex": "The dancer made an acrobatic jump.",
+"m": {
+"tr": "akrobatik",
+"es": "acrobático",
+"pt": "acrobático",
+"de": "akrobatisch",
+"ru": "акробатический",
+"uk": "акробатичний"
+},
+"d": {
+"tr": "Vücudu zor ve becerikli şekilde hareket ettiren.",
+"es": "Que mueve el cuerpo con gran habilidad.",
+"pt": "Que move o corpo com grande habilidade.",
+"de": "Mit schwierigen Körperbewegungen.",
+"ru": "С ловкими трудными движениями.",
+"uk": "Зі спритними складними рухами."
+},
+"e": "🤸",
+"c": "moreTopics"
+},
+{
+"id": "c2-acrobatics",
+"w": "acrobatics",
+"ipa": "ˌæk.rəˈbæt.ɪks",
+"pos": "n",
+"lvl": "C2",
+"def": "Difficult jumps and balancing, like in a circus.",
+"ex": "The show was full of acrobatics.",
+"m": {
+"tr": "akrobasi",
+"es": "acrobacias",
+"pt": "acrobacias",
+"de": "Akrobatik",
+"ru": "акробатика",
+"uk": "акробатика"
+},
+"d": {
+"tr": "Sirkteki gibi zor atlayışlar ve denge.",
+"es": "Saltos y equilibrios difíciles.",
+"pt": "Saltos e equilíbrios difíceis.",
+"de": "Schwierige Sprünge.",
+"ru": "Трудные прыжки и трюки.",
+"uk": "Складні стрибки й трюки."
+},
+"e": "🎪",
+"c": "moreTopics"
+},
+{
+"id": "c2-ad-lib",
+"w": "ad lib",
+"ipa": "ˌæd ˈlɪb",
+"pos": "v",
+"lvl": "C2",
+"def": "To speak without preparing.",
+"ex": "The actor forgot his lines and had to ad lib.",
+"m": {
+"tr": "doğaçlama konuşmak",
+"es": "improvisar (hablando)",
+"pt": "improvisar (a falar)",
+"de": "aus dem Stegreif sprechen",
+"ru": "импровизировать (говорить без подготовки)",
+"uk": "імпровізувати (говорити без підготовки)"
+},
+"d": {
+"tr": "Hazırlık yapmadan konuşmak.",
+"es": "Hablar sin preparación.",
+"pt": "Falar sem preparação.",
+"de": "Ohne Vorbereitung sprechen.",
+"ru": "Говорить без подготовки.",
+"uk": "Говорити без підготовки."
+},
+"e": "🎤",
+"c": "communication"
+},
+{
+"id": "c2-additive",
+"w": "additive",
+"ipa": "ˈæd.ə.tɪv",
+"pos": "n",
+"lvl": "C2",
+"def": "Something added to food to improve it or keep it.",
+"ex": "This bread has no additives.",
+"m": {
+"tr": "katkı maddesi",
+"es": "aditivo",
+"pt": "aditivo",
+"de": "Zusatzstoff",
+"ru": "пищевая добавка",
+"uk": "харчова добавка"
+},
+"d": {
+"tr": "Yiyeceği iyileştirmek ya da korumak için eklenen şey.",
+"es": "Sustancia añadida a la comida.",
+"pt": "Substância adicionada à comida.",
+"de": "Stoff im Essen.",
+"ru": "Вещество, добавленное в еду.",
+"uk": "Речовина, додана в їжу."
+},
+"e": "🧪",
+"c": "moreTopics"
+},
+{
+"id": "c2-adhesion",
+"w": "adhesion",
+"ipa": "ədˈhi.ʒən",
+"pos": "n",
+"lvl": "C2",
+"def": "Sticking to something.",
+"ex": "The glue gives strong adhesion.",
+"m": {
+"tr": "yapışma",
+"es": "adherencia",
+"pt": "aderência",
+"de": "Haftung",
+"ru": "сцепление (прилипание)",
+"uk": "зчеплення (прилипання)"
+},
+"d": {
+"tr": "Bir şeye yapışma.",
+"es": "Pegarse a algo.",
+"pt": "Colar-se a algo.",
+"de": "Das Kleben an etwas.",
+"ru": "Прилипание к чему-то.",
+"uk": "Прилипання до чогось."
+},
+"e": "🩹",
+"c": "college"
+},
+{
+"id": "c2-adornment",
+"w": "adornment",
+"ipa": "əˈdɔrn.mənt",
+"pos": "n",
+"lvl": "C2",
+"def": "A decoration.",
+"ex": "She wore no adornment except a ring.",
+"m": {
+"tr": "süs",
+"es": "adorno",
+"pt": "adorno",
+"de": "Schmuck (Verzierung)",
+"ru": "украшение",
+"uk": "прикраса"
+},
+"d": {
+"tr": "Bir süs.",
+"es": "Algo que decora.",
+"pt": "Algo que decora.",
+"de": "Etwas zur Zierde.",
+"ru": "Нечто для красоты.",
+"uk": "Щось для краси."
+},
+"e": "💍",
+"c": "describing"
+},
+{
+"id": "c2-agency",
+"w": "agency",
+"ipa": "ˈeɪ.dʒən.si",
+"pos": "n",
+"lvl": "C2",
+"def": "The power to make your own choices.",
+"ex": "People want more agency over their lives.",
+"m": {
+"tr": "irade (karar gücü)",
+"es": "capacidad de decisión",
+"pt": "capacidade de agir",
+"de": "Handlungsfähigkeit",
+"ru": "свобода действий",
+"uk": "здатність діяти"
+},
+"d": {
+"tr": "Kendi seçimlerini yapma gücü.",
+"es": "Poder de decidir por uno mismo.",
+"pt": "Poder de decidir por si.",
+"de": "Fähigkeit, selbst zu wählen.",
+"ru": "Способность решать самому.",
+"uk": "Здатність вирішувати самому."
+},
+"e": "🧭",
+"c": "thinking"
+},
+{
+"id": "c2-all-encompassing",
+"w": "all-encompassing",
+"ipa": "ˌɔl.ɪnˈkʌm.pə.sɪŋ",
+"pos": "adj",
+"lvl": "C2",
+"def": "Including everything.",
+"ex": "Her love of music is all-encompassing.",
+"m": {
+"tr": "her şeyi kapsayan",
+"es": "que lo abarca todo",
+"pt": "abrangente (que abrange tudo)",
+"de": "allumfassend",
+"ru": "всеобъемлющий",
+"uk": "всеосяжний"
+},
+"d": {
+"tr": "Her şeyi içine alan.",
+"es": "Que lo incluye todo.",
+"pt": "Que inclui tudo.",
+"de": "Alles einschließend.",
+"ru": "Включающий всё.",
+"uk": "Що охоплює все."
+},
+"e": "🌐",
+"c": "describing"
+},
+{
+"id": "c2-allegorical",
+"w": "allegorical",
+"ipa": "ˌæl.əˈɡɔr.ɪ.kəl",
+"pos": "adj",
+"lvl": "C2",
+"def": "Having a hidden meaning in a story.",
+"ex": "It's an allegorical tale about greed.",
+"m": {
+"tr": "alegorik",
+"es": "alegórico",
+"pt": "alegórico",
+"de": "allegorisch",
+"ru": "аллегорический",
+"uk": "алегоричний"
+},
+"d": {
+"tr": "Hikâyede gizli anlamı olan.",
+"es": "Con significado oculto.",
+"pt": "Com significado oculto.",
+"de": "Mit verstecktem Sinn.",
+"ru": "Со скрытым смыслом.",
+"uk": "Із прихованим змістом."
+},
+"e": "📖",
+"c": "college"
+},
+{
+"id": "c2-anarchic",
+"w": "anarchic",
+"ipa": "æˈnɑr.kɪk",
+"pos": "adj",
+"lvl": "C2",
+"def": "Without rules or control.",
+"ex": "The classroom was anarchic.",
+"m": {
+"tr": "başıboş (kuralsız)",
+"es": "anárquico",
+"pt": "anárquico",
+"de": "anarchisch",
+"ru": "анархический (неуправляемый)",
+"uk": "анархічний (некерований)"
+},
+"d": {
+"tr": "Kural ya da kontrol olmadan.",
+"es": "Sin reglas ni control.",
+"pt": "Sem regras nem controlo.",
+"de": "Ohne Regeln.",
+"ru": "Без правил и порядка.",
+"uk": "Без правил і порядку."
+},
+"e": "🌀",
+"c": "problems"
+},
+{
+"id": "c2-angular",
+"w": "angular",
+"ipa": "ˈæŋ.ɡjə.lər",
+"pos": "adj",
+"lvl": "C2",
+"def": "Having sharp corners, or thin and bony.",
+"ex": "He has an angular face.",
+"m": {
+"tr": "köşeli",
+"es": "anguloso",
+"pt": "anguloso",
+"de": "kantig",
+"ru": "угловатый",
+"uk": "кутастий"
+},
+"d": {
+"tr": "Keskin köşeleri olan ya da zayıf ve kemikli.",
+"es": "Con esquinas marcadas.",
+"pt": "Com cantos marcados.",
+"de": "Mit scharfen Ecken.",
+"ru": "С острыми углами.",
+"uk": "З гострими кутами."
+},
+"e": "📐",
+"c": "describing"
+},
+{
+"id": "c2-anthropological",
+"w": "anthropological",
+"ipa": "ˌæn.θrə.pəˈlɑdʒ.ɪ.kəl",
+"pos": "adj",
+"lvl": "C2",
+"def": "About the study of people and cultures.",
+"ex": "They did anthropological research.",
+"m": {
+"tr": "antropolojik",
+"es": "antropológico",
+"pt": "antropológico",
+"de": "anthropologisch",
+"ru": "антропологический",
+"uk": "антропологічний"
+},
+"d": {
+"tr": "İnsan ve kültür bilimiyle ilgili.",
+"es": "Del estudio de culturas.",
+"pt": "Do estudo de culturas.",
+"de": "Zur Menschenkunde.",
+"ru": "О науке о людях.",
+"uk": "Про науку про людей."
+},
+"e": "🗿",
+"c": "college"
+},
+{
+"id": "c2-antithetical",
+"w": "antithetical",
+"ipa": "ˌæn.tɪˈθɛt.ɪ.kəl",
+"pos": "adj",
+"lvl": "C2",
+"def": "Directly opposite.",
+"ex": "His views are antithetical to mine.",
+"m": {
+"tr": "tamamen zıt",
+"es": "antitético",
+"pt": "antitético",
+"de": "gegensätzlich",
+"ru": "противоположный",
+"uk": "протилежний"
+},
+"d": {
+"tr": "Tam tersi.",
+"es": "Totalmente opuesto.",
+"pt": "Totalmente oposto.",
+"de": "Völlig entgegengesetzt.",
+"ru": "Прямо противоположный.",
+"uk": "Цілком протилежний."
+},
+"e": "↔️",
+"c": "thinking"
+},
+{
+"id": "c2-archetypal",
+"w": "archetypal",
+"ipa": "ˌɑr.kɪˈtaɪ.pəl",
+"pos": "adj",
+"lvl": "C2",
+"def": "A perfect typical example of something.",
+"ex": "He is the archetypal English gentleman.",
+"m": {
+"tr": "tipik (örnek)",
+"es": "arquetípico",
+"pt": "arquetípico",
+"de": "typisch (archetypisch)",
+"ru": "типичный (архетипический)",
+"uk": "типовий (архетипний)"
+},
+"d": {
+"tr": "Bir şeyin mükemmel tipik örneği.",
+"es": "Ejemplo típico perfecto.",
+"pt": "Exemplo típico perfeito.",
+"de": "Typisches Musterbeispiel.",
+"ru": "Образцовый пример.",
+"uk": "Взірцевий приклад."
+},
+"e": "🗽",
+"c": "describing"
+},
+{
+"id": "c2-archival",
+"w": "archival",
+"ipa": "ɑrˈkaɪ.vəl",
+"pos": "adj",
+"lvl": "C2",
+"def": "From or about old records.",
+"ex": "They used archival photos.",
+"m": {
+"tr": "arşivlik",
+"es": "de archivo",
+"pt": "de arquivo",
+"de": "Archiv-",
+"ru": "архивный",
+"uk": "архівний"
+},
+"d": {
+"tr": "Eski kayıtlardan ya da onlarla ilgili.",
+"es": "De documentos antiguos.",
+"pt": "De documentos antigos.",
+"de": "Aus alten Akten.",
+"ru": "Из старых записей.",
+"uk": "Зі старих записів."
+},
+"e": "🗄️",
+"c": "college"
+},
+{
+"id": "c2-assimilation",
+"w": "assimilation",
+"ipa": "əˌsɪm.əˈleɪ.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "Becoming part of a new group or culture.",
+"ex": "Language helps assimilation.",
+"m": {
+"tr": "asimilasyon (uyum)",
+"es": "asimilación",
+"pt": "assimilação",
+"de": "Assimilation (Eingliederung)",
+"ru": "ассимиляция",
+"uk": "асиміляція"
+},
+"d": {
+"tr": "Yeni bir grubun ya da kültürün parçası olma.",
+"es": "Integrarse en una cultura nueva.",
+"pt": "Integrar-se numa cultura nova.",
+"de": "Teil einer neuen Kultur werden.",
+"ru": "Вхождение в новую культуру.",
+"uk": "Входження в нову культуру."
+},
+"e": "🧩",
+"c": "people"
+},
+{
+"id": "c2-astringent",
+"w": "astringent",
+"ipa": "əˈstrɪn.dʒənt",
+"pos": "adj",
+"lvl": "C2",
+"def": "Sharp or bitter, or very critical.",
+"ex": "The wine has an astringent taste.",
+"m": {
+"tr": "buruk (sert)",
+"es": "astringente (áspero)",
+"pt": "adstringente (áspero)",
+"de": "herb",
+"ru": "вяжущий (терпкий)",
+"uk": "в'яжучий (терпкий)"
+},
+"d": {
+"tr": "Keskin ya da acı, ya da çok eleştirel.",
+"es": "Áspero o muy crítico.",
+"pt": "Áspero ou muito crítico.",
+"de": "Herb oder scharf.",
+"ru": "Терпкий или колкий.",
+"uk": "Терпкий або колючий."
+},
+"e": "🍋",
+"c": "describing"
+},
+{
+"id": "c2-athleticism",
+"w": "athleticism",
+"ipa": "æθˈlɛt.ɪ.sɪz.əm",
+"pos": "n",
+"lvl": "C2",
+"def": "Strength and skill in sport.",
+"ex": "Her athleticism is amazing.",
+"m": {
+"tr": "atletik yetenek",
+"es": "condición atlética",
+"pt": "atletismo (forma física)",
+"de": "Sportlichkeit",
+"ru": "спортивность",
+"uk": "спортивність"
+},
+"d": {
+"tr": "Sporda güç ve beceri.",
+"es": "Fuerza y habilidad deportiva.",
+"pt": "Força e habilidade desportiva.",
+"de": "Sportliche Kraft.",
+"ru": "Спортивная сила и ловкость.",
+"uk": "Спортивна сила і спритність."
+},
+"e": "🏃",
+"c": "moreTopics"
+},
+{
+"id": "c2-avian",
+"w": "avian",
+"ipa": "ˈeɪ.vi.ən",
+"pos": "adj",
+"lvl": "C2",
+"def": "About birds.",
+"ex": "Scientists study avian flu.",
+"m": {
+"tr": "kuşlarla ilgili",
+"es": "aviar",
+"pt": "aviário (das aves)",
+"de": "Vogel-",
+"ru": "птичий",
+"uk": "пташиний"
+},
+"d": {
+"tr": "Kuş türlerine ait.",
+"es": "De las aves.",
+"pt": "Das aves.",
+"de": "Die Vögel betreffend.",
+"ru": "Относящийся к птицам.",
+"uk": "Що стосується птахів."
+},
+"e": "🐦",
+"c": "nature"
+},
+{
+"id": "c2-axiomatic",
+"w": "axiomatic",
+"ipa": "ˌæk.si.əˈmæt.ɪk",
+"pos": "adj",
+"lvl": "C2",
+"def": "Obviously true.",
+"ex": "It's axiomatic that health matters.",
+"m": {
+"tr": "apaçık (aksiyomatik)",
+"es": "axiomático (evidente)",
+"pt": "axiomático (evidente)",
+"de": "selbstverständlich",
+"ru": "бесспорный (аксиоматичный)",
+"uk": "незаперечний (аксіоматичний)"
+},
+"d": {
+"tr": "Açıkça doğru.",
+"es": "Evidentemente cierto.",
+"pt": "Evidentemente verdadeiro.",
+"de": "Offensichtlich wahr.",
+"ru": "Очевидно верный.",
+"uk": "Очевидно правильний."
+},
+"e": "📏",
+"c": "thinking"
+},
+{
+"id": "c2-belligerence",
+"w": "belligerence",
+"ipa": "bəˈlɪdʒ.ər.əns",
+"pos": "n",
+"lvl": "C2",
+"def": "Wanting to fight or argue.",
+"ex": "His belligerence scared people.",
+"m": {
+"tr": "kavgacılık",
+"es": "agresividad (beligerancia)",
+"pt": "agressividade",
+"de": "Streitlust",
+"ru": "воинственность",
+"uk": "войовничість"
+},
+"d": {
+"tr": "Kavga etmek ya da tartışmak isteme.",
+"es": "Ganas de pelear.",
+"pt": "Vontade de lutar.",
+"de": "Lust am Streit.",
+"ru": "Стремление к ссоре.",
+"uk": "Прагнення до сварки."
+},
+"e": "😠",
+"c": "people"
+},
+{
+"id": "c2-blandishment",
+"w": "blandishment",
+"ipa": "ˈblæn.dɪʃ.mənt",
+"pos": "n",
+"lvl": "C2",
+"def": "Nice words used to persuade.",
+"ex": "She ignored his blandishments.",
+"m": {
+"tr": "tatlı dil (kandırmaca)",
+"es": "halago (lisonja)",
+"pt": "lisonja",
+"de": "Schmeichelei (Lockung)",
+"ru": "увещевание (лесть)",
+"uk": "улесливість"
+},
+"d": {
+"tr": "İkna etmek için kullanılan hoş sözler.",
+"es": "Palabras dulces para convencer.",
+"pt": "Palavras doces para convencer.",
+"de": "Süße Worte zum Überreden.",
+"ru": "Ласковые слова для убеждения.",
+"uk": "Улесливі слова для переконання."
+},
+"e": "🍬",
+"c": "communication"
+},
+{
+"id": "c2-blitz",
+"w": "blitz",
+"ipa": "blɪts",
+"pos": "n",
+"lvl": "C2",
+"def": "A sudden big effort.",
+"ex": "We had a cleaning blitz before guests came.",
+"m": {
+"tr": "yoğun atak (kampanya)",
+"es": "ofensiva (esfuerzo intenso)",
+"pt": "ofensiva (esforço intenso)",
+"de": "Großaktion",
+"ru": "штурм (рывок)",
+"uk": "штурм (ривок)"
+},
+"d": {
+"tr": "Ani büyük çaba.",
+"es": "Gran esfuerzo repentino.",
+"pt": "Grande esforço súbito.",
+"de": "Plötzliche Großaktion.",
+"ru": "Внезапное большое усилие.",
+"uk": "Раптове велике зусилля."
+},
+"e": "⚡",
+"c": "work"
+},
+{
+"id": "c2-brouhaha",
+"w": "brouhaha",
+"ipa": "ˈbru.hɑ.hɑ",
+"pos": "n",
+"lvl": "C2",
+"def": "A noisy fuss.",
+"ex": "There was a brouhaha over the new rules.",
+"m": {
+"tr": "yaygara",
+"es": "alboroto",
+"pt": "alarido (rebuliço)",
+"de": "Wirbel (Aufregung)",
+"ru": "шумиха",
+"uk": "галас"
+},
+"d": {
+"tr": "Gürültülü telaş.",
+"es": "Jaleo ruidoso.",
+"pt": "Confusão barulhenta.",
+"de": "Lautes Aufheben.",
+"ru": "Шумная суета.",
+"uk": "Гучна метушня."
+},
+"e": "📣",
+"c": "problems"
+},
+{
+"id": "c2-buzzard",
+"w": "buzzard",
+"ipa": "ˈbʌz.ərd",
+"pos": "n",
+"lvl": "C2",
+"def": "A large bird of prey.",
+"ex": "A buzzard circled over the field.",
+"m": {
+"tr": "şahin (akbaba)",
+"es": "ratonero (buitre)",
+"pt": "bútio (abutre)",
+"de": "Bussard",
+"ru": "канюк (стервятник)",
+"uk": "канюк (стерв'ятник)"
+},
+"d": {
+"tr": "Büyük yırtıcı kuş.",
+"es": "Ave rapaz grande.",
+"pt": "Ave de rapina grande.",
+"de": "Großer Greifvogel.",
+"ru": "Крупная хищная птица.",
+"uk": "Великий хижий птах."
+},
+"e": "🦅",
+"c": "nature"
+},
+{
+"id": "c2-calamitous",
+"w": "calamitous",
+"ipa": "kəˈlæm.ə.təs",
+"pos": "adj",
+"lvl": "C2",
+"def": "Causing great damage.",
+"ex": "The flood was calamitous.",
+"m": {
+"tr": "felaket getiren",
+"es": "calamitoso",
+"pt": "calamitoso",
+"de": "verheerend",
+"ru": "катастрофический (пагубный)",
+"uk": "згубний"
+},
+"d": {
+"tr": "Büyük hasara yol açan.",
+"es": "Que causa grandes daños.",
+"pt": "Que causa grandes danos.",
+"de": "Großen Schaden bringend.",
+"ru": "Несущий большой вред.",
+"uk": "Що несе велику шкоду."
+},
+"e": "🌪️",
+"c": "problems"
+},
+{
+"id": "c2-centralized",
+"w": "centralized",
+"ipa": "ˈsɛn.trə.laɪzd",
+"pos": "adj",
+"lvl": "C2",
+"def": "Controlled from one main place.",
+"ex": "It's a centralized system.",
+"m": {
+"tr": "merkezî",
+"es": "centralizado",
+"pt": "centralizado",
+"de": "zentralisiert",
+"ru": "централизованный",
+"uk": "централізований"
+},
+"d": {
+"tr": "Tek ana yerden kontrol edilen.",
+"es": "Controlado desde un centro.",
+"pt": "Controlado a partir de um centro.",
+"de": "Von einem Ort gesteuert.",
+"ru": "Управляемый из центра.",
+"uk": "Керований із центру."
+},
+"e": "🎯",
+"c": "work"
+},
+{
+"id": "c2-chronology",
+"w": "chronology",
+"ipa": "krəˈnɑl.ə.dʒi",
+"pos": "n",
+"lvl": "C2",
+"def": "The order in which events happened.",
+"ex": "Get the chronology right.",
+"m": {
+"tr": "kronoloji (olay sırası)",
+"es": "cronología",
+"pt": "cronologia",
+"de": "Chronologie",
+"ru": "хронология",
+"uk": "хронологія"
+},
+"d": {
+"tr": "Olayların olduğu sıra.",
+"es": "Orden de los hechos.",
+"pt": "Ordem dos factos.",
+"de": "Reihenfolge der Ereignisse.",
+"ru": "Порядок событий.",
+"uk": "Порядок подій."
+},
+"e": "📅",
+"c": "moreTopics"
+},
+{
+"id": "c2-cinematographer",
+"w": "cinematographer",
+"ipa": "ˌsɪn.ə.məˈtɑɡ.rə.fər",
+"pos": "n",
+"lvl": "C2",
+"def": "The person in charge of filming a movie.",
+"ex": "The cinematographer used natural light.",
+"m": {
+"tr": "görüntü yönetmeni",
+"es": "director de fotografía",
+"pt": "diretor de fotografia",
+"de": "Kameramann",
+"ru": "оператор-постановщик",
+"uk": "оператор-постановник"
+},
+"d": {
+"tr": "Film çekiminden sorumlu kişi.",
+"es": "Responsable de la imagen de una película.",
+"pt": "Responsável pela imagem de um filme.",
+"de": "Verantwortlich für die Bilder.",
+"ru": "Отвечает за съёмку фильма.",
+"uk": "Відповідає за зйомку фільму."
+},
+"e": "🎥",
+"c": "moreTopics"
+},
+{
+"id": "c2-combustion",
+"w": "combustion",
+"ipa": "kəmˈbʌs.tʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "The process of burning.",
+"ex": "The engine works by combustion.",
+"m": {
+"tr": "yanma",
+"es": "combustión",
+"pt": "combustão",
+"de": "Verbrennung",
+"ru": "горение (сгорание)",
+"uk": "горіння (згоряння)"
+},
+"d": {
+"tr": "Yanma süreci.",
+"es": "Proceso de arder.",
+"pt": "Processo de arder.",
+"de": "Vorgang des Brennens.",
+"ru": "Процесс горения.",
+"uk": "Процес горіння."
+},
+"e": "🔥",
+"c": "college"
+},
+{
+"id": "c2-computerize",
+"w": "computerize",
+"ipa": "kəmˈpju.tə.raɪz",
+"pos": "v",
+"lvl": "C2",
+"def": "To start using computers for a job.",
+"ex": "We need to computerize all our records.",
+"m": {
+"tr": "bilgisayara geçirmek",
+"es": "informatizar",
+"pt": "informatizar",
+"de": "computerisieren",
+"ru": "компьютеризировать",
+"uk": "комп'ютеризувати"
+},
+"d": {
+"tr": "Bir iş için bilgisayar kullanmaya başlamak.",
+"es": "Pasar algo a ordenador.",
+"pt": "Passar algo para computador.",
+"de": "Auf Computer umstellen.",
+"ru": "Переводить на компьютеры.",
+"uk": "Переводити на комп'ютери."
+},
+"e": "💻",
+"c": "work"
+},
+{
+"id": "c2-conciliation",
+"w": "conciliation",
+"ipa": "kənˌsɪl.iˈeɪ.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "Ending a disagreement peacefully.",
+"ex": "They tried conciliation first.",
+"m": {
+"tr": "uzlaştırma",
+"es": "conciliación",
+"pt": "conciliação",
+"de": "Schlichtung (Versöhnung)",
+"ru": "примирение (согласительная процедура)",
+"uk": "примирення (погоджувальна процедура)"
+},
+"d": {
+"tr": "Bir anlaşmazlığı barışçıl bitirme.",
+"es": "Acabar un conflicto en paz.",
+"pt": "Acabar um conflito em paz.",
+"de": "Streit friedlich beenden.",
+"ru": "Мирное окончание спора.",
+"uk": "Мирне закінчення суперечки."
+},
+"e": "🕊️",
+"c": "people"
+},
+{
+"id": "c2-concurrence",
+"w": "concurrence",
+"ipa": "kənˈkɜr.əns",
+"pos": "n",
+"lvl": "C2",
+"def": "Agreement, or happening at the same time.",
+"ex": "We need the board's concurrence.",
+"m": {
+"tr": "onay (mutabakat)",
+"es": "conformidad (concurrencia)",
+"pt": "concordância",
+"de": "Zustimmung",
+"ru": "согласие (совпадение)",
+"uk": "згода (збіг)"
+},
+"d": {
+"tr": "Anlaşma ya da aynı anda olma.",
+"es": "Acuerdo o coincidencia.",
+"pt": "Acordo ou coincidência.",
+"de": "Zustimmung oder Gleichzeitigkeit.",
+"ru": "Согласие или совпадение.",
+"uk": "Згода або збіг."
+},
+"e": "🤝",
+"c": "communication"
+},
+{
+"id": "c2-confection",
+"w": "confection",
+"ipa": "kənˈfɛk.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "A sweet food, or something made with skill.",
+"ex": "The cake was a beautiful confection.",
+"m": {
+"tr": "şekerleme (tatlı)",
+"es": "dulce (confección)",
+"pt": "doce (confeção)",
+"de": "Konfekt",
+"ru": "кондитерское изделие",
+"uk": "кондитерський виріб"
+},
+"d": {
+"tr": "Tatlı yiyecek ya da ustalıkla yapılmış şey.",
+"es": "Dulce elaborado.",
+"pt": "Doce elaborado.",
+"de": "Süßes Gebäck.",
+"ru": "Сладкое изделие.",
+"uk": "Солодкий виріб."
+},
+"e": "🍬",
+"c": "moreTopics"
+},
+{
+"id": "c2-connote",
+"w": "connote",
+"ipa": "kəˈnoʊt",
+"pos": "v",
+"lvl": "C2",
+"def": "To suggest an extra meaning.",
+"ex": "\"Home\" connotes warmth.",
+"m": {
+"tr": "çağrıştırmak (yan anlam taşımak)",
+"es": "connotar",
+"pt": "conotar",
+"de": "mitschwingen lassen (konnotieren)",
+"ru": "подразумевать (иметь оттенок)",
+"uk": "мати відтінок (конотувати)"
+},
+"d": {
+"tr": "Ek bir anlam düşündürmek.",
+"es": "Sugerir un sentido extra.",
+"pt": "Sugerir um sentido extra.",
+"de": "Zusatzbedeutung haben.",
+"ru": "Вызывать доп. смысл.",
+"uk": "Викликати дод. зміст."
+},
+"e": "💬",
+"c": "communication"
+},
+{
+"id": "c2-consignment",
+"w": "consignment",
+"ipa": "kənˈsaɪn.mənt",
+"pos": "n",
+"lvl": "C2",
+"def": "A group of goods sent together.",
+"ex": "A consignment of books arrived.",
+"m": {
+"tr": "sevkiyat partisi",
+"es": "remesa (partida)",
+"pt": "remessa (lote)",
+"de": "Lieferung (Sendung)",
+"ru": "партия товара",
+"uk": "партія товару"
+},
+"d": {
+"tr": "Birlikte gönderilen mallar.",
+"es": "Grupo de productos enviados.",
+"pt": "Grupo de produtos enviados.",
+"de": "Gesendete Warenmenge.",
+"ru": "Отправленная партия.",
+"uk": "Відправлена партія."
+},
+"e": "📦",
+"c": "work"
+},
+{
+"id": "c2-constrained",
+"w": "constrained",
+"ipa": "kənˈstreɪnd",
+"pos": "adj",
+"lvl": "C2",
+"def": "Limited, not free.",
+"ex": "We are constrained by our budget.",
+"m": {
+"tr": "kısıtlı",
+"es": "limitado (restringido)",
+"pt": "limitado (condicionado)",
+"de": "eingeschränkt",
+"ru": "ограниченный (стеснённый)",
+"uk": "обмежений (скутий)"
+},
+"d": {
+"tr": "Sınırlı, özgür olmayan.",
+"es": "Limitado, sin libertad.",
+"pt": "Limitado, sem liberdade.",
+"de": "Begrenzt, nicht frei.",
+"ru": "Ограниченный, несвободный.",
+"uk": "Обмежений, невільний."
+},
+"e": "⛓️",
+"c": "work"
+},
+{
+"id": "c2-cordon",
+"w": "cordon",
+"ipa": "ˈkɔr.dən",
+"pos": "n",
+"lvl": "C2",
+"def": "A line of police or fences around an area.",
+"ex": "Police put a cordon around the building.",
+"m": {
+"tr": "kordon (güvenlik çemberi)",
+"es": "cordón (policial)",
+"pt": "cordão (policial)",
+"de": "Absperrung",
+"ru": "оцепление",
+"uk": "оточення (кордон)"
+},
+"d": {
+"tr": "Bir alanın etrafında polis ya da çit hattı.",
+"es": "Línea de policías o vallas.",
+"pt": "Linha de polícias ou vedações.",
+"de": "Polizeiliche Absperrung.",
+"ru": "Линия полиции вокруг места.",
+"uk": "Лінія поліції навколо місця."
+},
+"e": "🚧",
+"c": "moreEveryday"
+},
+{
+"id": "c2-correlation",
+"w": "correlation",
+"ipa": "ˌkɔr.əˈleɪ.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "A connection between two things.",
+"ex": "There's a correlation between sleep and mood.",
+"m": {
+"tr": "korelasyon (bağıntı)",
+"es": "correlación",
+"pt": "correlação",
+"de": "Zusammenhang (Korrelation)",
+"ru": "корреляция (взаимосвязь)",
+"uk": "кореляція (взаємозв'язок)"
+},
+"d": {
+"tr": "İki şey arasındaki bağlantı.",
+"es": "Relación entre dos cosas.",
+"pt": "Relação entre duas coisas.",
+"de": "Zusammenhang zweier Dinge.",
+"ru": "Связь двух явлений.",
+"uk": "Зв'язок двох явищ."
+},
+"e": "📈",
+"c": "college"
+},
+{
+"id": "c2-crystallize",
+"w": "crystallize",
+"ipa": "ˈkrɪs.tə.laɪz",
+"pos": "v",
+"lvl": "C2",
+"def": "To become clear and certain.",
+"ex": "My ideas began to crystallize.",
+"m": {
+"tr": "netleşmek (kristalleşmek)",
+"es": "cristalizar (concretarse)",
+"pt": "cristalizar (concretizar-se)",
+"de": "sich herauskristallisieren",
+"ru": "оформиться (проясниться)",
+"uk": "викристалізуватися"
+},
+"d": {
+"tr": "Açık ve kesin hâle gelmek.",
+"es": "Hacerse claro y concreto.",
+"pt": "Tornar-se claro e concreto.",
+"de": "Klar und fest werden.",
+"ru": "Становиться ясным.",
+"uk": "Ставати ясним."
+},
+"e": "💎",
+"c": "thinking"
+},
+{
+"id": "c2-deaden",
+"w": "deaden",
+"ipa": "ˈdɛd.ən",
+"pos": "v",
+"lvl": "C2",
+"def": "To make a feeling or sound less strong.",
+"ex": "The walls deaden the noise.",
+"m": {
+"tr": "azaltmak (köreltmek)",
+"es": "amortiguar",
+"pt": "abafar (amortecer)",
+"de": "dämpfen (betäuben)",
+"ru": "приглушать",
+"uk": "приглушувати"
+},
+"d": {
+"tr": "Bir duyguyu ya da sesi zayıflatmak.",
+"es": "Hacer menos fuerte un sonido.",
+"pt": "Tornar um som menos forte.",
+"de": "Schwächer machen.",
+"ru": "Делать тише или слабее.",
+"uk": "Робити тихішим чи слабшим."
+},
+"e": "🔇",
+"c": "feelings"
+},
+{
+"id": "c2-disparaging",
+"w": "disparaging",
+"ipa": "dɪˈspær.ɪ.dʒɪŋ",
+"pos": "adj",
+"lvl": "C2",
+"def": "Showing that you think little of someone.",
+"ex": "He made disparaging remarks.",
+"m": {
+"tr": "küçümseyici (aşağılayıcı)",
+"es": "despectivo",
+"pt": "depreciativo",
+"de": "abfällig",
+"ru": "пренебрежительный (уничижительный)",
+"uk": "зневажливий (принизливий)"
+},
+"d": {
+"tr": "Birini az önemsediğini gösteren.",
+"es": "Que muestra desprecio.",
+"pt": "Que mostra desprezo.",
+"de": "Abwertend.",
+"ru": "Выражающий пренебрежение.",
+"uk": "Що виражає зневагу."
+},
+"e": "👎",
+"c": "communication"
+},
+{
+"id": "c2-dispersal",
+"w": "dispersal",
+"ipa": "dɪˈspɜr.səl",
+"pos": "n",
+"lvl": "C2",
+"def": "Spreading things over a wide area.",
+"ex": "Birds help seed dispersal.",
+"m": {
+"tr": "dağılma (yayılma)",
+"es": "dispersión",
+"pt": "dispersão",
+"de": "Verbreitung (Ausbreitung)",
+"ru": "рассеивание (распространение)",
+"uk": "розсіювання (поширення)"
+},
+"d": {
+"tr": "Şeyleri geniş alana yayma.",
+"es": "Esparcir cosas por un área.",
+"pt": "Espalhar coisas por uma área.",
+"de": "Verteilen über Fläche.",
+"ru": "Распределение по площади.",
+"uk": "Розподіл по площі."
+},
+"e": "🌬️",
+"c": "nature"
+},
+{
+"id": "c2-distillation",
+"w": "distillation",
+"ipa": "ˌdɪs.təˈleɪ.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "Making liquid pure by heating, or the best part of something.",
+"ex": "The book is a distillation of his ideas.",
+"m": {
+"tr": "damıtma (öz)",
+"es": "destilación (síntesis)",
+"pt": "destilação (síntese)",
+"de": "Destillation (Essenz)",
+"ru": "дистилляция (выжимка)",
+"uk": "дистиляція (вижимка)"
+},
+"d": {
+"tr": "Isıtarak sıvıyı saflaştırma ya da bir şeyin özü.",
+"es": "Purificar líquidos o lo esencial.",
+"pt": "Purificar líquidos ou o essencial.",
+"de": "Reinigen oder Essenz.",
+"ru": "Очистка или квинтэссенция.",
+"uk": "Очищення або квінтесенція."
+},
+"e": "⚗️",
+"c": "college"
+},
+{
+"id": "c2-dole-out",
+"w": "dole out",
+"ipa": "ˌdoʊl ˈaʊt",
+"pos": "pv",
+"lvl": "C2",
+"def": "To give out in small amounts.",
+"ex": "She will dole out sweets to the kids.",
+"m": {
+"tr": "dağıtmak (azar azar)",
+"es": "repartir (con cuentagotas)",
+"pt": "distribuir (às pinguinhas)",
+"de": "austeilen",
+"ru": "раздавать (понемногу)",
+"uk": "роздавати (потроху)"
+},
+"d": {
+"tr": "Küçük miktarlarda dağıtmak.",
+"es": "Dar en pequeñas cantidades.",
+"pt": "Dar em pequenas quantidades.",
+"de": "In kleinen Mengen geben.",
+"ru": "Выдавать понемногу.",
+"uk": "Видавати потроху."
+},
+"e": "🍬",
+"c": "moreEveryday"
+},
+{
+"id": "c2-dribble",
+"w": "dribble",
+"ipa": "ˈdrɪb.əl",
+"pos": "v",
+"lvl": "C2",
+"def": "To move a ball with small touches, or to drip.",
+"ex": "Watch him dribble past three players.",
+"m": {
+"tr": "top sürmek (damlamak)",
+"es": "regatear (gotear)",
+"pt": "driblar (pingar)",
+"de": "dribbeln (tropfen)",
+"ru": "вести мяч (капать)",
+"uk": "вести м'яч (капати)"
+},
+"d": {
+"tr": "Topu küçük dokunuşlarla sürmek ya da damlamak.",
+"es": "Llevar el balón con toques.",
+"pt": "Levar a bola com toques.",
+"de": "Ball eng führen.",
+"ru": "Вести мяч касаниями.",
+"uk": "Вести м'яч дотиками."
+},
+"e": "⚽",
+"c": "moreTopics"
+},
+{
+"id": "c2-dwarf",
+"w": "dwarf",
+"ipa": "dwɔrf",
+"pos": "v",
+"lvl": "C2",
+"def": "To make something look very small.",
+"ex": "Big towers dwarf the houses around them.",
+"m": {
+"tr": "cüce bırakmak (gölgede bırakmak)",
+"es": "empequeñecer",
+"pt": "apequenar",
+"de": "winzig erscheinen lassen",
+"ru": "затмевать (делать крошечным)",
+"uk": "робити крихітним (затьмарювати)"
+},
+"d": {
+"tr": "Bir şeyi çok küçük göstermek.",
+"es": "Hacer que algo parezca pequeño.",
+"pt": "Fazer algo parecer pequeno.",
+"de": "Klein wirken lassen.",
+"ru": "Делать маленьким на фоне.",
+"uk": "Робити маленьким на тлі."
+},
+"e": "🗼",
+"c": "describing"
+},
+{
+"id": "c2-echo",
+"w": "echo",
+"ipa": "ˈɛk.oʊ",
+"pos": "v",
+"lvl": "C2",
+"def": "To repeat or agree with an idea.",
+"ex": "Her words echoed what I felt.",
+"m": {
+"tr": "yankılamak (tekrarlamak)",
+"es": "hacerse eco",
+"pt": "ecoar (repetir)",
+"de": "widerspiegeln (wiederholen)",
+"ru": "вторить (перекликаться)",
+"uk": "вторити (перегукуватися)"
+},
+"d": {
+"tr": "Bir fikri tekrar etmek ya da onaylamak.",
+"es": "Repetir una idea.",
+"pt": "Repetir uma ideia.",
+"de": "Eine Idee wiederholen.",
+"ru": "Повторять мысль.",
+"uk": "Повторювати думку."
+},
+"e": "🔁",
+"c": "communication"
+},
+{
+"id": "c2-edify",
+"w": "edify",
+"ipa": "ˈɛd.ə.faɪ",
+"pos": "v",
+"lvl": "C2",
+"def": "To teach in a way that improves the mind.",
+"ex": "The talk was meant to edify students.",
+"m": {
+"tr": "aydınlatmak (eğitmek)",
+"es": "edificar (instruir)",
+"pt": "edificar (instruir)",
+"de": "erbauen (bilden)",
+"ru": "просвещать (наставлять)",
+"uk": "просвітлювати (повчати)"
+},
+"d": {
+"tr": "Zihni geliştirecek şekilde öğretmek.",
+"es": "Enseñar para mejorar la mente.",
+"pt": "Ensinar para melhorar a mente.",
+"de": "Geistig bilden.",
+"ru": "Учить для развития ума.",
+"uk": "Навчати для розвитку розуму."
+},
+"e": "📚",
+"c": "moreTopics"
+},
+{
+"id": "c2-elasticity",
+"w": "elasticity",
+"ipa": "ɪˌlæsˈtɪs.ə.ti",
+"pos": "n",
+"lvl": "C2",
+"def": "Being able to stretch and go back.",
+"ex": "Skin loses elasticity with age.",
+"m": {
+"tr": "esneklik (elastikiyet)",
+"es": "elasticidad",
+"pt": "elasticidade",
+"de": "Elastizität",
+"ru": "упругость (эластичность)",
+"uk": "пружність (еластичність)"
+},
+"d": {
+"tr": "Esneyip geri dönebilme.",
+"es": "Capacidad de estirarse y volver.",
+"pt": "Capacidade de esticar e voltar.",
+"de": "Dehnbarkeit.",
+"ru": "Способность растягиваться.",
+"uk": "Здатність розтягуватися."
+},
+"e": "🪢",
+"c": "college"
+},
+{
+"id": "c2-eminence",
+"w": "eminence",
+"ipa": "ˈɛm.ə.nəns",
+"pos": "n",
+"lvl": "C2",
+"def": "Being famous and respected.",
+"ex": "She rose to eminence as a writer.",
+"m": {
+"tr": "seçkinlik (ün)",
+"es": "eminencia (prestigio)",
+"pt": "eminência (prestígio)",
+"de": "Ansehen",
+"ru": "известность (высокое положение)",
+"uk": "відомість (високе становище)"
+},
+"d": {
+"tr": "Ünlü ve saygın olma.",
+"es": "Ser famoso y respetado.",
+"pt": "Ser famoso e respeitado.",
+"de": "Berühmt und geachtet.",
+"ru": "Слава и уважение.",
+"uk": "Слава й повага."
+},
+"e": "🎖️",
+"c": "people"
+},
+{
+"id": "c2-emulation",
+"w": "emulation",
+"ipa": "ˌɛm.jəˈleɪ.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "Trying to be like someone you admire.",
+"ex": "His work is worthy of emulation.",
+"m": {
+"tr": "öykünme",
+"es": "emulación",
+"pt": "emulação",
+"de": "Nacheiferung",
+"ru": "подражание (соперничество)",
+"uk": "наслідування"
+},
+"d": {
+"tr": "Hayran olduğun biri gibi olmaya çalışma.",
+"es": "Intentar parecerse a alguien.",
+"pt": "Tentar parecer-se com alguém.",
+"de": "Einem Vorbild nacheifern.",
+"ru": "Стремление быть как кумир.",
+"uk": "Прагнення бути як кумир."
+},
+"e": "🪞",
+"c": "moreTopics"
+},
+{
+"id": "c2-enabler",
+"w": "enabler",
+"ipa": "ɪˈneɪ.blər",
+"pos": "n",
+"lvl": "C2",
+"def": "Something that makes something possible.",
+"ex": "Technology is an enabler of growth.",
+"m": {
+"tr": "kolaylaştırıcı (mümkün kılan)",
+"es": "facilitador",
+"pt": "facilitador",
+"de": "Wegbereiter",
+"ru": "фактор (способствующий)",
+"uk": "чинник (що сприяє)"
+},
+"d": {
+"tr": "Bir şeyi mümkün kılan şey.",
+"es": "Algo que hace posible otra cosa.",
+"pt": "Algo que torna outra coisa possível.",
+"de": "Was etwas ermöglicht.",
+"ru": "То, что делает возможным.",
+"uk": "Те, що робить можливим."
+},
+"e": "🔓",
+"c": "work"
+},
+{
+"id": "c2-encumbrance",
+"w": "encumbrance",
+"ipa": "ɪnˈkʌm.brəns",
+"pos": "n",
+"lvl": "C2",
+"def": "Something that makes action difficult.",
+"ex": "The heavy bag was an encumbrance.",
+"m": {
+"tr": "yük (engel)",
+"es": "estorbo (carga)",
+"pt": "estorvo (encargo)",
+"de": "Belastung (Hindernis)",
+"ru": "обуза",
+"uk": "тягар"
+},
+"d": {
+"tr": "Hareketi zorlaştıran şey.",
+"es": "Algo que dificulta actuar.",
+"pt": "Algo que dificulta agir.",
+"de": "Was behindert.",
+"ru": "Помеха для действий.",
+"uk": "Перешкода для дій."
+},
+"e": "🎒",
+"c": "problems"
+},
+{
+"id": "c2-etch",
+"w": "etch",
+"ipa": "ɛtʃ",
+"pos": "v",
+"lvl": "C2",
+"def": "To cut lines into a hard surface; to fix in memory.",
+"ex": "The day is etched in my memory.",
+"m": {
+"tr": "kazımak (hafızaya kazınmak)",
+"es": "grabar",
+"pt": "gravar",
+"de": "einätzen (einprägen)",
+"ru": "гравировать (врезаться в память)",
+"uk": "гравіювати (закарбуватися)"
+},
+"d": {
+"tr": "Sert yüzeye çizgi kazımak; hafızaya yerleşmek.",
+"es": "Marcar líneas en algo duro.",
+"pt": "Marcar linhas em algo duro.",
+"de": "Linien einritzen.",
+"ru": "Вырезать линии на твёрдом.",
+"uk": "Вирізати лінії на твердому."
+},
+"e": "✒️",
+"c": "moreTopics"
+},
+{
+"id": "c2-etching",
+"w": "etching",
+"ipa": "ˈɛtʃ.ɪŋ",
+"pos": "n",
+"lvl": "C2",
+"def": "A picture made by cutting lines into metal.",
+"ex": "The museum has old etchings.",
+"m": {
+"tr": "gravür",
+"es": "grabado (aguafuerte)",
+"pt": "gravura (água-forte)",
+"de": "Radierung",
+"ru": "офорт (гравюра)",
+"uk": "офорт (гравюра)"
+},
+"d": {
+"tr": "Metale çizgi kazınarak yapılan resim.",
+"es": "Imagen grabada en metal.",
+"pt": "Imagem gravada em metal.",
+"de": "Bild aus Metallplatte.",
+"ru": "Изображение, вырезанное на металле.",
+"uk": "Зображення, вирізане на металі."
+},
+"e": "🖼️",
+"c": "moreTopics"
+},
+{
+"id": "c2-exhibitionist",
+"w": "exhibitionist",
+"ipa": "ˌɛk.sɪˈbɪʃ.ən.ɪst",
+"pos": "n",
+"lvl": "C2",
+"def": "A person who always wants attention.",
+"ex": "He's a bit of an exhibitionist on stage.",
+"m": {
+"tr": "gösteriş meraklısı",
+"es": "exhibicionista (que busca atención)",
+"pt": "exibicionista (que procura atenção)",
+"de": "Selbstdarsteller",
+"ru": "любитель покрасоваться",
+"uk": "любитель покрасуватися"
+},
+"d": {
+"tr": "Hep ilgi isteyen kişi.",
+"es": "Persona que busca atención.",
+"pt": "Pessoa que procura atenção.",
+"de": "Wer stets Aufmerksamkeit will.",
+"ru": "Тот, кто ищет внимания.",
+"uk": "Той, хто шукає уваги."
+},
+"e": "🎭",
+"c": "people"
+},
+{
+"id": "c2-fabled",
+"w": "fabled",
+"ipa": "ˈfeɪ.bəld",
+"pos": "adj",
+"lvl": "C2",
+"def": "Famous and talked about, like in old stories.",
+"ex": "We visited the fabled city of Troy.",
+"m": {
+"tr": "efsanevi",
+"es": "legendario",
+"pt": "lendário",
+"de": "sagenhaft",
+"ru": "легендарный",
+"uk": "легендарний"
+},
+"d": {
+"tr": "Eski hikâyelerdeki gibi ünlü.",
+"es": "Famoso como en las leyendas.",
+"pt": "Famoso como nas lendas.",
+"de": "Wie aus Sagen bekannt.",
+"ru": "Знаменитый, как в легендах.",
+"uk": "Знаменитий, як у легендах."
+},
+"e": "🐉",
+"c": "describing"
+},
+{
+"id": "c2-fabrication",
+"w": "fabrication",
+"ipa": "ˌfæb.rɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "A lie, or making something.",
+"ex": "The story was a complete fabrication.",
+"m": {
+"tr": "uydurma (imalat)",
+"es": "invención (fabricación)",
+"pt": "invenção (fabrico)",
+"de": "Erfindung (Fälschung)",
+"ru": "выдумка (изготовление)",
+"uk": "вигадка (виготовлення)"
+},
+"d": {
+"tr": "Bir yalan ya da bir şey yapma.",
+"es": "Mentira inventada.",
+"pt": "Mentira inventada.",
+"de": "Erfundene Lüge.",
+"ru": "Выдуманная ложь.",
+"uk": "Вигадана брехня."
+},
+"e": "🧾",
+"c": "problems"
+},
+{
+"id": "c2-flighty",
+"w": "flighty",
+"ipa": "ˈflaɪ.ti",
+"pos": "adj",
+"lvl": "C2",
+"def": "Changing your mind often, not serious.",
+"ex": "She's too flighty to keep a job.",
+"m": {
+"tr": "havai (değişken)",
+"es": "veleta (inconstante)",
+"pt": "volúvel",
+"de": "flatterhaft",
+"ru": "ветреный",
+"uk": "легковажний"
+},
+"d": {
+"tr": "Sık fikir değiştiren, ciddi olmayan.",
+"es": "Que cambia de idea a menudo.",
+"pt": "Que muda de ideia muitas vezes.",
+"de": "Ändert oft die Meinung.",
+"ru": "Часто меняющий мнение.",
+"uk": "Що часто змінює думку."
+},
+"e": "🎈",
+"c": "people"
+},
+{
+"id": "c2-floe",
+"w": "floe",
+"ipa": "floʊ",
+"pos": "n",
+"lvl": "C2",
+"def": "A large piece of floating ice.",
+"ex": "A polar bear stood on the ice floe.",
+"m": {
+"tr": "buz kütlesi (yüzen)",
+"es": "témpano",
+"pt": "bloco de gelo flutuante",
+"de": "Eisscholle",
+"ru": "льдина",
+"uk": "крижина"
+},
+"d": {
+"tr": "Büyük yüzen buz parçası.",
+"es": "Gran trozo de hielo flotante.",
+"pt": "Grande pedaço de gelo flutuante.",
+"de": "Große treibende Eisplatte.",
+"ru": "Крупный плавучий лёд.",
+"uk": "Великий плавучий лід."
+},
+"e": "🧊",
+"c": "nature"
+},
+{
+"id": "c2-genomic",
+"w": "genomic",
+"ipa": "dʒiˈnoʊ.mɪk",
+"pos": "adj",
+"lvl": "C2",
+"def": "About all the genes of a living thing.",
+"ex": "They did genomic research.",
+"m": {
+"tr": "genomik",
+"es": "genómico",
+"pt": "genómico",
+"de": "genomisch",
+"ru": "геномный",
+"uk": "геномний"
+},
+"d": {
+"tr": "Bir canlının tüm genleriyle ilgili.",
+"es": "De todos los genes de un ser.",
+"pt": "De todos os genes de um ser.",
+"de": "Das Erbgut betreffend.",
+"ru": "О всех генах организма.",
+"uk": "Про всі гени організму."
+},
+"e": "🧬",
+"c": "moreProfessional"
+},
+{
+"id": "c2-glitz",
+"w": "glitz",
+"ipa": "ɡlɪts",
+"pos": "n",
+"lvl": "C2",
+"def": "Showy, shiny attractiveness.",
+"ex": "Las Vegas is all glitz and glamour.",
+"m": {
+"tr": "şatafat (parıltı)",
+"es": "oropel (glamour)",
+"pt": "brilho (ostentação)",
+"de": "Glanz (Glamour)",
+"ru": "блеск (мишура)",
+"uk": "блиск (мішура)"
+},
+"d": {
+"tr": "Gösterişli, parlak çekicilik.",
+"es": "Atractivo brillante y llamativo.",
+"pt": "Atração brilhante e vistosa.",
+"de": "Glitzernder Prunk.",
+"ru": "Броский блеск.",
+"uk": "Кричущий блиск."
+},
+"e": "🪩",
+"c": "describing"
+},
+{
+"id": "c2-glory-in",
+"w": "glory in",
+"ipa": "ˈɡlɔr.i ɪn",
+"pos": "pv",
+"lvl": "C2",
+"def": "To enjoy something very much and be proud.",
+"ex": "He likes to glory in his success.",
+"m": {
+"tr": "gururlanmak (zevk almak)",
+"es": "regodearse en",
+"pt": "deleitar-se com",
+"de": "sich sonnen in",
+"ru": "упиваться (гордиться)",
+"uk": "упиватися (пишатися)"
+},
+"d": {
+"tr": "Bir şeyden çok zevk alıp gururlanmak.",
+"es": "Disfrutar y enorgullecerse.",
+"pt": "Desfrutar e orgulhar-se.",
+"de": "Stolz genießen.",
+"ru": "Гордо наслаждаться.",
+"uk": "Гордо насолоджуватися."
+},
+"e": "🌟",
+"c": "feelings"
+},
+{
+"id": "c2-graft",
+"w": "graft",
+"ipa": "ɡræft",
+"pos": "n",
+"lvl": "C2",
+"def": "Hard work (UK informal), or a piece of skin or plant joined on.",
+"ex": "Success takes hard graft.",
+"m": {
+"tr": "sıkı çalışma (aşı)",
+"es": "curro (esfuerzo)",
+"pt": "trabalho duro",
+"de": "Plackerei (Transplantat)",
+"ru": "тяжкий труд (пересадка)",
+"uk": "тяжка праця (пересадка)"
+},
+"d": {
+"tr": "Sıkı çalışma ya da eklenen deri veya bitki parçası.",
+"es": "Trabajo duro.",
+"pt": "Esforço pesado no emprego.",
+"de": "Harte Arbeit.",
+"ru": "Тяжёлая работа.",
+"uk": "Тяжка робота."
+},
+"e": "💪",
+"c": "work"
+},
+{
+"id": "c2-gravitational",
+"w": "gravitational",
+"ipa": "ˌɡræv.ɪˈteɪ.ʃən.əl",
+"pos": "adj",
+"lvl": "C2",
+"def": "About gravity.",
+"ex": "The moon has a gravitational pull.",
+"m": {
+"tr": "yerçekimsel",
+"es": "gravitatorio",
+"pt": "gravitacional",
+"de": "Gravitations-",
+"ru": "гравитационный",
+"uk": "гравітаційний"
+},
+"d": {
+"tr": "Yerçekimiyle ilgili.",
+"es": "Relacionado con la gravedad.",
+"pt": "Relacionado com a gravidade.",
+"de": "Die Schwerkraft betreffend.",
+"ru": "Связанный с тяготением.",
+"uk": "Пов'язаний з тяжінням."
+},
+"e": "🌍",
+"c": "college"
+},
+{
+"id": "c2-habitation",
+"w": "habitation",
+"ipa": "ˌhæb.ɪˈteɪ.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "Living in a place.",
+"ex": "The house is not fit for habitation.",
+"m": {
+"tr": "ikamet (oturma)",
+"es": "habitabilidad (vivienda)",
+"pt": "habitação",
+"de": "Bewohnbarkeit",
+"ru": "проживание",
+"uk": "проживання"
+},
+"d": {
+"tr": "Bir yerde yaşama.",
+"es": "Vivir en un lugar.",
+"pt": "Viver num lugar.",
+"de": "Das Bewohnen.",
+"ru": "Жизнь в месте.",
+"uk": "Життя в місці."
+},
+"e": "🏠",
+"c": "moreTopics"
+},
+{
+"id": "c2-headmistress",
+"w": "headmistress",
+"ipa": "ˌhɛdˈmɪs.trəs",
+"pos": "n",
+"lvl": "C2",
+"def": "A woman in charge of a school (UK).",
+"ex": "The headmistress gave a speech.",
+"m": {
+"tr": "okul müdiresi",
+"es": "directora (de colegio)",
+"pt": "diretora (de escola)",
+"de": "Schulleiterin",
+"ru": "директор школы (женщина)",
+"uk": "директорка школи"
+},
+"d": {
+"tr": "Okuldan sorumlu kadın.",
+"es": "Mujer al mando de un colegio.",
+"pt": "Mulher à frente de uma escola.",
+"de": "Frau, die eine Schule leitet.",
+"ru": "Женщина, руководящая школой.",
+"uk": "Жінка, що керує школою."
+},
+"e": "👩‍🏫",
+"c": "moreTopics"
+},
+{
+"id": "c2-hermetic",
+"w": "hermetic",
+"ipa": "hərˈmɛt.ɪk",
+"pos": "adj",
+"lvl": "C2",
+"def": "Completely sealed so no air gets in.",
+"ex": "Store it in a hermetic container.",
+"m": {
+"tr": "hava geçirmez",
+"es": "hermético",
+"pt": "hermético",
+"de": "luftdicht",
+"ru": "герметичный",
+"uk": "герметичний"
+},
+"d": {
+"tr": "Hava girmeyecek şekilde kapalı.",
+"es": "Cerrado sin que entre aire.",
+"pt": "Fechado sem entrar ar.",
+"de": "Ganz dicht.",
+"ru": "Наглухо закрытый.",
+"uk": "Щільно закритий."
+},
+"e": "🔒",
+"c": "describing"
+},
+{
+"id": "c2-histrionic",
+"w": "histrionic",
+"ipa": "ˌhɪs.triˈɑn.ɪk",
+"pos": "adj",
+"lvl": "C2",
+"def": "Too emotional, like acting.",
+"ex": "Stop being so histrionic!",
+"m": {
+"tr": "abartılı (teatral)",
+"es": "histriónico (teatral)",
+"pt": "histriónico (teatral)",
+"de": "theatralisch",
+"ru": "театральный (наигранный)",
+"uk": "театральний (награний)"
+},
+"d": {
+"tr": "Oyunculuk gibi aşırı duygusal.",
+"es": "Demasiado emocional, teatral.",
+"pt": "Demasiado emotivo, teatral.",
+"de": "Übertrieben gefühlvoll.",
+"ru": "Слишком эмоциональный.",
+"uk": "Надто емоційний."
+},
+"e": "🎭",
+"c": "people"
+},
+{
+"id": "c2-hull",
+"w": "hull",
+"ipa": "hʌl",
+"pos": "n",
+"lvl": "C2",
+"def": "The main body of a ship.",
+"ex": "The hull was damaged by rocks.",
+"m": {
+"tr": "tekne gövdesi",
+"es": "casco (de barco)",
+"pt": "casco (de navio)",
+"de": "Rumpf (Schiff)",
+"ru": "корпус (судна)",
+"uk": "корпус (судна)"
+},
+"d": {
+"tr": "Bir geminin ana gövdesi.",
+"es": "Cuerpo principal de un barco.",
+"pt": "Corpo principal de um navio.",
+"de": "Hauptteil eines Schiffs.",
+"ru": "Основа корабля.",
+"uk": "Основа корабля."
+},
+"e": "🚢",
+"c": "nature"
+},
+{
+"id": "c2-impressionistic",
+"w": "impressionistic",
+"ipa": "ɪmˌprɛʃ.əˈnɪs.tɪk",
+"pos": "adj",
+"lvl": "C2",
+"def": "Giving a general feeling, not exact details.",
+"ex": "His account was impressionistic.",
+"m": {
+"tr": "izlenimci",
+"es": "impresionista (vago)",
+"pt": "impressionista (vago)",
+"de": "impressionistisch",
+"ru": "импрессионистский (общий)",
+"uk": "імпресіоністичний (загальний)"
+},
+"d": {
+"tr": "Kesin ayrıntı değil genel his veren.",
+"es": "Que da una idea general.",
+"pt": "Que dá uma ideia geral.",
+"de": "Eher allgemein als genau.",
+"ru": "Дающий общее впечатление.",
+"uk": "Що дає загальне враження."
+},
+"e": "🎨",
+"c": "describing"
+},
+{
+"id": "c2-improvisational",
+"w": "improvisational",
+"ipa": "ɪmˌprɑv.əˈzeɪ.ʃən.əl",
+"pos": "adj",
+"lvl": "C2",
+"def": "Made up without planning.",
+"ex": "She takes improvisational theater classes.",
+"m": {
+"tr": "doğaçlama (ile ilgili)",
+"es": "de improvisación",
+"pt": "de improvisação",
+"de": "Improvisations-",
+"ru": "импровизационный",
+"uk": "імпровізаційний"
+},
+"d": {
+"tr": "Plan yapmadan uydurulan.",
+"es": "Hecho sin preparar.",
+"pt": "Feito sem preparar.",
+"de": "Ohne Plan entstanden.",
+"ru": "Придуманный на ходу.",
+"uk": "Вигаданий на ходу."
+},
+"e": "🎶",
+"c": "moreTopics"
+},
+{
+"id": "c2-inchoate",
+"w": "inchoate",
+"ipa": "ɪnˈkoʊ.ət",
+"pos": "adj",
+"lvl": "C2",
+"def": "Just starting and not clear yet.",
+"ex": "He had an inchoate plan.",
+"m": {
+"tr": "başlangıç aşamasında (belirsiz)",
+"es": "incipiente (vago)",
+"pt": "incipiente (vago)",
+"de": "unausgegoren",
+"ru": "зачаточный (смутный)",
+"uk": "зачатковий (неясний)"
+},
+"d": {
+"tr": "Yeni başlayan ve henüz net olmayan.",
+"es": "Recién empezado y poco claro.",
+"pt": "Recém-começado e pouco claro.",
+"de": "Noch unklar.",
+"ru": "Едва начавшийся, неясный.",
+"uk": "Ледь розпочатий, неясний."
+},
+"e": "🌫️",
+"c": "thinking"
+},
+{
+"id": "c2-indiscretion",
+"w": "indiscretion",
+"ipa": "ˌɪn.dɪˈskrɛʃ.ən",
+"pos": "n",
+"lvl": "C2",
+"def": "Saying or doing something not careful or private.",
+"ex": "It was a youthful indiscretion.",
+"m": {
+"tr": "düşüncesizlik (boşboğazlık)",
+"es": "indiscreción",
+"pt": "indiscrição",
+"de": "Taktlosigkeit (Fehltritt)",
+"ru": "неосторожность (бестактность)",
+"uk": "необачність (нетактовність)"
+},
+"d": {
+"tr": "Dikkatsizce ya da özel bir şey söyleme veya yapma.",
+"es": "Decir o hacer algo poco discreto.",
+"pt": "Dizer ou fazer algo pouco discreto.",
+"de": "Unbedachtes Handeln.",
+"ru": "Неосторожный поступок.",
+"uk": "Необережний вчинок."
+},
+"e": "🤭",
+"c": "people"
+},
+{
+"id": "c2-individualism",
+"w": "individualism",
+"ipa": "ˌɪn.dəˈvɪdʒ.u.ə.lɪz.əm",
+"pos": "n",
+"lvl": "C2",
+"def": "Believing in each person's freedom.",
+"ex": "American culture values individualism.",
+"m": {
+"tr": "bireycilik",
+"es": "individualismo",
+"pt": "individualismo",
+"de": "Individualismus",
+"ru": "индивидуализм",
+"uk": "індивідуалізм"
+},
+"d": {
+"tr": "Her kişinin özgürlüğüne inanma.",
+"es": "Creer en la libertad de cada uno.",
+"pt": "Acreditar na liberdade de cada um.",
+"de": "Glaube an Einzelfreiheit.",
+"ru": "Вера в свободу каждого.",
+"uk": "Віра у свободу кожного."
+},
+"e": "🧍",
+"c": "thinking"
+},
+{
+"id": "c2-indolent",
+"w": "indolent",
+"ipa": "ˈɪn.də.lənt",
+"pos": "adj",
+"lvl": "C2",
+"def": "Lazy.",
+"ex": "He's indolent and never helps.",
+"m": {
+"tr": "tembel (üşengeç)",
+"es": "indolente",
+"pt": "indolente",
+"de": "träge (faul)",
+"ru": "ленивый (праздный)",
+"uk": "лінивий (байдикуватий)"
+},
+"d": {
+"tr": "Tembel.",
+"es": "Que no quiere trabajar.",
+"pt": "Que não quer trabalhar.",
+"de": "Nicht arbeitswillig.",
+"ru": "Не желающий трудиться.",
+"uk": "Що не хоче працювати."
+},
+"e": "🦥",
+"c": "people"
+},
+{
+"id": "c2-indolence",
+"w": "indolence",
+"ipa": "ˈɪn.də.ləns",
+"pos": "n",
+"lvl": "C2",
+"def": "Laziness.",
+"ex": "His indolence cost him the job.",
+"m": {
+"tr": "tembellik",
+"es": "indolencia",
+"pt": "indolência",
+"de": "Trägheit (Faulheit)",
+"ru": "лень (праздность)",
+"uk": "лінощі"
+},
+"d": {
+"tr": "Çalışmaya isteksiz olma hâli.",
+"es": "Falta de ganas de trabajar.",
+"pt": "Falta de vontade de trabalhar.",
+"de": "Fehlender Fleiß.",
+"ru": "Нежелание трудиться.",
+"uk": "Небажання працювати."
+},
+"e": "😴",
+"c": "people"
+},
+{
+"id": "c2-inducement",
+"w": "inducement",
+"ipa": "ɪnˈdus.mənt",
+"pos": "n",
+"lvl": "C2",
+"def": "Something that persuades you, like money.",
+"ex": "They offered a cash inducement.",
+"m": {
+"tr": "teşvik (özendirme)",
+"es": "incentivo",
+"pt": "incentivo",
+"de": "Anreiz",
+"ru": "стимул (побуждение)",
+"uk": "стимул (спонука)"
+},
+"d": {
+"tr": "Para gibi seni ikna eden şey.",
+"es": "Algo que te convence, como dinero.",
+"pt": "Algo que te convence, como dinheiro.",
+"de": "Was zum Handeln bewegt.",
+"ru": "То, что побуждает.",
+"uk": "Те, що спонукає."
+},
+"e": "🎁",
+"c": "moreEveryday"
+},
+{
+"id": "c2-informant",
+"w": "informant",
+"ipa": "ɪnˈfɔr.mənt",
+"pos": "n",
+"lvl": "C2",
+"def": "A person who gives secret information.",
+"ex": "Police paid an informant.",
+"m": {
+"tr": "muhbir",
+"es": "informante",
+"pt": "informador",
+"de": "Informant",
+"ru": "осведомитель",
+"uk": "інформатор"
+},
+"d": {
+"tr": "Gizli bilgi veren kişi.",
+"es": "Persona que da información secreta.",
+"pt": "Pessoa que dá informação secreta.",
+"de": "Wer geheim informiert.",
+"ru": "Тот, кто тайно сообщает.",
+"uk": "Той, хто таємно повідомляє."
+},
+"e": "🕵️",
+"c": "moreProfessional"
+},
+{
+"id": "c2-ingratiating",
+"w": "ingratiating",
+"ipa": "ɪnˈɡreɪ.ʃi.eɪ.tɪŋ",
+"pos": "adj",
+"lvl": "C2",
+"def": "Trying too hard to be liked.",
+"ex": "He gave an ingratiating smile.",
+"m": {
+"tr": "yaranmaya çalışan",
+"es": "zalamero",
+"pt": "bajulador",
+"de": "anbiedernd",
+"ru": "заискивающий",
+"uk": "запобігливий"
+},
+"d": {
+"tr": "Sevilmek için fazla çabalayan.",
+"es": "Que intenta caer bien en exceso.",
+"pt": "Que tenta agradar em excesso.",
+"de": "Zu sehr gefallen wollend.",
+"ru": "Слишком старающийся понравиться.",
+"uk": "Надто старається сподобатися."
+},
+"e": "😁",
+"c": "people"
+},
+{
+"id": "c2-interlocking",
+"w": "interlocking",
+"ipa": "ˌɪn.tərˈlɑk.ɪŋ",
+"pos": "adj",
+"lvl": "C2",
+"def": "Fitting together closely.",
+"ex": "The puzzle has interlocking pieces.",
+"m": {
+"tr": "birbirine geçen",
+"es": "entrelazado (encajable)",
+"pt": "entrelaçado (encaixável)",
+"de": "ineinandergreifend",
+"ru": "взаимосвязанный (сцепленный)",
+"uk": "взаємопов'язаний (зчеплений)"
+},
+"d": {
+"tr": "Birbirine sıkıca geçen.",
+"es": "Que encaja entre sí.",
+"pt": "Que encaixa entre si.",
+"de": "Greift ineinander.",
+"ru": "Плотно сцепляющийся.",
+"uk": "Щільно зчеплений."
+},
+"e": "🧩",
+"c": "describing"
+},
+{
+"id": "c2-interrogative",
+"w": "interrogative",
+"ipa": "ˌɪn.təˈrɑɡ.ə.tɪv",
+"pos": "adj",
+"lvl": "C2",
+"def": "Used to ask a question (grammar).",
+"ex": "\"Who\" is an interrogative word.",
+"m": {
+"tr": "soru (bildiren)",
+"es": "interrogativo",
+"pt": "interrogativo",
+"de": "fragend (interrogativ)",
+"ru": "вопросительный",
+"uk": "питальний"
+},
+"d": {
+"tr": "Soru sormak için kullanılan.",
+"es": "Que sirve para preguntar.",
+"pt": "Que serve para perguntar.",
+"de": "Zum Fragen.",
+"ru": "Служащий для вопроса.",
+"uk": "Що служить для питання."
+},
+"e": "❓",
+"c": "moreTopics"
+},
+{
+"id": "c2-interweave",
+"w": "interweave",
+"ipa": "ˌɪn.tərˈwiv",
+"pos": "v",
+"lvl": "C2",
+"def": "To mix together closely.",
+"ex": "The film interweaves two stories.",
+"m": {
+"tr": "iç içe geçirmek",
+"es": "entrelazar",
+"pt": "entrelaçar",
+"de": "verweben",
+"ru": "переплетать",
+"uk": "переплітати"
+},
+"d": {
+"tr": "Birbirine sıkıca karıştırmak.",
+"es": "Mezclar cosas estrechamente.",
+"pt": "Misturar coisas estreitamente.",
+"de": "Eng verbinden.",
+"ru": "Тесно соединять.",
+"uk": "Тісно поєднувати."
+},
+"e": "🧶",
+"c": "college"
+},
+{
+"id": "c2-lark",
+"w": "lark",
+"ipa": "lɑrk",
+"pos": "n",
+"lvl": "C2",
+"def": "Something done for fun, or a small bird.",
+"ex": "We did it just for a lark.",
+"m": {
+"tr": "eğlence (şaka), tarla kuşu",
+"es": "broma (diversión)",
+"pt": "brincadeira (diversão)",
+"de": "Spaß (Lerche)",
+"ru": "забава (жаворонок)",
+"uk": "забава (жайворонок)"
+},
+"d": {
+"tr": "Eğlence için yapılan şey ya da küçük kuş.",
+"es": "Algo hecho por diversión.",
+"pt": "Algo feito por diversão.",
+"de": "Etwas zum Spaß.",
+"ru": "Что-то ради забавы.",
+"uk": "Щось задля забави."
+},
+"e": "🎉",
+"c": "moreTopics"
+},
+{
+"id": "c2-lassitude",
+"w": "lassitude",
+"ipa": "ˈlæs.ə.tud",
+"pos": "n",
+"lvl": "C2",
+"def": "Tiredness and lack of energy.",
+"ex": "A feeling of lassitude came over me.",
+"m": {
+"tr": "bitkinlik (halsizlik)",
+"es": "lasitud (desgana)",
+"pt": "lassidão",
+"de": "Mattigkeit",
+"ru": "вялость (апатия)",
+"uk": "млявість (апатія)"
+},
+"d": {
+"tr": "Yorgunluk ve enerji eksikliği.",
+"es": "Cansancio y falta de energía.",
+"pt": "Cansaço e falta de energia.",
+"de": "Müdigkeit und Schlappheit.",
+"ru": "Усталость и вялость.",
+"uk": "Втома й млявість."
+},
+"e": "😮‍💨",
+"c": "feelings"
+},
+{
+"id": "c2-laudatory",
+"w": "laudatory",
+"ipa": "ˈlɔ.də.tɔr.i",
+"pos": "adj",
+"lvl": "C2",
+"def": "Praising.",
+"ex": "The review was laudatory.",
+"m": {
+"tr": "övgü dolu",
+"es": "elogioso",
+"pt": "elogioso",
+"de": "lobend",
+"ru": "хвалебный",
+"uk": "хвалебний"
+},
+"d": {
+"tr": "Öven.",
+"es": "Que alaba.",
+"pt": "Que elogia.",
+"de": "Voller Anerkennung.",
+"ru": "Восхваляющий.",
+"uk": "Що вихваляє."
+},
+"e": "👏",
+"c": "communication"
+},
+{
+"id": "c2-leaven",
+"w": "leaven",
+"ipa": "ˈlɛv.ən",
+"pos": "v",
+"lvl": "C2",
+"def": "To make something less serious or heavy.",
+"ex": "He leavened the speech with jokes.",
+"m": {
+"tr": "hafifletmek (renk katmak)",
+"es": "aligerar (amenizar)",
+"pt": "aligeirar (animar)",
+"de": "auflockern",
+"ru": "оживлять (разбавлять)",
+"uk": "пожвавлювати (розбавляти)"
+},
+"d": {
+"tr": "Bir şeyi daha az ciddi ya da ağır yapmak.",
+"es": "Hacer algo menos pesado.",
+"pt": "Tornar algo menos pesado.",
+"de": "Etwas auflockern.",
+"ru": "Делать менее тяжёлым.",
+"uk": "Робити менш важким."
+},
+"e": "🍞",
+"c": "communication"
+},
+{
+"id": "c2-locomotion",
+"w": "locomotion",
+"ipa": "ˌloʊ.kəˈmoʊ.ʃən",
+"pos": "n",
+"lvl": "C2",
+"def": "Moving from place to place.",
+"ex": "Walking is a form of locomotion.",
+"m": {
+"tr": "hareket (yer değiştirme)",
+"es": "locomoción",
+"pt": "locomoção",
+"de": "Fortbewegung",
+"ru": "передвижение",
+"uk": "пересування"
+},
+"d": {
+"tr": "Bir yerden bir yere hareket etme.",
+"es": "Moverse de un sitio a otro.",
+"pt": "Mover-se de um sítio para outro.",
+"de": "Sich fortbewegen.",
+"ru": "Перемещение с места на место.",
+"uk": "Переміщення з місця на місце."
+},
+"e": "🚶",
+"c": "college"
+},
+{
+"id": "c2-locomotive",
+"w": "locomotive",
+"ipa": "ˌloʊ.kəˈmoʊ.tɪv",
+"pos": "n",
+"lvl": "C2",
+"def": "The engine that pulls a train.",
+"ex": "The old locomotive is in a museum.",
+"m": {
+"tr": "lokomotif",
+"es": "locomotora",
+"pt": "locomotiva",
+"de": "Lokomotive",
+"ru": "локомотив",
+"uk": "локомотив"
+},
+"d": {
+"tr": "Treni çeken motor.",
+"es": "Máquina que arrastra el tren.",
+"pt": "Máquina que puxa o comboio.",
+"de": "Zieht den Zug.",
+"ru": "Тянет поезд.",
+"uk": "Тягне потяг."
+},
+"e": "🚂",
+"c": "moreEveryday"
+},
+{
+"id": "c2-lyricist",
+"w": "lyricist",
+"ipa": "ˈlɪr.ɪ.sɪst",
+"pos": "n",
+"lvl": "C2",
+"def": "A person who writes song words.",
+"ex": "She is a famous lyricist.",
+"m": {
+"tr": "söz yazarı",
+"es": "letrista",
+"pt": "letrista",
+"de": "Liedtexter",
+"ru": "автор текстов песен",
+"uk": "автор текстів пісень"
+},
+"d": {
+"tr": "Şarkı sözü yazan kişi.",
+"es": "Persona que escribe letras.",
+"pt": "Pessoa que escreve letras.",
+"de": "Wer Liedtexte schreibt.",
+"ru": "Тот, кто пишет тексты песен.",
+"uk": "Той, хто пише тексти пісень."
+},
+"e": "✍️",
+"c": "moreTopics"
+},
+{
+"id": "c2-magnanimity",
+"w": "magnanimity",
+"ipa": "ˌmæɡ.nəˈnɪm.ə.ti",
+"pos": "n",
+"lvl": "C2",
+"def": "Being kind and generous, even to an enemy.",
+"ex": "He showed magnanimity in victory.",
+"m": {
+"tr": "yüce gönüllülük",
+"es": "magnanimidad",
+"pt": "magnanimidade",
+"de": "Großmut",
+"ru": "великодушие",
+"uk": "великодушність"
+},
+"d": {
+"tr": "Düşmana bile nazik ve cömert olma.",
+"es": "Generosidad incluso con el rival.",
+"pt": "Generosidade mesmo com o rival.",
+"de": "Großzügigkeit auch Gegnern.",
+"ru": "Щедрость даже к врагу.",
+"uk": "Щедрість навіть до ворога."
+},
+"e": "🤲",
+"c": "people"
+},
+{
+"id": "c2-magpie",
+"w": "magpie",
+"ipa": "ˈmæɡ.paɪ",
+"pos": "n",
+"lvl": "C2",
+"def": "A black and white bird that likes shiny things.",
+"ex": "A magpie stole the ring.",
+"m": {
+"tr": "saksağan",
+"es": "urraca",
+"pt": "pega (ave)",
+"de": "Elster",
+"ru": "сорока",
+"uk": "сорока"
+},
+"d": {
+"tr": "Parlak şeyleri seven siyah beyaz kuş.",
+"es": "Pájaro blanco y negro.",
+"pt": "Ave branca e preta.",
+"de": "Schwarz-weißer Vogel.",
+"ru": "Чёрно-белая птица.",
+"uk": "Чорно-біла пташка."
+},
+"e": "🐦",
+"c": "nature"
+},
+{
+"id": "c2-mariner",
+"w": "mariner",
+"ipa": "ˈmær.ə.nər",
+"pos": "n",
+"lvl": "C2",
+"def": "A sailor.",
+"ex": "The old mariner told sea stories.",
+"m": {
+"tr": "denizci",
+"es": "marinero (navegante)",
+"pt": "marinheiro (navegante)",
+"de": "Seemann",
+"ru": "мореплаватель",
+"uk": "мореплавець"
+},
+"d": {
+"tr": "Gemilerde çalışan kişi.",
+"es": "Persona que navega.",
+"pt": "Pessoa que navega.",
+"de": "Wer zur See fährt.",
+"ru": "Человек моря.",
+"uk": "Людина моря."
+},
+"e": "⚓",
+"c": "work"
+},
+{
+"id": "c2-materialism",
+"w": "materialism",
+"ipa": "məˈtɪr.i.ə.lɪz.əm",
+"pos": "n",
+"lvl": "C2",
+"def": "Caring too much about money and things.",
+"ex": "She rejects materialism.",
+"m": {
+"tr": "maddecilik (materyalizm)",
+"es": "materialismo",
+"pt": "materialismo",
+"de": "Materialismus",
+"ru": "материализм (вещизм)",
+"uk": "матеріалізм (речизм)"
+},
+"d": {
+"tr": "Parayı ve eşyayı çok önemseme.",
+"es": "Dar demasiado valor a las cosas.",
+"pt": "Dar demasiado valor às coisas.",
+"de": "Zu viel Wert auf Besitz.",
+"ru": "Чрезмерная любовь к вещам.",
+"uk": "Надмірна любов до речей."
+},
+"e": "🛍️",
+"c": "thinking"
+},
+{
+"id": "c2-mercantile",
+"w": "mercantile",
+"ipa": "ˈmɜr.kən.til",
+"pos": "adj",
+"lvl": "C2",
+"def": "About trade.",
+"ex": "Venice was a mercantile city.",
+"m": {
+"tr": "ticari",
+"es": "mercantil",
+"pt": "mercantil",
+"de": "kaufmännisch",
+"ru": "торговый (меркантильный)",
+"uk": "торговельний (меркантильний)"
+},
+"d": {
+"tr": "Ticaretle ilgili.",
+"es": "Relacionado con el comercio.",
+"pt": "Relacionado com o comércio.",
+"de": "Den Handel betreffend.",
+"ru": "Связанный с торговлей.",
+"uk": "Пов'язаний з торгівлею."
+},
+"e": "⚖️",
+"c": "moreEveryday"
+},
+{
+"id": "c2-mesh",
+"w": "mesh",
+"ipa": "mɛʃ",
+"pos": "n",
+"lvl": "C2",
+"def": "A net made of threads or wires.",
+"ex": "The window has a mesh to stop insects.",
+"m": {
+"tr": "ağ (file)",
+"es": "malla",
+"pt": "rede (malha)",
+"de": "Netz (Gitter)",
+"ru": "сетка",
+"uk": "сітка"
+},
+"d": {
+"tr": "İplik ya da telden yapılmış ağ.",
+"es": "Red de hilos o alambres.",
+"pt": "Rede de fios ou arames.",
+"de": "Netz aus Drähten.",
+"ru": "Сеть из нитей.",
+"uk": "Сітка з ниток."
+},
+"e": "🕸️",
+"c": "moreTopics"
+},
+{
+"id": "c2-meteorology",
+"w": "meteorology",
+"ipa": "ˌmi.ti.əˈrɑl.ə.dʒi",
+"pos": "n",
+"lvl": "C2",
+"def": "The study of weather.",
+"ex": "He studied meteorology at college.",
+"m": {
+"tr": "meteoroloji",
+"es": "meteorología",
+"pt": "meteorologia",
+"de": "Meteorologie",
+"ru": "метеорология",
+"uk": "метеорологія"
+},
+"d": {
+"tr": "Hava durumu bilimi.",
+"es": "Ciencia del tiempo.",
+"pt": "Ciência do tempo.",
+"de": "Wetterkunde.",
+"ru": "Наука о погоде.",
+"uk": "Наука про погоду."
+},
+"e": "🌦️",
+"c": "nature"
+},
+{
+"id": "c2-meteorological",
+"w": "meteorological",
+"ipa": "ˌmi.ti.ər.əˈlɑdʒ.ɪ.kəl",
+"pos": "adj",
+"lvl": "C2",
+"def": "About the weather.",
+"ex": "Check the meteorological report.",
+"m": {
+"tr": "meteorolojik",
+"es": "meteorológico",
+"pt": "meteorológico",
+"de": "meteorologisch",
+"ru": "метеорологический",
+"uk": "метеорологічний"
+},
+"d": {
+"tr": "Hava durumuyla ilgili.",
+"es": "Del tiempo atmosférico.",
+"pt": "Do tempo atmosférico.",
+"de": "Das Wetter betreffend.",
+"ru": "Связанный с погодой.",
+"uk": "Пов'язаний з погодою."
+},
+"e": "☁️",
+"c": "nature"
+},
+{
+"id": "c2-methodological",
+"w": "methodological",
+"ipa": "ˌmɛθ.ə.dəˈlɑdʒ.ɪ.kəl",
+"pos": "adj",
+"lvl": "C2",
+"def": "About methods of study.",
+"ex": "There were methodological problems.",
+"m": {
+"tr": "yöntemsel",
+"es": "metodológico",
+"pt": "metodológico",
+"de": "methodisch",
+"ru": "методологический",
+"uk": "методологічний"
+},
+"d": {
+"tr": "Çalışma yöntemleriyle ilgili.",
+"es": "De los métodos de estudio.",
+"pt": "Dos métodos de estudo.",
+"de": "Die Methoden betreffend.",
+"ru": "Связанный с методами.",
+"uk": "Пов'язаний із методами."
+},
+"e": "🧪",
+"c": "college"
+},
+{
+"id": "c2-modernism",
+"w": "modernism",
+"ipa": "ˈmɑd.ər.nɪz.əm",
+"pos": "n",
+"lvl": "C2",
+"def": "A style of art in the early 1900s that broke with tradition.",
+"ex": "The building is an example of modernism.",
+"m": {
+"tr": "modernizm",
+"es": "modernismo",
+"pt": "modernismo",
+"de": "Moderne (Modernismus)",
+"ru": "модернизм",
+"uk": "модернізм"
+},
+"d": {
+"tr": "1900'lerin başında geleneği yıkan sanat tarzı.",
+"es": "Estilo artístico de inicios del siglo XX.",
+"pt": "Estilo artístico do início do século XX.",
+"de": "Kunststil um 1900.",
+"ru": "Стиль начала XX века.",
+"uk": "Стиль початку XX століття."
+},
+"e": "🏙️",
+"c": "college"
+},
+{
+"id": "c2-moor",
+"w": "moor",
+"ipa": "mʊr",
+"pos": "n",
+"lvl": "C2",
+"def": "Wild, open land with grass and few trees.",
+"ex": "We walked across the moor.",
+"m": {
+"tr": "kır (fundalık)",
+"es": "páramo",
+"pt": "charneca",
+"de": "Moor (Heide)",
+"ru": "пустошь (вересковая)",
+"uk": "пустище (вересове)"
+},
+"d": {
+"tr": "Çimenli, az ağaçlı açık vahşi arazi.",
+"es": "Tierra abierta y salvaje.",
+"pt": "Terra aberta e selvagem.",
+"de": "Offenes wildes Land.",
+"ru": "Открытая дикая земля.",
+"uk": "Відкрита дика земля."
+},
+"e": "🌾",
+"c": "nature"
+},
+{
+"id": "c2-mottled",
+"w": "mottled",
+"ipa": "ˈmɑt.əld",
+"pos": "adj",
+"lvl": "C2",
+"def": "Covered with spots of different colors.",
+"ex": "The bird has mottled feathers.",
+"m": {
+"tr": "benekli",
+"es": "moteado",
+"pt": "mosqueado",
+"de": "gesprenkelt",
+"ru": "пятнистый",
+"uk": "плямистий"
+},
+"d": {
+"tr": "Farklı renkli beneklerle kaplı.",
+"es": "Con manchas de colores.",
+"pt": "Com manchas de cores.",
+"de": "Mit bunten Flecken.",
+"ru": "В разноцветных пятнах.",
+"uk": "У різнокольорових плямах."
+},
+"e": "🐆",
+"c": "describing"
+},
+{
+"id": "c2-notoriety",
+"w": "notoriety",
+"ipa": "ˌnoʊ.təˈraɪ.ə.ti",
+"pos": "n",
+"lvl": "C2",
+"def": "Being famous for something bad.",
+"ex": "He gained notoriety after the scandal.",
+"m": {
+"tr": "kötü şöhret",
+"es": "mala fama (notoriedad)",
+"pt": "má fama (notoriedade)",
+"de": "Verrufenheit",
+"ru": "дурная слава",
+"uk": "погана слава"
+},
+"d": {
+"tr": "Kötü bir şeyle ünlü olma.",
+"es": "Fama por algo malo.",
+"pt": "Fama por algo mau.",
+"de": "Bekannt für Schlechtes.",
+"ru": "Известность за плохое.",
+"uk": "Відомість за погане."
+},
+"e": "🚨",
+"c": "people"
+},
+{
+"id": "c2-octogenarian",
+"w": "octogenarian",
+"ipa": "ˌɑk.toʊ.dʒəˈnɛr.i.ən",
+"pos": "n",
+"lvl": "C2",
+"def": "A person aged between 80 and 89.",
+"ex": "The octogenarian still runs every day.",
+"m": {
+"tr": "seksenlik (yaşlı)",
+"es": "octogenario",
+"pt": "octogenário",
+"de": "Achtzigjähriger",
+"ru": "восьмидесятилетний человек",
+"uk": "восьмидесятирічна людина"
+},
+"d": {
+"tr": "80 ile 89 yaş arası kişi.",
+"es": "Persona de entre 80 y 89 años.",
+"pt": "Pessoa entre 80 e 89 anos.",
+"de": "Person zwischen 80 und 89.",
+"ru": "Человек 80–89 лет.",
+"uk": "Людина 80–89 років."
+},
+"e": "👵",
+"c": "people"
+},
+{
+"id": "c2-opulence",
+"w": "opulence",
+"ipa": "ˈɑp.jə.ləns",
+"pos": "n",
+"lvl": "C2",
+"def": "Great richness and luxury.",
+"ex": "The hotel was full of opulence.",
+"m": {
+"tr": "ihtişam (zenginlik)",
+"es": "opulencia",
+"pt": "opulência",
+"de": "Prunk",
+"ru": "роскошь",
+"uk": "розкіш"
+},
+"d": {
+"tr": "Büyük zenginlik ve lüks.",
+"es": "Gran riqueza y lujo.",
+"pt": "Grande riqueza e luxo.",
+"de": "Großer Luxus.",
+"ru": "Большое богатство.",
+"uk": "Велике багатство."
+},
+"e": "💎",
+"c": "describing"
+},
+{
+"id": "c2-ore",
+"w": "ore",
+"ipa": "ɔr",
+"pos": "n",
+"lvl": "C2",
+"def": "Rock with metal in it.",
+"ex": "They mine iron ore.",
+"m": {
+"tr": "maden cevheri",
+"es": "mineral (mena)",
+"pt": "minério",
+"de": "Erz",
+"ru": "руда",
+"uk": "руда"
+},
+"d": {
+"tr": "İçinde metal olan kaya.",
+"es": "Roca que contiene metal.",
+"pt": "Rocha que contém metal.",
+"de": "Gestein mit Metall.",
+"ru": "Порода с металлом.",
+"uk": "Порода з металом."
+},
+"e": "⛏️",
+"c": "nature"
+},
+{
+"id": "c2-overlay",
+"w": "overlay",
+"ipa": "ˈoʊ.vər.leɪ",
+"pos": "n",
+"lvl": "C2",
+"def": "Something placed on top of something else.",
+"ex": "Add a text overlay to the video.",
+"m": {
+"tr": "kaplama (üst katman)",
+"es": "superposición (capa)",
+"pt": "sobreposição (camada)",
+"de": "Überlagerung (Einblendung)",
+"ru": "наложение (слой)",
+"uk": "накладення (шар)"
+},
+"d": {
+"tr": "Başka bir şeyin üstüne konan şey.",
+"es": "Capa puesta encima.",
+"pt": "Camada posta por cima.",
+"de": "Darübergelegte Schicht.",
+"ru": "Слой поверх другого.",
+"uk": "Шар поверх іншого."
+},
+"e": "🖼️",
+"c": "moreEveryday"
+},
+{
+"id": "c2-palate",
+"w": "palate",
+"ipa": "ˈpæl.ət",
+"pos": "n",
+"lvl": "C2",
+"def": "The top of your mouth, or your sense of taste.",
+"ex": "The wine is pleasant on the palate.",
+"m": {
+"tr": "damak (tat alma)",
+"es": "paladar",
+"pt": "paladar",
+"de": "Gaumen",
+"ru": "нёбо (вкус)",
+"uk": "піднебіння (смак)"
+},
+"d": {
+"tr": "Ağzın üst kısmı ya da tat alma duyusu.",
+"es": "Parte alta de la boca o el gusto.",
+"pt": "Parte de cima da boca ou o gosto.",
+"de": "Gaumen oder Geschmack.",
+"ru": "Верх рта или вкус.",
+"uk": "Верх рота або смак."
+},
+"e": "👅",
+"c": "moreTopics"
+},
+{
+"id": "c2-parasitic",
+"w": "parasitic",
+"ipa": "ˌpær.əˈsɪt.ɪk",
+"pos": "adj",
+"lvl": "C2",
+"def": "Living on another and harming it.",
+"ex": "It's a parasitic plant.",
+"m": {
+"tr": "asalak (parazit)",
+"es": "parasitario",
+"pt": "parasitário",
+"de": "parasitär",
+"ru": "паразитический",
+"uk": "паразитичний"
+},
+"d": {
+"tr": "Bir başkası üzerinde yaşayıp zarar veren.",
+"es": "Que vive de otro dañándolo.",
+"pt": "Que vive de outro prejudicando-o.",
+"de": "Lebt schädlich auf anderen.",
+"ru": "Живущий за счёт другого.",
+"uk": "Що живе коштом іншого."
+},
+"e": "🪱",
+"c": "nature"
+},
+{
+"id": "c2-patchy",
+"w": "patchy",
+"ipa": "ˈpætʃ.i",
+"pos": "adj",
+"lvl": "C2",
+"def": "Not the same everywhere, in some places only.",
+"ex": "The wifi is patchy here.",
+"m": {
+"tr": "düzensiz (yer yer)",
+"es": "irregular (a ratos)",
+"pt": "irregular (por partes)",
+"de": "lückenhaft",
+"ru": "неравномерный (местами)",
+"uk": "нерівномірний (місцями)"
+},
+"d": {
+"tr": "Her yerde aynı olmayan, yer yer.",
+"es": "Que solo hay en algunas partes.",
+"pt": "Que só há em algumas partes.",
+"de": "Nur stellenweise.",
+"ru": "Только местами.",
+"uk": "Лише місцями."
+},
+"e": "🌥️",
+"c": "describing"
+},
+{
+"id": "c2-patronize",
+"w": "patronize",
+"ipa": "ˈpeɪ.trə.naɪz",
+"pos": "v",
+"lvl": "C2",
+"def": "To talk to someone as if they are stupid.",
+"ex": "Don't patronize me!",
+"m": {
+"tr": "tepeden bakmak (küçümsemek)",
+"es": "tratar con condescendencia",
+"pt": "tratar com condescendência",
+"de": "herablassend behandeln",
+"ru": "говорить снисходительно",
+"uk": "говорити поблажливо"
+},
+"d": {
+"tr": "Biriyle aptalmış gibi konuşmak.",
+"es": "Tratar a alguien como tonto.",
+"pt": "Tratar alguém como tolo.",
+"de": "Wie dumm behandeln.",
+"ru": "Обращаться свысока.",
+"uk": "Звертатися зверхньо."
+},
+"e": "🙄",
+"c": "communication"
+},
+{
+"id": "c2-perch",
+"w": "perch",
+"ipa": "pɜrtʃ",
+"pos": "v",
+"lvl": "C2",
+"def": "To sit on the edge of something high.",
+"ex": "A bird perched on the fence.",
+"m": {
+"tr": "tünemek",
+"es": "posarse",
+"pt": "empoleirar-se",
+"de": "sich setzen (hocken)",
+"ru": "садиться (на насест)",
+"uk": "сідати (на сідало)"
+},
+"d": {
+"tr": "Yüksek bir şeyin kenarına oturmak.",
+"es": "Sentarse en el borde de algo alto.",
+"pt": "Sentar-se na borda de algo alto.",
+"de": "Auf etwas Hohes setzen.",
+"ru": "Сидеть на краю чего-то.",
+"uk": "Сидіти на краю чогось."
+},
+"e": "🐦",
+"c": "nature"
 }
 ]
