@@ -21976,5 +21976,32 @@
 },
 "e": "🥾",
 "c": "trafficSafety"
+},
+{
+"id": "a2-selfie",
+"w": "selfie",
+"ipa": "ˈsel.fi",
+"pos": "n",
+"lvl": "A2",
+"def": "A photo you take of yourself with your phone.",
+"ex": "Don't post selfies that show your home address.",
+"m": {
+"tr": "özçekim",
+"es": "selfi",
+"pt": "selfie",
+"de": "Selfie",
+"ru": "селфи",
+"uk": "селфі"
+},
+"d": {
+"tr": "Telefonunla kendi çektiğin fotoğraf.",
+"es": "Foto que te haces a ti mismo con el móvil.",
+"pt": "Foto que você tira de si mesmo com o celular.",
+"de": "Foto, die man mit dem Handy von sich macht.",
+"ru": "Фото себя, сделанное на телефон.",
+"uk": "Фото себе, зроблене на телефон."
+},
+"e": "🤳",
+"c": "onlineSafety"
 }
 ]

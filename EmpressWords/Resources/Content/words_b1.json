@@ -12148,5 +12148,1517 @@
 },
 "e": "🫗",
 "c": "pharmacy"
+},
+{
+"id": "b1-previous-address",
+"w": "previous address",
+"ipa": "ˌpri.vi.əs əˈdres",
+"pos": "n",
+"lvl": "B1",
+"def": "The place where you lived before.",
+"ex": "Write your previous address if you moved this year.",
+"m": {
+"tr": "önceki adres",
+"es": "dirección anterior",
+"pt": "endereço anterior",
+"de": "frühere Adresse",
+"ru": "прежний адрес",
+"uk": "попередня адреса"
+},
+"d": {
+"tr": "Daha önce yaşadığın yer.",
+"es": "El lugar donde vivías antes.",
+"pt": "O lugar onde você morava antes.",
+"de": "Der Ort, an dem man vorher wohnte.",
+"ru": "Место, где ты жил раньше.",
+"uk": "Місце, де ти жив раніше."
+},
+"e": "🏚️",
+"c": "personal"
+},
+{
+"id": "b1-employer",
+"w": "employer",
+"ipa": "ɪmˈplɔɪ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "The person or company you work for.",
+"ex": "Write the name of your employer.",
+"m": {
+"tr": "işveren",
+"es": "empleador",
+"pt": "empregador",
+"de": "Arbeitgeber",
+"ru": "работодатель",
+"uk": "роботодавець"
+},
+"d": {
+"tr": "Çalıştığın kişi ya da şirket.",
+"es": "La persona o empresa para la que trabajas.",
+"pt": "A pessoa ou empresa para quem você trabalha.",
+"de": "Person oder Firma, für die man arbeitet.",
+"ru": "Человек или компания, на которых работаешь.",
+"uk": "Людина чи компанія, на яку працюєш."
+},
+"e": "🏢",
+"c": "personal"
+},
+{
+"id": "b1-job-title",
+"w": "job title",
+"ipa": "ˈdʒɑb ˌtaɪ.təl",
+"pos": "n",
+"lvl": "B1",
+"def": "The name of your job.",
+"ex": "What is your job title?",
+"m": {
+"tr": "unvan, iş unvanı",
+"es": "cargo",
+"pt": "cargo",
+"de": "Berufsbezeichnung",
+"ru": "должность",
+"uk": "посада"
+},
+"d": {
+"tr": "İşinin adı.",
+"es": "El nombre de tu puesto de trabajo.",
+"pt": "O nome do seu cargo.",
+"de": "Der Name der eigenen Stelle.",
+"ru": "Название твоей работы.",
+"uk": "Назва твоєї роботи."
+},
+"e": "🏷️",
+"c": "personal"
+},
+{
+"id": "b1-mother-tongue",
+"w": "mother tongue",
+"ipa": "ˌmʌð.ər ˈtʌŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "The first language you learned as a child.",
+"ex": "My mother tongue is Turkish.",
+"m": {
+"tr": "ana dil",
+"es": "lengua materna",
+"pt": "língua materna",
+"de": "Muttersprache",
+"ru": "родной язык",
+"uk": "рідна мова"
+},
+"d": {
+"tr": "Çocukken öğrendiğin ilk dil.",
+"es": "El primer idioma que aprendiste de niño.",
+"pt": "A primeira língua que você aprendeu na infância.",
+"de": "Die erste Sprache, die man als Kind lernt.",
+"ru": "Первый язык, выученный в детстве.",
+"uk": "Перша мова, вивчена в дитинстві."
+},
+"e": "🗣️",
+"c": "personal"
+},
+{
+"id": "b1-passport-number",
+"w": "passport number",
+"ipa": "ˈpæs.pɔrt ˌnʌm.bər",
+"pos": "n",
+"lvl": "B1",
+"def": "The number printed in your passport.",
+"ex": "Enter your passport number exactly.",
+"m": {
+"tr": "pasaport numarası",
+"es": "número de pasaporte",
+"pt": "número do passaporte",
+"de": "Passnummer",
+"ru": "номер паспорта",
+"uk": "номер паспорта"
+},
+"d": {
+"tr": "Pasaportunda yazan numara.",
+"es": "El número impreso en tu pasaporte.",
+"pt": "O número impresso no seu passaporte.",
+"de": "Die Nummer im Reisepass.",
+"ru": "Номер, напечатанный в паспорте.",
+"uk": "Номер, надрукований у паспорті."
+},
+"e": "🛂",
+"c": "personal"
+},
+{
+"id": "b1-place-of-work",
+"w": "place of work",
+"ipa": "ˌpleɪs əv ˈwɜrk",
+"pos": "n",
+"lvl": "B1",
+"def": "The building or address where you work.",
+"ex": "What is the address of your place of work?",
+"m": {
+"tr": "iş yeri",
+"es": "lugar de trabajo",
+"pt": "local de trabalho",
+"de": "Arbeitsort",
+"ru": "место работы",
+"uk": "місце роботи"
+},
+"d": {
+"tr": "Çalıştığın bina ya da adres.",
+"es": "El edificio o la dirección donde trabajas.",
+"pt": "O prédio ou endereço onde você trabalha.",
+"de": "Gebäude oder Adresse der Arbeit.",
+"ru": "Здание или адрес работы.",
+"uk": "Будівля чи адреса роботи."
+},
+"e": "🏭",
+"c": "personal"
+},
+{
+"id": "b1-reference-number",
+"w": "reference number",
+"ipa": "ˈref.ər.əns ˌnʌm.bər",
+"pos": "n",
+"lvl": "B1",
+"def": "A number that helps an office find your file.",
+"ex": "Please quote your reference number.",
+"m": {
+"tr": "referans numarası",
+"es": "número de referencia",
+"pt": "número de referência",
+"de": "Aktenzeichen",
+"ru": "номер дела",
+"uk": "номер справи"
+},
+"d": {
+"tr": "Bir ofisin dosyanı bulmasına yardım eden numara.",
+"es": "Número que ayuda a una oficina a encontrar tu expediente.",
+"pt": "Número que ajuda um escritório a achar seu processo.",
+"de": "Nummer, mit der ein Amt die Akte findet.",
+"ru": "Номер, по которому находят твоё дело.",
+"uk": "Номер, за яким знаходять твою справу."
+},
+"e": "🔢",
+"c": "personal"
+},
+{
+"id": "b1-proof-of-address",
+"w": "proof of address",
+"ipa": "ˌpruf əv əˈdres",
+"pos": "n",
+"lvl": "B1",
+"def": "A document that shows where you live, like a bill.",
+"ex": "Bring a bill as proof of address.",
+"m": {
+"tr": "adres belgesi",
+"es": "justificante de domicilio",
+"pt": "comprovante de residência",
+"de": "Adressnachweis",
+"ru": "подтверждение адреса",
+"uk": "підтвердження адреси"
+},
+"d": {
+"tr": "Fatura gibi nerede yaşadığını gösteren belge.",
+"es": "Documento que muestra dónde vives, como una factura.",
+"pt": "Documento que mostra onde você mora, como uma conta.",
+"de": "Dokument, das den Wohnort zeigt, z. B. eine Rechnung.",
+"ru": "Документ, подтверждающий место жительства.",
+"uk": "Документ, що підтверджує місце проживання."
+},
+"e": "📬",
+"c": "personal"
+},
+{
+"id": "b1-current-address",
+"w": "current address",
+"ipa": "ˌkɜr.ənt əˈdres",
+"pos": "n",
+"lvl": "B1",
+"def": "The place where you live now.",
+"ex": "Is this your current address?",
+"m": {
+"tr": "şu anki adres",
+"es": "dirección actual",
+"pt": "endereço atual",
+"de": "aktuelle Adresse",
+"ru": "текущий адрес",
+"uk": "поточна адреса"
+},
+"d": {
+"tr": "Şimdi yaşadığın yer.",
+"es": "El lugar donde vives ahora.",
+"pt": "O lugar onde você mora agora.",
+"de": "Der Ort, an dem man jetzt wohnt.",
+"ru": "Место, где живёшь сейчас.",
+"uk": "Місце, де живеш зараз."
+},
+"e": "🏠",
+"c": "personal"
+},
+{
+"id": "b1-landline",
+"w": "landline",
+"ipa": "ˈlænd.laɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A phone that is connected by a wire in a building.",
+"ex": "Do you have a landline number?",
+"m": {
+"tr": "sabit hat",
+"es": "teléfono fijo",
+"pt": "telefone fixo",
+"de": "Festnetz",
+"ru": "стационарный телефон",
+"uk": "стаціонарний телефон"
+},
+"d": {
+"tr": "Binada kabloyla bağlı telefon.",
+"es": "Teléfono conectado con cable en un edificio.",
+"pt": "Telefone ligado por fio num prédio.",
+"de": "Telefon mit Kabelanschluss im Haus.",
+"ru": "Телефон, подключённый проводом.",
+"uk": "Телефон, підключений дротом."
+},
+"e": "☎️",
+"c": "personal"
+},
+{
+"id": "b1-nickname",
+"w": "nickname",
+"ipa": "ˈnɪk.neɪm",
+"pos": "n",
+"lvl": "B1",
+"def": "A short or funny name friends call you.",
+"ex": "My nickname at school was \"Speedy\".",
+"m": {
+"tr": "lakap",
+"es": "apodo",
+"pt": "apelido",
+"de": "Spitzname",
+"ru": "прозвище",
+"uk": "прізвисько"
+},
+"d": {
+"tr": "Arkadaşlarının sana taktığı kısa ya da komik ad.",
+"es": "Nombre corto o gracioso que te llaman los amigos.",
+"pt": "Nome curto ou engraçado que os amigos te dão.",
+"de": "Kurzer oder lustiger Name von Freunden.",
+"ru": "Короткое или смешное имя от друзей.",
+"uk": "Коротке чи смішне ім'я від друзів."
+},
+"e": "😎",
+"c": "personal"
+},
+{
+"id": "b1-home-country",
+"w": "home country",
+"ipa": "ˌhoʊm ˈkʌn.tri",
+"pos": "n",
+"lvl": "B1",
+"def": "The country you come from.",
+"ex": "What is your home country?",
+"m": {
+"tr": "memleket, anavatan",
+"es": "país de origen",
+"pt": "país de origem",
+"de": "Heimatland",
+"ru": "родная страна",
+"uk": "рідна країна"
+},
+"d": {
+"tr": "Geldiğin ülke.",
+"es": "El país del que vienes.",
+"pt": "O país de onde você vem.",
+"de": "Das Land, aus dem man kommt.",
+"ru": "Страна, откуда ты родом.",
+"uk": "Країна, звідки ти родом."
+},
+"e": "🗺️",
+"c": "personal"
+},
+{
+"id": "b1-spouse",
+"w": "spouse",
+"ipa": "spaʊs",
+"pos": "n",
+"lvl": "B1",
+"def": "Your husband or wife.",
+"ex": "Write your spouse's name here.",
+"m": {
+"tr": "eş (karı/koca)",
+"es": "cónyuge",
+"pt": "cônjuge",
+"de": "Ehepartner",
+"ru": "супруг, супруга",
+"uk": "чоловік або дружина"
+},
+"d": {
+"tr": "Kocan ya da karın.",
+"es": "Tu marido o tu mujer.",
+"pt": "Seu marido ou sua esposa.",
+"de": "Ehemann oder Ehefrau.",
+"ru": "Муж или жена.",
+"uk": "Чоловік чи дружина."
+},
+"e": "💑",
+"c": "personal"
+},
+{
+"id": "b1-number-of-children",
+"w": "number of children",
+"ipa": "ˌnʌm.bər əv ˈtʃɪl.drən",
+"pos": "n",
+"lvl": "B1",
+"def": "How many children you have.",
+"ex": "Number of children: two.",
+"m": {
+"tr": "çocuk sayısı",
+"es": "número de hijos",
+"pt": "número de filhos",
+"de": "Anzahl der Kinder",
+"ru": "количество детей",
+"uk": "кількість дітей"
+},
+"d": {
+"tr": "Kaç çocuğun olduğu.",
+"es": "Cuántos hijos tienes.",
+"pt": "Quantos filhos você tem.",
+"de": "Wie viele Kinder man hat.",
+"ru": "Сколько у тебя детей.",
+"uk": "Скільки в тебе дітей."
+},
+"e": "👨‍👩‍👧‍👦",
+"c": "personal"
+},
+{
+"id": "b1-education-level",
+"w": "education level",
+"ipa": "ˌedʒ.əˈkeɪ.ʃən ˌlev.əl",
+"pos": "n",
+"lvl": "B1",
+"def": "How much school or university you finished.",
+"ex": "Choose your education level from the list.",
+"m": {
+"tr": "eğitim düzeyi",
+"es": "nivel de estudios",
+"pt": "nível de escolaridade",
+"de": "Bildungsstand",
+"ru": "уровень образования",
+"uk": "рівень освіти"
+},
+"d": {
+"tr": "Ne kadar okul ya da üniversite bitirdiğin.",
+"es": "Cuánta escuela o universidad terminaste.",
+"pt": "Quanto de escola ou faculdade você concluiu.",
+"de": "Wie viel Schule oder Studium man abgeschlossen hat.",
+"ru": "Сколько учёбы ты закончил.",
+"uk": "Скільки навчання ти закінчив."
+},
+"e": "🎓",
+"c": "personal"
+},
+{
+"id": "b1-work-phone",
+"w": "work phone",
+"ipa": "ˈwɜrk ˌfoʊn",
+"pos": "n",
+"lvl": "B1",
+"def": "The phone number at your job.",
+"ex": "You can call me on my work phone.",
+"m": {
+"tr": "iş telefonu",
+"es": "teléfono del trabajo",
+"pt": "telefone do trabalho",
+"de": "Diensttelefon",
+"ru": "рабочий телефон",
+"uk": "робочий телефон"
+},
+"d": {
+"tr": "İş yerindeki telefon numarası.",
+"es": "El número de teléfono de tu trabajo.",
+"pt": "O número de telefone do seu trabalho.",
+"de": "Telefonnummer bei der Arbeit.",
+"ru": "Номер телефона на работе.",
+"uk": "Номер телефону на роботі."
+},
+"e": "📞",
+"c": "personal"
+},
+{
+"id": "b1-date-of-arrival",
+"w": "date of arrival",
+"ipa": "ˌdeɪt əv əˈraɪ.vəl",
+"pos": "n",
+"lvl": "B1",
+"def": "The day you came to a place.",
+"ex": "Write your date of arrival in the country.",
+"m": {
+"tr": "varış tarihi",
+"es": "fecha de llegada",
+"pt": "data de chegada",
+"de": "Ankunftsdatum",
+"ru": "дата прибытия",
+"uk": "дата прибуття"
+},
+"d": {
+"tr": "Bir yere geldiğin gün.",
+"es": "El día en que llegaste a un lugar.",
+"pt": "O dia em que você chegou a um lugar.",
+"de": "Der Tag, an dem man angekommen ist.",
+"ru": "День, когда ты прибыл куда-то.",
+"uk": "День, коли ти прибув кудись."
+},
+"e": "🛬",
+"c": "personal"
+},
+{
+"id": "b1-visa",
+"w": "visa",
+"ipa": "ˈvi.zə",
+"pos": "n",
+"lvl": "B1",
+"def": "An official paper that lets you enter or stay in a country.",
+"ex": "Do I need a visa to visit Canada?",
+"m": {
+"tr": "vize",
+"es": "visado",
+"pt": "visto",
+"de": "Visum",
+"ru": "виза",
+"uk": "віза"
+},
+"d": {
+"tr": "Bir ülkeye girmene ya da kalmana izin veren resmî belge.",
+"es": "Documento oficial para entrar o quedarte en un país.",
+"pt": "Documento oficial para entrar ou ficar num país.",
+"de": "Amtliches Papier für Einreise oder Aufenthalt.",
+"ru": "Официальный документ для въезда в страну.",
+"uk": "Офіційний документ для в'їзду в країну."
+},
+"e": "🛃",
+"c": "personal"
+},
+{
+"id": "b1-inspector",
+"w": "inspector",
+"ipa": "ɪnˈspek.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who checks tickets on a bus or train.",
+"ex": "The inspector asked to see my ticket.",
+"m": {
+"tr": "kontrolör",
+"es": "inspector de billetes",
+"pt": "fiscal (de bilhetes)",
+"de": "Kontrolleur",
+"ru": "контролёр",
+"uk": "контролер"
+},
+"d": {
+"tr": "Otobüste ya da trende bilet kontrol eden kişi.",
+"es": "Persona que revisa los billetes en el autobús o tren.",
+"pt": "Pessoa que confere os bilhetes no ônibus ou trem.",
+"de": "Person, die Fahrkarten kontrolliert.",
+"ru": "Человек, проверяющий билеты.",
+"uk": "Людина, що перевіряє квитки."
+},
+"e": "🕵️",
+"c": "publicTransport"
+},
+{
+"id": "b1-journey-planner",
+"w": "journey planner",
+"ipa": "ˈdʒɜr.ni ˌplæn.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "An app or website that shows you the best way to travel.",
+"ex": "Use the journey planner to find the fastest route.",
+"m": {
+"tr": "yol planlayıcı",
+"es": "planificador de rutas",
+"pt": "planejador de viagem",
+"de": "Routenplaner",
+"ru": "планировщик маршрута",
+"uk": "планувальник маршруту"
+},
+"d": {
+"tr": "Yolculuk için en iyi yolu gösteren uygulama ya da site.",
+"es": "App o web que te muestra la mejor forma de viajar.",
+"pt": "App ou site que mostra o melhor jeito de viajar.",
+"de": "App oder Website mit dem besten Reiseweg.",
+"ru": "Приложение, показывающее лучший путь.",
+"uk": "Застосунок, що показує найкращий шлях."
+},
+"e": "🗺️",
+"c": "publicTransport"
+},
+{
+"id": "b1-standing-room",
+"w": "standing room",
+"ipa": "ˈstæn.dɪŋ ˌrum",
+"pos": "n",
+"lvl": "B1",
+"def": "Space for people to stand when there are no seats.",
+"ex": "There was only standing room on the train.",
+"m": {
+"tr": "ayakta durma yeri",
+"es": "sitio de pie",
+"pt": "lugar em pé",
+"de": "Stehplatz",
+"ru": "стоячие места",
+"uk": "стоячі місця"
+},
+"d": {
+"tr": "Koltuk olmadığında insanların ayakta durabileceği yer.",
+"es": "Espacio para estar de pie si no hay asientos.",
+"pt": "Espaço para ficar em pé quando não há assentos.",
+"de": "Platz zum Stehen, wenn keine Sitze frei sind.",
+"ru": "Место, чтобы стоять, когда нет сидений.",
+"uk": "Місце, щоб стояти, коли немає сидінь."
+},
+"e": "🧍‍♀️",
+"c": "publicTransport"
+},
+{
+"id": "b1-priority-seat",
+"w": "priority seat",
+"ipa": "praɪˈɔr.ə.ti ˌsit",
+"pos": "n",
+"lvl": "B1",
+"def": "A seat for old, pregnant or disabled people.",
+"ex": "Please give up the priority seat if someone needs it.",
+"m": {
+"tr": "öncelikli koltuk",
+"es": "asiento reservado",
+"pt": "assento preferencial",
+"de": "Vorrangsitz",
+"ru": "место для льготников",
+"uk": "місце для пільговиків"
+},
+"d": {
+"tr": "Yaşlı, hamile ya da engelli kişiler için koltuk.",
+"es": "Asiento para personas mayores, embarazadas o con discapacidad.",
+"pt": "Assento para idosos, grávidas ou pessoas com deficiência.",
+"de": "Sitz für Ältere, Schwangere oder Behinderte.",
+"ru": "Место для пожилых, беременных, людей с инвалидностью.",
+"uk": "Місце для літніх, вагітних, людей з інвалідністю."
+},
+"e": "♿",
+"c": "publicTransport"
+},
+{
+"id": "b1-top-up",
+"w": "top up",
+"ipa": "ˌtɑp ˈʌp",
+"pos": "pv",
+"lvl": "B1",
+"def": "To put more money on a travel card.",
+"ex": "I need to top up my travel card.",
+"m": {
+"tr": "bakiye yüklemek",
+"es": "recargar",
+"pt": "recarregar",
+"de": "aufladen",
+"ru": "пополнить",
+"uk": "поповнити"
+},
+"d": {
+"tr": "Ulaşım kartına daha fazla para yüklemek.",
+"es": "Poner más dinero en una tarjeta de transporte.",
+"pt": "Colocar mais dinheiro num cartão de transporte.",
+"de": "Mehr Geld auf eine Fahrkarte laden.",
+"ru": "Положить деньги на проездную карту.",
+"uk": "Покласти гроші на проїзну картку."
+},
+"e": "💳",
+"c": "publicTransport"
+},
+{
+"id": "b1-interchange",
+"w": "interchange",
+"ipa": "ˈɪn.tər.tʃeɪndʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "A station where you can change to another line.",
+"ex": "Change at the interchange for the airport train.",
+"m": {
+"tr": "aktarma istasyonu",
+"es": "estación de enlace",
+"pt": "estação de integração",
+"de": "Umsteigebahnhof",
+"ru": "пересадочная станция",
+"uk": "пересадкова станція"
+},
+"d": {
+"tr": "Başka bir hatta geçebileceğin istasyon.",
+"es": "Estación donde cambias a otra línea.",
+"pt": "Estação onde se muda para outra linha.",
+"de": "Bahnhof, an dem man umsteigt.",
+"ru": "Станция для пересадки на другую линию.",
+"uk": "Станція для пересадки на іншу лінію."
+},
+"e": "🔀",
+"c": "publicTransport"
+},
+{
+"id": "b1-express-train",
+"w": "express train",
+"ipa": "ɪkˈspres ˌtreɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A fast train that stops at only a few stations.",
+"ex": "Take the express train, it's faster.",
+"m": {
+"tr": "ekspres tren",
+"es": "tren rápido",
+"pt": "trem expresso",
+"de": "Schnellzug",
+"ru": "скорый поезд",
+"uk": "швидкий потяг"
+},
+"d": {
+"tr": "Sadece birkaç istasyonda duran hızlı tren.",
+"es": "Tren rápido que para en pocas estaciones.",
+"pt": "Trem rápido que para em poucas estações.",
+"de": "Schneller Zug mit wenigen Halten.",
+"ru": "Быстрый поезд с немногими остановками.",
+"uk": "Швидкий потяг із небагатьма зупинками."
+},
+"e": "🚄",
+"c": "publicTransport"
+},
+{
+"id": "b1-local-train",
+"w": "local train",
+"ipa": "ˈloʊ.kəl ˌtreɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A train that stops at every station.",
+"ex": "The local train takes longer.",
+"m": {
+"tr": "banliyö treni",
+"es": "tren de cercanías",
+"pt": "trem local",
+"de": "Nahverkehrszug",
+"ru": "пригородный поезд",
+"uk": "приміський поїзд"
+},
+"d": {
+"tr": "Her istasyonda duran tren.",
+"es": "Tren que para en todas las estaciones.",
+"pt": "Trem que para em todas as estações.",
+"de": "Zug, der an jedem Bahnhof hält.",
+"ru": "Поезд, останавливающийся на каждой станции.",
+"uk": "Поїзд, що зупиняється на кожній станції."
+},
+"e": "🚃",
+"c": "publicTransport"
+},
+{
+"id": "b1-direct",
+"w": "direct",
+"ipa": "dəˈrekt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Going straight to a place without changing.",
+"ex": "Is there a direct bus to the airport?",
+"m": {
+"tr": "aktarmasız",
+"es": "directo",
+"pt": "direto",
+"de": "direkt",
+"ru": "прямой",
+"uk": "прямий"
+},
+"d": {
+"tr": "Aktarma yapmadan doğrudan bir yere giden.",
+"es": "Que va a un sitio sin hacer transbordo.",
+"pt": "Que vai a um lugar sem baldeação.",
+"de": "Ohne Umsteigen ans Ziel fahrend.",
+"ru": "Идущий без пересадок.",
+"uk": "Що йде без пересадок."
+},
+"e": "➡️",
+"c": "publicTransport"
+},
+{
+"id": "b1-line",
+"w": "line",
+"ipa": "laɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "One route of a metro or train system.",
+"ex": "Take the red line to the city centre.",
+"m": {
+"tr": "hat",
+"es": "línea",
+"pt": "linha",
+"de": "Linie",
+"ru": "линия",
+"uk": "лінія"
+},
+"d": {
+"tr": "Metro ya da tren sisteminin bir güzergâhı.",
+"es": "Un recorrido del metro o del tren.",
+"pt": "Um trajeto do metrô ou trem.",
+"de": "Eine Strecke im U-Bahn- oder Zugnetz.",
+"ru": "Один маршрут метро или поездов.",
+"uk": "Один маршрут метро чи поїздів."
+},
+"e": "〰️",
+"c": "publicTransport"
+},
+{
+"id": "b1-terminus",
+"w": "terminus",
+"ipa": "ˈtɜr.mə.nəs",
+"pos": "n",
+"lvl": "B1",
+"def": "The last stop on a bus or train route.",
+"ex": "Stay on the bus until the terminus.",
+"m": {
+"tr": "son durak",
+"es": "terminal (última parada)",
+"pt": "ponto final",
+"de": "Endstation",
+"ru": "конечная остановка",
+"uk": "кінцева зупинка"
+},
+"d": {
+"tr": "Bir otobüs ya da tren güzergâhının son durağı.",
+"es": "La última parada de una ruta.",
+"pt": "A última parada de uma linha.",
+"de": "Die letzte Haltestelle einer Linie.",
+"ru": "Последняя остановка маршрута.",
+"uk": "Остання зупинка маршруту."
+},
+"e": "🔚",
+"c": "publicTransport"
+},
+{
+"id": "b1-step-free-access",
+"w": "step-free access",
+"ipa": "ˌstep.fri ˈæk.ses",
+"pos": "n",
+"lvl": "B1",
+"def": "A way in with no stairs, for wheelchairs and buggies.",
+"ex": "This station has step-free access.",
+"m": {
+"tr": "basamaksız erişim",
+"es": "acceso sin escalones",
+"pt": "acesso sem degraus",
+"de": "stufenloser Zugang",
+"ru": "доступ без ступенек",
+"uk": "доступ без сходинок"
+},
+"d": {
+"tr": "Tekerlekli sandalye ve bebek arabası için merdivensiz giriş.",
+"es": "Entrada sin escaleras para sillas de ruedas y carritos.",
+"pt": "Entrada sem escadas para cadeiras de rodas e carrinhos.",
+"de": "Zugang ohne Stufen für Rollstühle und Kinderwagen.",
+"ru": "Вход без лестниц для колясок.",
+"uk": "Вхід без сходів для візків."
+},
+"e": "♿",
+"c": "publicTransport"
+},
+{
+"id": "b1-departure-board",
+"w": "departure board",
+"ipa": "dɪˈpɑr.tʃər ˌbɔrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A screen that shows when trains or buses leave.",
+"ex": "Check the departure board for your platform.",
+"m": {
+"tr": "kalkış panosu",
+"es": "panel de salidas",
+"pt": "painel de partidas",
+"de": "Abfahrtstafel",
+"ru": "табло отправлений",
+"uk": "табло відправлень"
+},
+"d": {
+"tr": "Trenlerin ya da otobüslerin ne zaman kalktığını gösteren ekran.",
+"es": "Pantalla que muestra cuándo salen trenes o autobuses.",
+"pt": "Painel que mostra quando saem trens ou ônibus.",
+"de": "Bildschirm mit den Abfahrtszeiten.",
+"ru": "Экран с временем отправления.",
+"uk": "Екран із часом відправлення."
+},
+"e": "🪧",
+"c": "publicTransport"
+},
+{
+"id": "b1-overcrowded",
+"w": "overcrowded",
+"ipa": "ˌoʊ.vərˈkraʊ.dɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "With too many people.",
+"ex": "The metro is overcrowded in the morning.",
+"m": {
+"tr": "aşırı kalabalık",
+"es": "abarrotado",
+"pt": "superlotado",
+"de": "überfüllt",
+"ru": "переполненный",
+"uk": "переповнений"
+},
+"d": {
+"tr": "Çok fazla insanın olduğu.",
+"es": "Con demasiada gente.",
+"pt": "Com gente demais.",
+"de": "Mit zu vielen Menschen.",
+"ru": "С слишком большим количеством людей.",
+"uk": "Із надто великою кількістю людей."
+},
+"e": "🥵",
+"c": "publicTransport"
+},
+{
+"id": "b1-request-stop",
+"w": "request stop",
+"ipa": "rɪˈkwest ˌstɑp",
+"pos": "n",
+"lvl": "B1",
+"def": "A bus stop where the bus only stops if you signal.",
+"ex": "It's a request stop, so wave to the driver.",
+"m": {
+"tr": "isteğe bağlı durak",
+"es": "parada a petición",
+"pt": "parada opcional",
+"de": "Bedarfshaltestelle",
+"ru": "остановка по требованию",
+"uk": "зупинка на вимогу"
+},
+"d": {
+"tr": "Otobüsün sadece işaret verirsen durduğu durak.",
+"es": "Parada donde el autobús solo para si haces una señal.",
+"pt": "Parada onde o ônibus só para se você sinalizar.",
+"de": "Haltestelle, an der der Bus nur auf Zeichen hält.",
+"ru": "Остановка, где автобус встаёт по сигналу.",
+"uk": "Зупинка, де автобус стає за сигналом."
+},
+"e": "✋",
+"c": "publicTransport"
+},
+{
+"id": "b1-ticket-barrier",
+"w": "ticket barrier",
+"ipa": "ˈtɪk.ɪt ˌbær.i.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A gate at a station that opens with your ticket.",
+"ex": "Touch your card on the ticket barrier.",
+"m": {
+"tr": "turnike",
+"es": "torniquete",
+"pt": "catraca",
+"de": "Fahrkartenschranke",
+"ru": "турникет",
+"uk": "турнікет"
+},
+"d": {
+"tr": "İstasyonda biletinle açılan kapı.",
+"es": "Puerta de la estación que se abre con el billete.",
+"pt": "Portão da estação que abre com o bilhete.",
+"de": "Sperre im Bahnhof, die mit der Karte öffnet.",
+"ru": "Турникет на станции, открывающийся билетом.",
+"uk": "Турнікет на станції, що відкривається квитком."
+},
+"e": "🚧",
+"c": "publicTransport"
+},
+{
+"id": "b1-lost-property",
+"w": "lost property",
+"ipa": "ˌlɔst ˈprɑp.ər.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "An office where things people lost are kept.",
+"ex": "Ask at lost property for your umbrella.",
+"m": {
+"tr": "kayıp eşya bürosu",
+"es": "objetos perdidos",
+"pt": "achados e perdidos",
+"de": "Fundbüro",
+"ru": "бюро находок",
+"uk": "бюро знахідок"
+},
+"d": {
+"tr": "Kaybolan eşyaların saklandığı büro.",
+"es": "Oficina donde se guardan las cosas perdidas.",
+"pt": "Lugar onde se guardam os objetos perdidos.",
+"de": "Büro, in dem Fundsachen aufbewahrt werden.",
+"ru": "Место, где хранят потерянные вещи.",
+"uk": "Місце, де зберігають загублені речі."
+},
+"e": "🧤",
+"c": "publicTransport"
+},
+{
+"id": "b1-announcement",
+"w": "announcement",
+"ipa": "əˈnaʊns.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "Information said through speakers in a station or train.",
+"ex": "Listen to the announcement about the delay.",
+"m": {
+"tr": "anons",
+"es": "anuncio",
+"pt": "aviso (sonoro)",
+"de": "Durchsage",
+"ru": "объявление",
+"uk": "оголошення"
+},
+"d": {
+"tr": "İstasyonda ya da trende hoparlörden söylenen bilgi.",
+"es": "Información por los altavoces de la estación o el tren.",
+"pt": "Informação dita pelos alto-falantes da estação ou trem.",
+"de": "Information über Lautsprecher im Bahnhof oder Zug.",
+"ru": "Информация через громкоговоритель.",
+"uk": "Інформація через гучномовець."
+},
+"e": "📢",
+"c": "publicTransport"
+},
+{
+"id": "b1-replacement-bus",
+"w": "replacement bus",
+"ipa": "rɪˈpleɪs.mənt ˌbʌs",
+"pos": "n",
+"lvl": "B1",
+"def": "A bus that runs when trains are not working.",
+"ex": "There's a replacement bus because of the works.",
+"m": {
+"tr": "aktarma otobüsü (tren yerine)",
+"es": "autobús sustitutorio",
+"pt": "ônibus substituto",
+"de": "Schienenersatzverkehr",
+"ru": "автобус взамен поезда",
+"uk": "автобус замість поїзда"
+},
+"d": {
+"tr": "Trenler çalışmadığında çalışan otobüs.",
+"es": "Autobús que funciona cuando no hay trenes.",
+"pt": "Ônibus que roda quando os trens não funcionam.",
+"de": "Bus, der fährt, wenn Züge ausfallen.",
+"ru": "Автобус, когда поезда не ходят.",
+"uk": "Автобус, коли поїзди не ходять."
+},
+"e": "🚌",
+"c": "publicTransport"
+},
+{
+"id": "b1-head-lice",
+"w": "head lice",
+"ipa": "ˈhed ˌlaɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "Very small insects that live in hair.",
+"ex": "There are head lice in Year 3 again.",
+"m": {
+"tr": "bit (saçta)",
+"es": "piojos",
+"pt": "piolhos",
+"de": "Kopfläuse",
+"ru": "вши",
+"uk": "воші"
+},
+"d": {
+"tr": "Saçta yaşayan çok küçük böcekler.",
+"es": "Insectos muy pequeños que viven en el pelo.",
+"pt": "Insetos muito pequenos que vivem no cabelo.",
+"de": "Sehr kleine Insekten im Haar.",
+"ru": "Крошечные насекомые в волосах.",
+"uk": "Крихітні комахи у волоссі."
+},
+"e": "🪲",
+"c": "schoolNurse"
+},
+{
+"id": "b1-chickenpox",
+"w": "chickenpox",
+"ipa": "ˈtʃɪk.ɪn.pɑks",
+"pos": "n",
+"lvl": "B1",
+"def": "A children's illness with red spots that itch.",
+"ex": "She can't come to school, she has chickenpox.",
+"m": {
+"tr": "su çiçeği",
+"es": "varicela",
+"pt": "catapora",
+"de": "Windpocken",
+"ru": "ветрянка",
+"uk": "вітрянка"
+},
+"d": {
+"tr": "Kaşınan kırmızı lekeli çocuk hastalığı.",
+"es": "Enfermedad infantil con granos rojos que pican.",
+"pt": "Doença infantil com bolinhas vermelhas que coçam.",
+"de": "Kinderkrankheit mit juckenden roten Flecken.",
+"ru": "Детская болезнь с зудящей сыпью.",
+"uk": "Дитяча хвороба зі свербливим висипом."
+},
+"e": "🔴",
+"c": "schoolNurse"
+},
+{
+"id": "b1-nausea",
+"w": "nausea",
+"ipa": "ˈnɔ.zi.ə",
+"pos": "n",
+"lvl": "B1",
+"def": "The feeling that you are going to be sick.",
+"ex": "The medicine can cause nausea.",
+"m": {
+"tr": "mide bulantısı",
+"es": "náuseas",
+"pt": "náusea",
+"de": "Übelkeit",
+"ru": "тошнота",
+"uk": "нудота"
+},
+"d": {
+"tr": "Kusacakmış gibi hissetme.",
+"es": "La sensación de que vas a vomitar.",
+"pt": "A sensação de que vai vomitar.",
+"de": "Das Gefühl, sich übergeben zu müssen.",
+"ru": "Ощущение, что сейчас стошнит.",
+"uk": "Відчуття, що зараз знудить."
+},
+"e": "🤢",
+"c": "schoolNurse"
+},
+{
+"id": "b1-swelling",
+"w": "swelling",
+"ipa": "ˈswel.ɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "A part of the body that has become bigger after an injury.",
+"ex": "Put ice on the swelling.",
+"m": {
+"tr": "şişlik",
+"es": "hinchazón",
+"pt": "inchaço",
+"de": "Schwellung",
+"ru": "опухоль, отёк",
+"uk": "набряк"
+},
+"d": {
+"tr": "Bir yaralanmadan sonra büyüyen vücut bölümü.",
+"es": "Parte del cuerpo que se ha hinchado tras un golpe.",
+"pt": "Parte do corpo que inchou depois de um machucado.",
+"de": "Körperteil, das nach einer Verletzung dicker wird.",
+"ru": "Увеличенная часть тела после травмы.",
+"uk": "Збільшена частина тіла після травми."
+},
+"e": "🎈",
+"c": "schoolNurse"
+},
+{
+"id": "b1-sting",
+"w": "sting",
+"ipa": "stɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "A small painful wound from an insect like a bee.",
+"ex": "A bee sting can be dangerous for some children.",
+"m": {
+"tr": "arı sokması",
+"es": "picadura (de abeja)",
+"pt": "ferroada",
+"de": "Stich",
+"ru": "укус (жало)",
+"uk": "ужалення"
+},
+"d": {
+"tr": "Arı gibi bir böceğin yaptığı küçük acılı yara.",
+"es": "Herida pequeña y dolorosa de un insecto como la abeja.",
+"pt": "Ferida pequena e dolorida de um inseto como a abelha.",
+"de": "Kleine schmerzhafte Wunde von einem Insekt.",
+"ru": "Болезненное ужаление насекомым.",
+"uk": "Болісне ужалення комахою."
+},
+"e": "🐝",
+"c": "schoolNurse"
+},
+{
+"id": "b1-insect-bite",
+"w": "insect bite",
+"ipa": "ˈɪn.sekt ˌbaɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A small red mark where an insect bit you.",
+"ex": "Don't scratch the insect bite.",
+"m": {
+"tr": "böcek ısırığı",
+"es": "picadura de insecto",
+"pt": "picada de inseto",
+"de": "Insektenstich",
+"ru": "укус насекомого",
+"uk": "укус комахи"
+},
+"d": {
+"tr": "Bir böceğin ısırdığı yerdeki küçük kırmızı iz.",
+"es": "Marca roja donde te picó un insecto.",
+"pt": "Marca vermelha onde um inseto picou.",
+"de": "Roter Fleck, wo ein Insekt gestochen hat.",
+"ru": "Красное пятнышко от укуса насекомого.",
+"uk": "Червона цятка від укусу комахи."
+},
+"e": "🦟",
+"c": "schoolNurse"
+},
+{
+"id": "b1-wheezing",
+"w": "wheezing",
+"ipa": "ˈwi.zɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "A whistling sound when someone can't breathe easily.",
+"ex": "Call his parents if the wheezing gets worse.",
+"m": {
+"tr": "hırıltılı solunum",
+"es": "sibilancias",
+"pt": "chiado no peito",
+"de": "pfeifende Atmung",
+"ru": "хрипы",
+"uk": "хрипи"
+},
+"d": {
+"tr": "Biri rahat nefes alamadığında çıkan ıslık sesi.",
+"es": "Silbido al respirar con dificultad.",
+"pt": "Som de chiado ao respirar com dificuldade.",
+"de": "Pfeifendes Geräusch bei Atemnot.",
+"ru": "Свистящие звуки при затруднённом дыхании.",
+"uk": "Свистячі звуки при утрудненому диханні."
+},
+"e": "😮‍💨",
+"c": "schoolNurse"
+},
+{
+"id": "b1-dressing",
+"w": "dressing",
+"ipa": "ˈdres.ɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "A cover you put on a wound to keep it clean.",
+"ex": "The nurse changed the dressing on my knee.",
+"m": {
+"tr": "pansuman",
+"es": "apósito",
+"pt": "curativo",
+"de": "Verband (Wunde)",
+"ru": "повязка (на рану)",
+"uk": "пов'язка (на рану)"
+},
+"d": {
+"tr": "Temiz kalması için yaranın üstüne koyduğun örtü.",
+"es": "Cubierta que pones en una herida para que esté limpia.",
+"pt": "Cobertura que se põe na ferida para mantê-la limpa.",
+"de": "Abdeckung für eine Wunde.",
+"ru": "Покрытие для раны, чтобы она была чистой.",
+"uk": "Покриття для рани, щоб вона була чистою."
+},
+"e": "🩹",
+"c": "schoolNurse"
+},
+{
+"id": "b1-parental-consent",
+"w": "parental consent",
+"ipa": "pəˌren.təl kənˈsent",
+"pos": "n",
+"lvl": "B1",
+"def": "A parent saying yes to something for their child.",
+"ex": "We need parental consent to give medicine.",
+"m": {
+"tr": "veli onayı",
+"es": "consentimiento de los padres",
+"pt": "consentimento dos pais",
+"de": "Zustimmung der Eltern",
+"ru": "согласие родителей",
+"uk": "згода батьків"
+},
+"d": {
+"tr": "Bir ebeveynin çocuğu için bir şeye evet demesi.",
+"es": "Que un padre diga que sí a algo para su hijo.",
+"pt": "Os pais dizerem sim a algo para o filho.",
+"de": "Die Erlaubnis der Eltern für ihr Kind.",
+"ru": "Разрешение родителей для ребёнка.",
+"uk": "Дозвіл батьків для дитини."
+},
+"e": "✍️",
+"c": "schoolNurse"
+},
+{
+"id": "b1-sunburn",
+"w": "sunburn",
+"ipa": "ˈsʌn.bɜrn",
+"pos": "n",
+"lvl": "B1",
+"def": "Red, painful skin from too much sun.",
+"ex": "Use sunscreen to avoid sunburn.",
+"m": {
+"tr": "güneş yanığı",
+"es": "quemadura solar",
+"pt": "queimadura de sol",
+"de": "Sonnenbrand",
+"ru": "солнечный ожог",
+"uk": "сонячний опік"
+},
+"d": {
+"tr": "Fazla güneşten kızarmış, acıyan deri.",
+"es": "Piel roja y dolorida por exceso de sol.",
+"pt": "Pele vermelha e dolorida por sol demais.",
+"de": "Rote, schmerzende Haut durch zu viel Sonne.",
+"ru": "Красная болезненная кожа от солнца.",
+"uk": "Червона болюча шкіра від сонця."
+},
+"e": "🌞",
+"c": "schoolNurse"
+},
+{
+"id": "b1-splinter",
+"w": "splinter",
+"ipa": "ˈsplɪn.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A small sharp piece of wood in your skin.",
+"ex": "I have a splinter in my finger.",
+"m": {
+"tr": "kıymık",
+"es": "astilla",
+"pt": "farpa",
+"de": "Splitter",
+"ru": "заноза",
+"uk": "скалка"
+},
+"d": {
+"tr": "Derinde küçük sivri tahta parçası.",
+"es": "Trocito afilado de madera clavado en la piel.",
+"pt": "Pedacinho afiado de madeira na pele.",
+"de": "Kleines spitzes Holzstück in der Haut.",
+"ru": "Маленький острый кусочек дерева в коже.",
+"uk": "Маленький гострий шматочок дерева в шкірі."
+},
+"e": "🪵",
+"c": "schoolNurse"
+},
+{
+"id": "b1-cold-compress",
+"w": "cold compress",
+"ipa": "ˌkoʊld ˈkɑm.pres",
+"pos": "n",
+"lvl": "B1",
+"def": "A cold cloth you put on the body to stop pain or swelling.",
+"ex": "Hold a cold compress on your head.",
+"m": {
+"tr": "soğuk kompres",
+"es": "compresa fría",
+"pt": "compressa fria",
+"de": "kalter Umschlag",
+"ru": "холодный компресс",
+"uk": "холодний компрес"
+},
+"d": {
+"tr": "Ağrıyı ya da şişliği durdurmak için vücuda koyduğun soğuk bez.",
+"es": "Paño frío que pones en el cuerpo contra dolor o hinchazón.",
+"pt": "Pano frio colocado no corpo contra dor ou inchaço.",
+"de": "Kaltes Tuch gegen Schmerz oder Schwellung.",
+"ru": "Холодная ткань против боли или отёка.",
+"uk": "Холодна тканина проти болю чи набряку."
+},
+"e": "🧊",
+"c": "schoolNurse"
+},
+{
+"id": "b1-feverish",
+"w": "feverish",
+"ipa": "ˈfi.vər.ɪʃ",
+"pos": "adj",
+"lvl": "B1",
+"def": "Feeling hot and ill, with a high temperature.",
+"ex": "He feels feverish and tired.",
+"m": {
+"tr": "ateşli",
+"es": "febril",
+"pt": "febril",
+"de": "fiebrig",
+"ru": "температурящий",
+"uk": "гарячковий"
+},
+"d": {
+"tr": "Yüksek ateşle sıcak ve hasta hisseden.",
+"es": "Que se siente caliente y enfermo, con fiebre.",
+"pt": "Que se sente quente e doente, com febre.",
+"de": "Fühlt sich heiß und krank, mit Fieber.",
+"ru": "Горячий и больной, с жаром.",
+"uk": "Гарячий і хворий, із жаром."
+},
+"e": "🥵",
+"c": "schoolNurse"
+},
+{
+"id": "b1-upset-stomach",
+"w": "upset stomach",
+"ipa": "ˌʌp.set ˈstʌm.ək",
+"pos": "n",
+"lvl": "B1",
+"def": "A stomach that feels ill.",
+"ex": "Spicy food gives me an upset stomach.",
+"m": {
+"tr": "mide rahatsızlığı",
+"es": "malestar de estómago",
+"pt": "estômago embrulhado",
+"de": "Magenverstimmung",
+"ru": "расстройство желудка",
+"uk": "розлад шлунка"
+},
+"d": {
+"tr": "Kendini hasta hisseden mide.",
+"es": "Estómago que se siente mal.",
+"pt": "Estômago que está ruim.",
+"de": "Magen, der sich krank anfühlt.",
+"ru": "Желудок, который болит или беспокоит.",
+"uk": "Шлунок, що болить чи турбує."
+},
+"e": "🤮",
+"c": "schoolNurse"
+},
+{
+"id": "b1-diarrhoea",
+"w": "diarrhoea",
+"ipa": "ˌdaɪ.əˈri.ə",
+"pos": "n",
+"lvl": "B1",
+"def": "An illness when you need the toilet often and it is liquid.",
+"ex": "Drink lots of water if you have diarrhoea.",
+"m": {
+"tr": "ishal",
+"es": "diarrea",
+"pt": "diarreia",
+"de": "Durchfall",
+"ru": "диарея",
+"uk": "діарея"
+},
+"d": {
+"tr": "Sık sık sıvı halde tuvalete çıkma hastalığı.",
+"es": "Enfermedad en la que vas al baño a menudo y es líquido.",
+"pt": "Doença em que se vai muito ao banheiro e é líquido.",
+"de": "Krankheit mit häufigem flüssigem Stuhl.",
+"ru": "Частый жидкий стул.",
+"uk": "Частий рідкий стілець."
+},
+"e": "🚽",
+"c": "schoolNurse"
+},
+{
+"id": "b1-sore-eyes",
+"w": "sore eyes",
+"ipa": "ˌsɔr ˈaɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "Eyes that are red and hurt.",
+"ex": "Too much screen time gives me sore eyes.",
+"m": {
+"tr": "göz ağrısı",
+"es": "ojos irritados",
+"pt": "olhos irritados",
+"de": "gereizte Augen",
+"ru": "болят глаза",
+"uk": "болять очі"
+},
+"d": {
+"tr": "Kırmızı ve acıyan gözler.",
+"es": "Ojos rojos y que duelen.",
+"pt": "Olhos vermelhos e doloridos.",
+"de": "Rote, schmerzende Augen.",
+"ru": "Красные болящие глаза.",
+"uk": "Червоні болючі очі."
+},
+"e": "👁️",
+"c": "schoolNurse"
+},
+{
+"id": "b1-medical-room",
+"w": "medical room",
+"ipa": "ˈmed.ɪ.kəl ˌrum",
+"pos": "n",
+"lvl": "B1",
+"def": "A room in a school or office for people who feel ill.",
+"ex": "Take her to the medical room.",
+"m": {
+"tr": "revir",
+"es": "enfermería (sala)",
+"pt": "enfermaria (sala)",
+"de": "Sanitätsraum",
+"ru": "медкабинет",
+"uk": "медкабінет"
+},
+"d": {
+"tr": "Okulda ya da ofiste kendini hasta hissedenler için oda.",
+"es": "Sala del colegio u oficina para quien se encuentra mal.",
+"pt": "Sala na escola ou escritório para quem passa mal.",
+"de": "Raum in Schule oder Büro für Kranke.",
+"ru": "Комната в школе для заболевших.",
+"uk": "Кімната в школі для тих, хто захворів."
+},
+"e": "🏥",
+"c": "schoolNurse"
+},
+{
+"id": "b1-allergy-card",
+"w": "allergy card",
+"ipa": "ˈæl.ər.dʒi ˌkɑrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A card that says what a person is allergic to.",
+"ex": "Keep his allergy card in his bag.",
+"m": {
+"tr": "alerji kartı",
+"es": "tarjeta de alergias",
+"pt": "cartão de alergia",
+"de": "Allergiepass",
+"ru": "карточка аллергий",
+"uk": "картка алергій"
+},
+"d": {
+"tr": "Bir kişinin neye alerjisi olduğunu yazan kart.",
+"es": "Tarjeta que dice a qué es alérgica una persona.",
+"pt": "Cartão que diz a que a pessoa tem alergia.",
+"de": "Karte, auf der steht, wogegen man allergisch ist.",
+"ru": "Карточка с перечнем аллергий человека.",
+"uk": "Картка з переліком алергій людини."
+},
+"e": "🪪",
+"c": "schoolNurse"
+},
+{
+"id": "b1-return-to-school",
+"w": "return to school",
+"ipa": "rɪˌtɜrn tə ˈskul",
+"pos": "phr",
+"lvl": "B1",
+"def": "To go back to school after being ill.",
+"ex": "She can return to school after 48 hours.",
+"m": {
+"tr": "okula dönmek",
+"es": "volver al colegio",
+"pt": "voltar à escola",
+"de": "in die Schule zurückkehren",
+"ru": "вернуться в школу",
+"uk": "повернутися до школи"
+},
+"d": {
+"tr": "Hastalıktan sonra okula geri gitmek.",
+"es": "Ir otra vez al colegio tras estar enfermo.",
+"pt": "Ir de novo à escola depois de doente.",
+"de": "Nach einer Krankheit wieder zur Schule gehen.",
+"ru": "Снова пойти в школу после болезни.",
+"uk": "Знову піти до школи після хвороби."
+},
+"e": "🔙",
+"c": "schoolNurse"
 }
 ]
