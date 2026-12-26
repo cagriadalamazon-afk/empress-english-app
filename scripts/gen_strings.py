@@ -188,6 +188,7 @@ S = {
 "cat.hospitality": ("Hotels & restaurants", "Otel ve restoran", "Hoteles y restaurantes", "Hotéis e restaurantes", "Hotels & Restaurants", "Отели и рестораны", "Готелі й ресторани"),
 "cat.aviation": ("Aviation", "Havacılık", "Aviación", "Aviação", "Luftfahrt", "Авиация", "Авіація"),
 "cat.trucking": ("Trucking", "Kamyonculuk", "Transporte por carretera", "Transporte rodoviário", "Lkw-Transport", "Грузоперевозки", "Вантажоперевезення"),
+"cat.more": ("More words", "Diğer kelimeler", "Más palabras", "Mais palavras", "Weitere Wörter", "Другие слова", "Інші слова"),
 "section.adjectives": ("Adjectives", "Sıfatlar", "Adjetivos", "Adjetivos", "Adjektive", "Прилагательные", "Прикметники"),
 "section.phrasal": ("Phrasal verbs", "Phrasal verb'ler", "Phrasal verbs", "Phrasal verbs", "Phrasal Verbs", "Фразовые глаголы", "Фразові дієслова"),
 "section.emptyLevel": ("No words at this level yet. Try another level.", "Bu seviyede henüz kelime yok. Başka bir seviye seç.", "Aún no hay palabras en este nivel. Prueba otro nivel.", "Ainda não há palavras neste nível. Tente outro nível.", "Auf diesem Niveau gibt es noch keine Wörter. Wähle ein anderes.", "На этом уровне пока нет слов. Выбери другой уровень.", "На цьому рівні поки немає слів. Обери інший рівень."),

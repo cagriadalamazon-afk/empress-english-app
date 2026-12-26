@@ -159,7 +159,7 @@
 "uk": "Наявний у великій кількості."
 },
 "e": "🌾",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-accrue",
@@ -186,7 +186,7 @@
 "uk": "Наростати з часом."
 },
 "e": "📈",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-adept",
@@ -267,7 +267,7 @@
 "uk": "Псувати продукт домішками."
 },
 "e": "🧪",
-"c": "food"
+"c": "moreTopics"
 },
 {
 "id": "c2-affectation",
@@ -402,7 +402,7 @@
 "uk": "Розповідь із прихованим змістом."
 },
 "e": "📖",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-allot",
@@ -537,7 +537,7 @@
 "uk": "Додаткова будівля."
 },
 "e": "🏢",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-anonymity",
@@ -564,7 +564,7 @@
 "uk": "Збереження імені в таємниці."
 },
 "e": "🕶️",
-"c": "support"
+"c": "moreEveryday"
 },
 {
 "id": "c2-anthology",
@@ -591,7 +591,7 @@
 "uk": "Зібрання оповідань."
 },
 "e": "📚",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-antidote",
@@ -699,7 +699,7 @@
 "uk": "Природне вміння."
 },
 "e": "🧩",
-"c": "school"
+"c": "moreTopics"
 },
 {
 "id": "c2-arcane",
@@ -753,7 +753,7 @@
 "uk": "Типовий зразок."
 },
 "e": "🗿",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-ardor",
@@ -861,7 +861,7 @@
 "uk": "Давній предмет."
 },
 "e": "🏺",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-artifice",
@@ -942,7 +942,7 @@
 "uk": "Досягнення мети."
 },
 "e": "🏆",
-"c": "goals"
+"c": "moreTopics"
 },
 {
 "id": "c2-attrition",
@@ -1050,7 +1050,7 @@
 "uk": "Сильне скорочення витрат."
 },
 "e": "✂️",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-authenticity",
@@ -1320,7 +1320,7 @@
 "uk": "Пишний стиль XVII століття."
 },
 "e": "🎼",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-bauble",
@@ -1347,7 +1347,7 @@
 "uk": "Дешева прикраса."
 },
 "e": "🎄",
-"c": "home"
+"c": "moreTopics"
 },
 {
 "id": "c2-behest",
@@ -1428,7 +1428,7 @@
 "uk": "Той, хто отримує вигоду."
 },
 "e": "🎁",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-bereft",
@@ -1536,7 +1536,7 @@
 "uk": "Короткий хвалебний текст."
 },
 "e": "📘",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-bogus",
@@ -1617,7 +1617,7 @@
 "uk": "Короткий період."
 },
 "e": "🥊",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-brandish",
@@ -1725,7 +1725,7 @@
 "uk": "Верхній край."
 },
 "e": "☕",
-"c": "food"
+"c": "moreTopics"
 },
 {
 "id": "c2-brink",
@@ -1914,7 +1914,7 @@
 "uk": "Падаюча вода."
 },
 "e": "💦",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-catastrophic",
@@ -1968,7 +1968,7 @@
 "uk": "Постановка танцю."
 },
 "e": "💃",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-chronological",
@@ -1995,7 +1995,7 @@
 "uk": "У порядку подій."
 },
 "e": "📅",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-cinematography",
@@ -2022,7 +2022,7 @@
 "uk": "Мистецтво зйомки."
 },
 "e": "🎥",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-circumnavigate",
@@ -2049,7 +2049,7 @@
 "uk": "Обходити довкола."
 },
 "e": "🌍",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-clinch",
@@ -2130,7 +2130,7 @@
 "uk": "Оболонка комахи."
 },
 "e": "🐛",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-cogent",
@@ -2184,7 +2184,7 @@
 "uk": "Врізатися одне в одне."
 },
 "e": "💥",
-"c": "license"
+"c": "moreEveryday"
 },
 {
 "id": "c2-commensurate",
@@ -2238,7 +2238,7 @@
 "uk": "Продукт для торгівлі."
 },
 "e": "🛢️",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-conciliatory",
@@ -2535,7 +2535,7 @@
 "uk": "Дивний пристрій."
 },
 "e": "⚙️",
-"c": "home"
+"c": "moreTopics"
 },
 {
 "id": "c2-contrive",
@@ -2616,7 +2616,7 @@
 "uk": "Велике зібрання текстів."
 },
 "e": "🗃️",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-correlate",
@@ -2643,7 +2643,7 @@
 "uk": "Бути у взаємозв'язку."
 },
 "e": "📊",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-cosmic",
@@ -2670,7 +2670,7 @@
 "uk": "Пов'язаний із всесвітом."
 },
 "e": "🌌",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-cosset",
@@ -2832,7 +2832,7 @@
 "uk": "Відбирати експонати для показу."
 },
 "e": "🖼️",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-curator",
@@ -2967,7 +2967,7 @@
 "uk": "Крамниця вишуканих продуктів."
 },
 "e": "🧀",
-"c": "food"
+"c": "moreTopics"
 },
 {
 "id": "c2-demystify",
@@ -3102,7 +3102,7 @@
 "uk": "Порожній і зруйнований."
 },
 "e": "🏚️",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-derision",
@@ -3183,7 +3183,7 @@
 "uk": "Те, що утримує від дії."
 },
 "e": "🛑",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-detract",
@@ -3372,7 +3372,7 @@
 "uk": "Іти в різні боки."
 },
 "e": "🌬️",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-dissemble",
@@ -3480,7 +3480,7 @@
 "uk": "Сімейний побут."
 },
 "e": "🏡",
-"c": "home"
+"c": "moreTopics"
 },
 {
 "id": "c2-drudgery",
@@ -3534,7 +3534,7 @@
 "uk": "Спадати, як відплив."
 },
 "e": "🌊",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-eccentricity",
@@ -3588,7 +3588,7 @@
 "uk": "Витрачати менше."
 },
 "e": "🐷",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-ecotourism",
@@ -3615,7 +3615,7 @@
 "uk": "Подорожі, дбайливі до природи."
 },
 "e": "🌿",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-edifice",
@@ -3642,7 +3642,7 @@
 "uk": "Велика вражаюча будівля."
 },
 "e": "🏛️",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-egalitarian",
@@ -3696,7 +3696,7 @@
 "uk": "Жити на дуже мало."
 },
 "e": "🪙",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-elated",
@@ -3777,7 +3777,7 @@
 "uk": "Міцно вставляти всередину."
 },
 "e": "🧱",
-"c": "support"
+"c": "moreEveryday"
 },
 {
 "id": "c2-embody",
@@ -3858,7 +3858,7 @@
 "uk": "Намагатися бути як кумир."
 },
 "e": "🪞",
-"c": "goals"
+"c": "moreTopics"
 },
 {
 "id": "c2-encompass",
@@ -3993,7 +3993,7 @@
 "uk": "Дуже нетривалий."
 },
 "e": "🫧",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-equable",
@@ -4047,7 +4047,7 @@
 "uk": "Стан балансу."
 },
 "e": "⚖️",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-ethos",
@@ -4209,7 +4209,7 @@
 "uk": "Що дійшов до наших днів."
 },
 "e": "📜",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-exude",
@@ -4290,7 +4290,7 @@
 "uk": "Точне відтворення."
 },
 "e": "🖨️",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-fallacy",
@@ -4425,7 +4425,7 @@
 "uk": "Шалена сила."
 },
 "e": "🐯",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-flagging",
@@ -4479,7 +4479,7 @@
 "uk": "Легко й швидко рухатися."
 },
 "e": "🦋",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-floodgates",
@@ -4533,7 +4533,7 @@
 "uk": "Зміна вгору-вниз."
 },
 "e": "📊",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-forlorn",
@@ -4614,7 +4614,7 @@
 "uk": "Весело гратися."
 },
 "e": "🐶",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-fruition",
@@ -4641,7 +4641,7 @@
 "uk": "Коли план здійснюється."
 },
 "e": "🍎",
-"c": "goals"
+"c": "moreTopics"
 },
 {
 "id": "c2-gale",
@@ -4668,7 +4668,7 @@
 "uk": "Дуже сильний вітер."
 },
 "e": "🌬️",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-gambit",
@@ -4911,7 +4911,7 @@
 "uk": "Збіг обставин."
 },
 "e": "🍀",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-haughty",
@@ -4965,7 +4965,7 @@
 "uk": "Безпечне тихе місце."
 },
 "e": "🏝️",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-helm",
@@ -5019,7 +5019,7 @@
 "uk": "Бути провісником."
 },
 "e": "📯",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-hermit",
@@ -5154,7 +5154,7 @@
 "uk": "Аж до цього моменту."
 },
 "e": "⏪",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-hoist",
@@ -5208,7 +5208,7 @@
 "uk": "Будинок із землею."
 },
 "e": "🏡",
-"c": "home"
+"c": "moreTopics"
 },
 {
 "id": "c2-hotelier",
@@ -5289,7 +5289,7 @@
 "uk": "Пропонувати ідею для перевірки."
 },
 "e": "🔬",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-hypothetical",
@@ -5505,7 +5505,7 @@
 "uk": "Організатор концертів."
 },
 "e": "🎪",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-incipient",
@@ -5532,7 +5532,7 @@
 "uk": "Що тільки починається."
 },
 "e": "🌅",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-incongruous",
@@ -5586,7 +5586,7 @@
 "uk": "Той, хто зараз на посаді."
 },
 "e": "🏛️",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-indignant",
@@ -5667,7 +5667,7 @@
 "uk": "Дозвіл собі приємного."
 },
 "e": "🍰",
-"c": "food"
+"c": "moreTopics"
 },
 {
 "id": "c2-inert",
@@ -5721,7 +5721,7 @@
 "uk": "Не зупинити."
 },
 "e": "⏳",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-infallible",
@@ -5883,7 +5883,7 @@
 "uk": "Що стається одразу."
 },
 "e": "⚡",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-insular",
@@ -5964,7 +5964,7 @@
 "uk": "Короткий проміжок."
 },
 "e": "🎼",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-intermediary",
@@ -6153,7 +6153,7 @@
 "uk": "Пов'язаний із рухом."
 },
 "e": "⚙️",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-knack",
@@ -6288,7 +6288,7 @@
 "uk": "Без діла стовбичити."
 },
 "e": "🕴️",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-lurid",
@@ -6342,7 +6342,7 @@
 "uk": "Гарно виражає почуття."
 },
 "e": "🎶",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-maelstrom",
@@ -6423,7 +6423,7 @@
 "uk": "Дуже багатий ділок."
 },
 "e": "🏙️",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-malleable",
@@ -6558,7 +6558,7 @@
 "uk": "Ставати дійсністю."
 },
 "e": "🪄",
-"c": "goals"
+"c": "moreTopics"
 },
 {
 "id": "c2-maverick",
@@ -6612,7 +6612,7 @@
 "uk": "Дуже малий за розміром."
 },
 "e": "🥄",
-"c": "bank"
+"c": "moreEveryday"
 },
 {
 "id": "c2-mediation",
@@ -6693,7 +6693,7 @@
 "uk": "Приємний на слух."
 },
 "e": "🎵",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-menial",
@@ -6801,7 +6801,7 @@
 "uk": "Неможливо відвести очей."
 },
 "e": "🌀",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-methodology",
@@ -6828,7 +6828,7 @@
 "uk": "Методи дослідження."
 },
 "e": "🧪",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-milieu",
@@ -7341,7 +7341,7 @@
 "uk": "Приємний на смак."
 },
 "e": "😋",
-"c": "food"
+"c": "moreTopics"
 },
 {
 "id": "c2-parable",
@@ -7368,7 +7368,7 @@
 "uk": "Коротка повчальна розповідь."
 },
 "e": "📜",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-paradoxical",
@@ -7692,7 +7692,7 @@
 "uk": "Люди майбутнього."
 },
 "e": "🕰️",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-practitioner",
@@ -7827,7 +7827,7 @@
 "uk": "Що вказує, як треба."
 },
 "e": "📋",
-"c": "school"
+"c": "moreTopics"
 },
 {
 "id": "c2-presuppose",
@@ -7881,7 +7881,7 @@
 "uk": "З найдавніших часів."
 },
 "e": "🌲",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-procedural",
@@ -7935,7 +7935,7 @@
 "uk": "Робити довшим."
 },
 "e": "⏳",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-prone",
@@ -7989,7 +7989,7 @@
 "uk": "Співрозмірний за величиною."
 },
 "e": "📐",
-"c": "school"
+"c": "moreTopics"
 },
 {
 "id": "c2-proposition",
@@ -8124,7 +8124,7 @@
 "uk": "Поза столицею."
 },
 "e": "🏞️",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-provocation",
@@ -8178,7 +8178,7 @@
 "uk": "Призначений карати."
 },
 "e": "💸",
-"c": "bills"
+"c": "moreEveryday"
 },
 {
 "id": "c2-qualitative",
@@ -8205,7 +8205,7 @@
 "uk": "Про властивості, а не кількість."
 },
 "e": "🔍",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-qualm",
@@ -8556,7 +8556,7 @@
 "uk": "Невеликий залишок."
 },
 "e": "🫗",
-"c": "home"
+"c": "moreTopics"
 },
 {
 "id": "c2-resounding",
@@ -8583,7 +8583,7 @@
 "uk": "Дуже явний або гучний."
 },
 "e": "📢",
-"c": "goals"
+"c": "moreTopics"
 },
 {
 "id": "c2-retrospect",
@@ -8718,7 +8718,7 @@
 "uk": "Готовий розвалитися."
 },
 "e": "🪑",
-"c": "home"
+"c": "moreTopics"
 },
 {
 "id": "c2-rife",
@@ -8826,7 +8826,7 @@
 "uk": "Тварина, що їсть падло."
 },
 "e": "🦅",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-seedy",
@@ -8853,7 +8853,7 @@
 "uk": "Брудний і підозрілий."
 },
 "e": "🌃",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-seismic",
@@ -8880,7 +8880,7 @@
 "uk": "Пов'язаний із землетрусами."
 },
 "e": "🌋",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-shimmer",
@@ -8907,7 +8907,7 @@
 "uk": "М'яко блищати."
 },
 "e": "✨",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-skew",
@@ -9069,7 +9069,7 @@
 "uk": "Пов'язаний із простором."
 },
 "e": "📦",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-spontaneity",
@@ -9339,7 +9339,7 @@
 "uk": "Поєднання в ціле."
 },
 "e": "🧬",
-"c": "college"
+"c": "moreEveryday"
 },
 {
 "id": "c2-tacit",
@@ -9474,7 +9474,7 @@
 "uk": "Дуже сильний дощ."
 },
 "e": "⛈️",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-trifle",
@@ -9717,7 +9717,7 @@
 "uk": "Кращий за всіх інших."
 },
 "e": "🏆",
-"c": "goals"
+"c": "moreTopics"
 },
 {
 "id": "c2-utilitarian",
@@ -9825,7 +9825,7 @@
 "uk": "Район неподалік."
 },
 "e": "📍",
-"c": "townServices"
+"c": "moreEveryday"
 },
 {
 "id": "c2-vindicate",
@@ -9879,7 +9879,7 @@
 "uk": "Дуже вправний музикант."
 },
 "e": "🎻",
-"c": "hobbies"
+"c": "moreTopics"
 },
 {
 "id": "c2-vocational",
@@ -9906,7 +9906,7 @@
 "uk": "Що навчає ремесла."
 },
 "e": "🛠️",
-"c": "school"
+"c": "moreTopics"
 },
 {
 "id": "c2-vortex",
@@ -9933,7 +9933,7 @@
 "uk": "Кружляючий потік."
 },
 "e": "🌪️",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-wane",
@@ -9960,7 +9960,7 @@
 "uk": "Поступово слабнути."
 },
 "e": "🌘",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-wayward",
@@ -10014,7 +10014,7 @@
 "uk": "Щось стрімке."
 },
 "e": "🌪️",
-"c": "time"
+"c": "moreTopics"
 },
 {
 "id": "c2-wistful",
@@ -10068,7 +10068,7 @@
 "uk": "Сохнути й слабнути."
 },
 "e": "🥀",
-"c": "nature"
+"c": "moreTopics"
 },
 {
 "id": "c2-wordsmith",

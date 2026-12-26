@@ -163,16 +163,19 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
     case bizMeetings, bizEmails, bizPresentations, bizMarketing, bizSales, bizManagement, bizFinance, bizNegotiation
     // Professional English (specialist vocabulary)
     case medical, legal, tech, engineering, hospitality, aviation, trucking
+    // "More words": small groups (under 25 words at a level) collected per section
+    case moreTopics, moreEveryday, moreBusiness, moreProfessional
 
     var section: WordSection {
         switch self {
         case .personal, .doctor, .schoolNurse, .pharmacy, .emergency, .apartment, .bills, .trafficSafety,
-             .license, .publicTransport, .bank, .townServices, .atSchool, .support, .onlineSafety, .college:
+             .license, .publicTransport, .bank, .townServices, .atSchool, .support, .onlineSafety, .college,
+             .moreEveryday:
             return .everyday
         case .bizMeetings, .bizEmails, .bizPresentations, .bizMarketing, .bizSales, .bizManagement, .bizFinance,
-             .bizNegotiation:
+             .bizNegotiation, .moreBusiness:
             return .business
-        case .medical, .legal, .tech, .engineering, .hospitality, .aviation, .trucking:
+        case .medical, .legal, .tech, .engineering, .hospitality, .aviation, .trucking, .moreProfessional:
             return .professional
         default:
             return .topics
@@ -247,11 +250,15 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .hospitality: "🛎️"
         case .aviation: "✈️"
         case .trucking: "🚚"
+        case .moreTopics, .moreEveryday, .moreBusiness, .moreProfessional: "➕"
         }
     }
 
     /// Localized name key (cat.family, …).
-    var key: String { "cat.\(rawValue)" }
+    var key: String { isMoreWords ? "cat.more" : "cat.\(rawValue)" }
+
+    /// The "More words" topic of a section (words from groups too small to be a topic at that level).
+    var isMoreWords: Bool { [.moreTopics, .moreEveryday, .moreBusiness, .moreProfessional].contains(self) }
 }
 
 /// The four main parts of the word list.

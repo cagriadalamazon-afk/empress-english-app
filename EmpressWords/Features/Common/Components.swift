@@ -327,7 +327,7 @@ struct CategoryChips: View {
         return WordCategory.allCases.filter { category in
             category.section == section
                 && (singleLevel.map { category.offeredLevels.contains($0) } ?? true)
-                && words.filter { $0.category == category }.count >= minimum
+                && words.filter { $0.category == category }.count >= (category.isMoreWords ? 1 : minimum)
         }
     }
 
@@ -399,7 +399,7 @@ extension WordBank {
             guard category.section == section else { return nil }
             if let single, !category.offeredLevels.contains(single) { return nil }
             let count = pool.filter { $0.category == category }.count
-            return count >= minimum ? TopicCount(category: category, count: count) : nil
+            return count >= (category.isMoreWords ? 1 : minimum) ? TopicCount(category: category, count: count) : nil
         }
     }
 }
@@ -469,6 +469,10 @@ struct TopicPickerSheet: View {
     /// Counts for the part being browsed: the current levels if it is the current part, otherwise the levels it offers.
     private var browseLevels: ClosedRange<WordLevel> {
         if browsing == section { return levels }
+        // Same level as the rest of the app when this part has words there; otherwise the levels it offers.
+        if WordBank.words(levels: levels, section: browsing, category: nil).count >= WordBank.minimumPerLevel {
+            return levels
+        }
         let offered = WordBank.levels(with: browsing)
         guard let first = offered.first, let last = offered.last else { return levels }
         return first...last

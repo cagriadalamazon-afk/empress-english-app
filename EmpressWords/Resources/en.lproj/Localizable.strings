@@ -39,6 +39,7 @@
 "cat.legal" = "Law";
 "cat.license" = "Getting a driver's license";
 "cat.medical" = "Medicine";
+"cat.more" = "More words";
 "cat.nature" = "Nature";
 "cat.numbers" = "Numbers";
 "cat.onlineSafety" = "Online safety";
