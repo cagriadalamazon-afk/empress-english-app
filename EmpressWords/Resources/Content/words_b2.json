@@ -9745,5 +9745,1490 @@
 },
 "e": "🌩️",
 "c": "thinking"
+},
+{
+"id": "b2-generous",
+"w": "generous",
+"ipa": "ˈdʒen.ər.əs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Happy to give money, time or help.",
+"ex": "My uncle is very generous with his time.",
+"m": {
+"tr": "cömert",
+"es": "generoso",
+"pt": "generoso",
+"de": "großzügig",
+"ru": "щедрый",
+"uk": "щедрий"
+},
+"d": {
+"tr": "Para, zaman ya da yardım vermekten mutlu olan.",
+"es": "Que da con gusto dinero, tiempo o ayuda.",
+"pt": "Que dá com prazer dinheiro, tempo ou ajuda.",
+"de": "Gibt gern Geld, Zeit oder Hilfe.",
+"ru": "Охотно отдающий деньги, время, помощь.",
+"uk": "Охоче віддає гроші, час, допомогу."
+},
+"e": "🎁",
+"c": "people"
+},
+{
+"id": "b2-selfish",
+"w": "selfish",
+"ipa": "ˈsel.fɪʃ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Thinking only about yourself.",
+"ex": "It was selfish of him to eat all the cake.",
+"m": {
+"tr": "bencil",
+"es": "egoísta",
+"pt": "egoísta",
+"de": "egoistisch",
+"ru": "эгоистичный",
+"uk": "егоїстичний"
+},
+"d": {
+"tr": "Sadece kendini düşünen.",
+"es": "Que solo piensa en sí mismo.",
+"pt": "Que só pensa em si mesmo.",
+"de": "Denkt nur an sich selbst.",
+"ru": "Думающий только о себе.",
+"uk": "Що думає лише про себе."
+},
+"e": "🙅",
+"c": "people"
+},
+{
+"id": "b2-honest",
+"w": "honest",
+"ipa": "ˈɑn.ɪst",
+"pos": "adj",
+"lvl": "B2",
+"def": "Telling the truth and not cheating.",
+"ex": "Thank you for being honest with me.",
+"m": {
+"tr": "dürüst",
+"es": "honesto",
+"pt": "honesto",
+"de": "ehrlich",
+"ru": "честный",
+"uk": "чесний"
+},
+"d": {
+"tr": "Doğruyu söyleyen ve hile yapmayan.",
+"es": "Que dice la verdad y no engaña.",
+"pt": "Que diz a verdade e não engana.",
+"de": "Sagt die Wahrheit und betrügt nicht.",
+"ru": "Говорящий правду, не обманывающий.",
+"uk": "Що каже правду, не обманює."
+},
+"e": "🤞",
+"c": "people"
+},
+{
+"id": "b2-stubborn",
+"w": "stubborn",
+"ipa": "ˈstʌb.ərn",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not willing to change your opinion.",
+"ex": "He's too stubborn to say sorry.",
+"m": {
+"tr": "inatçı",
+"es": "terco",
+"pt": "teimoso",
+"de": "stur",
+"ru": "упрямый",
+"uk": "упертий"
+},
+"d": {
+"tr": "Fikrini değiştirmeye istekli olmayan.",
+"es": "Que no quiere cambiar de opinión.",
+"pt": "Que não quer mudar de opinião.",
+"de": "Will seine Meinung nicht ändern.",
+"ru": "Не желающий менять мнение.",
+"uk": "Що не хоче змінювати думку."
+},
+"e": "🐐",
+"c": "people"
+},
+{
+"id": "b2-sensitive",
+"w": "sensitive",
+"ipa": "ˈsen.sə.tɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Easily upset by what people say or do.",
+"ex": "Be careful what you say, she's very sensitive.",
+"m": {
+"tr": "hassas, alıngan",
+"es": "sensible",
+"pt": "sensível",
+"de": "empfindlich",
+"ru": "чувствительный",
+"uk": "чутливий"
+},
+"d": {
+"tr": "İnsanların söylediklerinden ya da yaptıklarından kolayca üzülen.",
+"es": "Que se molesta fácilmente por lo que dicen o hacen.",
+"pt": "Que se chateia fácil com o que dizem ou fazem.",
+"de": "Leicht verletzt durch das, was andere tun.",
+"ru": "Легко ранимый словами или действиями.",
+"uk": "Легко вразливий словами чи діями."
+},
+"e": "🥺",
+"c": "people"
+},
+{
+"id": "b2-mature",
+"w": "mature",
+"ipa": "məˈtʃʊr",
+"pos": "adj",
+"lvl": "B2",
+"def": "Behaving in a sensible, adult way.",
+"ex": "She's very mature for her age.",
+"m": {
+"tr": "olgun",
+"es": "maduro",
+"pt": "maduro",
+"de": "reif",
+"ru": "зрелый",
+"uk": "зрілий"
+},
+"d": {
+"tr": "Mantıklı, yetişkin gibi davranan.",
+"es": "Que se comporta de forma sensata y adulta.",
+"pt": "Que se comporta de modo sensato e adulto.",
+"de": "Verhält sich vernünftig und erwachsen.",
+"ru": "Ведущий себя разумно, по-взрослому.",
+"uk": "Що поводиться розважливо, по-дорослому."
+},
+"e": "🧑‍💼",
+"c": "people"
+},
+{
+"id": "b2-immature",
+"w": "immature",
+"ipa": "ˌɪm.əˈtʃʊr",
+"pos": "adj",
+"lvl": "B2",
+"def": "Behaving like a younger person, not sensibly.",
+"ex": "Stop being so immature!",
+"m": {
+"tr": "olgunlaşmamış",
+"es": "inmaduro",
+"pt": "imaturo",
+"de": "unreif",
+"ru": "незрелый",
+"uk": "незрілий"
+},
+"d": {
+"tr": "Mantıklı değil, daha genç biri gibi davranan.",
+"es": "Que se comporta como alguien más joven.",
+"pt": "Que se comporta como alguém mais novo.",
+"de": "Verhält sich wie ein Jüngerer.",
+"ru": "Ведущий себя как младше своих лет.",
+"uk": "Що поводиться як молодший за свій вік."
+},
+"e": "🧸",
+"c": "people"
+},
+{
+"id": "b2-outgoing",
+"w": "outgoing",
+"ipa": "ˈaʊtˌɡoʊ.ɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Friendly and liking to meet new people.",
+"ex": "My sister is very outgoing.",
+"m": {
+"tr": "dışa dönük",
+"es": "extrovertido",
+"pt": "extrovertido",
+"de": "kontaktfreudig",
+"ru": "общительный",
+"uk": "товариський"
+},
+"d": {
+"tr": "Arkadaş canlısı ve yeni insanlarla tanışmayı seven.",
+"es": "Simpático y al que le gusta conocer gente.",
+"pt": "Simpático e que gosta de conhecer gente.",
+"de": "Freundlich, lernt gern neue Leute kennen.",
+"ru": "Дружелюбный, любящий знакомиться.",
+"uk": "Привітний, любить знайомитися."
+},
+"e": "🥳",
+"c": "people"
+},
+{
+"id": "b2-reserved",
+"w": "reserved",
+"ipa": "rɪˈzɜrvd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Quiet and not showing your feelings easily.",
+"ex": "He's quite reserved at first.",
+"m": {
+"tr": "içine kapanık, ağırbaşlı",
+"es": "reservado",
+"pt": "reservado",
+"de": "zurückhaltend",
+"ru": "сдержанный",
+"uk": "стриманий"
+},
+"d": {
+"tr": "Sessiz ve duygularını kolay göstermeyen.",
+"es": "Callado y que no muestra fácilmente sus sentimientos.",
+"pt": "Quieto e que não mostra os sentimentos fácil.",
+"de": "Ruhig und zeigt Gefühle nicht leicht.",
+"ru": "Тихий, не показывающий чувств.",
+"uk": "Тихий, що не показує почуттів."
+},
+"e": "🤐",
+"c": "people"
+},
+{
+"id": "b2-modest",
+"w": "modest",
+"ipa": "ˈmɑd.ɪst",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not talking much about your own success.",
+"ex": "She's very modest about her achievements.",
+"m": {
+"tr": "alçakgönüllü",
+"es": "modesto",
+"pt": "modesto",
+"de": "bescheiden",
+"ru": "скромный",
+"uk": "скромний"
+},
+"d": {
+"tr": "Kendi başarısından çok bahsetmeyen.",
+"es": "Que no habla mucho de sus éxitos.",
+"pt": "Que não fala muito do próprio sucesso.",
+"de": "Spricht wenig über eigene Erfolge.",
+"ru": "Мало говорящий о своих успехах.",
+"uk": "Що мало говорить про свої успіхи."
+},
+"e": "🙇",
+"c": "people"
+},
+{
+"id": "b2-optimistic",
+"w": "optimistic",
+"ipa": "ˌɑp.təˈmɪs.tɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "Believing good things will happen.",
+"ex": "I'm optimistic about the future.",
+"m": {
+"tr": "iyimser",
+"es": "optimista",
+"pt": "otimista",
+"de": "optimistisch",
+"ru": "оптимистичный",
+"uk": "оптимістичний"
+},
+"d": {
+"tr": "İyi şeyler olacağına inanan.",
+"es": "Que cree que pasarán cosas buenas.",
+"pt": "Que acredita que coisas boas vão acontecer.",
+"de": "Glaubt, dass Gutes passiert.",
+"ru": "Верящий в хорошее.",
+"uk": "Що вірить у добре."
+},
+"e": "🌞",
+"c": "people"
+},
+{
+"id": "b2-pessimistic",
+"w": "pessimistic",
+"ipa": "ˌpes.əˈmɪs.tɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "Believing bad things will happen.",
+"ex": "Don't be so pessimistic, it might work.",
+"m": {
+"tr": "kötümser",
+"es": "pesimista",
+"pt": "pessimista",
+"de": "pessimistisch",
+"ru": "пессимистичный",
+"uk": "песимістичний"
+},
+"d": {
+"tr": "Kötü şeyler olacağına inanan.",
+"es": "Que cree que pasarán cosas malas.",
+"pt": "Que acredita que coisas ruins vão acontecer.",
+"de": "Glaubt, dass Schlechtes passiert.",
+"ru": "Ожидающий плохого.",
+"uk": "Що очікує поганого."
+},
+"e": "🌧️",
+"c": "people"
+},
+{
+"id": "b2-cautious",
+"w": "cautious",
+"ipa": "ˈkɔ.ʃəs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Careful to avoid danger or risks.",
+"ex": "She's a cautious driver.",
+"m": {
+"tr": "temkinli",
+"es": "prudente",
+"pt": "cauteloso",
+"de": "vorsichtig",
+"ru": "осторожный",
+"uk": "обачний"
+},
+"d": {
+"tr": "Tehlikeden ya da riskten kaçınmaya özen gösteren.",
+"es": "Que tiene cuidado de evitar peligros.",
+"pt": "Que tem cuidado para evitar perigos.",
+"de": "Achtet darauf, Gefahren zu vermeiden.",
+"ru": "Старающийся избегать рисков.",
+"uk": "Що намагається уникати ризиків."
+},
+"e": "🐾",
+"c": "people"
+},
+{
+"id": "b2-easy-going",
+"w": "easy-going",
+"ipa": "ˌi.ziˈɡoʊ.ɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Relaxed and not easily worried or angry.",
+"ex": "My boss is very easy-going.",
+"m": {
+"tr": "rahat, uysal",
+"es": "tranquilo, de trato fácil",
+"pt": "tranquilo, descontraído",
+"de": "locker, gelassen",
+"ru": "покладистый",
+"uk": "легкий у спілкуванні"
+},
+"d": {
+"tr": "Rahat ve kolayca endişelenmeyen ya da kızmayan.",
+"es": "Relajado y que no se preocupa ni enfada fácilmente.",
+"pt": "Relaxado e que não se preocupa nem se irrita fácil.",
+"de": "Entspannt, regt sich nicht leicht auf.",
+"ru": "Спокойный, нелегко раздражающийся.",
+"uk": "Спокійний, нелегко дратується."
+},
+"e": "😎",
+"c": "people"
+},
+{
+"id": "b2-hard-working",
+"w": "hard-working",
+"ipa": "ˌhɑrdˈwɜr.kɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Working a lot and with effort.",
+"ex": "They are hard-working students.",
+"m": {
+"tr": "çalışkan",
+"es": "trabajador",
+"pt": "trabalhador",
+"de": "fleißig",
+"ru": "трудолюбивый",
+"uk": "працьовитий"
+},
+"d": {
+"tr": "Çok ve çabayla çalışan.",
+"es": "Que trabaja mucho y con esfuerzo.",
+"pt": "Que trabalha muito e com esforço.",
+"de": "Arbeitet viel und mit Einsatz.",
+"ru": "Много и усердно работающий.",
+"uk": "Що багато й старанно працює."
+},
+"e": "🐝",
+"c": "people"
+},
+{
+"id": "b2-sociable",
+"w": "sociable",
+"ipa": "ˈsoʊ.ʃə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Enjoying being with other people.",
+"ex": "He's sociable and loves parties.",
+"m": {
+"tr": "sosyal, girişken",
+"es": "sociable",
+"pt": "sociável",
+"de": "gesellig",
+"ru": "компанейский",
+"uk": "компанійський"
+},
+"d": {
+"tr": "Başka insanlarla olmaktan hoşlanan.",
+"es": "Que disfruta estando con otras personas.",
+"pt": "Que gosta de estar com outras pessoas.",
+"de": "Ist gern mit anderen zusammen.",
+"ru": "Любящий быть с людьми.",
+"uk": "Що любить бути з людьми."
+},
+"e": "🎉",
+"c": "people"
+},
+{
+"id": "b2-talkative",
+"w": "talkative",
+"ipa": "ˈtɔ.kə.tɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Liking to talk a lot.",
+"ex": "The children are very talkative today.",
+"m": {
+"tr": "konuşkan",
+"es": "hablador",
+"pt": "falante",
+"de": "gesprächig",
+"ru": "разговорчивый",
+"uk": "балакучий"
+},
+"d": {
+"tr": "Çok konuşmayı seven.",
+"es": "Al que le gusta hablar mucho.",
+"pt": "Que gosta de falar muito.",
+"de": "Redet gern viel.",
+"ru": "Любящий много говорить.",
+"uk": "Що любить багато говорити."
+},
+"e": "🗣️",
+"c": "people"
+},
+{
+"id": "b2-thoughtful",
+"w": "thoughtful",
+"ipa": "ˈθɔt.fəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Kind and thinking about other people's needs.",
+"ex": "What a thoughtful present!",
+"m": {
+"tr": "düşünceli",
+"es": "atento",
+"pt": "atencioso",
+"de": "aufmerksam",
+"ru": "заботливый, внимательный",
+"uk": "дбайливий, уважний"
+},
+"d": {
+"tr": "Nazik ve başkalarının ihtiyaçlarını düşünen.",
+"es": "Amable y que piensa en lo que necesitan otros.",
+"pt": "Gentil e que pensa no que os outros precisam.",
+"de": "Freundlich und denkt an die Bedürfnisse anderer.",
+"ru": "Добрый, думающий о нуждах других.",
+"uk": "Добрий, що думає про потреби інших."
+},
+"e": "💭",
+"c": "people"
+},
+{
+"id": "b2-considerate",
+"w": "considerate",
+"ipa": "kənˈsɪd.ər.ət",
+"pos": "adj",
+"lvl": "B2",
+"def": "Careful not to upset or hurt other people.",
+"ex": "It was considerate of you to call.",
+"m": {
+"tr": "saygılı, düşünceli",
+"es": "considerado",
+"pt": "respeitoso",
+"de": "rücksichtsvoll",
+"ru": "тактичный",
+"uk": "делікатний"
+},
+"d": {
+"tr": "Başkalarını üzmemeye ya da incitmemeye özen gösteren.",
+"es": "Que tiene cuidado de no molestar a otros.",
+"pt": "Que tem cuidado para não magoar os outros.",
+"de": "Achtet darauf, andere nicht zu verletzen.",
+"ru": "Старающийся не задеть других.",
+"uk": "Що намагається не зачепити інших."
+},
+"e": "🤲",
+"c": "people"
+},
+{
+"id": "b2-bossy",
+"w": "bossy",
+"ipa": "ˈbɔ.si",
+"pos": "adj",
+"lvl": "B2",
+"def": "Always telling other people what to do.",
+"ex": "My older sister is so bossy.",
+"m": {
+"tr": "emir vermeyi seven",
+"es": "mandón",
+"pt": "mandão",
+"de": "herrisch",
+"ru": "властный",
+"uk": "владний"
+},
+"d": {
+"tr": "Hep başkalarına ne yapacaklarını söyleyen.",
+"es": "Que siempre dice a otros lo que deben hacer.",
+"pt": "Que sempre manda nos outros.",
+"de": "Sagt anderen ständig, was zu tun ist.",
+"ru": "Вечно указывающий другим.",
+"uk": "Що постійно вказує іншим."
+},
+"e": "👆",
+"c": "people"
+},
+{
+"id": "b2-loyal",
+"w": "loyal",
+"ipa": "ˈlɔɪ.əl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Always supporting a friend, team or idea.",
+"ex": "He's a loyal friend.",
+"m": {
+"tr": "sadık",
+"es": "leal",
+"pt": "leal",
+"de": "treu",
+"ru": "верный",
+"uk": "вірний"
+},
+"d": {
+"tr": "Bir arkadaşı, takımı ya da fikri hep destekleyen.",
+"es": "Que siempre apoya a un amigo, equipo o idea.",
+"pt": "Que sempre apoia um amigo, time ou ideia.",
+"de": "Unterstützt immer einen Freund oder ein Team.",
+"ru": "Всегда поддерживающий друга или команду.",
+"uk": "Що завжди підтримує друга чи команду."
+},
+"e": "🐕",
+"c": "people"
+},
+{
+"id": "b2-creative",
+"w": "creative",
+"ipa": "kriˈeɪ.tɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Good at thinking of new ideas or making things.",
+"ex": "She is a very creative designer.",
+"m": {
+"tr": "yaratıcı",
+"es": "creativo",
+"pt": "criativo",
+"de": "kreativ",
+"ru": "творческий",
+"uk": "творчий"
+},
+"d": {
+"tr": "Yeni fikir bulmakta ya da bir şeyler yapmakta iyi.",
+"es": "Que tiene ideas nuevas o crea cosas.",
+"pt": "Bom em ter ideias novas ou criar coisas.",
+"de": "Gut darin, neue Ideen zu haben.",
+"ru": "Умеющий придумывать новое.",
+"uk": "Що вміє вигадувати нове."
+},
+"e": "🎨",
+"c": "people"
+},
+{
+"id": "b2-open-minded",
+"w": "open-minded",
+"ipa": "ˌoʊ.pənˈmaɪn.dɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Happy to listen to new ideas.",
+"ex": "Try to be open-minded about other cultures.",
+"m": {
+"tr": "açık fikirli",
+"es": "de mente abierta",
+"pt": "de mente aberta",
+"de": "aufgeschlossen",
+"ru": "непредубеждённый",
+"uk": "відкритий до нового"
+},
+"d": {
+"tr": "Yeni fikirleri dinlemeye istekli.",
+"es": "Dispuesto a escuchar ideas nuevas.",
+"pt": "Disposto a ouvir ideias novas.",
+"de": "Bereit, neue Ideen anzuhören.",
+"ru": "Готовый слушать новые идеи.",
+"uk": "Готовий слухати нові ідеї."
+},
+"e": "🌐",
+"c": "people"
+},
+{
+"id": "b2-charming",
+"w": "charming",
+"ipa": "ˈtʃɑr.mɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Pleasant and attractive in a way that people like.",
+"ex": "He's a charming young man.",
+"m": {
+"tr": "çekici, sevimli",
+"es": "encantador",
+"pt": "charmoso",
+"de": "charmant",
+"ru": "обаятельный",
+"uk": "чарівний"
+},
+"d": {
+"tr": "İnsanların sevdiği şekilde hoş ve çekici.",
+"es": "Agradable y atractivo de un modo que gusta.",
+"pt": "Agradável e atraente de um jeito que agrada.",
+"de": "Angenehm und anziehend.",
+"ru": "Приятный и располагающий.",
+"uk": "Приємний і привабливий."
+},
+"e": "😊",
+"c": "people"
+},
+{
+"id": "b2-obstacle",
+"w": "obstacle",
+"ipa": "ˈɑb.stə.kəl",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that stops you from doing what you want.",
+"ex": "Money is the biggest obstacle.",
+"m": {
+"tr": "engel",
+"es": "obstáculo",
+"pt": "obstáculo",
+"de": "Hindernis",
+"ru": "препятствие",
+"uk": "перешкода"
+},
+"d": {
+"tr": "İstediğini yapmanı engelleyen şey.",
+"es": "Algo que te impide hacer lo que quieres.",
+"pt": "Algo que impede você de fazer o que quer.",
+"de": "Etwas, das einen aufhält.",
+"ru": "То, что мешает сделать желаемое.",
+"uk": "Те, що заважає зробити бажане."
+},
+"e": "🚧",
+"c": "problems"
+},
+{
+"id": "b2-setback",
+"w": "setback",
+"ipa": "ˈset.bæk",
+"pos": "n",
+"lvl": "B2",
+"def": "A problem that makes progress slower.",
+"ex": "The injury was a big setback for him.",
+"m": {
+"tr": "aksilik",
+"es": "revés",
+"pt": "revés",
+"de": "Rückschlag",
+"ru": "неудача, откат",
+"uk": "невдача, відкат"
+},
+"d": {
+"tr": "İlerlemeyi yavaşlatan sorun.",
+"es": "Problema que retrasa el progreso.",
+"pt": "Problema que atrasa o progresso.",
+"de": "Problem, das den Fortschritt bremst.",
+"ru": "Проблема, замедляющая продвижение.",
+"uk": "Проблема, що сповільнює просування."
+},
+"e": "↩️",
+"c": "problems"
+},
+{
+"id": "b2-dilemma",
+"w": "dilemma",
+"ipa": "dɪˈlem.ə",
+"pos": "n",
+"lvl": "B2",
+"def": "A hard choice between two options.",
+"ex": "I'm in a dilemma about which job to take.",
+"m": {
+"tr": "ikilem",
+"es": "dilema",
+"pt": "dilema",
+"de": "Dilemma",
+"ru": "дилемма",
+"uk": "дилема"
+},
+"d": {
+"tr": "İki seçenek arasında zor bir tercih.",
+"es": "Elección difícil entre dos opciones.",
+"pt": "Escolha difícil entre duas opções.",
+"de": "Schwere Wahl zwischen zwei Möglichkeiten.",
+"ru": "Трудный выбор между двумя вариантами.",
+"uk": "Важкий вибір між двома варіантами."
+},
+"e": "🤯",
+"c": "problems"
+},
+{
+"id": "b2-drawback",
+"w": "drawback",
+"ipa": "ˈdrɔ.bæk",
+"pos": "n",
+"lvl": "B2",
+"def": "A bad side of something.",
+"ex": "The only drawback is the price.",
+"m": {
+"tr": "dezavantaj",
+"es": "inconveniente",
+"pt": "desvantagem",
+"de": "Nachteil",
+"ru": "недостаток",
+"uk": "недолік"
+},
+"d": {
+"tr": "Bir şeyin kötü yanı.",
+"es": "Lado malo de algo.",
+"pt": "Lado ruim de algo.",
+"de": "Schlechte Seite einer Sache.",
+"ru": "Плохая сторона чего-то.",
+"uk": "Погана сторона чогось."
+},
+"e": "➖",
+"c": "problems"
+},
+{
+"id": "b2-flaw",
+"w": "flaw",
+"ipa": "flɔ",
+"pos": "n",
+"lvl": "B2",
+"def": "A mistake or weakness in something.",
+"ex": "There's a flaw in your plan.",
+"m": {
+"tr": "kusur",
+"es": "defecto",
+"pt": "falha",
+"de": "Fehler, Mangel",
+"ru": "изъян",
+"uk": "вада"
+},
+"d": {
+"tr": "Bir şeydeki hata ya da zayıflık.",
+"es": "Error o debilidad en algo.",
+"pt": "Erro ou fraqueza em algo.",
+"de": "Fehler oder Schwäche.",
+"ru": "Ошибка или слабое место.",
+"uk": "Помилка чи слабке місце."
+},
+"e": "🪓",
+"c": "problems"
+},
+{
+"id": "b2-risk",
+"w": "risk",
+"ipa": "rɪsk",
+"pos": "n",
+"lvl": "B2",
+"def": "The chance that something bad will happen.",
+"ex": "There is a risk of flooding.",
+"m": {
+"tr": "risk",
+"es": "riesgo",
+"pt": "risco",
+"de": "Risiko",
+"ru": "риск",
+"uk": "ризик"
+},
+"d": {
+"tr": "Kötü bir şey olma ihtimali.",
+"es": "La posibilidad de que pase algo malo.",
+"pt": "A chance de algo ruim acontecer.",
+"de": "Die Möglichkeit, dass etwas Schlimmes passiert.",
+"ru": "Вероятность плохого исхода.",
+"uk": "Імовірність поганого результату."
+},
+"e": "🎲",
+"c": "problems"
+},
+{
+"id": "b2-threat",
+"w": "threat",
+"ipa": "θret",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that could cause harm.",
+"ex": "Pollution is a threat to wildlife.",
+"m": {
+"tr": "tehdit",
+"es": "amenaza",
+"pt": "ameaça",
+"de": "Bedrohung",
+"ru": "угроза",
+"uk": "загроза"
+},
+"d": {
+"tr": "Zarar verebilecek bir şey.",
+"es": "Algo que podría causar daño.",
+"pt": "Algo que pode causar dano.",
+"de": "Etwas, das schaden könnte.",
+"ru": "То, что может причинить вред.",
+"uk": "Те, що може завдати шкоди."
+},
+"e": "⚠️",
+"c": "problems"
+},
+{
+"id": "b2-cope-with",
+"w": "cope with",
+"ipa": "ˈkoʊp wɪð",
+"pos": "pv",
+"lvl": "B2",
+"def": "To deal successfully with a difficult situation.",
+"ex": "How do you cope with stress?",
+"m": {
+"tr": "başa çıkmak",
+"es": "sobrellevar",
+"pt": "lidar com",
+"de": "bewältigen",
+"ru": "справляться с",
+"uk": "справлятися з"
+},
+"d": {
+"tr": "Zor bir durumla başarıyla baş etmek.",
+"es": "Afrontar con éxito una situación difícil.",
+"pt": "Enfrentar bem uma situação difícil.",
+"de": "Eine schwierige Lage meistern.",
+"ru": "Успешно справляться с трудностями.",
+"uk": "Успішно справлятися з труднощами."
+},
+"e": "🧘",
+"c": "problems"
+},
+{
+"id": "b2-deal-with",
+"w": "deal with",
+"ipa": "ˈdil wɪð",
+"pos": "pv",
+"lvl": "B2",
+"def": "To take action to solve a problem.",
+"ex": "I'll deal with the complaint myself.",
+"m": {
+"tr": "ilgilenmek, halletmek",
+"es": "ocuparse de",
+"pt": "tratar de",
+"de": "sich kümmern um",
+"ru": "заниматься (проблемой)",
+"uk": "займатися (проблемою)"
+},
+"d": {
+"tr": "Bir sorunu çözmek için harekete geçmek.",
+"es": "Actuar para resolver un problema.",
+"pt": "Agir para resolver um problema.",
+"de": "Etwas tun, um ein Problem zu lösen.",
+"ru": "Принимать меры для решения проблемы.",
+"uk": "Вживати заходів для вирішення проблеми."
+},
+"e": "🛠️",
+"c": "problems"
+},
+{
+"id": "b2-sort-out",
+"w": "sort out",
+"ipa": "ˌsɔrt ˈaʊt",
+"pos": "pv",
+"lvl": "B2",
+"def": "To fix a problem or organise something.",
+"ex": "Don't worry, we'll sort it out.",
+"m": {
+"tr": "çözmek, yoluna koymak",
+"es": "arreglar",
+"pt": "resolver, ajeitar",
+"de": "regeln, klären",
+"ru": "уладить",
+"uk": "владнати"
+},
+"d": {
+"tr": "Bir sorunu düzeltmek ya da bir şeyi düzenlemek.",
+"es": "Arreglar un problema u organizar algo.",
+"pt": "Resolver um problema ou organizar algo.",
+"de": "Ein Problem lösen oder ordnen.",
+"ru": "Решить проблему или навести порядок.",
+"uk": "Вирішити проблему чи навести лад."
+},
+"e": "🧹",
+"c": "problems"
+},
+{
+"id": "b2-tackle",
+"w": "tackle",
+"ipa": "ˈtæk.əl",
+"pos": "v",
+"lvl": "B2",
+"def": "To try hard to deal with a difficult problem.",
+"ex": "The government must tackle unemployment.",
+"m": {
+"tr": "üstesinden gelmeye çalışmak",
+"es": "abordar",
+"pt": "enfrentar",
+"de": "angehen",
+"ru": "браться за решение",
+"uk": "братися до розв'язання"
+},
+"d": {
+"tr": "Zor bir sorunla başa çıkmak için çok uğraşmak.",
+"es": "Esforzarse por resolver un problema difícil.",
+"pt": "Esforçar-se para lidar com um problema difícil.",
+"de": "Ein schwieriges Problem anpacken.",
+"ru": "Активно браться за трудную проблему.",
+"uk": "Активно братися за важку проблему."
+},
+"e": "🏉",
+"c": "problems"
+},
+{
+"id": "b2-resolve",
+"w": "resolve",
+"ipa": "rɪˈzɑlv",
+"pos": "v",
+"lvl": "B2",
+"def": "To find a solution to a problem.",
+"ex": "The issue was resolved quickly.",
+"m": {
+"tr": "çözüme kavuşturmak",
+"es": "resolver",
+"pt": "solucionar",
+"de": "lösen, beilegen",
+"ru": "разрешать",
+"uk": "розв'язувати"
+},
+"d": {
+"tr": "Bir soruna çözüm bulmak.",
+"es": "Encontrar una solución a un problema.",
+"pt": "Encontrar uma solução para um problema.",
+"de": "Eine Lösung für ein Problem finden.",
+"ru": "Находить решение проблемы.",
+"uk": "Знаходити розв'язок проблеми."
+},
+"e": "✅",
+"c": "problems"
+},
+{
+"id": "b2-struggle",
+"w": "struggle",
+"ipa": "ˈstrʌɡ.əl",
+"pos": "v",
+"lvl": "B2",
+"def": "To try very hard to do something difficult.",
+"ex": "I struggled to understand the lecture.",
+"m": {
+"tr": "zorlanmak",
+"es": "tener dificultades",
+"pt": "ter dificuldade",
+"de": "sich schwertun",
+"ru": "с трудом справляться",
+"uk": "насилу справлятися"
+},
+"d": {
+"tr": "Zor bir şeyi yapmak için çok uğraşmak.",
+"es": "Esforzarse mucho para hacer algo difícil.",
+"pt": "Esforçar-se muito para fazer algo difícil.",
+"de": "Sich sehr bemühen, etwas Schweres zu tun.",
+"ru": "С трудом пытаться сделать что-то.",
+"uk": "Насилу намагатися щось зробити."
+},
+"e": "😓",
+"c": "problems"
+},
+{
+"id": "b2-complication",
+"w": "complication",
+"ipa": "ˌkɑm.pləˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that makes a situation more difficult.",
+"ex": "There was a complication with our visas.",
+"m": {
+"tr": "komplikasyon, aksilik",
+"es": "complicación",
+"pt": "complicação",
+"de": "Komplikation",
+"ru": "осложнение",
+"uk": "ускладнення"
+},
+"d": {
+"tr": "Bir durumu daha zor yapan şey.",
+"es": "Algo que hace una situación más difícil.",
+"pt": "Algo que torna uma situação mais difícil.",
+"de": "Etwas, das eine Lage erschwert.",
+"ru": "То, что усложняет ситуацию.",
+"uk": "Те, що ускладнює ситуацію."
+},
+"e": "🌀",
+"c": "problems"
+},
+{
+"id": "b2-root-cause",
+"w": "root cause",
+"ipa": "ˌrut ˈkɔz",
+"pos": "n",
+"lvl": "B2",
+"def": "The main reason a problem happens.",
+"ex": "We need to find the root cause of the delays.",
+"m": {
+"tr": "temel neden",
+"es": "causa principal",
+"pt": "causa raiz",
+"de": "Grundursache",
+"ru": "первопричина",
+"uk": "першопричина"
+},
+"d": {
+"tr": "Bir sorunun oluşmasının ana nedeni.",
+"es": "La razón principal de un problema.",
+"pt": "O motivo principal de um problema.",
+"de": "Hauptgrund eines Problems.",
+"ru": "Главная причина проблемы.",
+"uk": "Головна причина проблеми."
+},
+"e": "🌳",
+"c": "problems"
+},
+{
+"id": "b2-damage",
+"w": "damage",
+"ipa": "ˈdæm.ɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "Physical harm to something.",
+"ex": "The storm caused a lot of damage.",
+"m": {
+"tr": "hasar",
+"es": "daño",
+"pt": "dano",
+"de": "Schaden",
+"ru": "ущерб",
+"uk": "збиток, пошкодження"
+},
+"d": {
+"tr": "Bir şeye fiziksel zarar.",
+"es": "Daño físico a algo.",
+"pt": "Dano físico a algo.",
+"de": "Körperlicher Schaden an etwas.",
+"ru": "Физический вред чему-то.",
+"uk": "Фізична шкода чомусь."
+},
+"e": "💥",
+"c": "problems"
+},
+{
+"id": "b2-trial-and-error",
+"w": "trial and error",
+"ipa": "ˌtraɪ.əl ən ˈer.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "Trying different ways until you find one that works.",
+"ex": "I learned to cook by trial and error.",
+"m": {
+"tr": "deneme yanılma",
+"es": "ensayo y error",
+"pt": "tentativa e erro",
+"de": "Versuch und Irrtum",
+"ru": "метод проб и ошибок",
+"uk": "метод спроб і помилок"
+},
+"d": {
+"tr": "İşe yarayanı bulana kadar farklı yollar denemek.",
+"es": "Probar distintas formas hasta dar con una que funcione.",
+"pt": "Tentar jeitos diferentes até achar um que funcione.",
+"de": "Verschiedenes ausprobieren, bis etwas klappt.",
+"ru": "Пробовать разное, пока не сработает.",
+"uk": "Пробувати різне, доки не спрацює."
+},
+"e": "🔁",
+"c": "problems"
+},
+{
+"id": "b2-compromise",
+"w": "compromise",
+"ipa": "ˈkɑm.prə.maɪz",
+"pos": "n",
+"lvl": "B2",
+"def": "An agreement where both sides give up something.",
+"ex": "We reached a compromise on the price.",
+"m": {
+"tr": "uzlaşma",
+"es": "acuerdo intermedio",
+"pt": "meio-termo",
+"de": "Kompromiss",
+"ru": "компромисс",
+"uk": "компроміс"
+},
+"d": {
+"tr": "Her iki tarafın bir şeyden vazgeçtiği anlaşma.",
+"es": "Acuerdo en el que ambas partes ceden algo.",
+"pt": "Acordo em que os dois lados cedem algo.",
+"de": "Einigung, bei der beide Seiten nachgeben.",
+"ru": "Соглашение, где обе стороны уступают.",
+"uk": "Угода, де обидві сторони поступаються."
+},
+"e": "🤝",
+"c": "problems"
+},
+{
+"id": "b2-promotion",
+"w": "promotion",
+"ipa": "prəˈmoʊ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Moving to a higher job in the same company.",
+"ex": "She got a promotion to manager.",
+"m": {
+"tr": "terfi",
+"es": "ascenso",
+"pt": "promoção",
+"de": "Beförderung",
+"ru": "повышение по службе",
+"uk": "підвищення на посаді"
+},
+"d": {
+"tr": "Aynı şirkette daha yüksek bir işe geçmek.",
+"es": "Pasar a un puesto más alto en la misma empresa.",
+"pt": "Passar a um cargo mais alto na mesma empresa.",
+"de": "Aufstieg zu einer höheren Stelle.",
+"ru": "Переход на более высокую должность.",
+"uk": "Перехід на вищу посаду."
+},
+"e": "📈",
+"c": "work"
+},
+{
+"id": "b2-resign",
+"w": "resign",
+"ipa": "rɪˈzaɪn",
+"pos": "v",
+"lvl": "B2",
+"def": "To leave your job by choice.",
+"ex": "He resigned after ten years.",
+"m": {
+"tr": "istifa etmek",
+"es": "dimitir",
+"pt": "pedir demissão",
+"de": "kündigen (selbst)",
+"ru": "уволиться по собственному желанию",
+"uk": "звільнитися за власним бажанням"
+},
+"d": {
+"tr": "Kendi isteğinle işinden ayrılmak.",
+"es": "Dejar tu trabajo por voluntad propia.",
+"pt": "Deixar o emprego por vontade própria.",
+"de": "Freiwillig die Arbeit verlassen.",
+"ru": "Уйти с работы по своему решению.",
+"uk": "Піти з роботи за власним рішенням."
+},
+"e": "🚪",
+"c": "work"
+},
+{
+"id": "b2-overtime",
+"w": "overtime",
+"ipa": "ˈoʊ.vər.taɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "Extra hours you work after your normal time.",
+"ex": "I worked overtime every day this week.",
+"m": {
+"tr": "fazla mesai",
+"es": "horas extra",
+"pt": "hora extra",
+"de": "Überstunden",
+"ru": "сверхурочная работа",
+"uk": "понаднормова робота"
+},
+"d": {
+"tr": "Normal saatinden sonra çalıştığın ekstra saatler.",
+"es": "Horas extra que trabajas después de tu horario.",
+"pt": "Horas a mais depois do horário normal.",
+"de": "Zusätzliche Arbeitsstunden.",
+"ru": "Дополнительные часы после обычного времени.",
+"uk": "Додаткові години після звичайного часу."
+},
+"e": "🌙",
+"c": "work"
+},
+{
+"id": "b2-shift",
+"w": "shift",
+"ipa": "ʃɪft",
+"pos": "n",
+"lvl": "B2",
+"def": "A period of time when a group of people work.",
+"ex": "I'm on the night shift this week.",
+"m": {
+"tr": "vardiya",
+"es": "turno",
+"pt": "turno",
+"de": "Schicht",
+"ru": "смена",
+"uk": "зміна"
+},
+"d": {
+"tr": "Bir grup insanın çalıştığı zaman dilimi.",
+"es": "Periodo en el que trabaja un grupo de personas.",
+"pt": "Período em que um grupo de pessoas trabalha.",
+"de": "Zeitraum, in dem eine Gruppe arbeitet.",
+"ru": "Период работы группы людей.",
+"uk": "Період роботи групи людей."
+},
+"e": "🔄",
+"c": "work"
+},
+{
+"id": "b2-part-time",
+"w": "part-time",
+"ipa": "ˌpɑrtˈtaɪm",
+"pos": "adj",
+"lvl": "B2",
+"def": "Working fewer hours than a full working week.",
+"ex": "She has a part-time job in a café.",
+"m": {
+"tr": "yarı zamanlı",
+"es": "a tiempo parcial",
+"pt": "meio período",
+"de": "Teilzeit-",
+"ru": "на неполный день",
+"uk": "неповний робочий день"
+},
+"d": {
+"tr": "Tam iş haftasından daha az saat çalışan.",
+"es": "Que trabaja menos horas que una semana completa.",
+"pt": "Que trabalha menos horas que uma semana inteira.",
+"de": "Weniger Stunden als eine volle Woche.",
+"ru": "С меньшим числом часов, чем полная неделя.",
+"uk": "З меншою кількістю годин, ніж повний тиждень."
+},
+"e": "⏲️",
+"c": "work"
+},
+{
+"id": "b2-full-time",
+"w": "full-time",
+"ipa": "ˌfʊlˈtaɪm",
+"pos": "adj",
+"lvl": "B2",
+"def": "Working all the normal hours of a working week.",
+"ex": "He works full-time at the hospital.",
+"m": {
+"tr": "tam zamanlı",
+"es": "a tiempo completo",
+"pt": "período integral",
+"de": "Vollzeit-",
+"ru": "на полный день",
+"uk": "повний робочий день"
+},
+"d": {
+"tr": "Bir iş haftasının tüm normal saatlerinde çalışan.",
+"es": "Que trabaja todas las horas normales de la semana.",
+"pt": "Que trabalha todas as horas normais da semana.",
+"de": "Alle normalen Stunden der Woche.",
+"ru": "Все обычные часы рабочей недели.",
+"uk": "Усі звичайні години робочого тижня."
+},
+"e": "🕘",
+"c": "work"
+},
+{
+"id": "b2-pay-rise",
+"w": "pay rise",
+"ipa": "ˈpeɪ ˌraɪz",
+"pos": "n",
+"lvl": "B2",
+"def": "An increase in the money you earn.",
+"ex": "I asked my boss for a pay rise.",
+"m": {
+"tr": "zam (maaş)",
+"es": "aumento de sueldo",
+"pt": "aumento de salário",
+"de": "Gehaltserhöhung",
+"ru": "повышение зарплаты",
+"uk": "підвищення зарплати"
+},
+"d": {
+"tr": "Kazandığın paradaki artış.",
+"es": "Aumento del dinero que ganas.",
+"pt": "Aumento do dinheiro que você ganha.",
+"de": "Mehr Geld, das man verdient.",
+"ru": "Увеличение заработка.",
+"uk": "Збільшення заробітку."
+},
+"e": "💹",
+"c": "work"
+},
+{
+"id": "b2-cv",
+"w": "CV",
+"ipa": "ˌsiˈvi",
+"pos": "n",
+"lvl": "B2",
+"def": "A document about your education and work experience.",
+"ex": "Send your CV with the application.",
+"m": {
+"tr": "özgeçmiş",
+"es": "currículum",
+"pt": "currículo",
+"de": "Lebenslauf",
+"ru": "резюме",
+"uk": "резюме"
+},
+"d": {
+"tr": "Eğitimin ve iş deneyimin hakkında belge.",
+"es": "Documento sobre tus estudios y experiencia.",
+"pt": "Documento sobre sua formação e experiência.",
+"de": "Dokument über Ausbildung und Berufserfahrung.",
+"ru": "Документ об образовании и опыте работы.",
+"uk": "Документ про освіту й досвід роботи."
+},
+"e": "📄",
+"c": "work"
+},
+{
+"id": "b2-employee",
+"w": "employee",
+"ipa": "ɪmˈplɔɪ.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who works for a company.",
+"ex": "The company has 200 employees.",
+"m": {
+"tr": "çalışan",
+"es": "empleado",
+"pt": "funcionário",
+"de": "Angestellter",
+"ru": "сотрудник",
+"uk": "працівник"
+},
+"d": {
+"tr": "Bir şirkette çalışan kişi.",
+"es": "Persona que trabaja para una empresa.",
+"pt": "Pessoa que trabalha para uma empresa.",
+"de": "Person, die für eine Firma arbeitet.",
+"ru": "Человек, работающий в компании.",
+"uk": "Людина, що працює в компанії."
+},
+"e": "🧑‍💼",
+"c": "work"
+},
+{
+"id": "b2-career",
+"w": "career",
+"ipa": "kəˈrɪr",
+"pos": "n",
+"lvl": "B2",
+"def": "The jobs you do over your working life.",
+"ex": "She had a long career in teaching.",
+"m": {
+"tr": "kariyer",
+"es": "carrera profesional",
+"pt": "carreira",
+"de": "Laufbahn, Karriere",
+"ru": "карьера",
+"uk": "кар'єра"
+},
+"d": {
+"tr": "Çalışma hayatın boyunca yaptığın işler.",
+"es": "Los trabajos que haces a lo largo de tu vida laboral.",
+"pt": "Os trabalhos ao longo da vida profissional.",
+"de": "Die Berufe im Laufe des Arbeitslebens.",
+"ru": "Работа на протяжении трудовой жизни.",
+"uk": "Робота протягом трудового життя."
+},
+"e": "🪜",
+"c": "work"
+},
+{
+"id": "b2-annual-leave",
+"w": "annual leave",
+"ipa": "ˌæn.ju.əl ˈliv",
+"pos": "n",
+"lvl": "B2",
+"def": "The paid days off you get each year.",
+"ex": "I have 20 days of annual leave.",
+"m": {
+"tr": "yıllık izin",
+"es": "vacaciones anuales",
+"pt": "férias anuais",
+"de": "Jahresurlaub",
+"ru": "ежегодный отпуск",
+"uk": "щорічна відпустка"
+},
+"d": {
+"tr": "Her yıl aldığın ücretli izin günleri.",
+"es": "Los días libres pagados que tienes cada año.",
+"pt": "Os dias de folga pagos que você tem por ano.",
+"de": "Bezahlte freie Tage pro Jahr.",
+"ru": "Оплачиваемые выходные дни каждый год.",
+"uk": "Оплачувані вихідні дні щороку."
+},
+"e": "🏖️",
+"c": "work"
+},
+{
+"id": "b2-remote-work",
+"w": "remote work",
+"ipa": "rɪˌmoʊt ˈwɜrk",
+"pos": "n",
+"lvl": "B2",
+"def": "Working from home or another place, not the office.",
+"ex": "Remote work saves me two hours a day.",
+"m": {
+"tr": "uzaktan çalışma",
+"es": "teletrabajo",
+"pt": "trabalho remoto",
+"de": "Fernarbeit",
+"ru": "удалённая работа",
+"uk": "віддалена робота"
+},
+"d": {
+"tr": "Ofis yerine evden ya da başka yerden çalışmak.",
+"es": "Trabajar desde casa u otro sitio, no en la oficina.",
+"pt": "Trabalhar de casa ou outro lugar, não no escritório.",
+"de": "Von zu Hause statt im Büro arbeiten.",
+"ru": "Работа из дома, а не в офисе.",
+"uk": "Робота з дому, а не в офісі."
+},
+"e": "🏡",
+"c": "work"
+},
+{
+"id": "b2-workplace",
+"w": "workplace",
+"ipa": "ˈwɜrk.pleɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "The place where people work.",
+"ex": "Safety in the workplace is very important.",
+"m": {
+"tr": "iş yeri ortamı",
+"es": "lugar de trabajo",
+"pt": "ambiente de trabalho",
+"de": "Arbeitsplatz",
+"ru": "рабочее место",
+"uk": "робоче місце"
+},
+"d": {
+"tr": "İnsanların çalıştığı yer.",
+"es": "El lugar donde trabaja la gente.",
+"pt": "O lugar onde as pessoas trabalham.",
+"de": "Der Ort, an dem Menschen arbeiten.",
+"ru": "Место, где люди работают.",
+"uk": "Місце, де люди працюють."
+},
+"e": "🏢",
+"c": "work"
 }
 ]
