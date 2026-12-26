@@ -12850,5 +12850,1355 @@
 },
 "e": "🎁",
 "c": "bizMarketing"
+},
+{
+"id": "b2-client",
+"w": "client",
+"ipa": "ˈklaɪ.ənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person or company that pays for a service.",
+"ex": "We have a meeting with a new client today.",
+"m": {
+"tr": "müşteri (hizmet)",
+"es": "cliente (de servicios)",
+"pt": "cliente (de serviços)",
+"de": "Klient, Auftraggeber",
+"ru": "клиент (заказчик)",
+"uk": "клієнт (замовник)"
+},
+"d": {
+"tr": "Bir hizmet için ödeme yapan kişi ya da şirket.",
+"es": "Persona o empresa que paga por un servicio.",
+"pt": "Pessoa ou empresa que paga por um serviço.",
+"de": "Person oder Firma, die für einen Dienst zahlt.",
+"ru": "Человек или фирма, платящие за услугу.",
+"uk": "Людина чи фірма, що платить за послугу."
+},
+"e": "🤵",
+"c": "bizSales"
+},
+{
+"id": "b2-customer-base",
+"w": "customer base",
+"ipa": "ˈkʌs.tə.mər ˌbeɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "All the regular customers of a business.",
+"ex": "We want to grow our customer base abroad.",
+"m": {
+"tr": "müşteri tabanı",
+"es": "cartera de clientes",
+"pt": "base de clientes",
+"de": "Kundenstamm",
+"ru": "клиентская база",
+"uk": "клієнтська база"
+},
+"d": {
+"tr": "Bir işletmenin tüm düzenli müşterileri.",
+"es": "Todos los clientes habituales de un negocio.",
+"pt": "Todos os clientes fixos de um negócio.",
+"de": "Alle Stammkunden eines Geschäfts.",
+"ru": "Все постоянные клиенты бизнеса.",
+"uk": "Усі постійні клієнти бізнесу."
+},
+"e": "👥",
+"c": "bizSales"
+},
+{
+"id": "b2-after-sales-service",
+"w": "after-sales service",
+"ipa": "ˌæf.tər ˈseɪlz ˌsɜr.vɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "Help a company gives customers after they buy.",
+"ex": "Their after-sales service is excellent.",
+"m": {
+"tr": "satış sonrası hizmet",
+"es": "servicio posventa",
+"pt": "pós-venda",
+"de": "Kundendienst",
+"ru": "послепродажное обслуживание",
+"uk": "післяпродажне обслуговування"
+},
+"d": {
+"tr": "Bir şirketin satın aldıktan sonra müşterilere verdiği yardım.",
+"es": "Ayuda que da una empresa después de la compra.",
+"pt": "Ajuda que a empresa dá depois da compra.",
+"de": "Hilfe für Kunden nach dem Kauf.",
+"ru": "Помощь клиентам после покупки.",
+"uk": "Допомога клієнтам після покупки."
+},
+"e": "🛠️",
+"c": "bizSales"
+},
+{
+"id": "b2-warranty",
+"w": "warranty",
+"ipa": "ˈwɔr.ən.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "A written promise to repair a product if it breaks.",
+"ex": "The laptop has a two-year warranty.",
+"m": {
+"tr": "garanti belgesi",
+"es": "garantía (de producto)",
+"pt": "garantia (do produto)",
+"de": "Garantie",
+"ru": "гарантия (на товар)",
+"uk": "гарантія (на товар)"
+},
+"d": {
+"tr": "Ürün bozulursa onarma sözü veren yazılı belge.",
+"es": "Promesa escrita de reparar un producto si se rompe.",
+"pt": "Promessa escrita de consertar um produto se quebrar.",
+"de": "Schriftliches Versprechen, ein Produkt zu reparieren.",
+"ru": "Письменное обещание чинить товар.",
+"uk": "Письмова обіцянка ремонтувати товар."
+},
+"e": "📜",
+"c": "bizSales"
+},
+{
+"id": "b2-quote",
+"w": "quote",
+"ipa": "kwoʊt",
+"pos": "n",
+"lvl": "B2",
+"def": "A price a company says it will charge for work.",
+"ex": "Can you send me a quote for the website?",
+"m": {
+"tr": "fiyat teklifi",
+"es": "presupuesto",
+"pt": "orçamento",
+"de": "Kostenvoranschlag",
+"ru": "смета, коммерческое предложение",
+"uk": "кошторис, комерційна пропозиція"
+},
+"d": {
+"tr": "Bir şirketin iş için isteyeceğini söylediği fiyat.",
+"es": "Precio que una empresa dice que cobrará.",
+"pt": "Preço que a empresa diz que vai cobrar.",
+"de": "Preis, den eine Firma für Arbeit nennt.",
+"ru": "Цена, которую фирма назначит за работу.",
+"uk": "Ціна, яку фірма призначить за роботу."
+},
+"e": "💬",
+"c": "bizSales"
+},
+{
+"id": "b2-bulk-order",
+"w": "bulk order",
+"ipa": "ˌbʌlk ˈɔr.dər",
+"pos": "n",
+"lvl": "B2",
+"def": "An order for a large amount of goods.",
+"ex": "We give 10% off on bulk orders.",
+"m": {
+"tr": "toplu sipariş",
+"es": "pedido al por mayor",
+"pt": "pedido em grande quantidade",
+"de": "Großbestellung",
+"ru": "оптовый заказ",
+"uk": "оптове замовлення"
+},
+"d": {
+"tr": "Büyük miktarda mal siparişi.",
+"es": "Pedido de una gran cantidad de productos.",
+"pt": "Pedido de grande quantidade de produtos.",
+"de": "Bestellung großer Mengen.",
+"ru": "Заказ большого количества товара.",
+"uk": "Замовлення великої кількості товару."
+},
+"e": "📦",
+"c": "bizSales"
+},
+{
+"id": "b2-sales-target",
+"w": "sales target",
+"ipa": "ˈseɪlz ˌtɑr.ɡɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "The amount a person or team should sell.",
+"ex": "We reached our sales target in November.",
+"m": {
+"tr": "satış hedefi",
+"es": "objetivo de ventas",
+"pt": "meta de vendas",
+"de": "Verkaufsziel",
+"ru": "план продаж",
+"uk": "план продажів"
+},
+"d": {
+"tr": "Bir kişinin ya da ekibin satması gereken miktar.",
+"es": "Cantidad que una persona o equipo debe vender.",
+"pt": "Quantidade que alguém ou uma equipe deve vender.",
+"de": "Menge, die verkauft werden soll.",
+"ru": "Объём, который нужно продать.",
+"uk": "Обсяг, який треба продати."
+},
+"e": "🎯",
+"c": "bizSales"
+},
+{
+"id": "b2-sales-rep",
+"w": "sales rep",
+"ipa": "ˈseɪlz ˌrep",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who travels or calls to sell a company's products.",
+"ex": "Our sales rep will visit you on Monday.",
+"m": {
+"tr": "satış temsilcisi",
+"es": "representante de ventas",
+"pt": "representante de vendas",
+"de": "Vertriebsmitarbeiter",
+"ru": "торговый представитель",
+"uk": "торговий представник"
+},
+"d": {
+"tr": "Bir şirketin ürünlerini satmak için gezen ya da arayan kişi.",
+"es": "Persona que visita o llama para vender productos.",
+"pt": "Pessoa que visita ou liga para vender produtos.",
+"de": "Person, die Produkte einer Firma verkauft.",
+"ru": "Человек, продающий товары компании.",
+"uk": "Людина, що продає товари компанії."
+},
+"e": "💼",
+"c": "bizSales"
+},
+{
+"id": "b2-lead",
+"w": "lead",
+"ipa": "lid",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who might become a customer.",
+"ex": "The trade fair gave us fifty new leads.",
+"m": {
+"tr": "potansiyel müşteri",
+"es": "cliente potencial",
+"pt": "potencial cliente",
+"de": "Interessent",
+"ru": "потенциальный клиент",
+"uk": "потенційний клієнт"
+},
+"d": {
+"tr": "Müşteri olabilecek kişi.",
+"es": "Persona que podría hacerse cliente.",
+"pt": "Pessoa que pode virar cliente.",
+"de": "Person, die Kunde werden könnte.",
+"ru": "Человек, который может стать клиентом.",
+"uk": "Людина, яка може стати клієнтом."
+},
+"e": "🧲",
+"c": "bizSales"
+},
+{
+"id": "b2-cold-call",
+"w": "cold call",
+"ipa": "ˈkoʊld ˌkɔl",
+"pos": "n",
+"lvl": "B2",
+"def": "A phone call to sell something to someone who did not ask.",
+"ex": "I hate getting cold calls at dinner time.",
+"m": {
+"tr": "soğuk arama",
+"es": "llamada en frío",
+"pt": "ligação a frio",
+"de": "Kaltakquise-Anruf",
+"ru": "холодный звонок",
+"uk": "холодний дзвінок"
+},
+"d": {
+"tr": "İstememiş birine bir şey satmak için yapılan arama.",
+"es": "Llamada para vender algo a quien no lo pidió.",
+"pt": "Ligação para vender a quem não pediu.",
+"de": "Anruf, um ungefragt etwas zu verkaufen.",
+"ru": "Звонок с продажей без запроса.",
+"uk": "Дзвінок із продажем без запиту."
+},
+"e": "📞",
+"c": "bizSales"
+},
+{
+"id": "b2-close-a-deal",
+"w": "close a deal",
+"ipa": "ˌkloʊz ə ˈdil",
+"pos": "phr",
+"lvl": "B2",
+"def": "To finish an agreement to sell something.",
+"ex": "She closed a deal with a big hotel chain.",
+"m": {
+"tr": "anlaşmayı bağlamak",
+"es": "cerrar un trato",
+"pt": "fechar um negócio",
+"de": "einen Deal abschließen",
+"ru": "заключить сделку",
+"uk": "укласти угоду"
+},
+"d": {
+"tr": "Bir şey satmak için anlaşmayı tamamlamak.",
+"es": "Terminar un acuerdo de venta.",
+"pt": "Concluir um acordo de venda.",
+"de": "Einen Verkauf abschließen.",
+"ru": "Завершить договор о продаже.",
+"uk": "Завершити домовленість про продаж."
+},
+"e": "🤝",
+"c": "bizSales"
+},
+{
+"id": "b2-upsell",
+"w": "upsell",
+"ipa": "ˈʌp.sel",
+"pos": "v",
+"lvl": "B2",
+"def": "To persuade a customer to buy something more expensive.",
+"ex": "The waiter tried to upsell us a bigger pizza.",
+"m": {
+"tr": "daha pahalısını satmak",
+"es": "vender más caro",
+"pt": "vender a mais",
+"de": "Zusatzverkauf machen",
+"ru": "продавать дороже",
+"uk": "продавати дорожче"
+},
+"d": {
+"tr": "Müşteriyi daha pahalı bir şey almaya ikna etmek.",
+"es": "Convencer al cliente de comprar algo más caro.",
+"pt": "Convencer o cliente a comprar algo mais caro.",
+"de": "Kunden etwas Teureres verkaufen.",
+"ru": "Уговаривать купить подороже.",
+"uk": "Умовляти купити дорожче."
+},
+"e": "⬆️",
+"c": "bizSales"
+},
+{
+"id": "b2-loyalty-programme",
+"w": "loyalty programme",
+"ipa": "ˈlɔɪ.əl.ti ˌproʊ.ɡræm",
+"pos": "n",
+"lvl": "B2",
+"def": "A system that rewards customers who keep buying.",
+"ex": "Join our loyalty programme and get points.",
+"m": {
+"tr": "sadakat programı",
+"es": "programa de fidelización",
+"pt": "programa de fidelidade",
+"de": "Treueprogramm",
+"ru": "программа лояльности",
+"uk": "програма лояльності"
+},
+"d": {
+"tr": "Alışverişe devam eden müşterileri ödüllendiren sistem.",
+"es": "Sistema que premia a los clientes que siguen comprando.",
+"pt": "Sistema que premia clientes que continuam comprando.",
+"de": "System, das treue Kunden belohnt.",
+"ru": "Система наград для постоянных клиентов.",
+"uk": "Система нагород для постійних клієнтів."
+},
+"e": "💳",
+"c": "bizSales"
+},
+{
+"id": "b2-customer-satisfaction",
+"w": "customer satisfaction",
+"ipa": "ˌkʌs.tə.mər ˌsæt.ɪsˈfæk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "How happy customers are with a product or service.",
+"ex": "Customer satisfaction is our top priority.",
+"m": {
+"tr": "müşteri memnuniyeti",
+"es": "satisfacción del cliente",
+"pt": "satisfação do cliente",
+"de": "Kundenzufriedenheit",
+"ru": "удовлетворённость клиентов",
+"uk": "задоволеність клієнтів"
+},
+"d": {
+"tr": "Müşterilerin bir ürün ya da hizmetten ne kadar memnun olduğu.",
+"es": "Lo contentos que están los clientes.",
+"pt": "O quanto os clientes estão contentes.",
+"de": "Wie zufrieden Kunden sind.",
+"ru": "Насколько довольны клиенты.",
+"uk": "Наскільки задоволені клієнти."
+},
+"e": "😊",
+"c": "bizSales"
+},
+{
+"id": "b2-retail",
+"w": "retail",
+"ipa": "ˈri.teɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "Selling goods to the public in shops.",
+"ex": "She has worked in retail for ten years.",
+"m": {
+"tr": "perakende",
+"es": "venta al por menor",
+"pt": "varejo",
+"de": "Einzelhandel",
+"ru": "розничная торговля",
+"uk": "роздрібна торгівля"
+},
+"d": {
+"tr": "Mağazalarda halka mal satmak.",
+"es": "Vender productos al público en tiendas.",
+"pt": "Vender produtos ao público em lojas.",
+"de": "Verkauf an Kunden im Laden.",
+"ru": "Продажа товаров покупателям в магазинах.",
+"uk": "Продаж товарів покупцям у магазинах."
+},
+"e": "🏬",
+"c": "bizSales"
+},
+{
+"id": "b2-wholesale",
+"w": "wholesale",
+"ipa": "ˈhoʊl.seɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "Selling large amounts of goods to shops.",
+"ex": "We buy our coffee wholesale.",
+"m": {
+"tr": "toptan satış",
+"es": "venta al por mayor",
+"pt": "atacado",
+"de": "Großhandel",
+"ru": "оптовая торговля",
+"uk": "оптова торгівля"
+},
+"d": {
+"tr": "Mağazalara büyük miktarda mal satmak.",
+"es": "Vender grandes cantidades a las tiendas.",
+"pt": "Vender grandes quantidades às lojas.",
+"de": "Verkauf großer Mengen an Läden.",
+"ru": "Продажа больших партий магазинам.",
+"uk": "Продаж великих партій магазинам."
+},
+"e": "🏭",
+"c": "bizSales"
+},
+{
+"id": "b2-supplier",
+"w": "supplier",
+"ipa": "səˈplaɪ.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A company that provides goods to another company.",
+"ex": "We changed our paper supplier.",
+"m": {
+"tr": "tedarikçi",
+"es": "proveedor (de bienes)",
+"pt": "fornecedor",
+"de": "Lieferant",
+"ru": "поставщик",
+"uk": "постачальник"
+},
+"d": {
+"tr": "Başka bir şirkete mal sağlayan şirket.",
+"es": "Empresa que da productos a otra empresa.",
+"pt": "Empresa que fornece produtos a outra.",
+"de": "Firma, die eine andere beliefert.",
+"ru": "Компания, поставляющая товары другой.",
+"uk": "Компанія, що постачає товари іншій."
+},
+"e": "🚛",
+"c": "bizSales"
+},
+{
+"id": "b2-stock",
+"w": "stock",
+"ipa": "stɑk",
+"pos": "n",
+"lvl": "B2",
+"def": "The goods a shop has available to sell.",
+"ex": "We have plenty of stock for Christmas.",
+"m": {
+"tr": "stok",
+"es": "existencias",
+"pt": "estoque",
+"de": "Lagerbestand",
+"ru": "запас (товара)",
+"uk": "запас (товару)"
+},
+"d": {
+"tr": "Bir dükkânın satmak için elindeki mallar.",
+"es": "Los productos que una tienda tiene para vender.",
+"pt": "Os produtos que a loja tem para vender.",
+"de": "Die Waren, die ein Laden auf Lager hat.",
+"ru": "Товар в наличии в магазине.",
+"uk": "Товар у наявності в магазині."
+},
+"e": "📦",
+"c": "bizSales"
+},
+{
+"id": "b2-out-of-stock",
+"w": "out of stock",
+"ipa": "ˌaʊt əv ˈstɑk",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not available because all have been sold.",
+"ex": "Sorry, that size is out of stock.",
+"m": {
+"tr": "stokta yok",
+"es": "agotado (en stock)",
+"pt": "fora de estoque",
+"de": "nicht vorrätig",
+"ru": "нет в наличии",
+"uk": "немає в наявності"
+},
+"d": {
+"tr": "Hepsi satıldığı için mevcut değil.",
+"es": "No disponible porque se ha vendido todo.",
+"pt": "Indisponível porque tudo foi vendido.",
+"de": "Nicht verfügbar, weil alles verkauft ist.",
+"ru": "Нет, потому что всё продано.",
+"uk": "Немає, бо все продано."
+},
+"e": "🚫",
+"c": "bizSales"
+},
+{
+"id": "b2-return-policy",
+"w": "return policy",
+"ipa": "rɪˈtɜrn ˌpɑl.ə.si",
+"pos": "n",
+"lvl": "B2",
+"def": "A shop's rules for bringing back things you bought.",
+"ex": "Check the return policy before you buy.",
+"m": {
+"tr": "iade politikası",
+"es": "política de devoluciones",
+"pt": "política de devolução",
+"de": "Rückgaberichtlinie",
+"ru": "правила возврата",
+"uk": "правила повернення"
+},
+"d": {
+"tr": "Bir dükkânın aldığın şeyleri geri getirme kuralları.",
+"es": "Normas de la tienda para devolver lo comprado.",
+"pt": "Regras da loja para devolver compras.",
+"de": "Regeln eines Ladens für Rückgaben.",
+"ru": "Правила магазина о возврате покупок.",
+"uk": "Правила магазину щодо повернення покупок."
+},
+"e": "↩️",
+"c": "bizSales"
+},
+{
+"id": "b2-price-list",
+"w": "price list",
+"ipa": "ˈpraɪs ˌlɪst",
+"pos": "n",
+"lvl": "B2",
+"def": "A list of all products and their prices.",
+"ex": "Here is our new price list for 2027.",
+"m": {
+"tr": "fiyat listesi",
+"es": "lista de precios",
+"pt": "tabela de preços",
+"de": "Preisliste",
+"ru": "прайс-лист",
+"uk": "прайс-лист"
+},
+"d": {
+"tr": "Tüm ürünlerin ve fiyatlarının listesi.",
+"es": "Lista de todos los productos y sus precios.",
+"pt": "Lista de todos os produtos e preços.",
+"de": "Liste aller Produkte und Preise.",
+"ru": "Список всех товаров и цен.",
+"uk": "Список усіх товарів і цін."
+},
+"e": "📃",
+"c": "bizSales"
+},
+{
+"id": "b2-commission",
+"w": "commission",
+"ipa": "kəˈmɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Money a seller gets for each thing they sell.",
+"ex": "He earns 5% commission on every sale.",
+"m": {
+"tr": "komisyon",
+"es": "comisión (por venta)",
+"pt": "comissão",
+"de": "Provision",
+"ru": "комиссионные",
+"uk": "комісійні"
+},
+"d": {
+"tr": "Satıcının sattığı her şey için aldığı para.",
+"es": "Dinero que recibe un vendedor por cada venta.",
+"pt": "Dinheiro que o vendedor recebe por venda.",
+"de": "Geld, das ein Verkäufer pro Verkauf bekommt.",
+"ru": "Деньги продавцу с каждой продажи.",
+"uk": "Гроші продавцю з кожного продажу."
+},
+"e": "💰",
+"c": "bizSales"
+},
+{
+"id": "b2-repeat-customer",
+"w": "repeat customer",
+"ipa": "rɪˌpit ˈkʌs.tə.mər",
+"pos": "n",
+"lvl": "B2",
+"def": "A customer who buys from you again.",
+"ex": "Most of our sales come from repeat customers.",
+"m": {
+"tr": "tekrar gelen müşteri",
+"es": "cliente habitual",
+"pt": "cliente recorrente",
+"de": "Stammkunde",
+"ru": "постоянный покупатель",
+"uk": "постійний покупець"
+},
+"d": {
+"tr": "Senden tekrar alışveriş yapan müşteri.",
+"es": "Cliente que vuelve a comprarte.",
+"pt": "Cliente que volta a comprar de você.",
+"de": "Kunde, der wieder kauft.",
+"ru": "Клиент, покупающий снова.",
+"uk": "Клієнт, що купує знову."
+},
+"e": "🔁",
+"c": "bizSales"
+},
+{
+"id": "b2-point-of-sale",
+"w": "point of sale",
+"ipa": "ˌpɔɪnt əv ˈseɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "The place where a customer pays.",
+"ex": "We put sweets near the point of sale.",
+"m": {
+"tr": "satış noktası",
+"es": "punto de venta",
+"pt": "ponto de venda",
+"de": "Kassenbereich",
+"ru": "точка продаж",
+"uk": "точка продажу"
+},
+"d": {
+"tr": "Müşterinin ödeme yaptığı yer.",
+"es": "El sitio donde paga el cliente.",
+"pt": "O lugar onde o cliente paga.",
+"de": "Ort, an dem der Kunde zahlt.",
+"ru": "Место, где покупатель платит.",
+"uk": "Місце, де покупець платить."
+},
+"e": "🏪",
+"c": "bizSales"
+},
+{
+"id": "b2-distributor",
+"w": "distributor",
+"ipa": "dɪˈstrɪb.jə.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A company that delivers goods from makers to shops.",
+"ex": "We need a distributor in Germany.",
+"m": {
+"tr": "distribütör",
+"es": "distribuidor",
+"pt": "distribuidor",
+"de": "Vertriebspartner",
+"ru": "дистрибьютор",
+"uk": "дистриб'ютор"
+},
+"d": {
+"tr": "Malları üreticiden mağazalara ulaştıran şirket.",
+"es": "Empresa que lleva productos del fabricante a las tiendas.",
+"pt": "Empresa que leva produtos do fabricante às lojas.",
+"de": "Firma, die Waren vom Hersteller zum Handel bringt.",
+"ru": "Компания, доставляющая товар магазинам.",
+"uk": "Компанія, що доставляє товар магазинам."
+},
+"e": "🚚",
+"c": "bizSales"
+},
+{
+"id": "b2-line-manager",
+"w": "line manager",
+"ipa": "ˈlaɪn ˌmæn.ɪ.dʒər",
+"pos": "n",
+"lvl": "B2",
+"def": "The person directly in charge of you at work.",
+"ex": "Ask your line manager for a day off.",
+"m": {
+"tr": "bağlı olunan yönetici",
+"es": "jefe directo",
+"pt": "gestor direto",
+"de": "direkter Vorgesetzter",
+"ru": "непосредственный руководитель",
+"uk": "безпосередній керівник"
+},
+"d": {
+"tr": "İş yerinde senden doğrudan sorumlu kişi.",
+"es": "La persona que es tu jefe directo.",
+"pt": "A pessoa que é seu chefe direto.",
+"de": "Die Person, die direkt für dich zuständig ist.",
+"ru": "Тот, кто прямо руководит тобой.",
+"uk": "Той, хто прямо керує тобою."
+},
+"e": "👩‍💼",
+"c": "bizManagement"
+},
+{
+"id": "b2-department",
+"w": "department",
+"ipa": "dɪˈpɑrt.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "One part of a company with its own work.",
+"ex": "She works in the finance department.",
+"m": {
+"tr": "departman",
+"es": "departamento",
+"pt": "departamento",
+"de": "Abteilung",
+"ru": "отдел",
+"uk": "відділ"
+},
+"d": {
+"tr": "Kendi işi olan şirket bölümü.",
+"es": "Parte de una empresa con su propio trabajo.",
+"pt": "Parte de uma empresa com trabalho próprio.",
+"de": "Teil einer Firma mit eigener Aufgabe.",
+"ru": "Часть компании со своей работой.",
+"uk": "Частина компанії зі своєю роботою."
+},
+"e": "🏢",
+"c": "bizManagement"
+},
+{
+"id": "b2-head-office",
+"w": "head office",
+"ipa": "ˌhed ˈɔ.fɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "The main office of a company.",
+"ex": "Our head office is in Istanbul.",
+"m": {
+"tr": "genel merkez",
+"es": "sede central",
+"pt": "sede",
+"de": "Hauptsitz",
+"ru": "головной офис",
+"uk": "головний офіс"
+},
+"d": {
+"tr": "Bir şirketin ana ofisi.",
+"es": "La oficina principal de una empresa.",
+"pt": "O escritório principal de uma empresa.",
+"de": "Das Hauptbüro einer Firma.",
+"ru": "Главный офис компании.",
+"uk": "Головний офіс компанії."
+},
+"e": "🏙️",
+"c": "bizManagement"
+},
+{
+"id": "b2-org-chart",
+"w": "org chart",
+"ipa": "ˈɔrɡ ˌtʃɑrt",
+"pos": "n",
+"lvl": "B2",
+"def": "A drawing that shows who reports to whom in a company.",
+"ex": "Find your team on the org chart.",
+"m": {
+"tr": "organizasyon şeması",
+"es": "organigrama",
+"pt": "organograma",
+"de": "Organigramm",
+"ru": "организационная схема",
+"uk": "організаційна схема"
+},
+"d": {
+"tr": "Bir şirkette kimin kime bağlı olduğunu gösteren çizim.",
+"es": "Dibujo que muestra quién depende de quién.",
+"pt": "Desenho que mostra quem se reporta a quem.",
+"de": "Grafik, wer wem unterstellt ist.",
+"ru": "Схема подчинения в компании.",
+"uk": "Схема підпорядкування в компанії."
+},
+"e": "🗂️",
+"c": "bizManagement"
+},
+{
+"id": "b2-vacancy",
+"w": "vacancy",
+"ipa": "ˈveɪ.kən.si",
+"pos": "n",
+"lvl": "B2",
+"def": "A job that is available.",
+"ex": "We have a vacancy for a receptionist.",
+"m": {
+"tr": "açık pozisyon",
+"es": "vacante",
+"pt": "vaga",
+"de": "offene Stelle",
+"ru": "вакансия",
+"uk": "вакансія"
+},
+"d": {
+"tr": "Boş olan iş.",
+"es": "Puesto de trabajo libre.",
+"pt": "Emprego disponível.",
+"de": "Freie Arbeitsstelle.",
+"ru": "Свободная должность.",
+"uk": "Вільна посада."
+},
+"e": "📢",
+"c": "bizManagement"
+},
+{
+"id": "b2-shortlist",
+"w": "shortlist",
+"ipa": "ˈʃɔrt.lɪst",
+"pos": "v",
+"lvl": "B2",
+"def": "To choose the best people from all who applied.",
+"ex": "We shortlisted five candidates.",
+"m": {
+"tr": "kısa listeye almak",
+"es": "preseleccionar",
+"pt": "pré-selecionar",
+"de": "in die engere Wahl nehmen",
+"ru": "отбирать в шорт-лист",
+"uk": "відбирати в шорт-лист"
+},
+"d": {
+"tr": "Başvuranlar arasından en iyileri seçmek.",
+"es": "Elegir a los mejores entre todos los candidatos.",
+"pt": "Escolher os melhores entre os candidatos.",
+"de": "Die besten Bewerber auswählen.",
+"ru": "Отбирать лучших кандидатов.",
+"uk": "Відбирати найкращих кандидатів."
+},
+"e": "📝",
+"c": "bizManagement"
+},
+{
+"id": "b2-recruit",
+"w": "recruit",
+"ipa": "rɪˈkrut",
+"pos": "v",
+"lvl": "B2",
+"def": "To find new people to work for a company.",
+"ex": "We need to recruit ten new staff.",
+"m": {
+"tr": "işe almak (eleman bulmak)",
+"es": "contratar (reclutar)",
+"pt": "recrutar",
+"de": "einstellen, rekrutieren",
+"ru": "набирать персонал",
+"uk": "набирати персонал"
+},
+"d": {
+"tr": "Bir şirkette çalışacak yeni insanlar bulmak.",
+"es": "Buscar gente nueva para trabajar en una empresa.",
+"pt": "Encontrar novas pessoas para trabalhar na empresa.",
+"de": "Neue Mitarbeiter finden.",
+"ru": "Находить новых сотрудников.",
+"uk": "Знаходити нових співробітників."
+},
+"e": "🧲",
+"c": "bizManagement"
+},
+{
+"id": "b2-onboarding",
+"w": "onboarding",
+"ipa": "ˈɑnˌbɔr.dɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Helping new staff learn about the company.",
+"ex": "Onboarding takes two weeks.",
+"m": {
+"tr": "işe alıştırma",
+"es": "incorporación",
+"pt": "integração (de novos funcionários)",
+"de": "Einarbeitung",
+"ru": "адаптация новичков",
+"uk": "адаптація новачків"
+},
+"d": {
+"tr": "Yeni çalışanlara şirketi öğrenmede yardım etmek.",
+"es": "Ayudar al personal nuevo a conocer la empresa.",
+"pt": "Ajudar novos funcionários a conhecer a empresa.",
+"de": "Neuen Mitarbeitern helfen, die Firma kennenzulernen.",
+"ru": "Помощь новым сотрудникам освоиться.",
+"uk": "Допомога новим співробітникам освоїтися."
+},
+"e": "🧳",
+"c": "bizManagement"
+},
+{
+"id": "b2-induction",
+"w": "induction",
+"ipa": "ɪnˈdʌk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A first training day for new workers.",
+"ex": "All new staff attend an induction.",
+"m": {
+"tr": "oryantasyon",
+"es": "jornada de acogida",
+"pt": "treinamento inicial",
+"de": "Einführungsveranstaltung",
+"ru": "вводный инструктаж",
+"uk": "вступний інструктаж"
+},
+"d": {
+"tr": "Yeni çalışanlar için ilk eğitim günü.",
+"es": "Primer día de formación para nuevos empleados.",
+"pt": "Primeiro dia de treinamento para novos funcionários.",
+"de": "Erster Schulungstag für Neue.",
+"ru": "Первый учебный день для новичков.",
+"uk": "Перший навчальний день для новачків."
+},
+"e": "🎓",
+"c": "bizManagement"
+},
+{
+"id": "b2-performance-review",
+"w": "performance review",
+"ipa": "pərˈfɔr.məns rɪˌvju",
+"pos": "n",
+"lvl": "B2",
+"def": "A meeting to discuss how well someone works.",
+"ex": "My performance review went well.",
+"m": {
+"tr": "performans değerlendirme görüşmesi",
+"es": "evaluación de rendimiento",
+"pt": "revisão de desempenho",
+"de": "Leistungsbeurteilung",
+"ru": "оценка эффективности",
+"uk": "оцінка ефективності"
+},
+"d": {
+"tr": "Birinin ne kadar iyi çalıştığını konuşmak için toplantı.",
+"es": "Reunión para hablar de lo bien que trabaja alguien.",
+"pt": "Reunião para falar do desempenho de alguém.",
+"de": "Gespräch über die Arbeitsleistung.",
+"ru": "Встреча об эффективности работы.",
+"uk": "Зустріч щодо ефективності роботи."
+},
+"e": "📊",
+"c": "bizManagement"
+},
+{
+"id": "b2-team-building",
+"w": "team building",
+"ipa": "ˈtim ˌbɪl.dɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Activities that help people work better together.",
+"ex": "We did team building in the mountains.",
+"m": {
+"tr": "takım çalışması etkinliği",
+"es": "actividades de equipo",
+"pt": "integração de equipe",
+"de": "Teambuilding",
+"ru": "тимбилдинг",
+"uk": "тімбілдинг"
+},
+"d": {
+"tr": "İnsanların birlikte daha iyi çalışmasına yardım eden etkinlikler.",
+"es": "Actividades para trabajar mejor en equipo.",
+"pt": "Atividades para trabalhar melhor em equipe.",
+"de": "Aktivitäten für bessere Zusammenarbeit.",
+"ru": "Мероприятия для сплочения команды.",
+"uk": "Заходи для згуртування команди."
+},
+"e": "🧗",
+"c": "bizManagement"
+},
+{
+"id": "b2-morale",
+"w": "morale",
+"ipa": "məˈræl",
+"pos": "n",
+"lvl": "B2",
+"def": "How confident and happy a group feels.",
+"ex": "Staff morale is low after the cuts.",
+"m": {
+"tr": "moral",
+"es": "moral (del equipo)",
+"pt": "moral (da equipe)",
+"de": "Arbeitsmoral",
+"ru": "моральный дух",
+"uk": "моральний дух"
+},
+"d": {
+"tr": "Bir grubun ne kadar özgüvenli ve mutlu hissettiği.",
+"es": "Lo seguro y contento que se siente un grupo.",
+"pt": "O quanto um grupo se sente confiante e feliz.",
+"de": "Wie zuversichtlich eine Gruppe ist.",
+"ru": "Насколько уверенно и бодро чувствует себя группа.",
+"uk": "Наскільки впевнено й бадьоро почувається група."
+},
+"e": "💪",
+"c": "bizManagement"
+},
+{
+"id": "b2-absenteeism",
+"w": "absenteeism",
+"ipa": "ˌæb.sənˈti.ɪ.zəm",
+"pos": "n",
+"lvl": "B2",
+"def": "Often being away from work without a good reason.",
+"ex": "Absenteeism is costing the company money.",
+"m": {
+"tr": "devamsızlık",
+"es": "absentismo",
+"pt": "absenteísmo",
+"de": "Fehlzeiten",
+"ru": "прогулы",
+"uk": "прогули"
+},
+"d": {
+"tr": "Sık sık iyi bir neden olmadan işe gelmemek.",
+"es": "Faltar a menudo al trabajo sin buena razón.",
+"pt": "Faltar muito ao trabalho sem bom motivo.",
+"de": "Häufiges Fernbleiben von der Arbeit.",
+"ru": "Частые неявки на работу.",
+"uk": "Часті неявки на роботу."
+},
+"e": "🛌",
+"c": "bizManagement"
+},
+{
+"id": "b2-payroll",
+"w": "payroll",
+"ipa": "ˈpeɪ.roʊl",
+"pos": "n",
+"lvl": "B2",
+"def": "The list of staff and how much each is paid.",
+"ex": "There are 120 people on the payroll.",
+"m": {
+"tr": "maaş bordrosu",
+"es": "nómina",
+"pt": "folha de pagamento",
+"de": "Gehaltsliste",
+"ru": "платёжная ведомость",
+"uk": "платіжна відомість"
+},
+"d": {
+"tr": "Çalışanların ve her birine ödenen maaşın listesi.",
+"es": "Lista del personal y lo que cobra cada uno.",
+"pt": "Lista dos funcionários e quanto cada um ganha.",
+"de": "Liste der Mitarbeiter und ihrer Gehälter.",
+"ru": "Список сотрудников и их зарплат.",
+"uk": "Список працівників і їхніх зарплат."
+},
+"e": "🧾",
+"c": "bizManagement"
+},
+{
+"id": "b2-human-resources",
+"w": "human resources",
+"ipa": "ˌhju.mən ˈri.sɔr.sɪz",
+"pos": "n",
+"lvl": "B2",
+"def": "The department that hires staff and looks after them.",
+"ex": "Send your CV to human resources.",
+"m": {
+"tr": "insan kaynakları",
+"es": "recursos humanos",
+"pt": "recursos humanos",
+"de": "Personalabteilung",
+"ru": "отдел кадров",
+"uk": "відділ кадрів"
+},
+"d": {
+"tr": "Çalışanları işe alan ve onlarla ilgilenen departman.",
+"es": "Departamento que contrata y cuida al personal.",
+"pt": "Departamento que contrata e cuida dos funcionários.",
+"de": "Abteilung, die Personal einstellt und betreut.",
+"ru": "Отдел, нанимающий и опекающий персонал.",
+"uk": "Відділ, що наймає й опікується персоналом."
+},
+"e": "🧑‍🤝‍🧑",
+"c": "bizManagement"
+},
+{
+"id": "b2-hire",
+"w": "hire",
+"ipa": "haɪr",
+"pos": "v",
+"lvl": "B2",
+"def": "To give someone a job.",
+"ex": "We hired two new designers.",
+"m": {
+"tr": "işe almak",
+"es": "contratar",
+"pt": "contratar",
+"de": "einstellen",
+"ru": "нанимать",
+"uk": "наймати"
+},
+"d": {
+"tr": "Birine iş vermek.",
+"es": "Dar trabajo a alguien.",
+"pt": "Dar emprego a alguém.",
+"de": "Jemandem eine Stelle geben.",
+"ru": "Принимать на работу.",
+"uk": "Приймати на роботу."
+},
+"e": "✍️",
+"c": "bizManagement"
+},
+{
+"id": "b2-lay-off",
+"w": "lay off",
+"ipa": "ˌleɪ ˈɔf",
+"pos": "pv",
+"lvl": "B2",
+"def": "To stop employing people because there is not enough work.",
+"ex": "The factory had to lay off 50 workers.",
+"m": {
+"tr": "işten çıkarmak (iş azlığından)",
+"es": "despedir (por falta de trabajo)",
+"pt": "demitir (por falta de trabalho)",
+"de": "entlassen (betriebsbedingt)",
+"ru": "сокращать (персонал)",
+"uk": "скорочувати (персонал)"
+},
+"d": {
+"tr": "Yeterli iş olmadığı için insanları çalıştırmayı bırakmak.",
+"es": "Dejar de emplear gente por falta de trabajo.",
+"pt": "Demitir pessoas por falta de trabalho.",
+"de": "Leute entlassen, weil Arbeit fehlt.",
+"ru": "Увольнять из-за нехватки работы.",
+"uk": "Звільняти через брак роботи."
+},
+"e": "📉",
+"c": "bizManagement"
+},
+{
+"id": "b2-headcount",
+"w": "headcount",
+"ipa": "ˈhed.kaʊnt",
+"pos": "n",
+"lvl": "B2",
+"def": "The number of people working for a company.",
+"ex": "We need to reduce headcount by 10%.",
+"m": {
+"tr": "çalışan sayısı",
+"es": "plantilla (número)",
+"pt": "quadro de funcionários",
+"de": "Mitarbeiterzahl",
+"ru": "численность персонала",
+"uk": "чисельність персоналу"
+},
+"d": {
+"tr": "Bir şirkette çalışan kişi sayısı.",
+"es": "Número de personas que trabajan en una empresa.",
+"pt": "Número de pessoas que trabalham numa empresa.",
+"de": "Anzahl der Mitarbeiter einer Firma.",
+"ru": "Количество сотрудников компании.",
+"uk": "Кількість працівників компанії."
+},
+"e": "🔢",
+"c": "bizManagement"
+},
+{
+"id": "b2-job-description",
+"w": "job description",
+"ipa": "ˈdʒɑb dɪˌskrɪp.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A document that explains what a job involves.",
+"ex": "Read the job description carefully.",
+"m": {
+"tr": "iş tanımı",
+"es": "descripción del puesto",
+"pt": "descrição do cargo",
+"de": "Stellenbeschreibung",
+"ru": "должностная инструкция",
+"uk": "посадова інструкція"
+},
+"d": {
+"tr": "Bir işin neleri kapsadığını açıklayan belge.",
+"es": "Documento que explica qué implica un puesto.",
+"pt": "Documento que explica o que um cargo envolve.",
+"de": "Dokument über die Aufgaben einer Stelle.",
+"ru": "Документ о том, что входит в работу.",
+"uk": "Документ про те, що входить у роботу."
+},
+"e": "📋",
+"c": "bizManagement"
+},
+{
+"id": "b2-supervise",
+"w": "supervise",
+"ipa": "ˈsu.pər.vaɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To watch people and make sure they work correctly.",
+"ex": "She supervises a team of eight.",
+"m": {
+"tr": "denetlemek, nezaret etmek",
+"es": "supervisar (personal)",
+"pt": "supervisionar (equipe)",
+"de": "beaufsichtigen (Team)",
+"ru": "руководить (группой)",
+"uk": "керувати (групою)"
+},
+"d": {
+"tr": "İnsanları izleyip doğru çalıştıklarından emin olmak.",
+"es": "Vigilar que la gente trabaje bien.",
+"pt": "Acompanhar para que as pessoas trabalhem bem.",
+"de": "Aufpassen, dass Leute richtig arbeiten.",
+"ru": "Следить, чтобы люди работали правильно.",
+"uk": "Стежити, щоб люди працювали правильно."
+},
+"e": "👀",
+"c": "bizManagement"
+},
+{
+"id": "b2-appoint",
+"w": "appoint",
+"ipa": "əˈpɔɪnt",
+"pos": "v",
+"lvl": "B2",
+"def": "To choose someone officially for a job.",
+"ex": "They appointed her as the new director.",
+"m": {
+"tr": "atamak",
+"es": "nombrar",
+"pt": "nomear",
+"de": "ernennen",
+"ru": "назначать (на должность)",
+"uk": "призначати (на посаду)"
+},
+"d": {
+"tr": "Birini resmî olarak bir işe seçmek.",
+"es": "Elegir oficialmente a alguien para un puesto.",
+"pt": "Escolher oficialmente alguém para um cargo.",
+"de": "Jemanden offiziell für eine Stelle wählen.",
+"ru": "Официально назначать на должность.",
+"uk": "Офіційно призначати на посаду."
+},
+"e": "🎖️",
+"c": "bizManagement"
+},
+{
+"id": "b2-empower",
+"w": "empower",
+"ipa": "ɪmˈpaʊ.ər",
+"pos": "v",
+"lvl": "B2",
+"def": "To give people the power and confidence to decide.",
+"ex": "Good managers empower their teams.",
+"m": {
+"tr": "yetkilendirmek",
+"es": "empoderar",
+"pt": "empoderar",
+"de": "befähigen",
+"ru": "наделять полномочиями",
+"uk": "надавати повноваження"
+},
+"d": {
+"tr": "İnsanlara karar verme gücü ve özgüveni vermek.",
+"es": "Dar a la gente poder y confianza para decidir.",
+"pt": "Dar às pessoas poder e confiança para decidir.",
+"de": "Menschen Macht und Mut zum Entscheiden geben.",
+"ru": "Давать людям власть и уверенность решать.",
+"uk": "Давати людям владу й упевненість вирішувати."
+},
+"e": "⚡",
+"c": "bizManagement"
+},
+{
+"id": "b2-work-life-balance",
+"w": "work-life balance",
+"ipa": "ˌwɜrk ˈlaɪf ˌbæl.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "Having enough time for both your job and your life.",
+"ex": "Remote work improved my work-life balance.",
+"m": {
+"tr": "iş-yaşam dengesi",
+"es": "conciliación laboral",
+"pt": "equilíbrio entre vida e trabalho",
+"de": "Work-Life-Balance",
+"ru": "баланс работы и жизни",
+"uk": "баланс роботи й життя"
+},
+"d": {
+"tr": "Hem işin hem de hayatın için yeterli zamana sahip olmak.",
+"es": "Tener tiempo para el trabajo y para la vida personal.",
+"pt": "Ter tempo para o trabalho e para a vida.",
+"de": "Genug Zeit für Beruf und Privatleben.",
+"ru": "Время и на работу, и на личную жизнь.",
+"uk": "Час і на роботу, і на особисте життя."
+},
+"e": "⚖️",
+"c": "bizManagement"
+},
+{
+"id": "b2-staff-meeting",
+"w": "staff meeting",
+"ipa": "ˈstæf ˌmi.tɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "A meeting for all the people who work in a place.",
+"ex": "The staff meeting is every Monday at nine.",
+"m": {
+"tr": "personel toplantısı",
+"es": "reunión de personal",
+"pt": "reunião de equipe",
+"de": "Mitarbeiterbesprechung",
+"ru": "собрание сотрудников",
+"uk": "збори співробітників"
+},
+"d": {
+"tr": "Bir yerde çalışan herkes için toplantı.",
+"es": "Reunión para todos los que trabajan en un sitio.",
+"pt": "Reunião para todos que trabalham num lugar.",
+"de": "Treffen aller Mitarbeiter.",
+"ru": "Собрание всех работников.",
+"uk": "Збори всіх працівників."
+},
+"e": "🗓️",
+"c": "bizManagement"
+},
+{
+"id": "b2-employment-contract",
+"w": "employment contract",
+"ipa": "ɪmˈplɔɪ.mənt ˌkɑn.trækt",
+"pos": "n",
+"lvl": "B2",
+"def": "A legal agreement between a worker and an employer.",
+"ex": "Read your employment contract before signing.",
+"m": {
+"tr": "iş sözleşmesi",
+"es": "contrato laboral",
+"pt": "contrato de trabalho",
+"de": "Arbeitsvertrag",
+"ru": "трудовой договор",
+"uk": "трудовий договір"
+},
+"d": {
+"tr": "Çalışan ile işveren arasındaki yasal anlaşma.",
+"es": "Acuerdo legal entre trabajador y empresa.",
+"pt": "Acordo legal entre trabalhador e empregador.",
+"de": "Vertrag zwischen Arbeitnehmer und Arbeitgeber.",
+"ru": "Договор между работником и работодателем.",
+"uk": "Договір між працівником і роботодавцем."
+},
+"e": "📄",
+"c": "bizManagement"
 }
 ]
