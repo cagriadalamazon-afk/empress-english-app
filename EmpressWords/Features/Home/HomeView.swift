@@ -73,7 +73,7 @@ struct HomeView: View {
         .screenBackground()
         .navigationTitle(language.t("tab.home"))
         .navigationBarTitleDisplayMode(.inline)
-        .appToolbar()
+        .appToolbar(search: true)
         .onAppear(perform: setUp)
         .onChange(of: router.focusWordID) { _, _ in focusFromWidget() }
     }

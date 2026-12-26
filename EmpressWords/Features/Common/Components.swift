@@ -18,11 +18,13 @@ enum FreeTier {
 
 /// Header shared by the main tabs: title, PRO button and settings.
 struct AppToolbar: ViewModifier {
+    var showSearch = false
     @EnvironmentObject private var language: LanguageStore
     @EnvironmentObject private var progress: ProgressStore
     @EnvironmentObject private var store: SubscriptionStore
     @State private var showSettings = false
     @State private var showPaywall = false
+    @State private var showDictionary = false
 
     func body(content: Content) -> some View {
         content
@@ -48,17 +50,22 @@ struct AppToolbar: ViewModifier {
                                 .overlay(Capsule().stroke(Theme.amber, lineWidth: 1.5))
                         }
                     }
+                    if showSearch {
+                        Button { showDictionary = true } label: { Image(systemName: "magnifyingglass") }
+                            .accessibilityLabel(language.t("dict.title"))
+                    }
                     Button { showSettings = true } label: { Image(systemName: "gearshape.fill") }
                         .accessibilityLabel(language.t("settings.title"))
                 }
             }
             .sheet(isPresented: $showSettings) { SettingsView() }
             .sheet(isPresented: $showPaywall) { PaywallView() }
+            .fullScreenCover(isPresented: $showDictionary) { DictionaryView() }
     }
 }
 
 extension View {
-    func appToolbar() -> some View { modifier(AppToolbar()) }
+    func appToolbar(search: Bool = false) -> some View { modifier(AppToolbar(showSearch: search)) }
 
     func screenBackground() -> some View {
         background(Theme.backgroundGradient.ignoresSafeArea())

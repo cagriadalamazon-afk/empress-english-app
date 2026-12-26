@@ -52,6 +52,9 @@ final class ProgressStore: ObservableObject {
     /// Spaced repetition: word id → box (0…5) and the time it is due again.
     @Published private(set) var reviewBox: [String: Int] { didSet { defaults.set(reviewBox, forKey: "ee.reviewBox") } }
     @Published private(set) var reviewDue: [String: Double] { didSet { defaults.set(reviewDue, forKey: "ee.reviewDue") } }
+    /// Dictionary: recent searches (newest first) and saved translations ("from\u{1F}to").
+    @Published private(set) var recentSearches: [String] { didSet { defaults.set(recentSearches, forKey: "ee.recentSearches") } }
+    @Published private(set) var savedLookups: [String] { didSet { defaults.set(savedLookups, forKey: "ee.savedLookups") } }
 
     private var lastActiveDay: String? { didSet { defaults.set(lastActiveDay, forKey: Key.lastDay) } }
     private let defaults: UserDefaults
@@ -74,6 +77,8 @@ final class ProgressStore: ObservableObject {
         autoPlay = defaults.object(forKey: "ee.autoPlay") as? Bool ?? true
         reviewBox = defaults.dictionary(forKey: "ee.reviewBox") as? [String: Int] ?? [:]
         reviewDue = defaults.dictionary(forKey: "ee.reviewDue") as? [String: Double] ?? [:]
+        recentSearches = defaults.stringArray(forKey: "ee.recentSearches") ?? []
+        savedLookups = defaults.stringArray(forKey: "ee.savedLookups") ?? []
         #if DEBUG || TESTER_TOOLS
         // TestFlight builds start with everything unlocked; Settings → Tester can turn it off to test the paywall.
         testerUnlock = defaults.object(forKey: Key.testerUnlock) as? Bool ?? true
@@ -90,6 +95,36 @@ final class ProgressStore: ObservableObject {
     func toggleSaved(_ word: Word) {
         if let index = savedWords.firstIndex(of: word.id) { savedWords.remove(at: index) }
         else { savedWords.insert(word.id, at: 0) }
+    }
+
+    // MARK: Dictionary
+
+    func addRecentSearch(_ text: String) {
+        let clean = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !clean.isEmpty else { return }
+        recentSearches.removeAll { $0.caseInsensitiveCompare(clean) == .orderedSame }
+        recentSearches.insert(clean, at: 0)
+        if recentSearches.count > 12 { recentSearches.removeLast(recentSearches.count - 12) }
+    }
+
+    func clearRecentSearches() { recentSearches = [] }
+
+    static func lookupKey(_ from: String, _ to: String) -> String { "\(from)\u{1F}\(to)" }
+
+    func isLookupSaved(from: String, to: String) -> Bool { savedLookups.contains(Self.lookupKey(from, to)) }
+
+    func toggleLookup(from: String, to: String) {
+        let key = Self.lookupKey(from, to)
+        if let index = savedLookups.firstIndex(of: key) { savedLookups.remove(at: index) }
+        else { savedLookups.insert(key, at: 0) }
+    }
+
+    /// Saved translations as (looked-up text, translation) pairs.
+    var savedLookupPairs: [(from: String, to: String)] {
+        savedLookups.compactMap { key in
+            let parts = key.components(separatedBy: "\u{1F}")
+            return parts.count == 2 ? (parts[0], parts[1]) : nil
+        }
     }
 
     var savedDeck: [Word] { savedWords.compactMap(WordBank.word(id:)) }
@@ -170,5 +205,6 @@ final class ProgressStore: ObservableObject {
         savedWords = []; mistakes = []; passedStages = []; knownWords = []; spokenWords = []
         dayStreak = 0; bestSpeakStreak = 0; lastActiveDay = nil
         reviewBox = [:]; reviewDue = [:]
+        recentSearches = []; savedLookups = []
     }
 }

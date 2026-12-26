@@ -294,3 +294,39 @@ extension WordBank {
         }
     }
 }
+
+// MARK: Dictionary search
+
+extension WordBank {
+    /// Folds case and accents so "Кошелек" finds "кошелёк" and "cafe" finds "café".
+    static func normalize(_ text: String) -> String {
+        text.folding(options: [.caseInsensitive, .diacriticInsensitive, .widthInsensitive], locale: nil)
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    /// Words whose English form or meaning in `language` matches the query, best matches first.
+    static func search(_ query: String, language: NativeLanguage, limit: Int = 30) -> [Word] {
+        let q = normalize(query)
+        guard !q.isEmpty else { return [] }
+        var scored: [(score: Int, word: Word)] = []
+        for word in all {
+            var score = Int.max
+            let english = normalize(word.w)
+            if english == q { score = 0 }
+            else if english.hasPrefix(q) { score = 20 }
+            else if q.count >= 3, english.contains(q) { score = 50 }
+            if language.hasMeanings, let raw = word.m[language.rawValue], !raw.isEmpty {
+                let meaning = normalize(raw)
+                let parts = meaning
+                    .components(separatedBy: CharacterSet(charactersIn: ",;/()"))
+                    .map { $0.trimmingCharacters(in: .whitespaces) }
+                    .filter { !$0.isEmpty }
+                if parts.contains(q) { score = min(score, 10) }
+                else if parts.contains(where: { $0.hasPrefix(q) }) { score = min(score, 30) }
+                else if q.count >= 3, meaning.contains(q) { score = min(score, 60) }
+            }
+            if score < Int.max { scored.append((score + min(word.w.count, 9), word)) }
+        }
+        return scored.sorted { $0.score < $1.score }.prefix(limit).map(\.word)
+    }
+}
