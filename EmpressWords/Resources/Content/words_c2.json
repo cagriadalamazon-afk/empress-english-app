@@ -86,23 +86,23 @@
 "ipa": "ˈæb.dʒɛkt",
 "pos": "adj",
 "lvl": "C2",
-"def": "Very bad, or without pride.",
+"def": "Extremely bad, or completely without hope or pride.",
 "ex": "The plan was an abject failure.",
 "m": {
-"tr": "sefil (berbat)",
-"es": "absoluto (lamentable)",
-"pt": "abjeto (completo)",
-"de": "erbärmlich",
-"ru": "жалкий (полный)",
-"uk": "жалюгідний (цілковитий)"
+"tr": "sefil (tam bir)",
+"es": "lamentable (absoluto)",
+"pt": "deplorável (absoluto)",
+"de": "erbärmlich (völlig)",
+"ru": "жалкий (крайний)",
+"uk": "жалюгідний (крайній)"
 },
 "d": {
-"tr": "Çok kötü ya da onursuz.",
-"es": "Muy malo o humillante.",
-"pt": "Muito mau ou humilhante.",
-"de": "Sehr elend.",
-"ru": "Совсем плохой.",
-"uk": "Зовсім поганий."
+"tr": "Son derece kötü ya da umutsuz.",
+"es": "Extremadamente malo o sin esperanza.",
+"pt": "Extremamente mau ou sem esperança.",
+"de": "Äußerst schlecht oder hoffnungslos.",
+"ru": "Крайне жалкий или безнадёжный.",
+"uk": "Вкрай жалюгідний або безнадійний."
 },
 "e": "😞",
 "c": "problems"
@@ -221,7 +221,7 @@
 "ipa": "əˈdɔrn",
 "pos": "v",
 "lvl": "C2",
-"def": "To decorate.",
+"def": "To make something more beautiful by adding decorations.",
 "ex": "Flowers adorned the tables.",
 "m": {
 "tr": "süslemek",
@@ -232,12 +232,12 @@
 "uk": "прикрашати"
 },
 "d": {
-"tr": "Dekore etmek.",
-"es": "Poner adornos.",
-"pt": "Pôr enfeites.",
-"de": "Verzieren.",
-"ru": "Убирать нарядно.",
-"uk": "Оздоблювати."
+"tr": "Süslerle daha güzel hâle getirmek.",
+"es": "Hacer algo más bonito con adornos.",
+"pt": "Tornar algo mais bonito com enfeites.",
+"de": "Etwas mit Schmuck schöner machen.",
+"ru": "Делать красивее с помощью украшений.",
+"uk": "Робити красивішим за допомогою прикрас."
 },
 "e": "🎀",
 "c": "describing"
@@ -668,8 +668,8 @@
 "es": "Entender algo a fondo.",
 "pt": "Entender algo a fundo.",
 "de": "Etwas begreifen.",
-"ru": "Понимать до конца.",
-"uk": "Розуміти до кінця."
+"ru": "Задерживать преступника или понимать.",
+"uk": "Затримувати злочинця або розуміти."
 },
 "e": "🧠",
 "c": "thinking"
@@ -1072,9 +1072,9 @@
 "tr": "Gerçek ya da doğru olma.",
 "es": "Ser real o verdadero.",
 "pt": "Ser real ou verdadeiro.",
-"de": "Echt sein.",
-"ru": "Настоящесть.",
-"uk": "Автентичність."
+"de": "Die Eigenschaft, echt zu sein.",
+"ru": "То, что вещь настоящая, а не подделка.",
+"uk": "Те, що річ справжня, а не підробка."
 },
 "e": "✅",
 "c": "describing"
@@ -1151,11 +1151,11 @@
 },
 "d": {
 "tr": "Uçağı uçuran sistem ya da düşünmeden yapma.",
-"es": "Sistema que pilota o hacer sin pensar.",
-"pt": "Sistema que pilota ou fazer sem pensar.",
-"de": "System oder gedankenlos.",
-"ru": "Система или действие машинально.",
-"uk": "Система або дія машинально."
+"es": "Sistema que pilota un avión; también: hacer algo sin pensar.",
+"pt": "Sistema que pilota um avião; também: fazer algo sem pensar.",
+"de": "Steuersystem im Flugzeug; auch: etwas gedankenlos tun.",
+"ru": "Система управления самолётом; действие без раздумий.",
+"uk": "Система керування літаком; дія без роздумів."
 },
 "e": "✈️",
 "c": "thinking"
@@ -1173,8 +1173,8 @@
 "es": "reacio (contrario)",
 "pt": "avesso",
 "de": "abgeneigt",
-"ru": "не склонный (противник)",
-"uk": "несхильний (противник)"
+"ru": "не расположенный (против)",
+"uk": "несхильний (проти)"
 },
 "d": {
 "tr": "Bir şeyi sevmeyen.",
@@ -1332,8 +1332,8 @@
 "ex": "We hung baubles on the tree.",
 "m": {
 "tr": "süs (ucuz süs eşyası)",
-"es": "bola (adorno)",
-"pt": "bola (enfeite)",
+"es": "baratija (bola de Navidad)",
+"pt": "bugiganga (bola de Natal)",
 "de": "Christbaumkugel (Flitter)",
 "ru": "безделушка (ёлочный шар)",
 "uk": "дрібничка (ялинкова куля)"
@@ -1450,7 +1450,7 @@
 "tr": "Çok üzgün ya da bir şeyden yoksun.",
 "es": "Muy triste o sin algo.",
 "pt": "Muito triste ou sem algo.",
-"de": "Ohne etwas.",
+"de": "Einer Sache beraubt oder sehr traurig.",
 "ru": "Оставшийся без чего-то.",
 "uk": "Що лишився без чогось."
 },
@@ -1471,13 +1471,13 @@
 "pt": "assediar",
 "de": "belagern",
 "ru": "осаждать",
-"uk": "обсідати"
+"uk": "облягати"
 },
 "d": {
 "tr": "Kuşatmak ya da çok sayıda istek göndermek.",
 "es": "Rodear o llenar de peticiones.",
 "pt": "Rodear ou encher de pedidos.",
-"de": "Umlagern.",
+"de": "Von allen Seiten umzingeln.",
 "ru": "Окружать со всех сторон.",
 "uk": "Оточувати з усіх боків."
 },
@@ -1767,7 +1767,7 @@
 "es": "rumiar (darle vueltas)",
 "pt": "remoer",
 "de": "grübeln",
-"ru": "хандрить (мрачно размышлять)",
+"ru": "мрачно размышлять",
 "uk": "похмуро розмірковувати"
 },
 "d": {
@@ -1910,8 +1910,8 @@
 "es": "Agua que cae o muchas cosas seguidas.",
 "pt": "Água que cai ou muitas coisas seguidas.",
 "de": "Fallendes Wasser.",
-"ru": "Падающая вода.",
-"uk": "Падаюча вода."
+"ru": "Водопад или череда событий.",
+"uk": "Водоспад або низка подій."
 },
 "e": "💦",
 "c": "nature"
@@ -2935,7 +2935,7 @@
 "tr": "Bir şeyden yeterince olmayan.",
 "es": "Que le falta algo.",
 "pt": "Que lhe falta algo.",
-"de": "Mit zu wenig.",
+"de": "Hat zu wenig von etwas.",
 "ru": "С нехваткой чего-то.",
 "uk": "З нестачею чогось."
 },
@@ -3302,7 +3302,7 @@
 "def": "Showing you think someone is not good enough.",
 "ex": "She gave him a disdainful look.",
 "m": {
-"tr": "küçümser",
+"tr": "küçümseyen",
 "es": "desdeñoso (despectivo)",
 "pt": "desdenhoso (depreciativo)",
 "de": "herablassend",
@@ -4340,8 +4340,8 @@
 "es": "Aprender sobre algo nuevo.",
 "pt": "Aprender sobre algo novo.",
 "de": "Etwas kennenlernen.",
-"ru": "Узнавать новое.",
-"uk": "Пізнавати нове."
+"ru": "Знакомиться с чем-то новым.",
+"uk": "Знайомитися з чимось новим."
 },
 "e": "📖",
 "c": "work"
@@ -4390,12 +4390,12 @@
 "uk": "удавати"
 },
 "d": {
-"tr": "Rol yapmak.",
-"es": "Hacer como si.",
-"pt": "Fazer de conta.",
+"tr": "Bir şey doğruymuş gibi davranmak.",
+"es": "Hacer como si algo fuera verdad.",
+"pt": "Fazer como se algo fosse verdade.",
 "de": "So tun, als ob.",
 "ru": "Делать вид.",
-"uk": "Удавати з себе."
+"uk": "Робити вигляд."
 },
 "e": "🎭",
 "c": "people"
@@ -4499,11 +4499,11 @@
 },
 "d": {
 "tr": "Suyu kontrol eden kapaklar; açılınca çok şey olur.",
-"es": "Abrir paso a muchas cosas.",
-"pt": "Abrir caminho a muitas coisas.",
-"de": "Vielem freie Bahn geben.",
-"ru": "Давать путь многому.",
-"uk": "Давати шлях багатьом речам."
+"es": "Compuertas de agua; abrirlas deja pasar mucho de algo.",
+"pt": "Comportas de água; abri-las deixa passar muito de algo.",
+"de": "Schleusentore; öffnet man sie, kommt eine Flut von etwas.",
+"ru": "Ворота для воды; открыть их — дать начало потоку.",
+"uk": "Ворота для води; відкрити їх — дати початок потоку."
 },
 "e": "🌊",
 "c": "problems"
@@ -4584,7 +4584,7 @@
 "pt": "Irritável e conflituoso.",
 "de": "Leicht reizbar.",
 "ru": "Легко раздражающийся.",
-"uk": "Легко дратується."
+"uk": "Що легко дратується."
 },
 "e": "😾",
 "c": "people"
@@ -5084,12 +5084,12 @@
 "def": "Understanding something after it has happened.",
 "ex": "In hindsight, I was wrong.",
 "m": {
-"tr": "sonradan görme (geriye bakınca)",
-"es": "retrospectiva (visto lo visto)",
+"tr": "sonradan anlama (geriye bakınca)",
+"es": "visión retrospectiva",
 "pt": "retrospetiva (olhando para trás)",
-"de": "im Nachhinein",
-"ru": "задним числом (взгляд назад)",
-"uk": "заднім числом (погляд назад)"
+"de": "Rückblick (im Nachhinein)",
+"ru": "понимание задним числом",
+"uk": "розуміння заднім числом"
 },
 "d": {
 "tr": "Bir şeyi olduktan sonra anlama.",
@@ -5500,7 +5500,7 @@
 "tr": "Gösteri ya da konser düzenleyen kişi.",
 "es": "Organizador de espectáculos.",
 "pt": "Organizador de espetáculos.",
-"de": "Organisiert Konzerte.",
+"de": "Wer Konzerte und Shows organisiert.",
 "ru": "Организатор концертов.",
 "uk": "Організатор концертів."
 },
@@ -5717,8 +5717,8 @@
 "es": "Que no se puede parar.",
 "pt": "Que não se pode parar.",
 "de": "Nicht aufzuhalten.",
-"ru": "Не остановить.",
-"uk": "Не зупинити."
+"ru": "Такой, что не остановить.",
+"uk": "Такий, що не зупинити."
 },
 "e": "⏳",
 "c": "moreTopics"
@@ -5743,7 +5743,7 @@
 "tr": "Hiç yanılmayan.",
 "es": "Que nunca se equivoca.",
 "pt": "Que nunca se engana.",
-"de": "Irrt nie.",
+"de": "Macht nie einen Fehler.",
 "ru": "Никогда не ошибающийся.",
 "uk": "Що ніколи не помиляється."
 },
@@ -5852,8 +5852,8 @@
 "es": "Imposible de descifrar.",
 "pt": "Impossível de decifrar.",
 "de": "Nicht zu durchschauen.",
-"ru": "Невозможно разгадать.",
-"uk": "Неможливо розгадати."
+"ru": "Такой, что не разгадать.",
+"uk": "Такий, що не розгадати."
 },
 "e": "😐",
 "c": "people"
@@ -6065,11 +6065,11 @@
 },
 "d": {
 "tr": "Beklenenin tersi olduğu için komik.",
-"es": "Gracioso por pasar lo contrario.",
+"es": "Raro o gracioso porque pasa lo contrario.",
 "pt": "Engraçado por acontecer o contrário.",
-"de": "Komisch, weil umgekehrt.",
-"ru": "Смешной из-за обратного исхода.",
-"uk": "Смішний через протилежний результат."
+"de": "Seltsam oder komisch, weil das Gegenteil passiert.",
+"ru": "Странный или смешной, потому что вышло наоборот.",
+"uk": "Дивний або смішний, бо вийшло навпаки."
 },
 "e": "🙃",
 "c": "communication"
@@ -6095,8 +6095,8 @@
 "es": "Que no se puede cambiar.",
 "pt": "Que não se pode mudar.",
 "de": "Nicht zu ändern.",
-"ru": "Невозможно изменить.",
-"uk": "Неможливо змінити."
+"ru": "Такой, что нельзя отменить.",
+"uk": "Такий, що не можна скасувати."
 },
 "e": "🔒",
 "c": "thinking"
@@ -6339,7 +6339,7 @@
 "pt": "Que exprime sentimentos com beleza.",
 "de": "Gefühle schön ausdrückend.",
 "ru": "Красиво выражающий чувства.",
-"uk": "Гарно виражає почуття."
+"uk": "Що гарно виражає почуття."
 },
 "e": "🎶",
 "c": "college"
@@ -6446,8 +6446,8 @@
 "es": "Fácil de moldear.",
 "pt": "Fácil de moldar.",
 "de": "Leicht formbar.",
-"ru": "Легко поддающийся форме.",
-"uk": "Легко піддається формі."
+"ru": "Легко меняющий форму.",
+"uk": "Що легко змінює форму."
 },
 "e": "🫠",
 "c": "describing"
@@ -6466,7 +6466,7 @@
 "pt": "estropiar (amassar)",
 "de": "verstümmeln (zerquetschen)",
 "ru": "калечить (корёжить)",
-"uk": "калічити (корчити)"
+"uk": "калічити (зминати)"
 },
 "d": {
 "tr": "Ezerek ya da bükerek çok zarar vermek.",
@@ -6492,7 +6492,7 @@
 "es": "maravillarse",
 "pt": "maravilhar-se",
 "de": "staunen (bewundern)",
-"ru": "восхищаться (дивиться)",
+"ru": "восхищаться (изумляться)",
 "uk": "дивуватися (захоплюватися)"
 },
 "d": {
@@ -6528,7 +6528,7 @@
 "pt": "Que valoriza demasiado o dinheiro.",
 "de": "Zu sehr auf Besitz fixiert.",
 "ru": "Слишком ценящий вещи.",
-"uk": "Надто цінує речі."
+"uk": "Що надто цінує речі."
 },
 "e": "💰",
 "c": "people"
@@ -6550,7 +6550,7 @@
 "uk": "здійснюватися"
 },
 "d": {
-"tr": "Gerçek olmak ya da olmak.",
+"tr": "Gerçek olmak ya da ortaya çıkmak.",
 "es": "Hacerse realidad.",
 "pt": "Tornar-se realidade.",
 "de": "Wirklichkeit werden.",
@@ -6739,12 +6739,12 @@
 "uk": "лише (усього)"
 },
 "d": {
-"tr": "Bir şeyin ne kadar az olduğunu gösterir.",
-"es": "Solo, para mostrar poca cantidad.",
-"pt": "Só, para mostrar pouca quantidade.",
-"de": "Nur, zeigt Geringheit.",
-"ru": "Лишь, подчёркивая малость.",
-"uk": "Лише, підкреслюючи малість."
+"tr": "Bir şeyin ne kadar küçük ya da önemsiz olduğunu vurgular.",
+"es": "Indica lo poco importante que es algo.",
+"pt": "Indica como algo é pouco importante.",
+"de": "Betont, wie klein oder unwichtig etwas ist.",
+"ru": "Подчёркивает, как мало что-то значит.",
+"uk": "Підкреслює, як мало щось означає."
 },
 "e": "🤏",
 "c": "describing"
@@ -6796,7 +6796,7 @@
 "tr": "Gözünü ayıramayacak kadar ilginç.",
 "es": "Tan atractivo que no apartas la vista.",
 "pt": "Tão atraente que não desvias o olhar.",
-"de": "Man kann nicht wegsehen.",
+"de": "So faszinierend, dass man nicht wegsehen kann.",
 "ru": "Невозможно оторвать глаз.",
 "uk": "Неможливо відвести очей."
 },
@@ -7248,16 +7248,16 @@
 "es": "aparente",
 "pt": "aparente",
 "de": "vorgeblich",
-"ru": "мнимый (официальный)",
-"uk": "удаваний (офіційний)"
+"ru": "кажущийся (показной)",
+"uk": "позірний (показний)"
 },
 "d": {
 "tr": "Doğru görünen ama belki olmayan.",
 "es": "Que parece cierto, quizá no lo sea.",
 "pt": "Que parece verdade, talvez não seja.",
 "de": "Scheinbar wahr.",
-"ru": "Кажущийся истинным.",
-"uk": "Що здається істинним."
+"ru": "Выдаваемый за правду, но, возможно, ложный.",
+"uk": "Що видається за правду, але, можливо, хибний."
 },
 "e": "🎭",
 "c": "thinking"
@@ -7337,8 +7337,8 @@
 "es": "Rico al gusto o aceptable.",
 "pt": "Bom de sabor ou aceitável.",
 "de": "Schmeckt oder akzeptabel.",
-"ru": "Приятный на вкус.",
-"uk": "Приємний на смак."
+"ru": "Приятный на вкус или такой, что можно принять.",
+"uk": "Приємний на смак або такий, що можна прийняти."
 },
 "e": "😋",
 "c": "moreTopics"
@@ -7487,7 +7487,7 @@
 "def": "A base for a statue; to admire someone too much.",
 "ex": "Don't put him on a pedestal.",
 "m": {
-"tr": "kaide (baş tacı etmek)",
+"tr": "kaide",
 "es": "pedestal",
 "pt": "pedestal",
 "de": "Sockel",
@@ -7545,16 +7545,16 @@
 "es": "retorcido (perverso)",
 "pt": "perverso (do contra)",
 "de": "widersinnig",
-"ru": "упрямо противоположный",
-"uk": "навмисно протилежний"
+"ru": "делающий наперекор",
+"uk": "що робить наперекір"
 },
 "d": {
 "tr": "Normalin ya da istenenin tersini yapan.",
 "es": "Que hace lo contrario de lo normal.",
 "pt": "Que faz o contrário do normal.",
-"de": "Tut das Gegenteil.",
-"ru": "Делающий наперекор.",
-"uk": "Що чинить наперекір."
+"de": "Tut absichtlich das Gegenteil.",
+"ru": "Нарочно поступающий не так, как надо.",
+"uk": "Що навмисно чинить не так, як треба."
 },
 "e": "🔄",
 "c": "thinking"
@@ -7627,7 +7627,7 @@
 "pt": "pesado (maçudo)",
 "de": "schwerfällig",
 "ru": "тяжеловесный",
-"uk": "важкуватий (громіздкий)"
+"uk": "важкий (громіздкий)"
 },
 "d": {
 "tr": "Yavaş ve ağır ya da sıkıcı.",
@@ -8086,7 +8086,7 @@
 "pt": "proverbial",
 "de": "sprichwörtlich",
 "ru": "пресловутый (как в поговорке)",
-"uk": "пресловутий (як у приказці)"
+"uk": "відомий (як у приказці)"
 },
 "d": {
 "tr": "Yaygın bir sözden bilinen.",
@@ -8108,7 +8108,7 @@
 "def": "About areas outside the capital, or narrow-minded.",
 "ex": "They live in a provincial town.",
 "m": {
-"tr": "taşra (il)",
+"tr": "taşralı (taşraya ait)",
 "es": "provincial (de provincias)",
 "pt": "provinciano (de província)",
 "de": "provinziell",
@@ -8170,9 +8170,9 @@
 "uk": "каральний (штрафний)"
 },
 "d": {
-"tr": "Cezalandırmak için ya da çok yüksek.",
-"es": "Que castiga o muy alto.",
-"pt": "Que castiga ou muito alto.",
+"tr": "Cezalandırmak için olan ya da (vergi gibi) çok yüksek.",
+"es": "Pensado para castigar, o muy alto (como un impuesto).",
+"pt": "Pensado para castigar, ou muito alto (como um imposto).",
 "de": "Zur Strafe gedacht.",
 "ru": "Предназначенный наказывать.",
 "uk": "Призначений карати."
@@ -8567,7 +8567,7 @@
 "def": "Very clear, or loud.",
 "ex": "The event was a resounding success.",
 "m": {
-"tr": "çınlayan (büyük, kesin)",
+"tr": "büyük ve kesin (zafer)",
 "es": "rotundo (clamoroso)",
 "pt": "retumbante (estrondoso)",
 "de": "durchschlagend (schallend)",
@@ -8625,8 +8625,8 @@
 "es": "revelador (esclarecedor)",
 "pt": "esclarecedor (revelador)",
 "de": "erhellend",
-"ru": "откровенный (разоблачающий)",
-"uk": "викривальний (що відкриває)"
+"ru": "открывающий глаза (поразительный)",
+"uk": "що відкриває очі"
 },
 "d": {
 "tr": "Yeni ve şaşırtıcı bir şey gösteren.",
@@ -8875,7 +8875,7 @@
 "tr": "Depremlerle ilgili ya da çok büyük.",
 "es": "De terremotos o enorme.",
 "pt": "De sismos ou enorme.",
-"de": "Erdbeben betreffend.",
+"de": "Erdbeben betreffend oder gewaltig.",
 "ru": "Связанный с землетрясениями.",
 "uk": "Пов'язаний із землетрусами."
 },
@@ -9625,7 +9625,7 @@
 "pt": "desconcertante",
 "de": "entnervend",
 "ru": "нервирующий",
-"uk": "що нервує"
+"uk": "що бентежить"
 },
 "d": {
 "tr": "Seni gergin hissettiren.",
@@ -9790,7 +9790,7 @@
 "uk": "справжній (сущий)"
 },
 "d": {
-"tr": "Gerçek, tanımı güçlendirmek için.",
+"tr": "Bir tanımı güçlendirmek için: tam anlamıyla.",
 "es": "Auténtico, para reforzar algo.",
 "pt": "Autêntico, para reforçar algo.",
 "de": "Regelrecht, zur Verstärkung.",
@@ -10300,7 +10300,7 @@
 "pt": "capacidade de agir",
 "de": "Handlungsfähigkeit",
 "ru": "свобода действий",
-"uk": "здатність діяти"
+"uk": "здатність діяти самостійно"
 },
 "d": {
 "tr": "Kendi seçimlerini yapma gücü.",
@@ -10704,7 +10704,7 @@
 "es": "halago (lisonja)",
 "pt": "lisonja",
 "de": "Schmeichelei (Lockung)",
-"ru": "увещевание (лесть)",
+"ru": "лесть (уговоры)",
 "uk": "улесливість"
 },
 "d": {
@@ -10781,12 +10781,12 @@
 "def": "A large bird of prey.",
 "ex": "A buzzard circled over the field.",
 "m": {
-"tr": "şahin (akbaba)",
-"es": "ratonero (buitre)",
-"pt": "bútio (abutre)",
+"tr": "şahin (yırtıcı kuş)",
+"es": "busardo ratonero",
+"pt": "bútio (ave de rapina)",
 "de": "Bussard",
-"ru": "канюк (стервятник)",
-"uk": "канюк (стерв'ятник)"
+"ru": "канюк",
+"uk": "канюк"
 },
 "d": {
 "tr": "Büyük yırtıcı kuş.",
@@ -11063,8 +11063,8 @@
 "es": "Sugerir un sentido extra.",
 "pt": "Sugerir um sentido extra.",
 "de": "Zusatzbedeutung haben.",
-"ru": "Вызывать доп. смысл.",
-"uk": "Викликати дод. зміст."
+"ru": "Вызывать дополнительный смысл.",
+"uk": "Викликати додатковий зміст."
 },
 "e": "💬",
 "c": "communication"
@@ -11541,8 +11541,8 @@
 "es": "facilitador",
 "pt": "facilitador",
 "de": "Wegbereiter",
-"ru": "фактор (способствующий)",
-"uk": "чинник (що сприяє)"
+"ru": "движущая сила (фактор)",
+"uk": "рушійна сила (чинник)"
 },
 "d": {
 "tr": "Bir şeyi mümkün kılan şey.",
@@ -11927,8 +11927,8 @@
 "es": "Vivir en un lugar.",
 "pt": "Viver num lugar.",
 "de": "Das Bewohnen.",
-"ru": "Жизнь в месте.",
-"uk": "Життя в місці."
+"ru": "Проживание где-либо.",
+"uk": "Проживання десь."
 },
 "e": "🏠",
 "c": "moreTopics"
@@ -11946,7 +11946,7 @@
 "es": "directora (de colegio)",
 "pt": "diretora (de escola)",
 "de": "Schulleiterin",
-"ru": "директор школы (женщина)",
+"ru": "директриса школы",
 "uk": "директорка школи"
 },
 "d": {
@@ -12306,7 +12306,7 @@
 "pt": "Que tenta agradar em excesso.",
 "de": "Zu sehr gefallen wollend.",
 "ru": "Слишком старающийся понравиться.",
-"uk": "Надто старається сподобатися."
+"uk": "Що надто старається сподобатися."
 },
 "e": "😁",
 "c": "people"
@@ -12347,7 +12347,7 @@
 "def": "Used to ask a question (grammar).",
 "ex": "\"Who\" is an interrogative word.",
 "m": {
-"tr": "soru (bildiren)",
+"tr": "soru bildiren",
 "es": "interrogativo",
 "pt": "interrogativo",
 "de": "fragend (interrogativ)",
@@ -12358,7 +12358,7 @@
 "tr": "Soru sormak için kullanılan.",
 "es": "Que sirve para preguntar.",
 "pt": "Que serve para perguntar.",
-"de": "Zum Fragen.",
+"de": "Wird zum Fragen benutzt.",
 "ru": "Служащий для вопроса.",
 "uk": "Що служить для питання."
 },
@@ -12547,9 +12547,9 @@
 "tr": "Treni çeken motor.",
 "es": "Máquina que arrastra el tren.",
 "pt": "Máquina que puxa o comboio.",
-"de": "Zieht den Zug.",
-"ru": "Тянет поезд.",
-"uk": "Тягне потяг."
+"de": "Maschine, die den Zug zieht.",
+"ru": "Машина, которая тянет поезд.",
+"uk": "Машина, що тягне потяг."
 },
 "e": "🚂",
 "c": "moreEveryday"
@@ -12656,8 +12656,8 @@
 "es": "Persona que navega.",
 "pt": "Pessoa que navega.",
 "de": "Wer zur See fährt.",
-"ru": "Человек моря.",
-"uk": "Людина моря."
+"ru": "Тот, кто работает на корабле.",
+"uk": "Той, хто працює на кораблі."
 },
 "e": "⚓",
 "c": "work"
@@ -12941,7 +12941,7 @@
 "def": "A person aged between 80 and 89.",
 "ex": "The octogenarian still runs every day.",
 "m": {
-"tr": "seksenlik (yaşlı)",
+"tr": "seksenli yaşlarındaki kişi",
 "es": "octogenario",
 "pt": "octogenário",
 "de": "Achtzigjähriger",
@@ -13141,7 +13141,7 @@
 "tr": "Biriyle aptalmış gibi konuşmak.",
 "es": "Tratar a alguien como tonto.",
 "pt": "Tratar alguém como tolo.",
-"de": "Wie dumm behandeln.",
+"de": "Jemanden behandeln, als wäre er dumm.",
 "ru": "Обращаться свысока.",
 "uk": "Звертатися зверхньо."
 },
@@ -13943,7 +13943,7 @@
 "tr": "havale (para gönderimi)",
 "es": "remesa",
 "pt": "remessa (de dinheiro)",
-"de": "Überweisung (Rücküberweisung)",
+"de": "Geldsendung (Überweisung)",
 "ru": "денежный перевод",
 "uk": "грошовий переказ"
 },
@@ -14026,7 +14026,7 @@
 "pt": "reptiliano",
 "de": "reptilienhaft",
 "ru": "рептильный (холодный)",
-"uk": "рептилоїдний (холодний)"
+"uk": "як у рептилії (холодний)"
 },
 "d": {
 "tr": "Sürüngen gibi ya da soğuk ve dostça olmayan.",
@@ -15598,7 +15598,7 @@
 "tr": "Birinin güvenini kaybettirip gerginleştirmek.",
 "es": "Hacer perder la calma.",
 "pt": "Fazer perder a calma.",
-"de": "Ruhe nehmen.",
+"de": "Jemanden nervös und unsicher machen.",
 "ru": "Лишать уверенности.",
 "uk": "Позбавляти впевненості."
 },
@@ -15625,7 +15625,7 @@
 "tr": "İyi ya da başarılı olması muhtemel olmayan.",
 "es": "Que no parece ir bien.",
 "pt": "Que não parece correr bem.",
-"de": "Wird kaum gut.",
+"de": "Scheint kaum Erfolg zu haben.",
 "ru": "Не сулящий успеха.",
 "uk": "Що не обіцяє успіху."
 },
@@ -15760,7 +15760,7 @@
 "tr": "Çok güçlü iştah ya da istek.",
 "es": "Apetito o deseo enorme.",
 "pt": "Apetite ou desejo enorme.",
-"de": "Großer Hunger.",
+"de": "Riesiger Hunger oder Gier.",
 "ru": "Огромный аппетит.",
 "uk": "Величезний апетит."
 },
