@@ -42,7 +42,7 @@ final class WordContentTests: XCTestCase {
         XCTAssertEqual(stages.count, (WordBank.all.count + Stage.size - 1) / Stage.size)
         XCTAssertTrue(stages.dropLast().allSatisfy { $0.words.count == Stage.size })
         XCTAssertEqual(stages.first?.level, .a1)
-        XCTAssertEqual(stages.last?.level, .c1)
+        XCTAssertEqual(stages.last?.level, .c2)
     }
 }
 
