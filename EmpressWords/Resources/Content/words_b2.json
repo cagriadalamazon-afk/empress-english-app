@@ -8071,5 +8071,1679 @@
 },
 "e": "ℹ️",
 "c": "townServices"
+},
+{
+"id": "b2-seminar",
+"w": "seminar",
+"ipa": "ˈsem.ə.nɑr",
+"pos": "n",
+"lvl": "B2",
+"def": "A class where a small group discusses a topic with a teacher.",
+"ex": "We have a history seminar on Thursdays.",
+"m": {
+"tr": "seminer",
+"es": "seminario",
+"pt": "seminário",
+"de": "Seminar",
+"ru": "семинар",
+"uk": "семінар"
+},
+"d": {
+"tr": "Küçük bir grubun öğretmenle bir konuyu tartıştığı ders.",
+"es": "Clase en la que un grupo pequeño debate un tema con un profesor.",
+"pt": "Aula em que um grupo pequeno discute um tema com o professor.",
+"de": "Kurs, in dem eine kleine Gruppe mit einem Lehrer diskutiert.",
+"ru": "Занятие, где небольшая группа обсуждает тему.",
+"uk": "Заняття, де невелика група обговорює тему."
+},
+"e": "🗣️",
+"c": "college"
+},
+{
+"id": "b2-tutorial",
+"w": "tutorial",
+"ipa": "tuˈtɔr.i.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "A meeting with a teacher for one student or a very small group.",
+"ex": "I have a tutorial with my professor tomorrow.",
+"m": {
+"tr": "birebir ders",
+"es": "tutoría",
+"pt": "aula de orientação",
+"de": "Tutorium",
+"ru": "консультация (с преподавателем)",
+"uk": "консультація (з викладачем)"
+},
+"d": {
+"tr": "Öğretmenle bir öğrenci ya da çok küçük grup için görüşme.",
+"es": "Reunión con un profesor para uno o muy pocos alumnos.",
+"pt": "Encontro com um professor para um ou poucos alunos.",
+"de": "Treffen mit einem Lehrer für einen oder wenige Studenten.",
+"ru": "Встреча преподавателя с одним или несколькими студентами.",
+"uk": "Зустріч викладача з одним чи кількома студентами."
+},
+"e": "👩‍🏫",
+"c": "college"
+},
+{
+"id": "b2-bachelor-s-degree",
+"w": "bachelor's degree",
+"ipa": "ˈbætʃ.ə.lərz dɪˌɡri",
+"pos": "n",
+"lvl": "B2",
+"def": "The first degree you get at university.",
+"ex": "She has a bachelor's degree in biology.",
+"m": {
+"tr": "lisans diploması",
+"es": "grado universitario",
+"pt": "bacharelado",
+"de": "Bachelorabschluss",
+"ru": "степень бакалавра",
+"uk": "ступінь бакалавра"
+},
+"d": {
+"tr": "Üniversitede aldığın ilk diploma.",
+"es": "El primer título que obtienes en la universidad.",
+"pt": "O primeiro diploma da universidade.",
+"de": "Der erste Universitätsabschluss.",
+"ru": "Первая учёная степень в университете.",
+"uk": "Перший науковий ступінь в університеті."
+},
+"e": "🎓",
+"c": "college"
+},
+{
+"id": "b2-master-s-degree",
+"w": "master's degree",
+"ipa": "ˈmæs.tərz dɪˌɡri",
+"pos": "n",
+"lvl": "B2",
+"def": "A higher degree you can get after your first degree.",
+"ex": "He's doing a master's degree in engineering.",
+"m": {
+"tr": "yüksek lisans",
+"es": "máster",
+"pt": "mestrado",
+"de": "Masterabschluss",
+"ru": "степень магистра",
+"uk": "ступінь магістра"
+},
+"d": {
+"tr": "İlk diplomadan sonra alabileceğin daha yüksek derece.",
+"es": "Título superior que puedes obtener tras el primero.",
+"pt": "Título superior obtido depois do primeiro.",
+"de": "Höherer Abschluss nach dem ersten.",
+"ru": "Более высокая степень после первой.",
+"uk": "Вищий ступінь після першого."
+},
+"e": "📜",
+"c": "college"
+},
+{
+"id": "b2-module",
+"w": "module",
+"ipa": "ˈmɑdʒ.ul",
+"pos": "n",
+"lvl": "B2",
+"def": "One part of a university course.",
+"ex": "I'm taking a module in economics this term.",
+"m": {
+"tr": "modül, ders birimi",
+"es": "asignatura (módulo)",
+"pt": "disciplina (módulo)",
+"de": "Modul",
+"ru": "модуль (учебный)",
+"uk": "модуль (навчальний)"
+},
+"d": {
+"tr": "Bir üniversite programının bir bölümü.",
+"es": "Una parte de un curso universitario.",
+"pt": "Uma parte de um curso universitário.",
+"de": "Ein Teil eines Studiengangs.",
+"ru": "Часть университетского курса.",
+"uk": "Частина університетського курсу."
+},
+"e": "🧩",
+"c": "college"
+},
+{
+"id": "b2-credits",
+"w": "credits",
+"ipa": "ˈkred.ɪts",
+"pos": "n",
+"lvl": "B2",
+"def": "Points you get for completing parts of a course.",
+"ex": "You need 120 credits to pass the year.",
+"m": {
+"tr": "kredi (ders)",
+"es": "créditos",
+"pt": "créditos",
+"de": "Leistungspunkte",
+"ru": "кредиты (учебные)",
+"uk": "кредити (навчальні)"
+},
+"d": {
+"tr": "Bir programın bölümlerini tamamlayınca aldığın puanlar.",
+"es": "Puntos que ganas al completar partes de un curso.",
+"pt": "Pontos que se ganha ao concluir partes de um curso.",
+"de": "Punkte für abgeschlossene Kursteile.",
+"ru": "Баллы за прохождение частей курса.",
+"uk": "Бали за проходження частин курсу."
+},
+"e": "🔢",
+"c": "college"
+},
+{
+"id": "b2-halls-of-residence",
+"w": "halls of residence",
+"ipa": "ˌhɔlz əv ˈrez.ɪ.dəns",
+"pos": "n",
+"lvl": "B2",
+"def": "University buildings where students live.",
+"ex": "First-year students live in halls of residence.",
+"m": {
+"tr": "öğrenci yurdu",
+"es": "residencia universitaria",
+"pt": "alojamento estudantil",
+"de": "Studentenwohnheim",
+"ru": "студенческое общежитие",
+"uk": "студентський гуртожиток"
+},
+"d": {
+"tr": "Öğrencilerin yaşadığı üniversite binaları.",
+"es": "Edificios de la universidad donde viven los alumnos.",
+"pt": "Prédios da universidade onde os alunos moram.",
+"de": "Universitätsgebäude, in denen Studenten wohnen.",
+"ru": "Университетские здания для проживания студентов.",
+"uk": "Університетські будівлі для проживання студентів."
+},
+"e": "🏢",
+"c": "college"
+},
+{
+"id": "b2-gap-year",
+"w": "gap year",
+"ipa": "ˈɡæp ˌjɪr",
+"pos": "n",
+"lvl": "B2",
+"def": "A year off between school and university.",
+"ex": "She took a gap year to travel in Asia.",
+"m": {
+"tr": "ara yıl",
+"es": "año sabático",
+"pt": "ano sabático",
+"de": "Auszeitjahr",
+"ru": "год перерыва перед вузом",
+"uk": "рік перерви перед вишем"
+},
+"d": {
+"tr": "Okul ile üniversite arasında bir yıllık ara.",
+"es": "Un año libre entre el colegio y la universidad.",
+"pt": "Um ano de pausa entre a escola e a faculdade.",
+"de": "Ein freies Jahr zwischen Schule und Studium.",
+"ru": "Год перерыва между школой и вузом.",
+"uk": "Рік перерви між школою й вишем."
+},
+"e": "🌍",
+"c": "college"
+},
+{
+"id": "b2-student-union",
+"w": "student union",
+"ipa": "ˌstu.dənt ˈjun.jən",
+"pos": "n",
+"lvl": "B2",
+"def": "A student group and building for clubs and events.",
+"ex": "The student union has a café and a gym.",
+"m": {
+"tr": "öğrenci birliği",
+"es": "asociación de estudiantes",
+"pt": "associação estudantil",
+"de": "Studentenvertretung",
+"ru": "студенческий союз",
+"uk": "студентська спілка"
+},
+"d": {
+"tr": "Kulüpler ve etkinlikler için öğrenci grubu ve binası.",
+"es": "Grupo de alumnos y edificio para clubes y eventos.",
+"pt": "Grupo de alunos e prédio para clubes e eventos.",
+"de": "Studentengruppe und Gebäude für Klubs.",
+"ru": "Студенческая организация и здание для клубов.",
+"uk": "Студентська організація й будівля для клубів."
+},
+"e": "🎉",
+"c": "college"
+},
+{
+"id": "b2-clarify",
+"w": "clarify",
+"ipa": "ˈkler.ə.faɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To make something easier to understand.",
+"ex": "Could you clarify what you mean?",
+"m": {
+"tr": "açıklığa kavuşturmak",
+"es": "aclarar",
+"pt": "esclarecer",
+"de": "klarstellen",
+"ru": "уточнять, прояснять",
+"uk": "уточнювати, прояснювати"
+},
+"d": {
+"tr": "Bir şeyi anlaşılması daha kolay hale getirmek.",
+"es": "Hacer algo más fácil de entender.",
+"pt": "Tornar algo mais fácil de entender.",
+"de": "Etwas verständlicher machen.",
+"ru": "Делать что-то понятнее.",
+"uk": "Робити щось зрозумілішим."
+},
+"e": "🔎",
+"c": "communication"
+},
+{
+"id": "b2-interrupt",
+"w": "interrupt",
+"ipa": "ˌɪn.təˈrʌpt",
+"pos": "v",
+"lvl": "B2",
+"def": "To start talking while someone else is speaking.",
+"ex": "Sorry to interrupt, but I have a question.",
+"m": {
+"tr": "sözünü kesmek",
+"es": "interrumpir",
+"pt": "interromper",
+"de": "unterbrechen",
+"ru": "перебивать",
+"uk": "перебивати"
+},
+"d": {
+"tr": "Biri konuşurken konuşmaya başlamak.",
+"es": "Empezar a hablar mientras otro habla.",
+"pt": "Começar a falar enquanto outro fala.",
+"de": "Reden, während ein anderer spricht.",
+"ru": "Начинать говорить, когда говорит другой.",
+"uk": "Починати говорити, коли говорить інший."
+},
+"e": "✋",
+"c": "communication"
+},
+{
+"id": "b2-imply",
+"w": "imply",
+"ipa": "ɪmˈplaɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To suggest something without saying it directly.",
+"ex": "Are you implying that I'm lying?",
+"m": {
+"tr": "ima etmek",
+"es": "insinuar",
+"pt": "insinuar",
+"de": "andeuten",
+"ru": "намекать",
+"uk": "натякати"
+},
+"d": {
+"tr": "Bir şeyi doğrudan söylemeden belirtmek.",
+"es": "Sugerir algo sin decirlo directamente.",
+"pt": "Sugerir algo sem dizer diretamente.",
+"de": "Etwas andeuten, ohne es direkt zu sagen.",
+"ru": "Подразумевать, не говоря прямо.",
+"uk": "Мати на увазі, не кажучи прямо."
+},
+"e": "😏",
+"c": "communication"
+},
+{
+"id": "b2-gossip",
+"w": "gossip",
+"ipa": "ˈɡɑs.əp",
+"pos": "n",
+"lvl": "B2",
+"def": "Talk about other people's private lives.",
+"ex": "Don't believe all the office gossip.",
+"m": {
+"tr": "dedikodu",
+"es": "cotilleo",
+"pt": "fofoca",
+"de": "Klatsch",
+"ru": "сплетни",
+"uk": "плітки"
+},
+"d": {
+"tr": "Başkalarının özel hayatları hakkında konuşma.",
+"es": "Charla sobre la vida privada de otros.",
+"pt": "Conversa sobre a vida particular dos outros.",
+"de": "Gerede über das Privatleben anderer.",
+"ru": "Разговоры о чужой личной жизни.",
+"uk": "Розмови про чуже особисте життя."
+},
+"e": "🤫",
+"c": "communication"
+},
+{
+"id": "b2-express",
+"w": "express",
+"ipa": "ɪkˈspres",
+"pos": "v",
+"lvl": "B2",
+"def": "To show a feeling or opinion in words or actions.",
+"ex": "She found it hard to express her feelings.",
+"m": {
+"tr": "ifade etmek",
+"es": "expresar",
+"pt": "expressar",
+"de": "ausdrücken",
+"ru": "выражать",
+"uk": "висловлювати"
+},
+"d": {
+"tr": "Bir duyguyu ya da fikri sözlerle veya davranışla göstermek.",
+"es": "Mostrar un sentimiento u opinión con palabras o actos.",
+"pt": "Mostrar um sentimento ou opinião com palavras ou atos.",
+"de": "Gefühle oder Meinungen zeigen.",
+"ru": "Показывать чувства или мнение.",
+"uk": "Показувати почуття чи думку."
+},
+"e": "💬",
+"c": "communication"
+},
+{
+"id": "b2-misunderstanding",
+"w": "misunderstanding",
+"ipa": "ˌmɪs.ʌn.dərˈstæn.dɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "When someone understands something wrongly.",
+"ex": "There was a misunderstanding about the time.",
+"m": {
+"tr": "yanlış anlaşılma",
+"es": "malentendido",
+"pt": "mal-entendido",
+"de": "Missverständnis",
+"ru": "недоразумение",
+"uk": "непорозуміння"
+},
+"d": {
+"tr": "Birinin bir şeyi yanlış anlaması.",
+"es": "Cuando alguien entiende algo mal.",
+"pt": "Quando alguém entende algo errado.",
+"de": "Wenn jemand etwas falsch versteht.",
+"ru": "Неправильное понимание чего-то.",
+"uk": "Неправильне розуміння чогось."
+},
+"e": "🤷",
+"c": "communication"
+},
+{
+"id": "b2-reassure",
+"w": "reassure",
+"ipa": "ˌri.əˈʃʊr",
+"pos": "v",
+"lvl": "B2",
+"def": "To say things to make someone less worried.",
+"ex": "The doctor reassured me that it wasn't serious.",
+"m": {
+"tr": "içini rahatlatmak",
+"es": "tranquilizar",
+"pt": "tranquilizar",
+"de": "beruhigen",
+"ru": "успокаивать, заверять",
+"uk": "заспокоювати, запевняти"
+},
+"d": {
+"tr": "Birini daha az endişelendirmek için bir şeyler söylemek.",
+"es": "Decir cosas para que alguien se preocupe menos.",
+"pt": "Dizer coisas para alguém se preocupar menos.",
+"de": "Etwas sagen, damit sich jemand weniger sorgt.",
+"ru": "Говорить, чтобы кто-то меньше волновался.",
+"uk": "Казати, щоб хтось менше хвилювався."
+},
+"e": "🤗",
+"c": "communication"
+},
+{
+"id": "b2-compliment",
+"w": "compliment",
+"ipa": "ˈkɑm.plə.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "Something nice you say about a person.",
+"ex": "She paid me a compliment on my English.",
+"m": {
+"tr": "iltifat",
+"es": "cumplido",
+"pt": "elogio",
+"de": "Kompliment",
+"ru": "комплимент",
+"uk": "комплімент"
+},
+"d": {
+"tr": "Bir kişi hakkında söylediğin güzel bir şey.",
+"es": "Algo bonito que dices de una persona.",
+"pt": "Algo bonito que se diz sobre alguém.",
+"de": "Etwas Nettes, das man über jemanden sagt.",
+"ru": "Приятные слова о человеке.",
+"uk": "Приємні слова про людину."
+},
+"e": "🌹",
+"c": "communication"
+},
+{
+"id": "b2-criticise",
+"w": "criticise",
+"ipa": "ˈkrɪt.ə.saɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To say what is bad about someone or something.",
+"ex": "He always criticises my cooking.",
+"m": {
+"tr": "eleştirmek",
+"es": "criticar",
+"pt": "criticar",
+"de": "kritisieren",
+"ru": "критиковать",
+"uk": "критикувати"
+},
+"d": {
+"tr": "Biri ya da bir şey hakkında kötü olanı söylemek.",
+"es": "Decir lo malo de alguien o algo.",
+"pt": "Dizer o que é ruim em alguém ou algo.",
+"de": "Sagen, was an jemandem schlecht ist.",
+"ru": "Говорить о недостатках кого-то.",
+"uk": "Говорити про недоліки когось."
+},
+"e": "👎",
+"c": "communication"
+},
+{
+"id": "b2-exaggerate",
+"w": "exaggerate",
+"ipa": "ɪɡˈzædʒ.ə.reɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To say something is bigger or worse than it really is.",
+"ex": "Don't exaggerate, it wasn't that bad.",
+"m": {
+"tr": "abartmak",
+"es": "exagerar",
+"pt": "exagerar",
+"de": "übertreiben",
+"ru": "преувеличивать",
+"uk": "перебільшувати"
+},
+"d": {
+"tr": "Bir şeyi olduğundan büyük ya da kötü göstermek.",
+"es": "Decir que algo es más grande o peor de lo que es.",
+"pt": "Dizer que algo é maior ou pior do que é.",
+"de": "Etwas größer oder schlimmer darstellen.",
+"ru": "Представлять что-то больше или хуже.",
+"uk": "Подавати щось більшим чи гіршим."
+},
+"e": "🎈",
+"c": "communication"
+},
+{
+"id": "b2-hint",
+"w": "hint",
+"ipa": "hɪnt",
+"pos": "n",
+"lvl": "B2",
+"def": "A small piece of help or information given indirectly.",
+"ex": "Give me a hint, I can't guess.",
+"m": {
+"tr": "ipucu",
+"es": "pista",
+"pt": "dica",
+"de": "Hinweis",
+"ru": "подсказка, намёк",
+"uk": "підказка, натяк"
+},
+"d": {
+"tr": "Dolaylı verilen küçük yardım ya da bilgi.",
+"es": "Pequeña ayuda o información dada de forma indirecta.",
+"pt": "Pequena ajuda ou informação dada de forma indireta.",
+"de": "Kleine Hilfe, indirekt gegeben.",
+"ru": "Небольшая помощь, данная косвенно.",
+"uk": "Невелика допомога, дана непрямо."
+},
+"e": "💡",
+"c": "communication"
+},
+{
+"id": "b2-body-language",
+"w": "body language",
+"ipa": "ˈbɑd.i ˌlæŋ.ɡwɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "Showing feelings with your body, not words.",
+"ex": "His body language showed he was nervous.",
+"m": {
+"tr": "beden dili",
+"es": "lenguaje corporal",
+"pt": "linguagem corporal",
+"de": "Körpersprache",
+"ru": "язык тела",
+"uk": "мова тіла"
+},
+"d": {
+"tr": "Duyguları sözle değil vücutla göstermek.",
+"es": "Mostrar sentimientos con el cuerpo, no con palabras.",
+"pt": "Mostrar sentimentos com o corpo, não palavras.",
+"de": "Gefühle mit dem Körper zeigen, nicht mit Worten.",
+"ru": "Выражение чувств телом, а не словами.",
+"uk": "Вираження почуттів тілом, а не словами."
+},
+"e": "🙆",
+"c": "communication"
+},
+{
+"id": "b2-tone-of-voice",
+"w": "tone of voice",
+"ipa": "ˌtoʊn əv ˈvɔɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "The way your voice sounds that shows how you feel.",
+"ex": "I didn't like his tone of voice.",
+"m": {
+"tr": "ses tonu",
+"es": "tono de voz",
+"pt": "tom de voz",
+"de": "Tonfall",
+"ru": "тон голоса",
+"uk": "тон голосу"
+},
+"d": {
+"tr": "Nasıl hissettiğini gösteren sesinin tınısı.",
+"es": "Cómo suena tu voz, que muestra cómo te sientes.",
+"pt": "O jeito da voz que mostra como você se sente.",
+"de": "Wie die Stimme klingt und Gefühle zeigt.",
+"ru": "Звучание голоса, выдающее чувства.",
+"uk": "Звучання голосу, що видає почуття."
+},
+"e": "🎙️",
+"c": "communication"
+},
+{
+"id": "b2-small-talk",
+"w": "small talk",
+"ipa": "ˈsmɔl ˌtɔk",
+"pos": "n",
+"lvl": "B2",
+"def": "Polite talk about unimportant things like the weather.",
+"ex": "I'm not good at small talk.",
+"m": {
+"tr": "havadan sudan sohbet",
+"es": "charla trivial",
+"pt": "conversa fiada",
+"de": "Smalltalk",
+"ru": "светская беседа",
+"uk": "світська бесіда"
+},
+"d": {
+"tr": "Hava gibi önemsiz konularda kibar sohbet.",
+"es": "Charla educada sobre cosas sin importancia.",
+"pt": "Conversa educada sobre coisas sem importância.",
+"de": "Höfliches Gespräch über Unwichtiges.",
+"ru": "Вежливый разговор о пустяках.",
+"uk": "Ввічлива розмова про дрібниці."
+},
+"e": "☕",
+"c": "communication"
+},
+{
+"id": "b2-get-across",
+"w": "get across",
+"ipa": "ˌɡet əˈkrɔs",
+"pos": "pv",
+"lvl": "B2",
+"def": "To make people understand an idea.",
+"ex": "I couldn't get my point across.",
+"m": {
+"tr": "anlatabilmek, iletmek",
+"es": "hacer entender",
+"pt": "transmitir (uma ideia)",
+"de": "vermitteln",
+"ru": "донести (мысль)",
+"uk": "донести (думку)"
+},
+"d": {
+"tr": "İnsanlara bir fikri anlatabilmek.",
+"es": "Conseguir que la gente entienda una idea.",
+"pt": "Fazer as pessoas entenderem uma ideia.",
+"de": "Eine Idee verständlich machen.",
+"ru": "Добиться понимания мысли.",
+"uk": "Домогтися розуміння думки."
+},
+"e": "📨",
+"c": "communication"
+},
+{
+"id": "b2-speak-up",
+"w": "speak up",
+"ipa": "ˌspik ˈʌp",
+"pos": "pv",
+"lvl": "B2",
+"def": "To say what you think, or to talk louder.",
+"ex": "Speak up if you disagree.",
+"m": {
+"tr": "sesini yükseltmek, fikrini söylemek",
+"es": "hablar claro, alzar la voz",
+"pt": "se manifestar, falar mais alto",
+"de": "sich zu Wort melden",
+"ru": "высказаться, говорить громче",
+"uk": "висловитися, говорити голосніше"
+},
+"d": {
+"tr": "Ne düşündüğünü söylemek ya da daha yüksek sesle konuşmak.",
+"es": "Decir lo que piensas o hablar más alto.",
+"pt": "Dizer o que pensa ou falar mais alto.",
+"de": "Seine Meinung sagen oder lauter sprechen.",
+"ru": "Сказать, что думаешь, или говорить громче.",
+"uk": "Сказати, що думаєш, або говорити голосніше."
+},
+"e": "📢",
+"c": "communication"
+},
+{
+"id": "b2-eye-contact",
+"w": "eye contact",
+"ipa": "ˈaɪ ˌkɑn.tækt",
+"pos": "n",
+"lvl": "B2",
+"def": "Looking directly into another person's eyes.",
+"ex": "Make eye contact in a job interview.",
+"m": {
+"tr": "göz teması",
+"es": "contacto visual",
+"pt": "contato visual",
+"de": "Blickkontakt",
+"ru": "зрительный контакт",
+"uk": "зоровий контакт"
+},
+"d": {
+"tr": "Başka birinin gözlerine doğrudan bakmak.",
+"es": "Mirar directamente a los ojos de otra persona.",
+"pt": "Olhar diretamente nos olhos de outra pessoa.",
+"de": "Jemandem direkt in die Augen sehen.",
+"ru": "Смотреть прямо в глаза другому.",
+"uk": "Дивитися прямо в очі іншому."
+},
+"e": "👀",
+"c": "communication"
+},
+{
+"id": "b2-accurate",
+"w": "accurate",
+"ipa": "ˈæk.jər.ət",
+"pos": "adj",
+"lvl": "B2",
+"def": "Correct and true in every detail.",
+"ex": "The weather forecast was accurate.",
+"m": {
+"tr": "doğru, kesin",
+"es": "preciso",
+"pt": "preciso",
+"de": "genau",
+"ru": "точный",
+"uk": "точний"
+},
+"d": {
+"tr": "Her ayrıntıda doğru ve gerçek.",
+"es": "Correcto y verdadero en cada detalle.",
+"pt": "Correto e verdadeiro em cada detalhe.",
+"de": "In jedem Detail richtig.",
+"ru": "Верный во всех деталях.",
+"uk": "Правильний у всіх деталях."
+},
+"e": "🎯",
+"c": "describing"
+},
+{
+"id": "b2-vague",
+"w": "vague",
+"ipa": "veɪɡ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not clear or detailed.",
+"ex": "He gave a vague answer.",
+"m": {
+"tr": "belirsiz",
+"es": "vago",
+"pt": "vago",
+"de": "vage",
+"ru": "расплывчатый",
+"uk": "невизначений"
+},
+"d": {
+"tr": "Net ya da ayrıntılı olmayan.",
+"es": "Poco claro o detallado.",
+"pt": "Pouco claro ou detalhado.",
+"de": "Nicht klar oder genau.",
+"ru": "Неясный, без подробностей.",
+"uk": "Неясний, без подробиць."
+},
+"e": "🌫️",
+"c": "describing"
+},
+{
+"id": "b2-appropriate",
+"w": "appropriate",
+"ipa": "əˈproʊ.pri.ət",
+"pos": "adj",
+"lvl": "B2",
+"def": "Right or suitable for a situation.",
+"ex": "Jeans are not appropriate for the interview.",
+"m": {
+"tr": "uygun",
+"es": "apropiado",
+"pt": "apropriado",
+"de": "passend",
+"ru": "уместный",
+"uk": "доречний"
+},
+"d": {
+"tr": "Bir durum için doğru ya da uygun.",
+"es": "Correcto o adecuado para una situación.",
+"pt": "Certo ou adequado para uma situação.",
+"de": "Für eine Situation passend.",
+"ru": "Подходящий для ситуации.",
+"uk": "Відповідний ситуації."
+},
+"e": "👔",
+"c": "describing"
+},
+{
+"id": "b2-typical",
+"w": "typical",
+"ipa": "ˈtɪp.ɪ.kəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Normal for a person, thing or place.",
+"ex": "This is a typical Turkish breakfast.",
+"m": {
+"tr": "tipik",
+"es": "típico",
+"pt": "típico",
+"de": "typisch",
+"ru": "типичный",
+"uk": "типовий"
+},
+"d": {
+"tr": "Bir kişi, şey ya da yer için normal.",
+"es": "Normal para una persona, cosa o lugar.",
+"pt": "Normal para uma pessoa, coisa ou lugar.",
+"de": "Üblich für eine Person oder einen Ort.",
+"ru": "Обычный для человека, вещи или места.",
+"uk": "Звичайний для людини, речі чи місця."
+},
+"e": "📌",
+"c": "describing"
+},
+{
+"id": "b2-unique",
+"w": "unique",
+"ipa": "juˈnik",
+"pos": "adj",
+"lvl": "B2",
+"def": "The only one of its kind.",
+"ex": "Every fingerprint is unique.",
+"m": {
+"tr": "eşsiz",
+"es": "único",
+"pt": "único",
+"de": "einzigartig",
+"ru": "уникальный",
+"uk": "унікальний"
+},
+"d": {
+"tr": "Türünün tek örneği.",
+"es": "El único de su tipo.",
+"pt": "O único do seu tipo.",
+"de": "Das Einzige seiner Art.",
+"ru": "Единственный в своём роде.",
+"uk": "Єдиний у своєму роді."
+},
+"e": "🦄",
+"c": "describing"
+},
+{
+"id": "b2-valuable",
+"w": "valuable",
+"ipa": "ˈvæl.ju.ə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Worth a lot of money, or very useful.",
+"ex": "Thank you for your valuable advice.",
+"m": {
+"tr": "değerli",
+"es": "valioso",
+"pt": "valioso",
+"de": "wertvoll",
+"ru": "ценный",
+"uk": "цінний"
+},
+"d": {
+"tr": "Çok para eden ya da çok faydalı.",
+"es": "Que vale mucho dinero o es muy útil.",
+"pt": "Que vale muito dinheiro ou é muito útil.",
+"de": "Viel Geld wert oder sehr nützlich.",
+"ru": "Стоящий много или очень полезный.",
+"uk": "Вартий багато або дуже корисний."
+},
+"e": "💎",
+"c": "describing"
+},
+{
+"id": "b2-complex",
+"w": "complex",
+"ipa": "kəmˈpleks",
+"pos": "adj",
+"lvl": "B2",
+"def": "Having many parts and difficult to understand.",
+"ex": "The tax system is very complex.",
+"m": {
+"tr": "karmaşık",
+"es": "complejo",
+"pt": "complexo",
+"de": "komplex",
+"ru": "сложный",
+"uk": "складний"
+},
+"d": {
+"tr": "Birçok parçası olan ve anlaşılması zor.",
+"es": "Con muchas partes y difícil de entender.",
+"pt": "Com muitas partes e difícil de entender.",
+"de": "Mit vielen Teilen, schwer zu verstehen.",
+"ru": "Из многих частей, трудный для понимания.",
+"uk": "Із багатьох частин, важкий для розуміння."
+},
+"e": "🕸️",
+"c": "describing"
+},
+{
+"id": "b2-straightforward",
+"w": "straightforward",
+"ipa": "ˌstreɪtˈfɔr.wərd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Easy to understand or do.",
+"ex": "The instructions are quite straightforward.",
+"m": {
+"tr": "basit, anlaşılır",
+"es": "sencillo",
+"pt": "simples, direto",
+"de": "unkompliziert",
+"ru": "простой, понятный",
+"uk": "простий, зрозумілий"
+},
+"d": {
+"tr": "Anlaşılması ya da yapılması kolay.",
+"es": "Fácil de entender o hacer.",
+"pt": "Fácil de entender ou fazer.",
+"de": "Leicht zu verstehen oder zu tun.",
+"ru": "Лёгкий для понимания или выполнения.",
+"uk": "Легкий для розуміння чи виконання."
+},
+"e": "➡️",
+"c": "describing"
+},
+{
+"id": "b2-reasonable",
+"w": "reasonable",
+"ipa": "ˈri.zən.ə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Fair and sensible; not too expensive.",
+"ex": "The prices here are reasonable.",
+"m": {
+"tr": "makul",
+"es": "razonable",
+"pt": "sensato, em conta",
+"de": "vernünftig, angemessen",
+"ru": "разумный",
+"uk": "розумний, прийнятний"
+},
+"d": {
+"tr": "Adil ve mantıklı; çok pahalı değil.",
+"es": "Justo y sensato; no demasiado caro.",
+"pt": "Justo e sensato; não caro demais.",
+"de": "Fair und sinnvoll; nicht zu teuer.",
+"ru": "Справедливый и разумный; недорогой.",
+"uk": "Справедливий і розважливий; недорогий."
+},
+"e": "⚖️",
+"c": "describing"
+},
+{
+"id": "b2-remarkable",
+"w": "remarkable",
+"ipa": "rɪˈmɑr.kə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Unusual and surprising in a good way.",
+"ex": "She made a remarkable recovery.",
+"m": {
+"tr": "dikkate değer",
+"es": "notable",
+"pt": "notável",
+"de": "bemerkenswert",
+"ru": "замечательный",
+"uk": "визначний"
+},
+"d": {
+"tr": "İyi bir şekilde alışılmadık ve şaşırtıcı.",
+"es": "Poco común y sorprendente para bien.",
+"pt": "Incomum e surpreendente de um jeito bom.",
+"de": "Ungewöhnlich und überraschend gut.",
+"ru": "Необычный и удивительный в хорошем смысле.",
+"uk": "Незвичайний і дивовижний у доброму сенсі."
+},
+"e": "🌟",
+"c": "describing"
+},
+{
+"id": "b2-outstanding",
+"w": "outstanding",
+"ipa": "ˌaʊtˈstæn.dɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Extremely good.",
+"ex": "She is an outstanding student.",
+"m": {
+"tr": "üstün, olağanüstü",
+"es": "excepcional",
+"pt": "excepcional",
+"de": "hervorragend",
+"ru": "выдающийся",
+"uk": "видатний"
+},
+"d": {
+"tr": "Son derece iyi.",
+"es": "Extremadamente bueno.",
+"pt": "Extremamente bom.",
+"de": "Außergewöhnlich gut.",
+"ru": "Чрезвычайно хороший.",
+"uk": "Надзвичайно добрий."
+},
+"e": "🏅",
+"c": "describing"
+},
+{
+"id": "b2-dull",
+"w": "dull",
+"ipa": "dʌl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Boring and not interesting.",
+"ex": "The film was long and dull.",
+"m": {
+"tr": "sıkıcı, yavan",
+"es": "aburrido, soso",
+"pt": "monótono",
+"de": "langweilig, öde",
+"ru": "скучный",
+"uk": "нудний"
+},
+"d": {
+"tr": "Sıkıcı ve ilgi çekmeyen.",
+"es": "Aburrido y sin interés.",
+"pt": "Chato e sem interesse.",
+"de": "Langweilig und uninteressant.",
+"ru": "Скучный и неинтересный.",
+"uk": "Нудний і нецікавий."
+},
+"e": "😑",
+"c": "describing"
+},
+{
+"id": "b2-ambition",
+"w": "ambition",
+"ipa": "æmˈbɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A strong wish to achieve something.",
+"ex": "Her ambition is to become a doctor.",
+"m": {
+"tr": "hırs, hedef",
+"es": "ambición",
+"pt": "ambição",
+"de": "Ehrgeiz",
+"ru": "амбиция, стремление",
+"uk": "амбіція, прагнення"
+},
+"d": {
+"tr": "Bir şeyi başarmak için güçlü istek.",
+"es": "Fuerte deseo de lograr algo.",
+"pt": "Forte desejo de conseguir algo.",
+"de": "Starker Wunsch, etwas zu erreichen.",
+"ru": "Сильное желание добиться чего-то.",
+"uk": "Сильне бажання досягти чогось."
+},
+"e": "🚀",
+"c": "goals"
+},
+{
+"id": "b2-aim",
+"w": "aim",
+"ipa": "eɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "What you hope to achieve.",
+"ex": "The aim of the course is to improve your speaking.",
+"m": {
+"tr": "amaç",
+"es": "objetivo",
+"pt": "objetivo",
+"de": "Ziel",
+"ru": "цель",
+"uk": "мета"
+},
+"d": {
+"tr": "Başarmayı umduğun şey.",
+"es": "Lo que esperas conseguir.",
+"pt": "O que você espera conseguir.",
+"de": "Was man erreichen möchte.",
+"ru": "То, чего надеешься достичь.",
+"uk": "Те, чого сподіваєшся досягти."
+},
+"e": "🏹",
+"c": "goals"
+},
+{
+"id": "b2-target",
+"w": "target",
+"ipa": "ˈtɑr.ɡɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A number or result you try to reach.",
+"ex": "Our sales target is 100 a month.",
+"m": {
+"tr": "hedef (sayısal)",
+"es": "meta",
+"pt": "meta",
+"de": "Zielvorgabe",
+"ru": "целевой показатель",
+"uk": "цільовий показник"
+},
+"d": {
+"tr": "Ulaşmaya çalıştığın sayı ya da sonuç.",
+"es": "Número o resultado que intentas alcanzar.",
+"pt": "Número ou resultado que se tenta atingir.",
+"de": "Zahl oder Ergebnis, das man erreichen will.",
+"ru": "Число или результат, к которому стремишься.",
+"uk": "Число чи результат, до якого прагнеш."
+},
+"e": "🎯",
+"c": "goals"
+},
+{
+"id": "b2-milestone",
+"w": "milestone",
+"ipa": "ˈmaɪl.stoʊn",
+"pos": "n",
+"lvl": "B2",
+"def": "An important point in progress or life.",
+"ex": "Getting a first job is a big milestone.",
+"m": {
+"tr": "dönüm noktası",
+"es": "hito",
+"pt": "marco",
+"de": "Meilenstein",
+"ru": "важный этап",
+"uk": "важливий етап"
+},
+"d": {
+"tr": "İlerlemede ya da hayatta önemli bir nokta.",
+"es": "Momento importante en un progreso o en la vida.",
+"pt": "Momento importante num progresso ou na vida.",
+"de": "Wichtiger Punkt im Fortschritt oder Leben.",
+"ru": "Важная точка в развитии или жизни.",
+"uk": "Важлива точка в розвитку чи житті."
+},
+"e": "🪧",
+"c": "goals"
+},
+{
+"id": "b2-determination",
+"w": "determination",
+"ipa": "dɪˌtɜr.mɪˈneɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Continuing to try even when it is difficult.",
+"ex": "With determination, you can pass the exam.",
+"m": {
+"tr": "kararlılık",
+"es": "determinación",
+"pt": "determinação",
+"de": "Entschlossenheit",
+"ru": "решимость",
+"uk": "рішучість"
+},
+"d": {
+"tr": "Zor olsa bile denemeye devam etmek.",
+"es": "Seguir intentándolo aunque sea difícil.",
+"pt": "Continuar tentando mesmo quando é difícil.",
+"de": "Weitermachen, auch wenn es schwer ist.",
+"ru": "Продолжать стараться, даже когда трудно.",
+"uk": "Продовжувати старатися, навіть коли важко."
+},
+"e": "💪",
+"c": "goals"
+},
+{
+"id": "b2-motivation",
+"w": "motivation",
+"ipa": "ˌmoʊ.təˈveɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "The reason or energy to do something.",
+"ex": "I lost my motivation to study.",
+"m": {
+"tr": "motivasyon",
+"es": "motivación",
+"pt": "motivação",
+"de": "Motivation",
+"ru": "мотивация",
+"uk": "мотивація"
+},
+"d": {
+"tr": "Bir şeyi yapmak için neden ya da enerji.",
+"es": "La razón o energía para hacer algo.",
+"pt": "O motivo ou energia para fazer algo.",
+"de": "Grund oder Energie, etwas zu tun.",
+"ru": "Причина или силы что-то делать.",
+"uk": "Причина чи сили щось робити."
+},
+"e": "🔥",
+"c": "goals"
+},
+{
+"id": "b2-strive",
+"w": "strive",
+"ipa": "straɪv",
+"pos": "v",
+"lvl": "B2",
+"def": "To try very hard to get something.",
+"ex": "We strive to give the best service.",
+"m": {
+"tr": "çabalamak",
+"es": "esforzarse",
+"pt": "esforçar-se",
+"de": "streben",
+"ru": "стремиться",
+"uk": "прагнути"
+},
+"d": {
+"tr": "Bir şeyi elde etmek için çok uğraşmak.",
+"es": "Intentar con mucho esfuerzo conseguir algo.",
+"pt": "Tentar muito conseguir algo.",
+"de": "Sich sehr bemühen, etwas zu bekommen.",
+"ru": "Очень стараться чего-то добиться.",
+"uk": "Дуже старатися чогось досягти."
+},
+"e": "🧗",
+"c": "goals"
+},
+{
+"id": "b2-persevere",
+"w": "persevere",
+"ipa": "ˌpɜr.səˈvɪr",
+"pos": "v",
+"lvl": "B2",
+"def": "To keep trying even when things are hard.",
+"ex": "If you persevere, your English will improve.",
+"m": {
+"tr": "azimle sürdürmek",
+"es": "perseverar",
+"pt": "perseverar",
+"de": "durchhalten",
+"ru": "упорствовать",
+"uk": "наполегливо продовжувати"
+},
+"d": {
+"tr": "İşler zor olsa da denemeye devam etmek.",
+"es": "Seguir intentándolo aunque cueste.",
+"pt": "Continuar tentando mesmo com dificuldades.",
+"de": "Trotz Schwierigkeiten weitermachen.",
+"ru": "Продолжать, несмотря на трудности.",
+"uk": "Продовжувати, незважаючи на труднощі."
+},
+"e": "🐢",
+"c": "goals"
+},
+{
+"id": "b2-set-a-goal",
+"w": "set a goal",
+"ipa": "ˌset ə ˈɡoʊl",
+"pos": "phr",
+"lvl": "B2",
+"def": "To decide what you want to achieve.",
+"ex": "Set a goal to learn ten words a day.",
+"m": {
+"tr": "hedef koymak",
+"es": "fijarse una meta",
+"pt": "estabelecer uma meta",
+"de": "sich ein Ziel setzen",
+"ru": "поставить цель",
+"uk": "поставити мету"
+},
+"d": {
+"tr": "Neyi başarmak istediğine karar vermek.",
+"es": "Decidir lo que quieres lograr.",
+"pt": "Decidir o que você quer alcançar.",
+"de": "Entscheiden, was man erreichen will.",
+"ru": "Решить, чего хочешь достичь.",
+"uk": "Вирішити, чого хочеш досягти."
+},
+"e": "📝",
+"c": "goals"
+},
+{
+"id": "b2-achievement",
+"w": "achievement",
+"ipa": "əˈtʃiv.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "Something good you have done with effort.",
+"ex": "Passing the exam was a great achievement.",
+"m": {
+"tr": "başarı (kazanım)",
+"es": "logro",
+"pt": "conquista",
+"de": "Leistung, Errungenschaft",
+"ru": "достижение",
+"uk": "досягнення"
+},
+"d": {
+"tr": "Çabayla yaptığın iyi bir şey.",
+"es": "Algo bueno que has hecho con esfuerzo.",
+"pt": "Algo bom feito com esforço.",
+"de": "Etwas Gutes, das man mit Mühe geschafft hat.",
+"ru": "Что-то хорошее, сделанное с усилием.",
+"uk": "Щось добре, зроблене зусиллям."
+},
+"e": "🏆",
+"c": "goals"
+},
+{
+"id": "b2-self-discipline",
+"w": "self-discipline",
+"ipa": "ˌselfˈdɪs.ə.plɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "Making yourself do things you should do.",
+"ex": "Studying alone needs self-discipline.",
+"m": {
+"tr": "öz disiplin",
+"es": "autodisciplina",
+"pt": "autodisciplina",
+"de": "Selbstdisziplin",
+"ru": "самодисциплина",
+"uk": "самодисципліна"
+},
+"d": {
+"tr": "Yapman gerekenleri kendine yaptırmak.",
+"es": "Obligarte a hacer lo que debes.",
+"pt": "Obrigar-se a fazer o que deve.",
+"de": "Sich selbst zu Pflichten bringen.",
+"ru": "Умение заставлять себя делать нужное.",
+"uk": "Уміння змушувати себе робити потрібне."
+},
+"e": "🧘",
+"c": "goals"
+},
+{
+"id": "b2-commitment",
+"w": "commitment",
+"ipa": "kəˈmɪt.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "Giving your time and energy to something.",
+"ex": "Learning a language takes commitment.",
+"m": {
+"tr": "bağlılık, adanmışlık",
+"es": "compromiso",
+"pt": "comprometimento",
+"de": "Engagement",
+"ru": "преданность делу",
+"uk": "відданість справі"
+},
+"d": {
+"tr": "Bir şeye zamanını ve enerjini vermek.",
+"es": "Dar tu tiempo y energía a algo.",
+"pt": "Dar seu tempo e energia a algo.",
+"de": "Zeit und Energie in etwas stecken.",
+"ru": "Отдача времени и сил чему-то.",
+"uk": "Віддача часу й сил чомусь."
+},
+"e": "🤝",
+"c": "goals"
+},
+{
+"id": "b2-potential",
+"w": "potential",
+"ipa": "pəˈten.ʃəl",
+"pos": "n",
+"lvl": "B2",
+"def": "Qualities that can develop and lead to success.",
+"ex": "She has the potential to be a great player.",
+"m": {
+"tr": "potansiyel",
+"es": "potencial",
+"pt": "potencial",
+"de": "Potenzial",
+"ru": "потенциал",
+"uk": "потенціал"
+},
+"d": {
+"tr": "Gelişip başarıya götürebilecek özellikler.",
+"es": "Cualidades que pueden desarrollarse y llevar al éxito.",
+"pt": "Qualidades que podem se desenvolver e levar ao sucesso.",
+"de": "Fähigkeiten, die zum Erfolg führen können.",
+"ru": "Качества, способные привести к успеху.",
+"uk": "Якості, здатні привести до успіху."
+},
+"e": "🌱",
+"c": "goals"
+},
+{
+"id": "b2-fulfil",
+"w": "fulfil",
+"ipa": "fʊlˈfɪl",
+"pos": "v",
+"lvl": "B2",
+"def": "To do or achieve what you hoped or promised.",
+"ex": "He fulfilled his dream of visiting Japan.",
+"m": {
+"tr": "gerçekleştirmek",
+"es": "cumplir",
+"pt": "realizar",
+"de": "erfüllen",
+"ru": "осуществить, выполнить",
+"uk": "здійснити, виконати"
+},
+"d": {
+"tr": "Umduğun ya da söz verdiğin şeyi yapmak.",
+"es": "Hacer o lograr lo que esperabas o prometiste.",
+"pt": "Fazer ou alcançar o que esperava ou prometeu.",
+"de": "Tun, was man gehofft oder versprochen hat.",
+"ru": "Сделать то, о чём мечтал или обещал.",
+"uk": "Зробити те, про що мріяв чи обіцяв."
+},
+"e": "✅",
+"c": "goals"
+},
+{
+"id": "b2-analyse",
+"w": "analyse",
+"ipa": "ˈæn.əl.aɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To study something in detail to understand it.",
+"ex": "We need to analyse the results.",
+"m": {
+"tr": "analiz etmek",
+"es": "analizar",
+"pt": "analisar",
+"de": "analysieren",
+"ru": "анализировать",
+"uk": "аналізувати"
+},
+"d": {
+"tr": "Bir şeyi anlamak için ayrıntılı incelemek.",
+"es": "Estudiar algo en detalle para entenderlo.",
+"pt": "Estudar algo em detalhe para entender.",
+"de": "Etwas genau untersuchen, um es zu verstehen.",
+"ru": "Подробно изучать, чтобы понять.",
+"uk": "Детально вивчати, щоб зрозуміти."
+},
+"e": "📊",
+"c": "thinking"
+},
+{
+"id": "b2-conclude",
+"w": "conclude",
+"ipa": "kənˈklud",
+"pos": "v",
+"lvl": "B2",
+"def": "To decide something is true after thinking about it.",
+"ex": "The report concludes that prices will rise.",
+"m": {
+"tr": "sonucuna varmak",
+"es": "concluir",
+"pt": "concluir",
+"de": "schlussfolgern",
+"ru": "делать вывод",
+"uk": "робити висновок"
+},
+"d": {
+"tr": "Düşündükten sonra bir şeyin doğru olduğuna karar vermek.",
+"es": "Decidir que algo es cierto tras pensarlo.",
+"pt": "Decidir que algo é verdade depois de pensar.",
+"de": "Nach Überlegung etwas als wahr ansehen.",
+"ru": "Решить после размышления, что что-то верно.",
+"uk": "Вирішити після роздумів, що щось правильне."
+},
+"e": "🏁",
+"c": "thinking"
+},
+{
+"id": "b2-doubt",
+"w": "doubt",
+"ipa": "daʊt",
+"pos": "n",
+"lvl": "B2",
+"def": "A feeling of not being sure.",
+"ex": "I have doubts about this plan.",
+"m": {
+"tr": "şüphe",
+"es": "duda",
+"pt": "dúvida",
+"de": "Zweifel",
+"ru": "сомнение",
+"uk": "сумнів"
+},
+"d": {
+"tr": "Emin olamama hissi.",
+"es": "Sensación de no estar seguro.",
+"pt": "Sensação de não ter certeza.",
+"de": "Gefühl, sich nicht sicher zu sein.",
+"ru": "Чувство неуверенности.",
+"uk": "Відчуття непевності."
+},
+"e": "🤨",
+"c": "thinking"
+},
+{
+"id": "b2-suppose",
+"w": "suppose",
+"ipa": "səˈpoʊz",
+"pos": "v",
+"lvl": "B2",
+"def": "To think that something is probably true.",
+"ex": "I suppose you're right.",
+"m": {
+"tr": "sanmak, farz etmek",
+"es": "imaginar que, creer",
+"pt": "achar (que)",
+"de": "annehmen, vermuten",
+"ru": "полагать",
+"uk": "гадати, припускати"
+},
+"d": {
+"tr": "Bir şeyin muhtemelen doğru olduğunu düşünmek.",
+"es": "Pensar que algo probablemente es cierto.",
+"pt": "Achar que algo provavelmente é verdade.",
+"de": "Denken, dass etwas wahrscheinlich stimmt.",
+"ru": "Думать, что что-то, вероятно, верно.",
+"uk": "Думати, що щось, імовірно, правда."
+},
+"e": "🤔",
+"c": "thinking"
+},
+{
+"id": "b2-realise",
+"w": "realise",
+"ipa": "ˈri.ə.laɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To understand something suddenly.",
+"ex": "I realised I had left my keys at home.",
+"m": {
+"tr": "farkına varmak",
+"es": "darse cuenta",
+"pt": "perceber",
+"de": "bemerken, erkennen",
+"ru": "осознавать",
+"uk": "усвідомлювати"
+},
+"d": {
+"tr": "Bir şeyi birden anlamak.",
+"es": "Entender algo de repente.",
+"pt": "Entender algo de repente.",
+"de": "Plötzlich etwas verstehen.",
+"ru": "Вдруг понять что-то.",
+"uk": "Раптом зрозуміти щось."
+},
+"e": "💡",
+"c": "thinking"
+},
+{
+"id": "b2-logical",
+"w": "logical",
+"ipa": "ˈlɑdʒ.ɪ.kəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Based on clear, sensible thinking.",
+"ex": "There must be a logical explanation.",
+"m": {
+"tr": "mantıklı",
+"es": "lógico",
+"pt": "lógico",
+"de": "logisch",
+"ru": "логичный",
+"uk": "логічний"
+},
+"d": {
+"tr": "Açık ve mantıklı düşünceye dayanan.",
+"es": "Basado en un pensamiento claro y sensato.",
+"pt": "Baseado em pensamento claro e sensato.",
+"de": "Auf klarem, vernünftigem Denken beruhend.",
+"ru": "Основанный на ясном мышлении.",
+"uk": "Заснований на ясному мисленні."
+},
+"e": "🧮",
+"c": "thinking"
+},
+{
+"id": "b2-theory",
+"w": "theory",
+"ipa": "ˈθɪr.i",
+"pos": "n",
+"lvl": "B2",
+"def": "An idea that tries to explain something.",
+"ex": "Scientists have a new theory about the stars.",
+"m": {
+"tr": "teori, kuram",
+"es": "teoría",
+"pt": "teoria",
+"de": "Theorie",
+"ru": "теория",
+"uk": "теорія"
+},
+"d": {
+"tr": "Bir şeyi açıklamaya çalışan fikir.",
+"es": "Idea que intenta explicar algo.",
+"pt": "Ideia que tenta explicar algo.",
+"de": "Idee, die etwas erklären will.",
+"ru": "Идея, объясняющая что-то.",
+"uk": "Ідея, що пояснює щось."
+},
+"e": "📚",
+"c": "thinking"
+},
+{
+"id": "b2-predict",
+"w": "predict",
+"ipa": "prɪˈdɪkt",
+"pos": "v",
+"lvl": "B2",
+"def": "To say what will happen in the future.",
+"ex": "Experts predict a cold winter.",
+"m": {
+"tr": "tahmin etmek",
+"es": "predecir",
+"pt": "prognosticar",
+"de": "vorhersagen",
+"ru": "предсказывать",
+"uk": "прогнозувати"
+},
+"d": {
+"tr": "Gelecekte ne olacağını söylemek.",
+"es": "Decir lo que pasará en el futuro.",
+"pt": "Dizer o que vai acontecer no futuro.",
+"de": "Sagen, was in Zukunft passiert.",
+"ru": "Говорить, что будет в будущем.",
+"uk": "Казати, що буде в майбутньому."
+},
+"e": "🔮",
+"c": "thinking"
+},
+{
+"id": "b2-interpret",
+"w": "interpret",
+"ipa": "ɪnˈtɜr.prət",
+"pos": "v",
+"lvl": "B2",
+"def": "To decide what something means.",
+"ex": "How do you interpret this graph?",
+"m": {
+"tr": "yorumlamak",
+"es": "interpretar",
+"pt": "interpretar",
+"de": "deuten, auslegen",
+"ru": "толковать",
+"uk": "тлумачити"
+},
+"d": {
+"tr": "Bir şeyin ne anlama geldiğine karar vermek.",
+"es": "Decidir lo que significa algo.",
+"pt": "Decidir o que algo significa.",
+"de": "Entscheiden, was etwas bedeutet.",
+"ru": "Решать, что что-то значит.",
+"uk": "Вирішувати, що щось означає."
+},
+"e": "🗺️",
+"c": "thinking"
+},
+{
+"id": "b2-brainstorm",
+"w": "brainstorm",
+"ipa": "ˈbreɪn.stɔrm",
+"pos": "v",
+"lvl": "B2",
+"def": "To share many ideas quickly in a group.",
+"ex": "Let's brainstorm names for the new product.",
+"m": {
+"tr": "beyin fırtınası yapmak",
+"es": "hacer una lluvia de ideas",
+"pt": "fazer um brainstorming",
+"de": "ein Brainstorming machen",
+"ru": "устраивать мозговой штурм",
+"uk": "влаштовувати мозковий штурм"
+},
+"d": {
+"tr": "Grupta hızlıca birçok fikir paylaşmak.",
+"es": "Compartir muchas ideas rápido en grupo.",
+"pt": "Compartilhar muitas ideias rápido em grupo.",
+"de": "In der Gruppe schnell viele Ideen sammeln.",
+"ru": "Быстро предлагать много идей группой.",
+"uk": "Швидко пропонувати багато ідей групою."
+},
+"e": "🌩️",
+"c": "thinking"
 }
 ]
