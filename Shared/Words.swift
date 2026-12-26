@@ -56,7 +56,7 @@ extension NativeLanguage {
 
 /// CEFR level of a word.
 enum WordLevel: String, CaseIterable, Identifiable, Codable, Comparable, Sendable {
-    case a1 = "A1", a2 = "A2", b1 = "B1", b2 = "B2", c1 = "C1"
+    case a1 = "A1", a2 = "A2", b1 = "B1", b2 = "B2", c1 = "C1", c2 = "C2"
 
     var id: String { rawValue }
     var rank: Int { Self.allCases.firstIndex(of: self) ?? 0 }

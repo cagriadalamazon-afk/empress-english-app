@@ -21,12 +21,12 @@ enum WidgetLanguage: String, AppEnum, CaseIterable {
 }
 
 enum WidgetLevel: String, AppEnum, CaseIterable {
-    case a1, a2, b1, b2, c1, all
+    case a1, a2, b1, b2, c1, c2, all
 
     static var typeDisplayRepresentation: TypeDisplayRepresentation = "Level"
     static var caseDisplayRepresentations: [WidgetLevel: DisplayRepresentation] = [
         .a1: "A1 · Beginner", .a2: "A2 · Elementary", .b1: "B1 · Intermediate",
-        .b2: "B2 · Upper intermediate", .c1: "C1 · Advanced", .all: "All levels"
+        .b2: "B2 · Upper intermediate", .c1: "C1 · Advanced", .c2: "C2 · Proficient", .all: "All levels"
     ]
 
     var range: ClosedRange<WordLevel> {
@@ -36,7 +36,8 @@ enum WidgetLevel: String, AppEnum, CaseIterable {
         case .b1: return .b1 ... .b1
         case .b2: return .b2 ... .b2
         case .c1: return .c1 ... .c1
-        case .all: return .a1 ... .c1
+        case .c2: return .c2 ... .c2
+        case .all: return .a1 ... .c2
         }
     }
 }

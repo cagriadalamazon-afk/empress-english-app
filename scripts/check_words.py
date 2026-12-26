@@ -3,7 +3,7 @@
 import json, os, sys
 
 LANGS = ["tr", "es", "pt", "de", "ru", "uk"]
-LEVELS = ["A1", "A2", "B1", "B2", "C1"]
+LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
 POS = {"n", "v", "adj", "adv", "phr", "pv", "prep", "conj"}
 
 def stem_in_example(word, example):

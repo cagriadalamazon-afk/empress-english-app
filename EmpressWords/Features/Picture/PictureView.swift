@@ -43,7 +43,7 @@ struct PictureCardsView: View {
     @State private var level: WordLevel = .a1
     /// "All levels": every level at once (Everyday English starts this way).
     @State private var allLevels = false
-    private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... WordLevel.c1 : level...level }
+    private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... WordLevel.c2 : level...level }
     @State private var section: WordSection = .topics
     @State private var category: WordCategory?
     @State private var index = 0

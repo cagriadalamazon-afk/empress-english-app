@@ -84,10 +84,10 @@
 "onb.counter.body" = "Widget'ı kilit ekranına ekle, her baktığında yeni bir kelime öğren.";
 "onb.counter.start" = "Öğrenmeye başla";
 "onb.counter.title" = "Kelime dağarcığını geliştirebilirsin.";
-"onb.counter.words" = "kelime, A1'den C1'e";
+"onb.counter.words" = "kelime, A1'den C2'ye";
 "onb.result.level" = "Başlangıç seviyen: %@";
 "onb.result.missed" = "Bu kelimeleri kaçırdın. Hadi birlikte öğrenelim:";
-"onb.result.perfect" = "Harika! C1 seviyesinde seni daha ileri kelimeler bekliyor.";
+"onb.result.perfect" = "Harika! C1–C2 seviyesinde seni daha ileri kelimeler bekliyor.";
 "onb.result.score" = "%ld/%ld kelimeyi bildin";
 "onb.test.progress" = "%ld/%ld kelime";
 "onb.test.title" = "Kelime bilgini kontrol edelim";
@@ -100,7 +100,7 @@
 "paywall.best" = "En iyi fiyat";
 "paywall.billing" = "Aboneliğin başlar";
 "paywall.continue" = "Devam et";
-"paywall.f1" = "A1'den C1'e %ld kelimenin tamamı";
+"paywall.f1" = "A1'den C2'ye %ld kelimenin tamamı";
 "paywall.f2" = "Her kelimede telaffuz kontrolü";
 "paywall.f3" = "10 alıştırma seviyesinin tamamı";
 "paywall.f4" = "Kaydedilen kelimeler ve hata tekrarı";

@@ -3,7 +3,7 @@ import XCTest
 
 final class WordContentTests: XCTestCase {
     func testEveryWordHasNativeDefinitions() {
-        for word in WordBank.words(levels: .a1 ... .c1) {
+        for word in WordBank.words(levels: .a1 ... .c2) {
             for language in NativeLanguage.allCases where language.hasMeanings {
                 XCTAssertNotEqual(word.definition(in: language), word.def, "\(word.id) has no \(language.rawValue) definition")
             }

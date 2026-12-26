@@ -84,10 +84,10 @@
 "onb.counter.body" = "Add the widget to your lock screen and learn a new word every time you look at it.";
 "onb.counter.start" = "Start learning";
 "onb.counter.title" = "You can grow your vocabulary.";
-"onb.counter.words" = "words from A1 to C1";
+"onb.counter.words" = "words from A1 to C2";
 "onb.result.level" = "Your starting level: %@";
 "onb.result.missed" = "You missed words like these. Let's learn them together:";
-"onb.result.perfect" = "Impressive! You'll find more advanced words in C1.";
+"onb.result.perfect" = "Impressive! You'll find more advanced words in C1–C2.";
 "onb.result.score" = "You knew %ld of %ld words";
 "onb.test.progress" = "%ld/%ld words";
 "onb.test.title" = "Let's check your words";
@@ -100,7 +100,7 @@
 "paywall.best" = "Best value";
 "paywall.billing" = "Your subscription starts";
 "paywall.continue" = "Continue";
-"paywall.f1" = "All %ld words, A1 to C1";
+"paywall.f1" = "All %ld words, A1 to C2";
 "paywall.f2" = "Pronunciation check on every word";
 "paywall.f3" = "All 10 practice stages";
 "paywall.f4" = "Saved words and mistake review";

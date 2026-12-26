@@ -84,10 +84,10 @@
 "onb.counter.body" = "Añade el widget a la pantalla de bloqueo y aprende una palabra cada vez que la mires.";
 "onb.counter.start" = "Empezar a aprender";
 "onb.counter.title" = "Puedes ampliar tu vocabulario.";
-"onb.counter.words" = "palabras de A1 a C1";
+"onb.counter.words" = "palabras de A1 a C2";
 "onb.result.level" = "Tu nivel inicial: %@";
 "onb.result.missed" = "Te faltaron palabras como estas. Aprendámoslas juntos:";
-"onb.result.perfect" = "¡Impresionante! En C1 encontrarás palabras más avanzadas.";
+"onb.result.perfect" = "¡Impresionante! En C1–C2 encontrarás palabras más avanzadas.";
 "onb.result.score" = "Sabías %ld de %ld palabras";
 "onb.test.progress" = "%ld/%ld palabras";
 "onb.test.title" = "Comprobemos tu vocabulario";
@@ -100,7 +100,7 @@
 "paywall.best" = "Mejor precio";
 "paywall.billing" = "Empieza tu suscripción";
 "paywall.continue" = "Continuar";
-"paywall.f1" = "Las %ld palabras, de A1 a C1";
+"paywall.f1" = "Las %ld palabras, de A1 a C2";
 "paywall.f2" = "Pronunciación revisada en cada palabra";
 "paywall.f3" = "Las 10 etapas de práctica";
 "paywall.f4" = "Palabras guardadas y repaso de errores";

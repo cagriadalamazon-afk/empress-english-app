@@ -14,7 +14,7 @@ struct SpeakView: View {
 
     private var pool: [Word] {
         let premium = store.isPremium(progress)
-        let levels: ClosedRange<WordLevel> = premium ? .a1 ... .c1 : FreeTier.levels
+        let levels: ClosedRange<WordLevel> = premium ? .a1 ... .c2 : FreeTier.levels
         // Start around the learner's level when it is allowed.
         let start = min(max(progress.level, levels.lowerBound), levels.upperBound)
         return WordBank.words(levels: start...levels.upperBound)

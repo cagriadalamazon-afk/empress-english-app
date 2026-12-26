@@ -7,7 +7,7 @@ Run: python3 scripts/build_words.py
 import json, os, re, sys
 
 LANGS = ["tr", "es", "pt", "de", "ru", "uk"]
-LEVELS = ["a1", "a2", "b1", "b2", "c1"]
+LEVELS = ["a1", "a2", "b1", "b2", "c1", "c2"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "scripts", "words")
 OUT = os.path.join(ROOT, "EmpressWords", "Resources", "Content")

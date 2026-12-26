@@ -84,10 +84,10 @@
 "onb.counter.body" = "Füge das Widget zum Sperrbildschirm hinzu und lerne bei jedem Blick ein neues Wort.";
 "onb.counter.start" = "Jetzt lernen";
 "onb.counter.title" = "Du kannst deinen Wortschatz erweitern.";
-"onb.counter.words" = "Wörter von A1 bis C1";
+"onb.counter.words" = "Wörter von A1 bis C2";
 "onb.result.level" = "Dein Startniveau: %@";
 "onb.result.missed" = "Diese Wörter kanntest du noch nicht. Lernen wir sie zusammen:";
-"onb.result.perfect" = "Beeindruckend! In C1 warten noch schwierigere Wörter.";
+"onb.result.perfect" = "Beeindruckend! In C1–C2 warten noch schwierigere Wörter.";
 "onb.result.score" = "Du kanntest %ld von %ld Wörtern";
 "onb.test.progress" = "%ld/%ld Wörter";
 "onb.test.title" = "Lass uns deinen Wortschatz prüfen";
@@ -100,7 +100,7 @@
 "paywall.best" = "Bester Preis";
 "paywall.billing" = "Dein Abo beginnt";
 "paywall.continue" = "Weiter";
-"paywall.f1" = "Alle %ld Wörter, A1 bis C1";
+"paywall.f1" = "Alle %ld Wörter, A1 bis C2";
 "paywall.f2" = "Aussprache-Prüfung bei jedem Wort";
 "paywall.f3" = "Alle 10 Übungsstufen";
 "paywall.f4" = "Gemerkte Wörter und Fehler-Wiederholung";
