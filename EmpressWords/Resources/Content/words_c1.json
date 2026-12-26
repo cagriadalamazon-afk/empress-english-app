@@ -634,7 +634,7 @@
 "pt": "intrincado",
 "de": "verschlungen",
 "ru": "замысловатый",
-"uk": "вигадливий"
+"uk": "заплутаний (складний)"
 },
 "d": {
 "tr": "Pek çok küçük parçası olan; karmaşık.",
@@ -10145,8 +10145,8 @@
 "es": "Que se puede cambiar para encajar.",
 "pt": "Que se pode mudar para encaixar.",
 "de": "Lässt sich anpassen.",
-"ru": "Можно подстроить.",
-"uk": "Можна підлаштувати."
+"ru": "Такой, что можно подстроить.",
+"uk": "Такий, що можна підлаштувати."
 },
 "e": "🔧",
 "c": "describing"
@@ -10387,9 +10387,9 @@
 "tr": "Birini kendinden uzak hissettirmek.",
 "es": "Hacer que alguien se aleje.",
 "pt": "Fazer alguém afastar-se.",
-"de": "Jemanden fremd machen.",
-"ru": "Делать чужим.",
-"uk": "Робити чужим."
+"de": "Jemanden von sich entfernen.",
+"ru": "Отталкивать человека от себя.",
+"uk": "Відштовхувати людину від себе."
 },
 "e": "🧊",
 "c": "people"
@@ -11242,7 +11242,7 @@
 "m": {
 "tr": "zil (vızıltılı)",
 "es": "timbre (zumbador)",
-"pt": "campainha (besouro)",
+"pt": "campainha (alarme sonoro)",
 "de": "Summer",
 "ru": "звонок (зуммер)",
 "uk": "дзвінок (зумер)"
@@ -12081,16 +12081,16 @@
 "es": "gratuito (de cortesía)",
 "pt": "gratuito (de cortesia)",
 "de": "kostenlos (inklusive)",
-"ru": "бесплатный (комплимент)",
-"uk": "безкоштовний (від закладу)"
+"ru": "бесплатный (за счёт заведения)",
+"uk": "безкоштовний (за рахунок закладу)"
 },
 "d": {
 "tr": "Ücretsiz ya da övgü dolu.",
 "es": "Gratis o que elogia.",
 "pt": "Grátis ou que elogia.",
 "de": "Gratis oder lobend.",
-"ru": "Даром или хвалебный.",
-"uk": "Даром або хвалебний."
+"ru": "Предоставляемый даром или выражающий похвалу.",
+"uk": "Що надається задарма або висловлює похвалу."
 },
 "e": "🎁",
 "c": "moreEveryday"
@@ -12224,8 +12224,8 @@
 "es": "Que se puede imaginar.",
 "pt": "Que se pode imaginar.",
 "de": "Vorstellbar.",
-"ru": "Можно себе представить.",
-"uk": "Можна уявити."
+"ru": "Такой, что можно себе представить.",
+"uk": "Такий, що можна собі уявити."
 },
 "e": "💡",
 "c": "thinking"
@@ -12548,8 +12548,8 @@
 "es": "Sala de cristal o escuela de música.",
 "pt": "Sala de vidro ou escola de música.",
 "de": "Glasraum oder Musikschule.",
-"ru": "Стеклянная комната или муз. школа.",
-"uk": "Скляна кімната або муз. школа."
+"ru": "Стеклянная комната у дома или музыкальная школа.",
+"uk": "Скляна кімната біля будинку або музична школа."
 },
 "e": "🪴",
 "c": "moreEveryday"
@@ -12914,7 +12914,7 @@
 "def": "A strong wish for something.",
 "ex": "I have a craving for pizza.",
 "m": {
-"tr": "aşerme (şiddetli istek)",
+"tr": "şiddetli istek (canı çekme)",
 "es": "antojo",
 "pt": "desejo (vontade forte)",
 "de": "Heißhunger",
@@ -13270,7 +13270,7 @@
 "pt": "assustador",
 "de": "entmutigend",
 "ru": "пугающий",
-"uk": "страшний (лякливий)"
+"uk": "що лякає (страхітливий)"
 },
 "d": {
 "tr": "Zor ve korkutucu görünen.",
@@ -13763,8 +13763,8 @@
 "es": "Pasar a formato digital.",
 "pt": "Passar a formato digital.",
 "de": "In digitale Form bringen.",
-"ru": "Переводить в цифру.",
-"uk": "Переводити в цифру."
+"ru": "Переводить в цифровой вид.",
+"uk": "Переводити в цифровий вигляд."
 },
 "e": "💾",
 "c": "moreEveryday"
@@ -13948,12 +13948,12 @@
 "uk": "видавати"
 },
 "d": {
-"tr": "Bir şeyler vermek.",
+"tr": "Otomat ya da eczane gibi bir şey vermek.",
 "es": "Entregar algo.",
 "pt": "Entregar algo.",
 "de": "Etwas herausgeben.",
-"ru": "Отпускать что-то.",
-"uk": "Відпускати щось."
+"ru": "Отпускать товар или лекарства, как автомат или аптека.",
+"uk": "Відпускати товар або ліки, як автомат чи аптека."
 },
 "e": "🏧",
 "c": "moreEveryday"
@@ -14858,7 +14858,7 @@
 "def": "About the face.",
 "ex": "His facial expression changed.",
 "m": {
-"tr": "yüz (ile ilgili)",
+"tr": "yüze ait",
 "es": "facial",
 "pt": "facial",
 "de": "Gesichts-",
@@ -16409,8 +16409,8 @@
 "es": "Demasiado malo para perdonar.",
 "pt": "Demasiado mau para perdoar.",
 "de": "Nicht zu entschuldigen.",
-"ru": "Нельзя простить.",
-"uk": "Не можна пробачити."
+"ru": "Такой плохой, что нельзя простить.",
+"uk": "Такий поганий, що не можна пробачити."
 },
 "e": "🙅",
 "c": "problems"
@@ -16463,8 +16463,8 @@
 "es": "Que no se puede explicar.",
 "pt": "Que não se pode explicar.",
 "de": "Nicht zu erklären.",
-"ru": "Нельзя объяснить.",
-"uk": "Не можна пояснити."
+"ru": "Такой, что нельзя объяснить.",
+"uk": "Такий, що не можна пояснити."
 },
 "e": "❓",
 "c": "thinking"
@@ -16942,7 +16942,7 @@
 "pt": "lapso (descuido)",
 "de": "Aussetzer (Versehen)",
 "ru": "промах (оплошность)",
-"uk": "прогалина (недогляд)"
+"uk": "промах (недогляд)"
 },
 "d": {
 "tr": "Kısa bir başarısızlık ya da zaman dilimi.",
@@ -17396,7 +17396,7 @@
 "def": "About a mother.",
 "ex": "She has a strong maternal instinct.",
 "m": {
-"tr": "annelik (anne tarafı)",
+"tr": "annelikle ilgili (anne tarafından)",
 "es": "maternal (materno)",
 "pt": "maternal (materno)",
 "de": "mütterlich",
@@ -18426,7 +18426,7 @@
 "es": "patetismo",
 "pt": "pathos",
 "de": "Pathos",
-"ru": "пафос (трогательность)",
+"ru": "трогательность",
 "uk": "зворушливість"
 },
 "d": {
@@ -18508,7 +18508,7 @@
 "pt": "camponês",
 "de": "Bauer (historisch)",
 "ru": "крестьянин",
-"uk": "селянин (кріпак)"
+"uk": "селянин"
 },
 "d": {
 "tr": "Geçmişte yoksul bir çiftçi.",
@@ -19082,8 +19082,8 @@
 "es": "Fácil de llevar.",
 "pt": "Fácil de levar.",
 "de": "Leicht zu tragen.",
-"ru": "Легко носить с собой.",
-"uk": "Легко носити з собою."
+"ru": "Такой, что легко носить с собой.",
+"uk": "Такий, що легко носити з собою."
 },
 "e": "🎒",
 "c": "moreEveryday"
@@ -19939,7 +19939,7 @@
 "pt": "recreio",
 "de": "Pause (Schulpause)",
 "ru": "перемена (перерыв)",
-"uk": "перерва (на уроці)"
+"uk": "перерва (між уроками)"
 },
 "d": {
 "tr": "Okuldaki gibi bir ara.",
@@ -20027,8 +20027,8 @@
 "es": "Fácil de reconocer.",
 "pt": "Fácil de reconhecer.",
 "de": "Leicht erkennbar.",
-"ru": "Легко узнать.",
-"uk": "Легко впізнати."
+"ru": "Такой, что легко узнать.",
+"uk": "Такий, що легко впізнати."
 },
 "e": "👀",
 "c": "describing"
@@ -20830,7 +20830,7 @@
 "pt": "salvar (resgatar)",
 "de": "retten (bergen)",
 "ru": "спасать (уцелевшее)",
-"uk": "рятувати (вцілілe)"
+"uk": "рятувати (вціліле)"
 },
 "d": {
 "tr": "Bir şeyi hasardan kurtarmak.",
@@ -21620,8 +21620,8 @@
 "es": "Grande y con mucho sitio.",
 "pt": "Grande e com muito espaço.",
 "de": "Groß mit viel Platz.",
-"ru": "Большой, с местом.",
-"uk": "Великий, з місцем."
+"ru": "Большой, в нём много места.",
+"uk": "Великий, у ньому багато місця."
 },
 "e": "🏠",
 "c": "moreEveryday"
@@ -22754,8 +22754,8 @@
 "es": "Prueba de algo bueno.",
 "pt": "Prova de algo bom.",
 "de": "Beweis für Gutes.",
-"ru": "Доказ чего-то хорошего.",
-"uk": "Доказ чогось доброго."
+"ru": "Доказательство чего-то хорошего.",
+"uk": "Свідчення чогось доброго."
 },
 "e": "🏅",
 "c": "thinking"
@@ -23267,8 +23267,8 @@
 "es": "Difícil, que nadie quiere.",
 "pt": "Difícil, que ninguém quer.",
 "de": "Schwer, niemand will es.",
-"ru": "Тяжёлый, никто не хочет.",
-"uk": "Важкий, ніхто не хоче."
+"ru": "Такой тяжёлый, что никто этого не хочет.",
+"uk": "Такий важкий, що ніхто цього не хоче."
 },
 "e": "😬",
 "c": "problems"
@@ -24150,8 +24150,8 @@
 "es": "irónico (socarrón)",
 "pt": "irónico (seco)",
 "de": "ironisch (trocken)",
-"ru": "кривой (ироничный)",
-"uk": "іронічний (кривий)"
+"ru": "ироничный (кривая усмешка)",
+"uk": "іронічний (крива усмішка)"
 },
 "d": {
 "tr": "Kuru bir şekilde komik.",
@@ -24212,8 +24212,8 @@
 "es": "Médico del corazón.",
 "pt": "Médico do coração.",
 "de": "Herzarzt.",
-"ru": "Врач по сердцу.",
-"uk": "Лікар серця."
+"ru": "Врач, лечащий сердце.",
+"uk": "Лікар, що лікує серце."
 },
 "e": "❤️",
 "c": "medical"
@@ -24239,8 +24239,8 @@
 "es": "Médico del cerebro y los nervios.",
 "pt": "Médico do cérebro e dos nervos.",
 "de": "Arzt für Nerven.",
-"ru": "Врач по нервам.",
-"uk": "Лікар нервів."
+"ru": "Врач, лечащий мозг и нервы.",
+"uk": "Лікар, що лікує мозок і нерви."
 },
 "e": "🧠",
 "c": "medical"
@@ -24266,8 +24266,8 @@
 "es": "Médico de la salud mental.",
 "pt": "Médico da saúde mental.",
 "de": "Arzt für die Psyche.",
-"ru": "Врач психического здоровья.",
-"uk": "Лікар психічного здоров'я."
+"ru": "Врач, лечащий психические расстройства.",
+"uk": "Лікар, що лікує психічні розлади."
 },
 "e": "🛋️",
 "c": "medical"
@@ -24293,8 +24293,8 @@
 "es": "Médico de la salud femenina.",
 "pt": "Médico da saúde feminina.",
 "de": "Arzt für Frauen.",
-"ru": "Женский врач.",
-"uk": "Жіночий лікар."
+"ru": "Врач по женскому здоровью.",
+"uk": "Лікар із жіночого здоров'я."
 },
 "e": "🩺",
 "c": "medical"
@@ -26237,8 +26237,8 @@
 "es": "Programa que convierte el código.",
 "pt": "Programa que converte o código.",
 "de": "Übersetzt Code.",
-"ru": "Переводит код в программу.",
-"uk": "Перетворює код на програму."
+"ru": "Программа, переводящая код в рабочее приложение.",
+"uk": "Програма, що перетворює код на робочий застосунок."
 },
 "e": "⚙️",
 "c": "tech"
@@ -26453,8 +26453,8 @@
 "es": "Programa que bloquea archivos por dinero.",
 "pt": "Programa que bloqueia ficheiros por dinheiro.",
 "de": "Sperrt Dateien gegen Geld.",
-"ru": "Блокирует файлы ради выкупа.",
-"uk": "Блокує файли заради викупу."
+"ru": "Программа, блокирующая файлы ради выкупа.",
+"uk": "Програма, що блокує файли заради викупу."
 },
 "e": "💰",
 "c": "tech"
@@ -26669,8 +26669,8 @@
 "es": "Aparato que detecta luz o movimiento.",
 "pt": "Aparelho que deteta luz ou movimento.",
 "de": "Erkennt Licht oder Bewegung.",
-"ru": "Улавливает свет или движение.",
-"uk": "Вловлює світло чи рух."
+"ru": "Устройство, улавливающее тепло, свет или движение.",
+"uk": "Пристрій, що вловлює тепло, світло чи рух."
 },
 "e": "📡",
 "c": "tech"
@@ -26723,8 +26723,8 @@
 "es": "Programa que responde a la voz.",
 "pt": "Programa que responde à voz.",
 "de": "Reagiert auf Sprache.",
-"ru": "Отвечает на голосовые команды.",
-"uk": "Відповідає на голосові команди."
+"ru": "Программа, отвечающая на голосовые команды.",
+"uk": "Програма, що відповідає на голосові команди."
 },
 "e": "🗣️",
 "c": "tech"
