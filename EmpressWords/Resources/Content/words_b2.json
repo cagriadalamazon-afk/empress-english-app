@@ -35071,5 +35071,2840 @@
 },
 "e": "🔮",
 "c": "describing"
+},
+{
+"id": "b2-preferable",
+"w": "preferable",
+"ipa": "ˈprɛf.ər.ə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Better or more suitable.",
+"ex": "A train is preferable to a bus.",
+"m": {
+"tr": "tercih edilir",
+"es": "preferible",
+"pt": "preferível",
+"de": "vorzuziehen",
+"ru": "предпочтительный",
+"uk": "бажаніший"
+},
+"d": {
+"tr": "Daha iyi ya da uygun.",
+"es": "Mejor o más adecuado.",
+"pt": "Melhor ou mais adequado.",
+"de": "Besser geeignet.",
+"ru": "Более подходящий.",
+"uk": "Більш підхожий."
+},
+"e": "👍",
+"c": "thinking"
+},
+{
+"id": "b2-prehistoric",
+"w": "prehistoric",
+"ipa": "ˌpri.hɪˈstɔr.ɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "From the time before history was written.",
+"ex": "We saw prehistoric cave paintings.",
+"m": {
+"tr": "tarih öncesi",
+"es": "prehistórico",
+"pt": "pré-histórico",
+"de": "prähistorisch",
+"ru": "доисторический",
+"uk": "доісторичний"
+},
+"d": {
+"tr": "Tarih yazılmadan önceki zamandan.",
+"es": "De antes de la historia escrita.",
+"pt": "De antes da história escrita.",
+"de": "Aus der Urzeit.",
+"ru": "Из времён до письменности.",
+"uk": "Із часів до писемності."
+},
+"e": "🦣",
+"c": "college"
+},
+{
+"id": "b2-preliminary",
+"w": "preliminary",
+"ipa": "prɪˈlɪm.ə.nɛr.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Coming before the main part.",
+"ex": "These are preliminary results.",
+"m": {
+"tr": "ön, hazırlık",
+"es": "preliminar",
+"pt": "preliminar",
+"de": "vorläufig",
+"ru": "предварительный",
+"uk": "попередній"
+},
+"d": {
+"tr": "Ana kısımdan önce gelen.",
+"es": "Que va antes de lo principal.",
+"pt": "Que vem antes do principal.",
+"de": "Vor dem Hauptteil.",
+"ru": "Идущий до основной части.",
+"uk": "Що йде до основної частини."
+},
+"e": "🔰",
+"c": "work"
+},
+{
+"id": "b2-prescribe",
+"w": "prescribe",
+"ipa": "prɪˈskraɪb",
+"pos": "v",
+"lvl": "B2",
+"def": "When a doctor says what medicine to take.",
+"ex": "The doctor prescribed a cream.",
+"m": {
+"tr": "reçete yazmak",
+"es": "recetar",
+"pt": "receitar",
+"de": "verschreiben",
+"ru": "выписывать (лекарство)",
+"uk": "виписувати (ліки)"
+},
+"d": {
+"tr": "Doktorun hangi ilacın alınacağını söylemesi.",
+"es": "Cuando el médico indica un medicamento.",
+"pt": "Quando o médico indica um medicamento.",
+"de": "Medikament verordnen.",
+"ru": "Назначать лекарство.",
+"uk": "Призначати ліки."
+},
+"e": "💊",
+"c": "support"
+},
+{
+"id": "b2-presenter",
+"w": "presenter",
+"ipa": "prɪˈzɛn.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who presents a TV or radio show.",
+"ex": "She is a TV presenter.",
+"m": {
+"tr": "sunucu",
+"es": "presentador",
+"pt": "apresentador",
+"de": "Moderator (TV)",
+"ru": "ведущий (ТВ)",
+"uk": "телеведучий"
+},
+"d": {
+"tr": "TV ya da radyo programı sunan kişi.",
+"es": "Persona que presenta un programa.",
+"pt": "Pessoa que apresenta um programa.",
+"de": "Wer eine Sendung führt.",
+"ru": "Тот, кто ведёт передачу.",
+"uk": "Той, хто веде передачу."
+},
+"e": "🎙️",
+"c": "work"
+},
+{
+"id": "b2-presidential",
+"w": "presidential",
+"ipa": "ˌprɛz.ɪˈdɛn.ʃəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "About a president.",
+"ex": "The presidential election is next year.",
+"m": {
+"tr": "başkanlık (ile ilgili)",
+"es": "presidencial",
+"pt": "presidencial",
+"de": "Präsidentschafts-",
+"ru": "президентский",
+"uk": "президентський"
+},
+"d": {
+"tr": "Bir başkanla ilgili.",
+"es": "Relacionado con el presidente.",
+"pt": "Relacionado com o presidente.",
+"de": "Den Präsidenten betreffend.",
+"ru": "Связанный с президентом.",
+"uk": "Пов'язаний із президентом."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b2-prevail",
+"w": "prevail",
+"ipa": "prɪˈveɪl",
+"pos": "v",
+"lvl": "B2",
+"def": "To win in the end, or to be common.",
+"ex": "Justice will prevail.",
+"m": {
+"tr": "galip gelmek, hâkim olmak",
+"es": "prevalecer",
+"pt": "prevalecer",
+"de": "sich durchsetzen",
+"ru": "одерживать верх",
+"uk": "переважати"
+},
+"d": {
+"tr": "Sonunda kazanmak ya da yaygın olmak.",
+"es": "Ganar al final o predominar.",
+"pt": "Vencer no fim ou predominar.",
+"de": "Am Ende gewinnen.",
+"ru": "В итоге побеждать.",
+"uk": "Зрештою перемагати."
+},
+"e": "🏆",
+"c": "goals"
+},
+{
+"id": "b2-prevention",
+"w": "prevention",
+"ipa": "prɪˈvɛn.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Stopping something bad before it happens.",
+"ex": "Prevention is better than cure.",
+"m": {
+"tr": "önleme",
+"es": "prevención",
+"pt": "prevenção",
+"de": "Vorbeugung",
+"ru": "профилактика",
+"uk": "запобігання"
+},
+"d": {
+"tr": "Kötü bir şeyi olmadan durdurma.",
+"es": "Evitar algo malo antes de que pase.",
+"pt": "Evitar algo mau antes de acontecer.",
+"de": "Schlimmes verhindern.",
+"ru": "Недопущение беды.",
+"uk": "Недопущення біди."
+},
+"e": "🛡️",
+"c": "support"
+},
+{
+"id": "b2-priceless",
+"w": "priceless",
+"ipa": "ˈpraɪs.ləs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Extremely valuable.",
+"ex": "The painting is priceless.",
+"m": {
+"tr": "paha biçilmez",
+"es": "de valor incalculable",
+"pt": "inestimável",
+"de": "unbezahlbar",
+"ru": "бесценный",
+"uk": "безцінний"
+},
+"d": {
+"tr": "Son derece değerli.",
+"es": "De muchísimo valor.",
+"pt": "De muitíssimo valor.",
+"de": "Unschätzbar wertvoll.",
+"ru": "Очень ценный.",
+"uk": "Дуже цінний."
+},
+"e": "💎",
+"c": "describing"
+},
+{
+"id": "b2-primary",
+"w": "primary",
+"ipa": "ˈpraɪ.mɛr.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Most important, or first.",
+"ex": "Safety is our primary concern.",
+"m": {
+"tr": "birincil, temel",
+"es": "principal (primario)",
+"pt": "primário (principal)",
+"de": "hauptsächlich (primär)",
+"ru": "первичный, основной",
+"uk": "первинний, основний"
+},
+"d": {
+"tr": "En önemli ya da ilk.",
+"es": "El más importante o primero.",
+"pt": "O mais importante ou primeiro.",
+"de": "Wichtigster oder erster.",
+"ru": "Главный или первый.",
+"uk": "Головний або перший."
+},
+"e": "1️⃣",
+"c": "thinking"
+},
+{
+"id": "b2-prime",
+"w": "prime",
+"ipa": "praɪm",
+"pos": "adj",
+"lvl": "B2",
+"def": "Main, or best.",
+"ex": "It's a prime location.",
+"m": {
+"tr": "başlıca, en iyi",
+"es": "de primera, principal",
+"pt": "de primeira, principal",
+"de": "erstklassig",
+"ru": "лучший, главный",
+"uk": "найкращий, головний"
+},
+"d": {
+"tr": "Ana ya da en iyi.",
+"es": "Principal o de lo mejor.",
+"pt": "Principal ou do melhor.",
+"de": "Haupt- oder bester.",
+"ru": "Основной или лучший.",
+"uk": "Основний або найкращий."
+},
+"e": "⭐",
+"c": "thinking"
+},
+{
+"id": "b2-prime-minister",
+"w": "prime minister",
+"ipa": "ˌpraɪm ˈmɪn.ə.stər",
+"pos": "n",
+"lvl": "B2",
+"def": "The leader of the government in some countries.",
+"ex": "The prime minister gave a speech.",
+"m": {
+"tr": "başbakan",
+"es": "primer ministro",
+"pt": "primeiro-ministro",
+"de": "Premierminister",
+"ru": "премьер-министр",
+"uk": "прем'єр-міністр"
+},
+"d": {
+"tr": "Bazı ülkelerde hükümetin başı.",
+"es": "Jefe del gobierno en algunos países.",
+"pt": "Chefe do governo em alguns países.",
+"de": "Regierungschef in manchen Ländern.",
+"ru": "Глава правительства.",
+"uk": "Голова уряду."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b2-prior",
+"w": "prior",
+"ipa": "ˈpraɪ.ər",
+"pos": "adj",
+"lvl": "B2",
+"def": "Before.",
+"ex": "Do you have any prior experience?",
+"m": {
+"tr": "önceki",
+"es": "previo",
+"pt": "prévio",
+"de": "vorherig (früher)",
+"ru": "предшествующий",
+"uk": "попередній (раніший)"
+},
+"d": {
+"tr": "Daha önce olan.",
+"es": "Que fue antes.",
+"pt": "Que foi antes.",
+"de": "Davor gewesen.",
+"ru": "Бывший ранее.",
+"uk": "Що був раніше."
+},
+"e": "⏮️",
+"c": "time"
+},
+{
+"id": "b2-privilege",
+"w": "privilege",
+"ipa": "ˈprɪv.əl.ɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "A special right or advantage.",
+"ex": "It's a privilege to meet you.",
+"m": {
+"tr": "ayrıcalık",
+"es": "privilegio",
+"pt": "privilégio",
+"de": "Privileg",
+"ru": "привилегия",
+"uk": "привілей"
+},
+"d": {
+"tr": "Özel bir hak ya da avantaj.",
+"es": "Derecho o ventaja especial.",
+"pt": "Direito ou vantagem especial.",
+"de": "Besonderes Recht.",
+"ru": "Особое право.",
+"uk": "Особливе право."
+},
+"e": "👑",
+"c": "people"
+},
+{
+"id": "b2-probable",
+"w": "probable",
+"ipa": "ˈprɑb.ə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Likely to happen.",
+"ex": "The probable cause is a fire.",
+"m": {
+"tr": "olası",
+"es": "probable",
+"pt": "provável (adj.)",
+"de": "wahrscheinlich (Adjektiv)",
+"ru": "вероятный (возможный)",
+"uk": "імовірний"
+},
+"d": {
+"tr": "Olması muhtemel.",
+"es": "Que seguramente pasará.",
+"pt": "Que provavelmente acontecerá.",
+"de": "Wird wohl passieren.",
+"ru": "Скорее всего произойдёт.",
+"uk": "Найімовірніше станеться."
+},
+"e": "🎲",
+"c": "thinking"
+},
+{
+"id": "b2-probe",
+"w": "probe",
+"ipa": "proʊb",
+"pos": "v",
+"lvl": "B2",
+"def": "To examine or ask questions carefully.",
+"ex": "The police probed the case.",
+"m": {
+"tr": "araştırmak (derinlemesine)",
+"es": "indagar",
+"pt": "sondar",
+"de": "untersuchen (sondieren)",
+"ru": "исследовать (зондировать)",
+"uk": "досліджувати (зондувати)"
+},
+"d": {
+"tr": "Dikkatle incelemek ya da sormak.",
+"es": "Examinar a fondo.",
+"pt": "Examinar a fundo.",
+"de": "Genau untersuchen.",
+"ru": "Тщательно исследовать.",
+"uk": "Ретельно досліджувати."
+},
+"e": "🔍",
+"c": "problems"
+},
+{
+"id": "b2-profit",
+"w": "profit",
+"ipa": "ˈprɑf.ɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "Money you make after costs.",
+"ex": "The shop made a profit.",
+"m": {
+"tr": "kâr",
+"es": "beneficio, ganancia",
+"pt": "lucro",
+"de": "Gewinn",
+"ru": "прибыль",
+"uk": "прибуток"
+},
+"d": {
+"tr": "Masraflardan sonra kazanılan para.",
+"es": "Dinero ganado tras los gastos.",
+"pt": "Dinheiro ganho após os custos.",
+"de": "Geld nach Abzug der Kosten.",
+"ru": "Деньги после вычета расходов.",
+"uk": "Гроші після вирахування витрат."
+},
+"e": "💰",
+"c": "bank"
+},
+{
+"id": "b2-profitable",
+"w": "profitable",
+"ipa": "ˈprɑf.ɪ.tə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Making money.",
+"ex": "It's a profitable business.",
+"m": {
+"tr": "kârlı",
+"es": "rentable",
+"pt": "lucrativo",
+"de": "profitabel",
+"ru": "прибыльный",
+"uk": "прибутковий"
+},
+"d": {
+"tr": "Para kazandıran.",
+"es": "Que da dinero.",
+"pt": "Que dá dinheiro.",
+"de": "Bringt Geld.",
+"ru": "Приносящий доход.",
+"uk": "Що приносить дохід."
+},
+"e": "📈",
+"c": "bank"
+},
+{
+"id": "b2-programming",
+"w": "programming",
+"ipa": "ˈproʊ.ɡræm.ɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Writing computer programs.",
+"ex": "He is learning programming.",
+"m": {
+"tr": "programlama",
+"es": "programación",
+"pt": "programação",
+"de": "Programmierung",
+"ru": "программирование",
+"uk": "програмування"
+},
+"d": {
+"tr": "Bilgisayar programı yazma.",
+"es": "Escribir programas de ordenador.",
+"pt": "Escrever programas de computador.",
+"de": "Computerprogramme schreiben.",
+"ru": "Написание компьютерных программ.",
+"uk": "Написання комп'ютерних програм."
+},
+"e": "💻",
+"c": "support"
+},
+{
+"id": "b2-prompt",
+"w": "prompt",
+"ipa": "prɑmpt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Quick, done without delay.",
+"ex": "Thanks for your prompt reply.",
+"m": {
+"tr": "hızlı, dakik",
+"es": "rápido (pronto)",
+"pt": "pronto (rápido)",
+"de": "prompt",
+"ru": "оперативный",
+"uk": "оперативний"
+},
+"d": {
+"tr": "Hızlı, gecikmeden yapılan.",
+"es": "Hecho sin demora.",
+"pt": "Feito sem demora.",
+"de": "Ohne Verzögerung.",
+"ru": "Сделанный без промедления.",
+"uk": "Зроблений без зволікання."
+},
+"e": "⏱️",
+"c": "time"
+},
+{
+"id": "b2-prohibit",
+"w": "prohibit",
+"ipa": "proʊˈhɪb.ɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To officially not allow.",
+"ex": "Smoking is prohibited.",
+"m": {
+"tr": "men etmek (resmî olarak)",
+"es": "vedar oficialmente",
+"pt": "proibir (oficialmente)",
+"de": "untersagen",
+"ru": "запрещать (законом)",
+"uk": "забороняти (законом)"
+},
+"d": {
+"tr": "Resmen izin vermemek.",
+"es": "No permitir oficialmente.",
+"pt": "Não permitir oficialmente.",
+"de": "Offiziell verbieten.",
+"ru": "Запрещать по закону.",
+"uk": "Забороняти за законом."
+},
+"e": "⛔",
+"c": "townServices"
+},
+{
+"id": "b2-prospect",
+"w": "prospect",
+"ipa": "ˈprɑs.pɛkt",
+"pos": "n",
+"lvl": "B2",
+"def": "A chance that something will happen.",
+"ex": "The job has good prospects.",
+"m": {
+"tr": "olasılık, gelecek",
+"es": "perspectiva, posibilidad",
+"pt": "perspetiva, possibilidade",
+"de": "Aussicht",
+"ru": "перспектива",
+"uk": "перспектива"
+},
+"d": {
+"tr": "Bir şeyin olma şansı.",
+"es": "Posibilidad de algo futuro.",
+"pt": "Possibilidade de algo futuro.",
+"de": "Aussicht auf etwas.",
+"ru": "Вероятность будущего.",
+"uk": "Імовірність майбутнього."
+},
+"e": "🔭",
+"c": "goals"
+},
+{
+"id": "b2-prosper",
+"w": "prosper",
+"ipa": "ˈprɑs.pər",
+"pos": "v",
+"lvl": "B2",
+"def": "To be successful, often with money.",
+"ex": "The business prospered.",
+"m": {
+"tr": "gelişmek, refaha ermek",
+"es": "prosperar",
+"pt": "prosperar",
+"de": "florieren",
+"ru": "процветать",
+"uk": "процвітати"
+},
+"d": {
+"tr": "Çoğu zaman parayla başarılı olmak.",
+"es": "Tener éxito y crecer.",
+"pt": "Ter sucesso e crescer.",
+"de": "Erfolgreich sein.",
+"ru": "Успешно развиваться.",
+"uk": "Успішно розвиватися."
+},
+"e": "🌱",
+"c": "bank"
+},
+{
+"id": "b2-proven",
+"w": "proven",
+"ipa": "ˈpru.vən",
+"pos": "adj",
+"lvl": "B2",
+"def": "Shown to be true.",
+"ex": "It's a proven method.",
+"m": {
+"tr": "kanıtlanmış",
+"es": "probado (demostrado)",
+"pt": "comprovado",
+"de": "bewährt",
+"ru": "проверенный",
+"uk": "перевірений"
+},
+"d": {
+"tr": "Doğru olduğu gösterilmiş.",
+"es": "Que se ha demostrado.",
+"pt": "Que foi demonstrado.",
+"de": "Als wahr gezeigt.",
+"ru": "Подтверждённый.",
+"uk": "Підтверджений."
+},
+"e": "✅",
+"c": "thinking"
+},
+{
+"id": "b2-prose",
+"w": "prose",
+"ipa": "proʊz",
+"pos": "n",
+"lvl": "B2",
+"def": "Normal writing, not poetry.",
+"ex": "She writes beautiful prose.",
+"m": {
+"tr": "düzyazı",
+"es": "prosa",
+"pt": "prosa",
+"de": "Prosa",
+"ru": "проза",
+"uk": "проза"
+},
+"d": {
+"tr": "Şiir olmayan normal yazı.",
+"es": "Escritura que no es poesía.",
+"pt": "Escrita que não é poesia.",
+"de": "Text, kein Gedicht.",
+"ru": "Текст не в стихах.",
+"uk": "Текст не у віршах."
+},
+"e": "📄",
+"c": "college"
+},
+{
+"id": "b2-provision",
+"w": "provision",
+"ipa": "prəˈvɪʒ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Giving something, or a part of a law.",
+"ex": "The provision of health care is important.",
+"m": {
+"tr": "sağlama, hüküm",
+"es": "provisión, disposición",
+"pt": "provisão, disposição",
+"de": "Bereitstellung",
+"ru": "предоставление, положение",
+"uk": "надання, положення"
+},
+"d": {
+"tr": "Bir şey sağlama ya da yasa maddesi.",
+"es": "Acción de proveer o parte de una ley.",
+"pt": "Ação de fornecer ou parte de uma lei.",
+"de": "Das Bereitstellen.",
+"ru": "Обеспечение чем-то.",
+"uk": "Забезпечення чимось."
+},
+"e": "📦",
+"c": "townServices"
+},
+{
+"id": "b2-proximity",
+"w": "proximity",
+"ipa": "prɑkˈsɪm.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Being near.",
+"ex": "The hotel is in close proximity to the beach.",
+"m": {
+"tr": "yakınlık",
+"es": "proximidad",
+"pt": "proximidade",
+"de": "Nähe",
+"ru": "близость",
+"uk": "близькість"
+},
+"d": {
+"tr": "Yakın olma.",
+"es": "Estar cerca.",
+"pt": "Estar perto.",
+"de": "Das Nahsein.",
+"ru": "Нахождение рядом.",
+"uk": "Перебування поруч."
+},
+"e": "📍",
+"c": "describing"
+},
+{
+"id": "b2-psychology",
+"w": "psychology",
+"ipa": "saɪˈkɑl.ə.dʒi",
+"pos": "n",
+"lvl": "B2",
+"def": "The study of the mind.",
+"ex": "She studies psychology.",
+"m": {
+"tr": "psikoloji",
+"es": "psicología",
+"pt": "psicologia",
+"de": "Psychologie",
+"ru": "психология",
+"uk": "психологія"
+},
+"d": {
+"tr": "Zihin bilimi.",
+"es": "Ciencia de la mente.",
+"pt": "Ciência da mente.",
+"de": "Lehre vom Geist.",
+"ru": "Наука о психике.",
+"uk": "Наука про психіку."
+},
+"e": "🧠",
+"c": "college"
+},
+{
+"id": "b2-publication",
+"w": "publication",
+"ipa": "ˌpʌb.lɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A book or magazine, or printing it.",
+"ex": "It's a weekly publication.",
+"m": {
+"tr": "yayın",
+"es": "publicación",
+"pt": "publicação",
+"de": "Veröffentlichung",
+"ru": "публикация, издание",
+"uk": "публікація, видання"
+},
+"d": {
+"tr": "Kitap ya da dergi veya basma.",
+"es": "Libro o revista impresa.",
+"pt": "Livro ou revista impressa.",
+"de": "Buch oder Zeitschrift.",
+"ru": "Книга или журнал.",
+"uk": "Книжка або журнал."
+},
+"e": "📰",
+"c": "work"
+},
+{
+"id": "b2-publicity",
+"w": "publicity",
+"ipa": "pʌbˈlɪs.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Attention from the media.",
+"ex": "The film got a lot of publicity.",
+"m": {
+"tr": "tanıtım, reklam",
+"es": "publicidad (difusión)",
+"pt": "publicidade (divulgação)",
+"de": "Publicity",
+"ru": "огласка, реклама",
+"uk": "розголос, реклама"
+},
+"d": {
+"tr": "Medyanın ilgisi.",
+"es": "Atención de los medios.",
+"pt": "Atenção dos meios.",
+"de": "Medienaufmerksamkeit.",
+"ru": "Внимание прессы.",
+"uk": "Увага преси."
+},
+"e": "📣",
+"c": "work"
+},
+{
+"id": "b2-publicize",
+"w": "publicize",
+"ipa": "ˈpʌb.lɪ.saɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To tell many people about something.",
+"ex": "They publicized the event online.",
+"m": {
+"tr": "duyurmak (tanıtmak)",
+"es": "difundir",
+"pt": "divulgar",
+"de": "bekannt machen",
+"ru": "рекламировать (огласить)",
+"uk": "оприлюднювати"
+},
+"d": {
+"tr": "Bir şeyi birçok kişiye duyurmak.",
+"es": "Dar a conocer a mucha gente.",
+"pt": "Dar a conhecer a muita gente.",
+"de": "Vielen bekannt machen.",
+"ru": "Делать известным многим.",
+"uk": "Робити відомим багатьом."
+},
+"e": "📢",
+"c": "work"
+},
+{
+"id": "b2-pulse",
+"w": "pulse",
+"ipa": "pʌls",
+"pos": "n",
+"lvl": "B2",
+"def": "The beat of your heart you can feel.",
+"ex": "The nurse checked my pulse.",
+"m": {
+"tr": "nabız",
+"es": "pulso",
+"pt": "pulso",
+"de": "Puls",
+"ru": "пульс",
+"uk": "пульс"
+},
+"d": {
+"tr": "Hissedilebilen kalp atışı.",
+"es": "Latido del corazón que se siente.",
+"pt": "Batida do coração que se sente.",
+"de": "Spürbarer Herzschlag.",
+"ru": "Ощутимое биение сердца.",
+"uk": "Відчутне биття серця."
+},
+"e": "💓",
+"c": "support"
+},
+{
+"id": "b2-pumpkin",
+"w": "pumpkin",
+"ipa": "ˈpʌmp.kɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A large round orange vegetable.",
+"ex": "We made pumpkin soup.",
+"m": {
+"tr": "bal kabağı",
+"es": "calabaza",
+"pt": "abóbora",
+"de": "Kürbis",
+"ru": "тыква",
+"uk": "гарбуз"
+},
+"d": {
+"tr": "Büyük yuvarlak turuncu sebze.",
+"es": "Verdura grande redonda y naranja.",
+"pt": "Legume grande redondo e laranja.",
+"de": "Großes rundes orangefarbenes Gemüse.",
+"ru": "Крупный круглый оранжевый овощ.",
+"uk": "Великий круглий помаранчевий овоч."
+},
+"e": "🎃",
+"c": "food"
+},
+{
+"id": "b2-punch",
+"w": "punch",
+"ipa": "pʌntʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To hit with your closed hand.",
+"ex": "He punched the wall.",
+"m": {
+"tr": "yumruk atmak",
+"es": "dar un puñetazo",
+"pt": "dar um murro",
+"de": "boxen (schlagen)",
+"ru": "ударить кулаком",
+"uk": "вдарити кулаком"
+},
+"d": {
+"tr": "Kapalı elle vurmak.",
+"es": "Golpear con el puño.",
+"pt": "Bater com o punho.",
+"de": "Mit der Faust schlagen.",
+"ru": "Бить кулаком.",
+"uk": "Бити кулаком."
+},
+"e": "👊",
+"c": "people"
+},
+{
+"id": "b2-punctuality",
+"w": "punctuality",
+"ipa": "ˌpʌŋk.tʃuˈæl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Being on time.",
+"ex": "Punctuality is important here.",
+"m": {
+"tr": "dakiklik",
+"es": "puntualidad",
+"pt": "pontualidade",
+"de": "Pünktlichkeit",
+"ru": "пунктуальность",
+"uk": "пунктуальність"
+},
+"d": {
+"tr": "Zamanında olma.",
+"es": "Llegar a la hora.",
+"pt": "Chegar à hora.",
+"de": "Rechtzeitigkeit.",
+"ru": "Приход вовремя.",
+"uk": "Прихід вчасно."
+},
+"e": "⏰",
+"c": "work"
+},
+{
+"id": "b2-purchase",
+"w": "purchase",
+"ipa": "ˈpɜr.tʃəs",
+"pos": "n",
+"lvl": "B2",
+"def": "Something you buy, or buying.",
+"ex": "Keep the receipt of your purchase.",
+"m": {
+"tr": "satın alım",
+"es": "compra",
+"pt": "compra",
+"de": "Kauf",
+"ru": "покупка",
+"uk": "покупка"
+},
+"d": {
+"tr": "Satın aldığın şey ya da satın alma.",
+"es": "Lo que compras.",
+"pt": "O que compras.",
+"de": "Das Gekaufte.",
+"ru": "Купленная вещь.",
+"uk": "Куплена річ."
+},
+"e": "🛒",
+"c": "bills"
+},
+{
+"id": "b2-pursuit",
+"w": "pursuit",
+"ipa": "pərˈsut",
+"pos": "n",
+"lvl": "B2",
+"def": "Trying to get something, or an activity.",
+"ex": "They moved in pursuit of a better life.",
+"m": {
+"tr": "peşinde koşma, uğraş",
+"es": "búsqueda (persecución)",
+"pt": "busca (perseguição)",
+"de": "Streben, Verfolgung",
+"ru": "погоня, стремление",
+"uk": "гонитва, прагнення"
+},
+"d": {
+"tr": "Bir şeyi elde etmeye çalışma.",
+"es": "Intento de conseguir algo.",
+"pt": "Tentativa de conseguir algo.",
+"de": "Streben nach etwas.",
+"ru": "Стремление к цели.",
+"uk": "Прагнення до мети."
+},
+"e": "🏃",
+"c": "goals"
+},
+{
+"id": "b2-puzzled",
+"w": "puzzled",
+"ipa": "ˈpʌz.əld",
+"pos": "adj",
+"lvl": "B2",
+"def": "Confused.",
+"ex": "She looked puzzled.",
+"m": {
+"tr": "şaşkın (kafası karışık)",
+"es": "perplejo",
+"pt": "intrigado",
+"de": "verdutzt",
+"ru": "озадаченный",
+"uk": "спантеличений"
+},
+"d": {
+"tr": "Kafası karışmış.",
+"es": "Que no entiende algo.",
+"pt": "Que não percebe algo.",
+"de": "Verwirrt.",
+"ru": "Сбитый с толку.",
+"uk": "Збитий з пантелику."
+},
+"e": "🤔",
+"c": "feelings"
+},
+{
+"id": "b2-qualification",
+"w": "qualification",
+"ipa": "ˌkwɑl.ə.fɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "An official record that shows you have a skill.",
+"ex": "What qualifications do you have?",
+"m": {
+"tr": "nitelik, yeterlilik belgesi",
+"es": "titulación",
+"pt": "qualificação",
+"de": "Qualifikation",
+"ru": "квалификация",
+"uk": "кваліфікація"
+},
+"d": {
+"tr": "Bir beceriye sahip olduğunu gösteren belge.",
+"es": "Título que acredita una habilidad.",
+"pt": "Título que comprova uma habilidade.",
+"de": "Nachweis einer Fähigkeit.",
+"ru": "Документ об умениях.",
+"uk": "Документ про вміння."
+},
+"e": "🎓",
+"c": "work"
+},
+{
+"id": "b2-quarrel",
+"w": "quarrel",
+"ipa": "ˈkwɔr.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "An angry argument.",
+"ex": "They had a quarrel about money.",
+"m": {
+"tr": "kavga (sözlü)",
+"es": "riña",
+"pt": "briga (discussão)",
+"de": "Streit (Zank)",
+"ru": "ссора",
+"uk": "сварка"
+},
+"d": {
+"tr": "Öfkeli tartışma.",
+"es": "Discusión con enfado.",
+"pt": "Discussão com zanga.",
+"de": "Wütender Streit.",
+"ru": "Сердитый спор.",
+"uk": "Сердита суперечка."
+},
+"e": "🗯️",
+"c": "people"
+},
+{
+"id": "b2-query",
+"w": "query",
+"ipa": "ˈkwɪr.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A question.",
+"ex": "Do you have any queries?",
+"m": {
+"tr": "soru (sorgu)",
+"es": "consulta (pregunta)",
+"pt": "dúvida (pergunta)",
+"de": "Frage (Anfrage)",
+"ru": "вопрос (запрос)",
+"uk": "запитання (запит)"
+},
+"d": {
+"tr": "Bir soru.",
+"es": "Pregunta concreta.",
+"pt": "Pergunta concreta.",
+"de": "Eine Frage.",
+"ru": "Вопрос по делу.",
+"uk": "Питання по справі."
+},
+"e": "❓",
+"c": "work"
+},
+{
+"id": "b2-quotation",
+"w": "quotation",
+"ipa": "kwoʊˈteɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Words from a book or speech, or a price.",
+"ex": "This is a quotation from Shakespeare.",
+"m": {
+"tr": "alıntı, fiyat teklifi",
+"es": "cita, presupuesto",
+"pt": "citação, orçamento",
+"de": "Zitat, Kostenvoranschlag",
+"ru": "цитата, расценка",
+"uk": "цитата, кошторис"
+},
+"d": {
+"tr": "Kitaptan sözler ya da fiyat.",
+"es": "Frase de un libro o precio.",
+"pt": "Frase de um livro ou preço.",
+"de": "Zitat oder Angebot.",
+"ru": "Цитата или цена.",
+"uk": "Цитата або ціна."
+},
+"e": "❝",
+"c": "college"
+},
+{
+"id": "b2-rack",
+"w": "rack",
+"ipa": "ræk",
+"pos": "n",
+"lvl": "B2",
+"def": "A frame for holding things.",
+"ex": "Put your bag on the rack.",
+"m": {
+"tr": "raf, askılık",
+"es": "estante, rejilla",
+"pt": "prateleira, suporte",
+"de": "Ständer, Gestell",
+"ru": "стойка, полка",
+"uk": "стійка, полиця"
+},
+"d": {
+"tr": "Bir şeyleri tutmak için çerçeve.",
+"es": "Estructura para colocar cosas.",
+"pt": "Estrutura para pôr coisas.",
+"de": "Gestell zum Ablegen.",
+"ru": "Конструкция для вещей.",
+"uk": "Конструкція для речей."
+},
+"e": "🗄️",
+"c": "apartment"
+},
+{
+"id": "b2-radar",
+"w": "radar",
+"ipa": "ˈreɪ.dɑr",
+"pos": "n",
+"lvl": "B2",
+"def": "A system that finds objects using radio waves.",
+"ex": "The plane was on the radar.",
+"m": {
+"tr": "radar",
+"es": "radar",
+"pt": "radar",
+"de": "Radar",
+"ru": "радар",
+"uk": "радар"
+},
+"d": {
+"tr": "Radyo dalgalarıyla nesne bulan sistem.",
+"es": "Sistema que detecta objetos.",
+"pt": "Sistema que deteta objetos.",
+"de": "System zur Ortung.",
+"ru": "Система обнаружения объектов.",
+"uk": "Система виявлення об'єктів."
+},
+"e": "📡",
+"c": "license"
+},
+{
+"id": "b2-radical",
+"w": "radical",
+"ipa": "ˈræd.ɪ.kəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very big, or very different from normal.",
+"ex": "We need radical changes.",
+"m": {
+"tr": "köklü, radikal",
+"es": "radical",
+"pt": "radical",
+"de": "radikal",
+"ru": "радикальный",
+"uk": "радикальний"
+},
+"d": {
+"tr": "Çok büyük ya da normalden çok farklı.",
+"es": "Muy grande o muy distinto.",
+"pt": "Muito grande ou muito diferente.",
+"de": "Sehr groß oder anders.",
+"ru": "Коренной, крайний.",
+"uk": "Корінний, крайній."
+},
+"e": "⚡",
+"c": "thinking"
+},
+{
+"id": "b2-rag",
+"w": "rag",
+"ipa": "ræɡ",
+"pos": "n",
+"lvl": "B2",
+"def": "An old piece of cloth.",
+"ex": "Clean the table with a rag.",
+"m": {
+"tr": "bez parçası",
+"es": "trapo",
+"pt": "trapo",
+"de": "Lappen",
+"ru": "тряпка",
+"uk": "ганчірка"
+},
+"d": {
+"tr": "Eski bez parçası.",
+"es": "Trozo de tela vieja.",
+"pt": "Bocado de pano velho.",
+"de": "Altes Tuch.",
+"ru": "Кусок старой ткани.",
+"uk": "Шматок старої тканини."
+},
+"e": "🧽",
+"c": "apartment"
+},
+{
+"id": "b2-rally",
+"w": "rally",
+"ipa": "ˈræl.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A big public meeting, or a car race.",
+"ex": "They held a rally in the square.",
+"m": {
+"tr": "miting, ralli",
+"es": "mitin, rally",
+"pt": "comício, rali",
+"de": "Kundgebung, Rallye",
+"ru": "митинг, ралли",
+"uk": "мітинг, ралі"
+},
+"d": {
+"tr": "Büyük halk toplantısı ya da araba yarışı.",
+"es": "Reunión pública grande o carrera.",
+"pt": "Reunião pública grande ou corrida.",
+"de": "Große Versammlung.",
+"ru": "Массовое собрание.",
+"uk": "Масове зібрання."
+},
+"e": "📣",
+"c": "townServices"
+},
+{
+"id": "b2-ramp",
+"w": "ramp",
+"ipa": "ræmp",
+"pos": "n",
+"lvl": "B2",
+"def": "A slope instead of steps.",
+"ex": "There's a wheelchair ramp.",
+"m": {
+"tr": "rampa",
+"es": "rampa",
+"pt": "rampa",
+"de": "Rampe",
+"ru": "пандус",
+"uk": "пандус"
+},
+"d": {
+"tr": "Basamak yerine eğim.",
+"es": "Pendiente en lugar de escalones.",
+"pt": "Declive em vez de degraus.",
+"de": "Schräge statt Stufen.",
+"ru": "Наклон вместо ступеней.",
+"uk": "Нахил замість сходинок."
+},
+"e": "♿",
+"c": "townServices"
+},
+{
+"id": "b2-ranger",
+"w": "ranger",
+"ipa": "ˈreɪn.dʒər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who looks after a park or forest.",
+"ex": "The park ranger showed us the way.",
+"m": {
+"tr": "korucu",
+"es": "guardabosques",
+"pt": "guarda-florestal",
+"de": "Ranger, Förster",
+"ru": "егерь, лесничий",
+"uk": "єгер, лісник"
+},
+"d": {
+"tr": "Bir parka ya da ormana bakan kişi.",
+"es": "Persona que cuida un parque.",
+"pt": "Pessoa que cuida de um parque.",
+"de": "Wer einen Park betreut.",
+"ru": "Тот, кто охраняет парк.",
+"uk": "Той, хто охороняє парк."
+},
+"e": "🌲",
+"c": "work"
+},
+{
+"id": "b2-rattle",
+"w": "rattle",
+"ipa": "ˈræt.əl",
+"pos": "v",
+"lvl": "B2",
+"def": "To make short knocking sounds.",
+"ex": "The windows rattled in the wind.",
+"m": {
+"tr": "tıkırdamak",
+"es": "traquetear",
+"pt": "chocalhar",
+"de": "klappern",
+"ru": "дребезжать",
+"uk": "деренчати"
+},
+"d": {
+"tr": "Kısa vurma sesleri çıkarmak.",
+"es": "Hacer ruidos de golpeteo.",
+"pt": "Fazer ruídos de batidas.",
+"de": "Klappernde Geräusche machen.",
+"ru": "Издавать стук.",
+"uk": "Видавати стукіт."
+},
+"e": "🎵",
+"c": "describing"
+},
+{
+"id": "b2-realization",
+"w": "realization",
+"ipa": "ˌri.ə.ləˈzeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Suddenly understanding something.",
+"ex": "The realization hit me.",
+"m": {
+"tr": "farkına varma",
+"es": "comprensión (darse cuenta)",
+"pt": "perceção (dar-se conta)",
+"de": "Erkenntnis",
+"ru": "осознание",
+"uk": "усвідомлення"
+},
+"d": {
+"tr": "Bir şeyi aniden anlama.",
+"es": "Entender algo de repente.",
+"pt": "Entender algo de repente.",
+"de": "Plötzliches Verstehen.",
+"ru": "Внезапное понимание.",
+"uk": "Раптове розуміння."
+},
+"e": "💡",
+"c": "thinking"
+},
+{
+"id": "b2-real-estate",
+"w": "real estate",
+"ipa": "ˈri.əl ɪˌsteɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "Land and buildings.",
+"ex": "He works in real estate.",
+"m": {
+"tr": "gayrimenkul",
+"es": "bienes raíces",
+"pt": "imobiliário",
+"de": "Immobilien",
+"ru": "недвижимость",
+"uk": "нерухомість"
+},
+"d": {
+"tr": "Arazi ve binalar.",
+"es": "Tierras y edificios.",
+"pt": "Terrenos e edifícios.",
+"de": "Grundstücke und Häuser.",
+"ru": "Земля и здания.",
+"uk": "Земля та будівлі."
+},
+"e": "🏘️",
+"c": "apartment"
+},
+{
+"id": "b2-rear",
+"w": "rear",
+"ipa": "rɪr",
+"pos": "n",
+"lvl": "B2",
+"def": "The back part.",
+"ex": "Get in at the rear of the bus.",
+"m": {
+"tr": "arka (kısım)",
+"es": "parte trasera",
+"pt": "traseira",
+"de": "Rückseite (Heck)",
+"ru": "задняя часть",
+"uk": "задня частина"
+},
+"d": {
+"tr": "Arka kısım.",
+"es": "La parte de atrás.",
+"pt": "A parte de trás.",
+"de": "Der hintere Teil.",
+"ru": "Тыльная сторона.",
+"uk": "Тильна сторона."
+},
+"e": "🔙",
+"c": "license"
+},
+{
+"id": "b2-rebel",
+"w": "rebel",
+"ipa": "ˈrɛb.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who fights against rules or a government.",
+"ex": "He was a rebel as a teenager.",
+"m": {
+"tr": "asi",
+"es": "rebelde",
+"pt": "rebelde",
+"de": "Rebell",
+"ru": "бунтарь",
+"uk": "бунтар"
+},
+"d": {
+"tr": "Kurallara ya da hükümete karşı çıkan kişi.",
+"es": "Persona que lucha contra las normas.",
+"pt": "Pessoa que luta contra as regras.",
+"de": "Wer sich auflehnt.",
+"ru": "Тот, кто восстаёт.",
+"uk": "Той, хто повстає."
+},
+"e": "✊",
+"c": "people"
+},
+{
+"id": "b2-rebellious",
+"w": "rebellious",
+"ipa": "rɪˈbɛl.jəs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not wanting to obey.",
+"ex": "She was a rebellious teen.",
+"m": {
+"tr": "isyankâr",
+"es": "rebelde (adj.)",
+"pt": "rebelde (adj.)",
+"de": "rebellisch",
+"ru": "непокорный",
+"uk": "непокірний"
+},
+"d": {
+"tr": "İtaat etmek istemeyen.",
+"es": "Que no quiere obedecer.",
+"pt": "Que não quer obedecer.",
+"de": "Will nicht gehorchen.",
+"ru": "Не желающий подчиняться.",
+"uk": "Що не хоче коритися."
+},
+"e": "😤",
+"c": "people"
+},
+{
+"id": "b2-reckon",
+"w": "reckon",
+"ipa": "ˈrɛk.ən",
+"pos": "v",
+"lvl": "B2",
+"def": "To think or guess (informal).",
+"ex": "I reckon it will rain.",
+"m": {
+"tr": "sanmak (bence)",
+"es": "calcular, creer",
+"pt": "achar (calcular)",
+"de": "schätzen (glauben)",
+"ru": "полагать (считать)",
+"uk": "гадати (вважати)"
+},
+"d": {
+"tr": "Düşünmek ya da tahmin etmek.",
+"es": "Creer o suponer.",
+"pt": "Achar ou supor.",
+"de": "Glauben oder meinen.",
+"ru": "Думать, предполагать.",
+"uk": "Думати, припускати."
+},
+"e": "🤔",
+"c": "thinking"
+},
+{
+"id": "b2-recognition",
+"w": "recognition",
+"ipa": "ˌrɛk.əɡˈnɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Being praised, or knowing who someone is.",
+"ex": "She got recognition for her work.",
+"m": {
+"tr": "tanınma, takdir",
+"es": "reconocimiento",
+"pt": "reconhecimento",
+"de": "Anerkennung",
+"ru": "признание заслуг",
+"uk": "визнання"
+},
+"d": {
+"tr": "Övgü alma ya da birini tanıma.",
+"es": "Elogio o saber quién es alguien.",
+"pt": "Elogio ou saber quem é alguém.",
+"de": "Lob oder Wiedererkennen.",
+"ru": "Похвала или узнавание.",
+"uk": "Похвала або впізнавання."
+},
+"e": "🏅",
+"c": "goals"
+},
+{
+"id": "b2-recollection",
+"w": "recollection",
+"ipa": "ˌrɛk.əˈlɛk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A memory.",
+"ex": "I have no recollection of that day.",
+"m": {
+"tr": "anı, hatırlama",
+"es": "recuerdo",
+"pt": "recordação",
+"de": "Erinnerung (Gedächtnis)",
+"ru": "воспоминание",
+"uk": "спогад"
+},
+"d": {
+"tr": "Bir anı.",
+"es": "Algo que se recuerda.",
+"pt": "Algo que se lembra.",
+"de": "Etwas Erinnertes.",
+"ru": "Сохранившееся в памяти.",
+"uk": "Збережене в пам'яті."
+},
+"e": "🧠",
+"c": "thinking"
+},
+{
+"id": "b2-recommendation",
+"w": "recommendation",
+"ipa": "ˌrɛk.ə.mɛnˈdeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Advice about what to do or choose.",
+"ex": "Can you give me a recommendation?",
+"m": {
+"tr": "tavsiye, öneri",
+"es": "recomendación",
+"pt": "recomendação",
+"de": "Empfehlung",
+"ru": "рекомендация",
+"uk": "рекомендація"
+},
+"d": {
+"tr": "Ne yapacağın ya da seçeceğin hakkında öneri.",
+"es": "Consejo sobre qué elegir.",
+"pt": "Conselho sobre o que escolher.",
+"de": "Rat, was man wählen soll.",
+"ru": "Совет, что выбрать.",
+"uk": "Порада, що обрати."
+},
+"e": "👍",
+"c": "communication"
+},
+{
+"id": "b2-reconsider",
+"w": "reconsider",
+"ipa": "ˌri.kənˈsɪd.ər",
+"pos": "v",
+"lvl": "B2",
+"def": "To think again about a decision.",
+"ex": "Please reconsider your decision.",
+"m": {
+"tr": "yeniden düşünmek",
+"es": "reconsiderar",
+"pt": "reconsiderar",
+"de": "überdenken",
+"ru": "пересматривать",
+"uk": "передумувати"
+},
+"d": {
+"tr": "Bir kararı tekrar düşünmek.",
+"es": "Pensar de nuevo una decisión.",
+"pt": "Pensar de novo numa decisão.",
+"de": "Erneut überlegen.",
+"ru": "Обдумывать заново.",
+"uk": "Обмірковувати знову."
+},
+"e": "🔄",
+"c": "thinking"
+},
+{
+"id": "b2-recreation",
+"w": "recreation",
+"ipa": "ˌrɛk.riˈeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Fun activities in free time.",
+"ex": "The park is used for recreation.",
+"m": {
+"tr": "eğlence, dinlence",
+"es": "recreo, ocio",
+"pt": "lazer",
+"de": "Freizeitgestaltung",
+"ru": "отдых, досуг",
+"uk": "відпочинок, дозвілля"
+},
+"d": {
+"tr": "Boş zamandaki eğlenceli etkinlikler.",
+"es": "Actividades de ocio.",
+"pt": "Atividades de lazer.",
+"de": "Freizeitaktivitäten.",
+"ru": "Занятия на отдыхе.",
+"uk": "Заняття на відпочинку."
+},
+"e": "🏓",
+"c": "people"
+},
+{
+"id": "b2-rectangular",
+"w": "rectangular",
+"ipa": "rɛkˈtæŋ.ɡjə.lər",
+"pos": "adj",
+"lvl": "B2",
+"def": "Shaped like a rectangle.",
+"ex": "It's a rectangular table.",
+"m": {
+"tr": "dikdörtgen",
+"es": "rectangular",
+"pt": "retangular",
+"de": "rechteckig",
+"ru": "прямоугольный",
+"uk": "прямокутний"
+},
+"d": {
+"tr": "Dikdörtgen şeklinde.",
+"es": "Con forma de rectángulo.",
+"pt": "Com forma de retângulo.",
+"de": "Wie ein Rechteck.",
+"ru": "В форме прямоугольника.",
+"uk": "У формі прямокутника."
+},
+"e": "▭",
+"c": "describing"
+},
+{
+"id": "b2-redo",
+"w": "redo",
+"ipa": "riˈdu",
+"pos": "v",
+"lvl": "B2",
+"def": "To do again.",
+"ex": "I had to redo my homework.",
+"m": {
+"tr": "yeniden yapmak",
+"es": "rehacer",
+"pt": "refazer",
+"de": "neu machen",
+"ru": "переделывать",
+"uk": "переробляти"
+},
+"d": {
+"tr": "Tekrar yapmak.",
+"es": "Hacer de nuevo.",
+"pt": "Fazer de novo.",
+"de": "Noch einmal machen.",
+"ru": "Делать заново.",
+"uk": "Робити знову."
+},
+"e": "🔁",
+"c": "work"
+},
+{
+"id": "b2-reference",
+"w": "reference",
+"ipa": "ˈrɛf.ər.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "Mentioning something, or a letter about you from an employer.",
+"ex": "I need a reference from my last job.",
+"m": {
+"tr": "referans",
+"es": "referencia",
+"pt": "referência",
+"de": "Referenz",
+"ru": "рекомендация, ссылка",
+"uk": "рекомендація, посилання"
+},
+"d": {
+"tr": "Bir şeyden bahsetme ya da referans mektubu.",
+"es": "Mención o carta de recomendación.",
+"pt": "Menção ou carta de referência.",
+"de": "Erwähnung oder Zeugnis.",
+"ru": "Упоминание или отзыв.",
+"uk": "Згадка або відгук."
+},
+"e": "📚",
+"c": "work"
+},
+{
+"id": "b2-reform",
+"w": "reform",
+"ipa": "rɪˈfɔrm",
+"pos": "n",
+"lvl": "B2",
+"def": "A change to make something better.",
+"ex": "The school needs reform.",
+"m": {
+"tr": "reform",
+"es": "reforma",
+"pt": "reforma (mudança)",
+"de": "Reform",
+"ru": "реформа",
+"uk": "реформа"
+},
+"d": {
+"tr": "Bir şeyi iyileştiren değişiklik.",
+"es": "Cambio para mejorar algo.",
+"pt": "Mudança para melhorar algo.",
+"de": "Änderung zum Besseren.",
+"ru": "Преобразование к лучшему.",
+"uk": "Перетворення на краще."
+},
+"e": "🔧",
+"c": "townServices"
+},
+{
+"id": "b2-refrain",
+"w": "refrain",
+"ipa": "rɪˈfreɪn",
+"pos": "v",
+"lvl": "B2",
+"def": "To stop yourself from doing something.",
+"ex": "Please refrain from smoking.",
+"m": {
+"tr": "kaçınmak (sakınmak)",
+"es": "abstenerse",
+"pt": "abster-se",
+"de": "unterlassen",
+"ru": "воздерживаться",
+"uk": "утримуватися"
+},
+"d": {
+"tr": "Kendini bir şeyi yapmaktan alıkoymak.",
+"es": "No hacer algo por decisión.",
+"pt": "Não fazer algo por decisão.",
+"de": "Etwas bewusst nicht tun.",
+"ru": "Не делать что-то нарочно.",
+"uk": "Не робити чогось свідомо."
+},
+"e": "🤐",
+"c": "communication"
+},
+{
+"id": "b2-refresh",
+"w": "refresh",
+"ipa": "rɪˈfrɛʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To make fresh again, or reload a page.",
+"ex": "Refresh the page.",
+"m": {
+"tr": "yenilemek",
+"es": "refrescar, actualizar",
+"pt": "atualizar, refrescar",
+"de": "aktualisieren, erfrischen",
+"ru": "обновлять, освежать",
+"uk": "оновлювати, освіжати"
+},
+"d": {
+"tr": "Tekrar taze yapmak ya da sayfayı yenilemek.",
+"es": "Volver a cargar una página.",
+"pt": "Voltar a carregar uma página.",
+"de": "Seite neu laden.",
+"ru": "Перезагружать страницу.",
+"uk": "Перезавантажувати сторінку."
+},
+"e": "🔄",
+"c": "support"
+},
+{
+"id": "b2-refuge",
+"w": "refuge",
+"ipa": "ˈrɛf.judʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "A safe place.",
+"ex": "They found refuge in a church.",
+"m": {
+"tr": "sığınak",
+"es": "refugio",
+"pt": "refúgio",
+"de": "Zuflucht",
+"ru": "убежище",
+"uk": "притулок"
+},
+"d": {
+"tr": "Güvenli yer.",
+"es": "Lugar seguro.",
+"pt": "Lugar seguro.",
+"de": "Sicherer Ort.",
+"ru": "Безопасное место.",
+"uk": "Безпечне місце."
+},
+"e": "🏠",
+"c": "people"
+},
+{
+"id": "b2-regardless",
+"w": "regardless",
+"ipa": "rɪˈɡɑrd.ləs",
+"pos": "adv",
+"lvl": "B2",
+"def": "Without being affected by something.",
+"ex": "We'll go regardless of the weather.",
+"m": {
+"tr": "-e bakmaksızın",
+"es": "a pesar de, sin importar",
+"pt": "independentemente",
+"de": "ungeachtet",
+"ru": "несмотря на",
+"uk": "незважаючи на"
+},
+"d": {
+"tr": "Bir şeyden etkilenmeden.",
+"es": "Sin que importe algo.",
+"pt": "Sem que importe algo.",
+"de": "Egal, was ist.",
+"ru": "Невзирая на что-то.",
+"uk": "Не зважаючи ні на що."
+},
+"e": "🤷",
+"c": "thinking"
+},
+{
+"id": "b2-regrettably",
+"w": "regrettably",
+"ipa": "rɪˈɡrɛt.ə.bli",
+"pos": "adv",
+"lvl": "B2",
+"def": "Sadly.",
+"ex": "Regrettably, we must cancel.",
+"m": {
+"tr": "maalesef (üzülerek)",
+"es": "lamentablemente",
+"pt": "lamentavelmente",
+"de": "bedauerlicherweise",
+"ru": "к сожалению (прискорбно)",
+"uk": "на превеликий жаль"
+},
+"d": {
+"tr": "Üzülerek.",
+"es": "Por desgracia.",
+"pt": "Infelizmente.",
+"de": "Leider.",
+"ru": "Прискорбно.",
+"uk": "Прикро."
+},
+"e": "😔",
+"c": "feelings"
+},
+{
+"id": "b2-regulate",
+"w": "regulate",
+"ipa": "ˈrɛɡ.jə.leɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To control with rules.",
+"ex": "The government regulates prices.",
+"m": {
+"tr": "düzenlemek (kurallarla)",
+"es": "regular",
+"pt": "regular",
+"de": "regeln",
+"ru": "регулировать",
+"uk": "регулювати"
+},
+"d": {
+"tr": "Kurallarla kontrol etmek.",
+"es": "Controlar con normas.",
+"pt": "Controlar com regras.",
+"de": "Mit Regeln steuern.",
+"ru": "Управлять правилами.",
+"uk": "Керувати правилами."
+},
+"e": "📏",
+"c": "townServices"
+},
+{
+"id": "b2-reinforcement",
+"w": "reinforcement",
+"ipa": "ˌri.ɪnˈfɔrs.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "Making something stronger, or extra people.",
+"ex": "We need reinforcements.",
+"m": {
+"tr": "takviye",
+"es": "refuerzo",
+"pt": "reforço",
+"de": "Verstärkung",
+"ru": "подкрепление",
+"uk": "підкріплення"
+},
+"d": {
+"tr": "Bir şeyi güçlendirme ya da ek kişiler.",
+"es": "Hacer más fuerte o gente extra.",
+"pt": "Tornar mais forte ou gente extra.",
+"de": "Stärkung oder Hilfe.",
+"ru": "Усиление или помощь.",
+"uk": "Посилення або допомога."
+},
+"e": "💪",
+"c": "work"
+},
+{
+"id": "b2-rejection",
+"w": "rejection",
+"ipa": "rɪˈdʒɛk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Being refused or not accepted.",
+"ex": "He is afraid of rejection.",
+"m": {
+"tr": "reddedilme",
+"es": "rechazo",
+"pt": "rejeição",
+"de": "Ablehnung (Zurückweisung)",
+"ru": "отказ, неприятие",
+"uk": "відмова, неприйняття"
+},
+"d": {
+"tr": "Reddedilme ya da kabul edilmeme.",
+"es": "Ser rechazado.",
+"pt": "Ser rejeitado.",
+"de": "Zurückgewiesen werden.",
+"ru": "Неприятие тебя.",
+"uk": "Неприйняття тебе."
+},
+"e": "💔",
+"c": "feelings"
+},
+{
+"id": "b2-related",
+"w": "related",
+"ipa": "rɪˈleɪ.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Connected, or in the same family.",
+"ex": "Are you two related?",
+"m": {
+"tr": "ilgili, akraba",
+"es": "relacionado, emparentado",
+"pt": "relacionado, aparentado",
+"de": "verwandt, verbunden",
+"ru": "связанный, родственный",
+"uk": "пов'язаний, споріднений"
+},
+"d": {
+"tr": "Bağlantılı ya da aynı aileden.",
+"es": "Conectado o de la misma familia.",
+"pt": "Ligado ou da mesma família.",
+"de": "Verbunden oder verwandt.",
+"ru": "Связанный или родной.",
+"uk": "Пов'язаний або рідний."
+},
+"e": "🔗",
+"c": "thinking"
+},
+{
+"id": "b2-relevant",
+"w": "relevant",
+"ipa": "ˈrɛl.ə.vənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Connected to what is being discussed.",
+"ex": "Is this information relevant?",
+"m": {
+"tr": "ilgili (konuyla)",
+"es": "relevante",
+"pt": "relevante",
+"de": "relevant",
+"ru": "относящийся к делу",
+"uk": "стосовний (до теми)"
+},
+"d": {
+"tr": "Konuşulan şeyle bağlantılı.",
+"es": "Que tiene que ver con el tema.",
+"pt": "Que tem a ver com o tema.",
+"de": "Zum Thema gehörend.",
+"ru": "Имеющий отношение к теме.",
+"uk": "Що стосується теми."
+},
+"e": "🎯",
+"c": "thinking"
+},
+{
+"id": "b2-relief",
+"w": "relief",
+"ipa": "rɪˈlif",
+"pos": "n",
+"lvl": "B2",
+"def": "A good feeling when a worry ends.",
+"ex": "What a relief!",
+"m": {
+"tr": "rahatlama",
+"es": "alivio",
+"pt": "alívio",
+"de": "Erleichterung",
+"ru": "облегчение",
+"uk": "полегшення"
+},
+"d": {
+"tr": "Bir endişe bittiğinde gelen iyi his.",
+"es": "Sensación al acabar una preocupación.",
+"pt": "Sensação ao acabar uma preocupação.",
+"de": "Gefühl nach Sorgenende.",
+"ru": "Чувство после ухода тревоги.",
+"uk": "Почуття після зникнення тривоги."
+},
+"e": "😌",
+"c": "feelings"
+},
+{
+"id": "b2-relieve",
+"w": "relieve",
+"ipa": "rɪˈliv",
+"pos": "v",
+"lvl": "B2",
+"def": "To make pain or worry less.",
+"ex": "This will relieve the pain.",
+"m": {
+"tr": "hafifletmek (acı)",
+"es": "aliviar",
+"pt": "aliviar",
+"de": "lindern",
+"ru": "облегчать (боль)",
+"uk": "полегшувати (біль)"
+},
+"d": {
+"tr": "Acıyı ya da endişeyi azaltmak.",
+"es": "Reducir el dolor.",
+"pt": "Reduzir a dor.",
+"de": "Schmerz mindern.",
+"ru": "Уменьшать боль.",
+"uk": "Зменшувати біль."
+},
+"e": "💊",
+"c": "support"
+},
+{
+"id": "b2-remaining",
+"w": "remaining",
+"ipa": "rɪˈmeɪ.nɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Still left.",
+"ex": "Eat the remaining cake.",
+"m": {
+"tr": "kalan",
+"es": "restante",
+"pt": "restante",
+"de": "übrig",
+"ru": "оставшийся",
+"uk": "що залишився"
+},
+"d": {
+"tr": "Hâlâ kalan.",
+"es": "Que queda todavía.",
+"pt": "Que ainda resta.",
+"de": "Noch übrig.",
+"ru": "Ещё не израсходованный.",
+"uk": "Ще не витрачений."
+},
+"e": "➗",
+"c": "describing"
+},
+{
+"id": "b2-remains",
+"w": "remains",
+"ipa": "rɪˈmeɪnz",
+"pos": "n",
+"lvl": "B2",
+"def": "The parts left of something old.",
+"ex": "We saw the remains of a castle.",
+"m": {
+"tr": "kalıntılar",
+"es": "restos",
+"pt": "restos",
+"de": "Überreste",
+"ru": "остатки, руины",
+"uk": "залишки, руїни"
+},
+"d": {
+"tr": "Eski bir şeyden kalan parçalar.",
+"es": "Lo que queda de algo antiguo.",
+"pt": "O que resta de algo antigo.",
+"de": "Was von Altem bleibt.",
+"ru": "То, что осталось от старого.",
+"uk": "Те, що лишилося від старого."
+},
+"e": "🏛️",
+"c": "college"
+},
+{
+"id": "b2-repetition",
+"w": "repetition",
+"ipa": "ˌrɛp.əˈtɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Doing or saying something again.",
+"ex": "Repetition helps you learn.",
+"m": {
+"tr": "tekrar",
+"es": "repetición",
+"pt": "repetição",
+"de": "Wiederholung",
+"ru": "повторение",
+"uk": "повторення"
+},
+"d": {
+"tr": "Bir şeyi tekrar yapma ya da söyleme.",
+"es": "Hacer o decir algo otra vez.",
+"pt": "Fazer ou dizer algo outra vez.",
+"de": "Nochmals tun.",
+"ru": "Повтор действия.",
+"uk": "Повтор дії."
+},
+"e": "🔁",
+"c": "college"
+},
+{
+"id": "b2-replacement",
+"w": "replacement",
+"ipa": "rɪˈpleɪs.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person or thing that replaces another.",
+"ex": "We need a replacement for Tom.",
+"m": {
+"tr": "yedek, yenisi",
+"es": "sustituto, recambio",
+"pt": "substituto, substituição",
+"de": "Ersatz (Austausch)",
+"ru": "замена (новый)",
+"uk": "заміна (нова)"
+},
+"d": {
+"tr": "Başkasının yerine geçen kişi ya da şey.",
+"es": "Persona o cosa que sustituye a otra.",
+"pt": "Pessoa ou coisa que substitui outra.",
+"de": "Was etwas ersetzt.",
+"ru": "То, что встаёт на место другого.",
+"uk": "Те, що стає на місце іншого."
+},
+"e": "🔄",
+"c": "work"
+},
+{
+"id": "b2-replica",
+"w": "replica",
+"ipa": "ˈrɛp.lɪ.kə",
+"pos": "n",
+"lvl": "B2",
+"def": "An exact copy.",
+"ex": "It's a replica of the statue.",
+"m": {
+"tr": "kopya (aslı gibi)",
+"es": "réplica",
+"pt": "réplica",
+"de": "Nachbildung",
+"ru": "копия (реплика)",
+"uk": "копія (репліка)"
+},
+"d": {
+"tr": "Tam bir kopya.",
+"es": "Copia exacta.",
+"pt": "Cópia exata.",
+"de": "Genaue Kopie.",
+"ru": "Точная копия.",
+"uk": "Точна копія."
+},
+"e": "🗿",
+"c": "describing"
+},
+{
+"id": "b2-resignation",
+"w": "resignation",
+"ipa": "ˌrɛz.ɪɡˈneɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Leaving your job officially.",
+"ex": "She handed in her resignation.",
+"m": {
+"tr": "istifa",
+"es": "dimisión",
+"pt": "demissão (renúncia)",
+"de": "Kündigung (Rücktritt)",
+"ru": "отставка, увольнение",
+"uk": "відставка, звільнення"
+},
+"d": {
+"tr": "İşten resmen ayrılma.",
+"es": "Dejar un trabajo de forma oficial.",
+"pt": "Deixar um trabalho oficialmente.",
+"de": "Offizielles Kündigen.",
+"ru": "Официальный уход с работы.",
+"uk": "Офіційний відхід з роботи."
+},
+"e": "✉️",
+"c": "work"
+},
+{
+"id": "b2-resistance",
+"w": "resistance",
+"ipa": "rɪˈzɪs.təns",
+"pos": "n",
+"lvl": "B2",
+"def": "Fighting against something.",
+"ex": "There was strong resistance to the plan.",
+"m": {
+"tr": "direniş, direnç",
+"es": "resistencia (oposición)",
+"pt": "resistência (oposição)",
+"de": "Widerstand",
+"ru": "сопротивление",
+"uk": "опір"
+},
+"d": {
+"tr": "Bir şeye karşı mücadele.",
+"es": "Oposición a algo.",
+"pt": "Oposição a algo.",
+"de": "Gegenwehr.",
+"ru": "Противодействие.",
+"uk": "Протидія."
+},
+"e": "✋",
+"c": "problems"
+},
+{
+"id": "b2-resolution",
+"w": "resolution",
+"ipa": "ˌrɛz.əˈlu.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A decision to do something, or a solution.",
+"ex": "My New Year's resolution is to exercise.",
+"m": {
+"tr": "karar, çözüm",
+"es": "propósito, resolución",
+"pt": "resolução",
+"de": "Vorsatz, Lösung",
+"ru": "решение, обещание себе",
+"uk": "рішення, обіцянка собі"
+},
+"d": {
+"tr": "Bir şey yapma kararı ya da çözüm.",
+"es": "Decisión o solución.",
+"pt": "Decisão ou solução.",
+"de": "Vorsatz oder Lösung.",
+"ru": "Твёрдое решение или итог.",
+"uk": "Тверде рішення або підсумок."
+},
+"e": "🎯",
+"c": "goals"
+},
+{
+"id": "b2-respected",
+"w": "respected",
+"ipa": "rɪˈspɛk.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Admired by many.",
+"ex": "He is a respected doctor.",
+"m": {
+"tr": "saygın",
+"es": "respetado",
+"pt": "respeitado",
+"de": "angesehen (geachtet)",
+"ru": "уважаемый",
+"uk": "шанований"
+},
+"d": {
+"tr": "Birçok kişinin saygı duyduğu.",
+"es": "Admirado por muchos.",
+"pt": "Admirado por muitos.",
+"de": "Von vielen geachtet.",
+"ru": "Почитаемый многими.",
+"uk": "Шанований багатьма."
+},
+"e": "🙇",
+"c": "people"
+},
+{
+"id": "b2-restriction",
+"w": "restriction",
+"ipa": "rɪˈstrɪk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A rule that limits something.",
+"ex": "There are travel restrictions.",
+"m": {
+"tr": "kısıtlama",
+"es": "restricción",
+"pt": "restrição",
+"de": "Einschränkung",
+"ru": "ограничение",
+"uk": "обмеження"
+},
+"d": {
+"tr": "Bir şeyi sınırlayan kural.",
+"es": "Norma que pone límites.",
+"pt": "Regra que põe limites.",
+"de": "Begrenzende Regel.",
+"ru": "Правило, ставящее пределы.",
+"uk": "Правило, що ставить межі."
+},
+"e": "🚧",
+"c": "townServices"
+},
+{
+"id": "b2-resume",
+"w": "resume",
+"ipa": "rɪˈzum",
+"pos": "v",
+"lvl": "B2",
+"def": "To start again after a pause.",
+"ex": "We will resume after lunch.",
+"m": {
+"tr": "devam etmek (ara sonrası)",
+"es": "reanudar",
+"pt": "retomar",
+"de": "fortsetzen (wieder aufnehmen)",
+"ru": "возобновлять",
+"uk": "відновлювати"
+},
+"d": {
+"tr": "Bir aradan sonra tekrar başlamak.",
+"es": "Volver a empezar tras una pausa.",
+"pt": "Recomeçar após uma pausa.",
+"de": "Nach Pause weitermachen.",
+"ru": "Продолжать после перерыва.",
+"uk": "Продовжувати після перерви."
+},
+"e": "▶️",
+"c": "work"
+},
+{
+"id": "b2-retailer",
+"w": "retailer",
+"ipa": "ˈri.teɪ.lər",
+"pos": "n",
+"lvl": "B2",
+"def": "A shop or company that sells to the public.",
+"ex": "It's a large clothes retailer.",
+"m": {
+"tr": "perakendeci",
+"es": "minorista",
+"pt": "retalhista",
+"de": "Einzelhändler",
+"ru": "розничный продавец",
+"uk": "роздрібний продавець"
+},
+"d": {
+"tr": "Halka satış yapan dükkân ya da şirket.",
+"es": "Tienda que vende al público.",
+"pt": "Loja que vende ao público.",
+"de": "Laden für Endkunden.",
+"ru": "Магазин для покупателей.",
+"uk": "Крамниця для покупців."
+},
+"e": "🏪",
+"c": "work"
+},
+{
+"id": "b2-retirement",
+"w": "retirement",
+"ipa": "rɪˈtaɪr.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "The time after you stop working.",
+"ex": "He enjoys his retirement.",
+"m": {
+"tr": "emeklilik",
+"es": "jubilación",
+"pt": "reforma",
+"de": "Ruhestand",
+"ru": "пенсия (выход на отдых)",
+"uk": "пенсійний вік"
+},
+"d": {
+"tr": "Çalışmayı bıraktıktan sonraki dönem.",
+"es": "Época tras dejar de trabajar.",
+"pt": "Época após deixar de trabalhar.",
+"de": "Zeit nach dem Arbeitsleben.",
+"ru": "Время после ухода с работы.",
+"uk": "Час після відходу з роботи."
+},
+"e": "🏖️",
+"c": "work"
+},
+{
+"id": "b2-retreat",
+"w": "retreat",
+"ipa": "rɪˈtrit",
+"pos": "v",
+"lvl": "B2",
+"def": "To move back.",
+"ex": "The soldiers retreated.",
+"m": {
+"tr": "geri çekilmek",
+"es": "retirarse",
+"pt": "retirar-se",
+"de": "sich zurückziehen",
+"ru": "отступать",
+"uk": "відступати"
+},
+"d": {
+"tr": "Geri gitmek.",
+"es": "Moverse hacia atrás.",
+"pt": "Mover-se para trás.",
+"de": "Zurückweichen.",
+"ru": "Отходить назад.",
+"uk": "Відходити назад."
+},
+"e": "🔙",
+"c": "problems"
+},
+{
+"id": "b2-retrieve",
+"w": "retrieve",
+"ipa": "rɪˈtriv",
+"pos": "v",
+"lvl": "B2",
+"def": "To get something back.",
+"ex": "I retrieved my lost files.",
+"m": {
+"tr": "geri almak (kurtarmak)",
+"es": "recuperar",
+"pt": "recuperar (reaver)",
+"de": "abrufen, zurückholen",
+"ru": "восстанавливать (возвращать)",
+"uk": "повертати (відновлювати)"
+},
+"d": {
+"tr": "Bir şeyi geri getirmek.",
+"es": "Volver a obtener algo.",
+"pt": "Voltar a obter algo.",
+"de": "Zurückholen.",
+"ru": "Возвращать себе.",
+"uk": "Повертати собі."
+},
+"e": "📥",
+"c": "support"
+},
+{
+"id": "b2-revelation",
+"w": "revelation",
+"ipa": "ˌrɛv.əˈleɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A surprising fact that you learn.",
+"ex": "It was a revelation to me.",
+"m": {
+"tr": "açığa çıkma, ifşa",
+"es": "revelación",
+"pt": "revelação",
+"de": "Offenbarung",
+"ru": "откровение",
+"uk": "одкровення"
+},
+"d": {
+"tr": "Öğrenilen şaşırtıcı bir gerçek.",
+"es": "Hecho sorprendente que descubres.",
+"pt": "Facto surpreendente que descobres.",
+"de": "Überraschende Erkenntnis.",
+"ru": "Неожиданное открытие.",
+"uk": "Несподіване відкриття."
+},
+"e": "💡",
+"c": "thinking"
+},
+{
+"id": "b2-revenge",
+"w": "revenge",
+"ipa": "rɪˈvɛndʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "Hurting someone because they hurt you.",
+"ex": "He wanted revenge.",
+"m": {
+"tr": "intikam",
+"es": "venganza",
+"pt": "vingança",
+"de": "Rache",
+"ru": "месть",
+"uk": "помста"
+},
+"d": {
+"tr": "Sana zarar verdiği için birine zarar verme.",
+"es": "Hacer daño a quien te lo hizo.",
+"pt": "Fazer mal a quem te fez.",
+"de": "Vergeltung.",
+"ru": "Ответный вред обидчику.",
+"uk": "Відплата кривдникові."
+},
+"e": "😈",
+"c": "feelings"
+},
+{
+"id": "b2-review",
+"w": "review",
+"ipa": "rɪˈvju",
+"pos": "n",
+"lvl": "B2",
+"def": "An opinion about a product or film, or a check.",
+"ex": "The hotel has great reviews.",
+"m": {
+"tr": "inceleme, yorum",
+"es": "reseña, revisión",
+"pt": "crítica, avaliação",
+"de": "Bewertung, Rezension",
+"ru": "отзыв, обзор",
+"uk": "відгук, огляд"
+},
+"d": {
+"tr": "Bir ürün ya da film hakkında görüş.",
+"es": "Opinión sobre un producto.",
+"pt": "Opinião sobre um produto.",
+"de": "Meinung zu einem Produkt.",
+"ru": "Мнение о товаре или фильме.",
+"uk": "Думка про товар чи фільм."
+},
+"e": "⭐",
+"c": "communication"
+},
+{
+"id": "b2-revival",
+"w": "revival",
+"ipa": "rɪˈvaɪ.vəl",
+"pos": "n",
+"lvl": "B2",
+"def": "Becoming popular or strong again.",
+"ex": "There's a revival of vinyl records.",
+"m": {
+"tr": "yeniden canlanma",
+"es": "resurgimiento",
+"pt": "renascimento",
+"de": "Wiederbelebung",
+"ru": "возрождение",
+"uk": "відродження"
+},
+"d": {
+"tr": "Tekrar popüler ya da güçlü olma.",
+"es": "Volver a estar de moda.",
+"pt": "Voltar a estar na moda.",
+"de": "Wieder beliebt werden.",
+"ru": "Новый подъём популярности.",
+"uk": "Новий підйом популярності."
+},
+"e": "🔄",
+"c": "people"
+},
+{
+"id": "b2-revive",
+"w": "revive",
+"ipa": "rɪˈvaɪv",
+"pos": "v",
+"lvl": "B2",
+"def": "To bring back to life or energy.",
+"ex": "A coffee will revive me.",
+"m": {
+"tr": "canlandırmak",
+"es": "reanimar, revivir",
+"pt": "reanimar",
+"de": "wiederbeleben",
+"ru": "оживлять",
+"uk": "оживляти"
+},
+"d": {
+"tr": "Tekrar hayata ya da enerjiye döndürmek.",
+"es": "Devolver la vida o la energía.",
+"pt": "Devolver a vida ou a energia.",
+"de": "Wieder lebendig machen.",
+"ru": "Возвращать к жизни.",
+"uk": "Повертати до життя."
+},
+"e": "💓",
+"c": "support"
+},
+{
+"id": "b2-revolution",
+"w": "revolution",
+"ipa": "ˌrɛv.əˈlu.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A big change, often in government.",
+"ex": "The internet was a revolution.",
+"m": {
+"tr": "devrim",
+"es": "revolución",
+"pt": "revolução",
+"de": "Revolution",
+"ru": "революция",
+"uk": "революція"
+},
+"d": {
+"tr": "Çoğu zaman yönetimde büyük değişim.",
+"es": "Gran cambio, a menudo de gobierno.",
+"pt": "Grande mudança, muitas vezes de governo.",
+"de": "Großer Umbruch.",
+"ru": "Коренной переворот.",
+"uk": "Корінний переворот."
+},
+"e": "🔄",
+"c": "townServices"
+},
+{
+"id": "b2-revolutionary",
+"w": "revolutionary",
+"ipa": "ˌrɛv.əˈlu.ʃə.nɛr.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Completely new and different.",
+"ex": "It's a revolutionary idea.",
+"m": {
+"tr": "devrim niteliğinde",
+"es": "revolucionario",
+"pt": "revolucionário",
+"de": "revolutionär",
+"ru": "революционный",
+"uk": "революційний"
+},
+"d": {
+"tr": "Tamamen yeni ve farklı.",
+"es": "Totalmente nuevo.",
+"pt": "Totalmente novo.",
+"de": "Völlig neu.",
+"ru": "Совершенно новый.",
+"uk": "Цілком новий."
+},
+"e": "🚀",
+"c": "thinking"
+},
+{
+"id": "b2-revolve",
+"w": "revolve",
+"ipa": "rɪˈvɑlv",
+"pos": "v",
+"lvl": "B2",
+"def": "To turn in a circle.",
+"ex": "The Earth revolves around the sun.",
+"m": {
+"tr": "dönmek (etrafında)",
+"es": "girar alrededor",
+"pt": "girar em torno",
+"de": "kreisen",
+"ru": "вращаться (вокруг)",
+"uk": "обертатися (навколо)"
+},
+"d": {
+"tr": "Daire şeklinde dönmek.",
+"es": "Moverse en círculo.",
+"pt": "Mover-se em círculo.",
+"de": "Im Kreis drehen.",
+"ru": "Двигаться по кругу.",
+"uk": "Рухатися по колу."
+},
+"e": "🔄",
+"c": "describing"
+},
+{
+"id": "b2-rhyme",
+"w": "rhyme",
+"ipa": "raɪm",
+"pos": "v",
+"lvl": "B2",
+"def": "When words end with the same sound.",
+"ex": "\"Cat\" rhymes with \"hat\".",
+"m": {
+"tr": "kafiyeli olmak",
+"es": "rimar",
+"pt": "rimar",
+"de": "sich reimen",
+"ru": "рифмоваться",
+"uk": "римуватися"
+},
+"d": {
+"tr": "Kelimelerin aynı sesle bitmesi.",
+"es": "Cuando dos palabras suenan igual al final.",
+"pt": "Quando duas palavras soam igual no fim.",
+"de": "Gleich am Ende klingen.",
+"ru": "Совпадать окончанием.",
+"uk": "Збігатися закінченням."
+},
+"e": "🎶",
+"c": "college"
+},
+{
+"id": "b2-ridge",
+"w": "ridge",
+"ipa": "rɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "A long narrow top of a mountain.",
+"ex": "We walked along the ridge.",
+"m": {
+"tr": "sırt (dağ)",
+"es": "cresta",
+"pt": "cumeada",
+"de": "Grat",
+"ru": "хребет (гребень)",
+"uk": "гребінь (гори)"
+},
+"d": {
+"tr": "Dağın uzun dar tepesi.",
+"es": "Parte alta y estrecha de un monte.",
+"pt": "Parte alta e estreita de um monte.",
+"de": "Schmaler Bergkamm.",
+"ru": "Узкий верх горы.",
+"uk": "Вузький верх гори."
+},
+"e": "⛰️",
+"c": "nature"
+},
+{
+"id": "b2-rip",
+"w": "rip",
+"ipa": "rɪp",
+"pos": "v",
+"lvl": "B2",
+"def": "To tear quickly.",
+"ex": "He ripped his jeans.",
+"m": {
+"tr": "yırtmak (hızlıca)",
+"es": "rasgar (de golpe)",
+"pt": "rasgar (de repente)",
+"de": "reißen",
+"ru": "рвать (резко)",
+"uk": "роздирати"
+},
+"d": {
+"tr": "Hızlıca yırtmak.",
+"es": "Romper de un tirón.",
+"pt": "Rasgar de um puxão.",
+"de": "Schnell zerreißen.",
+"ru": "Резко разрывать.",
+"uk": "Різко розривати."
+},
+"e": "📄",
+"c": "problems"
+},
+{
+"id": "b2-risky",
+"w": "risky",
+"ipa": "ˈrɪs.ki",
+"pos": "adj",
+"lvl": "B2",
+"def": "Dangerous.",
+"ex": "It's a risky plan.",
+"m": {
+"tr": "riskli",
+"es": "arriesgado",
+"pt": "arriscado",
+"de": "riskant",
+"ru": "рискованный",
+"uk": "ризикований"
+},
+"d": {
+"tr": "Tehlikeli.",
+"es": "Con riesgo.",
+"pt": "Com risco.",
+"de": "Mit Risiko.",
+"ru": "Связанный с риском.",
+"uk": "Пов'язаний із ризиком."
+},
+"e": "⚠️",
+"c": "problems"
+},
+{
+"id": "b2-ritual",
+"w": "ritual",
+"ipa": "ˈrɪtʃ.u.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "Actions always done the same way.",
+"ex": "Coffee is my morning ritual.",
+"m": {
+"tr": "ritüel",
+"es": "ritual",
+"pt": "ritual",
+"de": "Ritual",
+"ru": "ритуал",
+"uk": "ритуал"
+},
+"d": {
+"tr": "Hep aynı şekilde yapılan hareketler.",
+"es": "Acciones que siempre se hacen igual.",
+"pt": "Ações que sempre se fazem igual.",
+"de": "Immer gleich getane Handlungen.",
+"ru": "Действия по постоянному порядку.",
+"uk": "Дії за сталим порядком."
+},
+"e": "🕯️",
+"c": "people"
 }
 ]
