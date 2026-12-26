@@ -8584,5 +8584,1355 @@
 },
 "e": "💡",
 "c": "goals"
+},
+{
+"id": "c1-revenue",
+"w": "revenue",
+"ipa": "ˈrev.ə.nu",
+"pos": "n",
+"lvl": "C1",
+"def": "The money a company receives from sales.",
+"ex": "Revenue rose by 20% this year.",
+"m": {
+"tr": "gelir, hasılat",
+"es": "ingresos",
+"pt": "receita",
+"de": "Umsatz",
+"ru": "выручка",
+"uk": "виручка"
+},
+"d": {
+"tr": "Bir şirketin satışlardan aldığı para.",
+"es": "El dinero que recibe una empresa por sus ventas.",
+"pt": "O dinheiro que a empresa recebe das vendas.",
+"de": "Geld, das eine Firma durch Verkäufe einnimmt.",
+"ru": "Деньги, полученные компанией от продаж.",
+"uk": "Гроші, отримані компанією від продажів."
+},
+"e": "💵",
+"c": "bizFinance"
+},
+{
+"id": "c1-profit-margin",
+"w": "profit margin",
+"ipa": "ˈprɑf.ɪt ˌmɑr.dʒɪn",
+"pos": "n",
+"lvl": "C1",
+"def": "The percentage of sales that is profit.",
+"ex": "Our profit margin is about 12%.",
+"m": {
+"tr": "kâr marjı",
+"es": "margen de beneficio",
+"pt": "margem de lucro",
+"de": "Gewinnspanne",
+"ru": "норма прибыли",
+"uk": "норма прибутку"
+},
+"d": {
+"tr": "Satışların kâr olan yüzdesi.",
+"es": "El porcentaje de las ventas que es beneficio.",
+"pt": "A porcentagem das vendas que é lucro.",
+"de": "Anteil des Umsatzes, der Gewinn ist.",
+"ru": "Доля продаж, составляющая прибыль.",
+"uk": "Частка продажів, що становить прибуток."
+},
+"e": "📐",
+"c": "bizFinance"
+},
+{
+"id": "c1-cash-flow",
+"w": "cash flow",
+"ipa": "ˈkæʃ ˌfloʊ",
+"pos": "n",
+"lvl": "C1",
+"def": "Money coming into and going out of a business.",
+"ex": "Small companies often have cash flow problems.",
+"m": {
+"tr": "nakit akışı",
+"es": "flujo de caja",
+"pt": "fluxo de caixa",
+"de": "Cashflow",
+"ru": "денежный поток",
+"uk": "грошовий потік"
+},
+"d": {
+"tr": "Bir işletmeye giren ve çıkan para.",
+"es": "Dinero que entra y sale de un negocio.",
+"pt": "Dinheiro que entra e sai de um negócio.",
+"de": "Geld, das in ein Geschäft fließt und hinaus.",
+"ru": "Деньги, входящие и уходящие из бизнеса.",
+"uk": "Гроші, що надходять і виходять із бізнесу."
+},
+"e": "💧",
+"c": "bizFinance"
+},
+{
+"id": "c1-balance-sheet",
+"w": "balance sheet",
+"ipa": "ˈbæl.əns ˌʃit",
+"pos": "n",
+"lvl": "C1",
+"def": "A report of what a company owns and owes.",
+"ex": "The balance sheet shows strong assets.",
+"m": {
+"tr": "bilanço",
+"es": "balance general",
+"pt": "balanço patrimonial",
+"de": "Bilanz",
+"ru": "бухгалтерский баланс",
+"uk": "бухгалтерський баланс"
+},
+"d": {
+"tr": "Bir şirketin sahip olduklarının ve borçlarının raporu.",
+"es": "Informe de lo que una empresa tiene y debe.",
+"pt": "Relatório do que a empresa tem e deve.",
+"de": "Aufstellung, was eine Firma besitzt und schuldet.",
+"ru": "Отчёт об имуществе и долгах компании.",
+"uk": "Звіт про майно й борги компанії."
+},
+"e": "📑",
+"c": "bizFinance"
+},
+{
+"id": "c1-assets",
+"w": "assets",
+"ipa": "ˈæs.ets",
+"pos": "n",
+"lvl": "C1",
+"def": "Things of value that a company owns.",
+"ex": "The company's assets include three buildings.",
+"m": {
+"tr": "varlıklar",
+"es": "activos",
+"pt": "ativos",
+"de": "Vermögenswerte",
+"ru": "активы",
+"uk": "активи"
+},
+"d": {
+"tr": "Bir şirketin sahip olduğu değerli şeyler.",
+"es": "Cosas de valor que posee una empresa.",
+"pt": "Coisas de valor que uma empresa possui.",
+"de": "Wertvolle Dinge, die eine Firma besitzt.",
+"ru": "Ценности, принадлежащие компании.",
+"uk": "Цінності, що належать компанії."
+},
+"e": "🏦",
+"c": "bizFinance"
+},
+{
+"id": "c1-liabilities",
+"w": "liabilities",
+"ipa": "ˌlaɪ.əˈbɪl.ə.tiz",
+"pos": "n",
+"lvl": "C1",
+"def": "Money a company owes.",
+"ex": "Their liabilities are bigger than their assets.",
+"m": {
+"tr": "yükümlülükler, borçlar",
+"es": "pasivos",
+"pt": "passivos",
+"de": "Verbindlichkeiten",
+"ru": "обязательства (долги)",
+"uk": "зобов'язання (борги)"
+},
+"d": {
+"tr": "Bir şirketin borçlu olduğu para.",
+"es": "Dinero que debe una empresa.",
+"pt": "Dinheiro que a empresa deve.",
+"de": "Geld, das eine Firma schuldet.",
+"ru": "Деньги, которые должна компания.",
+"uk": "Гроші, які винна компанія."
+},
+"e": "📉",
+"c": "bizFinance"
+},
+{
+"id": "c1-equity",
+"w": "equity",
+"ipa": "ˈek.wə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "The value of a company that belongs to its owners.",
+"ex": "The investors took 30% equity in the start-up.",
+"m": {
+"tr": "öz sermaye",
+"es": "capital propio",
+"pt": "patrimônio líquido",
+"de": "Eigenkapital",
+"ru": "собственный капитал",
+"uk": "власний капітал"
+},
+"d": {
+"tr": "Bir şirketin sahiplerine ait olan değeri.",
+"es": "El valor de una empresa que pertenece a sus dueños.",
+"pt": "O valor de uma empresa que pertence aos donos.",
+"de": "Der Wert einer Firma, der den Eigentümern gehört.",
+"ru": "Часть стоимости компании у владельцев.",
+"uk": "Частина вартості компанії у власників."
+},
+"e": "🥧",
+"c": "bizFinance"
+},
+{
+"id": "c1-dividend",
+"w": "dividend",
+"ipa": "ˈdɪv.ɪ.dend",
+"pos": "n",
+"lvl": "C1",
+"def": "Part of a company's profit paid to shareholders.",
+"ex": "Shareholders received a dividend of 2%.",
+"m": {
+"tr": "temettü",
+"es": "dividendo",
+"pt": "dividendo",
+"de": "Dividende",
+"ru": "дивиденд",
+"uk": "дивіденд"
+},
+"d": {
+"tr": "Bir şirketin kârının hissedarlara ödenen kısmı.",
+"es": "Parte del beneficio que se paga a los accionistas.",
+"pt": "Parte do lucro paga aos acionistas.",
+"de": "Teil des Gewinns für Aktionäre.",
+"ru": "Часть прибыли, выплачиваемая акционерам.",
+"uk": "Частина прибутку, що виплачується акціонерам."
+},
+"e": "💸",
+"c": "bizFinance"
+},
+{
+"id": "c1-shareholder",
+"w": "shareholder",
+"ipa": "ˈʃerˌhoʊl.dər",
+"pos": "n",
+"lvl": "C1",
+"def": "A person who owns shares in a company.",
+"ex": "The shareholders voted for the new CEO.",
+"m": {
+"tr": "hissedar",
+"es": "accionista",
+"pt": "acionista",
+"de": "Aktionär",
+"ru": "акционер",
+"uk": "акціонер"
+},
+"d": {
+"tr": "Bir şirkette hissesi olan kişi.",
+"es": "Persona que tiene acciones de una empresa.",
+"pt": "Pessoa que tem ações de uma empresa.",
+"de": "Person mit Aktien einer Firma.",
+"ru": "Владелец акций компании.",
+"uk": "Власник акцій компанії."
+},
+"e": "👤",
+"c": "bizFinance"
+},
+{
+"id": "c1-audit",
+"w": "audit",
+"ipa": "ˈɔ.dɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "An official check of a company's financial records.",
+"ex": "The annual audit starts next week.",
+"m": {
+"tr": "denetim (mali)",
+"es": "auditoría",
+"pt": "auditoria",
+"de": "Wirtschaftsprüfung",
+"ru": "аудит",
+"uk": "аудит"
+},
+"d": {
+"tr": "Bir şirketin mali kayıtlarının resmî kontrolü.",
+"es": "Revisión oficial de las cuentas de una empresa.",
+"pt": "Verificação oficial das contas de uma empresa.",
+"de": "Offizielle Prüfung der Finanzunterlagen.",
+"ru": "Официальная проверка финансов компании.",
+"uk": "Офіційна перевірка фінансів компанії."
+},
+"e": "🔍",
+"c": "bizFinance"
+},
+{
+"id": "c1-fiscal-year",
+"w": "fiscal year",
+"ipa": "ˌfɪs.kəl ˈjɪr",
+"pos": "n",
+"lvl": "C1",
+"def": "The 12-month period a company uses for its accounts.",
+"ex": "Our fiscal year ends in March.",
+"m": {
+"tr": "mali yıl",
+"es": "año fiscal",
+"pt": "ano fiscal",
+"de": "Geschäftsjahr",
+"ru": "финансовый год",
+"uk": "фінансовий рік"
+},
+"d": {
+"tr": "Bir şirketin hesapları için kullandığı 12 aylık dönem.",
+"es": "Periodo de 12 meses que usa una empresa para sus cuentas.",
+"pt": "Período de 12 meses usado nas contas da empresa.",
+"de": "Zwölfmonatiger Abrechnungszeitraum.",
+"ru": "Двенадцатимесячный отчётный период.",
+"uk": "Дванадцятимісячний звітний період."
+},
+"e": "📅",
+"c": "bizFinance"
+},
+{
+"id": "c1-overheads",
+"w": "overheads",
+"ipa": "ˈoʊ.vər.hedz",
+"pos": "n",
+"lvl": "C1",
+"def": "Regular costs like rent and electricity.",
+"ex": "Moving to a smaller office cut our overheads.",
+"m": {
+"tr": "genel giderler",
+"es": "gastos generales",
+"pt": "custos fixos",
+"de": "Gemeinkosten",
+"ru": "накладные расходы",
+"uk": "накладні витрати"
+},
+"d": {
+"tr": "Kira ve elektrik gibi düzenli masraflar.",
+"es": "Gastos fijos como el alquiler y la luz.",
+"pt": "Custos regulares como aluguel e luz.",
+"de": "Laufende Kosten wie Miete und Strom.",
+"ru": "Постоянные расходы вроде аренды.",
+"uk": "Постійні витрати на кшталт оренди."
+},
+"e": "🏢",
+"c": "bizFinance"
+},
+{
+"id": "c1-break-even",
+"w": "break even",
+"ipa": "ˌbreɪk ˈi.vən",
+"pos": "phr",
+"lvl": "C1",
+"def": "To earn as much money as you spend.",
+"ex": "We hope to break even in the first year.",
+"m": {
+"tr": "başa baş noktasına gelmek",
+"es": "cubrir gastos",
+"pt": "empatar (custos e receitas)",
+"de": "die Gewinnschwelle erreichen",
+"ru": "выйти в ноль",
+"uk": "вийти в нуль"
+},
+"d": {
+"tr": "Harcadığın kadar para kazanmak.",
+"es": "Ganar tanto dinero como gastas.",
+"pt": "Ganhar tanto quanto gasta.",
+"de": "So viel verdienen wie ausgeben.",
+"ru": "Заработать столько, сколько потратил.",
+"uk": "Заробити стільки, скільки витратив."
+},
+"e": "⚖️",
+"c": "bizFinance"
+},
+{
+"id": "c1-depreciation",
+"w": "depreciation",
+"ipa": "dɪˌpri.ʃiˈeɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A loss of value over time.",
+"ex": "Cars suffer fast depreciation.",
+"m": {
+"tr": "değer kaybı, amortisman",
+"es": "depreciación",
+"pt": "depreciação",
+"de": "Wertverlust",
+"ru": "амортизация",
+"uk": "амортизація"
+},
+"d": {
+"tr": "Zamanla değer kaybı.",
+"es": "Pérdida de valor con el tiempo.",
+"pt": "Perda de valor com o tempo.",
+"de": "Wertverlust im Laufe der Zeit.",
+"ru": "Потеря стоимости со временем.",
+"uk": "Втрата вартості з часом."
+},
+"e": "🚗",
+"c": "bizFinance"
+},
+{
+"id": "c1-bankruptcy",
+"w": "bankruptcy",
+"ipa": "ˈbæŋ.krʌpt.si",
+"pos": "n",
+"lvl": "C1",
+"def": "When a company or person cannot pay their debts.",
+"ex": "The airline filed for bankruptcy.",
+"m": {
+"tr": "iflas",
+"es": "quiebra",
+"pt": "falência",
+"de": "Insolvenz",
+"ru": "банкротство",
+"uk": "банкрутство"
+},
+"d": {
+"tr": "Bir şirketin ya da kişinin borçlarını ödeyememesi.",
+"es": "Cuando una empresa o persona no puede pagar sus deudas.",
+"pt": "Quando uma empresa ou pessoa não pode pagar as dívidas.",
+"de": "Wenn man Schulden nicht zahlen kann.",
+"ru": "Неспособность платить долги.",
+"uk": "Нездатність сплачувати борги."
+},
+"e": "💔",
+"c": "bizFinance"
+},
+{
+"id": "c1-merger",
+"w": "merger",
+"ipa": "ˈmɜr.dʒər",
+"pos": "n",
+"lvl": "C1",
+"def": "When two companies join to become one.",
+"ex": "The merger created the biggest bank in Europe.",
+"m": {
+"tr": "birleşme",
+"es": "fusión",
+"pt": "fusão",
+"de": "Fusion",
+"ru": "слияние",
+"uk": "злиття"
+},
+"d": {
+"tr": "İki şirketin birleşip tek şirket olması.",
+"es": "Cuando dos empresas se unen en una.",
+"pt": "Quando duas empresas se unem em uma.",
+"de": "Wenn zwei Firmen eine werden.",
+"ru": "Объединение двух компаний в одну.",
+"uk": "Об'єднання двох компаній в одну."
+},
+"e": "🤝",
+"c": "bizFinance"
+},
+{
+"id": "c1-acquisition",
+"w": "acquisition",
+"ipa": "ˌæk.wəˈzɪʃ.ən",
+"pos": "n",
+"lvl": "C1",
+"def": "When one company buys another.",
+"ex": "The acquisition cost two billion dollars.",
+"m": {
+"tr": "satın alma (şirket)",
+"es": "adquisición",
+"pt": "aquisição",
+"de": "Übernahme",
+"ru": "поглощение (покупка компании)",
+"uk": "поглинання (купівля компанії)"
+},
+"d": {
+"tr": "Bir şirketin başka bir şirketi satın alması.",
+"es": "Cuando una empresa compra otra.",
+"pt": "Quando uma empresa compra outra.",
+"de": "Wenn eine Firma eine andere kauft.",
+"ru": "Покупка одной компании другой.",
+"uk": "Купівля однієї компанії іншою."
+},
+"e": "🛒",
+"c": "bizFinance"
+},
+{
+"id": "c1-capital",
+"w": "capital",
+"ipa": "ˈkæp.ə.təl",
+"pos": "n",
+"lvl": "C1",
+"def": "Money used to start or grow a business.",
+"ex": "We need more capital to open a second shop.",
+"m": {
+"tr": "sermaye",
+"es": "capital",
+"pt": "capital",
+"de": "Kapital",
+"ru": "капитал",
+"uk": "капітал"
+},
+"d": {
+"tr": "Bir işletmeyi başlatmak ya da büyütmek için kullanılan para.",
+"es": "Dinero para empezar o hacer crecer un negocio.",
+"pt": "Dinheiro para abrir ou expandir um negócio.",
+"de": "Geld, um ein Geschäft zu gründen.",
+"ru": "Деньги для открытия или роста бизнеса.",
+"uk": "Гроші для відкриття чи зростання бізнесу."
+},
+"e": "💰",
+"c": "bizFinance"
+},
+{
+"id": "c1-return-on-investment",
+"w": "return on investment",
+"ipa": "rɪˌtɜrn ɑn ɪnˈvest.mənt",
+"pos": "n",
+"lvl": "C1",
+"def": "The profit you get compared with the money you put in.",
+"ex": "The return on investment was 15%.",
+"m": {
+"tr": "yatırım getirisi",
+"es": "retorno de la inversión",
+"pt": "retorno sobre o investimento",
+"de": "Kapitalrendite",
+"ru": "окупаемость инвестиций",
+"uk": "рентабельність інвестицій"
+},
+"d": {
+"tr": "Koyduğun paraya göre elde ettiğin kâr.",
+"es": "El beneficio comparado con el dinero invertido.",
+"pt": "O lucro comparado ao dinheiro investido.",
+"de": "Gewinn im Verhältnis zum Einsatz.",
+"ru": "Прибыль по сравнению с вложениями.",
+"uk": "Прибуток порівняно з вкладеннями."
+},
+"e": "📈",
+"c": "bizFinance"
+},
+{
+"id": "c1-expenditure",
+"w": "expenditure",
+"ipa": "ɪkˈspen.dɪ.tʃər",
+"pos": "n",
+"lvl": "C1",
+"def": "The total money spent.",
+"ex": "We must reduce our expenditure on travel.",
+"m": {
+"tr": "harcama",
+"es": "gasto",
+"pt": "despesa",
+"de": "Ausgaben",
+"ru": "расходы",
+"uk": "видатки"
+},
+"d": {
+"tr": "Harcanan toplam para.",
+"es": "El total de dinero gastado.",
+"pt": "O total de dinheiro gasto.",
+"de": "Das insgesamt ausgegebene Geld.",
+"ru": "Общая сумма потраченных денег.",
+"uk": "Загальна сума витрачених грошей."
+},
+"e": "🧾",
+"c": "bizFinance"
+},
+{
+"id": "c1-gross-profit",
+"w": "gross profit",
+"ipa": "ˌɡroʊs ˈprɑf.ɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "Profit before taking away taxes and other costs.",
+"ex": "Gross profit was up, but net profit fell.",
+"m": {
+"tr": "brüt kâr",
+"es": "beneficio bruto",
+"pt": "lucro bruto",
+"de": "Bruttogewinn",
+"ru": "валовая прибыль",
+"uk": "валовий прибуток"
+},
+"d": {
+"tr": "Vergiler ve diğer masraflar düşülmeden önceki kâr.",
+"es": "Beneficio antes de restar impuestos y otros gastos.",
+"pt": "Lucro antes de impostos e outros custos.",
+"de": "Gewinn vor Steuern und Kosten.",
+"ru": "Прибыль до вычета налогов и расходов.",
+"uk": "Прибуток до вирахування податків і витрат."
+},
+"e": "➕",
+"c": "bizFinance"
+},
+{
+"id": "c1-net-profit",
+"w": "net profit",
+"ipa": "ˌnet ˈprɑf.ɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "Profit after all costs and taxes.",
+"ex": "Our net profit was 2 million lira.",
+"m": {
+"tr": "net kâr",
+"es": "beneficio neto",
+"pt": "lucro líquido",
+"de": "Nettogewinn",
+"ru": "чистая прибыль",
+"uk": "чистий прибуток"
+},
+"d": {
+"tr": "Tüm masraflar ve vergilerden sonraki kâr.",
+"es": "Beneficio después de todos los gastos e impuestos.",
+"pt": "Lucro depois de todos os custos e impostos.",
+"de": "Gewinn nach allen Kosten und Steuern.",
+"ru": "Прибыль после всех расходов и налогов.",
+"uk": "Прибуток після всіх витрат і податків."
+},
+"e": "🟰",
+"c": "bizFinance"
+},
+{
+"id": "c1-write-off",
+"w": "write off",
+"ipa": "ˌraɪt ˈɔf",
+"pos": "pv",
+"lvl": "C1",
+"def": "To accept that money owed will never be paid.",
+"ex": "The bank had to write off the bad loans.",
+"m": {
+"tr": "zarar yazmak",
+"es": "dar por perdido",
+"pt": "dar baixa (em dívida)",
+"de": "abschreiben",
+"ru": "списывать (долг)",
+"uk": "списувати (борг)"
+},
+"d": {
+"tr": "Borçlu olunan paranın asla ödenmeyeceğini kabul etmek.",
+"es": "Aceptar que una deuda nunca se pagará.",
+"pt": "Aceitar que uma dívida nunca será paga.",
+"de": "Akzeptieren, dass Schulden nie bezahlt werden.",
+"ru": "Признавать, что долг не вернут.",
+"uk": "Визнавати, що борг не повернуть."
+},
+"e": "🗑️",
+"c": "bizFinance"
+},
+{
+"id": "c1-stock-exchange",
+"w": "stock exchange",
+"ipa": "ˈstɑk ɪksˌtʃeɪndʒ",
+"pos": "n",
+"lvl": "C1",
+"def": "A place where shares in companies are bought and sold.",
+"ex": "The company is listed on the stock exchange.",
+"m": {
+"tr": "borsa",
+"es": "bolsa de valores",
+"pt": "bolsa de valores",
+"de": "Börse",
+"ru": "фондовая биржа",
+"uk": "фондова біржа"
+},
+"d": {
+"tr": "Şirket hisselerinin alınıp satıldığı yer.",
+"es": "Lugar donde se compran y venden acciones.",
+"pt": "Lugar onde se compram e vendem ações.",
+"de": "Ort, an dem Aktien gehandelt werden.",
+"ru": "Место торговли акциями компаний.",
+"uk": "Місце торгівлі акціями компаній."
+},
+"e": "🏛️",
+"c": "bizFinance"
+},
+{
+"id": "c1-valuation",
+"w": "valuation",
+"ipa": "ˌvæl.juˈeɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A judgement of how much something is worth.",
+"ex": "The start-up's valuation is $50 million.",
+"m": {
+"tr": "değerleme",
+"es": "valoración",
+"pt": "avaliação (de valor)",
+"de": "Bewertung",
+"ru": "оценка (стоимости)",
+"uk": "оцінка (вартості)"
+},
+"d": {
+"tr": "Bir şeyin ne kadar değerli olduğuna dair yargı.",
+"es": "Juicio sobre cuánto vale algo.",
+"pt": "Avaliação de quanto algo vale.",
+"de": "Einschätzung, wie viel etwas wert ist.",
+"ru": "Определение стоимости чего-то.",
+"uk": "Визначення вартості чогось."
+},
+"e": "🏷️",
+"c": "bizFinance"
+},
+{
+"id": "c1-bargaining-power",
+"w": "bargaining power",
+"ipa": "ˈbɑr.ɡə.nɪŋ ˌpaʊ.ər",
+"pos": "n",
+"lvl": "C1",
+"def": "How strong your position is in a negotiation.",
+"ex": "Big buyers have more bargaining power.",
+"m": {
+"tr": "pazarlık gücü",
+"es": "poder de negociación",
+"pt": "poder de barganha",
+"de": "Verhandlungsmacht",
+"ru": "переговорная сила",
+"uk": "переговорна сила"
+},
+"d": {
+"tr": "Bir müzakerede konumunun ne kadar güçlü olduğu.",
+"es": "Lo fuerte que es tu posición al negociar.",
+"pt": "Quão forte é sua posição numa negociação.",
+"de": "Wie stark die eigene Verhandlungsposition ist.",
+"ru": "Насколько сильна твоя позиция в переговорах.",
+"uk": "Наскільки сильна твоя позиція в переговорах."
+},
+"e": "💪",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-counteroffer",
+"w": "counteroffer",
+"ipa": "ˈkaʊn.tərˌɔ.fər",
+"pos": "n",
+"lvl": "C1",
+"def": "An offer you make in reply to another offer.",
+"ex": "They rejected our price and made a counteroffer.",
+"m": {
+"tr": "karşı teklif",
+"es": "contraoferta",
+"pt": "contraproposta",
+"de": "Gegenangebot",
+"ru": "встречное предложение",
+"uk": "зустрічна пропозиція"
+},
+"d": {
+"tr": "Başka bir teklife yanıt olarak yaptığın teklif.",
+"es": "Oferta que haces en respuesta a otra.",
+"pt": "Oferta feita em resposta a outra.",
+"de": "Angebot als Antwort auf ein anderes.",
+"ru": "Предложение в ответ на другое.",
+"uk": "Пропозиція у відповідь на іншу."
+},
+"e": "↔️",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-concession",
+"w": "concession",
+"ipa": "kənˈseʃ.ən",
+"pos": "n",
+"lvl": "C1",
+"def": "Something you agree to give up to reach an agreement.",
+"ex": "Both sides had to make concessions.",
+"m": {
+"tr": "taviz",
+"es": "concesión",
+"pt": "concessão",
+"de": "Zugeständnis",
+"ru": "уступка",
+"uk": "поступка"
+},
+"d": {
+"tr": "Anlaşmaya varmak için vazgeçmeyi kabul ettiğin şey.",
+"es": "Algo que cedes para llegar a un acuerdo.",
+"pt": "Algo que você cede para chegar a um acordo.",
+"de": "Etwas, das man zur Einigung aufgibt.",
+"ru": "То, чем жертвуешь ради соглашения.",
+"uk": "Те, чим жертвуєш заради угоди."
+},
+"e": "🫳",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-leverage",
+"w": "leverage",
+"ipa": "ˈlev.ər.ɪdʒ",
+"pos": "n",
+"lvl": "C1",
+"def": "Power to influence a situation or person.",
+"ex": "Having other offers gives you leverage.",
+"m": {
+"tr": "koz, etki gücü",
+"es": "influencia, ventaja",
+"pt": "poder de influência",
+"de": "Druckmittel",
+"ru": "рычаг давления",
+"uk": "важіль впливу"
+},
+"d": {
+"tr": "Bir durumu ya da kişiyi etkileme gücü.",
+"es": "Poder para influir en una situación o persona.",
+"pt": "Poder de influenciar uma situação ou pessoa.",
+"de": "Macht, eine Lage zu beeinflussen.",
+"ru": "Возможность влиять на ситуацию.",
+"uk": "Можливість впливати на ситуацію."
+},
+"e": "🪨",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-clause",
+"w": "clause",
+"ipa": "klɔz",
+"pos": "n",
+"lvl": "C1",
+"def": "One part of a legal contract.",
+"ex": "Read clause 7 carefully.",
+"m": {
+"tr": "madde (sözleşme)",
+"es": "cláusula",
+"pt": "cláusula",
+"de": "Klausel",
+"ru": "пункт (договора)",
+"uk": "пункт (договору)"
+},
+"d": {
+"tr": "Yasal bir sözleşmenin bir bölümü.",
+"es": "Una parte de un contrato legal.",
+"pt": "Uma parte de um contrato legal.",
+"de": "Ein Teil eines Vertrags.",
+"ru": "Часть юридического договора.",
+"uk": "Частина юридичного договору."
+},
+"e": "§",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-breach-of-contract",
+"w": "breach of contract",
+"ipa": "ˌbritʃ əv ˈkɑn.trækt",
+"pos": "n",
+"lvl": "C1",
+"def": "Not doing what a contract says you must do.",
+"ex": "Late delivery is a breach of contract.",
+"m": {
+"tr": "sözleşme ihlali",
+"es": "incumplimiento de contrato",
+"pt": "quebra de contrato",
+"de": "Vertragsbruch",
+"ru": "нарушение договора",
+"uk": "порушення договору"
+},
+"d": {
+"tr": "Bir sözleşmenin yapman gerektiğini söylediğini yapmamak.",
+"es": "No hacer lo que dice un contrato.",
+"pt": "Não cumprir o que o contrato exige.",
+"de": "Nicht tun, was ein Vertrag verlangt.",
+"ru": "Невыполнение условий договора.",
+"uk": "Невиконання умов договору."
+},
+"e": "💥",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-binding",
+"w": "binding",
+"ipa": "ˈbaɪn.dɪŋ",
+"pos": "adj",
+"lvl": "C1",
+"def": "That must be obeyed by law.",
+"ex": "Once you sign, the agreement is legally binding.",
+"m": {
+"tr": "bağlayıcı",
+"es": "vinculante",
+"pt": "vinculativo",
+"de": "verbindlich",
+"ru": "обязывающий",
+"uk": "обов'язковий (юридично)"
+},
+"d": {
+"tr": "Yasal olarak uyulması zorunlu.",
+"es": "Que hay que cumplir por ley.",
+"pt": "Que deve ser cumprido por lei.",
+"de": "Rechtlich zu befolgen.",
+"ru": "Обязательный по закону.",
+"uk": "Обов'язковий за законом."
+},
+"e": "🔒",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-win-win",
+"w": "win-win",
+"ipa": "ˌwɪnˈwɪn",
+"pos": "adj",
+"lvl": "C1",
+"def": "Good for both sides.",
+"ex": "We found a win-win solution.",
+"m": {
+"tr": "iki taraf için de kazançlı",
+"es": "beneficioso para ambos",
+"pt": "ganha-ganha",
+"de": "für beide Seiten vorteilhaft",
+"ru": "взаимовыгодный (вариант)",
+"uk": "виграшний для обох"
+},
+"d": {
+"tr": "Her iki taraf için de iyi.",
+"es": "Bueno para ambas partes.",
+"pt": "Bom para os dois lados.",
+"de": "Gut für beide Seiten.",
+"ru": "Хороший для обеих сторон.",
+"uk": "Добрий для обох сторін."
+},
+"e": "🏆",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-bottom-line",
+"w": "bottom line",
+"ipa": "ˌbɑt.əm ˈlaɪn",
+"pos": "n",
+"lvl": "C1",
+"def": "The most important fact or the lowest price you accept.",
+"ex": "The bottom line is we can't go below €500.",
+"m": {
+"tr": "son nokta, esas mesele",
+"es": "lo esencial, mínimo aceptable",
+"pt": "o essencial, limite mínimo",
+"de": "das Wesentliche, Schmerzgrenze",
+"ru": "суть дела, крайняя цена",
+"uk": "суть справи, крайня ціна"
+},
+"d": {
+"tr": "En önemli gerçek ya da kabul ettiğin en düşük fiyat.",
+"es": "El hecho principal o el precio mínimo que aceptas.",
+"pt": "O fato principal ou o preço mínimo aceito.",
+"de": "Das Wichtigste oder der niedrigste akzeptierte Preis.",
+"ru": "Главное или минимальная приемлемая цена.",
+"uk": "Головне чи мінімальна прийнятна ціна."
+},
+"e": "📍",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-mutually-beneficial",
+"w": "mutually beneficial",
+"ipa": "ˌmju.tʃu.ə.li ˌben.əˈfɪʃ.əl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Helping both people or groups.",
+"ex": "We want a mutually beneficial partnership.",
+"m": {
+"tr": "karşılıklı yarar sağlayan",
+"es": "mutuamente beneficioso",
+"pt": "mutuamente benéfico",
+"de": "beiderseitig vorteilhaft",
+"ru": "взаимовыгодный",
+"uk": "взаємовигідний"
+},
+"d": {
+"tr": "Her iki kişiye ya da gruba da yardım eden.",
+"es": "Que ayuda a las dos partes.",
+"pt": "Que ajuda as duas partes.",
+"de": "Hilft beiden Seiten.",
+"ru": "Помогающий обеим сторонам.",
+"uk": "Що допомагає обом сторонам."
+},
+"e": "🤲",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-sign-off-on",
+"w": "sign off on",
+"ipa": "ˌsaɪn ˈɔf ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To give official approval for something.",
+"ex": "The director needs to sign off on the budget.",
+"m": {
+"tr": "onaylamak (resmî)",
+"es": "dar el visto bueno a",
+"pt": "aprovar oficialmente",
+"de": "absegnen",
+"ru": "утвердить",
+"uk": "затвердити"
+},
+"d": {
+"tr": "Bir şeye resmî onay vermek.",
+"es": "Dar la aprobación oficial a algo.",
+"pt": "Dar a aprovação oficial a algo.",
+"de": "Offiziell zustimmen.",
+"ru": "Официально одобрить.",
+"uk": "Офіційно схвалити."
+},
+"e": "✍️",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-renegotiate",
+"w": "renegotiate",
+"ipa": "ˌri.nəˈɡoʊ.ʃi.eɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To discuss an agreement again to change it.",
+"ex": "We want to renegotiate the contract.",
+"m": {
+"tr": "yeniden müzakere etmek",
+"es": "renegociar",
+"pt": "renegociar",
+"de": "neu verhandeln",
+"ru": "пересматривать условия",
+"uk": "переглядати умови"
+},
+"d": {
+"tr": "Değiştirmek için bir anlaşmayı yeniden görüşmek.",
+"es": "Volver a negociar un acuerdo para cambiarlo.",
+"pt": "Negociar de novo um acordo para mudá-lo.",
+"de": "Einen Vertrag erneut verhandeln.",
+"ru": "Заново обсуждать соглашение.",
+"uk": "Знову обговорювати угоду."
+},
+"e": "🔁",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-agreement-in-principle",
+"w": "agreement in principle",
+"ipa": "əˌɡri.mənt ɪn ˈprɪn.sə.pəl",
+"pos": "n",
+"lvl": "C1",
+"def": "Agreeing on the main idea before the details.",
+"ex": "We have an agreement in principle.",
+"m": {
+"tr": "prensipte anlaşma",
+"es": "acuerdo de principio",
+"pt": "acordo de princípio",
+"de": "grundsätzliche Einigung",
+"ru": "принципиальное согласие",
+"uk": "принципова згода"
+},
+"d": {
+"tr": "Ayrıntılardan önce ana fikirde anlaşmak.",
+"es": "Acordar la idea principal antes de los detalles.",
+"pt": "Concordar na ideia principal antes dos detalhes.",
+"de": "Einigung über das Wesentliche vor den Details.",
+"ru": "Согласие в главном до деталей.",
+"uk": "Згода в головному до деталей."
+},
+"e": "🟡",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-deal-breaker",
+"w": "deal-breaker",
+"ipa": "ˈdil ˌbreɪ.kər",
+"pos": "n",
+"lvl": "C1",
+"def": "Something that makes you refuse an agreement.",
+"ex": "The long contract was a deal-breaker for us.",
+"m": {
+"tr": "anlaşmayı bozan şey",
+"es": "factor decisivo para rechazar",
+"pt": "motivo para desistir",
+"de": "K.-o.-Kriterium",
+"ru": "неприемлемое условие",
+"uk": "неприйнятна умова"
+},
+"d": {
+"tr": "Bir anlaşmayı reddetmene neden olan şey.",
+"es": "Algo que te hace rechazar un acuerdo.",
+"pt": "Algo que faz você recusar um acordo.",
+"de": "Etwas, weswegen man einen Deal ablehnt.",
+"ru": "То, из-за чего отказываешься от сделки.",
+"uk": "Те, через що відмовляєшся від угоди."
+},
+"e": "🛑",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-non-negotiable",
+"w": "non-negotiable",
+"ipa": "ˌnɑn.nəˈɡoʊ.ʃi.ə.bəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not possible to change by discussion.",
+"ex": "The delivery date is non-negotiable.",
+"m": {
+"tr": "pazarlığa kapalı",
+"es": "innegociable",
+"pt": "inegociável",
+"de": "nicht verhandelbar",
+"ru": "не обсуждается",
+"uk": "не обговорюється"
+},
+"d": {
+"tr": "Tartışarak değiştirilmesi mümkün olmayan.",
+"es": "Que no se puede cambiar negociando.",
+"pt": "Que não pode ser mudado com negociação.",
+"de": "Nicht durch Verhandlung zu ändern.",
+"ru": "Не подлежит обсуждению.",
+"uk": "Не підлягає обговоренню."
+},
+"e": "🔐",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-walk-away",
+"w": "walk away",
+"ipa": "ˌwɔk əˈweɪ",
+"pos": "pv",
+"lvl": "C1",
+"def": "To leave a negotiation without agreeing.",
+"ex": "If the price is too high, we'll walk away.",
+"m": {
+"tr": "masadan kalkmak",
+"es": "retirarse (de la negociación)",
+"pt": "abandonar a negociação",
+"de": "aussteigen (aus Verhandlungen)",
+"ru": "выйти из переговоров",
+"uk": "вийти з переговорів"
+},
+"d": {
+"tr": "Anlaşmadan bir müzakereden ayrılmak.",
+"es": "Dejar una negociación sin llegar a un acuerdo.",
+"pt": "Sair de uma negociação sem acordo.",
+"de": "Verhandlungen ohne Einigung verlassen.",
+"ru": "Уйти с переговоров без соглашения.",
+"uk": "Піти з переговорів без угоди."
+},
+"e": "🚶",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-meet-halfway",
+"w": "meet halfway",
+"ipa": "ˌmit ˌhæfˈweɪ",
+"pos": "phr",
+"lvl": "C1",
+"def": "To agree to something between two positions.",
+"ex": "Let's meet halfway on the price.",
+"m": {
+"tr": "orta yolda buluşmak",
+"es": "llegar a un término medio",
+"pt": "chegar a um meio-termo",
+"de": "sich in der Mitte treffen",
+"ru": "пойти навстречу друг другу",
+"uk": "піти назустріч одне одному"
+},
+"d": {
+"tr": "İki konum arasında bir şeyde anlaşmak.",
+"es": "Acordar algo intermedio entre dos posturas.",
+"pt": "Concordar com algo entre duas posições.",
+"de": "Sich auf einen Mittelweg einigen.",
+"ru": "Сойтись на середине.",
+"uk": "Зійтися посередині."
+},
+"e": "🤝",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-fine-print",
+"w": "fine print",
+"ipa": "ˈfaɪn ˌprɪnt",
+"pos": "n",
+"lvl": "C1",
+"def": "The small, detailed parts of a contract.",
+"ex": "Always read the fine print.",
+"m": {
+"tr": "ince ayrıntılar (sözleşme)",
+"es": "letra pequeña",
+"pt": "letras miúdas",
+"de": "Kleingedrucktes",
+"ru": "мелкий шрифт",
+"uk": "дрібний шрифт"
+},
+"d": {
+"tr": "Bir sözleşmenin küçük, ayrıntılı bölümleri.",
+"es": "Las partes pequeñas y detalladas de un contrato.",
+"pt": "As partes pequenas e detalhadas de um contrato.",
+"de": "Kleine, detaillierte Vertragsteile.",
+"ru": "Мелкие подробные пункты договора.",
+"uk": "Дрібні детальні пункти договору."
+},
+"e": "🔎",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-arbitration",
+"w": "arbitration",
+"ipa": "ˌɑr.bəˈtreɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "When an independent person decides a disagreement.",
+"ex": "The dispute went to arbitration.",
+"m": {
+"tr": "tahkim",
+"es": "arbitraje",
+"pt": "arbitragem",
+"de": "Schiedsverfahren",
+"ru": "арбитраж",
+"uk": "арбітраж"
+},
+"d": {
+"tr": "Bağımsız bir kişinin bir anlaşmazlığa karar vermesi.",
+"es": "Cuando una persona independiente resuelve un conflicto.",
+"pt": "Quando uma pessoa independente decide um conflito.",
+"de": "Wenn ein Unabhängiger einen Streit entscheidet.",
+"ru": "Решение спора независимым лицом.",
+"uk": "Вирішення спору незалежною особою."
+},
+"e": "⚖️",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-penalty-clause",
+"w": "penalty clause",
+"ipa": "ˈpen.əl.ti ˌklɔz",
+"pos": "n",
+"lvl": "C1",
+"def": "A part of a contract saying what you pay if you break it.",
+"ex": "There's a penalty clause for late delivery.",
+"m": {
+"tr": "cezai şart",
+"es": "cláusula penal",
+"pt": "cláusula penal",
+"de": "Vertragsstrafe",
+"ru": "штрафная оговорка",
+"uk": "штрафне застереження"
+},
+"d": {
+"tr": "Sözleşmeyi bozarsan ne ödeyeceğini söyleyen bölüm.",
+"es": "Parte del contrato que dice qué pagas si lo incumples.",
+"pt": "Parte do contrato que diz quanto paga se quebrá-lo.",
+"de": "Vertragsteil zu Zahlungen bei Bruch.",
+"ru": "Пункт о плате за нарушение договора.",
+"uk": "Пункт про плату за порушення договору."
+},
+"e": "💢",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-verbal-agreement",
+"w": "verbal agreement",
+"ipa": "ˌvɜr.bəl əˈɡri.mənt",
+"pos": "n",
+"lvl": "C1",
+"def": "An agreement that is spoken, not written.",
+"ex": "A verbal agreement is hard to prove.",
+"m": {
+"tr": "sözlü anlaşma",
+"es": "acuerdo verbal",
+"pt": "acordo verbal",
+"de": "mündliche Vereinbarung",
+"ru": "устная договорённость",
+"uk": "усна домовленість"
+},
+"d": {
+"tr": "Yazılı değil sözlü olan anlaşma.",
+"es": "Acuerdo hablado, no escrito.",
+"pt": "Acordo falado, não escrito.",
+"de": "Gesprochene, nicht geschriebene Vereinbarung.",
+"ru": "Договорённость на словах.",
+"uk": "Домовленість на словах."
+},
+"e": "🗣️",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-memorandum-of-understanding",
+"w": "memorandum of understanding",
+"ipa": "ˌmem.əˌræn.dəm əv ˌʌn.dərˈstæn.dɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "A written document showing two sides agree in general.",
+"ex": "The two firms signed a memorandum of understanding.",
+"m": {
+"tr": "mutabakat zaptı",
+"es": "memorando de entendimiento",
+"pt": "memorando de entendimento",
+"de": "Absichtserklärung",
+"ru": "меморандум о взаимопонимании",
+"uk": "меморандум про взаєморозуміння"
+},
+"d": {
+"tr": "İki tarafın genel olarak anlaştığını gösteren yazılı belge.",
+"es": "Documento escrito que muestra un acuerdo general.",
+"pt": "Documento escrito que mostra acordo geral.",
+"de": "Schriftliche Erklärung allgemeiner Einigkeit.",
+"ru": "Документ об общем согласии сторон.",
+"uk": "Документ про загальну згоду сторін."
+},
+"e": "📜",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-due-diligence",
+"w": "due diligence",
+"ipa": "ˌdu ˈdɪl.ə.dʒəns",
+"pos": "n",
+"lvl": "C1",
+"def": "Careful checking before you buy a company or sign a deal.",
+"ex": "We did our due diligence before the purchase.",
+"m": {
+"tr": "durum tespiti incelemesi",
+"es": "diligencia debida",
+"pt": "due diligence",
+"de": "Sorgfaltsprüfung",
+"ru": "комплексная проверка",
+"uk": "комплексна перевірка"
+},
+"d": {
+"tr": "Bir şirket almadan ya da anlaşma imzalamadan önce dikkatli kontrol.",
+"es": "Revisión cuidadosa antes de comprar o firmar.",
+"pt": "Verificação cuidadosa antes de comprar ou assinar.",
+"de": "Gründliche Prüfung vor einem Kauf.",
+"ru": "Тщательная проверка перед сделкой.",
+"uk": "Ретельна перевірка перед угодою."
+},
+"e": "🕵️",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-exclusivity",
+"w": "exclusivity",
+"ipa": "ˌek.skluˈsɪv.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "The right to be the only one allowed to do something.",
+"ex": "They want exclusivity in the Turkish market.",
+"m": {
+"tr": "münhasırlık",
+"es": "exclusividad",
+"pt": "exclusividade",
+"de": "Exklusivität",
+"ru": "эксклюзивность",
+"uk": "ексклюзивність"
+},
+"d": {
+"tr": "Bir şeyi yapmaya izinli tek kişi olma hakkı.",
+"es": "El derecho a ser el único que puede hacer algo.",
+"pt": "O direito de ser o único a fazer algo.",
+"de": "Das Recht, als Einziger etwas zu tun.",
+"ru": "Право быть единственным в чём-то.",
+"uk": "Право бути єдиним у чомусь."
+},
+"e": "🔑",
+"c": "bizNegotiation"
+},
+{
+"id": "c1-play-hardball",
+"w": "play hardball",
+"ipa": "ˌpleɪ ˈhɑrd.bɔl",
+"pos": "phr",
+"lvl": "C1",
+"def": "To be very tough in a negotiation.",
+"ex": "The supplier is playing hardball on price.",
+"m": {
+"tr": "sert tavır almak",
+"es": "ponerse duro",
+"pt": "jogar duro",
+"de": "hart verhandeln",
+"ru": "жёстко вести переговоры",
+"uk": "жорстко вести переговори"
+},
+"d": {
+"tr": "Bir müzakerede çok sert olmak.",
+"es": "Ser muy duro en una negociación.",
+"pt": "Ser muito duro numa negociação.",
+"de": "In einer Verhandlung sehr hart sein.",
+"ru": "Быть очень жёстким в переговорах.",
+"uk": "Бути дуже жорстким у переговорах."
+},
+"e": "⚾",
+"c": "bizNegotiation"
 }
 ]
