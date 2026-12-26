@@ -245,7 +245,7 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
 
 /// The four main parts of the word list.
 enum WordSection: String, CaseIterable, Identifiable, Sendable {
-    case topics, everyday, business, adjectives, phrasal
+    case topics, everyday, business
 
     var id: String { rawValue }
     var emoji: String {
@@ -253,22 +253,18 @@ enum WordSection: String, CaseIterable, Identifiable, Sendable {
         case .topics: "🗂️"
         case .everyday: "🏙️"
         case .business: "💼"
-        case .adjectives: "🎨"
-        case .phrasal: "🧩"
         }
     }
     var key: String { "section.\(rawValue)" }
 
     /// Whether this section is split into subsections (category chips).
-    var hasCategories: Bool { self == .topics || self == .everyday || self == .business }
+    var hasCategories: Bool { true }
 
     func contains(_ word: Word) -> Bool {
         switch self {
         case .topics: word.category.section == .topics
         case .everyday: word.category.section == .everyday
         case .business: word.category.section == .business
-        case .adjectives: word.pos == "adj"
-        case .phrasal: word.pos == "pv"
         }
     }
 }
