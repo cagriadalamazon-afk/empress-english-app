@@ -6505,5 +6505,1571 @@
 },
 "e": "🐌",
 "c": "bills"
+},
+{
+"id": "b2-hill-start",
+"w": "hill start",
+"ipa": "ˈhɪl ˌstɑrt",
+"pos": "n",
+"lvl": "B2",
+"def": "Starting a car on a slope without rolling back.",
+"ex": "The examiner asked me to do a hill start.",
+"m": {
+"tr": "yokuşta kalkış",
+"es": "arranque en pendiente",
+"pt": "arrancada em subida",
+"de": "Anfahren am Berg",
+"ru": "трогание на подъёме",
+"uk": "рушання на підйомі"
+},
+"d": {
+"tr": "Geri kaymadan yokuşta arabayı hareket ettirmek.",
+"es": "Arrancar el coche en una cuesta sin ir hacia atrás.",
+"pt": "Arrancar o carro numa ladeira sem voltar.",
+"de": "Am Hang anfahren, ohne zurückzurollen.",
+"ru": "Начало движения на склоне без отката.",
+"uk": "Початок руху на схилі без відкату."
+},
+"e": "⛰️",
+"c": "license"
+},
+{
+"id": "b2-dashboard",
+"w": "dashboard",
+"ipa": "ˈdæʃ.bɔrd",
+"pos": "n",
+"lvl": "B2",
+"def": "The part in front of the driver with the controls and lights.",
+"ex": "A red light came on on the dashboard.",
+"m": {
+"tr": "gösterge paneli",
+"es": "salpicadero",
+"pt": "painel do carro",
+"de": "Armaturenbrett",
+"ru": "приборная панель",
+"uk": "приладова панель"
+},
+"d": {
+"tr": "Sürücünün önünde kontrol ve ışıkların olduğu bölüm.",
+"es": "La parte delante del conductor con mandos y luces.",
+"pt": "A parte na frente do motorista com controles e luzes.",
+"de": "Teil vor dem Fahrer mit Anzeigen.",
+"ru": "Панель перед водителем с приборами.",
+"uk": "Панель перед водієм із приладами."
+},
+"e": "🎛️",
+"c": "license"
+},
+{
+"id": "b2-roadworthy",
+"w": "roadworthy",
+"ipa": "ˈroʊdˌwɜr.ði",
+"pos": "adj",
+"lvl": "B2",
+"def": "Safe enough to be driven on the road.",
+"ex": "The car isn't roadworthy with these tyres.",
+"m": {
+"tr": "yola çıkmaya uygun",
+"es": "apto para circular",
+"pt": "em condições de rodar",
+"de": "verkehrstauglich",
+"ru": "исправный для езды",
+"uk": "справний для їзди"
+},
+"d": {
+"tr": "Yolda kullanılacak kadar güvenli.",
+"es": "Lo bastante seguro para circular.",
+"pt": "Seguro o suficiente para rodar.",
+"de": "Sicher genug für die Straße.",
+"ru": "Достаточно безопасный для дороги.",
+"uk": "Досить безпечний для дороги."
+},
+"e": "✔️",
+"c": "license"
+},
+{
+"id": "b2-mot",
+"w": "MOT",
+"ipa": "ˌem.oʊˈti",
+"pos": "n",
+"lvl": "B2",
+"def": "A yearly test that checks a car is safe (UK).",
+"ex": "My car failed its MOT.",
+"m": {
+"tr": "araç muayenesi",
+"es": "inspección técnica (ITV)",
+"pt": "inspeção veicular",
+"de": "TÜV",
+"ru": "техосмотр",
+"uk": "техогляд"
+},
+"d": {
+"tr": "Arabanın güvenli olup olmadığını kontrol eden yıllık test.",
+"es": "Prueba anual que comprueba que el coche es seguro.",
+"pt": "Teste anual que confere se o carro é seguro.",
+"de": "Jährliche Prüfung der Fahrzeugsicherheit.",
+"ru": "Ежегодная проверка безопасности машины.",
+"uk": "Щорічна перевірка безпеки машини."
+},
+"e": "🔍",
+"c": "license"
+},
+{
+"id": "b2-vehicle-registration",
+"w": "vehicle registration",
+"ipa": "ˈvi.ə.kəl ˌredʒ.ɪˈstreɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "The official record of who owns a car.",
+"ex": "Keep the vehicle registration in a safe place.",
+"m": {
+"tr": "araç ruhsatı",
+"es": "permiso de circulación",
+"pt": "documento do veículo",
+"de": "Fahrzeugschein",
+"ru": "регистрация автомобиля",
+"uk": "реєстрація автомобіля"
+},
+"d": {
+"tr": "Arabanın kime ait olduğunun resmî kaydı.",
+"es": "El registro oficial de quién es dueño del coche.",
+"pt": "O registro oficial de quem é dono do carro.",
+"de": "Amtlicher Nachweis des Fahrzeughalters.",
+"ru": "Официальная запись о владельце машины.",
+"uk": "Офіційний запис про власника машини."
+},
+"e": "📃",
+"c": "license"
+},
+{
+"id": "b2-number-plate",
+"w": "number plate",
+"ipa": "ˈnʌm.bər ˌpleɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "The sign with letters and numbers on a car.",
+"ex": "The camera read his number plate.",
+"m": {
+"tr": "plaka",
+"es": "matrícula",
+"pt": "placa do carro",
+"de": "Nummernschild",
+"ru": "номерной знак",
+"uk": "номерний знак"
+},
+"d": {
+"tr": "Arabanın üstündeki harf ve rakamlı levha.",
+"es": "La placa con letras y números del coche.",
+"pt": "A placa com letras e números do carro.",
+"de": "Schild mit Buchstaben und Zahlen am Auto.",
+"ru": "Табличка с буквами и цифрами на машине.",
+"uk": "Табличка з літерами й цифрами на машині."
+},
+"e": "🔤",
+"c": "license"
+},
+{
+"id": "b2-manoeuvre",
+"w": "manoeuvre",
+"ipa": "məˈnu.vər",
+"pos": "n",
+"lvl": "B2",
+"def": "A careful movement of a car, like parking or turning.",
+"ex": "You'll be asked to do one manoeuvre in the test.",
+"m": {
+"tr": "manevra",
+"es": "maniobra",
+"pt": "manobra",
+"de": "Fahrmanöver",
+"ru": "манёвр",
+"uk": "маневр"
+},
+"d": {
+"tr": "Park etme ya da dönme gibi dikkatli araba hareketi.",
+"es": "Movimiento cuidadoso del coche, como aparcar o girar.",
+"pt": "Movimento cuidadoso do carro, como estacionar ou virar.",
+"de": "Vorsichtige Bewegung wie Einparken oder Wenden.",
+"ru": "Осторожное движение машины, как парковка.",
+"uk": "Обережний рух машини, як паркування."
+},
+"e": "🔄",
+"c": "license"
+},
+{
+"id": "b2-residential-area",
+"w": "residential area",
+"ipa": "ˌrez.ɪˈden.ʃəl ˌer.i.ə",
+"pos": "n",
+"lvl": "B2",
+"def": "A part of a town where people live.",
+"ex": "The speed limit in residential areas is 30.",
+"m": {
+"tr": "yerleşim bölgesi",
+"es": "zona residencial",
+"pt": "área residencial",
+"de": "Wohngebiet",
+"ru": "жилой район",
+"uk": "житловий район"
+},
+"d": {
+"tr": "Bir kasabada insanların yaşadığı bölge.",
+"es": "Parte de una ciudad donde vive la gente.",
+"pt": "Parte da cidade onde as pessoas moram.",
+"de": "Teil einer Stadt, in dem Menschen wohnen.",
+"ru": "Часть города, где живут люди.",
+"uk": "Частина міста, де живуть люди."
+},
+"e": "🏘️",
+"c": "license"
+},
+{
+"id": "b2-defensive-driving",
+"w": "defensive driving",
+"ipa": "dɪˌfen.sɪv ˈdraɪ.vɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Driving carefully and expecting other drivers' mistakes.",
+"ex": "Defensive driving helps prevent accidents.",
+"m": {
+"tr": "savunmacı sürüş",
+"es": "conducción defensiva",
+"pt": "direção defensiva",
+"de": "defensives Fahren",
+"ru": "защитное вождение",
+"uk": "захисне водіння"
+},
+"d": {
+"tr": "Dikkatli sürüp diğer sürücülerin hatalarını beklemek.",
+"es": "Conducir con cuidado esperando errores de otros.",
+"pt": "Dirigir com cuidado esperando erros dos outros.",
+"de": "Vorsichtig fahren und mit Fehlern anderer rechnen.",
+"ru": "Осторожная езда с учётом чужих ошибок.",
+"uk": "Обережна їзда з урахуванням чужих помилок."
+},
+"e": "🛡️",
+"c": "license"
+},
+{
+"id": "b2-automatic-transmission",
+"w": "automatic transmission",
+"ipa": "ˌɔ.təˌmæt.ɪk trænzˈmɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A car system that changes gear by itself.",
+"ex": "I passed my test in a car with automatic transmission.",
+"m": {
+"tr": "otomatik vites",
+"es": "cambio automático",
+"pt": "câmbio automático",
+"de": "Automatikgetriebe",
+"ru": "автоматическая коробка передач",
+"uk": "автоматична коробка передач"
+},
+"d": {
+"tr": "Vitesi kendi değiştiren araba sistemi.",
+"es": "Sistema del coche que cambia de marcha solo.",
+"pt": "Sistema do carro que troca de marcha sozinho.",
+"de": "System, das die Gänge selbst wechselt.",
+"ru": "Коробка, переключающая передачи сама.",
+"uk": "Коробка, що перемикає передачі сама."
+},
+"e": "🅰️",
+"c": "license"
+},
+{
+"id": "b2-manual-transmission",
+"w": "manual transmission",
+"ipa": "ˌmæn.ju.əl trænzˈmɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A car system where the driver changes gear.",
+"ex": "Most cars here have manual transmission.",
+"m": {
+"tr": "manuel vites",
+"es": "cambio manual",
+"pt": "câmbio manual",
+"de": "Schaltgetriebe",
+"ru": "механическая коробка передач",
+"uk": "механічна коробка передач"
+},
+"d": {
+"tr": "Sürücünün vitesi değiştirdiği araba sistemi.",
+"es": "Sistema en el que el conductor cambia de marcha.",
+"pt": "Sistema em que o motorista troca de marcha.",
+"de": "System, bei dem der Fahrer schaltet.",
+"ru": "Коробка, где передачи переключает водитель.",
+"uk": "Коробка, де передачі перемикає водій."
+},
+"e": "🕹️",
+"c": "license"
+},
+{
+"id": "b2-disqualified",
+"w": "disqualified",
+"ipa": "dɪsˈkwɑl.ɪ.faɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not allowed to drive because of breaking the law.",
+"ex": "He was disqualified from driving for a year.",
+"m": {
+"tr": "ehliyetine el konmuş",
+"es": "inhabilitado para conducir",
+"pt": "proibido de dirigir",
+"de": "mit Fahrverbot",
+"ru": "лишённый прав",
+"uk": "позбавлений прав"
+},
+"d": {
+"tr": "Yasayı çiğnediği için araba kullanması yasaklanmış.",
+"es": "Al que no dejan conducir por infringir la ley.",
+"pt": "Proibido de dirigir por violar a lei.",
+"de": "Darf wegen Gesetzesverstoß nicht fahren.",
+"ru": "Лишённый права водить за нарушение.",
+"uk": "Позбавлений права водити за порушення."
+},
+"e": "🚫",
+"c": "license"
+},
+{
+"id": "b2-driving-record",
+"w": "driving record",
+"ipa": "ˈdraɪ.vɪŋ ˌrek.ərd",
+"pos": "n",
+"lvl": "B2",
+"def": "The official history of a driver's fines and accidents.",
+"ex": "A clean driving record lowers your insurance.",
+"m": {
+"tr": "sürücü sicili",
+"es": "historial de conducción",
+"pt": "histórico de motorista",
+"de": "Fahrerakte",
+"ru": "водительская история",
+"uk": "водійська історія"
+},
+"d": {
+"tr": "Bir sürücünün cezalarının ve kazalarının resmî geçmişi.",
+"es": "Historial oficial de multas y accidentes de un conductor.",
+"pt": "Histórico oficial de multas e acidentes do motorista.",
+"de": "Amtliche Aufzeichnung von Strafen und Unfällen.",
+"ru": "Официальная история штрафов и аварий водителя.",
+"uk": "Офіційна історія штрафів і аварій водія."
+},
+"e": "📁",
+"c": "license"
+},
+{
+"id": "b2-speed-awareness-course",
+"w": "speed awareness course",
+"ipa": "ˈspid əˌwer.nəs ˌkɔrs",
+"pos": "n",
+"lvl": "B2",
+"def": "A class some drivers take after speeding instead of points.",
+"ex": "I did a speed awareness course instead of getting points.",
+"m": {
+"tr": "hız farkındalık kursu",
+"es": "curso de concienciación sobre velocidad",
+"pt": "curso de reciclagem sobre velocidade",
+"de": "Geschwindigkeitsseminar",
+"ru": "курс по скоростному режиму",
+"uk": "курс зі швидкісного режиму"
+},
+"d": {
+"tr": "Bazı sürücülerin hız yaptıktan sonra ceza puanı yerine aldığı ders.",
+"es": "Clase que hacen algunos conductores tras correr en vez de puntos.",
+"pt": "Aula que alguns motoristas fazem depois de correr em vez de pontos.",
+"de": "Kurs statt Punkten nach zu schnellem Fahren.",
+"ru": "Курс для водителей вместо штрафных баллов.",
+"uk": "Курс для водіїв замість штрафних балів."
+},
+"e": "🎓",
+"c": "license"
+},
+{
+"id": "b2-tailgating",
+"w": "tailgating",
+"ipa": "ˈteɪl.ɡeɪ.tɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Driving too close behind another car.",
+"ex": "Tailgating is dangerous and illegal.",
+"m": {
+"tr": "yakın takip (araç)",
+"es": "ir pegado al coche de delante",
+"pt": "colar na traseira",
+"de": "Drängeln",
+"ru": "езда впритык",
+"uk": "їзда впритул"
+},
+"d": {
+"tr": "Başka bir arabanın çok yakınında arkadan gitmek.",
+"es": "Conducir demasiado cerca del coche de delante.",
+"pt": "Dirigir perto demais do carro da frente.",
+"de": "Zu dicht hinter einem anderen Auto fahren.",
+"ru": "Езда слишком близко к машине впереди.",
+"uk": "Їзда надто близько до машини попереду."
+},
+"e": "🚗",
+"c": "license"
+},
+{
+"id": "b2-lane-discipline",
+"w": "lane discipline",
+"ipa": "ˈleɪn ˌdɪs.ə.plɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "Staying in the correct lane on the road.",
+"ex": "Good lane discipline keeps traffic moving.",
+"m": {
+"tr": "şerit disiplini",
+"es": "disciplina de carril",
+"pt": "disciplina de faixa",
+"de": "Spurdisziplin",
+"ru": "соблюдение рядности",
+"uk": "дотримання рядності"
+},
+"d": {
+"tr": "Yolda doğru şeritte kalmak.",
+"es": "Mantenerse en el carril correcto.",
+"pt": "Ficar na faixa certa da estrada.",
+"de": "In der richtigen Spur bleiben.",
+"ru": "Езда в правильной полосе.",
+"uk": "Їзда в правильній смузі."
+},
+"e": "🛤️",
+"c": "license"
+},
+{
+"id": "b2-cruise-control",
+"w": "cruise control",
+"ipa": "ˈkruz kənˌtroʊl",
+"pos": "n",
+"lvl": "B2",
+"def": "A system that keeps the car at the same speed.",
+"ex": "I use cruise control on the motorway.",
+"m": {
+"tr": "hız sabitleyici",
+"es": "control de crucero",
+"pt": "piloto automático",
+"de": "Tempomat",
+"ru": "круиз-контроль",
+"uk": "круїз-контроль"
+},
+"d": {
+"tr": "Arabayı aynı hızda tutan sistem.",
+"es": "Sistema que mantiene el coche a la misma velocidad.",
+"pt": "Sistema que mantém o carro na mesma velocidade.",
+"de": "System, das das Tempo hält.",
+"ru": "Система, держащая постоянную скорость.",
+"uk": "Система, що тримає сталу швидкість."
+},
+"e": "🎚️",
+"c": "license"
+},
+{
+"id": "b2-reverse-parking",
+"w": "reverse parking",
+"ipa": "rɪˈvɜrs ˌpɑr.kɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Parking a car by driving backwards into a space.",
+"ex": "Reverse parking is easier with a camera.",
+"m": {
+"tr": "geri geri park etme",
+"es": "aparcar marcha atrás",
+"pt": "estacionar de ré",
+"de": "Rückwärtseinparken",
+"ru": "парковка задним ходом",
+"uk": "паркування заднім ходом"
+},
+"d": {
+"tr": "Bir arabayı geri giderek boşluğa park etmek.",
+"es": "Aparcar entrando hacia atrás en un hueco.",
+"pt": "Estacionar entrando de ré numa vaga.",
+"de": "Rückwärts in eine Lücke einparken.",
+"ru": "Парковка, въезжая задом в место.",
+"uk": "Паркування, заїжджаючи задом на місце."
+},
+"e": "🅿️",
+"c": "license"
+},
+{
+"id": "b2-endorsement",
+"w": "endorsement",
+"ipa": "ɪnˈdɔrs.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A record of an offence added to a driving licence.",
+"ex": "He has two endorsements on his licence.",
+"m": {
+"tr": "ehliyete işlenen ceza kaydı",
+"es": "anotación en el carné",
+"pt": "anotação na carteira",
+"de": "Eintrag im Fahreignungsregister",
+"ru": "отметка о нарушении в правах",
+"uk": "відмітка про порушення в посвідченні"
+},
+"d": {
+"tr": "Ehliyete eklenen suç kaydı.",
+"es": "Registro de una infracción en el carné.",
+"pt": "Registro de uma infração na carteira.",
+"de": "Vermerk eines Verstoßes beim Führerschein.",
+"ru": "Отметка о нарушении в водительских правах.",
+"uk": "Відмітка про порушення в посвідченні водія."
+},
+"e": "🖊️",
+"c": "license"
+},
+{
+"id": "b2-means-tested",
+"w": "means-tested",
+"ipa": "ˈminz ˌtes.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Given only to people with little money.",
+"ex": "This help is means-tested.",
+"m": {
+"tr": "gelir testine bağlı",
+"es": "sujeto a límite de ingresos",
+"pt": "condicionado à renda",
+"de": "einkommensabhängig",
+"ru": "с проверкой доходов",
+"uk": "із перевіркою доходів"
+},
+"d": {
+"tr": "Sadece az parası olan kişilere verilen.",
+"es": "Que solo se da a quien tiene pocos ingresos.",
+"pt": "Dado só a quem tem pouca renda.",
+"de": "Nur für Menschen mit wenig Geld.",
+"ru": "Выдаваемый только малоимущим.",
+"uk": "Що надається лише малозабезпеченим."
+},
+"e": "🧾",
+"c": "support"
+},
+{
+"id": "b2-entitlement",
+"w": "entitlement",
+"ipa": "ɪnˈtaɪ.təl.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "The official right to have or get something.",
+"ex": "Check your entitlement to free school meals.",
+"m": {
+"tr": "hak",
+"es": "derecho (a algo)",
+"pt": "direito (a algo)",
+"de": "Anspruch",
+"ru": "право (на что-то)",
+"uk": "право (на щось)"
+},
+"d": {
+"tr": "Bir şeye sahip olma ya da onu alma resmî hakkı.",
+"es": "El derecho oficial a tener o recibir algo.",
+"pt": "O direito oficial de ter ou receber algo.",
+"de": "Das offizielle Recht auf etwas.",
+"ru": "Официальное право на что-то.",
+"uk": "Офіційне право на щось."
+},
+"e": "📜",
+"c": "support"
+},
+{
+"id": "b2-allowance",
+"w": "allowance",
+"ipa": "əˈlaʊ.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "Money given regularly to help with costs.",
+"ex": "She gets a weekly allowance for childcare.",
+"m": {
+"tr": "ödenek",
+"es": "subsidio",
+"pt": "auxílio",
+"de": "Zuschuss",
+"ru": "пособие",
+"uk": "допомога (виплата)"
+},
+"d": {
+"tr": "Masraflara yardım için düzenli verilen para.",
+"es": "Dinero que se da con regularidad para ayudar con gastos.",
+"pt": "Dinheiro dado regularmente para ajudar com gastos.",
+"de": "Regelmäßiges Geld zur Unterstützung.",
+"ru": "Деньги, выдаваемые регулярно на расходы.",
+"uk": "Гроші, що видаються регулярно на витрати."
+},
+"e": "💷",
+"c": "support"
+},
+{
+"id": "b2-rehabilitation",
+"w": "rehabilitation",
+"ipa": "ˌri.həˌbɪl.əˈteɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Help to return to normal life after illness or a problem.",
+"ex": "After the accident he needed months of rehabilitation.",
+"m": {
+"tr": "rehabilitasyon",
+"es": "rehabilitación",
+"pt": "reabilitação",
+"de": "Rehabilitation",
+"ru": "реабилитация",
+"uk": "реабілітація"
+},
+"d": {
+"tr": "Hastalık ya da sorundan sonra normal hayata dönmeye yardım.",
+"es": "Ayuda para volver a la vida normal tras una enfermedad.",
+"pt": "Ajuda para voltar à vida normal após uma doença.",
+"de": "Hilfe zur Rückkehr in den Alltag.",
+"ru": "Помощь вернуться к обычной жизни.",
+"uk": "Допомога повернутися до звичайного життя."
+},
+"e": "🔁",
+"c": "support"
+},
+{
+"id": "b2-sheltered-housing",
+"w": "sheltered housing",
+"ipa": "ˌʃel.tərd ˈhaʊ.zɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Homes for old people with a helper nearby.",
+"ex": "My grandmother lives in sheltered housing.",
+"m": {
+"tr": "bakımlı yaşlı konutu",
+"es": "viviendas tuteladas",
+"pt": "moradia assistida",
+"de": "betreutes Wohnen",
+"ru": "жильё с уходом для пожилых",
+"uk": "житло з доглядом для літніх"
+},
+"d": {
+"tr": "Yakında yardımcısı olan yaşlılar için konutlar.",
+"es": "Viviendas para mayores con un cuidador cerca.",
+"pt": "Moradias para idosos com um cuidador perto.",
+"de": "Wohnungen für Ältere mit Betreuung.",
+"ru": "Жильё для пожилых с помощником рядом.",
+"uk": "Житло для літніх із помічником поруч."
+},
+"e": "🏡",
+"c": "support"
+},
+{
+"id": "b2-food-voucher",
+"w": "food voucher",
+"ipa": "ˈfud ˌvaʊ.tʃər",
+"pos": "n",
+"lvl": "B2",
+"def": "A paper you can use instead of money to get food.",
+"ex": "The school gave families food vouchers.",
+"m": {
+"tr": "gıda kuponu",
+"es": "vale de comida",
+"pt": "vale-alimentação",
+"de": "Lebensmittelgutschein",
+"ru": "продуктовый талон",
+"uk": "продуктовий талон"
+},
+"d": {
+"tr": "Yiyecek almak için para yerine kullanabileceğin kâğıt.",
+"es": "Papel que usas en vez de dinero para comprar comida.",
+"pt": "Papel usado no lugar de dinheiro para comprar comida.",
+"de": "Gutschein statt Geld für Lebensmittel.",
+"ru": "Талон вместо денег для покупки еды.",
+"uk": "Талон замість грошей для купівлі їжі."
+},
+"e": "🎫",
+"c": "support"
+},
+{
+"id": "b2-counselling",
+"w": "counselling",
+"ipa": "ˈkaʊn.sə.lɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Talking with a trained person about personal problems.",
+"ex": "The college offers free counselling.",
+"m": {
+"tr": "psikolojik danışmanlık",
+"es": "asesoramiento psicológico",
+"pt": "aconselhamento",
+"de": "Beratung (psychologisch)",
+"ru": "психологическое консультирование",
+"uk": "психологічне консультування"
+},
+"d": {
+"tr": "Kişisel sorunlar hakkında eğitimli biriyle konuşmak.",
+"es": "Hablar de problemas personales con un profesional.",
+"pt": "Conversar sobre problemas pessoais com um profissional.",
+"de": "Mit einer Fachperson über Probleme sprechen.",
+"ru": "Разговор со специалистом о личных проблемах.",
+"uk": "Розмова з фахівцем про особисті проблеми."
+},
+"e": "🗣️",
+"c": "support"
+},
+{
+"id": "b2-mentor",
+"w": "mentor",
+"ipa": "ˈmen.tɔr",
+"pos": "n",
+"lvl": "B2",
+"def": "An experienced person who helps someone less experienced.",
+"ex": "My mentor helped me find my first job.",
+"m": {
+"tr": "akıl hocası",
+"es": "mentor",
+"pt": "mentor",
+"de": "Mentor",
+"ru": "наставник",
+"uk": "наставник"
+},
+"d": {
+"tr": "Daha az deneyimli birine yardım eden deneyimli kişi.",
+"es": "Persona con experiencia que ayuda a otra con menos.",
+"pt": "Pessoa experiente que ajuda alguém menos experiente.",
+"de": "Erfahrene Person, die einer weniger erfahrenen hilft.",
+"ru": "Опытный человек, помогающий менее опытному.",
+"uk": "Досвідчена людина, що допомагає менш досвідченій."
+},
+"e": "🧑‍🏫",
+"c": "support"
+},
+{
+"id": "b2-outreach-worker",
+"w": "outreach worker",
+"ipa": "ˈaʊt.ritʃ ˌwɜr.kər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who goes out to find and help people in need.",
+"ex": "An outreach worker visits the park every night.",
+"m": {
+"tr": "saha sosyal çalışanı",
+"es": "trabajador de calle",
+"pt": "agente comunitário",
+"de": "Streetworker",
+"ru": "социальный работник на выезде",
+"uk": "соціальний працівник на виїзді"
+},
+"d": {
+"tr": "İhtiyacı olanları bulup yardım etmek için dışarı çıkan kişi.",
+"es": "Persona que sale a buscar y ayudar a quien lo necesita.",
+"pt": "Pessoa que sai para encontrar e ajudar quem precisa.",
+"de": "Person, die Hilfsbedürftige aufsucht.",
+"ru": "Человек, который сам находит нуждающихся.",
+"uk": "Людина, що сама знаходить тих, хто потребує."
+},
+"e": "🚶‍♀️",
+"c": "support"
+},
+{
+"id": "b2-safeguarding",
+"w": "safeguarding",
+"ipa": "ˈseɪf.ɡɑr.dɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Protecting children and vulnerable adults from harm.",
+"ex": "All staff have safeguarding training.",
+"m": {
+"tr": "koruma (çocuk ve hassas yetişkin)",
+"es": "protección de menores y vulnerables",
+"pt": "proteção de vulneráveis",
+"de": "Schutz von Kindern und Schutzbedürftigen",
+"ru": "защита детей и уязвимых",
+"uk": "захист дітей і вразливих"
+},
+"d": {
+"tr": "Çocukları ve hassas yetişkinleri zarardan korumak.",
+"es": "Proteger a niños y adultos vulnerables de daños.",
+"pt": "Proteger crianças e adultos vulneráveis.",
+"de": "Kinder und Schutzbedürftige vor Schaden bewahren.",
+"ru": "Защита детей и уязвимых взрослых от вреда.",
+"uk": "Захист дітей і вразливих дорослих від шкоди."
+},
+"e": "🛡️",
+"c": "support"
+},
+{
+"id": "b2-discrimination",
+"w": "discrimination",
+"ipa": "dɪˌskrɪm.ɪˈneɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Treating people unfairly because of who they are.",
+"ex": "Discrimination at work is against the law.",
+"m": {
+"tr": "ayrımcılık",
+"es": "discriminación",
+"pt": "discriminação",
+"de": "Diskriminierung",
+"ru": "дискриминация",
+"uk": "дискримінація"
+},
+"d": {
+"tr": "İnsanlara kim oldukları için haksız davranmak.",
+"es": "Tratar mal a la gente por quién es.",
+"pt": "Tratar as pessoas injustamente por quem são.",
+"de": "Menschen wegen ihrer Herkunft unfair behandeln.",
+"ru": "Несправедливое отношение к людям из-за того, кто они.",
+"uk": "Несправедливе ставлення до людей через те, хто вони."
+},
+"e": "⚖️",
+"c": "support"
+},
+{
+"id": "b2-equality",
+"w": "equality",
+"ipa": "iˈkwɑl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Everyone having the same rights and chances.",
+"ex": "The charity works for equality in education.",
+"m": {
+"tr": "eşitlik",
+"es": "igualdad",
+"pt": "igualdade",
+"de": "Gleichberechtigung",
+"ru": "равенство",
+"uk": "рівність"
+},
+"d": {
+"tr": "Herkesin aynı haklara ve fırsatlara sahip olması.",
+"es": "Que todos tengan los mismos derechos y oportunidades.",
+"pt": "Todos terem os mesmos direitos e chances.",
+"de": "Alle haben dieselben Rechte und Chancen.",
+"ru": "Одинаковые права и возможности для всех.",
+"uk": "Однакові права й можливості для всіх."
+},
+"e": "🟰",
+"c": "support"
+},
+{
+"id": "b2-accessibility",
+"w": "accessibility",
+"ipa": "əkˌses.əˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "How easy it is for everyone, including disabled people, to use something.",
+"ex": "The station improved its accessibility.",
+"m": {
+"tr": "erişilebilirlik",
+"es": "accesibilidad",
+"pt": "acessibilidade",
+"de": "Barrierefreiheit",
+"ru": "доступность",
+"uk": "доступність"
+},
+"d": {
+"tr": "Engelliler dahil herkesin bir şeyi ne kadar kolay kullanabildiği.",
+"es": "Lo fácil que es para todos, incluidas personas con discapacidad, usar algo.",
+"pt": "O quanto é fácil para todos, inclusive pessoas com deficiência, usar algo.",
+"de": "Wie leicht alle, auch Behinderte, etwas nutzen können.",
+"ru": "Насколько легко всем, включая людей с инвалидностью, пользоваться.",
+"uk": "Наскільки легко всім, включно з людьми з інвалідністю, користуватися."
+},
+"e": "♿",
+"c": "support"
+},
+{
+"id": "b2-foster-family",
+"w": "foster family",
+"ipa": "ˈfɔs.tər ˌfæm.ə.li",
+"pos": "n",
+"lvl": "B2",
+"def": "A family that looks after a child who is not theirs for a time.",
+"ex": "He lived with a foster family for two years.",
+"m": {
+"tr": "koruyucu aile",
+"es": "familia de acogida",
+"pt": "família acolhedora",
+"de": "Pflegefamilie",
+"ru": "приёмная семья",
+"uk": "прийомна сім'я"
+},
+"d": {
+"tr": "Kendi çocuğu olmayan bir çocuğa bir süre bakan aile.",
+"es": "Familia que cuida un tiempo de un niño que no es suyo.",
+"pt": "Família que cuida por um tempo de uma criança que não é sua.",
+"de": "Familie, die eine Zeit lang ein fremdes Kind betreut.",
+"ru": "Семья, временно воспитывающая чужого ребёнка.",
+"uk": "Сім'я, що тимчасово виховує чужу дитину."
+},
+"e": "👨‍👩‍👦",
+"c": "support"
+},
+{
+"id": "b2-dependent",
+"w": "dependent",
+"ipa": "dɪˈpen.dənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person, like a child, who needs you for money and care.",
+"ex": "Do you have any dependents?",
+"m": {
+"tr": "bakmakla yükümlü olunan kişi",
+"es": "persona a cargo",
+"pt": "dependente",
+"de": "Angehöriger (unterhaltsberechtigt)",
+"ru": "иждивенец",
+"uk": "утриманець"
+},
+"d": {
+"tr": "Çocuk gibi para ve bakım için sana ihtiyacı olan kişi.",
+"es": "Persona, como un hijo, que depende de ti.",
+"pt": "Pessoa, como um filho, que depende de você.",
+"de": "Person, die finanziell von dir abhängt.",
+"ru": "Человек, зависящий от тебя материально.",
+"uk": "Людина, що залежить від тебе матеріально."
+},
+"e": "🧒",
+"c": "support"
+},
+{
+"id": "b2-isolation",
+"w": "isolation",
+"ipa": "ˌaɪ.səˈleɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Being alone and having little contact with others.",
+"ex": "Isolation is a big problem for older people.",
+"m": {
+"tr": "yalnızlık, yalıtılmışlık",
+"es": "aislamiento (social)",
+"pt": "isolamento (social)",
+"de": "Isolation",
+"ru": "изоляция, одиночество",
+"uk": "ізоляція, самотність"
+},
+"d": {
+"tr": "Yalnız olmak ve başkalarıyla az iletişim kurmak.",
+"es": "Estar solo y con poco contacto con otros.",
+"pt": "Estar sozinho e com pouco contato com outros.",
+"de": "Allein sein und wenig Kontakt haben.",
+"ru": "Одиночество и мало общения.",
+"uk": "Самотність і мало спілкування."
+},
+"e": "🏝️",
+"c": "support"
+},
+{
+"id": "b2-peer-support",
+"w": "peer support",
+"ipa": "ˌpɪr səˈpɔrt",
+"pos": "n",
+"lvl": "B2",
+"def": "Help from people with the same experience as you.",
+"ex": "The group offers peer support for new mums.",
+"m": {
+"tr": "akran desteği",
+"es": "apoyo entre iguales",
+"pt": "apoio entre pares",
+"de": "Unterstützung unter Gleichgesinnten",
+"ru": "поддержка равных",
+"uk": "підтримка рівних"
+},
+"d": {
+"tr": "Seninle aynı deneyime sahip kişilerden yardım.",
+"es": "Ayuda de gente con tu misma experiencia.",
+"pt": "Ajuda de pessoas com a mesma experiência.",
+"de": "Hilfe von Menschen mit gleicher Erfahrung.",
+"ru": "Помощь от людей с похожим опытом.",
+"uk": "Допомога від людей зі схожим досвідом."
+},
+"e": "🤝",
+"c": "support"
+},
+{
+"id": "b2-hardship",
+"w": "hardship",
+"ipa": "ˈhɑrd.ʃɪp",
+"pos": "n",
+"lvl": "B2",
+"def": "A difficult life, often because of no money.",
+"ex": "The fund helps students in hardship.",
+"m": {
+"tr": "zorluk, sıkıntı",
+"es": "penuria",
+"pt": "dificuldade (financeira)",
+"de": "Notlage",
+"ru": "нужда, лишения",
+"uk": "скрута, нужда"
+},
+"d": {
+"tr": "Genelde para yokluğundan zor bir hayat.",
+"es": "Vida difícil, a menudo por falta de dinero.",
+"pt": "Vida difícil, muitas vezes por falta de dinheiro.",
+"de": "Schweres Leben, oft wegen Geldmangel.",
+"ru": "Трудная жизнь, часто из-за нехватки денег.",
+"uk": "Важке життя, часто через брак грошей."
+},
+"e": "🥀",
+"c": "support"
+},
+{
+"id": "b2-grant",
+"w": "grant",
+"ipa": "ɡrænt",
+"pos": "n",
+"lvl": "B2",
+"def": "Money given for a purpose that you don't pay back.",
+"ex": "She got a grant to start her business.",
+"m": {
+"tr": "hibe",
+"es": "subvención",
+"pt": "subsídio",
+"de": "Zuschuss (Fördergeld)",
+"ru": "грант",
+"uk": "грант"
+},
+"d": {
+"tr": "Bir amaç için verilen ve geri ödenmeyen para.",
+"es": "Dinero que se da para algo y no se devuelve.",
+"pt": "Dinheiro dado para algo que não se devolve.",
+"de": "Geld für einen Zweck, das man nicht zurückzahlt.",
+"ru": "Деньги на цель, которые не возвращают.",
+"uk": "Гроші на мету, які не повертають."
+},
+"e": "🎁",
+"c": "support"
+},
+{
+"id": "b2-planning-permission",
+"w": "planning permission",
+"ipa": "ˈplæn.ɪŋ pərˌmɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Official permission to build or change a building.",
+"ex": "You need planning permission for an extension.",
+"m": {
+"tr": "imar izni",
+"es": "licencia de obras",
+"pt": "alvará de construção",
+"de": "Baugenehmigung",
+"ru": "разрешение на строительство",
+"uk": "дозвіл на будівництво"
+},
+"d": {
+"tr": "Bina yapmak ya da değiştirmek için resmî izin.",
+"es": "Permiso oficial para construir o cambiar un edificio.",
+"pt": "Permissão oficial para construir ou mudar um prédio.",
+"de": "Amtliche Erlaubnis zum Bauen.",
+"ru": "Официальное разрешение строить.",
+"uk": "Офіційний дозвіл будувати."
+},
+"e": "🏗️",
+"c": "townServices"
+},
+{
+"id": "b2-councillor",
+"w": "councillor",
+"ipa": "ˈkaʊn.səl.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person elected to the local council.",
+"ex": "Write to your local councillor about the problem.",
+"m": {
+"tr": "belediye meclis üyesi",
+"es": "concejal",
+"pt": "vereador",
+"de": "Stadtrat (Person)",
+"ru": "депутат местного совета",
+"uk": "депутат місцевої ради"
+},
+"d": {
+"tr": "Yerel meclise seçilmiş kişi.",
+"es": "Persona elegida para el ayuntamiento.",
+"pt": "Pessoa eleita para a câmara municipal.",
+"de": "In den Gemeinderat gewählte Person.",
+"ru": "Избранный член местного совета.",
+"uk": "Обраний член місцевої ради."
+},
+"e": "🧑‍⚖️",
+"c": "townServices"
+},
+{
+"id": "b2-bylaw",
+"w": "bylaw",
+"ipa": "ˈbaɪ.lɔ",
+"pos": "n",
+"lvl": "B2",
+"def": "A rule made by a local council.",
+"ex": "A local bylaw bans drinking in the park.",
+"m": {
+"tr": "belediye yönetmeliği",
+"es": "ordenanza municipal",
+"pt": "lei municipal",
+"de": "Satzung",
+"ru": "местный указ",
+"uk": "місцеве положення"
+},
+"d": {
+"tr": "Yerel meclisin koyduğu kural.",
+"es": "Norma hecha por el ayuntamiento.",
+"pt": "Regra criada pela prefeitura.",
+"de": "Regel der Gemeinde.",
+"ru": "Правило, принятое местной властью.",
+"uk": "Правило, ухвалене місцевою владою."
+},
+"e": "📏",
+"c": "townServices"
+},
+{
+"id": "b2-fly-tipping",
+"w": "fly-tipping",
+"ipa": "ˈflaɪ ˌtɪp.ɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Leaving rubbish illegally in a public place.",
+"ex": "Fly-tipping is a big problem near the woods.",
+"m": {
+"tr": "kaçak çöp dökme",
+"es": "vertido ilegal de basura",
+"pt": "descarte ilegal de lixo",
+"de": "illegale Müllentsorgung",
+"ru": "незаконный выброс мусора",
+"uk": "незаконне скидання сміття"
+},
+"d": {
+"tr": "Çöpü yasa dışı olarak halka açık yere bırakmak.",
+"es": "Dejar basura ilegalmente en un lugar público.",
+"pt": "Deixar lixo ilegalmente num lugar público.",
+"de": "Müll illegal an öffentlichen Orten abladen.",
+"ru": "Незаконное выбрасывание мусора.",
+"uk": "Незаконне викидання сміття."
+},
+"e": "🗑️",
+"c": "townServices"
+},
+{
+"id": "b2-allotment",
+"w": "allotment",
+"ipa": "əˈlɑt.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A small piece of land you rent from the council to grow vegetables.",
+"ex": "My grandfather grows potatoes on his allotment.",
+"m": {
+"tr": "hobi bahçesi",
+"es": "huerto municipal",
+"pt": "horta alugada",
+"de": "Schrebergarten",
+"ru": "огородный участок",
+"uk": "городня ділянка"
+},
+"d": {
+"tr": "Belediyeden sebze yetiştirmek için kiraladığın küçük arazi.",
+"es": "Parcela pequeña que alquilas al ayuntamiento para cultivar.",
+"pt": "Pequeno terreno alugado da prefeitura para plantar.",
+"de": "Kleines Stück Land zum Gärtnern.",
+"ru": "Небольшой участок для овощей в аренду.",
+"uk": "Невелика ділянка для овочів в оренду."
+},
+"e": "🥕",
+"c": "townServices"
+},
+{
+"id": "b2-public-consultation",
+"w": "public consultation",
+"ipa": "ˌpʌb.lɪk ˌkɑn.səlˈteɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "When a council asks local people for their opinions.",
+"ex": "There is a public consultation about the new road.",
+"m": {
+"tr": "halka danışma",
+"es": "consulta pública",
+"pt": "consulta pública",
+"de": "Bürgerbeteiligung",
+"ru": "общественные слушания",
+"uk": "громадські слухання"
+},
+"d": {
+"tr": "Belediyenin yerel halka fikirlerini sorması.",
+"es": "Cuando el ayuntamiento pide opinión a los vecinos.",
+"pt": "Quando a prefeitura pede a opinião dos moradores.",
+"de": "Wenn die Gemeinde Bürger nach ihrer Meinung fragt.",
+"ru": "Опрос жителей местной властью.",
+"uk": "Опитування мешканців місцевою владою."
+},
+"e": "📣",
+"c": "townServices"
+},
+{
+"id": "b2-conservation-area",
+"w": "conservation area",
+"ipa": "ˌkɑn.sərˈveɪ.ʃən ˌer.i.ə",
+"pos": "n",
+"lvl": "B2",
+"def": "A part of a town where old buildings are protected.",
+"ex": "You can't change windows in a conservation area.",
+"m": {
+"tr": "koruma alanı",
+"es": "zona protegida",
+"pt": "área de preservação",
+"de": "Denkmalschutzgebiet",
+"ru": "охранная зона",
+"uk": "охоронна зона"
+},
+"d": {
+"tr": "Eski binaların korunduğu kasaba bölümü.",
+"es": "Parte de una ciudad donde se protegen edificios antiguos.",
+"pt": "Parte da cidade onde prédios antigos são protegidos.",
+"de": "Stadtteil mit geschützten alten Gebäuden.",
+"ru": "Район, где охраняются старые здания.",
+"uk": "Район, де охороняються старі будівлі."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b2-civic-centre",
+"w": "civic centre",
+"ipa": "ˈsɪv.ɪk ˌsen.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A building with local council offices and services.",
+"ex": "You can pay council tax at the civic centre.",
+"m": {
+"tr": "belediye hizmet binası",
+"es": "centro cívico",
+"pt": "centro cívico",
+"de": "Bürgerzentrum",
+"ru": "городской административный центр",
+"uk": "міський адміністративний центр"
+},
+"d": {
+"tr": "Yerel yönetim ofisleri ve hizmetleri olan bina.",
+"es": "Edificio con oficinas y servicios del ayuntamiento.",
+"pt": "Prédio com escritórios e serviços da prefeitura.",
+"de": "Gebäude mit Ämtern der Gemeinde.",
+"ru": "Здание с местными службами и офисами.",
+"uk": "Будівля з місцевими службами й офісами."
+},
+"e": "🏢",
+"c": "townServices"
+},
+{
+"id": "b2-amenities",
+"w": "amenities",
+"ipa": "əˈmen.ə.tiz",
+"pos": "n",
+"lvl": "B2",
+"def": "Useful places in an area, like shops, parks and schools.",
+"ex": "The flat is close to all amenities.",
+"m": {
+"tr": "olanaklar, imkânlar",
+"es": "servicios (de la zona)",
+"pt": "comodidades",
+"de": "Annehmlichkeiten",
+"ru": "инфраструктура (удобства)",
+"uk": "зручності, інфраструктура"
+},
+"d": {
+"tr": "Bir bölgedeki dükkân, park ve okul gibi faydalı yerler.",
+"es": "Lugares útiles de una zona, como tiendas o parques.",
+"pt": "Lugares úteis numa área, como lojas e parques.",
+"de": "Nützliche Einrichtungen wie Läden und Parks.",
+"ru": "Полезные объекты района: магазины, парки.",
+"uk": "Корисні об'єкти району: магазини, парки."
+},
+"e": "🛝",
+"c": "townServices"
+},
+{
+"id": "b2-petition",
+"w": "petition",
+"ipa": "pəˈtɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A written request signed by many people.",
+"ex": "We started a petition for a new crossing.",
+"m": {
+"tr": "dilekçe (toplu)",
+"es": "petición (firmas)",
+"pt": "abaixo-assinado",
+"de": "Petition",
+"ru": "петиция",
+"uk": "петиція"
+},
+"d": {
+"tr": "Birçok kişinin imzaladığı yazılı istek.",
+"es": "Solicitud escrita firmada por mucha gente.",
+"pt": "Pedido escrito assinado por muitas pessoas.",
+"de": "Schriftliche Bitte mit vielen Unterschriften.",
+"ru": "Письменная просьба с множеством подписей.",
+"uk": "Письмове прохання з багатьма підписами."
+},
+"e": "✍️",
+"c": "townServices"
+},
+{
+"id": "b2-birth-certificate",
+"w": "birth certificate",
+"ipa": "ˈbɜrθ sərˌtɪf.ɪ.kət",
+"pos": "n",
+"lvl": "B2",
+"def": "An official paper that shows when and where you were born.",
+"ex": "Bring your child's birth certificate.",
+"m": {
+"tr": "doğum belgesi",
+"es": "partida de nacimiento",
+"pt": "certidão de nascimento",
+"de": "Geburtsurkunde",
+"ru": "свидетельство о рождении",
+"uk": "свідоцтво про народження"
+},
+"d": {
+"tr": "Ne zaman ve nerede doğduğunu gösteren resmî belge.",
+"es": "Documento oficial que muestra cuándo y dónde naciste.",
+"pt": "Documento oficial que mostra quando e onde você nasceu.",
+"de": "Amtliches Papier über Geburtsdatum und -ort.",
+"ru": "Официальный документ о дате и месте рождения.",
+"uk": "Офіційний документ про дату й місце народження."
+},
+"e": "👶",
+"c": "townServices"
+},
+{
+"id": "b2-noise-pollution",
+"w": "noise pollution",
+"ipa": "ˈnɔɪz pəˌlu.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Too much loud noise in an area.",
+"ex": "Noise pollution from the airport is a problem.",
+"m": {
+"tr": "gürültü kirliliği",
+"es": "contaminación acústica",
+"pt": "poluição sonora",
+"de": "Lärmbelastung",
+"ru": "шумовое загрязнение",
+"uk": "шумове забруднення"
+},
+"d": {
+"tr": "Bir bölgede çok fazla yüksek ses.",
+"es": "Demasiado ruido fuerte en una zona.",
+"pt": "Barulho demais numa área.",
+"de": "Zu viel Lärm in einer Gegend.",
+"ru": "Слишком много шума в районе.",
+"uk": "Забагато шуму в районі."
+},
+"e": "🔊",
+"c": "townServices"
+},
+{
+"id": "b2-graffiti",
+"w": "graffiti",
+"ipa": "ɡrəˈfi.t̬i",
+"pos": "n",
+"lvl": "B2",
+"def": "Pictures or words painted on walls without permission.",
+"ex": "The council removed the graffiti from the bridge.",
+"m": {
+"tr": "duvar yazısı, grafiti",
+"es": "grafiti",
+"pt": "pichação",
+"de": "Graffiti",
+"ru": "граффити",
+"uk": "графіті"
+},
+"d": {
+"tr": "İzinsiz duvarlara boyanan resimler ya da yazılar.",
+"es": "Dibujos o palabras pintados en paredes sin permiso.",
+"pt": "Desenhos ou palavras pintados em paredes sem permissão.",
+"de": "Ohne Erlaubnis an Wände gemalte Bilder.",
+"ru": "Рисунки или надписи на стенах без разрешения.",
+"uk": "Малюнки чи написи на стінах без дозволу."
+},
+"e": "🎨",
+"c": "townServices"
+},
+{
+"id": "b2-litter",
+"w": "litter",
+"ipa": "ˈlɪt̬.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "Rubbish left on the ground in public places.",
+"ex": "There's a fine for dropping litter.",
+"m": {
+"tr": "yere atılan çöp",
+"es": "basura tirada",
+"pt": "lixo no chão",
+"de": "Abfall (auf der Straße)",
+"ru": "мусор (на улице)",
+"uk": "сміття (на вулиці)"
+},
+"d": {
+"tr": "Halka açık yerlerde yere bırakılan çöp.",
+"es": "Basura tirada en el suelo en lugares públicos.",
+"pt": "Lixo deixado no chão em lugares públicos.",
+"de": "Müll auf dem Boden an öffentlichen Orten.",
+"ru": "Мусор, брошенный на улице.",
+"uk": "Сміття, кинуте на вулиці."
+},
+"e": "🚯",
+"c": "townServices"
+},
+{
+"id": "b2-recycling-centre",
+"w": "recycling centre",
+"ipa": "riˈsaɪ.klɪŋ ˌsen.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A place where you take glass, paper and plastic to be recycled.",
+"ex": "Take the old TV to the recycling centre.",
+"m": {
+"tr": "geri dönüşüm merkezi",
+"es": "punto limpio",
+"pt": "centro de reciclagem",
+"de": "Wertstoffhof",
+"ru": "пункт переработки",
+"uk": "пункт переробки"
+},
+"d": {
+"tr": "Cam, kâğıt ve plastiği geri dönüşüm için götürdüğün yer.",
+"es": "Lugar donde llevas vidrio, papel y plástico a reciclar.",
+"pt": "Lugar onde se leva vidro, papel e plástico para reciclar.",
+"de": "Ort, an den man Glas, Papier und Plastik bringt.",
+"ru": "Место, куда сдают стекло, бумагу и пластик.",
+"uk": "Місце, куди здають скло, папір і пластик."
+},
+"e": "♻️",
+"c": "townServices"
+},
+{
+"id": "b2-street-market",
+"w": "street market",
+"ipa": "ˈstrit ˌmɑr.kɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A market held in the street with stalls.",
+"ex": "The street market is on Wednesdays.",
+"m": {
+"tr": "semt pazarı",
+"es": "mercadillo",
+"pt": "feira de rua",
+"de": "Straßenmarkt",
+"ru": "уличный рынок",
+"uk": "вуличний ринок"
+},
+"d": {
+"tr": "Sokakta tezgâhlarla kurulan pazar.",
+"es": "Mercado en la calle con puestos.",
+"pt": "Feira na rua com barracas.",
+"de": "Markt auf der Straße mit Ständen.",
+"ru": "Рынок на улице с прилавками.",
+"uk": "Ринок на вулиці з прилавками."
+},
+"e": "🍎",
+"c": "townServices"
+},
+{
+"id": "b2-cctv",
+"w": "CCTV",
+"ipa": "ˌsi.si.tiˈvi",
+"pos": "n",
+"lvl": "B2",
+"def": "Cameras that record public places for safety.",
+"ex": "CCTV caught the thief on camera.",
+"m": {
+"tr": "güvenlik kamerası sistemi",
+"es": "videovigilancia",
+"pt": "câmeras de vigilância",
+"de": "Videoüberwachung",
+"ru": "видеонаблюдение",
+"uk": "відеоспостереження"
+},
+"d": {
+"tr": "Güvenlik için halka açık yerleri kaydeden kameralar.",
+"es": "Cámaras que graban lugares públicos por seguridad.",
+"pt": "Câmeras que gravam lugares públicos por segurança.",
+"de": "Kameras, die öffentliche Orte aufnehmen.",
+"ru": "Камеры, снимающие общественные места.",
+"uk": "Камери, що знімають громадські місця."
+},
+"e": "📹",
+"c": "townServices"
+},
+{
+"id": "b2-municipal",
+"w": "municipal",
+"ipa": "mjuˈnɪs.ə.pəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Belonging to or run by a town or city.",
+"ex": "The municipal pool is open all year.",
+"m": {
+"tr": "belediyeye ait",
+"es": "municipal",
+"pt": "municipal",
+"de": "kommunal",
+"ru": "муниципальный",
+"uk": "муніципальний"
+},
+"d": {
+"tr": "Bir kasaba ya da şehre ait ya da onun işlettiği.",
+"es": "Que pertenece o lo gestiona una ciudad.",
+"pt": "Que pertence ou é gerido pela cidade.",
+"de": "Einer Stadt gehörend oder von ihr betrieben.",
+"ru": "Принадлежащий городу или управляемый им.",
+"uk": "Що належить місту чи керується ним."
+},
+"e": "🏙️",
+"c": "townServices"
+},
+{
+"id": "b2-neighbourhood-watch",
+"w": "neighbourhood watch",
+"ipa": "ˌneɪ.bər.hʊd ˈwɑtʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "A group of neighbours who watch for crime in their street.",
+"ex": "We joined the neighbourhood watch.",
+"m": {
+"tr": "mahalle bekçiliği grubu",
+"es": "vigilancia vecinal",
+"pt": "vigilância comunitária",
+"de": "Nachbarschaftswache",
+"ru": "соседский дозор",
+"uk": "сусідська варта"
+},
+"d": {
+"tr": "Sokaklarında suça karşı tetikte olan komşu grubu.",
+"es": "Grupo de vecinos que vigilan su calle.",
+"pt": "Grupo de vizinhos que vigiam a rua.",
+"de": "Nachbarn, die gemeinsam auf ihre Straße achten.",
+"ru": "Соседи, вместе следящие за порядком.",
+"uk": "Сусіди, що разом стежать за порядком."
+},
+"e": "👀",
+"c": "townServices"
+},
+{
+"id": "b2-tourist-information",
+"w": "tourist information",
+"ipa": "ˈtʊr.ɪst ˌɪn.fərˈmeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "An office that gives visitors maps and advice.",
+"ex": "Ask at tourist information for a city map.",
+"m": {
+"tr": "turizm danışma bürosu",
+"es": "oficina de turismo",
+"pt": "posto de informação turística",
+"de": "Touristeninformation",
+"ru": "туристический информационный центр",
+"uk": "туристичний інформаційний центр"
+},
+"d": {
+"tr": "Ziyaretçilere harita ve tavsiye veren büro.",
+"es": "Oficina que da mapas y consejos a los visitantes.",
+"pt": "Escritório que dá mapas e dicas aos visitantes.",
+"de": "Büro, das Besuchern Karten und Tipps gibt.",
+"ru": "Бюро, выдающее туристам карты и советы.",
+"uk": "Бюро, що видає туристам мапи й поради."
+},
+"e": "ℹ️",
+"c": "townServices"
 }
 ]
