@@ -558,7 +558,7 @@
 "d": {
 "tr": "Adının bilinmemesi.",
 "es": "Que no se sepa tu nombre.",
-"pt": "Não se saber o teu nome.",
+"pt": "Não se saber o seu nome.",
 "de": "Name bleibt unbekannt.",
 "ru": "Сохранение имени в тайне.",
 "uk": "Збереження імені в таємниці."
@@ -847,7 +847,7 @@
 "m": {
 "tr": "eser (tarihî obje)",
 "es": "artefacto",
-"pt": "artefacto",
+"pt": "artefato",
 "de": "Artefakt",
 "ru": "артефакт",
 "uk": "артефакт"
@@ -1098,7 +1098,7 @@
 "d": {
 "tr": "Bir işi makineye yaptırmak.",
 "es": "Hacer que una máquina haga una tarea.",
-"pt": "Pôr uma máquina a fazer uma tarefa.",
+"pt": "Fazer uma máquina realizar uma tarefa.",
 "de": "Maschine erledigen lassen.",
 "ru": "Передавать работу машине.",
 "uk": "Передавати роботу машині."
@@ -1117,7 +1117,7 @@
 "m": {
 "tr": "otonom (özerk)",
 "es": "autónomo",
-"pt": "autónomo",
+"pt": "autônomo",
 "de": "autonom",
 "ru": "автономный",
 "uk": "автономний"
@@ -1279,7 +1279,7 @@
 "m": {
 "tr": "barometre (gösterge)",
 "es": "barómetro",
-"pt": "barómetro",
+"pt": "barômetro",
 "de": "Barometer",
 "ru": "барометр (показатель)",
 "uk": "барометр (показник)"
@@ -1719,7 +1719,7 @@
 "d": {
 "tr": "Bir fincan ya da şapkanın üst kenarı.",
 "es": "Borde superior de una taza.",
-"pt": "Borda superior de uma chávena.",
+"pt": "Borda superior de uma xícara.",
 "de": "Oberer Rand.",
 "ru": "Верхний край.",
 "uk": "Верхній край."
@@ -1827,7 +1827,7 @@
 "d": {
 "tr": "Korkunç bir olay.",
 "es": "Hecho terrible.",
-"pt": "Facto terrível.",
+"pt": "Fato terrível.",
 "de": "Schreckliches Ereignis.",
 "ru": "Страшное событие.",
 "uk": "Страшна подія."
@@ -2421,7 +2421,7 @@
 "d": {
 "tr": "Bir yere göndermek ya da koymak.",
 "es": "Mandar o poner en algún sitio.",
-"pt": "Mandar ou pôr em algum sítio.",
+"pt": "Mandar ou pôr em algum lugar.",
 "de": "Wegschicken oder abstellen.",
 "ru": "Отправлять куда-то.",
 "uk": "Відправляти кудись."
@@ -3979,7 +3979,7 @@
 "m": {
 "tr": "geçici (kısa ömürlü)",
 "es": "efímero",
-"pt": "efémero",
+"pt": "efêmero",
 "de": "vergänglich",
 "ru": "мимолётный",
 "uk": "швидкоплинний"
@@ -4986,7 +4986,7 @@
 "d": {
 "tr": "Gemi kontrolü ya da liderlik konumu.",
 "es": "Control de un barco o mando.",
-"pt": "Controlo de um navio ou comando.",
+"pt": "Controle de um navio ou comando.",
 "de": "Steuer oder Führung.",
 "ru": "Управление кораблём или делом.",
 "uk": "Керування кораблем чи справою."
@@ -5464,7 +5464,7 @@
 "m": {
 "tr": "zahmet (yük)",
 "es": "molestia (imposición)",
-"pt": "incómodo (imposição)",
+"pt": "incômodo (imposição)",
 "de": "Zumutung",
 "ru": "обременение (неудобство)",
 "uk": "обтяження (незручність)"
@@ -5761,7 +5761,7 @@
 "m": {
 "tr": "saf (masum)",
 "es": "ingenuo",
-"pt": "ingénuo",
+"pt": "ingênuo",
 "de": "naiv (arglos)",
 "ru": "простодушный",
 "uk": "простодушний"
@@ -6058,7 +6058,7 @@
 "m": {
 "tr": "ironik",
 "es": "irónico",
-"pt": "irónico",
+"pt": "irônico",
 "de": "ironisch",
 "ru": "иронический",
 "uk": "іронічний"
@@ -8469,7 +8469,7 @@
 "d": {
 "tr": "Birinin sorumlu olduğu iş alanı.",
 "es": "Área de la que eres responsable.",
-"pt": "Área de que és responsável.",
+"pt": "Área pela qual você é responsável.",
 "de": "Eigener Aufgabenbereich.",
 "ru": "Сфера ответственности.",
 "uk": "Сфера відповідальності."
@@ -10386,7 +10386,7 @@
 "d": {
 "tr": "Kural ya da kontrol olmadan.",
 "es": "Sin reglas ni control.",
-"pt": "Sem regras nem controlo.",
+"pt": "Sem regras nem controle.",
 "de": "Ohne Regeln.",
 "ru": "Без правил и порядка.",
 "uk": "Без правил і порядку."
@@ -10602,7 +10602,7 @@
 "d": {
 "tr": "Sporda güç ve beceri.",
 "es": "Fuerza y habilidad deportiva.",
-"pt": "Força e habilidade desportiva.",
+"pt": "Força e habilidade esportiva.",
 "de": "Sportliche Kraft.",
 "ru": "Спортивная сила и ловкость.",
 "uk": "Спортивна сила і спритність."
@@ -10872,7 +10872,7 @@
 "d": {
 "tr": "Olayların olduğu sıra.",
 "es": "Orden de los hechos.",
-"pt": "Ordem dos factos.",
+"pt": "Ordem dos fatos.",
 "de": "Reihenfolge der Ereignisse.",
 "ru": "Порядок событий.",
 "uk": "Порядок подій."
@@ -11782,7 +11782,7 @@
 "m": {
 "tr": "genomik",
 "es": "genómico",
-"pt": "genómico",
+"pt": "genômico",
 "de": "genomisch",
 "ru": "геномный",
 "uk": "геномний"
@@ -11998,7 +11998,7 @@
 "m": {
 "tr": "abartılı (teatral)",
 "es": "histriónico (teatral)",
-"pt": "histriónico (teatral)",
+"pt": "histriônico (teatral)",
 "de": "theatralisch",
 "ru": "театральный (наигранный)",
 "uk": "театральний (награний)"
@@ -12519,7 +12519,7 @@
 "d": {
 "tr": "Bir yerden bir yere hareket etme.",
 "es": "Moverse de un sitio a otro.",
-"pt": "Mover-se de um sítio para outro.",
+"pt": "Mover-se de um lugar para outro.",
 "de": "Sich fortbewegen.",
 "ru": "Перемещение с места на место.",
 "uk": "Переміщення з місця на місце."
@@ -12546,7 +12546,7 @@
 "d": {
 "tr": "Treni çeken motor.",
 "es": "Máquina que arrastra el tren.",
-"pt": "Máquina que puxa o comboio.",
+"pt": "Máquina que puxa o trem.",
 "de": "Maschine, die den Zug zieht.",
 "ru": "Машина, которая тянет поезд.",
 "uk": "Машина, що тягне потяг."
@@ -13348,7 +13348,7 @@
 "m": {
 "tr": "duman sütunu (sorguç)",
 "es": "columna (de humo)",
-"pt": "coluna (de fumo)",
+"pt": "coluna (de fumaça)",
 "de": "Rauchsäule (Feder)",
 "ru": "столб (дыма)",
 "uk": "стовп (диму)"
@@ -13356,7 +13356,7 @@
 "d": {
 "tr": "Yüksek duman bulutu ya da büyük tüy.",
 "es": "Nube alta de humo.",
-"pt": "Nuvem alta de fumo.",
+"pt": "Nuvem alta de fumaça.",
 "de": "Hohe Rauchwolke.",
 "ru": "Высокий клуб дыма.",
 "uk": "Високий клуб диму."
@@ -16264,7 +16264,7 @@
 "m": {
 "tr": "haşere",
 "es": "alimañas (plagas)",
-"pt": "bicharada (pragas)",
+"pt": "bichos (pragas)",
 "de": "Ungeziefer",
 "ru": "вредители (паразиты)",
 "uk": "шкідники (паразити)"

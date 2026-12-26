@@ -2656,7 +2656,7 @@
 "m": {
 "tr": "seyahat planı",
 "es": "itinerario",
-"pt": "roteiro",
+"pt": "itinerário",
 "de": "Reiseplan",
 "ru": "маршрут поездки",
 "uk": "маршрут подорожі"
@@ -9954,7 +9954,7 @@
 "d": {
 "tr": "Bir gemi, uçak ya da trenin içinde.",
 "es": "Dentro de un barco, avión o tren.",
-"pt": "Dentro de um navio, avião ou comboio.",
+"pt": "Dentro de um navio, avião ou trem.",
 "de": "In einem Schiff, Flugzeug oder Zug.",
 "ru": "Внутри корабля, самолёта или поезда.",
 "uk": "Усередині корабля, літака чи потяга."
@@ -10837,7 +10837,7 @@
 "m": {
 "tr": "hamur (sıvı)",
 "es": "masa (rebozado)",
-"pt": "massa (polme)",
+"pt": "massa (para empanar)",
 "de": "Teig (flüssig)",
 "ru": "кляр (тесто)",
 "uk": "кляр (тісто)"
@@ -12384,7 +12384,7 @@
 "d": {
 "tr": "Küçük bir yerde tutulma.",
 "es": "Estar encerrado en un sitio.",
-"pt": "Estar fechado num sítio.",
+"pt": "Estar fechado num lugar.",
 "de": "Eingesperrt sein.",
 "ru": "Нахождение взаперти.",
 "uk": "Перебування під замком."
@@ -12951,7 +12951,7 @@
 "d": {
 "tr": "Krema gibi yumuşak ve pürüzsüz.",
 "es": "Suave como la crema.",
-"pt": "Suave como natas.",
+"pt": "Suave como creme de leite.",
 "de": "Weich wie Sahne.",
 "ru": "Мягкий, как сливки.",
 "uk": "М'який, як вершки."
@@ -12978,7 +12978,7 @@
 "d": {
 "tr": "Yeterli olduğunu kanıtlayan belge ya da beceri.",
 "es": "Documento que prueba tu preparación.",
-"pt": "Documento que prova a tua preparação.",
+"pt": "Documento que prova a sua preparação.",
 "de": "Beleg der Qualifikation.",
 "ru": "Подтверждение квалификации.",
 "uk": "Підтвердження кваліфікації."
@@ -14239,7 +14239,7 @@
 "m": {
 "tr": "matkap, tatbikat",
 "es": "taladro, simulacro",
-"pt": "berbequim, simulacro",
+"pt": "furadeira, simulacro",
 "de": "Bohrmaschine, Übung",
 "ru": "дрель, учения",
 "uk": "дриль, навчання"
@@ -14490,7 +14490,7 @@
 "d": {
 "tr": "Bulması ya da yakalaması zor.",
 "es": "Difícil de encontrar o atrapar.",
-"pt": "Difícil de encontrar ou apanhar.",
+"pt": "Difícil de encontrar ou pegar.",
 "de": "Schwer zu fassen.",
 "ru": "Трудно поймать.",
 "uk": "Важко спіймати."
@@ -14706,7 +14706,7 @@
 "d": {
 "tr": "Birçok kişinin bir yerden birlikte ayrılması.",
 "es": "Mucha gente que se va de un sitio.",
-"pt": "Muita gente que sai de um sítio.",
+"pt": "Muita gente que sai de um lugar.",
 "de": "Viele verlassen einen Ort.",
 "ru": "Массовый отъезд людей.",
 "uk": "Масовий від'їзд людей."
@@ -16858,7 +16858,7 @@
 "m": {
 "tr": "forma (spor)",
 "es": "camiseta (deportiva)",
-"pt": "camisola (desportiva)",
+"pt": "camisa (esportiva)",
 "de": "Trikot",
 "ru": "майка (спортивная)",
 "uk": "футболка (спортивна)"
@@ -16866,7 +16866,7 @@
 "d": {
 "tr": "Örgü üst ya da spor forması.",
 "es": "Camiseta de deporte.",
-"pt": "Camisola de desporto.",
+"pt": "Camisa esportiva.",
 "de": "Sporthemd.",
 "ru": "Спортивная рубашка.",
 "uk": "Спортивна сорочка."
@@ -18235,7 +18235,7 @@
 "m": {
 "tr": "iş tulumu",
 "es": "mono (de trabajo)",
-"pt": "fato-macaco",
+"pt": "macacão",
 "de": "Latzhose (Overall)",
 "ru": "комбинезон",
 "uk": "комбінезон"
@@ -19161,7 +19161,7 @@
 "d": {
 "tr": "Bir şeyi yakalamak için aniden atlamak.",
 "es": "Saltar de golpe para atrapar.",
-"pt": "Saltar de repente para apanhar.",
+"pt": "Saltar de repente para pegar.",
 "de": "Plötzlich zuspringen.",
 "ru": "Внезапно прыгать на что-то.",
 "uk": "Раптово стрибати на щось."
@@ -19215,7 +19215,7 @@
 "d": {
 "tr": "Senden önce o işi yapan kişi.",
 "es": "Quien tuvo el puesto antes que tú.",
-"pt": "Quem teve o cargo antes de ti.",
+"pt": "Quem teve o cargo antes de você.",
 "de": "Wer den Job vorher hatte.",
 "ru": "Тот, кто был на месте до тебя.",
 "uk": "Той, хто був на місці до тебе."
@@ -20079,7 +20079,7 @@
 "d": {
 "tr": "Geçmiş bir olayı yeniden oynamak.",
 "es": "Representar un hecho pasado.",
-"pt": "Encenar um facto passado.",
+"pt": "Encenar um fato passado.",
 "de": "Ein Ereignis nachspielen.",
 "ru": "Разыгрывать прошлое событие.",
 "uk": "Розігрувати минулу подію."
@@ -21043,7 +21043,7 @@
 "m": {
 "tr": "senaryo (film metni)",
 "es": "guion",
-"pt": "guião",
+"pt": "roteiro",
 "de": "Drehbuch",
 "ru": "сценарий (фильма)",
 "uk": "сценарій (фільму)"
@@ -21186,7 +21186,7 @@
 "d": {
 "tr": "Değerli olduğunu hissetme.",
 "es": "Sentir que vales.",
-"pt": "Sentir que tens valor.",
+"pt": "Sentir que você tem valor.",
 "de": "Sich wertvoll fühlen.",
 "ru": "Ощущение своей ценности.",
 "uk": "Відчуття своєї цінності."
@@ -21907,7 +21907,7 @@
 "m": {
 "tr": "temel gıda, zımba teli",
 "es": "alimento básico, grapa",
-"pt": "alimento básico, agrafo",
+"pt": "alimento básico, grampo",
 "de": "Grundnahrungsmittel, Heftklammer",
 "ru": "основной продукт, скоба",
 "uk": "основний продукт, скоба"
@@ -21915,7 +21915,7 @@
 "d": {
 "tr": "Temel gıda ya da kâğıt için tel.",
 "es": "Comida básica o grapa.",
-"pt": "Comida básica ou agrafo.",
+"pt": "Comida básica ou grampo.",
 "de": "Grundnahrung oder Klammer.",
 "ru": "Основная еда или скрепка.",
 "uk": "Основна їжа або скоба."
@@ -22798,7 +22798,7 @@
 "m": {
 "tr": "yazar kasa",
 "es": "caja (registradora)",
-"pt": "caixa (registadora)",
+"pt": "caixa (registradora)",
 "de": "Kasse",
 "ru": "касса",
 "uk": "каса"
@@ -23994,7 +23994,7 @@
 "d": {
 "tr": "Resmî dilde \"iken\".",
 "es": "Mientras, en lenguaje formal.",
-"pt": "Enquanto, em registo formal.",
+"pt": "Enquanto, em registro formal.",
 "de": "Förmlich für \"während\".",
 "ru": "Формальное \"пока\".",
 "uk": "Формальне \"поки\"."
@@ -24148,7 +24148,7 @@
 "m": {
 "tr": "alaycı (buruk)",
 "es": "irónico (socarrón)",
-"pt": "irónico (seco)",
+"pt": "irônico (seco)",
 "de": "ironisch (trocken)",
 "ru": "ироничный (кривая усмешка)",
 "uk": "іронічний (крива усмішка)"
@@ -24445,7 +24445,7 @@
 "m": {
 "tr": "patojen (hastalık etkeni)",
 "es": "patógeno",
-"pt": "agente patogénico",
+"pt": "agente patogênico",
 "de": "Krankheitserreger",
 "ru": "возбудитель болезни",
 "uk": "збудник хвороби"
@@ -25074,7 +25074,7 @@
 "d": {
 "tr": "Güçlü ilaçlarla kanser tedavisi.",
 "es": "Tratamiento del cáncer con fármacos.",
-"pt": "Tratamento do cancro com fármacos.",
+"pt": "Tratamento do câncer com fármacos.",
 "de": "Krebsbehandlung mit Medikamenten.",
 "ru": "Лечение рака лекарствами.",
 "uk": "Лікування раку ліками."
@@ -25174,7 +25174,7 @@
 "m": {
 "tr": "kanal tedavisi",
 "es": "endodoncia",
-"pt": "desvitalização (canal)",
+"pt": "tratamento de canal",
 "de": "Wurzelbehandlung",
 "ru": "лечение каналов",
 "uk": "лікування каналів"
@@ -25749,7 +25749,7 @@
 "d": {
 "tr": "Bir şeyi durdurma ya da yapma mahkeme emri.",
 "es": "Orden para frenar algo.",
-"pt": "Ordem para travar algo.",
+"pt": "Ordem para impedir algo.",
 "de": "Gerichtliches Verbot.",
 "ru": "Приказ суда что-то прекратить.",
 "uk": "Наказ суду щось припинити."
@@ -26370,7 +26370,7 @@
 "d": {
 "tr": "Sistem ayarlarını değiştirebilen kullanıcı.",
 "es": "Usuario que cambia la configuración.",
-"pt": "Utilizador que altera definições.",
+"pt": "Usuário que altera configurações.",
 "de": "Nutzer mit allen Rechten.",
 "ru": "Пользователь с полными правами.",
 "uk": "Користувач з повними правами."
@@ -26451,7 +26451,7 @@
 "d": {
 "tr": "Ödeme yapana kadar dosyalarını kilitleyen yazılım.",
 "es": "Programa que bloquea archivos por dinero.",
-"pt": "Programa que bloqueia ficheiros por dinheiro.",
+"pt": "Programa que bloqueia arquivos por dinheiro.",
 "de": "Sperrt Dateien gegen Geld.",
 "ru": "Программа, блокирующая файлы ради выкупа.",
 "uk": "Програма, що блокує файли заради викупу."
@@ -26478,7 +26478,7 @@
 "d": {
 "tr": "Senin yerine bağlanan sunucu.",
 "es": "Servidor que se conecta por ti.",
-"pt": "Servidor que se liga por ti.",
+"pt": "Servidor que se conecta por você.",
 "de": "Server als Vermittler.",
 "ru": "Сервер-посредник.",
 "uk": "Сервер-посередник."
@@ -26875,7 +26875,7 @@
 "m": {
 "tr": "zip dosyası",
 "es": "archivo zip",
-"pt": "ficheiro zip",
+"pt": "arquivo zip",
 "de": "ZIP-Datei",
 "ru": "zip-архив",
 "uk": "zip-архів"
@@ -26883,7 +26883,7 @@
 "d": {
 "tr": "Diğer dosyaları küçük boyutta tutan dosya.",
 "es": "Archivo que comprime otros.",
-"pt": "Ficheiro que comprime outros.",
+"pt": "Arquivo que comprime outros.",
 "de": "Datei mit gepackten Dateien.",
 "ru": "Файл со сжатыми файлами.",
 "uk": "Файл зі стиснутими файлами."
@@ -26910,7 +26910,7 @@
 "d": {
 "tr": "Bir dosyayı küçültmek.",
 "es": "Hacer un archivo más pequeño.",
-"pt": "Tornar um ficheiro menor.",
+"pt": "Tornar um arquivo menor.",
 "de": "Datei verkleinern.",
 "ru": "Уменьшать файл.",
 "uk": "Зменшувати файл."
@@ -27045,7 +27045,7 @@
 "d": {
 "tr": "İnternette senin hakkında kalan bilgiler.",
 "es": "Datos tuyos que quedan en línea.",
-"pt": "Dados teus que ficam online.",
+"pt": "Dados seus que ficam online.",
 "de": "Deine Spuren im Netz.",
 "ru": "Твои следы в интернете.",
 "uk": "Твої сліди в інтернеті."
@@ -27280,7 +27280,7 @@
 "m": {
 "tr": "direnç (elektronik)",
 "es": "resistencia (electrónica)",
-"pt": "resistência (eletrónica)",
+"pt": "resistência (eletrônica)",
 "de": "Widerstand (Bauteil)",
 "ru": "резистор",
 "uk": "резистор"
@@ -27639,7 +27639,7 @@
 "d": {
 "tr": "Elektronik parçaları taşıyan kart.",
 "es": "Placa con piezas electrónicas.",
-"pt": "Placa com peças eletrónicas.",
+"pt": "Placa com peças eletrônicas.",
 "de": "Träger für Elektronik.",
 "ru": "Плата с электроникой.",
 "uk": "Плата з електронікою."
@@ -27747,7 +27747,7 @@
 "d": {
 "tr": "Şeyleri rahat ve güvenli kullanım için tasarlama.",
 "es": "Diseño cómodo y seguro.",
-"pt": "Desenho cómodo e seguro.",
+"pt": "Desenho cômodo e seguro.",
 "de": "Bequemes, sicheres Design.",
 "ru": "Удобный и безопасный дизайн.",
 "uk": "Зручний і безпечний дизайн."
@@ -27793,7 +27793,7 @@
 "m": {
 "tr": "betonarme",
 "es": "hormigón armado",
-"pt": "betão armado",
+"pt": "concreto armado",
 "de": "Stahlbeton",
 "ru": "железобетон",
 "uk": "залізобетон"
@@ -27801,7 +27801,7 @@
 "d": {
 "tr": "İçinde çelik çubuklar olan beton.",
 "es": "Hormigón con barras de acero.",
-"pt": "Betão com barras de aço.",
+"pt": "Concreto com barras de aço.",
 "de": "Beton mit Stahl.",
 "ru": "Бетон со стальной арматурой.",
 "uk": "Бетон зі сталевою арматурою."
@@ -27847,7 +27847,7 @@
 "m": {
 "tr": "şarap uzmanı (somelye)",
 "es": "sumiller",
-"pt": "escanção",
+"pt": "sommelier",
 "de": "Sommelier",
 "ru": "сомелье",
 "uk": "сомельє"
@@ -28071,7 +28071,7 @@
 "d": {
 "tr": "Misafirleri karşılayan baş garson.",
 "es": "Jefe de camareros.",
-"pt": "Chefe dos empregados de mesa.",
+"pt": "Chefe dos garçons.",
 "de": "Chef der Kellner.",
 "ru": "Старший официант.",
 "uk": "Старший офіціант."
@@ -28341,7 +28341,7 @@
 "d": {
 "tr": "Restoranda kendi şarabını içme ücreti.",
 "es": "Cargo por beber tu propio vino.",
-"pt": "Taxa por beber o teu vinho.",
+"pt": "Taxa por beber o seu próprio vinho.",
 "de": "Gebühr für eigenen Wein.",
 "ru": "Плата за своё вино.",
 "uk": "Плата за своє вино."
@@ -28684,7 +28684,7 @@
 "m": {
 "tr": "zorunlu sert iniş (gövde üstü)",
 "es": "aterrizaje forzoso",
-"pt": "aterragem forçada",
+"pt": "aterrissagem forçada",
 "de": "Bruchlandung",
 "ru": "аварийная посадка (жёсткая)",
 "uk": "аварійне приземлення (жорстке)"
@@ -28692,7 +28692,7 @@
 "d": {
 "tr": "Uçağın hasar gördüğü iniş.",
 "es": "Aterrizaje con daños.",
-"pt": "Aterragem com danos.",
+"pt": "Aterrissagem com danos.",
 "de": "Landung mit Schaden.",
 "ru": "Посадка с повреждениями.",
 "uk": "Посадка з пошкодженнями."
@@ -29035,7 +29035,7 @@
 "m": {
 "tr": "aletli iniş sistemi (ILS)",
 "es": "sistema de aterrizaje por instrumentos",
-"pt": "sistema de aterragem por instrumentos",
+"pt": "sistema de aterrissagem por instrumentos",
 "de": "Instrumentenlandesystem",
 "ru": "система посадки по приборам",
 "uk": "система посадки за приладами"
@@ -29205,7 +29205,7 @@
 "d": {
 "tr": "Havalimanının güvenlikten sonraki kısmı.",
 "es": "Parte del aeropuerto tras el control.",
-"pt": "Parte do aeroporto após o controlo.",
+"pt": "Parte do aeroporto após o controle.",
 "de": "Bereich nach der Kontrolle.",
 "ru": "Зона после досмотра.",
 "uk": "Зона після огляду."
@@ -29232,7 +29232,7 @@
 "d": {
 "tr": "Havalimanının güvenlikten önceki halka açık kısmı.",
 "es": "Parte pública antes del control.",
-"pt": "Parte pública antes do controlo.",
+"pt": "Parte pública antes do controle.",
 "de": "Bereich vor der Kontrolle.",
 "ru": "Зона до досмотра.",
 "uk": "Зона до огляду."
@@ -29467,7 +29467,7 @@
 "m": {
 "tr": "elektronik sürüş kaydedici",
 "es": "registrador electrónico (ELD)",
-"pt": "registador eletrónico (ELD)",
+"pt": "registrador eletrônico (ELD)",
 "de": "elektronischer Fahrtenschreiber",
 "ru": "электронный тахограф (ELD)",
 "uk": "електронний тахограф (ELD)"
@@ -29610,7 +29610,7 @@
 "d": {
 "tr": "Kamyon ve yükün toplam ağırlığı.",
 "es": "Peso total del camión con carga.",
-"pt": "Peso total do camião com carga.",
+"pt": "Peso total do caminhão com carga.",
 "de": "Gewicht mit Ladung.",
 "ru": "Общий вес машины с грузом.",
 "uk": "Загальна вага машини з вантажем."
@@ -29664,7 +29664,7 @@
 "d": {
 "tr": "Kamyonları güvenlik kurallarına göre kontrol eden memur.",
 "es": "Agente que revisa camiones en EE. UU.",
-"pt": "Agente que verifica camiões nos EUA.",
+"pt": "Agente que verifica caminhões nos EUA.",
 "de": "Prüfer für Lkw in den USA.",
 "ru": "Инспектор грузовиков в США.",
 "uk": "Інспектор вантажівок у США."
@@ -29710,7 +29710,7 @@
 "m": {
 "tr": "tartı fişi",
 "es": "ticket de báscula",
-"pt": "talão de pesagem",
+"pt": "comprovante de pesagem",
 "de": "Wiegeschein",
 "ru": "талон взвешивания",
 "uk": "талон зважування"
@@ -29718,7 +29718,7 @@
 "d": {
 "tr": "Kamyonun ağırlığını gösteren kâğıt.",
 "es": "Papel con el peso del camión.",
-"pt": "Papel com o peso do camião.",
+"pt": "Papel com o peso do caminhão.",
 "de": "Beleg über das Gewicht.",
 "ru": "Чек с весом машины.",
 "uk": "Чек із вагою машини."
@@ -29745,7 +29745,7 @@
 "d": {
 "tr": "Boş römorkla sürmek.",
 "es": "Conducir con el remolque vacío.",
-"pt": "Conduzir com o reboque vazio.",
+"pt": "Dirigir com o reboque vazio.",
 "de": "Ohne Ladung fahren.",
 "ru": "Ехать без груза.",
 "uk": "Їхати без вантажу."
@@ -29880,7 +29880,7 @@
 "d": {
 "tr": "Kamyonu boşaltmak için para alan işçi.",
 "es": "Trabajador que descarga camiones.",
-"pt": "Trabalhador que descarrega camiões.",
+"pt": "Trabalhador que descarrega caminhões.",
 "de": "Arbeiter zum Entladen.",
 "ru": "Рабочий для разгрузки.",
 "uk": "Робітник для розвантаження."
@@ -30007,7 +30007,7 @@
 "m": {
 "tr": "motor freni (jake)",
 "es": "freno motor",
-"pt": "travão-motor",
+"pt": "freio-motor",
 "de": "Motorbremse",
 "ru": "моторный тормоз",
 "uk": "моторне гальмо"
@@ -30015,7 +30015,7 @@
 "d": {
 "tr": "Kamyonu gürültüyle yavaşlatan motor freni.",
 "es": "Freno del motor ruidoso.",
-"pt": "Travão do motor ruidoso.",
+"pt": "Freio do motor ruidoso.",
 "de": "Laute Motorbremse.",
 "ru": "Шумный тормоз двигателем.",
 "uk": "Гучне гальмо двигуном."
@@ -30042,7 +30042,7 @@
 "d": {
 "tr": "Römorksuz kamyon sürmek.",
 "es": "Conducir sin remolque.",
-"pt": "Conduzir sem reboque.",
+"pt": "Dirigir sem reboque.",
 "de": "Ohne Anhänger fahren.",
 "ru": "Ехать одним тягачом.",
 "uk": "Їхати лише тягачем."
@@ -30196,7 +30196,7 @@
 "m": {
 "tr": "sefer planlama",
 "es": "planificación de rutas",
-"pt": "planeamento da viagem",
+"pt": "planejamento da viagem",
 "de": "Tourenplanung",
 "ru": "планирование рейса",
 "uk": "планування рейсу"
@@ -30258,7 +30258,7 @@
 "d": {
 "tr": "Kamyonun istasyonda tartılması.",
 "es": "Acto de pesar un camión.",
-"pt": "Ato de pesar um camião.",
+"pt": "Ato de pesar um caminhão.",
 "de": "Wiegen des Lkw.",
 "ru": "Процедура взвешивания.",
 "uk": "Процедура зважування."

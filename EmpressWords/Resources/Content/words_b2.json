@@ -766,7 +766,7 @@
 "m": {
 "tr": "içgörü",
 "es": "comprensión",
-"pt": "percepção",
+"pt": "compreensão profunda",
 "de": "Einblick",
 "ru": "понимание",
 "uk": "розуміння"
@@ -3736,7 +3736,7 @@
 "m": {
 "tr": "boğaz pastili",
 "es": "pastilla para la garganta",
-"pt": "pastilha para garganta",
+"pt": "pastilha para a garganta",
 "de": "Lutschtablette",
 "ru": "пастилка от горла",
 "uk": "льодяник від горла"
@@ -9055,7 +9055,7 @@
 "m": {
 "tr": "üstün, olağanüstü",
 "es": "excepcional",
-"pt": "excepcional",
+"pt": "notável (excelente)",
 "de": "hervorragend",
 "ru": "выдающийся",
 "uk": "видатний"
@@ -15678,7 +15678,7 @@
 "d": {
 "tr": "Spor ya da gösteriler için büyük yer.",
 "es": "Lugar grande para deportes o shows.",
-"pt": "Lugar grande para desportos ou espetáculos.",
+"pt": "Lugar grande para esportes ou espetáculos.",
 "de": "Großer Ort für Sport.",
 "ru": "Большое место для спорта.",
 "uk": "Велике місце для спорту."
@@ -15867,7 +15867,7 @@
 "d": {
 "tr": "Koşu ve atlama gibi sporlar.",
 "es": "Deportes como correr y saltar.",
-"pt": "Desportos como correr e saltar.",
+"pt": "Esportes como correr e saltar.",
 "de": "Laufen, Springen usw.",
 "ru": "Бег, прыжки и т. п.",
 "uk": "Біг, стрибки тощо."
@@ -16110,7 +16110,7 @@
 "d": {
 "tr": "Dosyaların kopyası ya da ek yardım.",
 "es": "Copia de archivos o ayuda extra.",
-"pt": "Cópia de ficheiros ou ajuda extra.",
+"pt": "Cópia de arquivos ou ajuda extra.",
 "de": "Kopie von Dateien.",
 "ru": "Копия файлов.",
 "uk": "Копія файлів."
@@ -16191,7 +16191,7 @@
 "d": {
 "tr": "İsminin ya da bir sembolün olduğu küçük işaret.",
 "es": "Señal pequeña con tu nombre.",
-"pt": "Sinal pequeno com o teu nome.",
+"pt": "Sinal pequeno com o seu nome.",
 "de": "Kleines Schild mit Namen.",
 "ru": "Табличка с именем.",
 "uk": "Табличка з ім'ям."
@@ -16542,7 +16542,7 @@
 "d": {
 "tr": "Sahip olduğun şeyler.",
 "es": "Cosas que son tuyas.",
-"pt": "Coisas que são tuas.",
+"pt": "Coisas que são suas.",
 "de": "Eigene Sachen.",
 "ru": "Личные вещи.",
 "uk": "Особисті речі."
@@ -16569,7 +16569,7 @@
 "d": {
 "tr": "Senin için iyi olan.",
 "es": "Bueno para ti.",
-"pt": "Bom para ti.",
+"pt": "Bom para você.",
 "de": "Gut für einen.",
 "ru": "Приносящий пользу.",
 "uk": "Що приносить користь."
@@ -16623,7 +16623,7 @@
 "d": {
 "tr": "Sana güvenen birine zarar vermek.",
 "es": "Fallar a quien confía en ti.",
-"pt": "Falhar a quem confia em ti.",
+"pt": "Falhar com quem confia em você.",
 "de": "Jemandes Vertrauen brechen.",
 "ru": "Обманывать доверие.",
 "uk": "Обманювати довіру."
@@ -16758,7 +16758,7 @@
 "d": {
 "tr": "Birinin doğduğu yer.",
 "es": "Sitio donde nació alguien.",
-"pt": "Sítio onde alguém nasceu.",
+"pt": "Lugar onde alguém nasceu.",
 "de": "Ort der Geburt.",
 "ru": "Где родился человек.",
 "uk": "Де народилася людина."
@@ -17919,7 +17919,7 @@
 "d": {
 "tr": "Faaliyetlerinin ürettiği CO2 miktarı.",
 "es": "CO2 que producen tus actividades.",
-"pt": "CO2 que as tuas atividades produzem.",
+"pt": "CO2 que as suas atividades produzem.",
 "de": "CO2 durch eigene Tätigkeiten.",
 "ru": "Выброс CO2 от твоих дел.",
 "uk": "Викид CO2 від твоїх справ."
@@ -18243,7 +18243,7 @@
 "d": {
 "tr": "Küçük parça ya da bilgisayar parçası.",
 "es": "Trozo pequeño o pieza electrónica.",
-"pt": "Bocado pequeno ou peça eletrónica.",
+"pt": "Pedaço pequeno ou peça eletrônica.",
 "de": "Kleines Stück oder Computerteil.",
 "ru": "Кусочек или микросхема.",
 "uk": "Шматочок або мікросхема."
@@ -18297,7 +18297,7 @@
 "d": {
 "tr": "Kalın parça.",
 "es": "Trozo grueso.",
-"pt": "Bocado grosso.",
+"pt": "Pedaço grande e grosso de algo.",
 "de": "Dickes Stück.",
 "ru": "Толстый ломоть.",
 "uk": "Товстий шмат."
@@ -18351,7 +18351,7 @@
 "d": {
 "tr": "Bir gerçek ya da durum.",
 "es": "Hecho o situación.",
-"pt": "Facto ou situação.",
+"pt": "Fato ou situação.",
 "de": "Tatsache oder Lage.",
 "ru": "Условие, ситуация.",
 "uk": "Умова, ситуація."
@@ -18486,7 +18486,7 @@
 "d": {
 "tr": "Bir yerin kapanması.",
 "es": "Cuando un sitio cierra.",
-"pt": "Quando um sítio fecha.",
+"pt": "Quando um lugar fecha.",
 "de": "Wenn etwas schließt.",
 "ru": "Прекращение работы места.",
 "uk": "Припинення роботи місця."
@@ -18891,7 +18891,7 @@
 "d": {
 "tr": "Önemli bir olayı özel şekilde hatırlamak.",
 "es": "Recordar un hecho de forma especial.",
-"pt": "Lembrar um facto de forma especial.",
+"pt": "Lembrar um fato de forma especial.",
 "de": "An ein Ereignis feierlich erinnern.",
 "ru": "Отмечать память события.",
 "uk": "Відзначати пам'ять події."
@@ -18918,7 +18918,7 @@
 "d": {
 "tr": "Konuşmaya ve paylaşmaya istekli.",
 "es": "Que habla y comparte con gusto.",
-"pt": "Que fala e partilha com gosto.",
+"pt": "Que fala e compartilha com gosto.",
 "de": "Redet und teilt gern.",
 "ru": "Охотно общающийся.",
 "uk": "Що охоче спілкується."
@@ -19107,7 +19107,7 @@
 "d": {
 "tr": "Bir şeyi bitirme.",
 "es": "Hecho de terminar algo.",
-"pt": "Facto de terminar algo.",
+"pt": "Fato de terminar algo.",
 "de": "Das Fertigstellen.",
 "ru": "Окончание работы.",
 "uk": "Закінчення роботи."
@@ -19288,7 +19288,7 @@
 "m": {
 "tr": "beton, somut",
 "es": "hormigón, concreto",
-"pt": "betão, concreto",
+"pt": "concreto",
 "de": "Beton, konkret",
 "ru": "бетон, конкретный",
 "uk": "бетон, конкретний"
@@ -20341,7 +20341,7 @@
 "m": {
 "tr": "mürettebat, ekip",
 "es": "tripulación, equipo",
-"pt": "tripulação, equipa",
+"pt": "tripulação, equipe",
 "de": "Crew, Besatzung",
 "ru": "экипаж, съёмочная группа",
 "uk": "екіпаж, знімальна група"
@@ -20511,7 +20511,7 @@
 "d": {
 "tr": "Bilgisayar ekranındaki küçük hareketli işaret.",
 "es": "Marca que se mueve en la pantalla.",
-"pt": "Marca que se move no ecrã.",
+"pt": "Marca que se move na tela.",
 "de": "Beweglicher Pfeil am Bildschirm.",
 "ru": "Подвижная метка на экране.",
 "uk": "Рухома позначка на екрані."
@@ -20619,7 +20619,7 @@
 "d": {
 "tr": "Bilgiler ve sayılar.",
 "es": "Hechos y cifras.",
-"pt": "Factos e números.",
+"pt": "Fatos e números.",
 "de": "Fakten und Zahlen.",
 "ru": "Сведения и цифры.",
 "uk": "Відомості й цифри."
@@ -20700,7 +20700,7 @@
 "d": {
 "tr": "Oğlunun karısı.",
 "es": "Esposa de tu hijo.",
-"pt": "Esposa do teu filho.",
+"pt": "Esposa do seu filho.",
 "de": "Frau des Sohnes.",
 "ru": "Жена сына.",
 "uk": "Дружина сина."
@@ -20970,7 +20970,7 @@
 "d": {
 "tr": "Bir yeri güzel gösteren şey.",
 "es": "Algo que embellece un sitio.",
-"pt": "Algo que embeleza um sítio.",
+"pt": "Algo que embeleza um lugar.",
 "de": "Schmuck für einen Raum.",
 "ru": "То, что украшает место.",
 "uk": "Те, що прикрашає місце."
@@ -21402,7 +21402,7 @@
 "d": {
 "tr": "Bilgisayar ekranının ana alanı.",
 "es": "Pantalla principal del ordenador.",
-"pt": "Ecrã principal do computador.",
+"pt": "Tela principal do computador.",
 "de": "Hauptfläche des Bildschirms.",
 "ru": "Главный экран компьютера.",
 "uk": "Головний екран комп'ютера."
@@ -21618,7 +21618,7 @@
 "d": {
 "tr": "Büyüyen ya da gelişen.",
 "es": "Que está creciendo.",
-"pt": "Que está a crescer.",
+"pt": "Que está crescendo.",
 "de": "Im Wachsen begriffen.",
 "ru": "Находящийся в развитии.",
 "uk": "Що перебуває в розвитку."
@@ -21942,7 +21942,7 @@
 "d": {
 "tr": "Davranışın kurallarla kontrolü.",
 "es": "Control del comportamiento.",
-"pt": "Controlo do comportamento.",
+"pt": "Controle do comportamento.",
 "de": "Selbstbeherrschung.",
 "ru": "Самоконтроль, порядок.",
 "uk": "Самоконтроль, порядок."
@@ -22050,7 +22050,7 @@
 "d": {
 "tr": "Kim olduğunu saklamak için kıyafet.",
 "es": "Ropa para ocultar quién eres.",
-"pt": "Roupa para esconder quem és.",
+"pt": "Roupa para esconder quem você é.",
 "de": "Kleidung zur Tarnung.",
 "ru": "Одежда, скрывающая личность.",
 "uk": "Одяг, що приховує особу."
@@ -22987,7 +22987,7 @@
 "m": {
 "tr": "ekonomik (tasarruflu)",
 "es": "económico (ahorrador)",
-"pt": "económico (poupado)",
+"pt": "econômico (poupado)",
 "de": "sparsam",
 "ru": "экономичный",
 "uk": "економний"
@@ -23203,7 +23203,7 @@
 "m": {
 "tr": "elektronik (eşya)",
 "es": "electrónica",
-"pt": "eletrónica",
+"pt": "eletrônica",
 "de": "Elektronik",
 "ru": "электроника",
 "uk": "електроніка"
@@ -23211,7 +23211,7 @@
 "d": {
 "tr": "Telefon ve bilgisayar gibi cihazlar.",
 "es": "Aparatos como móviles y ordenadores.",
-"pt": "Aparelhos como telemóveis e computadores.",
+"pt": "Aparelhos como celulares e computadores.",
 "de": "Geräte wie Handys.",
 "ru": "Устройства вроде телефонов.",
 "uk": "Пристрої на кшталт телефонів."
@@ -23608,7 +23608,7 @@
 "m": {
 "tr": "mülk, emlak",
 "es": "patrimonio, finca",
-"pt": "património, propriedade",
+"pt": "patrimônio, propriedade",
 "de": "Vermögen, Anwesen",
 "ru": "имущество, поместье",
 "uk": "майно, маєток"
@@ -23932,7 +23932,7 @@
 "m": {
 "tr": "olağanüstü (istisnai)",
 "es": "fuera de serie",
-"pt": "excecional",
+"pt": "excepcional",
 "de": "außergewöhnlich (herausragend)",
 "ru": "исключительный",
 "uk": "винятковий"
@@ -24426,7 +24426,7 @@
 "d": {
 "tr": "Bilinmeyen yerlere giden kişi.",
 "es": "Persona que viaja a sitios desconocidos.",
-"pt": "Pessoa que viaja a sítios desconhecidos.",
+"pt": "Pessoa que viaja a lugares desconhecidos.",
 "de": "Wer Unbekanntes bereist.",
 "ru": "Тот, кто ездит в неведомые края.",
 "uk": "Той, хто їздить у незвідані краї."
@@ -24885,7 +24885,7 @@
 "d": {
 "tr": "Eşinin babası.",
 "es": "Padre de tu esposo o esposa.",
-"pt": "Pai do teu cônjuge.",
+"pt": "Pai do seu cônjuge.",
 "de": "Vater des Ehepartners.",
 "ru": "Отец супруга.",
 "uk": "Батько чоловіка чи дружини."
@@ -25714,7 +25714,7 @@
 "m": {
 "tr": "dâhi",
 "es": "genio",
-"pt": "génio",
+"pt": "gênio",
 "de": "Genie",
 "ru": "гений",
 "uk": "геній"
@@ -25741,7 +25741,7 @@
 "m": {
 "tr": "tür (film, müzik)",
 "es": "género",
-"pt": "género",
+"pt": "gênero",
 "de": "Genre",
 "ru": "жанр",
 "uk": "жанр"
@@ -26308,7 +26308,7 @@
 "m": {
 "tr": "diş eti, sakız",
 "es": "encía, chicle",
-"pt": "gengiva, pastilha elástica",
+"pt": "gengiva, chiclete",
 "de": "Zahnfleisch, Kaugummi",
 "ru": "десна, жвачка",
 "uk": "ясна, жуйка"
@@ -26767,7 +26767,7 @@
 "m": {
 "tr": "miras (kültürel)",
 "es": "patrimonio",
-"pt": "património",
+"pt": "patrimônio",
 "de": "Erbe (Kultur)",
 "ru": "наследие",
 "uk": "спадщина"
@@ -27342,7 +27342,7 @@
 "d": {
 "tr": "Ekrandaki küçük resim ya da ünlü kişi.",
 "es": "Dibujo pequeño en la pantalla.",
-"pt": "Desenho pequeno no ecrã.",
+"pt": "Desenho pequeno na tela.",
 "de": "Kleines Bild auf dem Bildschirm.",
 "ru": "Маленький рисунок на экране.",
 "uk": "Маленький малюнок на екрані."
@@ -27369,7 +27369,7 @@
 "d": {
 "tr": "Kim olduğunu gösteren belgeler.",
 "es": "Documento que muestra quién eres.",
-"pt": "Documento que mostra quem és.",
+"pt": "Documento que mostra quem você é.",
 "de": "Papiere, die zeigen, wer man ist.",
 "ru": "Документы, подтверждающие личность.",
 "uk": "Документи, що підтверджують особу."
@@ -28171,7 +28171,7 @@
 "m": {
 "tr": "bebek (süt çocuğu)",
 "es": "lactante, bebé",
-"pt": "bebé (lactente)",
+"pt": "bebê (lactente)",
 "de": "Säugling",
 "ru": "младенец",
 "uk": "немовля"
@@ -29178,7 +29178,7 @@
 "d": {
 "tr": "Hayır denilemeyecek kadar güzel.",
 "es": "Tan bueno que no puedes negarte.",
-"pt": "Tão bom que não podes recusar.",
+"pt": "Tão bom que você não pode recusar.",
 "de": "Man kann nicht Nein sagen.",
 "ru": "Перед чем не устоять.",
 "uk": "Перед чим не встояти."
@@ -29467,7 +29467,7 @@
 "m": {
 "tr": "iniş (uçak)",
 "es": "aterrizaje",
-"pt": "aterragem",
+"pt": "aterrissagem",
 "de": "Landung",
 "ru": "посадка (самолёта)",
 "uk": "посадка (літака)"
@@ -29502,7 +29502,7 @@
 "d": {
 "tr": "Sana ev kiralayan kadın.",
 "es": "Mujer que te alquila la casa.",
-"pt": "Mulher que te arrenda a casa.",
+"pt": "Mulher que te aluga a casa.",
 "de": "Frau, die vermietet.",
 "ru": "Женщина, сдающая жильё.",
 "uk": "Жінка, що здає житло."
@@ -30474,7 +30474,7 @@
 "d": {
 "tr": "Karate ya da judo gibi dövüş sporu.",
 "es": "Deporte de lucha como el kárate.",
-"pt": "Desporto de luta como o karaté.",
+"pt": "Esporte de luta como o caratê.",
 "de": "Kampfsport wie Karate.",
 "ru": "Вид борьбы вроде карате.",
 "uk": "Вид боротьби на кшталт карате."
@@ -30528,7 +30528,7 @@
 "d": {
 "tr": "Çok büyük sanat eseri.",
 "es": "Obra de arte excepcional.",
-"pt": "Obra de arte excecional.",
+"pt": "Obra de arte excepcional.",
 "de": "Großartiges Kunstwerk.",
 "ru": "Великое произведение искусства.",
 "uk": "Великий твір мистецтва."
@@ -32040,7 +32040,7 @@
 "d": {
 "tr": "Gece dans edilen yer.",
 "es": "Sitio para bailar de noche.",
-"pt": "Sítio para dançar à noite.",
+"pt": "Lugar para dançar à noite.",
 "de": "Ort zum Tanzen bei Nacht.",
 "ru": "Место для танцев ночью.",
 "uk": "Місце для танців уночі."
@@ -32086,7 +32086,7 @@
 "m": {
 "tr": "göçebe",
 "es": "nómada",
-"pt": "nómada",
+"pt": "nômade",
 "de": "Nomade",
 "ru": "кочевник",
 "uk": "кочівник"
@@ -32121,7 +32121,7 @@
 "d": {
 "tr": "Ödül ya da iş için seçilmiş kişi.",
 "es": "Persona elegida para un premio.",
-"pt": "Pessoa escolhida para um prémio.",
+"pt": "Pessoa escolhida para um prêmio.",
 "de": "Kandidat für einen Preis.",
 "ru": "Претендент на награду.",
 "uk": "Претендент на нагороду."
@@ -32221,7 +32221,7 @@
 "m": {
 "tr": "baş belası, rahatsızlık",
 "es": "molestia, fastidio",
-"pt": "incómodo, chatice",
+"pt": "incômodo, chatice",
 "de": "Ärgernis",
 "ru": "неудобство, помеха",
 "uk": "прикрість, перешкода"
@@ -32742,7 +32742,7 @@
 "d": {
 "tr": "Zorunlu değil, seçebilirsin.",
 "es": "Que puedes elegir.",
-"pt": "Que podes escolher.",
+"pt": "Que você pode escolher.",
 "de": "Nicht Pflicht.",
 "ru": "По желанию.",
 "uk": "За бажанням."
@@ -33768,7 +33768,7 @@
 "d": {
 "tr": "Küçük kumaş parçası ya da alan.",
 "es": "Trozo pequeño de tela o zona.",
-"pt": "Bocado pequeno de tecido ou zona.",
+"pt": "Pedaço pequeno de tecido ou área.",
 "de": "Kleines Stück Stoff.",
 "ru": "Небольшой кусок или участок.",
 "uk": "Невеликий шматок або ділянка."
@@ -34138,7 +34138,7 @@
 "m": {
 "tr": "algı",
 "es": "percepción",
-"pt": "perceção",
+"pt": "percepção",
 "de": "Wahrnehmung",
 "ru": "восприятие",
 "uk": "сприйняття"
@@ -34578,7 +34578,7 @@
 "d": {
 "tr": "Spor sahası ya da sesin yüksekliği.",
 "es": "Campo deportivo o tono de un sonido.",
-"pt": "Campo desportivo ou tom de um som.",
+"pt": "Campo esportivo ou tom de um som.",
 "de": "Sportplatz oder Tonhöhe.",
 "ru": "Спортивное поле или тон.",
 "uk": "Спортивне поле або тон."
@@ -36306,7 +36306,7 @@
 "d": {
 "tr": "Eski bez parçası.",
 "es": "Trozo de tela vieja.",
-"pt": "Bocado de pano velho.",
+"pt": "Pedaço de pano velho.",
 "de": "Altes Tuch.",
 "ru": "Кусок старой ткани.",
 "uk": "Шматок старої тканини."
@@ -36433,7 +36433,7 @@
 "m": {
 "tr": "farkına varma",
 "es": "comprensión (darse cuenta)",
-"pt": "perceção (dar-se conta)",
+"pt": "percepção (dar-se conta)",
 "de": "Erkenntnis",
 "ru": "осознание",
 "uk": "усвідомлення"
@@ -37486,7 +37486,7 @@
 "m": {
 "tr": "emeklilik",
 "es": "jubilación",
-"pt": "reforma",
+"pt": "aposentadoria",
 "de": "Ruhestand",
 "ru": "пенсия (выход на отдых)",
 "uk": "пенсійний вік"
@@ -37575,7 +37575,7 @@
 "d": {
 "tr": "Öğrenilen şaşırtıcı bir gerçek.",
 "es": "Hecho sorprendente que descubres.",
-"pt": "Facto surpreendente que descobres.",
+"pt": "Fato surpreendente que você descobre.",
 "de": "Überraschende Erkenntnis.",
 "ru": "Неожиданное открытие.",
 "uk": "Несподіване відкриття."
@@ -38682,7 +38682,7 @@
 "d": {
 "tr": "Kendine inanma.",
 "es": "Creer en ti mismo.",
-"pt": "Acreditar em ti.",
+"pt": "Acreditar em si mesmo.",
 "de": "An sich glauben.",
 "ru": "Вера в себя.",
 "uk": "Віра в себе."
@@ -38971,7 +38971,7 @@
 "m": {
 "tr": "titrek",
 "es": "tembloroso",
-"pt": "trémulo",
+"pt": "trêmulo",
 "de": "zittrig",
 "ru": "дрожащий",
 "uk": "тремтячий"
@@ -39573,7 +39573,7 @@
 "d": {
 "tr": "Bir yere gizlice gitmek.",
 "es": "Ir a un sitio a escondidas.",
-"pt": "Ir a um sítio às escondidas.",
+"pt": "Ir a um lugar às escondidas.",
 "de": "Heimlich gehen.",
 "ru": "Идти тайком.",
 "uk": "Іти потай."
@@ -40321,7 +40321,7 @@
 "m": {
 "tr": "ekip, kadro",
 "es": "equipo (plantilla)",
-"pt": "equipa (plantel)",
+"pt": "equipe (plantel)",
 "de": "Kader (Trupp)",
 "ru": "отряд, состав",
 "uk": "загін, склад"
@@ -40356,7 +40356,7 @@
 "d": {
 "tr": "Küçük bir odada raketle oynanan spor.",
 "es": "Deporte de raqueta en una sala.",
-"pt": "Desporto de raquete numa sala.",
+"pt": "Esporte de raquete numa sala.",
 "de": "Schlägersport im Raum.",
 "ru": "Игра с ракеткой в зале.",
 "uk": "Гра з ракеткою в залі."
@@ -40707,7 +40707,7 @@
 "d": {
 "tr": "Gerçekleri gösteren sayılar.",
 "es": "Números que muestran hechos.",
-"pt": "Números que mostram factos.",
+"pt": "Números que mostram fatos.",
 "de": "Zahlen zu Fakten.",
 "ru": "Числа, отражающие факты.",
 "uk": "Числа, що відображають факти."
@@ -41023,7 +41023,7 @@
 "m": {
 "tr": "kronometre",
 "es": "cronómetro",
-"pt": "cronómetro",
+"pt": "cronômetro",
 "de": "Stoppuhr",
 "ru": "секундомер",
 "uk": "секундомір"
@@ -41355,7 +41355,7 @@
 "d": {
 "tr": "Film ekranının altındaki yazılar.",
 "es": "Texto abajo en la pantalla.",
-"pt": "Texto em baixo no ecrã.",
+"pt": "Texto embaixo na tela.",
 "de": "Text unten im Film.",
 "ru": "Текст внизу экрана.",
 "uk": "Текст унизу екрана."
@@ -41652,7 +41652,7 @@
 "d": {
 "tr": "Etrafındaki yer.",
 "es": "El lugar a tu alrededor.",
-"pt": "O lugar à tua volta.",
+"pt": "O lugar à sua volta.",
 "de": "Der Ort um dich.",
 "ru": "Место вокруг тебя.",
 "uk": "Місце навколо тебе."
@@ -41914,7 +41914,7 @@
 "m": {
 "tr": "eş anlamlı kelime",
 "es": "sinónimo",
-"pt": "sinónimo",
+"pt": "sinônimo",
 "de": "Synonym",
 "ru": "синоним",
 "uk": "синонім"
@@ -42724,7 +42724,7 @@
 "m": {
 "tr": "yorucu (sıkıcı)",
 "es": "pesado (fastidioso)",
-"pt": "maçador",
+"pt": "chato",
 "de": "lästig",
 "ru": "утомительный (надоедливый)",
 "uk": "виснажливий (нудний)"
@@ -43237,7 +43237,7 @@
 "m": {
 "tr": "tepsi",
 "es": "bandeja",
-"pt": "tabuleiro (bandeja)",
+"pt": "bandeja",
 "de": "Tablett",
 "ru": "поднос",
 "uk": "піднос"
@@ -44973,7 +44973,7 @@
 "d": {
 "tr": "Üstü altta olan.",
 "es": "Con la parte de arriba abajo.",
-"pt": "Com a parte de cima em baixo.",
+"pt": "Com a parte de cima embaixo.",
 "de": "Oben ist unten.",
 "ru": "Верхом вниз.",
 "uk": "Верхом донизу."
@@ -44992,7 +44992,7 @@
 "m": {
 "tr": "kullanıcı",
 "es": "usuario",
-"pt": "utilizador",
+"pt": "usuário",
 "de": "Nutzer",
 "ru": "пользователь",
 "uk": "користувач"
@@ -45999,7 +45999,7 @@
 "d": {
 "tr": "Evlenmek, resmî dilde.",
 "es": "Contraer matrimonio.",
-"pt": "Contrair matrimónio.",
+"pt": "Contrair matrimônio.",
 "de": "Die Ehe schließen.",
 "ru": "Вступать в брак.",
 "uk": "Вступати в шлюб."
@@ -46620,7 +46620,7 @@
 "d": {
 "tr": "Dünyayı görme şeklin.",
 "es": "Tu manera de ver el mundo.",
-"pt": "A tua maneira de ver o mundo.",
+"pt": "A sua maneira de ver o mundo.",
 "de": "Wie man die Welt sieht.",
 "ru": "Взгляд на мир.",
 "uk": "Погляд на світ."
@@ -47179,7 +47179,7 @@
 "m": {
 "tr": "alerjen",
 "es": "alérgeno",
-"pt": "alergénio",
+"pt": "alérgeno",
 "de": "Allergen",
 "ru": "аллерген",
 "uk": "алерген"
@@ -47611,7 +47611,7 @@
 "m": {
 "tr": "kronik hastalık",
 "es": "enfermedad crónica",
-"pt": "doença crónica",
+"pt": "doença crônica",
 "de": "chronische Krankheit",
 "ru": "хроническое заболевание",
 "uk": "хронічна хвороба"
@@ -48078,7 +48078,7 @@
 "d": {
 "tr": "Mahkemede bildiklerini anlatmak.",
 "es": "Contar lo que sabes en un juicio.",
-"pt": "Contar o que sabes em tribunal.",
+"pt": "Contar o que você sabe no tribunal.",
 "de": "Vor Gericht aussagen.",
 "ru": "Рассказывать в суде.",
 "uk": "Розповідати в суді."
@@ -48448,7 +48448,7 @@
 "m": {
 "tr": "ticari marka",
 "es": "marca registrada",
-"pt": "marca registada",
+"pt": "marca registrada",
 "de": "Markenzeichen",
 "ru": "товарный знак",
 "uk": "торговельна марка"
@@ -48907,7 +48907,7 @@
 "m": {
 "tr": "kullanıcı arayüzü",
 "es": "interfaz de usuario",
-"pt": "interface do utilizador",
+"pt": "interface do usuário",
 "de": "Benutzeroberfläche",
 "ru": "пользовательский интерфейс",
 "uk": "інтерфейс користувача"
@@ -48915,7 +48915,7 @@
 "d": {
 "tr": "Kişinin kullandığı ekran ve düğmeler.",
 "es": "Pantallas y botones que usa alguien.",
-"pt": "Ecrãs e botões que alguém usa.",
+"pt": "Telas e botões que alguém usa.",
 "de": "Bildschirme und Knöpfe.",
 "ru": "Экраны и кнопки для людей.",
 "uk": "Екрани й кнопки для людей."
@@ -49212,7 +49212,7 @@
 "d": {
 "tr": "Bir bağlantının ne kadar veri taşıyabildiği.",
 "es": "Cuántos datos pasan por la conexión.",
-"pt": "Quantos dados passam pela ligação.",
+"pt": "Quantos dados passam pela conexão.",
 "de": "Datenmenge einer Leitung.",
 "ru": "Объём данных канала.",
 "uk": "Обсяг даних каналу."
@@ -49482,7 +49482,7 @@
 "d": {
 "tr": "Kullanıcının söylediği kişi olduğunu kontrol etme.",
 "es": "Comprobar quién es el usuario.",
-"pt": "Verificar quem é o utilizador.",
+"pt": "Verificar quem é o usuário.",
 "de": "Prüfen, wer jemand ist.",
 "ru": "Проверка личности пользователя.",
 "uk": "Перевірка особи користувача."
@@ -49698,7 +49698,7 @@
 "d": {
 "tr": "İnternetini gizli yapan servis.",
 "es": "Servicio que protege tu conexión.",
-"pt": "Serviço que protege a tua ligação.",
+"pt": "Serviço que protege a sua conexão.",
 "de": "Dienst für private Verbindung.",
 "ru": "Сервис защиты соединения.",
 "uk": "Сервіс захисту з'єднання."
@@ -49725,7 +49725,7 @@
 "d": {
 "tr": "Cihazların telefonla kontrol edildiği ev.",
 "es": "Casa con aparatos manejados por móvil.",
-"pt": "Casa com aparelhos controlados por telemóvel.",
+"pt": "Casa com aparelhos controlados por celular.",
 "de": "Haus mit Handysteuerung.",
 "ru": "Дом с управлением по телефону.",
 "uk": "Дім з керуванням телефоном."
@@ -50265,7 +50265,7 @@
 "d": {
 "tr": "Bilgisayarlardaki küçük elektronik parça.",
 "es": "Pieza electrónica diminuta.",
-"pt": "Peça eletrónica minúscula.",
+"pt": "Peça eletrônica minúscula.",
 "de": "Winziges Elektronikteil.",
 "ru": "Крошечная электронная деталь.",
 "uk": "Крихітна електронна деталь."
@@ -50662,7 +50662,7 @@
 "m": {
 "tr": "ücretsiz kahvaltı",
 "es": "desayuno incluido",
-"pt": "pequeno-almoço incluído",
+"pt": "café da manhã incluído",
 "de": "kostenloses Frühstück",
 "ru": "бесплатный завтрак",
 "uk": "безкоштовний сніданок"
@@ -50670,7 +50670,7 @@
 "d": {
 "tr": "Fiyata dahil ücretsiz kahvaltı.",
 "es": "Desayuno gratis incluido.",
-"pt": "Pequeno-almoço grátis incluído.",
+"pt": "Café da manhã grátis incluído.",
 "de": "Frühstück inklusive.",
 "ru": "Завтрак включён в цену.",
 "uk": "Сніданок включено в ціну."
@@ -51183,7 +51183,7 @@
 "d": {
 "tr": "Kahvaltı ve akşam yemeği dahil otel fiyatı.",
 "es": "Precio con desayuno y cena.",
-"pt": "Preço com pequeno-almoço e jantar.",
+"pt": "Preço com café da manhã e jantar.",
 "de": "Mit Frühstück und Abendessen.",
 "ru": "С завтраком и ужином.",
 "uk": "Зі сніданком і вечерею."
@@ -51229,7 +51229,7 @@
 "m": {
 "tr": "pansiyon (oda-kahvaltı)",
 "es": "casa de huéspedes (alojamiento y desayuno)",
-"pt": "alojamento com pequeno-almoço",
+"pt": "alojamento com café da manhã",
 "de": "Pension (Übernachtung mit Frühstück)",
 "ru": "гостевой дом (ночлег и завтрак)",
 "uk": "гостьовий дім (нічліг і сніданок)"
@@ -51237,7 +51237,7 @@
 "d": {
 "tr": "Yatak ve kahvaltı veren küçük konukevi.",
 "es": "Casa pequeña con cama y desayuno.",
-"pt": "Casa pequena com cama e pequeno-almoço.",
+"pt": "Casa pequena com cama e café da manhã.",
 "de": "Kleines Gästehaus.",
 "ru": "Небольшой гостевой дом.",
 "uk": "Невеликий гостьовий дім."
@@ -51345,7 +51345,7 @@
 "d": {
 "tr": "Personelin arabanı park ettiği hizmet.",
 "es": "Servicio que aparca tu coche.",
-"pt": "Serviço que estaciona o teu carro.",
+"pt": "Serviço que estaciona o seu carro.",
 "de": "Personal parkt das Auto.",
 "ru": "Персонал паркует машину.",
 "uk": "Персонал паркує машину."
@@ -51364,7 +51364,7 @@
 "m": {
 "tr": "servis otobüsü",
 "es": "autobús lanzadera",
-"pt": "autocarro de ligação",
+"pt": "ônibus de traslado",
 "de": "Shuttlebus",
 "ru": "трансферный автобус",
 "uk": "трансферний автобус"
@@ -51372,7 +51372,7 @@
 "d": {
 "tr": "İki yer arasında sık giden otobüs.",
 "es": "Autobús entre dos lugares.",
-"pt": "Autocarro entre dois lugares.",
+"pt": "Ônibus entre dois lugares.",
 "de": "Bus zwischen zwei Orten.",
 "ru": "Автобус между двумя точками.",
 "uk": "Автобус між двома точками."
@@ -51391,7 +51391,7 @@
 "m": {
 "tr": "hava trafik kontrolü",
 "es": "control del tráfico aéreo",
-"pt": "controlo de tráfego aéreo",
+"pt": "controle de tráfego aéreo",
 "de": "Flugsicherung",
 "ru": "управление воздушным движением",
 "uk": "управління повітряним рухом"
@@ -51742,7 +51742,7 @@
 "m": {
 "tr": "acil iniş",
 "es": "aterrizaje de emergencia",
-"pt": "aterragem de emergência",
+"pt": "aterrissagem de emergência",
 "de": "Notlandung",
 "ru": "аварийная посадка",
 "uk": "аварійна посадка"
@@ -52093,7 +52093,7 @@
 "m": {
 "tr": "iniş takımı",
 "es": "tren de aterrizaje",
-"pt": "trem de aterragem",
+"pt": "trem de aterrissagem",
 "de": "Fahrwerk",
 "ru": "шасси",
 "uk": "шасі"
@@ -52155,7 +52155,7 @@
 "d": {
 "tr": "İnişi durdurup tekrar deneme.",
 "es": "Abortar el aterrizaje y repetir.",
-"pt": "Abortar a aterragem e repetir.",
+"pt": "Abortar a aterrissagem e repetir.",
 "de": "Landung abbrechen.",
 "ru": "Прерывание посадки и повтор.",
 "uk": "Переривання посадки та повтор."
@@ -52209,7 +52209,7 @@
 "d": {
 "tr": "Şoför ve yük gönderen ofis.",
 "es": "Oficina que envía conductores y cargas.",
-"pt": "Escritório que envia condutores e cargas.",
+"pt": "Escritório que envia motoristas e cargas.",
 "de": "Zentrale für Fahrer.",
 "ru": "Офис, распределяющий рейсы.",
 "uk": "Офіс, що розподіляє рейси."
@@ -52228,7 +52228,7 @@
 "m": {
 "tr": "eyaletlerarası otoyol",
 "es": "autopista interestatal",
-"pt": "autoestrada interestadual",
+"pt": "rodovia interestadual",
 "de": "Interstate (US-Autobahn)",
 "ru": "межштатная автомагистраль",
 "uk": "міжштатна автомагістраль"
@@ -52236,7 +52236,7 @@
 "d": {
 "tr": "ABD eyaletleri arasındaki büyük otoyol.",
 "es": "Autopista entre estados de EE. UU.",
-"pt": "Autoestrada entre estados dos EUA.",
+"pt": "Rodovia entre estados dos EUA.",
 "de": "US-Autobahn.",
 "ru": "Магистраль между штатами.",
 "uk": "Магістраль між штатами."
@@ -52263,7 +52263,7 @@
 "d": {
 "tr": "Kamyoncuların ne kadar sürebileceğine dair kurallar.",
 "es": "Normas sobre horas de conducción.",
-"pt": "Regras sobre horas de condução.",
+"pt": "Regras sobre horas ao volante.",
 "de": "Regeln zur Fahrzeit.",
 "ru": "Правила времени за рулём.",
 "uk": "Правила часу за кермом."
@@ -52290,7 +52290,7 @@
 "d": {
 "tr": "Sürmeden önce kamyonu kontrol etme.",
 "es": "Revisar el camión antes de salir.",
-"pt": "Verificar o camião antes de sair.",
+"pt": "Verificar o caminhão antes de sair.",
 "de": "Lkw vor der Fahrt prüfen.",
 "ru": "Осмотр машины перед рейсом.",
 "uk": "Огляд машини перед рейсом."
@@ -52363,7 +52363,7 @@
 "m": {
 "tr": "frigorifik römork",
 "es": "remolque frigorífico",
-"pt": "reboque frigorífico",
+"pt": "reboque refrigerado",
 "de": "Kühlauflieger",
 "ru": "рефрижератор",
 "uk": "рефрижератор"
@@ -52417,7 +52417,7 @@
 "m": {
 "tr": "tanker",
 "es": "camión cisterna",
-"pt": "camião-cisterna",
+"pt": "caminhão-tanque",
 "de": "Tankwagen",
 "ru": "автоцистерна",
 "uk": "автоцистерна"
@@ -52425,7 +52425,7 @@
 "d": {
 "tr": "Sıvı taşıyan kamyon.",
 "es": "Camión que lleva líquidos.",
-"pt": "Camião que leva líquidos.",
+"pt": "Caminhão que leva líquidos.",
 "de": "Lkw für Flüssigkeiten.",
 "ru": "Машина для жидкостей.",
 "uk": "Машина для рідин."
@@ -52606,7 +52606,7 @@
 "m": {
 "tr": "ticari ehliyet (CDL)",
 "es": "licencia de conducir comercial",
-"pt": "carta de condução profissional",
+"pt": "carteira de motorista profissional",
 "de": "Lkw-Führerschein (CDL)",
 "ru": "коммерческие права (CDL)",
 "uk": "комерційні права (CDL)"
@@ -52614,7 +52614,7 @@
 "d": {
 "tr": "ABD'de ticari sürücü belgesi.",
 "es": "Licencia para camiones en EE. UU.",
-"pt": "Carta para camiões nos EUA.",
+"pt": "Carteira de motorista para caminhões nos EUA.",
 "de": "US-Führerschein für Lkw.",
 "ru": "Права на грузовик в США.",
 "uk": "Права на вантажівку в США."
@@ -52641,7 +52641,7 @@
 "d": {
 "tr": "Polisin yol kenarında yaptığı kontrol.",
 "es": "Control de la policía en la carretera.",
-"pt": "Controlo da polícia na estrada.",
+"pt": "Controle da polícia na estrada.",
 "de": "Kontrolle am Straßenrand.",
 "ru": "Проверка на обочине.",
 "uk": "Перевірка на узбіччі."
@@ -52776,7 +52776,7 @@
 "d": {
 "tr": "Kamyonu römorka bağlama.",
 "es": "Unir el camión con el remolque.",
-"pt": "Ligar o camião ao reboque.",
+"pt": "Ligar o caminhão ao reboque.",
 "de": "Lkw und Anhänger verbinden.",
 "ru": "Соединение тягача с прицепом.",
 "uk": "З'єднання тягача з причепом."
@@ -52795,7 +52795,7 @@
 "m": {
 "tr": "kilometre sayacı",
 "es": "cuentakilómetros",
-"pt": "conta-quilómetros",
+"pt": "hodômetro",
 "de": "Kilometerzähler",
 "ru": "одометр",
 "uk": "одометр"
@@ -52830,7 +52830,7 @@
 "d": {
 "tr": "Kendi kamyonu ve işi olan şoför.",
 "es": "Conductor dueño de su camión.",
-"pt": "Condutor dono do seu camião.",
+"pt": "Motorista dono do seu caminhão.",
 "de": "Fahrer mit eigenem Lkw.",
 "ru": "Водитель со своим грузовиком.",
 "uk": "Водій зі своєю вантажівкою."
@@ -52930,7 +52930,7 @@
 "m": {
 "tr": "çift şoför sürüş",
 "es": "conducción en equipo",
-"pt": "condução em equipa",
+"pt": "direção em dupla",
 "de": "Doppelbesatzung",
 "ru": "езда в паре (сменщики)",
 "uk": "їзда в парі (змінники)"
@@ -52938,7 +52938,7 @@
 "d": {
 "tr": "Bir kamyonu sırayla süren iki şoför.",
 "es": "Dos conductores que se turnan.",
-"pt": "Dois condutores que se revezam.",
+"pt": "Dois motoristas que se revezam.",
 "de": "Zwei Fahrer im Wechsel.",
 "ru": "Два водителя посменно.",
 "uk": "Двоє водіїв позмінно."

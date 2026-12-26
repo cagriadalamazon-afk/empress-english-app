@@ -6463,7 +6463,7 @@
 "m": {
 "tr": "fare",
 "es": "ratón",
-"pt": "rato",
+"pt": "mouse",
 "de": "Maus",
 "ru": "мышь",
 "uk": "миша"
@@ -9036,7 +9036,7 @@
 "d": {
 "tr": "Sütten yapılan soğuk tatlı.",
 "es": "Dulce frío hecho con leche.",
-"pt": "Doce gelado feito com leite.",
+"pt": "Sorvete; doce gelado feito com leite.",
 "de": "Kalte Süßspeise aus Milch.",
 "ru": "Холодный сладкий продукт из молока.",
 "uk": "Холодний солодкий продукт із молока."
@@ -13896,7 +13896,7 @@
 "d": {
 "tr": "Yaptığın bir işin sonuna gelmek.",
 "es": "Llegar al final de algo que haces.",
-"pt": "Chegar ao fim do que estás a fazer.",
+"pt": "Chegar ao fim do que você está fazendo.",
 "de": "Mit etwas zu Ende kommen.",
 "ru": "Доходить до конца дела.",
 "uk": "Доходити до кінця справи."
@@ -14436,7 +14436,7 @@
 "d": {
 "tr": "Evinin bir yerde olması.",
 "es": "Tener tu casa en un lugar.",
-"pt": "Ter a tua casa num lugar.",
+"pt": "Ter sua casa num lugar.",
 "de": "Sein Zuhause an einem Ort haben.",
 "ru": "Иметь где-то свой дом.",
 "uk": "Мати десь свій дім."
@@ -14652,7 +14652,7 @@
 "d": {
 "tr": "Bir şeyi kuvvetle kendinden uzağa hareket ettirmek.",
 "es": "Mover algo con fuerza lejos de ti.",
-"pt": "Mover algo com força para longe de ti.",
+"pt": "Mover algo com força para longe de você.",
 "de": "Etwas mit Kraft von sich weg bewegen.",
 "ru": "С силой двигать от себя.",
 "uk": "Із силою рухати від себе."
@@ -14868,7 +14868,7 @@
 "d": {
 "tr": "Bir şeyi yapmaya girişmek.",
 "es": "Ponerse a hacer algo.",
-"pt": "Pôr-se a fazer algo.",
+"pt": "Começar a fazer algo.",
 "de": "Mit etwas beginnen.",
 "ru": "Приступать к делу.",
 "uk": "Братися до справи."
@@ -14976,7 +14976,7 @@
 "d": {
 "tr": "Bir şeyi eline alıp yanında götürmek.",
 "es": "Coger algo con las manos o llevarlo contigo.",
-"pt": "Pegar algo com as mãos ou levá-lo contigo.",
+"pt": "Pegar algo com as mãos ou levá-lo com você.",
 "de": "Etwas in die Hand nehmen oder mitführen.",
 "ru": "Брать в руки или с собой.",
 "uk": "Брати в руки або з собою."
@@ -15327,7 +15327,7 @@
 "d": {
 "tr": "Uyumayan durumda.",
 "es": "Que no está durmiendo.",
-"pt": "Que não está a dormir.",
+"pt": "Que não está dormindo.",
 "de": "Nicht am Schlafen.",
 "ru": "Тот, кто не спит.",
 "uk": "Той, хто не спить."
@@ -15813,7 +15813,7 @@
 "d": {
 "tr": "Keyif veren.",
 "es": "Que hace pasar un buen rato.",
-"pt": "Que faz passar um bom bocado.",
+"pt": "Que faz você se divertir.",
 "de": "Macht Spaß.",
 "ru": "Приносящий удовольствие.",
 "uk": "Що приносить задоволення."
@@ -16569,7 +16569,7 @@
 "d": {
 "tr": "Yalan değil, gerçeklere dayanan.",
 "es": "Basado en hechos, no en mentiras.",
-"pt": "Baseado em factos, não em mentiras.",
+"pt": "Baseado em fatos, não em mentiras.",
 "de": "Beruht auf Tatsachen.",
 "ru": "Основанный на фактах.",
 "uk": "Заснований на фактах."
@@ -17433,7 +17433,7 @@
 "d": {
 "tr": "İki takımın topu kaleye attığı oyun.",
 "es": "Juego de dos equipos que patean un balón.",
-"pt": "Jogo de duas equipas que chutam uma bola.",
+"pt": "Jogo de duas equipes que chutam uma bola.",
 "de": "Spiel, bei dem zwei Teams einen Ball treten.",
 "ru": "Игра двух команд с мячом и воротами.",
 "uk": "Гра двох команд із м'ячем і воротами."
@@ -17460,7 +17460,7 @@
 "d": {
 "tr": "Koşu ya da tenis gibi bir oyun veya etkinlik.",
 "es": "Juego o actividad física como el tenis.",
-"pt": "Jogo ou atividade física como o ténis.",
+"pt": "Jogo ou atividade física como o tênis.",
 "de": "Spiel oder Bewegung wie Tennis.",
 "ru": "Игра или занятие вроде тенниса.",
 "uk": "Гра або заняття на кшталт тенісу."
@@ -17622,7 +17622,7 @@
 "d": {
 "tr": "Ekranda izlenen hikâye.",
 "es": "Historia que se ve en una pantalla.",
-"pt": "História que se vê num ecrã.",
+"pt": "História que se vê numa tela.",
 "de": "Geschichte auf dem Bildschirm.",
 "ru": "История, которую смотрят на экране.",
 "uk": "Історія, яку дивляться на екрані."
@@ -17919,7 +17919,7 @@
 "d": {
 "tr": "Gerçek ya da hayal olaylar anlatan sözler.",
 "es": "Relato de hechos reales o inventados.",
-"pt": "Relato de factos reais ou inventados.",
+"pt": "Relato de fatos reais ou inventados.",
 "de": "Erzählung von Ereignissen.",
 "ru": "Повествование о событиях.",
 "uk": "Оповідь про події."
@@ -18513,7 +18513,7 @@
 "d": {
 "tr": "Hatırlanan bir şey ya da hatırlama gücü.",
 "es": "Algo que recuerdas o la capacidad de recordar.",
-"pt": "Algo de que te lembras ou a capacidade de lembrar.",
+"pt": "Algo de que você se lembra ou a capacidade de lembrar.",
 "de": "Etwas, woran man sich erinnert.",
 "ru": "То, что помнишь.",
 "uk": "Те, що пам'ятаєш."
@@ -18540,7 +18540,7 @@
 "d": {
 "tr": "Düşünen ve hisseden yanımız.",
 "es": "La parte de ti que piensa.",
-"pt": "A parte de ti que pensa.",
+"pt": "A parte de você que pensa.",
 "de": "Der Teil, der denkt und fühlt.",
 "ru": "То, чем человек думает.",
 "uk": "Те, чим людина думає."
@@ -18567,7 +18567,7 @@
 "d": {
 "tr": "Hoşa gitmeyen yüksek ses.",
 "es": "Sonido fuerte y molesto.",
-"pt": "Som alto e incómodo.",
+"pt": "Som alto e incômodo.",
 "de": "Lautes, störendes Geräusch.",
 "ru": "Громкий неприятный звук.",
 "uk": "Гучний неприємний звук."
@@ -18621,7 +18621,7 @@
 "d": {
 "tr": "Ne yapacağına dair düşünce.",
 "es": "Idea de lo que vas a hacer.",
-"pt": "Ideia do que vais fazer.",
+"pt": "Ideia do que você vai fazer.",
 "de": "Vorstellung, was man tun wird.",
 "ru": "Задумка о том, что будешь делать.",
 "uk": "Задум про те, що робитимеш."
@@ -18810,7 +18810,7 @@
 "d": {
 "tr": "Eğlenmek ya da öğrenmek için yapılan şey.",
 "es": "Algo que haces para divertirte o aprender.",
-"pt": "Algo que fazes para te divertires ou aprender.",
+"pt": "Algo que você faz para se divertir ou aprender.",
 "de": "Etwas, das man zum Spaß tut.",
 "ru": "Дело для удовольствия или учёбы.",
 "uk": "Справа для розваги чи навчання."
@@ -19890,7 +19890,7 @@
 "d": {
 "tr": "Başka bir yere, buradan uzakta.",
 "es": "A otro sitio, lejos de aquí.",
-"pt": "Para outro sítio, longe daqui.",
+"pt": "Para outro lugar, longe daqui.",
 "de": "An einen anderen Ort.",
 "ru": "В другое место, отсюда.",
 "uk": "В інше місце, звідси."
@@ -20692,7 +20692,7 @@
 "m": {
 "tr": "sıçan",
 "es": "rata",
-"pt": "rato (grande)",
+"pt": "ratazana",
 "de": "Ratte",
 "ru": "крыса",
 "uk": "щур"
@@ -20835,7 +20835,7 @@
 "d": {
 "tr": "Bir bebeğin dünyaya geldiği zaman.",
 "es": "Momento en que nace un bebé.",
-"pt": "Momento em que nasce um bebé.",
+"pt": "Momento em que nasce um bebê.",
 "de": "Zeitpunkt, wenn ein Baby kommt.",
 "ru": "Момент появления ребёнка на свет.",
 "uk": "Момент появи дитини на світ."
@@ -21294,7 +21294,7 @@
 "d": {
 "tr": "Ekranda izlenen hareketli görüntüler.",
 "es": "Imágenes en movimiento en pantalla.",
-"pt": "Imagens em movimento num ecrã.",
+"pt": "Imagens em movimento numa tela.",
 "de": "Bewegte Bilder auf dem Bildschirm.",
 "ru": "Движущееся изображение на экране.",
 "uk": "Рухоме зображення на екрані."
