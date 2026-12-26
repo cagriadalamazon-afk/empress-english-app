@@ -24784,5 +24784,3083 @@
 },
 "e": "🩹",
 "c": "health"
+},
+{
+"id": "a2-alive",
+"w": "alive",
+"ipa": "əˈlaɪv",
+"pos": "adj",
+"lvl": "A2",
+"def": "Living, not dead.",
+"ex": "Is the fish still alive?",
+"m": {
+"tr": "canlı, hayatta",
+"es": "vivo",
+"pt": "vivo",
+"de": "lebendig",
+"ru": "живой",
+"uk": "живий"
+},
+"d": {
+"tr": "Ölü olmayan, yaşayan.",
+"es": "Que vive, que no está muerto.",
+"pt": "Que vive, que não está morto.",
+"de": "Am Leben.",
+"ru": "Не умерший.",
+"uk": "Не померлий."
+},
+"e": "🌱",
+"c": "everyday"
+},
+{
+"id": "a2-ancient",
+"w": "ancient",
+"ipa": "ˈeɪn.ʃənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very, very old.",
+"ex": "We visited an ancient city.",
+"m": {
+"tr": "antik",
+"es": "antiguo",
+"pt": "antigo",
+"de": "antik, uralt",
+"ru": "древний",
+"uk": "стародавній"
+},
+"d": {
+"tr": "Çok çok eski.",
+"es": "Muy, muy viejo.",
+"pt": "Muito, muito velho.",
+"de": "Sehr, sehr alt.",
+"ru": "Очень-очень старый.",
+"uk": "Дуже-дуже старий."
+},
+"e": "🏛️",
+"c": "travel"
+},
+{
+"id": "a2-annoying",
+"w": "annoying",
+"ipa": "əˈnɔɪ.ɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Making you a little angry.",
+"ex": "That noise is so annoying.",
+"m": {
+"tr": "sinir bozucu",
+"es": "fastidioso",
+"pt": "irritante",
+"de": "nervig",
+"ru": "раздражающий",
+"uk": "дратівливий"
+},
+"d": {
+"tr": "İnsanı biraz kızdıran.",
+"es": "Que enfada un poco.",
+"pt": "Que irrita um pouco.",
+"de": "Macht ein bisschen wütend.",
+"ru": "Вызывающий раздражение.",
+"uk": "Що викликає роздратування."
+},
+"e": "😤",
+"c": "feelings"
+},
+{
+"id": "a2-asleep",
+"w": "asleep",
+"ipa": "əˈslip",
+"pos": "adj",
+"lvl": "A2",
+"def": "Sleeping.",
+"ex": "The baby is asleep.",
+"m": {
+"tr": "uykuda",
+"es": "dormido",
+"pt": "adormecido",
+"de": "eingeschlafen",
+"ru": "спящий",
+"uk": "сплячий"
+},
+"d": {
+"tr": "Uyumakta olan.",
+"es": "Que está durmiendo.",
+"pt": "Que está a dormir.",
+"de": "Im Schlaf.",
+"ru": "Находящийся во сне.",
+"uk": "Що перебуває уві сні."
+},
+"e": "😴",
+"c": "everyday"
+},
+{
+"id": "a2-attractive",
+"w": "attractive",
+"ipa": "əˈtræk.tɪv",
+"pos": "adj",
+"lvl": "A2",
+"def": "Nice to look at.",
+"ex": "She is very attractive.",
+"m": {
+"tr": "çekici",
+"es": "atractivo",
+"pt": "atraente",
+"de": "attraktiv",
+"ru": "привлекательный",
+"uk": "привабливий"
+},
+"d": {
+"tr": "Bakması hoş olan.",
+"es": "Agradable de mirar.",
+"pt": "Agradável de olhar.",
+"de": "Schön anzusehen.",
+"ru": "Приятный внешне.",
+"uk": "Приємний зовні."
+},
+"e": "😍",
+"c": "personal"
+},
+{
+"id": "a2-automatic",
+"w": "automatic",
+"ipa": "ˌɔ.təˈmæt.ɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Working by itself with no person.",
+"ex": "The doors are automatic.",
+"m": {
+"tr": "otomatik",
+"es": "automático",
+"pt": "automático",
+"de": "automatisch",
+"ru": "автоматический",
+"uk": "автоматичний"
+},
+"d": {
+"tr": "Kimse olmadan kendi kendine çalışan.",
+"es": "Que funciona solo, sin nadie.",
+"pt": "Que funciona sozinho, sem ninguém.",
+"de": "Funktioniert von selbst.",
+"ru": "Работающий сам по себе.",
+"uk": "Що працює сам собою."
+},
+"e": "🤖",
+"c": "everyday"
+},
+{
+"id": "a2-average",
+"w": "average",
+"ipa": "ˈæv.rɪdʒ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Normal, not big or small.",
+"ex": "He is of average height.",
+"m": {
+"tr": "ortalama",
+"es": "promedio, medio",
+"pt": "médio",
+"de": "durchschnittlich",
+"ru": "средний",
+"uk": "середній"
+},
+"d": {
+"tr": "Normal, ne büyük ne küçük.",
+"es": "Normal, ni grande ni pequeño.",
+"pt": "Normal, nem grande nem pequeno.",
+"de": "Normal, nicht groß oder klein.",
+"ru": "Обычный, ни большой ни малый.",
+"uk": "Звичайний, ні великий ні малий."
+},
+"e": "📊",
+"c": "everyday"
+},
+{
+"id": "a2-awful",
+"w": "awful",
+"ipa": "ˈɔ.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very bad.",
+"ex": "The food was awful.",
+"m": {
+"tr": "korkunç, berbat",
+"es": "horrible",
+"pt": "horrível",
+"de": "furchtbar",
+"ru": "отвратительный",
+"uk": "огидний"
+},
+"d": {
+"tr": "Son derece kötü.",
+"es": "Muy malo.",
+"pt": "Muito mau.",
+"de": "Sehr schlecht.",
+"ru": "Очень скверный.",
+"uk": "Дуже кепський."
+},
+"e": "🤢",
+"c": "everyday"
+},
+{
+"id": "a2-basic",
+"w": "basic",
+"ipa": "ˈbeɪ.sɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Simple and most important.",
+"ex": "I know basic Spanish.",
+"m": {
+"tr": "temel",
+"es": "básico",
+"pt": "básico",
+"de": "grundlegend",
+"ru": "базовый",
+"uk": "базовий"
+},
+"d": {
+"tr": "Basit ve en önemli.",
+"es": "Sencillo y fundamental.",
+"pt": "Simples e fundamental.",
+"de": "Einfach und grundlegend.",
+"ru": "Простой и главный.",
+"uk": "Простий і головний."
+},
+"e": "🧱",
+"c": "everyday"
+},
+{
+"id": "a2-brave",
+"w": "brave",
+"ipa": "breɪv",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not afraid of danger.",
+"ex": "The firefighter was very brave.",
+"m": {
+"tr": "cesur",
+"es": "valiente",
+"pt": "corajoso",
+"de": "mutig",
+"ru": "храбрый",
+"uk": "хоробрий"
+},
+"d": {
+"tr": "Tehlikeden korkmayan.",
+"es": "Que no tiene miedo al peligro.",
+"pt": "Que não tem medo do perigo.",
+"de": "Hat keine Angst vor Gefahr.",
+"ru": "Не боящийся опасности.",
+"uk": "Що не боїться небезпеки."
+},
+"e": "🦁",
+"c": "feelings"
+},
+{
+"id": "a2-brilliant",
+"w": "brilliant",
+"ipa": "ˈbrɪl.jənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very clever, or very good.",
+"ex": "What a brilliant idea!",
+"m": {
+"tr": "parlak, harika",
+"es": "brillante",
+"pt": "brilhante",
+"de": "genial",
+"ru": "блестящий",
+"uk": "блискучий"
+},
+"d": {
+"tr": "Çok zeki ya da çok iyi.",
+"es": "Muy listo o muy bueno.",
+"pt": "Muito esperto ou muito bom.",
+"de": "Sehr klug oder sehr gut.",
+"ru": "Очень умный или отличный.",
+"uk": "Дуже розумний чи чудовий."
+},
+"e": "💫",
+"c": "everyday"
+},
+{
+"id": "a2-certain",
+"w": "certain",
+"ipa": "ˈsɜr.tən",
+"pos": "adj",
+"lvl": "A2",
+"def": "Sure, with no doubt.",
+"ex": "I'm certain he will come.",
+"m": {
+"tr": "kesin, emin",
+"es": "seguro (cierto)",
+"pt": "certo, seguro",
+"de": "gewiss",
+"ru": "определённый, уверенный",
+"uk": "певний"
+},
+"d": {
+"tr": "Hiç şüphe olmadan.",
+"es": "Sin ninguna duda, cierto.",
+"pt": "Sem nenhuma dúvida, certo.",
+"de": "Ganz ohne Zweifel.",
+"ru": "Не вызывающий сомнения.",
+"uk": "Що не викликає сумніву."
+},
+"e": "💯",
+"c": "everyday"
+},
+{
+"id": "a2-common",
+"w": "common",
+"ipa": "ˈkɑm.ən",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happening often, or shared by many.",
+"ex": "Smith is a common name.",
+"m": {
+"tr": "yaygın, ortak",
+"es": "común",
+"pt": "comum",
+"de": "häufig, gemeinsam",
+"ru": "обычный, общий",
+"uk": "поширений, спільний"
+},
+"d": {
+"tr": "Sık olan ya da birçok kişiye ait.",
+"es": "Que pasa a menudo o es de muchos.",
+"pt": "Que acontece muito ou é de muitos.",
+"de": "Oft vorkommend oder geteilt.",
+"ru": "Частый или общий для многих.",
+"uk": "Частий або спільний для багатьох."
+},
+"e": "👥",
+"c": "everyday"
+},
+{
+"id": "a2-comfortable",
+"w": "comfortable",
+"ipa": "ˈkʌm.fər.tə.bəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Nice to sit in or wear, with no pain.",
+"ex": "This sofa is very comfortable.",
+"m": {
+"tr": "rahat",
+"es": "cómodo",
+"pt": "confortável",
+"de": "bequem",
+"ru": "удобный",
+"uk": "зручний"
+},
+"d": {
+"tr": "Oturması ya da giymesi rahat olan.",
+"es": "Agradable para sentarse o vestir.",
+"pt": "Agradável para sentar ou vestir.",
+"de": "Angenehm zum Sitzen oder Tragen.",
+"ru": "Приятный, не стесняющий.",
+"uk": "Приємний, не обмежує."
+},
+"e": "🛋️",
+"c": "home"
+},
+{
+"id": "a2-convenient",
+"w": "convenient",
+"ipa": "kənˈvin.jənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Easy and good for your plans.",
+"ex": "Is Monday convenient for you?",
+"m": {
+"tr": "uygun",
+"es": "conveniente",
+"pt": "conveniente",
+"de": "passend",
+"ru": "удобный (по времени)",
+"uk": "зручний (за часом)"
+},
+"d": {
+"tr": "Planlarına kolayca uyan.",
+"es": "Que encaja bien con tus planes.",
+"pt": "Que se adequa bem aos teus planos.",
+"de": "Passt gut in die Pläne.",
+"ru": "Подходящий по планам.",
+"uk": "Підходящий за планами."
+},
+"e": "👌",
+"c": "everyday"
+},
+{
+"id": "a2-crazy",
+"w": "crazy",
+"ipa": "ˈkreɪ.zi",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very strange or silly.",
+"ex": "That's a crazy idea!",
+"m": {
+"tr": "çılgın",
+"es": "loco",
+"pt": "maluco",
+"de": "verrückt",
+"ru": "сумасшедший",
+"uk": "божевільний"
+},
+"d": {
+"tr": "Çok garip ya da saçma.",
+"es": "Muy raro o tonto.",
+"pt": "Muito estranho ou tolo.",
+"de": "Sehr seltsam oder albern.",
+"ru": "Очень странный или нелепый.",
+"uk": "Дуже дивний або безглуздий."
+},
+"e": "🤪",
+"c": "everyday"
+},
+{
+"id": "a2-crowded",
+"w": "crowded",
+"ipa": "ˈkraʊ.dɪd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Full of people.",
+"ex": "The bus is very crowded.",
+"m": {
+"tr": "kalabalık",
+"es": "abarrotado",
+"pt": "lotado",
+"de": "überfüllt",
+"ru": "переполненный",
+"uk": "переповнений"
+},
+"d": {
+"tr": "İnsanlarla dolu.",
+"es": "Lleno de gente.",
+"pt": "Cheio de gente.",
+"de": "Voller Menschen.",
+"ru": "Полный людей.",
+"uk": "Повний людей."
+},
+"e": "👥",
+"c": "city"
+},
+{
+"id": "a2-dead",
+"w": "dead",
+"ipa": "dɛd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not alive any more.",
+"ex": "The plant is dead.",
+"m": {
+"tr": "ölü",
+"es": "muerto",
+"pt": "morto",
+"de": "tot",
+"ru": "мёртвый",
+"uk": "мертвий"
+},
+"d": {
+"tr": "Artık yaşamayan.",
+"es": "Que ya no vive.",
+"pt": "Que já não vive.",
+"de": "Nicht mehr am Leben.",
+"ru": "Больше не живой.",
+"uk": "Більше не живий."
+},
+"e": "🪦",
+"c": "everyday"
+},
+{
+"id": "a2-electric",
+"w": "electric",
+"ipa": "ɪˈlɛk.trɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Working with electricity.",
+"ex": "I drive an electric car.",
+"m": {
+"tr": "elektrikli",
+"es": "eléctrico",
+"pt": "elétrico",
+"de": "elektrisch",
+"ru": "электрический",
+"uk": "електричний"
+},
+"d": {
+"tr": "Elektrikle çalışan.",
+"es": "Que funciona con electricidad.",
+"pt": "Que funciona com eletricidade.",
+"de": "Läuft mit Strom.",
+"ru": "Работающий от тока.",
+"uk": "Що працює від струму."
+},
+"e": "🔌",
+"c": "home"
+},
+{
+"id": "a2-embarrassing",
+"w": "embarrassing",
+"ipa": "ɪmˈbær.ə.sɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Making you feel shy and silly.",
+"ex": "It was an embarrassing mistake.",
+"m": {
+"tr": "utandırıcı",
+"es": "vergonzoso",
+"pt": "constrangedor",
+"de": "peinlich",
+"ru": "неловкий",
+"uk": "ніяковий"
+},
+"d": {
+"tr": "İnsanı utandıran.",
+"es": "Que da vergüenza.",
+"pt": "Que dá vergonha.",
+"de": "Macht verlegen.",
+"ru": "Вызывающий смущение.",
+"uk": "Що викликає збентеження."
+},
+"e": "😳",
+"c": "feelings"
+},
+{
+"id": "a2-energetic",
+"w": "energetic",
+"ipa": "ˌɛn.ərˈdʒɛt.ɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Full of energy.",
+"ex": "My kids are very energetic.",
+"m": {
+"tr": "enerjik",
+"es": "enérgico",
+"pt": "enérgico",
+"de": "energiegeladen",
+"ru": "энергичный",
+"uk": "енергійний"
+},
+"d": {
+"tr": "Enerji dolu.",
+"es": "Lleno de energía.",
+"pt": "Cheio de energia.",
+"de": "Voller Energie.",
+"ru": "Полный сил.",
+"uk": "Повний сил."
+},
+"e": "⚡",
+"c": "personal"
+},
+{
+"id": "a2-enormous",
+"w": "enormous",
+"ipa": "ɪˈnɔr.məs",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very, very big.",
+"ex": "They live in an enormous house.",
+"m": {
+"tr": "devasa",
+"es": "enorme",
+"pt": "enorme",
+"de": "riesig",
+"ru": "огромный",
+"uk": "величезний"
+},
+"d": {
+"tr": "Çok çok büyük.",
+"es": "Grandísimo.",
+"pt": "Grandíssimo.",
+"de": "Sehr, sehr groß.",
+"ru": "Очень-очень большой.",
+"uk": "Дуже-дуже великий."
+},
+"e": "🦣",
+"c": "everyday"
+},
+{
+"id": "a2-extra",
+"w": "extra",
+"ipa": "ˈɛk.strə",
+"pos": "adj",
+"lvl": "A2",
+"def": "More than usual.",
+"ex": "Can I have an extra blanket?",
+"m": {
+"tr": "ek, fazladan",
+"es": "extra, adicional",
+"pt": "extra, adicional",
+"de": "zusätzlich",
+"ru": "дополнительный",
+"uk": "додатковий"
+},
+"d": {
+"tr": "Normalden fazla olan.",
+"es": "Más de lo normal.",
+"pt": "Mais do que o normal.",
+"de": "Mehr als üblich.",
+"ru": "Сверх обычного.",
+"uk": "Понад звичайне."
+},
+"e": "➕",
+"c": "shopping"
+},
+{
+"id": "a2-fantastic",
+"w": "fantastic",
+"ipa": "fænˈtæs.tɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Extremely good.",
+"ex": "The show was fantastic.",
+"m": {
+"tr": "fantastik, harika",
+"es": "fantástico",
+"pt": "fantástico",
+"de": "fantastisch",
+"ru": "потрясающий",
+"uk": "фантастичний"
+},
+"d": {
+"tr": "Son derece güzel.",
+"es": "Buenísimo, estupendo.",
+"pt": "Ótimo, estupendo.",
+"de": "Großartig.",
+"ru": "Невероятно хороший.",
+"uk": "Неймовірно гарний."
+},
+"e": "🤩",
+"c": "everyday"
+},
+{
+"id": "a2-fascinating",
+"w": "fascinating",
+"ipa": "ˈfæs.ə.neɪ.tɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very interesting.",
+"ex": "Space is a fascinating topic.",
+"m": {
+"tr": "büyüleyici",
+"es": "fascinante",
+"pt": "fascinante",
+"de": "faszinierend",
+"ru": "увлекательный",
+"uk": "захоплюючий"
+},
+"d": {
+"tr": "Son derece ilgi çekici.",
+"es": "Interesantísimo.",
+"pt": "Interessantíssimo.",
+"de": "Äußerst interessant.",
+"ru": "Чрезвычайно интересный.",
+"uk": "Надзвичайно цікавий."
+},
+"e": "🔭",
+"c": "everyday"
+},
+{
+"id": "a2-final",
+"w": "final",
+"ipa": "ˈfaɪ.nəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Last.",
+"ex": "This is the final question.",
+"m": {
+"tr": "son, nihai",
+"es": "final, último",
+"pt": "final",
+"de": "letzte",
+"ru": "последний, финальный",
+"uk": "останній, фінальний"
+},
+"d": {
+"tr": "En sonda gelen.",
+"es": "Que viene al final.",
+"pt": "Que vem no fim.",
+"de": "Ganz am Ende.",
+"ru": "Идущий в конце.",
+"uk": "Що йде наприкінці."
+},
+"e": "🏁",
+"c": "everyday"
+},
+{
+"id": "a2-fresh",
+"w": "fresh",
+"ipa": "frɛʃ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Recently made or picked, not old.",
+"ex": "I buy fresh bread every day.",
+"m": {
+"tr": "taze",
+"es": "fresco",
+"pt": "fresco",
+"de": "frisch",
+"ru": "свежий",
+"uk": "свіжий"
+},
+"d": {
+"tr": "Yeni yapılmış ya da toplanmış.",
+"es": "Hecho o recogido hace poco.",
+"pt": "Feito ou colhido há pouco.",
+"de": "Gerade gemacht oder gepflückt.",
+"ru": "Недавно сделанный или сорванный.",
+"uk": "Нещодавно зроблений чи зірваний."
+},
+"e": "🥬",
+"c": "food"
+},
+{
+"id": "a2-fried",
+"w": "fried",
+"ipa": "fraɪd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Cooked in hot oil.",
+"ex": "I'd like fried eggs, please.",
+"m": {
+"tr": "kızarmış",
+"es": "frito",
+"pt": "frito",
+"de": "gebraten",
+"ru": "жареный",
+"uk": "смажений"
+},
+"d": {
+"tr": "Kızgın yağda pişirilmiş.",
+"es": "Cocinado en aceite caliente.",
+"pt": "Cozinhado em óleo quente.",
+"de": "In heißem Öl gemacht.",
+"ru": "Приготовленный в масле.",
+"uk": "Приготований в олії."
+},
+"e": "🍳",
+"c": "food"
+},
+{
+"id": "a2-frightening",
+"w": "frightening",
+"ipa": "ˈfraɪ.tən.ɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Making you afraid.",
+"ex": "It was a frightening movie.",
+"m": {
+"tr": "korkutucu",
+"es": "aterrador",
+"pt": "assustador",
+"de": "beängstigend",
+"ru": "пугающий",
+"uk": "лякаючий"
+},
+"d": {
+"tr": "İnsanı korkutan.",
+"es": "Que da miedo.",
+"pt": "Que mete medo.",
+"de": "Macht Angst.",
+"ru": "Вызывающий страх.",
+"uk": "Що викликає страх."
+},
+"e": "👻",
+"c": "feelings"
+},
+{
+"id": "a2-gentle",
+"w": "gentle",
+"ipa": "ˈdʒɛn.təl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Kind, calm and soft.",
+"ex": "Be gentle with the baby.",
+"m": {
+"tr": "nazik, yumuşak",
+"es": "suave, delicado",
+"pt": "gentil, delicado",
+"de": "sanft",
+"ru": "мягкий, нежный",
+"uk": "лагідний"
+},
+"d": {
+"tr": "Kibar, sakin ve yumuşak.",
+"es": "Amable, tranquilo y suave.",
+"pt": "Amável, calmo e suave.",
+"de": "Freundlich, ruhig und zart.",
+"ru": "Добрый, спокойный и мягкий.",
+"uk": "Добрий, спокійний і м'який."
+},
+"e": "🕊️",
+"c": "personal"
+},
+{
+"id": "a2-good-looking",
+"w": "good-looking",
+"ipa": "ˌɡʊdˈlʊk.ɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Attractive.",
+"ex": "He's a good-looking actor.",
+"m": {
+"tr": "yakışıklı, güzel",
+"es": "guapo (atractivo)",
+"pt": "bonito, atraente",
+"de": "gut aussehend",
+"ru": "симпатичный",
+"uk": "гарний (на вигляд)"
+},
+"d": {
+"tr": "Görünüşü hoş olan.",
+"es": "De buen aspecto.",
+"pt": "De boa aparência.",
+"de": "Mit gutem Aussehen.",
+"ru": "Приятной внешности.",
+"uk": "Приємної зовнішності."
+},
+"e": "😎",
+"c": "personal"
+},
+{
+"id": "a2-greedy",
+"w": "greedy",
+"ipa": "ˈɡri.di",
+"pos": "adj",
+"lvl": "A2",
+"def": "Wanting more than you need.",
+"ex": "Don't be greedy, share the candy.",
+"m": {
+"tr": "açgözlü",
+"es": "codicioso",
+"pt": "ganancioso",
+"de": "gierig",
+"ru": "жадный",
+"uk": "жадібний"
+},
+"d": {
+"tr": "İhtiyacından fazlasını isteyen.",
+"es": "Que quiere más de lo que necesita.",
+"pt": "Que quer mais do que precisa.",
+"de": "Will mehr als nötig.",
+"ru": "Хотящий больше нужного.",
+"uk": "Що хоче більше потрібного."
+},
+"e": "🤑",
+"c": "personal"
+},
+{
+"id": "a2-grilled",
+"w": "grilled",
+"ipa": "ɡrɪld",
+"pos": "adj",
+"lvl": "A2",
+"def": "Cooked over or under strong heat.",
+"ex": "I'll have the grilled chicken.",
+"m": {
+"tr": "ızgara",
+"es": "a la parrilla",
+"pt": "grelhado",
+"de": "gegrillt",
+"ru": "на гриле",
+"uk": "на грилі"
+},
+"d": {
+"tr": "Güçlü ateşin üstünde pişirilmiş.",
+"es": "Cocinado a la brasa.",
+"pt": "Cozinhado na brasa.",
+"de": "Über starker Hitze gemacht.",
+"ru": "Приготовленный на открытом огне.",
+"uk": "Приготований на відкритому вогні."
+},
+"e": "🍢",
+"c": "food"
+},
+{
+"id": "a2-harmful",
+"w": "harmful",
+"ipa": "ˈhɑrm.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Causing damage or hurt.",
+"ex": "Smoking is harmful to your health.",
+"m": {
+"tr": "zararlı",
+"es": "dañino",
+"pt": "prejudicial",
+"de": "schädlich",
+"ru": "вредный",
+"uk": "шкідливий"
+},
+"d": {
+"tr": "Zarar veren.",
+"es": "Que causa daño.",
+"pt": "Que causa dano.",
+"de": "Verursacht Schaden.",
+"ru": "Наносящий вред.",
+"uk": "Що завдає шкоди."
+},
+"e": "☠️",
+"c": "health"
+},
+{
+"id": "a2-helpful",
+"w": "helpful",
+"ipa": "ˈhɛlp.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Ready to help, or useful.",
+"ex": "The staff were very helpful.",
+"m": {
+"tr": "yardımsever, faydalı",
+"es": "servicial, útil",
+"pt": "prestativo, útil",
+"de": "hilfsbereit",
+"ru": "отзывчивый, полезный",
+"uk": "послужливий, корисний"
+},
+"d": {
+"tr": "Yardıma hazır ya da işe yarar.",
+"es": "Dispuesto a ayudar o útil.",
+"pt": "Pronto a ajudar ou útil.",
+"de": "Bereit zu helfen.",
+"ru": "Готовый помочь.",
+"uk": "Готовий допомогти."
+},
+"e": "🤲",
+"c": "personal"
+},
+{
+"id": "a2-illegal",
+"w": "illegal",
+"ipa": "ɪˈli.ɡəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not allowed by law.",
+"ex": "It's illegal to park here.",
+"m": {
+"tr": "yasa dışı",
+"es": "ilegal",
+"pt": "ilegal",
+"de": "illegal",
+"ru": "незаконный",
+"uk": "незаконний"
+},
+"d": {
+"tr": "Yasanın izin vermediği.",
+"es": "Que la ley no permite.",
+"pt": "Que a lei não permite.",
+"de": "Vom Gesetz verboten.",
+"ru": "Запрещённый законом.",
+"uk": "Заборонений законом."
+},
+"e": "🚫",
+"c": "trafficSafety"
+},
+{
+"id": "a2-impossible",
+"w": "impossible",
+"ipa": "ɪmˈpɑs.ə.bəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not able to happen or be done.",
+"ex": "It's impossible to finish today.",
+"m": {
+"tr": "imkânsız",
+"es": "imposible",
+"pt": "impossível",
+"de": "unmöglich",
+"ru": "невозможный",
+"uk": "неможливий"
+},
+"d": {
+"tr": "Olması ya da yapılması mümkün olmayan.",
+"es": "Que no puede pasar ni hacerse.",
+"pt": "Que não pode acontecer nem fazer-se.",
+"de": "Kann nicht passieren.",
+"ru": "Не могущий произойти.",
+"uk": "Що не може статися."
+},
+"e": "🚧",
+"c": "everyday"
+},
+{
+"id": "a2-indoor",
+"w": "indoor",
+"ipa": "ˈɪnˌdɔr",
+"pos": "adj",
+"lvl": "A2",
+"def": "Inside a building.",
+"ex": "There's an indoor pool at the hotel.",
+"m": {
+"tr": "kapalı alan",
+"es": "cubierto, interior",
+"pt": "coberto, interior",
+"de": "Innen-, Hallen-",
+"ru": "крытый",
+"uk": "критий"
+},
+"d": {
+"tr": "Bir binanın içinde olan.",
+"es": "Dentro de un edificio.",
+"pt": "Dentro de um edifício.",
+"de": "Innerhalb eines Gebäudes.",
+"ru": "Находящийся в здании.",
+"uk": "Що розташований у будівлі."
+},
+"e": "🏟️",
+"c": "sports"
+},
+{
+"id": "a2-intelligent",
+"w": "intelligent",
+"ipa": "ɪnˈtɛl.ɪ.dʒənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Able to learn and understand well.",
+"ex": "Dolphins are intelligent animals.",
+"m": {
+"tr": "zeki, akıllı",
+"es": "inteligente (de mente)",
+"pt": "inteligente (de mente)",
+"de": "intelligent",
+"ru": "умный, разумный",
+"uk": "розумний, тямущий"
+},
+"d": {
+"tr": "İyi öğrenip anlayabilen.",
+"es": "Capaz de aprender y entender bien.",
+"pt": "Capaz de aprender e entender bem.",
+"de": "Kann gut lernen und verstehen.",
+"ru": "Способный хорошо понимать.",
+"uk": "Здатний добре розуміти."
+},
+"e": "🧠",
+"c": "personal"
+},
+{
+"id": "a2-international",
+"w": "international",
+"ipa": "ˌɪn.tərˈnæʃ.ə.nəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Between different countries.",
+"ex": "This is an international airport.",
+"m": {
+"tr": "uluslararası",
+"es": "internacional",
+"pt": "internacional",
+"de": "international",
+"ru": "международный",
+"uk": "міжнародний"
+},
+"d": {
+"tr": "Farklı ülkeler arasında.",
+"es": "Entre varios países.",
+"pt": "Entre vários países.",
+"de": "Zwischen Ländern.",
+"ru": "Между странами.",
+"uk": "Між країнами."
+},
+"e": "🌐",
+"c": "travel"
+},
+{
+"id": "a2-latest",
+"w": "latest",
+"ipa": "ˈleɪ.tɪst",
+"pos": "adj",
+"lvl": "A2",
+"def": "The newest.",
+"ex": "Have you seen the latest phone?",
+"m": {
+"tr": "en son, en yeni",
+"es": "último (más nuevo)",
+"pt": "mais recente",
+"de": "neueste",
+"ru": "новейший",
+"uk": "найновіший"
+},
+"d": {
+"tr": "En yeni olan.",
+"es": "El más nuevo.",
+"pt": "O mais novo.",
+"de": "Am neuesten.",
+"ru": "Самый новый.",
+"uk": "Що вийшов щойно."
+},
+"e": "🆕",
+"c": "shopping"
+},
+{
+"id": "a2-likely",
+"w": "likely",
+"ipa": "ˈlaɪk.li",
+"pos": "adj",
+"lvl": "A2",
+"def": "Probably going to happen.",
+"ex": "It's likely to rain today.",
+"m": {
+"tr": "muhtemel",
+"es": "probable",
+"pt": "provável",
+"de": "wahrscheinlich",
+"ru": "вероятный",
+"uk": "ймовірний"
+},
+"d": {
+"tr": "Büyük ihtimalle olacak.",
+"es": "Que seguramente pasará.",
+"pt": "Que provavelmente acontecerá.",
+"de": "Wird vermutlich passieren.",
+"ru": "Скорее всего случится.",
+"uk": "Найпевніше станеться."
+},
+"e": "🎲",
+"c": "everyday"
+},
+{
+"id": "a2-lively",
+"w": "lively",
+"ipa": "ˈlaɪv.li",
+"pos": "adj",
+"lvl": "A2",
+"def": "Full of energy and fun.",
+"ex": "It's a lively street at night.",
+"m": {
+"tr": "hareketli, canlı",
+"es": "animado",
+"pt": "movimentado",
+"de": "lebhaft",
+"ru": "оживлённый",
+"uk": "жвавий"
+},
+"d": {
+"tr": "Enerji ve eğlence dolu.",
+"es": "Lleno de energía y diversión.",
+"pt": "Cheio de energia e diversão.",
+"de": "Voller Leben.",
+"ru": "Полный жизни.",
+"uk": "Повний життя."
+},
+"e": "🎊",
+"c": "city"
+},
+{
+"id": "a2-local",
+"w": "local",
+"ipa": "ˈloʊ.kəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "From or near the place where you are.",
+"ex": "We shop at the local market.",
+"m": {
+"tr": "yerel",
+"es": "local",
+"pt": "local",
+"de": "örtlich",
+"ru": "местный",
+"uk": "місцевий"
+},
+"d": {
+"tr": "Bulunduğun yere ait ya da yakın.",
+"es": "Del lugar donde estás.",
+"pt": "Do lugar onde estás.",
+"de": "Aus der Gegend.",
+"ru": "Относящийся к этому месту.",
+"uk": "Що належить до цього місця."
+},
+"e": "🏘️",
+"c": "city"
+},
+{
+"id": "a2-lost",
+"w": "lost",
+"ipa": "lɔst",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not knowing where you are, or not found.",
+"ex": "I think we are lost.",
+"m": {
+"tr": "kaybolmuş",
+"es": "perdido",
+"pt": "perdido",
+"de": "verloren, verirrt",
+"ru": "потерянный, заблудившийся",
+"uk": "загублений, заблукалий"
+},
+"d": {
+"tr": "Nerede olduğunu bilmeyen ya da bulunamayan.",
+"es": "Que no sabe dónde está.",
+"pt": "Que não sabe onde está.",
+"de": "Weiß nicht, wo man ist.",
+"ru": "Не знающий, где находится.",
+"uk": "Що не знає, де він."
+},
+"e": "🧭",
+"c": "travel"
+},
+{
+"id": "a2-low",
+"w": "low",
+"ipa": "loʊ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not high.",
+"ex": "The wall is very low.",
+"m": {
+"tr": "alçak, düşük",
+"es": "bajo",
+"pt": "baixo",
+"de": "niedrig",
+"ru": "низкий",
+"uk": "низький"
+},
+"d": {
+"tr": "Yüksek olmayan.",
+"es": "Que no es alto.",
+"pt": "Que não é alto.",
+"de": "Nicht hoch.",
+"ru": "Не высокий.",
+"uk": "Не високий."
+},
+"e": "🔻",
+"c": "everyday"
+},
+{
+"id": "a2-medical",
+"w": "medical",
+"ipa": "ˈmɛd.ɪ.kəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "About medicine and health.",
+"ex": "You need medical help.",
+"m": {
+"tr": "tıbbi",
+"es": "médico (adj.)",
+"pt": "médico (adj.)",
+"de": "medizinisch",
+"ru": "медицинский",
+"uk": "медичний"
+},
+"d": {
+"tr": "Tıp ve sağlıkla ilgili.",
+"es": "Relacionado con la medicina.",
+"pt": "Relacionado com a medicina.",
+"de": "Die Medizin betreffend.",
+"ru": "Относящийся к медицине.",
+"uk": "Що стосується медицини."
+},
+"e": "🩺",
+"c": "doctor"
+},
+{
+"id": "a2-missing",
+"w": "missing",
+"ipa": "ˈmɪs.ɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Lost, not in the right place.",
+"ex": "My wallet is missing.",
+"m": {
+"tr": "kayıp",
+"es": "desaparecido",
+"pt": "desaparecido",
+"de": "vermisst, fehlend",
+"ru": "пропавший",
+"uk": "зниклий"
+},
+"d": {
+"tr": "Kaybolmuş, yerinde olmayan.",
+"es": "Que no está donde debería.",
+"pt": "Que não está onde devia.",
+"de": "Nicht am richtigen Platz.",
+"ru": "Отсутствующий на месте.",
+"uk": "Відсутній на місці."
+},
+"e": "❓",
+"c": "emergency"
+},
+{
+"id": "a2-modern",
+"w": "modern",
+"ipa": "ˈmɑd.ərn",
+"pos": "adj",
+"lvl": "A2",
+"def": "New and in today's style.",
+"ex": "They live in a modern apartment.",
+"m": {
+"tr": "modern",
+"es": "moderno",
+"pt": "moderno",
+"de": "modern",
+"ru": "современный",
+"uk": "сучасний"
+},
+"d": {
+"tr": "Yeni ve bugünün tarzında.",
+"es": "Nuevo y del estilo de hoy.",
+"pt": "Novo e do estilo de hoje.",
+"de": "Neu und im heutigen Stil.",
+"ru": "Новый, в духе времени.",
+"uk": "Новий, у дусі часу."
+},
+"e": "🏙️",
+"c": "city"
+},
+{
+"id": "a2-mysterious",
+"w": "mysterious",
+"ipa": "mɪˈstɪr.i.əs",
+"pos": "adj",
+"lvl": "A2",
+"def": "Strange and hard to explain.",
+"ex": "A mysterious man called me.",
+"m": {
+"tr": "gizemli",
+"es": "misterioso",
+"pt": "misterioso",
+"de": "geheimnisvoll",
+"ru": "таинственный",
+"uk": "таємничий"
+},
+"d": {
+"tr": "Garip ve açıklaması zor.",
+"es": "Raro y difícil de explicar.",
+"pt": "Estranho e difícil de explicar.",
+"de": "Seltsam und schwer zu erklären.",
+"ru": "Странный и непонятный.",
+"uk": "Дивний і незрозумілий."
+},
+"e": "🕵️",
+"c": "everyday"
+},
+{
+"id": "a2-national",
+"w": "national",
+"ipa": "ˈnæʃ.ə.nəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "About a whole country.",
+"ex": "Today is a national holiday.",
+"m": {
+"tr": "ulusal",
+"es": "nacional",
+"pt": "nacional",
+"de": "national",
+"ru": "национальный",
+"uk": "національний"
+},
+"d": {
+"tr": "Bütün bir ülkeyle ilgili.",
+"es": "De todo un país.",
+"pt": "De todo um país.",
+"de": "Ein ganzes Land betreffend.",
+"ru": "Относящийся ко всей стране.",
+"uk": "Що стосується всієї країни."
+},
+"e": "🏳️",
+"c": "everyday"
+},
+{
+"id": "a2-native",
+"w": "native",
+"ipa": "ˈneɪ.tɪv",
+"pos": "adj",
+"lvl": "A2",
+"def": "From the place where you were born.",
+"ex": "Turkish is my native language.",
+"m": {
+"tr": "ana (dil), yerli",
+"es": "nativo, materno",
+"pt": "nativo, materno",
+"de": "Mutter-, einheimisch",
+"ru": "родной",
+"uk": "рідний"
+},
+"d": {
+"tr": "Doğduğun yere ait.",
+"es": "Del lugar donde naciste.",
+"pt": "Do lugar onde nasceste.",
+"de": "Vom Geburtsort.",
+"ru": "Связанный с местом рождения.",
+"uk": "Пов'язаний із місцем народження."
+},
+"e": "🗺️",
+"c": "personal"
+},
+{
+"id": "a2-natural",
+"w": "natural",
+"ipa": "ˈnætʃ.ər.əl",
+"pos": "adj",
+"lvl": "A2",
+"def": "From nature, not made by people.",
+"ex": "This juice is 100% natural.",
+"m": {
+"tr": "doğal",
+"es": "natural",
+"pt": "natural",
+"de": "natürlich",
+"ru": "натуральный, природный",
+"uk": "натуральний, природний"
+},
+"d": {
+"tr": "İnsan yapımı değil, doğadan gelen.",
+"es": "Que viene de la naturaleza.",
+"pt": "Que vem da natureza.",
+"de": "Aus der Natur.",
+"ru": "Взятый из природы.",
+"uk": "Узятий із природи."
+},
+"e": "🌿",
+"c": "nature"
+},
+{
+"id": "a2-negative",
+"w": "negative",
+"ipa": "ˈnɛɡ.ə.tɪv",
+"pos": "adj",
+"lvl": "A2",
+"def": "Bad, or saying no.",
+"ex": "Don't be so negative!",
+"m": {
+"tr": "olumsuz",
+"es": "negativo",
+"pt": "negativo",
+"de": "negativ",
+"ru": "отрицательный",
+"uk": "негативний"
+},
+"d": {
+"tr": "Kötü olan ya da hayır diyen.",
+"es": "Malo o que dice que no.",
+"pt": "Mau ou que diz que não.",
+"de": "Schlecht oder verneinend.",
+"ru": "Плохой или отрицающий.",
+"uk": "Поганий або заперечний."
+},
+"e": "➖",
+"c": "feelings"
+},
+{
+"id": "a2-noisy",
+"w": "noisy",
+"ipa": "ˈnɔɪ.zi",
+"pos": "adj",
+"lvl": "A2",
+"def": "Making a lot of noise.",
+"ex": "Our neighbors are very noisy.",
+"m": {
+"tr": "gürültülü",
+"es": "ruidoso",
+"pt": "barulhento",
+"de": "laut (lärmend)",
+"ru": "шумный",
+"uk": "галасливий"
+},
+"d": {
+"tr": "Çok gürültü yapan.",
+"es": "Que hace mucho ruido.",
+"pt": "Que faz muito barulho.",
+"de": "Macht viel Lärm.",
+"ru": "Производящий много шума.",
+"uk": "Що робить багато шуму."
+},
+"e": "📣",
+"c": "city"
+},
+{
+"id": "a2-normal",
+"w": "normal",
+"ipa": "ˈnɔr.məl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Usual, not strange.",
+"ex": "It's normal to feel nervous.",
+"m": {
+"tr": "normal",
+"es": "normal",
+"pt": "normal",
+"de": "normal",
+"ru": "нормальный",
+"uk": "нормальний"
+},
+"d": {
+"tr": "Alışılmış, garip olmayan.",
+"es": "Habitual, no raro.",
+"pt": "Habitual, não estranho.",
+"de": "Üblich, nicht seltsam.",
+"ru": "Обычный, не странный.",
+"uk": "Звичайний, не дивний."
+},
+"e": "🟢",
+"c": "everyday"
+},
+{
+"id": "a2-official",
+"w": "official",
+"ipa": "əˈfɪʃ.əl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Approved by the government or people in charge.",
+"ex": "This is the official website.",
+"m": {
+"tr": "resmi",
+"es": "oficial",
+"pt": "oficial",
+"de": "offiziell",
+"ru": "официальный",
+"uk": "офіційний"
+},
+"d": {
+"tr": "Hükümet ya da yetkililerce onaylanmış.",
+"es": "Aprobado por las autoridades.",
+"pt": "Aprovado pelas autoridades.",
+"de": "Von Behörden bestätigt.",
+"ru": "Утверждённый властями.",
+"uk": "Затверджений владою."
+},
+"e": "📜",
+"c": "everyday"
+},
+{
+"id": "a2-opposite",
+"w": "opposite",
+"ipa": "ˈɑp.ə.zɪt",
+"pos": "adj",
+"lvl": "A2",
+"def": "On the other side, or totally different.",
+"ex": "The bank is on the opposite side of the street.",
+"m": {
+"tr": "karşı, zıt",
+"es": "opuesto, de enfrente",
+"pt": "oposto, em frente",
+"de": "gegenüber, gegenteilig",
+"ru": "противоположный",
+"uk": "протилежний"
+},
+"d": {
+"tr": "Öbür tarafta ya da tamamen farklı.",
+"es": "En el otro lado o totalmente distinto.",
+"pt": "Do outro lado ou totalmente diferente.",
+"de": "Auf der anderen Seite.",
+"ru": "С другой стороны или совсем иной.",
+"uk": "З іншого боку або зовсім інший."
+},
+"e": "🔃",
+"c": "city"
+},
+{
+"id": "a2-own",
+"w": "own",
+"ipa": "oʊn",
+"pos": "adj",
+"lvl": "A2",
+"def": "Belonging to you.",
+"ex": "I want my own room.",
+"m": {
+"tr": "kendi",
+"es": "propio",
+"pt": "próprio",
+"de": "eigen",
+"ru": "собственный",
+"uk": "власний"
+},
+"d": {
+"tr": "Sana ait olan.",
+"es": "Que te pertenece.",
+"pt": "Que te pertence.",
+"de": "Einem selbst gehörend.",
+"ru": "Принадлежащий тебе.",
+"uk": "Що належить тобі."
+},
+"e": "🏠",
+"c": "personal"
+},
+{
+"id": "a2-peaceful",
+"w": "peaceful",
+"ipa": "ˈpis.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Quiet and calm.",
+"ex": "The village is very peaceful.",
+"m": {
+"tr": "huzurlu",
+"es": "tranquilo, pacífico",
+"pt": "pacífico, sossegado",
+"de": "friedlich",
+"ru": "мирный, спокойный",
+"uk": "мирний, спокійний"
+},
+"d": {
+"tr": "Sessiz ve sakin.",
+"es": "Silencioso y calmado.",
+"pt": "Silencioso e calmo.",
+"de": "Still und ruhig.",
+"ru": "Тихий и спокойный.",
+"uk": "Тихий і спокійний."
+},
+"e": "🕊️",
+"c": "nature"
+},
+{
+"id": "a2-perfect",
+"w": "perfect",
+"ipa": "ˈpɜr.fɪkt",
+"pos": "adj",
+"lvl": "A2",
+"def": "With no mistakes, as good as possible.",
+"ex": "Your English is perfect.",
+"m": {
+"tr": "mükemmel (kusursuz)",
+"es": "perfecto",
+"pt": "perfeito",
+"de": "perfekt",
+"ru": "идеальный",
+"uk": "ідеальний"
+},
+"d": {
+"tr": "Hiç hatası olmayan, olabildiğince iyi.",
+"es": "Sin fallos, lo mejor posible.",
+"pt": "Sem falhas, o melhor possível.",
+"de": "Ohne Fehler.",
+"ru": "Без недостатков.",
+"uk": "Без вад."
+},
+"e": "💎",
+"c": "everyday"
+},
+{
+"id": "a2-physical",
+"w": "physical",
+"ipa": "ˈfɪz.ɪ.kəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "About the body.",
+"ex": "Football is a physical sport.",
+"m": {
+"tr": "fiziksel",
+"es": "físico",
+"pt": "físico",
+"de": "körperlich",
+"ru": "физический",
+"uk": "фізичний"
+},
+"d": {
+"tr": "Bedenle ilgili.",
+"es": "Relacionado con el cuerpo.",
+"pt": "Relacionado com o corpo.",
+"de": "Den Körper betreffend.",
+"ru": "Относящийся к телу.",
+"uk": "Що стосується тіла."
+},
+"e": "💪",
+"c": "health"
+},
+{
+"id": "a2-plastic",
+"w": "plastic",
+"ipa": "ˈplæs.tɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Made of plastic.",
+"ex": "Don't use plastic bags.",
+"m": {
+"tr": "plastik",
+"es": "de plástico",
+"pt": "de plástico",
+"de": "aus Plastik",
+"ru": "пластиковый",
+"uk": "пластиковий"
+},
+"d": {
+"tr": "Plastikten yapılmış.",
+"es": "Hecho de plástico.",
+"pt": "Feito de plástico.",
+"de": "Aus Kunststoff.",
+"ru": "Сделанный из пластмассы.",
+"uk": "Зроблений із пластмаси."
+},
+"e": "🧴",
+"c": "home"
+},
+{
+"id": "a2-playful",
+"w": "playful",
+"ipa": "ˈpleɪ.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Liking to play and have fun.",
+"ex": "Our puppy is very playful.",
+"m": {
+"tr": "oyuncu, şakacı",
+"es": "juguetón",
+"pt": "brincalhão",
+"de": "verspielt",
+"ru": "игривый",
+"uk": "грайливий"
+},
+"d": {
+"tr": "Oynamayı ve eğlenmeyi seven.",
+"es": "Que le gusta jugar.",
+"pt": "Que gosta de brincar.",
+"de": "Spielt gern.",
+"ru": "Любящий играть.",
+"uk": "Що любить гратися."
+},
+"e": "🐶",
+"c": "personal"
+},
+{
+"id": "a2-pleasant",
+"w": "pleasant",
+"ipa": "ˈplɛz.ənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Nice and enjoyable.",
+"ex": "We had a pleasant evening.",
+"m": {
+"tr": "hoş, keyifli",
+"es": "agradable (grato)",
+"pt": "agradável",
+"de": "angenehm",
+"ru": "приятный (вечер)",
+"uk": "приємний (вечір)"
+},
+"d": {
+"tr": "Güzel ve keyif veren.",
+"es": "Bonito y que se disfruta.",
+"pt": "Bom e que se aprecia.",
+"de": "Schön und erfreulich.",
+"ru": "Доставляющий удовольствие.",
+"uk": "Що дає задоволення."
+},
+"e": "☺️",
+"c": "everyday"
+},
+{
+"id": "a2-political",
+"w": "political",
+"ipa": "pəˈlɪt.ɪ.kəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "About government and politics.",
+"ex": "They talked about political news.",
+"m": {
+"tr": "siyasi",
+"es": "político",
+"pt": "político",
+"de": "politisch",
+"ru": "политический",
+"uk": "політичний"
+},
+"d": {
+"tr": "Hükümet ve siyasetle ilgili.",
+"es": "Relacionado con la política.",
+"pt": "Relacionado com a política.",
+"de": "Die Politik betreffend.",
+"ru": "Связанный с политикой.",
+"uk": "Пов'язаний із політикою."
+},
+"e": "🏛️",
+"c": "everyday"
+},
+{
+"id": "a2-popular",
+"w": "popular",
+"ipa": "ˈpɑp.jə.lər",
+"pos": "adj",
+"lvl": "A2",
+"def": "Liked by many people.",
+"ex": "This song is very popular.",
+"m": {
+"tr": "popüler",
+"es": "popular",
+"pt": "popular",
+"de": "beliebt",
+"ru": "популярный",
+"uk": "популярний"
+},
+"d": {
+"tr": "Birçok kişinin sevdiği.",
+"es": "Que gusta a mucha gente.",
+"pt": "De que muita gente gosta.",
+"de": "Von vielen gemocht.",
+"ru": "Любимый многими.",
+"uk": "Улюблений багатьма."
+},
+"e": "🔥",
+"c": "everyday"
+},
+{
+"id": "a2-possible",
+"w": "possible",
+"ipa": "ˈpɑs.ə.bəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Able to happen or be done.",
+"ex": "Is it possible to change my ticket?",
+"m": {
+"tr": "mümkün",
+"es": "posible",
+"pt": "possível",
+"de": "möglich",
+"ru": "возможный",
+"uk": "можливий"
+},
+"d": {
+"tr": "Olabilecek ya da yapılabilecek.",
+"es": "Que puede pasar o hacerse.",
+"pt": "Que pode acontecer ou fazer-se.",
+"de": "Kann passieren.",
+"ru": "Могущий произойти.",
+"uk": "Що може статися."
+},
+"e": "✅",
+"c": "everyday"
+},
+{
+"id": "a2-powerful",
+"w": "powerful",
+"ipa": "ˈpaʊ.ər.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very strong.",
+"ex": "This is a powerful computer.",
+"m": {
+"tr": "güçlü",
+"es": "poderoso",
+"pt": "poderoso",
+"de": "mächtig, stark",
+"ru": "мощный",
+"uk": "потужний"
+},
+"d": {
+"tr": "Çok kuvvetli.",
+"es": "Con mucha fuerza.",
+"pt": "Com muita força.",
+"de": "Sehr stark.",
+"ru": "Обладающий большой силой.",
+"uk": "Що має велику силу."
+},
+"e": "🦾",
+"c": "everyday"
+},
+{
+"id": "a2-professional",
+"w": "professional",
+"ipa": "prəˈfɛʃ.ə.nəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Doing something as a job, or very skilled.",
+"ex": "She is a professional dancer.",
+"m": {
+"tr": "profesyonel",
+"es": "profesional",
+"pt": "profissional",
+"de": "professionell",
+"ru": "профессиональный",
+"uk": "професійний"
+},
+"d": {
+"tr": "Bir işi meslek olarak yapan ya da çok becerikli.",
+"es": "Que lo hace como trabajo.",
+"pt": "Que o faz como trabalho.",
+"de": "Beruflich oder sehr gekonnt.",
+"ru": "Делающий что-то как работу.",
+"uk": "Що робить щось як роботу."
+},
+"e": "👔",
+"c": "jobs"
+},
+{
+"id": "a2-proper",
+"w": "proper",
+"ipa": "ˈprɑp.ər",
+"pos": "adj",
+"lvl": "A2",
+"def": "Right or correct.",
+"ex": "Wear proper shoes for hiking.",
+"m": {
+"tr": "uygun, düzgün",
+"es": "adecuado",
+"pt": "adequado",
+"de": "richtig, ordentlich",
+"ru": "подходящий, нормальный",
+"uk": "належний"
+},
+"d": {
+"tr": "Doğru ya da yerinde olan.",
+"es": "Correcto, como debe ser.",
+"pt": "Correto, como deve ser.",
+"de": "Wie es sich gehört.",
+"ru": "Как следует.",
+"uk": "Як годиться."
+},
+"e": "👍",
+"c": "everyday"
+},
+{
+"id": "a2-public",
+"w": "public",
+"ipa": "ˈpʌb.lɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "For everyone to use.",
+"ex": "This is a public park.",
+"m": {
+"tr": "kamuya açık",
+"es": "público",
+"pt": "público",
+"de": "öffentlich",
+"ru": "общественный",
+"uk": "громадський"
+},
+"d": {
+"tr": "Herkesin kullanabileceği.",
+"es": "Para que lo use todo el mundo.",
+"pt": "Para todos usarem.",
+"de": "Für alle nutzbar.",
+"ru": "Для всех.",
+"uk": "Для всіх."
+},
+"e": "🏛️",
+"c": "city"
+},
+{
+"id": "a2-quick",
+"w": "quick",
+"ipa": "kwɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "Fast, taking little time.",
+"ex": "Can I ask a quick question?",
+"m": {
+"tr": "çabuk, kısa",
+"es": "rápido (breve)",
+"pt": "rápido (breve)",
+"de": "kurz, schnell",
+"ru": "быстрый, короткий",
+"uk": "швидкий, короткий"
+},
+"d": {
+"tr": "Hızlı, az zaman alan.",
+"es": "Que lleva poco tiempo.",
+"pt": "Que leva pouco tempo.",
+"de": "Braucht wenig Zeit.",
+"ru": "Занимающий мало времени.",
+"uk": "Що займає мало часу."
+},
+"e": "⚡",
+"c": "everyday"
+},
+{
+"id": "a2-raw",
+"w": "raw",
+"ipa": "rɔ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not cooked.",
+"ex": "Don't eat raw chicken.",
+"m": {
+"tr": "çiğ",
+"es": "crudo",
+"pt": "cru",
+"de": "roh",
+"ru": "сырой",
+"uk": "сирий"
+},
+"d": {
+"tr": "Pişirilmemiş.",
+"es": "Sin cocinar.",
+"pt": "Por cozinhar.",
+"de": "Nicht gekocht.",
+"ru": "Не приготовленный.",
+"uk": "Не приготований."
+},
+"e": "🥩",
+"c": "food"
+},
+{
+"id": "a2-recent",
+"w": "recent",
+"ipa": "ˈri.sənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happening a short time ago.",
+"ex": "This is a recent photo.",
+"m": {
+"tr": "yakın zamanda olan",
+"es": "reciente",
+"pt": "recente",
+"de": "kürzlich, neu",
+"ru": "недавний",
+"uk": "недавній"
+},
+"d": {
+"tr": "Kısa süre önce olan.",
+"es": "Que pasó hace poco.",
+"pt": "Que aconteceu há pouco.",
+"de": "Vor kurzem geschehen.",
+"ru": "Случившийся недавно.",
+"uk": "Що стався нещодавно."
+},
+"e": "🕑",
+"c": "time"
+},
+{
+"id": "a2-regular",
+"w": "regular",
+"ipa": "ˈrɛɡ.jə.lər",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happening often or at the same time.",
+"ex": "I take regular breaks.",
+"m": {
+"tr": "düzenli",
+"es": "regular",
+"pt": "regular",
+"de": "regelmäßig",
+"ru": "регулярный",
+"uk": "регулярний"
+},
+"d": {
+"tr": "Sık ya da aynı zamanlarda olan.",
+"es": "Que pasa a menudo o a la misma hora.",
+"pt": "Que acontece com frequência.",
+"de": "Oft oder immer gleich.",
+"ru": "Повторяющийся постоянно.",
+"uk": "Що повторюється постійно."
+},
+"e": "🔁",
+"c": "everyday"
+},
+{
+"id": "a2-remote",
+"w": "remote",
+"ipa": "rɪˈmoʊt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Far away from towns.",
+"ex": "They live in a remote village.",
+"m": {
+"tr": "uzak, ıssız",
+"es": "remoto",
+"pt": "remoto",
+"de": "abgelegen",
+"ru": "отдалённый",
+"uk": "віддалений"
+},
+"d": {
+"tr": "Şehirlerden çok uzakta olan.",
+"es": "Lejos de las ciudades.",
+"pt": "Longe das cidades.",
+"de": "Weit weg von Städten.",
+"ru": "Далёкий от городов.",
+"uk": "Далекий від міст."
+},
+"e": "🏝️",
+"c": "travel"
+},
+{
+"id": "a2-romantic",
+"w": "romantic",
+"ipa": "roʊˈmæn.tɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "About love.",
+"ex": "They had a romantic dinner.",
+"m": {
+"tr": "romantik",
+"es": "romántico",
+"pt": "romântico",
+"de": "romantisch",
+"ru": "романтичный",
+"uk": "романтичний"
+},
+"d": {
+"tr": "Aşkla ilgili.",
+"es": "Relacionado con el amor.",
+"pt": "Relacionado com o amor.",
+"de": "Mit Liebe zu tun.",
+"ru": "Связанный с любовью.",
+"uk": "Пов'язаний із коханням."
+},
+"e": "💘",
+"c": "feelings"
+},
+{
+"id": "a2-royal",
+"w": "royal",
+"ipa": "ˈrɔɪ.əl",
+"pos": "adj",
+"lvl": "A2",
+"def": "About a king or queen.",
+"ex": "We saw the royal palace.",
+"m": {
+"tr": "kraliyet",
+"es": "real (de la realeza)",
+"pt": "real (da realeza)",
+"de": "königlich",
+"ru": "королевский",
+"uk": "королівський"
+},
+"d": {
+"tr": "Kral ya da kraliçeyle ilgili.",
+"es": "Del rey o la reina.",
+"pt": "Do rei ou da rainha.",
+"de": "Den König betreffend.",
+"ru": "Относящийся к королю.",
+"uk": "Що стосується короля."
+},
+"e": "👑",
+"c": "travel"
+},
+{
+"id": "a2-sandy",
+"w": "sandy",
+"ipa": "ˈsæn.di",
+"pos": "adj",
+"lvl": "A2",
+"def": "Covered with sand.",
+"ex": "We walked on a sandy beach.",
+"m": {
+"tr": "kumlu",
+"es": "arenoso",
+"pt": "arenoso",
+"de": "sandig",
+"ru": "песчаный",
+"uk": "піщаний"
+},
+"d": {
+"tr": "Kumla kaplı.",
+"es": "Cubierto de arena.",
+"pt": "Coberto de areia.",
+"de": "Mit Sand bedeckt.",
+"ru": "Покрытый песком.",
+"uk": "Вкритий піском."
+},
+"e": "🏖️",
+"c": "nature"
+},
+{
+"id": "a2-scientific",
+"w": "scientific",
+"ipa": "ˌsaɪ.ənˈtɪf.ɪk",
+"pos": "adj",
+"lvl": "A2",
+"def": "About science.",
+"ex": "It's a scientific experiment.",
+"m": {
+"tr": "bilimsel",
+"es": "científico (adj.)",
+"pt": "científico (adj.)",
+"de": "wissenschaftlich",
+"ru": "научный",
+"uk": "науковий"
+},
+"d": {
+"tr": "Bilimle ilgili.",
+"es": "Relacionado con la ciencia.",
+"pt": "Relacionado com a ciência.",
+"de": "Die Wissenschaft betreffend.",
+"ru": "Относящийся к науке.",
+"uk": "Що стосується науки."
+},
+"e": "🔬",
+"c": "school"
+},
+{
+"id": "a2-secret",
+"w": "secret",
+"ipa": "ˈsi.krɪt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Known by only a few people.",
+"ex": "Can you keep a secret plan?",
+"m": {
+"tr": "gizli",
+"es": "secreto",
+"pt": "secreto",
+"de": "geheim",
+"ru": "тайный",
+"uk": "таємний"
+},
+"d": {
+"tr": "Sadece birkaç kişinin bildiği.",
+"es": "Que solo saben unos pocos.",
+"pt": "Que só poucos sabem.",
+"de": "Nur wenigen bekannt.",
+"ru": "Известный немногим.",
+"uk": "Відомий небагатьом."
+},
+"e": "🤫",
+"c": "everyday"
+},
+{
+"id": "a2-senior",
+"w": "senior",
+"ipa": "ˈsin.jər",
+"pos": "adj",
+"lvl": "A2",
+"def": "Older, or higher in position.",
+"ex": "He is a senior manager.",
+"m": {
+"tr": "kıdemli, üst düzey",
+"es": "superior, mayor",
+"pt": "sênior",
+"de": "leitend, älter",
+"ru": "старший",
+"uk": "старший"
+},
+"d": {
+"tr": "Daha yaşlı ya da görevde daha üst.",
+"es": "Mayor o de cargo más alto.",
+"pt": "Mais velho ou de cargo mais alto.",
+"de": "Älter oder höher im Rang.",
+"ru": "Старше по возрасту или должности.",
+"uk": "Старший за віком чи посадою."
+},
+"e": "👴",
+"c": "jobs"
+},
+{
+"id": "a2-silly",
+"w": "silly",
+"ipa": "ˈsɪl.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not sensible, a little stupid.",
+"ex": "Don't be silly!",
+"m": {
+"tr": "saçma, aptalca",
+"es": "tonto",
+"pt": "bobo",
+"de": "albern",
+"ru": "глупый",
+"uk": "дурний"
+},
+"d": {
+"tr": "Mantıklı olmayan, biraz aptalca.",
+"es": "Poco sensato, algo tonto.",
+"pt": "Pouco sensato, algo tolo.",
+"de": "Nicht vernünftig.",
+"ru": "Неразумный, нелепый.",
+"uk": "Нерозумний, безглуздий."
+},
+"e": "🤡",
+"c": "everyday"
+},
+{
+"id": "a2-similar",
+"w": "similar",
+"ipa": "ˈsɪm.ə.lər",
+"pos": "adj",
+"lvl": "A2",
+"def": "Almost the same.",
+"ex": "Our bags are similar.",
+"m": {
+"tr": "benzer",
+"es": "parecido",
+"pt": "parecido",
+"de": "ähnlich",
+"ru": "похожий",
+"uk": "схожий"
+},
+"d": {
+"tr": "Neredeyse aynı.",
+"es": "Casi igual.",
+"pt": "Quase igual.",
+"de": "Fast gleich.",
+"ru": "Почти одинаковый.",
+"uk": "Майже однаковий."
+},
+"e": "👯",
+"c": "everyday"
+},
+{
+"id": "a2-simple",
+"w": "simple",
+"ipa": "ˈsɪm.pəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Easy, not complicated.",
+"ex": "The rules are simple.",
+"m": {
+"tr": "basit",
+"es": "sencillo",
+"pt": "simples",
+"de": "einfach",
+"ru": "простой",
+"uk": "простий"
+},
+"d": {
+"tr": "Kolay, karmaşık olmayan.",
+"es": "Fácil, no complicado.",
+"pt": "Fácil, não complicado.",
+"de": "Leicht, nicht kompliziert.",
+"ru": "Несложный.",
+"uk": "Нескладний."
+},
+"e": "🔹",
+"c": "everyday"
+},
+{
+"id": "a2-slim",
+"w": "slim",
+"ipa": "slɪm",
+"pos": "adj",
+"lvl": "A2",
+"def": "Thin in a nice way.",
+"ex": "She is tall and slim.",
+"m": {
+"tr": "ince, zayıf (hoş)",
+"es": "esbelto",
+"pt": "esbelto",
+"de": "schlank",
+"ru": "стройный",
+"uk": "стрункий"
+},
+"d": {
+"tr": "Hoş bir şekilde ince.",
+"es": "Delgado de forma bonita.",
+"pt": "Magro de forma bonita.",
+"de": "Auf schöne Art dünn.",
+"ru": "Приятно худощавый.",
+"uk": "Приємно худорлявий."
+},
+"e": "🧍‍♀️",
+"c": "personal"
+},
+{
+"id": "a2-smooth",
+"w": "smooth",
+"ipa": "smuð",
+"pos": "adj",
+"lvl": "A2",
+"def": "Flat, with no rough parts.",
+"ex": "Her skin is soft and smooth.",
+"m": {
+"tr": "pürüzsüz",
+"es": "liso, suave",
+"pt": "liso",
+"de": "glatt",
+"ru": "гладкий",
+"uk": "гладкий"
+},
+"d": {
+"tr": "Düz, pürüzü olmayan.",
+"es": "Plano, sin partes ásperas.",
+"pt": "Plano, sem partes ásperas.",
+"de": "Eben, ohne raue Stellen.",
+"ru": "Ровный, без шероховатостей.",
+"uk": "Рівний, без шорсткостей."
+},
+"e": "🪞",
+"c": "everyday"
+},
+{
+"id": "a2-soft",
+"w": "soft",
+"ipa": "sɔft",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not hard; nice to touch.",
+"ex": "This pillow is very soft.",
+"m": {
+"tr": "yumuşak",
+"es": "blando",
+"pt": "macio",
+"de": "weich",
+"ru": "мягкий",
+"uk": "м'який"
+},
+"d": {
+"tr": "Sert olmayan, dokunması hoş.",
+"es": "No duro, agradable al tacto.",
+"pt": "Não duro, agradável ao toque.",
+"de": "Nicht hart.",
+"ru": "Не твёрдый.",
+"uk": "Не твердий."
+},
+"e": "🧸",
+"c": "everyday"
+},
+{
+"id": "a2-sudden",
+"w": "sudden",
+"ipa": "ˈsʌd.ən",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happening quickly with no warning.",
+"ex": "There was a sudden noise.",
+"m": {
+"tr": "ani",
+"es": "repentino",
+"pt": "repentino",
+"de": "plötzlich",
+"ru": "внезапный",
+"uk": "раптовий"
+},
+"d": {
+"tr": "Uyarısız ve hızlıca olan.",
+"es": "Que pasa de golpe, sin aviso.",
+"pt": "Que acontece de repente.",
+"de": "Ohne Warnung.",
+"ru": "Происходящий без предупреждения.",
+"uk": "Що стається без попередження."
+},
+"e": "⚡",
+"c": "everyday"
+},
+{
+"id": "a2-suitable",
+"w": "suitable",
+"ipa": "ˈsu.tə.bəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Right for a person or situation.",
+"ex": "This film is not suitable for kids.",
+"m": {
+"tr": "uygun (yerinde)",
+"es": "apropiado",
+"pt": "apropriado",
+"de": "geeignet",
+"ru": "подходящий",
+"uk": "придатний"
+},
+"d": {
+"tr": "Bir kişi ya da durum için doğru.",
+"es": "Adecuado para alguien o algo.",
+"pt": "Adequado para alguém ou algo.",
+"de": "Passend für jemanden.",
+"ru": "Годный для кого-то.",
+"uk": "Придатний для когось."
+},
+"e": "✔️",
+"c": "everyday"
+},
+{
+"id": "a2-surprising",
+"w": "surprising",
+"ipa": "sərˈpraɪ.zɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not expected.",
+"ex": "The result was surprising.",
+"m": {
+"tr": "şaşırtıcı",
+"es": "sorprendente",
+"pt": "surpreendente",
+"de": "überraschend",
+"ru": "удивительный",
+"uk": "дивовижний (несподіваний)"
+},
+"d": {
+"tr": "Beklenmeyen.",
+"es": "Que no se esperaba.",
+"pt": "Que não se esperava.",
+"de": "Unerwartet.",
+"ru": "Неожиданный.",
+"uk": "Несподіваний."
+},
+"e": "😮",
+"c": "feelings"
+},
+{
+"id": "a2-thirsty",
+"w": "thirsty",
+"ipa": "ˈθɜr.sti",
+"pos": "adj",
+"lvl": "A2",
+"def": "Wanting to drink.",
+"ex": "I'm very thirsty.",
+"m": {
+"tr": "susamış",
+"es": "sediento",
+"pt": "com sede",
+"de": "durstig",
+"ru": "испытывающий жажду",
+"uk": "спраглий"
+},
+"d": {
+"tr": "İçmek isteyen.",
+"es": "Que tiene sed.",
+"pt": "Que tem sede.",
+"de": "Will etwas trinken.",
+"ru": "Желающий пить.",
+"uk": "Що хоче пити."
+},
+"e": "🥤",
+"c": "food"
+},
+{
+"id": "a2-traditional",
+"w": "traditional",
+"ipa": "trəˈdɪʃ.ə.nəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Done in the same way for a long time.",
+"ex": "We ate traditional Turkish food.",
+"m": {
+"tr": "geleneksel",
+"es": "tradicional",
+"pt": "tradicional",
+"de": "traditionell",
+"ru": "традиционный",
+"uk": "традиційний"
+},
+"d": {
+"tr": "Uzun zamandır aynı şekilde yapılan.",
+"es": "Que se hace igual desde hace mucho.",
+"pt": "Que se faz igual há muito tempo.",
+"de": "Seit langem gleich gemacht.",
+"ru": "Делаемый одинаково издавна.",
+"uk": "Що робиться однаково здавна."
+},
+"e": "🏮",
+"c": "travel"
+},
+{
+"id": "a2-unfair",
+"w": "unfair",
+"ipa": "ʌnˈfɛr",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not right or equal for everyone.",
+"ex": "The rule is unfair.",
+"m": {
+"tr": "haksız",
+"es": "injusto",
+"pt": "injusto",
+"de": "unfair",
+"ru": "несправедливый",
+"uk": "несправедливий"
+},
+"d": {
+"tr": "Herkes için doğru ya da eşit olmayan.",
+"es": "Que no trata igual a todos.",
+"pt": "Que não trata todos igual.",
+"de": "Nicht gerecht.",
+"ru": "Не одинаковый для всех.",
+"uk": "Неоднаковий для всіх."
+},
+"e": "😤",
+"c": "feelings"
+},
+{
+"id": "a2-unforgettable",
+"w": "unforgettable",
+"ipa": "ˌʌn.fərˈɡɛt.ə.bəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "So good you will always remember it.",
+"ex": "It was an unforgettable trip.",
+"m": {
+"tr": "unutulmaz",
+"es": "inolvidable",
+"pt": "inesquecível",
+"de": "unvergesslich",
+"ru": "незабываемый",
+"uk": "незабутній"
+},
+"d": {
+"tr": "Hep hatırlanacak kadar güzel.",
+"es": "Tan bueno que siempre lo recordarás.",
+"pt": "Tão bom que sempre lembrarás.",
+"de": "So schön, dass man es nie vergisst.",
+"ru": "Такой, что всегда помнишь.",
+"uk": "Такий, що завжди пам'ятаєш."
+},
+"e": "🌅",
+"c": "travel"
+},
+{
+"id": "a2-unknown",
+"w": "unknown",
+"ipa": "ʌnˈnoʊn",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not known.",
+"ex": "The cause is still unknown.",
+"m": {
+"tr": "bilinmeyen",
+"es": "desconocido",
+"pt": "desconhecido",
+"de": "unbekannt",
+"ru": "неизвестный",
+"uk": "невідомий"
+},
+"d": {
+"tr": "Kimsenin bilgisi olmayan.",
+"es": "Que no se conoce.",
+"pt": "Que não se conhece.",
+"de": "Nicht bekannt.",
+"ru": "Не известный.",
+"uk": "Не відомий."
+},
+"e": "❔",
+"c": "everyday"
+},
+{
+"id": "a2-unnecessary",
+"w": "unnecessary",
+"ipa": "ʌnˈnɛs.əˌsɛr.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not needed.",
+"ex": "Don't buy unnecessary things.",
+"m": {
+"tr": "gereksiz",
+"es": "innecesario",
+"pt": "desnecessário",
+"de": "unnötig",
+"ru": "ненужный",
+"uk": "непотрібний"
+},
+"d": {
+"tr": "İhtiyaç duyulmayan.",
+"es": "Que no hace falta.",
+"pt": "Que não faz falta.",
+"de": "Wird nicht gebraucht.",
+"ru": "Без надобности.",
+"uk": "Без потреби."
+},
+"e": "🗑️",
+"c": "everyday"
+},
+{
+"id": "a2-unpleasant",
+"w": "unpleasant",
+"ipa": "ʌnˈplɛz.ənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not nice.",
+"ex": "There's an unpleasant smell here.",
+"m": {
+"tr": "hoş olmayan",
+"es": "desagradable",
+"pt": "desagradável",
+"de": "unangenehm",
+"ru": "неприятный",
+"uk": "неприємний"
+},
+"d": {
+"tr": "Hoşa gitmeyen.",
+"es": "Que no gusta.",
+"pt": "Que não agrada.",
+"de": "Nicht schön.",
+"ru": "Не доставляющий удовольствия.",
+"uk": "Що не дає задоволення."
+},
+"e": "😖",
+"c": "feelings"
+},
+{
+"id": "a2-uncomfortable",
+"w": "uncomfortable",
+"ipa": "ʌnˈkʌm.fər.tə.bəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not comfortable.",
+"ex": "These shoes are uncomfortable.",
+"m": {
+"tr": "rahatsız (rahat olmayan)",
+"es": "incómodo",
+"pt": "desconfortável",
+"de": "unbequem",
+"ru": "неудобный",
+"uk": "незручний"
+},
+"d": {
+"tr": "Rahat olmayan.",
+"es": "Que no es cómodo.",
+"pt": "Que não é confortável.",
+"de": "Nicht bequem.",
+"ru": "Не удобный.",
+"uk": "Не зручний."
+},
+"e": "😣",
+"c": "home"
+},
+{
+"id": "a2-useful",
+"w": "useful",
+"ipa": "ˈjus.fəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Helping you do something.",
+"ex": "This app is very useful.",
+"m": {
+"tr": "faydalı, kullanışlı",
+"es": "útil",
+"pt": "útil",
+"de": "nützlich",
+"ru": "полезный",
+"uk": "корисний"
+},
+"d": {
+"tr": "Bir şey yapmanda yardımcı olan.",
+"es": "Que te ayuda a hacer algo.",
+"pt": "Que te ajuda a fazer algo.",
+"de": "Hilft einem bei etwas.",
+"ru": "Помогающий в деле.",
+"uk": "Що допомагає у справі."
+},
+"e": "🛠️",
+"c": "everyday"
+},
+{
+"id": "a2-usual",
+"w": "usual",
+"ipa": "ˈju.ʒu.əl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Normal, what happens most often.",
+"ex": "I'll meet you at the usual place.",
+"m": {
+"tr": "her zamanki",
+"es": "habitual",
+"pt": "habitual",
+"de": "üblich",
+"ru": "обычный (привычный)",
+"uk": "звичний"
+},
+"d": {
+"tr": "Normal, en sık olan.",
+"es": "Lo que pasa casi siempre.",
+"pt": "O que acontece quase sempre.",
+"de": "Was meistens passiert.",
+"ru": "Привычный, частый.",
+"uk": "Звичайний, частий."
+},
+"e": "🔄",
+"c": "routine"
+},
+{
+"id": "a2-violent",
+"w": "violent",
+"ipa": "ˈvaɪ.ə.lənt",
+"pos": "adj",
+"lvl": "A2",
+"def": "Using force to hurt people.",
+"ex": "I don't like violent movies.",
+"m": {
+"tr": "şiddetli, şiddet içeren",
+"es": "violento",
+"pt": "violento",
+"de": "gewalttätig",
+"ru": "жестокий",
+"uk": "жорстокий"
+},
+"d": {
+"tr": "İnsanlara zarar vermek için güç kullanan.",
+"es": "Que usa la fuerza para hacer daño.",
+"pt": "Que usa a força para fazer mal.",
+"de": "Gebraucht Gewalt.",
+"ru": "Применяющий силу.",
+"uk": "Що застосовує силу."
+},
+"e": "💢",
+"c": "emergency"
+},
+{
+"id": "a2-well-known",
+"w": "well-known",
+"ipa": "ˌwɛlˈnoʊn",
+"pos": "adj",
+"lvl": "A2",
+"def": "Known by many people.",
+"ex": "He is a well-known writer.",
+"m": {
+"tr": "tanınmış",
+"es": "conocido",
+"pt": "conhecido",
+"de": "bekannt",
+"ru": "известный",
+"uk": "відомий (знаний)"
+},
+"d": {
+"tr": "Birçok kişinin bildiği.",
+"es": "Que conoce mucha gente.",
+"pt": "Que muita gente conhece.",
+"de": "Vielen bekannt.",
+"ru": "Знакомый многим.",
+"uk": "Знайомий багатьом."
+},
+"e": "🌟",
+"c": "everyday"
+},
+{
+"id": "a2-whole",
+"w": "whole",
+"ipa": "hoʊl",
+"pos": "adj",
+"lvl": "A2",
+"def": "All of something.",
+"ex": "I ate the whole pizza.",
+"m": {
+"tr": "bütün, tüm",
+"es": "entero",
+"pt": "inteiro",
+"de": "ganz",
+"ru": "целый",
+"uk": "цілий"
+},
+"d": {
+"tr": "Bir şeyin hepsi.",
+"es": "Todo, sin faltar nada.",
+"pt": "Todo, sem faltar nada.",
+"de": "Vollständig.",
+"ru": "Весь целиком.",
+"uk": "Весь цілком."
+},
+"e": "🍕",
+"c": "everyday"
+},
+{
+"id": "a2-wide",
+"w": "wide",
+"ipa": "waɪd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Far from one side to the other.",
+"ex": "The river is very wide.",
+"m": {
+"tr": "geniş",
+"es": "ancho",
+"pt": "largo",
+"de": "breit",
+"ru": "широкий",
+"uk": "широкий"
+},
+"d": {
+"tr": "Bir yandan öbür yana uzak olan.",
+"es": "Con mucha distancia de lado a lado.",
+"pt": "Com muita distância de lado a lado.",
+"de": "Weit von Seite zu Seite.",
+"ru": "Большой от края до края.",
+"uk": "Великий від краю до краю."
+},
+"e": "↔️",
+"c": "everyday"
+},
+{
+"id": "a2-wise",
+"w": "wise",
+"ipa": "waɪz",
+"pos": "adj",
+"lvl": "A2",
+"def": "Able to make good decisions from experience.",
+"ex": "My grandfather is a wise man.",
+"m": {
+"tr": "bilge",
+"es": "sabio",
+"pt": "sábio",
+"de": "weise",
+"ru": "мудрый",
+"uk": "мудрий"
+},
+"d": {
+"tr": "Deneyimle iyi karar verebilen.",
+"es": "Que decide bien por experiencia.",
+"pt": "Que decide bem por experiência.",
+"de": "Entscheidet klug aus Erfahrung.",
+"ru": "Принимающий верные решения.",
+"uk": "Що ухвалює правильні рішення."
+},
+"e": "🦉",
+"c": "personal"
+},
+{
+"id": "a2-wooden",
+"w": "wooden",
+"ipa": "ˈwʊd.ən",
+"pos": "adj",
+"lvl": "A2",
+"def": "Made of wood.",
+"ex": "We have a wooden table.",
+"m": {
+"tr": "ahşap",
+"es": "de madera",
+"pt": "de madeira",
+"de": "hölzern",
+"ru": "деревянный",
+"uk": "дерев'яний"
+},
+"d": {
+"tr": "Tahtadan yapılmış.",
+"es": "Hecho de madera.",
+"pt": "Feito de madeira.",
+"de": "Aus Holz.",
+"ru": "Сделанный из дерева.",
+"uk": "Зроблений із дерева."
+},
+"e": "🪵",
+"c": "home"
+},
+{
+"id": "a2-worse",
+"w": "worse",
+"ipa": "wɜrs",
+"pos": "adj",
+"lvl": "A2",
+"def": "More bad.",
+"ex": "The weather is worse today.",
+"m": {
+"tr": "daha kötü",
+"es": "peor",
+"pt": "pior",
+"de": "schlechter",
+"ru": "хуже",
+"uk": "гірший"
+},
+"d": {
+"tr": "Daha da kötü.",
+"es": "Más malo.",
+"pt": "Mais mau.",
+"de": "Mehr schlecht.",
+"ru": "Более плохой.",
+"uk": "Більш поганий."
+},
+"e": "📉",
+"c": "everyday"
+},
+{
+"id": "a2-worst",
+"w": "worst",
+"ipa": "wɜrst",
+"pos": "adj",
+"lvl": "A2",
+"def": "The most bad.",
+"ex": "It was the worst day of my life.",
+"m": {
+"tr": "en kötü",
+"es": "el peor",
+"pt": "o pior",
+"de": "schlechteste",
+"ru": "худший",
+"uk": "найгірший"
+},
+"d": {
+"tr": "Hepsinden kötü.",
+"es": "Más malo que todos.",
+"pt": "Mais mau do que todos.",
+"de": "Am schlechtesten.",
+"ru": "Самый плохой.",
+"uk": "Найбільш поганий."
+},
+"e": "👎",
+"c": "everyday"
+},
+{
+"id": "a2-dishonest",
+"w": "dishonest",
+"ipa": "dɪsˈɑn.ɪst",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not honest.",
+"ex": "He is a dishonest seller.",
+"m": {
+"tr": "sahtekâr",
+"es": "deshonesto",
+"pt": "desonesto",
+"de": "unehrlich",
+"ru": "нечестный",
+"uk": "нечесний"
+},
+"d": {
+"tr": "Dürüst olmayan.",
+"es": "Que no es honesto.",
+"pt": "Que não é honesto.",
+"de": "Nicht ehrlich.",
+"ru": "Не честный.",
+"uk": "Не чесний."
+},
+"e": "🤥",
+"c": "personal"
+},
+{
+"id": "a2-educational",
+"w": "educational",
+"ipa": "ˌɛdʒ.əˈkeɪ.ʃə.nəl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Teaching you something.",
+"ex": "This is an educational game.",
+"m": {
+"tr": "eğitici",
+"es": "educativo",
+"pt": "educativo",
+"de": "lehrreich",
+"ru": "обучающий",
+"uk": "навчальний"
+},
+"d": {
+"tr": "Sana bir şey öğreten.",
+"es": "Que te enseña algo.",
+"pt": "Que te ensina algo.",
+"de": "Lehrt einen etwas.",
+"ru": "Чему-то учащий.",
+"uk": "Що чогось навчає."
+},
+"e": "📘",
+"c": "school"
+},
+{
+"id": "a2-retired",
+"w": "retired",
+"ipa": "rɪˈtaɪrd",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not working any more because of age.",
+"ex": "My grandparents are retired.",
+"m": {
+"tr": "emekli",
+"es": "jubilado",
+"pt": "aposentado",
+"de": "im Ruhestand",
+"ru": "на пенсии",
+"uk": "на пенсії"
+},
+"d": {
+"tr": "Yaşı nedeniyle artık çalışmayan.",
+"es": "Que ya no trabaja por la edad.",
+"pt": "Que já não trabalha pela idade.",
+"de": "Arbeitet wegen des Alters nicht mehr.",
+"ru": "Не работающий по возрасту.",
+"uk": "Що не працює за віком."
+},
+"e": "🧓",
+"c": "jobs"
+},
+{
+"id": "a2-artificial",
+"w": "artificial",
+"ipa": "ˌɑr.təˈfɪʃ.əl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Made by people, not natural.",
+"ex": "These are artificial flowers.",
+"m": {
+"tr": "yapay",
+"es": "artificial",
+"pt": "artificial",
+"de": "künstlich",
+"ru": "искусственный",
+"uk": "штучний"
+},
+"d": {
+"tr": "Doğal değil, insan yapımı.",
+"es": "Hecho por personas, no natural.",
+"pt": "Feito por pessoas, não natural.",
+"de": "Von Menschen gemacht.",
+"ru": "Сделанный людьми, не природный.",
+"uk": "Зроблений людьми, не природний."
+},
+"e": "🤖",
+"c": "everyday"
 }
 ]
