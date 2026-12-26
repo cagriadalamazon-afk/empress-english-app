@@ -13417,5 +13417,3245 @@
 },
 "e": "🎭",
 "c": "clothes"
+},
+{
+"id": "a1-add",
+"w": "add",
+"ipa": "æd",
+"pos": "v",
+"lvl": "A1",
+"def": "To put something together with something else.",
+"ex": "Add some salt to the soup.",
+"m": {
+"tr": "eklemek",
+"es": "añadir",
+"pt": "adicionar",
+"de": "hinzufügen",
+"ru": "добавлять",
+"uk": "додавати"
+},
+"d": {
+"tr": "Bir şeyi başka bir şeyin yanına ya da içine koymak.",
+"es": "Poner una cosa junto a otra o dentro de ella.",
+"pt": "Colocar uma coisa junto de outra ou dentro dela.",
+"de": "Etwas zu etwas anderem tun.",
+"ru": "Класть одно к другому или внутрь.",
+"uk": "Класти одне до іншого або всередину."
+},
+"e": "➕",
+"c": "everyday"
+},
+{
+"id": "a1-ask",
+"w": "ask",
+"ipa": "æsk",
+"pos": "v",
+"lvl": "A1",
+"def": "To say a question to someone.",
+"ex": "Can I ask you something?",
+"m": {
+"tr": "sormak",
+"es": "preguntar",
+"pt": "perguntar",
+"de": "fragen",
+"ru": "спрашивать",
+"uk": "питати"
+},
+"d": {
+"tr": "Birine bir soru yöneltmek.",
+"es": "Hacerle una pregunta a alguien.",
+"pt": "Fazer uma pergunta a alguém.",
+"de": "Jemandem eine Frage stellen.",
+"ru": "Задавать кому-то вопрос.",
+"uk": "Ставити комусь запитання."
+},
+"e": "🙋",
+"c": "everyday"
+},
+{
+"id": "a1-break",
+"w": "break",
+"ipa": "breɪk",
+"pos": "v",
+"lvl": "A1",
+"def": "To make something fall into pieces or stop working.",
+"ex": "Be careful, don't break the glass.",
+"m": {
+"tr": "kırmak",
+"es": "romper",
+"pt": "quebrar",
+"de": "zerbrechen",
+"ru": "ломать",
+"uk": "ламати"
+},
+"d": {
+"tr": "Bir şeyi parçalara ayırmak ya da bozmak.",
+"es": "Hacer que algo se parta o deje de funcionar.",
+"pt": "Fazer algo partir-se ou deixar de funcionar.",
+"de": "Etwas in Stücke gehen lassen oder kaputt machen.",
+"ru": "Делать так, что вещь бьётся или не работает.",
+"uk": "Робити так, що річ б'ється чи не працює."
+},
+"e": "💔",
+"c": "everyday"
+},
+{
+"id": "a1-breathe",
+"w": "breathe",
+"ipa": "brið",
+"pos": "v",
+"lvl": "A1",
+"def": "To take air into your body and let it out.",
+"ex": "Breathe slowly and relax.",
+"m": {
+"tr": "nefes almak",
+"es": "respirar",
+"pt": "respirar",
+"de": "atmen",
+"ru": "дышать",
+"uk": "дихати"
+},
+"d": {
+"tr": "Havayı içine çekip geri vermek.",
+"es": "Tomar aire y soltarlo.",
+"pt": "Puxar o ar para dentro e soltá-lo.",
+"de": "Luft ein- und ausströmen lassen.",
+"ru": "Вдыхать и выдыхать воздух.",
+"uk": "Вдихати й видихати повітря."
+},
+"e": "🌬️",
+"c": "everyday"
+},
+{
+"id": "a1-bring",
+"w": "bring",
+"ipa": "brɪŋ",
+"pos": "v",
+"lvl": "A1",
+"def": "To come to a place with something or someone.",
+"ex": "Please bring your book tomorrow.",
+"m": {
+"tr": "getirmek",
+"es": "traer",
+"pt": "trazer",
+"de": "mitbringen",
+"ru": "приносить",
+"uk": "приносити"
+},
+"d": {
+"tr": "Bir yere bir şeyle ya da biriyle gelmek.",
+"es": "Venir a un lugar con algo o con alguien.",
+"pt": "Vir a um lugar com algo ou alguém.",
+"de": "Mit etwas an einen Ort kommen.",
+"ru": "Приходить куда-то, имея что-то с собой.",
+"uk": "Приходити кудись, маючи щось із собою."
+},
+"e": "🎁",
+"c": "everyday"
+},
+{
+"id": "a1-build",
+"w": "build",
+"ipa": "bɪld",
+"pos": "v",
+"lvl": "A1",
+"def": "To make a house or other big thing from parts.",
+"ex": "They want to build a new school.",
+"m": {
+"tr": "inşa etmek",
+"es": "construir",
+"pt": "construir",
+"de": "bauen",
+"ru": "строить",
+"uk": "будувати"
+},
+"d": {
+"tr": "Parçalardan ev gibi büyük bir şey yapmak.",
+"es": "Hacer una casa u otra cosa grande con piezas.",
+"pt": "Fazer uma casa ou outra coisa grande com peças.",
+"de": "Ein Haus oder etwas Großes errichten.",
+"ru": "Создавать дом или что-то большое из частей.",
+"uk": "Створювати дім або щось велике з частин."
+},
+"e": "🏗️",
+"c": "everyday"
+},
+{
+"id": "a1-celebrate",
+"w": "celebrate",
+"ipa": "ˈsɛl.ə.breɪt",
+"pos": "v",
+"lvl": "A1",
+"def": "To do something fun on a special day.",
+"ex": "We celebrate my birthday at home.",
+"m": {
+"tr": "kutlamak",
+"es": "celebrar",
+"pt": "comemorar",
+"de": "feiern",
+"ru": "праздновать",
+"uk": "святкувати"
+},
+"d": {
+"tr": "Özel bir günde eğlenceli bir şey yapmak.",
+"es": "Hacer algo divertido en un día especial.",
+"pt": "Fazer algo divertido num dia especial.",
+"de": "An einem besonderen Tag etwas Schönes machen.",
+"ru": "Отмечать особый день чем-то весёлым.",
+"uk": "Відзначати особливий день чимось веселим."
+},
+"e": "🎉",
+"c": "everyday"
+},
+{
+"id": "a1-climb",
+"w": "climb",
+"ipa": "klaɪm",
+"pos": "v",
+"lvl": "A1",
+"def": "To go up something using your hands and feet.",
+"ex": "The boy likes to climb trees.",
+"m": {
+"tr": "tırmanmak",
+"es": "escalar",
+"pt": "escalar",
+"de": "klettern",
+"ru": "лазить, взбираться",
+"uk": "лізти, видиратися"
+},
+"d": {
+"tr": "Elleri ve ayakları kullanarak yukarı çıkmak.",
+"es": "Subir usando las manos y los pies.",
+"pt": "Subir usando as mãos e os pés.",
+"de": "Mit Händen und Füßen nach oben steigen.",
+"ru": "Подниматься вверх руками и ногами.",
+"uk": "Підійматися вгору руками й ногами."
+},
+"e": "🧗",
+"c": "everyday"
+},
+{
+"id": "a1-cover",
+"w": "cover",
+"ipa": "ˈkʌv.ər",
+"pos": "v",
+"lvl": "A1",
+"def": "To put something over something else.",
+"ex": "Cover the food with a plate.",
+"m": {
+"tr": "örtmek",
+"es": "cubrir",
+"pt": "cobrir",
+"de": "bedecken",
+"ru": "накрывать",
+"uk": "накривати"
+},
+"d": {
+"tr": "Bir şeyin üstüne başka bir şey koymak.",
+"es": "Poner algo encima de otra cosa.",
+"pt": "Pôr algo por cima de outra coisa.",
+"de": "Etwas über etwas anderes legen.",
+"ru": "Класть что-то поверх другого.",
+"uk": "Класти щось поверх іншого."
+},
+"e": "🛡️",
+"c": "everyday"
+},
+{
+"id": "a1-cry",
+"w": "cry",
+"ipa": "kraɪ",
+"pos": "v",
+"lvl": "A1",
+"def": "To have tears come from your eyes.",
+"ex": "The baby starts to cry at night.",
+"m": {
+"tr": "ağlamak",
+"es": "llorar",
+"pt": "chorar",
+"de": "weinen",
+"ru": "плакать",
+"uk": "плакати"
+},
+"d": {
+"tr": "Gözlerden yaş akmak.",
+"es": "Salir lágrimas de los ojos.",
+"pt": "Sair lágrimas dos olhos.",
+"de": "Tränen in den Augen haben.",
+"ru": "Лить слёзы.",
+"uk": "Лити сльози."
+},
+"e": "😢",
+"c": "everyday"
+},
+{
+"id": "a1-drop",
+"w": "drop",
+"ipa": "drɑp",
+"pos": "v",
+"lvl": "A1",
+"def": "To let something fall by accident.",
+"ex": "Don't drop your phone!",
+"m": {
+"tr": "düşürmek",
+"es": "dejar caer",
+"pt": "deixar cair",
+"de": "fallen lassen",
+"ru": "ронять",
+"uk": "упускати"
+},
+"d": {
+"tr": "Bir şeyi kazara elden kaçırmak.",
+"es": "Hacer que algo se caiga sin querer.",
+"pt": "Fazer algo cair sem querer.",
+"de": "Etwas aus Versehen fallen lassen.",
+"ru": "Нечаянно упускать вещь из рук.",
+"uk": "Ненароком випускати річ із рук."
+},
+"e": "⬇️",
+"c": "everyday"
+},
+{
+"id": "a1-enjoy",
+"w": "enjoy",
+"ipa": "ɪnˈdʒɔɪ",
+"pos": "v",
+"lvl": "A1",
+"def": "To like doing something and have a good time.",
+"ex": "I enjoy reading in the evening.",
+"m": {
+"tr": "keyif almak",
+"es": "disfrutar",
+"pt": "aproveitar, curtir",
+"de": "genießen",
+"ru": "наслаждаться",
+"uk": "насолоджуватися"
+},
+"d": {
+"tr": "Bir şeyi yaparken hoşça vakit geçirmek.",
+"es": "Pasarlo bien haciendo algo.",
+"pt": "Passar bem fazendo algo.",
+"de": "Gern etwas tun und Spaß haben.",
+"ru": "Получать удовольствие от дела.",
+"uk": "Отримувати задоволення від справи."
+},
+"e": "😊",
+"c": "everyday"
+},
+{
+"id": "a1-feed",
+"w": "feed",
+"ipa": "fid",
+"pos": "v",
+"lvl": "A1",
+"def": "To give food to a person or animal.",
+"ex": "I feed the cat every morning.",
+"m": {
+"tr": "beslemek",
+"es": "dar de comer",
+"pt": "alimentar",
+"de": "füttern",
+"ru": "кормить",
+"uk": "годувати"
+},
+"d": {
+"tr": "Bir insana ya da hayvana yemek vermek.",
+"es": "Darle comida a una persona o animal.",
+"pt": "Dar comida a uma pessoa ou animal.",
+"de": "Einem Menschen oder Tier Essen geben.",
+"ru": "Давать еду человеку или животному.",
+"uk": "Давати їжу людині чи тварині."
+},
+"e": "🍼",
+"c": "everyday"
+},
+{
+"id": "a1-feel",
+"w": "feel",
+"ipa": "fil",
+"pos": "v",
+"lvl": "A1",
+"def": "To have a feeling in your body or mind.",
+"ex": "I feel happy today.",
+"m": {
+"tr": "hissetmek",
+"es": "sentir",
+"pt": "sentir",
+"de": "fühlen",
+"ru": "чувствовать",
+"uk": "відчувати"
+},
+"d": {
+"tr": "Bedende ya da içte bir duygu yaşamak.",
+"es": "Tener una sensación en el cuerpo o la mente.",
+"pt": "Ter uma sensação no corpo ou na mente.",
+"de": "Etwas im Körper oder im Herzen spüren.",
+"ru": "Испытывать ощущение в теле или душе.",
+"uk": "Мати відчуття в тілі чи душі."
+},
+"e": "🫶",
+"c": "everyday"
+},
+{
+"id": "a1-fight",
+"w": "fight",
+"ipa": "faɪt",
+"pos": "v",
+"lvl": "A1",
+"def": "To try to hurt someone with your body, or to argue.",
+"ex": "The two brothers often fight.",
+"m": {
+"tr": "kavga etmek",
+"es": "pelear",
+"pt": "brigar",
+"de": "kämpfen, streiten",
+"ru": "драться, ссориться",
+"uk": "битися, сваритися"
+},
+"d": {
+"tr": "Biriyle vuruşmak ya da sert tartışmak.",
+"es": "Golpearse o discutir con alguien.",
+"pt": "Bater-se ou discutir com alguém.",
+"de": "Sich schlagen oder heftig streiten.",
+"ru": "Бить друг друга или сильно спорить.",
+"uk": "Бити одне одного або гостро сперечатися."
+},
+"e": "🥊",
+"c": "everyday"
+},
+{
+"id": "a1-fill",
+"w": "fill",
+"ipa": "fɪl",
+"pos": "v",
+"lvl": "A1",
+"def": "To make something full.",
+"ex": "Fill the bottle with water.",
+"m": {
+"tr": "doldurmak",
+"es": "llenar",
+"pt": "encher",
+"de": "füllen",
+"ru": "наполнять",
+"uk": "наповнювати"
+},
+"d": {
+"tr": "Bir şeyi tamamen dolu hale getirmek.",
+"es": "Hacer que algo quede lleno.",
+"pt": "Deixar algo cheio.",
+"de": "Etwas voll machen.",
+"ru": "Делать что-то полным.",
+"uk": "Робити щось повним."
+},
+"e": "🫗",
+"c": "everyday"
+},
+{
+"id": "a1-find",
+"w": "find",
+"ipa": "faɪnd",
+"pos": "v",
+"lvl": "A1",
+"def": "To see something you were looking for.",
+"ex": "I can't find my keys.",
+"m": {
+"tr": "bulmak",
+"es": "encontrar",
+"pt": "encontrar",
+"de": "finden",
+"ru": "находить",
+"uk": "знаходити"
+},
+"d": {
+"tr": "Aradığın şeyi görmek.",
+"es": "Ver algo que estabas buscando.",
+"pt": "Ver algo que procuravas.",
+"de": "Etwas Gesuchtes entdecken.",
+"ru": "Видеть то, что искал.",
+"uk": "Бачити те, що шукав."
+},
+"e": "🔎",
+"c": "everyday"
+},
+{
+"id": "a1-finish",
+"w": "finish",
+"ipa": "ˈfɪn.ɪʃ",
+"pos": "v",
+"lvl": "A1",
+"def": "To come to the end of doing something.",
+"ex": "I finish work at five.",
+"m": {
+"tr": "bitirmek",
+"es": "terminar",
+"pt": "terminar",
+"de": "beenden",
+"ru": "заканчивать",
+"uk": "закінчувати"
+},
+"d": {
+"tr": "Yaptığın bir işin sonuna gelmek.",
+"es": "Llegar al final de algo que haces.",
+"pt": "Chegar ao fim do que estás a fazer.",
+"de": "Mit etwas zu Ende kommen.",
+"ru": "Доходить до конца дела.",
+"uk": "Доходити до кінця справи."
+},
+"e": "🏁",
+"c": "everyday"
+},
+{
+"id": "a1-get",
+"w": "get",
+"ipa": "ɡɛt",
+"pos": "v",
+"lvl": "A1",
+"def": "To receive or buy something.",
+"ex": "Did you get my message?",
+"m": {
+"tr": "almak, edinmek",
+"es": "recibir, conseguir",
+"pt": "receber, conseguir",
+"de": "bekommen",
+"ru": "получать",
+"uk": "отримувати"
+},
+"d": {
+"tr": "Bir şeye sahip olmak ya da onu elde etmek.",
+"es": "Pasar a tener algo.",
+"pt": "Passar a ter algo.",
+"de": "Etwas erhalten oder kaufen.",
+"ru": "Становиться владельцем чего-то.",
+"uk": "Ставати власником чогось."
+},
+"e": "📥",
+"c": "everyday"
+},
+{
+"id": "a1-give",
+"w": "give",
+"ipa": "ɡɪv",
+"pos": "v",
+"lvl": "A1",
+"def": "To put something in someone's hand or let them have it.",
+"ex": "Can you give me a pen?",
+"m": {
+"tr": "vermek",
+"es": "dar",
+"pt": "dar",
+"de": "geben",
+"ru": "давать",
+"uk": "давати"
+},
+"d": {
+"tr": "Bir şeyi birinin eline koymak ya da ona bırakmak.",
+"es": "Poner algo en manos de alguien.",
+"pt": "Pôr algo nas mãos de alguém.",
+"de": "Jemandem etwas reichen.",
+"ru": "Передавать вещь кому-то в руки.",
+"uk": "Передавати річ комусь у руки."
+},
+"e": "🤲",
+"c": "everyday"
+},
+{
+"id": "a1-greet",
+"w": "greet",
+"ipa": "ɡrit",
+"pos": "v",
+"lvl": "A1",
+"def": "To say hello to someone.",
+"ex": "She likes to greet her neighbors.",
+"m": {
+"tr": "selamlamak",
+"es": "saludar",
+"pt": "cumprimentar",
+"de": "begrüßen",
+"ru": "приветствовать",
+"uk": "вітати"
+},
+"d": {
+"tr": "Birine merhaba demek.",
+"es": "Decir hola a alguien.",
+"pt": "Dizer olá a alguém.",
+"de": "Jemandem Hallo sagen.",
+"ru": "Говорить кому-то «здравствуйте».",
+"uk": "Казати комусь «добрий день»."
+},
+"e": "👋",
+"c": "everyday"
+},
+{
+"id": "a1-guess",
+"w": "guess",
+"ipa": "ɡɛs",
+"pos": "v",
+"lvl": "A1",
+"def": "To give an answer when you are not sure.",
+"ex": "Can you guess my age?",
+"m": {
+"tr": "tahmin etmek",
+"es": "adivinar",
+"pt": "adivinhar",
+"de": "raten",
+"ru": "угадывать",
+"uk": "вгадувати"
+},
+"d": {
+"tr": "Emin olmadan bir cevap söylemek.",
+"es": "Dar una respuesta sin estar seguro.",
+"pt": "Dar uma resposta sem ter certeza.",
+"de": "Eine Antwort sagen, ohne sicher zu sein.",
+"ru": "Отвечать, не будучи уверенным.",
+"uk": "Відповідати, не маючи певності."
+},
+"e": "🤔",
+"c": "everyday"
+},
+{
+"id": "a1-happen",
+"w": "happen",
+"ipa": "ˈhæp.ən",
+"pos": "v",
+"lvl": "A1",
+"def": "To take place, often without a plan.",
+"ex": "What will happen tomorrow?",
+"m": {
+"tr": "olmak, meydana gelmek",
+"es": "pasar, ocurrir",
+"pt": "acontecer",
+"de": "passieren",
+"ru": "случаться",
+"uk": "траплятися"
+},
+"d": {
+"tr": "Planlanmadan bir olayın gerçekleşmesi.",
+"es": "Tener lugar, a menudo sin plan.",
+"pt": "Ter lugar, muitas vezes sem plano.",
+"de": "Geschehen, oft ohne Plan.",
+"ru": "Происходить, часто без плана.",
+"uk": "Відбуватися, часто без плану."
+},
+"e": "⚡",
+"c": "everyday"
+},
+{
+"id": "a1-hear",
+"w": "hear",
+"ipa": "hɪr",
+"pos": "v",
+"lvl": "A1",
+"def": "To notice sounds with your ears.",
+"ex": "I hear music next door.",
+"m": {
+"tr": "duymak",
+"es": "oír",
+"pt": "ouvir",
+"de": "hören",
+"ru": "слышать",
+"uk": "чути"
+},
+"d": {
+"tr": "Sesleri kulakla algılamak.",
+"es": "Notar sonidos con los oídos.",
+"pt": "Perceber sons com os ouvidos.",
+"de": "Töne mit den Ohren wahrnehmen.",
+"ru": "Воспринимать звуки ушами.",
+"uk": "Сприймати звуки вухами."
+},
+"e": "👂",
+"c": "everyday"
+},
+{
+"id": "a1-help",
+"w": "help",
+"ipa": "hɛlp",
+"pos": "v",
+"lvl": "A1",
+"def": "To make something easier for someone.",
+"ex": "Can you help me with this box?",
+"m": {
+"tr": "yardım etmek",
+"es": "ayudar",
+"pt": "ajudar",
+"de": "helfen",
+"ru": "помогать",
+"uk": "допомагати"
+},
+"d": {
+"tr": "Birinin işini kolaylaştırmak.",
+"es": "Hacer algo más fácil para alguien.",
+"pt": "Tornar algo mais fácil para alguém.",
+"de": "Jemandem etwas leichter machen.",
+"ru": "Облегчать кому-то дело.",
+"uk": "Полегшувати комусь справу."
+},
+"e": "🆘",
+"c": "everyday"
+},
+{
+"id": "a1-hide",
+"w": "hide",
+"ipa": "haɪd",
+"pos": "v",
+"lvl": "A1",
+"def": "To put something where no one can see it.",
+"ex": "The kids hide behind the door.",
+"m": {
+"tr": "saklamak, saklanmak",
+"es": "esconder",
+"pt": "esconder",
+"de": "verstecken",
+"ru": "прятать",
+"uk": "ховати"
+},
+"d": {
+"tr": "Bir şeyi kimsenin göremeyeceği yere koymak.",
+"es": "Poner algo donde nadie lo vea.",
+"pt": "Pôr algo onde ninguém o veja.",
+"de": "Etwas an einen geheimen Ort tun.",
+"ru": "Класть туда, где никто не увидит.",
+"uk": "Класти туди, де ніхто не побачить."
+},
+"e": "🙈",
+"c": "everyday"
+},
+{
+"id": "a1-hold",
+"w": "hold",
+"ipa": "hoʊld",
+"pos": "v",
+"lvl": "A1",
+"def": "To have something in your hand or arms.",
+"ex": "Hold my hand when we cross.",
+"m": {
+"tr": "tutmak",
+"es": "sostener",
+"pt": "segurar",
+"de": "halten",
+"ru": "держать",
+"uk": "тримати"
+},
+"d": {
+"tr": "Bir şeyi elde ya da kollarda taşımak.",
+"es": "Tener algo en la mano o en los brazos.",
+"pt": "Ter algo na mão ou nos braços.",
+"de": "Etwas in der Hand oder im Arm haben.",
+"ru": "Иметь что-то в руке или руках.",
+"uk": "Мати щось у руці або руках."
+},
+"e": "✊",
+"c": "everyday"
+},
+{
+"id": "a1-hope",
+"w": "hope",
+"ipa": "hoʊp",
+"pos": "v",
+"lvl": "A1",
+"def": "To want something good to happen.",
+"ex": "I hope you feel better soon.",
+"m": {
+"tr": "umut etmek",
+"es": "esperar (desear)",
+"pt": "esperar (desejar)",
+"de": "hoffen",
+"ru": "надеяться",
+"uk": "сподіватися"
+},
+"d": {
+"tr": "İyi bir şeyin olmasını istemek.",
+"es": "Querer que pase algo bueno.",
+"pt": "Querer que aconteça algo bom.",
+"de": "Wünschen, dass etwas Gutes passiert.",
+"ru": "Желать, чтобы случилось хорошее.",
+"uk": "Бажати, щоб сталося добре."
+},
+"e": "🤞",
+"c": "everyday"
+},
+{
+"id": "a1-introduce",
+"w": "introduce",
+"ipa": "ˌɪn.trəˈdus",
+"pos": "v",
+"lvl": "A1",
+"def": "To tell people each other's names when they first meet.",
+"ex": "Let me introduce my friend Ana.",
+"m": {
+"tr": "tanıştırmak",
+"es": "presentar",
+"pt": "apresentar",
+"de": "vorstellen",
+"ru": "знакомить",
+"uk": "знайомити"
+},
+"d": {
+"tr": "İlk karşılaşmada insanlara birbirlerinin adını söylemek.",
+"es": "Decir a dos personas sus nombres al conocerse.",
+"pt": "Dizer a duas pessoas os nomes quando se conhecem.",
+"de": "Menschen beim ersten Treffen bekannt machen.",
+"ru": "Называть людям имена друг друга при встрече.",
+"uk": "Називати людям імена одне одного при зустрічі."
+},
+"e": "🤝",
+"c": "everyday"
+},
+{
+"id": "a1-join",
+"w": "join",
+"ipa": "dʒɔɪn",
+"pos": "v",
+"lvl": "A1",
+"def": "To become part of a group or go with people.",
+"ex": "Do you want to join our team?",
+"m": {
+"tr": "katılmak",
+"es": "unirse",
+"pt": "juntar-se",
+"de": "beitreten",
+"ru": "присоединяться",
+"uk": "приєднуватися"
+},
+"d": {
+"tr": "Bir gruba dahil olmak ya da insanlarla gitmek.",
+"es": "Pasar a formar parte de un grupo.",
+"pt": "Passar a fazer parte de um grupo.",
+"de": "Teil einer Gruppe werden.",
+"ru": "Становиться частью группы.",
+"uk": "Ставати частиною групи."
+},
+"e": "🧩",
+"c": "everyday"
+},
+{
+"id": "a1-jump",
+"w": "jump",
+"ipa": "dʒʌmp",
+"pos": "v",
+"lvl": "A1",
+"def": "To push yourself up into the air with your legs.",
+"ex": "The dog can jump very high.",
+"m": {
+"tr": "zıplamak",
+"es": "saltar",
+"pt": "pular",
+"de": "springen",
+"ru": "прыгать",
+"uk": "стрибати"
+},
+"d": {
+"tr": "Bacaklarla kendini havaya itmek.",
+"es": "Impulsarse al aire con las piernas.",
+"pt": "Impulsionar-se no ar com as pernas.",
+"de": "Sich mit den Beinen in die Luft drücken.",
+"ru": "Отталкиваться ногами вверх.",
+"uk": "Відштовхуватися ногами вгору."
+},
+"e": "🦘",
+"c": "everyday"
+},
+{
+"id": "a1-keep",
+"w": "keep",
+"ipa": "kip",
+"pos": "v",
+"lvl": "A1",
+"def": "To have something and not give it away.",
+"ex": "You can keep this book.",
+"m": {
+"tr": "saklamak, tutmak",
+"es": "quedarse con",
+"pt": "ficar com",
+"de": "behalten",
+"ru": "оставлять себе",
+"uk": "залишати собі"
+},
+"d": {
+"tr": "Bir şeye sahip olup onu vermemek.",
+"es": "Tener algo y no darlo.",
+"pt": "Ter algo e não o dar.",
+"de": "Etwas haben und nicht weggeben.",
+"ru": "Иметь и не отдавать.",
+"uk": "Мати й не віддавати."
+},
+"e": "🗄️",
+"c": "everyday"
+},
+{
+"id": "a1-kiss",
+"w": "kiss",
+"ipa": "kɪs",
+"pos": "v",
+"lvl": "A1",
+"def": "To touch someone with your lips to show love.",
+"ex": "Kiss your mom goodnight.",
+"m": {
+"tr": "öpmek",
+"es": "besar",
+"pt": "beijar",
+"de": "küssen",
+"ru": "целовать",
+"uk": "цілувати"
+},
+"d": {
+"tr": "Sevgiyi göstermek için dudaklarla dokunmak.",
+"es": "Tocar con los labios para mostrar cariño.",
+"pt": "Tocar com os lábios para mostrar carinho.",
+"de": "Mit den Lippen berühren, um Liebe zu zeigen.",
+"ru": "Касаться губами, показывая любовь.",
+"uk": "Торкатися губами, показуючи любов."
+},
+"e": "💋",
+"c": "everyday"
+},
+{
+"id": "a1-know",
+"w": "know",
+"ipa": "noʊ",
+"pos": "v",
+"lvl": "A1",
+"def": "To have information in your mind.",
+"ex": "I know the answer.",
+"m": {
+"tr": "bilmek",
+"es": "saber",
+"pt": "saber",
+"de": "wissen",
+"ru": "знать",
+"uk": "знати"
+},
+"d": {
+"tr": "Bir bilgiye sahip olmak.",
+"es": "Tener una información en la mente.",
+"pt": "Ter uma informação na mente.",
+"de": "Eine Information im Kopf haben.",
+"ru": "Иметь сведения в голове.",
+"uk": "Мати відомості в голові."
+},
+"e": "🧠",
+"c": "everyday"
+},
+{
+"id": "a1-laugh",
+"w": "laugh",
+"ipa": "læf",
+"pos": "v",
+"lvl": "A1",
+"def": "To make happy sounds when something is funny.",
+"ex": "His jokes make me laugh.",
+"m": {
+"tr": "gülmek",
+"es": "reír",
+"pt": "rir",
+"de": "lachen",
+"ru": "смеяться",
+"uk": "сміятися"
+},
+"d": {
+"tr": "Komik bir şeye neşeli sesler çıkarmak.",
+"es": "Hacer sonidos alegres cuando algo es gracioso.",
+"pt": "Fazer sons alegres quando algo tem graça.",
+"de": "Fröhliche Laute machen, wenn etwas lustig ist.",
+"ru": "Издавать весёлые звуки, когда смешно.",
+"uk": "Видавати веселі звуки, коли смішно."
+},
+"e": "😂",
+"c": "everyday"
+},
+{
+"id": "a1-let",
+"w": "let",
+"ipa": "lɛt",
+"pos": "v",
+"lvl": "A1",
+"def": "To allow someone to do something.",
+"ex": "Let me help you.",
+"m": {
+"tr": "izin vermek, bırakmak",
+"es": "dejar, permitir",
+"pt": "deixar",
+"de": "lassen",
+"ru": "позволять",
+"uk": "дозволяти"
+},
+"d": {
+"tr": "Birinin bir şey yapmasına engel olmamak.",
+"es": "No impedir que alguien haga algo.",
+"pt": "Não impedir alguém de fazer algo.",
+"de": "Jemandem etwas erlauben.",
+"ru": "Не мешать кому-то что-то сделать.",
+"uk": "Не заважати комусь щось зробити."
+},
+"e": "🚪",
+"c": "everyday"
+},
+{
+"id": "a1-like",
+"w": "like",
+"ipa": "laɪk",
+"pos": "v",
+"lvl": "A1",
+"def": "To think something is nice or good.",
+"ex": "I like pizza very much.",
+"m": {
+"tr": "sevmek, hoşlanmak",
+"es": "gustar",
+"pt": "gostar",
+"de": "mögen",
+"ru": "нравиться",
+"uk": "подобатися"
+},
+"d": {
+"tr": "Bir şeyi güzel ya da iyi bulmak.",
+"es": "Pensar que algo es agradable.",
+"pt": "Achar algo agradável ou bom.",
+"de": "Etwas schön oder gut finden.",
+"ru": "Считать что-то приятным.",
+"uk": "Вважати щось приємним."
+},
+"e": "👍",
+"c": "everyday"
+},
+{
+"id": "a1-live",
+"w": "live",
+"ipa": "lɪv",
+"pos": "v",
+"lvl": "A1",
+"def": "To have your home in a place.",
+"ex": "We live in a small town.",
+"m": {
+"tr": "yaşamak, oturmak",
+"es": "vivir",
+"pt": "morar",
+"de": "wohnen",
+"ru": "жить",
+"uk": "жити"
+},
+"d": {
+"tr": "Evinin bir yerde olması.",
+"es": "Tener tu casa en un lugar.",
+"pt": "Ter a tua casa num lugar.",
+"de": "Sein Zuhause an einem Ort haben.",
+"ru": "Иметь где-то свой дом.",
+"uk": "Мати десь свій дім."
+},
+"e": "🏡",
+"c": "everyday"
+},
+{
+"id": "a1-look",
+"w": "look",
+"ipa": "lʊk",
+"pos": "v",
+"lvl": "A1",
+"def": "To turn your eyes to see something.",
+"ex": "Look at the sky!",
+"m": {
+"tr": "bakmak (gözle)",
+"es": "mirar (con los ojos)",
+"pt": "olhar",
+"de": "schauen",
+"ru": "смотреть",
+"uk": "дивитися"
+},
+"d": {
+"tr": "Bir şeyi görmek için gözlerini ona çevirmek.",
+"es": "Dirigir los ojos hacia algo.",
+"pt": "Dirigir os olhos para algo.",
+"de": "Die Augen auf etwas richten.",
+"ru": "Направлять глаза на что-то.",
+"uk": "Спрямовувати очі на щось."
+},
+"e": "👀",
+"c": "everyday"
+},
+{
+"id": "a1-make",
+"w": "make",
+"ipa": "meɪk",
+"pos": "v",
+"lvl": "A1",
+"def": "To create or prepare something.",
+"ex": "Let's make a cake.",
+"m": {
+"tr": "yapmak",
+"es": "hacer",
+"pt": "fazer",
+"de": "machen",
+"ru": "делать",
+"uk": "робити"
+},
+"d": {
+"tr": "Bir şeyi oluşturmak ya da hazırlamak.",
+"es": "Crear o preparar algo.",
+"pt": "Criar ou preparar algo.",
+"de": "Etwas herstellen oder zubereiten.",
+"ru": "Создавать или готовить что-то.",
+"uk": "Створювати або готувати щось."
+},
+"e": "🛠️",
+"c": "everyday"
+},
+{
+"id": "a1-mean",
+"w": "mean",
+"ipa": "min",
+"pos": "v",
+"lvl": "A1",
+"def": "To have a meaning, or to want to say something.",
+"ex": "What does this word mean?",
+"m": {
+"tr": "anlamına gelmek",
+"es": "significar",
+"pt": "significar",
+"de": "bedeuten",
+"ru": "означать",
+"uk": "означати"
+},
+"d": {
+"tr": "Bir sözün belli bir anlamı olması.",
+"es": "Tener un sentido una palabra.",
+"pt": "Ter um sentido uma palavra.",
+"de": "Einen Sinn haben.",
+"ru": "Иметь определённый смысл.",
+"uk": "Мати певний сенс."
+},
+"e": "💭",
+"c": "everyday"
+},
+{
+"id": "a1-meet",
+"w": "meet",
+"ipa": "mit",
+"pos": "v",
+"lvl": "A1",
+"def": "To see and talk to someone, by plan or by chance.",
+"ex": "Let's meet at the café.",
+"m": {
+"tr": "buluşmak, tanışmak",
+"es": "quedar, conocer",
+"pt": "encontrar-se",
+"de": "treffen",
+"ru": "встречаться",
+"uk": "зустрічатися"
+},
+"d": {
+"tr": "Biriyle planlı ya da tesadüfen bir araya gelmek.",
+"es": "Verse con alguien con o sin plan.",
+"pt": "Ver alguém com ou sem plano.",
+"de": "Jemanden sehen und sprechen.",
+"ru": "Видеться с кем-то.",
+"uk": "Бачитися з кимось."
+},
+"e": "🤗",
+"c": "everyday"
+},
+{
+"id": "a1-move",
+"w": "move",
+"ipa": "muv",
+"pos": "v",
+"lvl": "A1",
+"def": "To go to a new place, or change position.",
+"ex": "We move to a new house next month.",
+"m": {
+"tr": "taşınmak, hareket etmek",
+"es": "mudarse, mover",
+"pt": "mudar-se, mover",
+"de": "umziehen, bewegen",
+"ru": "переезжать, двигать",
+"uk": "переїжджати, рухати"
+},
+"d": {
+"tr": "Yeni bir yere geçmek ya da yer değiştirmek.",
+"es": "Ir a un sitio nuevo o cambiar de posición.",
+"pt": "Ir para um lugar novo ou mudar de posição.",
+"de": "An einen neuen Ort gehen.",
+"ru": "Менять место или положение.",
+"uk": "Змінювати місце чи положення."
+},
+"e": "📦",
+"c": "everyday"
+},
+{
+"id": "a1-play",
+"w": "play",
+"ipa": "pleɪ",
+"pos": "v",
+"lvl": "A1",
+"def": "To do something for fun, like a game or sport.",
+"ex": "The children play in the park.",
+"m": {
+"tr": "oynamak",
+"es": "jugar",
+"pt": "brincar, jogar",
+"de": "spielen",
+"ru": "играть",
+"uk": "грати"
+},
+"d": {
+"tr": "Eğlence için oyun ya da spor yapmak.",
+"es": "Hacer algo por diversión, como un juego.",
+"pt": "Fazer algo por diversão, como um jogo.",
+"de": "Zum Spaß etwas tun, etwa ein Spiel.",
+"ru": "Заниматься игрой ради удовольствия.",
+"uk": "Займатися грою заради розваги."
+},
+"e": "🎮",
+"c": "everyday"
+},
+{
+"id": "a1-pray",
+"w": "pray",
+"ipa": "preɪ",
+"pos": "v",
+"lvl": "A1",
+"def": "To speak to God.",
+"ex": "My grandmother likes to pray every day.",
+"m": {
+"tr": "dua etmek",
+"es": "rezar",
+"pt": "rezar",
+"de": "beten",
+"ru": "молиться",
+"uk": "молитися"
+},
+"d": {
+"tr": "Tanrı ile konuşmak.",
+"es": "Hablar con Dios.",
+"pt": "Falar com Deus.",
+"de": "Mit Gott sprechen.",
+"ru": "Обращаться к Богу.",
+"uk": "Звертатися до Бога."
+},
+"e": "🙏",
+"c": "everyday"
+},
+{
+"id": "a1-push",
+"w": "push",
+"ipa": "pʊʃ",
+"pos": "v",
+"lvl": "A1",
+"def": "To use force to move something away from you.",
+"ex": "Push the door to open it.",
+"m": {
+"tr": "itmek",
+"es": "empujar",
+"pt": "empurrar",
+"de": "drücken, schieben",
+"ru": "толкать",
+"uk": "штовхати"
+},
+"d": {
+"tr": "Bir şeyi kuvvetle kendinden uzağa hareket ettirmek.",
+"es": "Mover algo con fuerza lejos de ti.",
+"pt": "Mover algo com força para longe de ti.",
+"de": "Etwas mit Kraft von sich weg bewegen.",
+"ru": "С силой двигать от себя.",
+"uk": "Із силою рухати від себе."
+},
+"e": "👐",
+"c": "everyday"
+},
+{
+"id": "a1-put",
+"w": "put",
+"ipa": "pʊt",
+"pos": "v",
+"lvl": "A1",
+"def": "To move something to a place.",
+"ex": "Put your bag on the chair.",
+"m": {
+"tr": "koymak",
+"es": "poner",
+"pt": "pôr, colocar",
+"de": "legen, stellen",
+"ru": "помещать, класть",
+"uk": "поміщати, класти"
+},
+"d": {
+"tr": "Bir şeyi bir yere yerleştirmek.",
+"es": "Llevar algo a un lugar y dejarlo.",
+"pt": "Levar algo a um lugar e deixá-lo.",
+"de": "Etwas an einen Platz bringen.",
+"ru": "Помещать вещь в какое-то место.",
+"uk": "Поміщати річ у якесь місце."
+},
+"e": "📍",
+"c": "everyday"
+},
+{
+"id": "a1-repeat",
+"w": "repeat",
+"ipa": "rɪˈpit",
+"pos": "v",
+"lvl": "A1",
+"def": "To say or do something again.",
+"ex": "Can you repeat that, please?",
+"m": {
+"tr": "tekrarlamak",
+"es": "repetir",
+"pt": "repetir",
+"de": "wiederholen",
+"ru": "повторять",
+"uk": "повторювати"
+},
+"d": {
+"tr": "Bir şeyi bir kez daha söylemek ya da yapmak.",
+"es": "Decir o hacer algo otra vez.",
+"pt": "Dizer ou fazer algo outra vez.",
+"de": "Etwas noch einmal sagen oder tun.",
+"ru": "Говорить или делать ещё раз.",
+"uk": "Казати чи робити ще раз."
+},
+"e": "🔁",
+"c": "everyday"
+},
+{
+"id": "a1-say",
+"w": "say",
+"ipa": "seɪ",
+"pos": "v",
+"lvl": "A1",
+"def": "To speak words.",
+"ex": "What did you say?",
+"m": {
+"tr": "demek",
+"es": "decir",
+"pt": "dizer",
+"de": "sagen",
+"ru": "говорить, сказать",
+"uk": "казати"
+},
+"d": {
+"tr": "Kelimeleri sesli söylemek.",
+"es": "Pronunciar palabras.",
+"pt": "Pronunciar palavras.",
+"de": "Wörter aussprechen.",
+"ru": "Произносить слова.",
+"uk": "Вимовляти слова."
+},
+"e": "🗨️",
+"c": "everyday"
+},
+{
+"id": "a1-show",
+"w": "show",
+"ipa": "ʃoʊ",
+"pos": "v",
+"lvl": "A1",
+"def": "To let someone see something.",
+"ex": "Show me your new phone.",
+"m": {
+"tr": "göstermek",
+"es": "mostrar",
+"pt": "mostrar",
+"de": "zeigen",
+"ru": "показывать",
+"uk": "показувати"
+},
+"d": {
+"tr": "Birinin bir şeyi görmesini sağlamak.",
+"es": "Hacer que alguien vea algo.",
+"pt": "Fazer alguém ver algo.",
+"de": "Jemanden etwas sehen lassen.",
+"ru": "Давать кому-то увидеть.",
+"uk": "Давати комусь побачити."
+},
+"e": "🖼️",
+"c": "everyday"
+},
+{
+"id": "a1-sit",
+"w": "sit",
+"ipa": "sɪt",
+"pos": "v",
+"lvl": "A1",
+"def": "To rest on a chair or the floor.",
+"ex": "Please sit here.",
+"m": {
+"tr": "oturmak (sandalyeye)",
+"es": "sentarse",
+"pt": "sentar-se",
+"de": "sitzen, sich setzen",
+"ru": "сидеть, садиться",
+"uk": "сидіти, сідати"
+},
+"d": {
+"tr": "Sandalyede ya da yerde dinlenir şekilde durmak.",
+"es": "Descansar sobre una silla o el suelo.",
+"pt": "Descansar numa cadeira ou no chão.",
+"de": "Auf einem Stuhl oder dem Boden ruhen.",
+"ru": "Находиться на стуле или полу.",
+"uk": "Перебувати на стільці чи підлозі."
+},
+"e": "🪑",
+"c": "everyday"
+},
+{
+"id": "a1-smile",
+"w": "smile",
+"ipa": "smaɪl",
+"pos": "v",
+"lvl": "A1",
+"def": "To make your mouth curve up because you are happy.",
+"ex": "Smile for the photo!",
+"m": {
+"tr": "gülümsemek",
+"es": "sonreír",
+"pt": "sorrir",
+"de": "lächeln",
+"ru": "улыбаться",
+"uk": "усміхатися"
+},
+"d": {
+"tr": "Mutluluktan ağzını yukarı doğru kıvırmak.",
+"es": "Curvar la boca hacia arriba por alegría.",
+"pt": "Curvar a boca para cima por alegria.",
+"de": "Vor Freude den Mund nach oben ziehen.",
+"ru": "Растягивать губы от радости.",
+"uk": "Розтягувати губи від радості."
+},
+"e": "😃",
+"c": "everyday"
+},
+{
+"id": "a1-stand",
+"w": "stand",
+"ipa": "stænd",
+"pos": "v",
+"lvl": "A1",
+"def": "To be on your feet.",
+"ex": "Please stand in line.",
+"m": {
+"tr": "ayakta durmak",
+"es": "estar de pie",
+"pt": "estar de pé",
+"de": "stehen",
+"ru": "стоять",
+"uk": "стояти"
+},
+"d": {
+"tr": "Ayaklarının üzerinde olmak.",
+"es": "Estar sobre los pies.",
+"pt": "Estar sobre os pés.",
+"de": "Auf den Füßen sein.",
+"ru": "Находиться на ногах.",
+"uk": "Перебувати на ногах."
+},
+"e": "🧍",
+"c": "everyday"
+},
+{
+"id": "a1-start",
+"w": "start",
+"ipa": "stɑrt",
+"pos": "v",
+"lvl": "A1",
+"def": "To begin doing something.",
+"ex": "The class starts at nine.",
+"m": {
+"tr": "başlamak",
+"es": "empezar",
+"pt": "começar",
+"de": "anfangen",
+"ru": "начинать",
+"uk": "починати"
+},
+"d": {
+"tr": "Bir şeyi yapmaya girişmek.",
+"es": "Ponerse a hacer algo.",
+"pt": "Pôr-se a fazer algo.",
+"de": "Mit etwas beginnen.",
+"ru": "Приступать к делу.",
+"uk": "Братися до справи."
+},
+"e": "▶️",
+"c": "everyday"
+},
+{
+"id": "a1-stay",
+"w": "stay",
+"ipa": "steɪ",
+"pos": "v",
+"lvl": "A1",
+"def": "To not leave a place.",
+"ex": "Stay here, I'll be back.",
+"m": {
+"tr": "kalmak",
+"es": "quedarse",
+"pt": "ficar",
+"de": "bleiben",
+"ru": "оставаться",
+"uk": "залишатися"
+},
+"d": {
+"tr": "Bir yerden ayrılmamak.",
+"es": "No irse de un lugar.",
+"pt": "Não sair de um lugar.",
+"de": "Einen Ort nicht verlassen.",
+"ru": "Не уходить с места.",
+"uk": "Не йти з місця."
+},
+"e": "🛌",
+"c": "everyday"
+},
+{
+"id": "a1-step",
+"w": "step",
+"ipa": "stɛp",
+"pos": "v",
+"lvl": "A1",
+"def": "To move one foot forward or back.",
+"ex": "Step back from the door.",
+"m": {
+"tr": "adım atmak",
+"es": "dar un paso",
+"pt": "dar um passo",
+"de": "treten",
+"ru": "шагать",
+"uk": "ступати"
+},
+"d": {
+"tr": "Bir ayağı öne ya da arkaya hareket ettirmek.",
+"es": "Mover un pie hacia delante o atrás.",
+"pt": "Mover um pé para a frente ou para trás.",
+"de": "Einen Fuß vor oder zurück setzen.",
+"ru": "Переставлять ногу вперёд или назад.",
+"uk": "Переставляти ногу вперед чи назад."
+},
+"e": "👣",
+"c": "everyday"
+},
+{
+"id": "a1-stop",
+"w": "stop",
+"ipa": "stɑp",
+"pos": "v",
+"lvl": "A1",
+"def": "To not move or not do something any more.",
+"ex": "Stop the car here.",
+"m": {
+"tr": "durmak, durdurmak",
+"es": "parar",
+"pt": "parar",
+"de": "anhalten",
+"ru": "останавливать",
+"uk": "зупиняти"
+},
+"d": {
+"tr": "Hareketi ya da bir işi kesmek.",
+"es": "Dejar de moverse o de hacer algo.",
+"pt": "Deixar de se mover ou de fazer algo.",
+"de": "Mit einer Bewegung aufhören.",
+"ru": "Прекращать движение или дело.",
+"uk": "Припиняти рух чи справу."
+},
+"e": "🛑",
+"c": "everyday"
+},
+{
+"id": "a1-take",
+"w": "take",
+"ipa": "teɪk",
+"pos": "v",
+"lvl": "A1",
+"def": "To get something into your hands, or carry it with you.",
+"ex": "Take an umbrella with you.",
+"m": {
+"tr": "almak, götürmek",
+"es": "tomar, llevar",
+"pt": "levar, pegar",
+"de": "nehmen",
+"ru": "брать",
+"uk": "брати"
+},
+"d": {
+"tr": "Bir şeyi eline alıp yanında götürmek.",
+"es": "Coger algo con las manos o llevarlo contigo.",
+"pt": "Pegar algo com as mãos ou levá-lo contigo.",
+"de": "Etwas in die Hand nehmen oder mitführen.",
+"ru": "Брать в руки или с собой.",
+"uk": "Брати в руки або з собою."
+},
+"e": "✋",
+"c": "everyday"
+},
+{
+"id": "a1-talk",
+"w": "talk",
+"ipa": "tɔk",
+"pos": "v",
+"lvl": "A1",
+"def": "To say things to someone.",
+"ex": "We talk on the phone every day.",
+"m": {
+"tr": "sohbet etmek, konuşmak",
+"es": "charlar, hablar",
+"pt": "conversar",
+"de": "reden",
+"ru": "разговаривать",
+"uk": "розмовляти"
+},
+"d": {
+"tr": "Biriyle sözlü iletişim kurmak.",
+"es": "Comunicarse con alguien con palabras.",
+"pt": "Comunicar com alguém por palavras.",
+"de": "Mit jemandem Worte wechseln.",
+"ru": "Общаться словами с кем-то.",
+"uk": "Спілкуватися словами з кимось."
+},
+"e": "🗣️",
+"c": "everyday"
+},
+{
+"id": "a1-teach",
+"w": "teach",
+"ipa": "titʃ",
+"pos": "v",
+"lvl": "A1",
+"def": "To help someone learn something.",
+"ex": "She can teach you to swim.",
+"m": {
+"tr": "öğretmek",
+"es": "enseñar",
+"pt": "ensinar",
+"de": "beibringen, lehren",
+"ru": "учить (кого-то)",
+"uk": "навчати"
+},
+"d": {
+"tr": "Birinin bir şeyi öğrenmesine yardım etmek.",
+"es": "Ayudar a alguien a aprender algo.",
+"pt": "Ajudar alguém a aprender algo.",
+"de": "Jemandem helfen, etwas zu lernen.",
+"ru": "Помогать кому-то освоить что-то.",
+"uk": "Допомагати комусь опанувати щось."
+},
+"e": "👩‍🏫",
+"c": "everyday"
+},
+{
+"id": "a1-tell",
+"w": "tell",
+"ipa": "tɛl",
+"pos": "v",
+"lvl": "A1",
+"def": "To give information to someone by speaking.",
+"ex": "Tell me about your day.",
+"m": {
+"tr": "anlatmak",
+"es": "contar (algo), decir",
+"pt": "contar (algo), dizer",
+"de": "erzählen",
+"ru": "рассказывать",
+"uk": "розповідати"
+},
+"d": {
+"tr": "Birine konuşarak bilgi vermek.",
+"es": "Dar información a alguien hablando.",
+"pt": "Dar informação a alguém falando.",
+"de": "Jemandem etwas mitteilen.",
+"ru": "Сообщать что-то устно.",
+"uk": "Повідомляти щось усно."
+},
+"e": "📢",
+"c": "everyday"
+},
+{
+"id": "a1-thank",
+"w": "thank",
+"ipa": "θæŋk",
+"pos": "v",
+"lvl": "A1",
+"def": "To say you are happy about what someone did for you.",
+"ex": "I want to thank you for your help.",
+"m": {
+"tr": "teşekkür etmek",
+"es": "agradecer",
+"pt": "agradecer",
+"de": "danken",
+"ru": "благодарить",
+"uk": "дякувати"
+},
+"d": {
+"tr": "Birine yaptığı şey için memnuniyetini söylemek.",
+"es": "Decir a alguien que valoras lo que hizo.",
+"pt": "Dizer a alguém que valorizas o que fez.",
+"de": "Jemandem für etwas Dank sagen.",
+"ru": "Выражать признательность кому-то.",
+"uk": "Висловлювати вдячність комусь."
+},
+"e": "🙏",
+"c": "everyday"
+},
+{
+"id": "a1-think",
+"w": "think",
+"ipa": "θɪŋk",
+"pos": "v",
+"lvl": "A1",
+"def": "To use your mind, or to have an opinion.",
+"ex": "I think it will rain.",
+"m": {
+"tr": "düşünmek",
+"es": "pensar",
+"pt": "pensar",
+"de": "denken",
+"ru": "думать",
+"uk": "думати"
+},
+"d": {
+"tr": "Zihnini kullanmak ya da bir fikre sahip olmak.",
+"es": "Usar la mente o tener una opinión.",
+"pt": "Usar a mente ou ter uma opinião.",
+"de": "Den Kopf benutzen oder eine Meinung haben.",
+"ru": "Работать головой или иметь мнение.",
+"uk": "Працювати головою чи мати думку."
+},
+"e": "💡",
+"c": "everyday"
+},
+{
+"id": "a1-turn",
+"w": "turn",
+"ipa": "tɜrn",
+"pos": "v",
+"lvl": "A1",
+"def": "To move to face a new direction.",
+"ex": "Turn left at the bank.",
+"m": {
+"tr": "dönmek",
+"es": "girar",
+"pt": "virar",
+"de": "abbiegen, drehen",
+"ru": "поворачивать",
+"uk": "повертати"
+},
+"d": {
+"tr": "Yeni bir yöne doğru hareket etmek.",
+"es": "Moverse hacia otra dirección.",
+"pt": "Mover-se para outra direção.",
+"de": "Sich in eine neue Richtung bewegen.",
+"ru": "Менять направление движения.",
+"uk": "Змінювати напрямок руху."
+},
+"e": "↪️",
+"c": "everyday"
+},
+{
+"id": "a1-use",
+"w": "use",
+"ipa": "juz",
+"pos": "v",
+"lvl": "A1",
+"def": "To do something with a thing for a purpose.",
+"ex": "Can I use your pen?",
+"m": {
+"tr": "kullanmak",
+"es": "usar",
+"pt": "usar",
+"de": "benutzen",
+"ru": "использовать",
+"uk": "використовувати"
+},
+"d": {
+"tr": "Bir şeyi bir amaç için işe koşmak.",
+"es": "Servirse de algo para un fin.",
+"pt": "Servir-se de algo para um fim.",
+"de": "Etwas für einen Zweck nehmen.",
+"ru": "Применять вещь для цели.",
+"uk": "Застосовувати річ для мети."
+},
+"e": "🔧",
+"c": "everyday"
+},
+{
+"id": "a1-want",
+"w": "want",
+"ipa": "wɑnt",
+"pos": "v",
+"lvl": "A1",
+"def": "To wish to have or do something.",
+"ex": "I want a glass of water.",
+"m": {
+"tr": "istemek",
+"es": "querer",
+"pt": "querer",
+"de": "wollen",
+"ru": "хотеть",
+"uk": "хотіти"
+},
+"d": {
+"tr": "Bir şeye sahip olmayı ya da yapmayı dilemek.",
+"es": "Desear tener o hacer algo.",
+"pt": "Desejar ter ou fazer algo.",
+"de": "Etwas haben oder tun möchten.",
+"ru": "Желать иметь или делать.",
+"uk": "Бажати мати чи робити."
+},
+"e": "🙏",
+"c": "everyday"
+},
+{
+"id": "a1-wash",
+"w": "wash",
+"ipa": "wɑʃ",
+"pos": "v",
+"lvl": "A1",
+"def": "To clean something with water.",
+"ex": "Wash your hands before dinner.",
+"m": {
+"tr": "yıkamak",
+"es": "lavar",
+"pt": "lavar",
+"de": "waschen",
+"ru": "мыть",
+"uk": "мити"
+},
+"d": {
+"tr": "Bir şeyi suyla temizlemek.",
+"es": "Limpiar algo con agua.",
+"pt": "Limpar algo com água.",
+"de": "Etwas mit Wasser sauber machen.",
+"ru": "Чистить водой.",
+"uk": "Чистити водою."
+},
+"e": "🧼",
+"c": "everyday"
+},
+{
+"id": "a1-wish",
+"w": "wish",
+"ipa": "wɪʃ",
+"pos": "v",
+"lvl": "A1",
+"def": "To want something that may not happen.",
+"ex": "I wish I could fly.",
+"m": {
+"tr": "dilemek",
+"es": "desear",
+"pt": "desejar",
+"de": "sich wünschen",
+"ru": "желать",
+"uk": "бажати"
+},
+"d": {
+"tr": "Olması zor bir şeyi istemek.",
+"es": "Querer algo que quizá no pase.",
+"pt": "Querer algo que talvez não aconteça.",
+"de": "Etwas wollen, das vielleicht nicht passiert.",
+"ru": "Хотеть того, что может не сбыться.",
+"uk": "Хотіти того, що може не збутися."
+},
+"e": "🌠",
+"c": "everyday"
+},
+{
+"id": "a1-worry",
+"w": "worry",
+"ipa": "ˈwɜr.i",
+"pos": "v",
+"lvl": "A1",
+"def": "To think about problems and feel afraid.",
+"ex": "Don't worry, it's OK.",
+"m": {
+"tr": "endişelenmek",
+"es": "preocuparse",
+"pt": "preocupar-se",
+"de": "sich Sorgen machen",
+"ru": "волноваться",
+"uk": "хвилюватися"
+},
+"d": {
+"tr": "Sorunları düşünüp kaygı duymak.",
+"es": "Pensar en problemas y sentir miedo.",
+"pt": "Pensar em problemas e sentir medo.",
+"de": "An Probleme denken und Angst haben.",
+"ru": "Думать о проблемах и тревожиться.",
+"uk": "Думати про проблеми й тривожитися."
+},
+"e": "😟",
+"c": "everyday"
+},
+{
+"id": "a1-alone",
+"w": "alone",
+"ipa": "əˈloʊn",
+"pos": "adj",
+"lvl": "A1",
+"def": "Without other people.",
+"ex": "She lives alone.",
+"m": {
+"tr": "yalnız (tek başına)",
+"es": "solo",
+"pt": "sozinho",
+"de": "allein",
+"ru": "один (без других)",
+"uk": "сам (без інших)"
+},
+"d": {
+"tr": "Yanında başka kimse olmadan.",
+"es": "Sin otras personas.",
+"pt": "Sem outras pessoas.",
+"de": "Ohne andere Menschen.",
+"ru": "Без других людей.",
+"uk": "Без інших людей."
+},
+"e": "🧍",
+"c": "everyday"
+},
+{
+"id": "a1-awake",
+"w": "awake",
+"ipa": "əˈweɪk",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not sleeping.",
+"ex": "Are you still awake?",
+"m": {
+"tr": "uyanık",
+"es": "despierto",
+"pt": "acordado",
+"de": "wach",
+"ru": "не спящий",
+"uk": "не сплячий"
+},
+"d": {
+"tr": "Uyumayan durumda.",
+"es": "Que no está durmiendo.",
+"pt": "Que não está a dormir.",
+"de": "Nicht am Schlafen.",
+"ru": "Тот, кто не спит.",
+"uk": "Той, хто не спить."
+},
+"e": "👁️",
+"c": "everyday"
+},
+{
+"id": "a1-best",
+"w": "best",
+"ipa": "bɛst",
+"pos": "adj",
+"lvl": "A1",
+"def": "Better than all the others.",
+"ex": "You are my best friend.",
+"m": {
+"tr": "en iyi",
+"es": "mejor (de todos)",
+"pt": "melhor (de todos)",
+"de": "beste",
+"ru": "лучший",
+"uk": "найкращий"
+},
+"d": {
+"tr": "Diğerlerinin hepsinden daha iyi.",
+"es": "Más bueno que todos los demás.",
+"pt": "Mais bom do que todos os outros.",
+"de": "Besser als alle anderen.",
+"ru": "Лучше всех остальных.",
+"uk": "Кращий за всіх інших."
+},
+"e": "🏆",
+"c": "everyday"
+},
+{
+"id": "a1-better",
+"w": "better",
+"ipa": "ˈbɛt.ər",
+"pos": "adj",
+"lvl": "A1",
+"def": "More good than something else.",
+"ex": "This phone is better than my old one.",
+"m": {
+"tr": "daha iyi",
+"es": "mejor",
+"pt": "melhor",
+"de": "besser",
+"ru": "лучше",
+"uk": "кращий"
+},
+"d": {
+"tr": "Başka bir şeyden daha iyi.",
+"es": "Más bueno que otra cosa.",
+"pt": "Mais bom do que outra coisa.",
+"de": "Mehr gut als etwas anderes.",
+"ru": "Более хороший, чем другое.",
+"uk": "Більш добрий, ніж інше."
+},
+"e": "📈",
+"c": "everyday"
+},
+{
+"id": "a1-boring",
+"w": "boring",
+"ipa": "ˈbɔr.ɪŋ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not interesting.",
+"ex": "The movie was boring.",
+"m": {
+"tr": "sıkıcı",
+"es": "aburrido",
+"pt": "chato",
+"de": "langweilig",
+"ru": "скучный",
+"uk": "нудний"
+},
+"d": {
+"tr": "İlgi çekici olmayan.",
+"es": "Que no tiene interés.",
+"pt": "Que não tem interesse.",
+"de": "Nicht interessant.",
+"ru": "Неинтересный.",
+"uk": "Нецікавий."
+},
+"e": "🥱",
+"c": "everyday"
+},
+{
+"id": "a1-clever",
+"w": "clever",
+"ipa": "ˈklɛv.ər",
+"pos": "adj",
+"lvl": "A1",
+"def": "Quick to learn and understand.",
+"ex": "My sister is very clever.",
+"m": {
+"tr": "zeki",
+"es": "listo",
+"pt": "esperto",
+"de": "klug",
+"ru": "умный",
+"uk": "розумний"
+},
+"d": {
+"tr": "Çabuk öğrenen ve anlayan.",
+"es": "Que aprende y entiende rápido.",
+"pt": "Que aprende e entende depressa.",
+"de": "Lernt und versteht schnell.",
+"ru": "Быстро учится и понимает.",
+"uk": "Швидко вчиться й розуміє."
+},
+"e": "🦉",
+"c": "everyday"
+},
+{
+"id": "a1-correct",
+"w": "correct",
+"ipa": "kəˈrɛkt",
+"pos": "adj",
+"lvl": "A1",
+"def": "With no mistakes.",
+"ex": "Your answer is correct.",
+"m": {
+"tr": "doğru (hatasız)",
+"es": "correcto",
+"pt": "correto",
+"de": "richtig",
+"ru": "правильный",
+"uk": "правильний"
+},
+"d": {
+"tr": "Hiç hata içermeyen.",
+"es": "Sin ningún error.",
+"pt": "Sem nenhum erro.",
+"de": "Ohne Fehler.",
+"ru": "Без ошибок.",
+"uk": "Без помилок."
+},
+"e": "✔️",
+"c": "everyday"
+},
+{
+"id": "a1-cute",
+"w": "cute",
+"ipa": "kjut",
+"pos": "adj",
+"lvl": "A1",
+"def": "Small and nice to look at.",
+"ex": "What a cute puppy!",
+"m": {
+"tr": "sevimli",
+"es": "mono",
+"pt": "fofo",
+"de": "süß",
+"ru": "милый",
+"uk": "милий"
+},
+"d": {
+"tr": "Küçük ve bakması hoş.",
+"es": "Pequeño y agradable de ver.",
+"pt": "Pequeno e agradável de ver.",
+"de": "Klein und schön anzusehen.",
+"ru": "Маленький и приятный на вид.",
+"uk": "Маленький і приємний на вигляд."
+},
+"e": "🐣",
+"c": "everyday"
+},
+{
+"id": "a1-delicious",
+"w": "delicious",
+"ipa": "dɪˈlɪʃ.əs",
+"pos": "adj",
+"lvl": "A1",
+"def": "Tasting very good.",
+"ex": "This soup is delicious.",
+"m": {
+"tr": "lezzetli",
+"es": "delicioso",
+"pt": "delicioso",
+"de": "lecker",
+"ru": "вкусный",
+"uk": "смачний"
+},
+"d": {
+"tr": "Tadı çok güzel olan.",
+"es": "Que sabe muy bien.",
+"pt": "Que sabe muito bem.",
+"de": "Schmeckt sehr gut.",
+"ru": "Очень приятный на вкус.",
+"uk": "Дуже приємний на смак."
+},
+"e": "😋",
+"c": "everyday"
+},
+{
+"id": "a1-different",
+"w": "different",
+"ipa": "ˈdɪf.ər.ənt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not the same.",
+"ex": "We have different ideas.",
+"m": {
+"tr": "farklı",
+"es": "diferente",
+"pt": "diferente",
+"de": "anders",
+"ru": "разный, другой",
+"uk": "різний, інший"
+},
+"d": {
+"tr": "Aynı olmayan.",
+"es": "Que no es igual.",
+"pt": "Que não é igual.",
+"de": "Nicht gleich.",
+"ru": "Не одинаковый.",
+"uk": "Не однаковий."
+},
+"e": "🔀",
+"c": "everyday"
+},
+{
+"id": "a1-excellent",
+"w": "excellent",
+"ipa": "ˈɛk.sə.lənt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Very, very good.",
+"ex": "You did an excellent job.",
+"m": {
+"tr": "mükemmel",
+"es": "excelente",
+"pt": "excelente",
+"de": "ausgezeichnet",
+"ru": "отличный",
+"uk": "відмінний"
+},
+"d": {
+"tr": "Son derece iyi.",
+"es": "Buenísimo.",
+"pt": "Muitíssimo bom.",
+"de": "Sehr, sehr gut.",
+"ru": "Очень-очень хороший.",
+"uk": "Дуже-дуже добрий."
+},
+"e": "🌟",
+"c": "everyday"
+},
+{
+"id": "a1-exciting",
+"w": "exciting",
+"ipa": "ɪkˈsaɪ.tɪŋ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Making you feel very happy and full of energy.",
+"ex": "The game was exciting.",
+"m": {
+"tr": "heyecan verici",
+"es": "emocionante",
+"pt": "emocionante",
+"de": "spannend",
+"ru": "захватывающий",
+"uk": "захопливий"
+},
+"d": {
+"tr": "İnsanı coşkulu ve enerjik hissettiren.",
+"es": "Que te llena de alegría y energía.",
+"pt": "Que te enche de alegria e energia.",
+"de": "Macht einen froh und voller Energie.",
+"ru": "Вызывающий восторг и прилив сил.",
+"uk": "Що викликає захват і приплив сил."
+},
+"e": "🎢",
+"c": "everyday"
+},
+{
+"id": "a1-fair",
+"w": "fair",
+"ipa": "fɛr",
+"pos": "adj",
+"lvl": "A1",
+"def": "Treating everyone the same way.",
+"ex": "That's not fair!",
+"m": {
+"tr": "adil",
+"es": "justo",
+"pt": "justo",
+"de": "fair, gerecht",
+"ru": "честный, справедливый",
+"uk": "справедливий"
+},
+"d": {
+"tr": "Herkese aynı şekilde davranan.",
+"es": "Que trata igual a todos.",
+"pt": "Que trata todos da mesma forma.",
+"de": "Behandelt alle gleich.",
+"ru": "Одинаково относящийся ко всем.",
+"uk": "Однаково ставиться до всіх."
+},
+"e": "⚖️",
+"c": "everyday"
+},
+{
+"id": "a1-false",
+"w": "false",
+"ipa": "fɔls",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not true.",
+"ex": "Is the sentence true or false?",
+"m": {
+"tr": "yanlış (doğru olmayan)",
+"es": "falso",
+"pt": "falso",
+"de": "falsch",
+"ru": "ложный, неверный",
+"uk": "хибний"
+},
+"d": {
+"tr": "Gerçeğe uymayan.",
+"es": "Que no es verdad.",
+"pt": "Que não é verdade.",
+"de": "Nicht wahr.",
+"ru": "Не соответствующий правде.",
+"uk": "Що не відповідає правді."
+},
+"e": "❌",
+"c": "everyday"
+},
+{
+"id": "a1-famous",
+"w": "famous",
+"ipa": "ˈfeɪ.məs",
+"pos": "adj",
+"lvl": "A1",
+"def": "Known by many people.",
+"ex": "He is a famous singer.",
+"m": {
+"tr": "ünlü",
+"es": "famoso",
+"pt": "famoso",
+"de": "berühmt",
+"ru": "знаменитый",
+"uk": "відомий"
+},
+"d": {
+"tr": "Çok kişinin tanıdığı.",
+"es": "Que mucha gente conoce.",
+"pt": "Que muita gente conhece.",
+"de": "Vielen Menschen bekannt.",
+"ru": "Известный многим людям.",
+"uk": "Знаний багатьом людям."
+},
+"e": "🌟",
+"c": "everyday"
+},
+{
+"id": "a1-fat",
+"w": "fat",
+"ipa": "fæt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Having a big, round body.",
+"ex": "Our cat is a little fat.",
+"m": {
+"tr": "şişman",
+"es": "gordo",
+"pt": "gordo",
+"de": "dick",
+"ru": "толстый",
+"uk": "товстий"
+},
+"d": {
+"tr": "Vücudu büyük ve yuvarlak olan.",
+"es": "Con el cuerpo grande y redondo.",
+"pt": "Com o corpo grande e redondo.",
+"de": "Mit großem, rundem Körper.",
+"ru": "С большим круглым телом.",
+"uk": "З великим круглим тілом."
+},
+"e": "🐷",
+"c": "everyday"
+},
+{
+"id": "a1-favorite",
+"w": "favorite",
+"ipa": "ˈfeɪ.vər.ɪt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Liked more than all the others.",
+"ex": "Blue is my favorite color.",
+"m": {
+"tr": "en sevdiğim, favori",
+"es": "favorito",
+"pt": "favorito",
+"de": "Lieblings-",
+"ru": "любимый",
+"uk": "улюблений"
+},
+"d": {
+"tr": "Diğerlerinden daha çok sevilen.",
+"es": "Que gusta más que los otros.",
+"pt": "De que se gosta mais que dos outros.",
+"de": "Mehr gemocht als alle anderen.",
+"ru": "Нравящийся больше всех.",
+"uk": "Що подобається найбільше."
+},
+"e": "❤️",
+"c": "everyday"
+},
+{
+"id": "a1-foreign",
+"w": "foreign",
+"ipa": "ˈfɔr.ən",
+"pos": "adj",
+"lvl": "A1",
+"def": "From another country.",
+"ex": "I want to learn a foreign language.",
+"m": {
+"tr": "yabancı",
+"es": "extranjero",
+"pt": "estrangeiro",
+"de": "ausländisch, fremd",
+"ru": "иностранный",
+"uk": "іноземний"
+},
+"d": {
+"tr": "Başka bir ülkeden gelen.",
+"es": "Que viene de otro país.",
+"pt": "Que vem de outro país.",
+"de": "Aus einem anderen Land.",
+"ru": "Из другой страны.",
+"uk": "З іншої країни."
+},
+"e": "🌍",
+"c": "everyday"
+},
+{
+"id": "a1-free",
+"w": "free",
+"ipa": "fri",
+"pos": "adj",
+"lvl": "A1",
+"def": "Costing no money, or not busy.",
+"ex": "The museum is free on Sundays.",
+"m": {
+"tr": "ücretsiz, boş",
+"es": "gratis, libre",
+"pt": "grátis, livre",
+"de": "kostenlos, frei",
+"ru": "бесплатный, свободный",
+"uk": "безкоштовний, вільний"
+},
+"d": {
+"tr": "Para gerektirmeyen ya da meşgul olmayan.",
+"es": "Que no cuesta dinero o no está ocupado.",
+"pt": "Que não custa dinheiro ou não está ocupado.",
+"de": "Kostet nichts oder ist nicht beschäftigt.",
+"ru": "Не стоящий денег или не занятый.",
+"uk": "Що не коштує грошей або не зайнятий."
+},
+"e": "🆓",
+"c": "everyday"
+},
+{
+"id": "a1-fun",
+"w": "fun",
+"ipa": "fʌn",
+"pos": "adj",
+"lvl": "A1",
+"def": "Enjoyable.",
+"ex": "The party was really fun.",
+"m": {
+"tr": "eğlenceli",
+"es": "divertido",
+"pt": "divertido",
+"de": "lustig, spaßig",
+"ru": "весёлый",
+"uk": "веселий"
+},
+"d": {
+"tr": "Keyif veren.",
+"es": "Que hace pasar un buen rato.",
+"pt": "Que faz passar um bom bocado.",
+"de": "Macht Spaß.",
+"ru": "Приносящий удовольствие.",
+"uk": "Що приносить задоволення."
+},
+"e": "🥳",
+"c": "everyday"
+},
+{
+"id": "a1-great",
+"w": "great",
+"ipa": "ɡreɪt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Very good.",
+"ex": "We had a great time.",
+"m": {
+"tr": "harika",
+"es": "genial",
+"pt": "ótimo",
+"de": "toll",
+"ru": "замечательный",
+"uk": "чудовий"
+},
+"d": {
+"tr": "Çok iyi.",
+"es": "Muy bueno.",
+"pt": "Muito bom.",
+"de": "Sehr gut.",
+"ru": "Очень хороший.",
+"uk": "Дуже добрий."
+},
+"e": "🙌",
+"c": "everyday"
+},
+{
+"id": "a1-handsome",
+"w": "handsome",
+"ipa": "ˈhæn.səm",
+"pos": "adj",
+"lvl": "A1",
+"def": "Nice to look at (usually a man).",
+"ex": "He is a handsome man.",
+"m": {
+"tr": "yakışıklı",
+"es": "guapo",
+"pt": "bonito (homem)",
+"de": "gutaussehend",
+"ru": "красивый (о мужчине)",
+"uk": "вродливий"
+},
+"d": {
+"tr": "Bakması hoş (genelde bir erkek için).",
+"es": "Agradable de ver, sobre todo un hombre.",
+"pt": "Agradável de ver, sobretudo um homem.",
+"de": "Schön anzusehen, meist ein Mann.",
+"ru": "Приятный на вид, обычно мужчина.",
+"uk": "Приємний на вигляд, зазвичай чоловік."
+},
+"e": "🤵",
+"c": "everyday"
+},
+{
+"id": "a1-hard",
+"w": "hard",
+"ipa": "hɑrd",
+"pos": "adj",
+"lvl": "A1",
+"def": "Difficult, or not soft.",
+"ex": "This test is very hard.",
+"m": {
+"tr": "zor, sert",
+"es": "duro, difícil",
+"pt": "duro, difícil",
+"de": "schwer, hart",
+"ru": "трудный, твёрдый",
+"uk": "важкий, твердий"
+},
+"d": {
+"tr": "Yapması güç ya da yumuşak olmayan.",
+"es": "Que cuesta hacer o que no es blando.",
+"pt": "Que custa fazer ou que não é mole.",
+"de": "Nicht leicht oder nicht weich.",
+"ru": "Нелёгкий или не мягкий.",
+"uk": "Нелегкий або не м'який."
+},
+"e": "🧱",
+"c": "everyday"
+},
+{
+"id": "a1-high",
+"w": "high",
+"ipa": "haɪ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Far above the ground.",
+"ex": "The mountain is very high.",
+"m": {
+"tr": "yüksek",
+"es": "alto (altura)",
+"pt": "alto (altura)",
+"de": "hoch",
+"ru": "высокий (над землёй)",
+"uk": "високий (над землею)"
+},
+"d": {
+"tr": "Yerden çok yukarıda olan.",
+"es": "Muy por encima del suelo.",
+"pt": "Muito acima do chão.",
+"de": "Weit über dem Boden.",
+"ru": "Далеко над землёй.",
+"uk": "Далеко над землею."
+},
+"e": "⛰️",
+"c": "everyday"
+},
+{
+"id": "a1-important",
+"w": "important",
+"ipa": "ɪmˈpɔr.tənt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Having a big effect or value.",
+"ex": "This meeting is very important.",
+"m": {
+"tr": "önemli",
+"es": "importante",
+"pt": "importante",
+"de": "wichtig",
+"ru": "важный",
+"uk": "важливий"
+},
+"d": {
+"tr": "Büyük etkisi ya da değeri olan.",
+"es": "Que tiene mucho valor o efecto.",
+"pt": "Que tem muito valor ou efeito.",
+"de": "Hat großen Wert oder Einfluss.",
+"ru": "Имеющий большое значение.",
+"uk": "Що має велике значення."
+},
+"e": "❗",
+"c": "everyday"
+},
+{
+"id": "a1-interested",
+"w": "interested",
+"ipa": "ˈɪn.trɪ.stɪd",
+"pos": "adj",
+"lvl": "A1",
+"def": "Wanting to know more about something.",
+"ex": "I am interested in art.",
+"m": {
+"tr": "ilgili, meraklı",
+"es": "interesado",
+"pt": "interessado",
+"de": "interessiert",
+"ru": "заинтересованный",
+"uk": "зацікавлений"
+},
+"d": {
+"tr": "Bir şey hakkında daha çok bilmek isteyen.",
+"es": "Que quiere saber más de algo.",
+"pt": "Que quer saber mais sobre algo.",
+"de": "Möchte mehr über etwas wissen.",
+"ru": "Желающий узнать больше.",
+"uk": "Що хоче дізнатися більше."
+},
+"e": "🧐",
+"c": "everyday"
+},
+{
+"id": "a1-large",
+"w": "large",
+"ipa": "lɑrdʒ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Big in size.",
+"ex": "I'd like a large coffee.",
+"m": {
+"tr": "geniş, iri",
+"es": "grande (tamaño)",
+"pt": "grande (tamanho)",
+"de": "groß (Größe)",
+"ru": "крупный",
+"uk": "великий (розмір)"
+},
+"d": {
+"tr": "Boyutu büyük olan.",
+"es": "De tamaño grande.",
+"pt": "De tamanho grande.",
+"de": "Von großer Größe.",
+"ru": "Большого размера.",
+"uk": "Великого розміру."
+},
+"e": "🐘",
+"c": "everyday"
+},
+{
+"id": "a1-little",
+"w": "little",
+"ipa": "ˈlɪt.əl",
+"pos": "adj",
+"lvl": "A1",
+"def": "Small.",
+"ex": "She has a little dog.",
+"m": {
+"tr": "minik, ufak",
+"es": "pequeñito",
+"pt": "pequenino",
+"de": "klein (niedlich)",
+"ru": "маленький, небольшой",
+"uk": "маленький, невеличкий"
+},
+"d": {
+"tr": "Küçük boyutta.",
+"es": "De poco tamaño.",
+"pt": "De pouco tamanho.",
+"de": "Von geringer Größe.",
+"ru": "Небольшого размера.",
+"uk": "Невеликого розміру."
+},
+"e": "🐭",
+"c": "everyday"
+},
+{
+"id": "a1-lovely",
+"w": "lovely",
+"ipa": "ˈlʌv.li",
+"pos": "adj",
+"lvl": "A1",
+"def": "Very nice or beautiful.",
+"ex": "What a lovely day!",
+"m": {
+"tr": "çok güzel, hoş",
+"es": "precioso, encantador",
+"pt": "lindo, encantador",
+"de": "schön, reizend",
+"ru": "прелестный",
+"uk": "чарівний"
+},
+"d": {
+"tr": "Çok hoş ya da güzel.",
+"es": "Muy agradable o bonito.",
+"pt": "Muito agradável ou bonito.",
+"de": "Sehr nett oder hübsch.",
+"ru": "Очень приятный или красивый.",
+"uk": "Дуже приємний чи гарний."
+},
+"e": "🌷",
+"c": "everyday"
+},
+{
+"id": "a1-lucky",
+"w": "lucky",
+"ipa": "ˈlʌk.i",
+"pos": "adj",
+"lvl": "A1",
+"def": "Having good things happen by chance.",
+"ex": "You are lucky to have a garden.",
+"m": {
+"tr": "şanslı",
+"es": "afortunado",
+"pt": "sortudo",
+"de": "glücklich (Glück haben)",
+"ru": "везучий",
+"uk": "щасливий (везучий)"
+},
+"d": {
+"tr": "Tesadüfen başına iyi şeyler gelen.",
+"es": "A quien le pasan cosas buenas por azar.",
+"pt": "A quem acontecem coisas boas por acaso.",
+"de": "Dem zufällig Gutes passiert.",
+"ru": "Тот, кому везёт.",
+"uk": "Той, кому щастить."
+},
+"e": "🍀",
+"c": "everyday"
+},
+{
+"id": "a1-nice",
+"w": "nice",
+"ipa": "naɪs",
+"pos": "adj",
+"lvl": "A1",
+"def": "Pleasant or kind.",
+"ex": "Your teacher is very nice.",
+"m": {
+"tr": "hoş, kibar",
+"es": "agradable, simpático",
+"pt": "simpático, agradável",
+"de": "nett",
+"ru": "приятный",
+"uk": "приємний"
+},
+"d": {
+"tr": "Hoşa giden ya da nazik.",
+"es": "Agradable o amable.",
+"pt": "Agradável ou amável.",
+"de": "Angenehm oder freundlich.",
+"ru": "Приятный или добрый.",
+"uk": "Приємний або добрий."
+},
+"e": "🙂",
+"c": "everyday"
+},
+{
+"id": "a1-personal",
+"w": "personal",
+"ipa": "ˈpɜr.sə.nəl",
+"pos": "adj",
+"lvl": "A1",
+"def": "About one person and their private life.",
+"ex": "Can I ask a personal question?",
+"m": {
+"tr": "kişisel",
+"es": "personal",
+"pt": "pessoal",
+"de": "persönlich",
+"ru": "личный",
+"uk": "особистий"
+},
+"d": {
+"tr": "Bir kişiye ve özel hayatına ait.",
+"es": "De una persona y su vida privada.",
+"pt": "De uma pessoa e da sua vida privada.",
+"de": "Einen Menschen und sein Privatleben betreffend.",
+"ru": "Касающийся человека и его жизни.",
+"uk": "Що стосується людини та її життя."
+},
+"e": "🔐",
+"c": "everyday"
+},
+{
+"id": "a1-pretty",
+"w": "pretty",
+"ipa": "ˈprɪt.i",
+"pos": "adj",
+"lvl": "A1",
+"def": "Nice to look at (usually a woman or girl).",
+"ex": "That's a pretty dress.",
+"m": {
+"tr": "güzel, şirin",
+"es": "bonito",
+"pt": "gracioso, lindo",
+"de": "hübsch",
+"ru": "симпатичный, красивый",
+"uk": "гарненький"
+},
+"d": {
+"tr": "Bakması hoş (genelde kadın, kız ya da eşya).",
+"es": "Agradable de ver.",
+"pt": "Agradável de ver.",
+"de": "Schön anzusehen.",
+"ru": "Приятный глазу.",
+"uk": "Приємний для ока."
+},
+"e": "🌸",
+"c": "everyday"
+},
+{
+"id": "a1-ready",
+"w": "ready",
+"ipa": "ˈrɛd.i",
+"pos": "adj",
+"lvl": "A1",
+"def": "Prepared to do something.",
+"ex": "Dinner is ready!",
+"m": {
+"tr": "hazır",
+"es": "listo (preparado)",
+"pt": "pronto",
+"de": "fertig, bereit",
+"ru": "готовый",
+"uk": "готовий"
+},
+"d": {
+"tr": "Bir şeye hazırlanmış durumda.",
+"es": "Preparado para algo.",
+"pt": "Preparado para algo.",
+"de": "Für etwas vorbereitet.",
+"ru": "Подготовленный к чему-то.",
+"uk": "Підготовлений до чогось."
+},
+"e": "✅",
+"c": "everyday"
+},
+{
+"id": "a1-real",
+"w": "real",
+"ipa": "ril",
+"pos": "adj",
+"lvl": "A1",
+"def": "True, not imaginary or fake.",
+"ex": "Is that a real diamond?",
+"m": {
+"tr": "gerçek",
+"es": "real, verdadero",
+"pt": "real, verdadeiro",
+"de": "echt",
+"ru": "настоящий",
+"uk": "справжній"
+},
+"d": {
+"tr": "Hayal ya da sahte olmayan.",
+"es": "Que no es imaginario ni falso.",
+"pt": "Que não é imaginário nem falso.",
+"de": "Nicht ausgedacht oder gefälscht.",
+"ru": "Не выдуманный и не поддельный.",
+"uk": "Не вигаданий і не підроблений."
+},
+"e": "💎",
+"c": "everyday"
+},
+{
+"id": "a1-right",
+"w": "right",
+"ipa": "raɪt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Correct, or on the side of your right hand.",
+"ex": "Turn to the right side.",
+"m": {
+"tr": "doğru, sağ",
+"es": "correcto, derecho",
+"pt": "certo, direito",
+"de": "richtig, rechts",
+"ru": "правильный, правый",
+"uk": "правильний, правий"
+},
+"d": {
+"tr": "Doğru olan ya da sağ eldeki taraf.",
+"es": "Correcto o del lado de la mano derecha.",
+"pt": "Certo ou do lado da mão direita.",
+"de": "Korrekt oder auf der Seite der rechten Hand.",
+"ru": "Верный или со стороны правой руки.",
+"uk": "Вірний або з боку правої руки."
+},
+"e": "👉",
+"c": "everyday"
+},
+{
+"id": "a1-rude",
+"w": "rude",
+"ipa": "rud",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not polite.",
+"ex": "Don't be rude to your teacher.",
+"m": {
+"tr": "kaba",
+"es": "maleducado",
+"pt": "mal-educado",
+"de": "unhöflich",
+"ru": "грубый",
+"uk": "грубий"
+},
+"d": {
+"tr": "Nazik olmayan.",
+"es": "Que no es educado.",
+"pt": "Que não é educado.",
+"de": "Nicht höflich.",
+"ru": "Невежливый.",
+"uk": "Неввічливий."
+},
+"e": "😤",
+"c": "everyday"
+},
+{
+"id": "a1-same",
+"w": "same",
+"ipa": "seɪm",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not different.",
+"ex": "We are in the same class.",
+"m": {
+"tr": "aynı",
+"es": "mismo",
+"pt": "mesmo",
+"de": "gleich",
+"ru": "тот же самый",
+"uk": "той самий"
+},
+"d": {
+"tr": "Farklı olmayan.",
+"es": "Que no es diferente.",
+"pt": "Que não é diferente.",
+"de": "Nicht verschieden.",
+"ru": "Не другой.",
+"uk": "Не інший."
+},
+"e": "🟰",
+"c": "everyday"
+},
+{
+"id": "a1-smart",
+"w": "smart",
+"ipa": "smɑrt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Clever and quick to learn.",
+"ex": "She is a smart student.",
+"m": {
+"tr": "akıllı",
+"es": "inteligente",
+"pt": "inteligente",
+"de": "schlau",
+"ru": "сообразительный",
+"uk": "кмітливий"
+},
+"d": {
+"tr": "Zeki ve çabuk öğrenen.",
+"es": "Que piensa bien y aprende rápido.",
+"pt": "Que pensa bem e aprende depressa.",
+"de": "Klug und lernt schnell.",
+"ru": "Сметливый и быстро учится.",
+"uk": "Тямущий і швидко вчиться."
+},
+"e": "🎓",
+"c": "everyday"
+},
+{
+"id": "a1-strange",
+"w": "strange",
+"ipa": "streɪndʒ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not normal or usual.",
+"ex": "I heard a strange noise.",
+"m": {
+"tr": "garip",
+"es": "extraño",
+"pt": "estranho",
+"de": "seltsam",
+"ru": "странный",
+"uk": "дивний"
+},
+"d": {
+"tr": "Normal ya da alışılmış olmayan.",
+"es": "Que no es normal ni habitual.",
+"pt": "Que não é normal nem habitual.",
+"de": "Nicht normal oder üblich.",
+"ru": "Необычный.",
+"uk": "Незвичний."
+},
+"e": "👽",
+"c": "everyday"
+},
+{
+"id": "a1-strict",
+"w": "strict",
+"ipa": "strɪkt",
+"pos": "adj",
+"lvl": "A1",
+"def": "Wanting people to follow rules.",
+"ex": "Our teacher is very strict.",
+"m": {
+"tr": "katı, sert",
+"es": "estricto",
+"pt": "rigoroso",
+"de": "streng",
+"ru": "строгий",
+"uk": "суворий"
+},
+"d": {
+"tr": "İnsanların kurallara uymasını isteyen.",
+"es": "Que exige seguir las reglas.",
+"pt": "Que exige que se sigam as regras.",
+"de": "Will, dass man Regeln befolgt.",
+"ru": "Требующий соблюдать правила.",
+"uk": "Що вимагає дотримуватися правил."
+},
+"e": "📏",
+"c": "everyday"
+},
+{
+"id": "a1-successful",
+"w": "successful",
+"ipa": "səkˈsɛs.fəl",
+"pos": "adj",
+"lvl": "A1",
+"def": "Getting good results.",
+"ex": "She has a successful business.",
+"m": {
+"tr": "başarılı",
+"es": "exitoso",
+"pt": "bem-sucedido",
+"de": "erfolgreich",
+"ru": "успешный",
+"uk": "успішний"
+},
+"d": {
+"tr": "İyi sonuçlar elde eden.",
+"es": "Que consigue buenos resultados.",
+"pt": "Que consegue bons resultados.",
+"de": "Erzielt gute Ergebnisse.",
+"ru": "Добивающийся хороших результатов.",
+"uk": "Що досягає добрих результатів."
+},
+"e": "🥇",
+"c": "everyday"
+},
+{
+"id": "a1-sure",
+"w": "sure",
+"ipa": "ʃʊr",
+"pos": "adj",
+"lvl": "A1",
+"def": "Certain, with no doubt.",
+"ex": "Are you sure?",
+"m": {
+"tr": "emin",
+"es": "seguro (convencido)",
+"pt": "certo (convencido)",
+"de": "sicher",
+"ru": "уверенный",
+"uk": "упевнений"
+},
+"d": {
+"tr": "Hiç şüphesi olmayan.",
+"es": "Sin ninguna duda.",
+"pt": "Sem nenhuma dúvida.",
+"de": "Ohne Zweifel.",
+"ru": "Без сомнений.",
+"uk": "Без сумнівів."
+},
+"e": "👌",
+"c": "everyday"
+},
+{
+"id": "a1-sweet",
+"w": "sweet",
+"ipa": "swit",
+"pos": "adj",
+"lvl": "A1",
+"def": "Tasting of sugar, or kind and nice.",
+"ex": "This cake is too sweet.",
+"m": {
+"tr": "tatlı",
+"es": "dulce",
+"pt": "doce",
+"de": "süß (Geschmack)",
+"ru": "сладкий",
+"uk": "солодкий"
+},
+"d": {
+"tr": "Şeker tadında ya da sevimli.",
+"es": "Con sabor a azúcar o muy amable.",
+"pt": "Com sabor a açúcar ou muito amável.",
+"de": "Schmeckt nach Zucker.",
+"ru": "Со вкусом сахара.",
+"uk": "Зі смаком цукру."
+},
+"e": "🍬",
+"c": "everyday"
+},
+{
+"id": "a1-terrible",
+"w": "terrible",
+"ipa": "ˈtɛr.ə.bəl",
+"pos": "adj",
+"lvl": "A1",
+"def": "Very bad.",
+"ex": "The weather is terrible today.",
+"m": {
+"tr": "berbat",
+"es": "terrible",
+"pt": "terrível",
+"de": "schrecklich",
+"ru": "ужасный",
+"uk": "жахливий"
+},
+"d": {
+"tr": "Çok kötü.",
+"es": "Malísimo.",
+"pt": "Péssimo.",
+"de": "Sehr schlecht.",
+"ru": "Очень плохой.",
+"uk": "Дуже поганий."
+},
+"e": "😖",
+"c": "everyday"
+},
+{
+"id": "a1-thick",
+"w": "thick",
+"ipa": "θɪk",
+"pos": "adj",
+"lvl": "A1",
+"def": "Far from one side to the other.",
+"ex": "This is a thick book.",
+"m": {
+"tr": "kalın",
+"es": "grueso",
+"pt": "grosso",
+"de": "dick (Buch)",
+"ru": "толстый (о предмете)",
+"uk": "товстий (про предмет)"
+},
+"d": {
+"tr": "İki yüzü arası fazla olan.",
+"es": "Con mucha distancia entre sus lados.",
+"pt": "Com muita distância entre os lados.",
+"de": "Mit viel Abstand zwischen den Seiten.",
+"ru": "С большим расстоянием между сторонами.",
+"uk": "З великою відстанню між сторонами."
+},
+"e": "📚",
+"c": "everyday"
+},
+{
+"id": "a1-thin",
+"w": "thin",
+"ipa": "θɪn",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not thick, or not fat.",
+"ex": "He is tall and thin.",
+"m": {
+"tr": "ince, zayıf",
+"es": "delgado",
+"pt": "magro, fino",
+"de": "dünn",
+"ru": "худой, тонкий",
+"uk": "худий, тонкий"
+},
+"d": {
+"tr": "Kalın ya da şişman olmayan.",
+"es": "Que no es grueso ni gordo.",
+"pt": "Que não é grosso nem gordo.",
+"de": "Nicht dick.",
+"ru": "Не толстый.",
+"uk": "Не товстий."
+},
+"e": "🪡",
+"c": "everyday"
+},
+{
+"id": "a1-true",
+"w": "true",
+"ipa": "tru",
+"pos": "adj",
+"lvl": "A1",
+"def": "Based on facts, not lies.",
+"ex": "Is this story true?",
+"m": {
+"tr": "doğru, gerçek",
+"es": "verdadero",
+"pt": "verdadeiro",
+"de": "wahr",
+"ru": "правдивый",
+"uk": "правдивий"
+},
+"d": {
+"tr": "Yalan değil, gerçeklere dayanan.",
+"es": "Basado en hechos, no en mentiras.",
+"pt": "Baseado em factos, não em mentiras.",
+"de": "Beruht auf Tatsachen.",
+"ru": "Основанный на фактах.",
+"uk": "Заснований на фактах."
+},
+"e": "✅",
+"c": "everyday"
+},
+{
+"id": "a1-ugly",
+"w": "ugly",
+"ipa": "ˈʌɡ.li",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not nice to look at.",
+"ex": "That is an ugly building.",
+"m": {
+"tr": "çirkin",
+"es": "feo",
+"pt": "feio",
+"de": "hässlich",
+"ru": "некрасивый",
+"uk": "негарний"
+},
+"d": {
+"tr": "Bakması hoş olmayan.",
+"es": "Que no es agradable de ver.",
+"pt": "Que não é agradável de ver.",
+"de": "Nicht schön anzusehen.",
+"ru": "Неприятный на вид.",
+"uk": "Неприємний на вигляд."
+},
+"e": "👹",
+"c": "everyday"
+},
+{
+"id": "a1-wonderful",
+"w": "wonderful",
+"ipa": "ˈwʌn.dər.fəl",
+"pos": "adj",
+"lvl": "A1",
+"def": "Extremely good.",
+"ex": "We had a wonderful holiday.",
+"m": {
+"tr": "muhteşem",
+"es": "maravilloso",
+"pt": "maravilhoso",
+"de": "wunderbar",
+"ru": "чудесный",
+"uk": "дивовижний"
+},
+"d": {
+"tr": "Son derece güzel.",
+"es": "Extremadamente bueno.",
+"pt": "Extremamente bom.",
+"de": "Außerordentlich gut.",
+"ru": "Необыкновенно хороший.",
+"uk": "Надзвичайно добрий."
+},
+"e": "🌈",
+"c": "everyday"
+},
+{
+"id": "a1-wrong",
+"w": "wrong",
+"ipa": "rɔŋ",
+"pos": "adj",
+"lvl": "A1",
+"def": "Not correct.",
+"ex": "Sorry, that's the wrong answer.",
+"m": {
+"tr": "yanlış",
+"es": "equivocado",
+"pt": "errado",
+"de": "falsch (nicht richtig)",
+"ru": "неправильный",
+"uk": "неправильний"
+},
+"d": {
+"tr": "Doğru olmayan.",
+"es": "Que no es correcto.",
+"pt": "Que não está certo.",
+"de": "Nicht korrekt.",
+"ru": "Не верный.",
+"uk": "Не вірний."
+},
+"e": "🚫",
+"c": "everyday"
 }
 ]
