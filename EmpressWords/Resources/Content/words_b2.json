@@ -37906,5 +37906,2894 @@
 },
 "e": "🕯️",
 "c": "people"
+},
+{
+"id": "b2-rival",
+"w": "rival",
+"ipa": "ˈraɪ.vəl",
+"pos": "n",
+"lvl": "B2",
+"def": "A person or company you compete with.",
+"ex": "They are business rivals.",
+"m": {
+"tr": "rakip (rekabette)",
+"es": "rival",
+"pt": "rival",
+"de": "Rivale",
+"ru": "соперник (в деле)",
+"uk": "конкурент (суперник)"
+},
+"d": {
+"tr": "Rekabet ettiğin kişi ya da şirket.",
+"es": "Persona o empresa con la que compites.",
+"pt": "Pessoa ou empresa com quem competes.",
+"de": "Wer mit dir konkurriert.",
+"ru": "Тот, с кем соревнуешься.",
+"uk": "Той, з ким змагаєшся."
+},
+"e": "🥊",
+"c": "work"
+},
+{
+"id": "b2-roam",
+"w": "roam",
+"ipa": "roʊm",
+"pos": "v",
+"lvl": "B2",
+"def": "To walk around with no plan.",
+"ex": "We roamed the old streets.",
+"m": {
+"tr": "dolaşmak (amaçsızca)",
+"es": "vagar",
+"pt": "vaguear",
+"de": "umherstreifen",
+"ru": "бродить",
+"uk": "блукати"
+},
+"d": {
+"tr": "Plansız gezinmek.",
+"es": "Andar sin rumbo.",
+"pt": "Andar sem rumo.",
+"de": "Ziellos herumgehen.",
+"ru": "Ходить без цели.",
+"uk": "Ходити без мети."
+},
+"e": "🚶",
+"c": "nature"
+},
+{
+"id": "b2-roar",
+"w": "roar",
+"ipa": "rɔr",
+"pos": "v",
+"lvl": "B2",
+"def": "To make a very loud deep sound.",
+"ex": "The lion roared.",
+"m": {
+"tr": "kükremek",
+"es": "rugir",
+"pt": "rugir",
+"de": "brüllen",
+"ru": "рычать (реветь)",
+"uk": "ревіти"
+},
+"d": {
+"tr": "Çok yüksek ve derin ses çıkarmak.",
+"es": "Hacer un sonido fuerte y profundo.",
+"pt": "Fazer um som forte e profundo.",
+"de": "Laut und tief tönen.",
+"ru": "Издавать громкий низкий звук.",
+"uk": "Видавати гучний низький звук."
+},
+"e": "🦁",
+"c": "nature"
+},
+{
+"id": "b2-rocky",
+"w": "rocky",
+"ipa": "ˈrɑk.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Full of rocks.",
+"ex": "We walked on a rocky path.",
+"m": {
+"tr": "kayalık",
+"es": "rocoso",
+"pt": "rochoso",
+"de": "felsig",
+"ru": "каменистый",
+"uk": "кам'янистий"
+},
+"d": {
+"tr": "Kayalarla dolu.",
+"es": "Lleno de rocas.",
+"pt": "Cheio de rochas.",
+"de": "Voller Felsen.",
+"ru": "Полный камней.",
+"uk": "Повний каміння."
+},
+"e": "🪨",
+"c": "nature"
+},
+{
+"id": "b2-rocket",
+"w": "rocket",
+"ipa": "ˈrɑk.ɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A vehicle that flies into space.",
+"ex": "The rocket went into space.",
+"m": {
+"tr": "roket",
+"es": "cohete",
+"pt": "foguetão",
+"de": "Rakete",
+"ru": "ракета",
+"uk": "ракета"
+},
+"d": {
+"tr": "Uzaya uçan araç.",
+"es": "Vehículo que vuela al espacio.",
+"pt": "Veículo que voa para o espaço.",
+"de": "Fahrzeug für den Weltraum.",
+"ru": "Аппарат для полёта в космос.",
+"uk": "Апарат для польоту в космос."
+},
+"e": "🚀",
+"c": "college"
+},
+{
+"id": "b2-rosy",
+"w": "rosy",
+"ipa": "ˈroʊ.zi",
+"pos": "adj",
+"lvl": "B2",
+"def": "Pink, or hopeful.",
+"ex": "The future looks rosy.",
+"m": {
+"tr": "pembe, umutlu",
+"es": "rosado, prometedor",
+"pt": "rosado, promissor",
+"de": "rosig",
+"ru": "розовый (радужный)",
+"uk": "рожевий (райдужний)"
+},
+"d": {
+"tr": "Pembe ya da umut verici.",
+"es": "Rosa o lleno de esperanza.",
+"pt": "Cor-de-rosa ou cheio de esperança.",
+"de": "Rosa oder hoffnungsvoll.",
+"ru": "Розовый или обнадёживающий.",
+"uk": "Рожевий або обнадійливий."
+},
+"e": "🌹",
+"c": "describing"
+},
+{
+"id": "b2-royalty",
+"w": "royalty",
+"ipa": "ˈrɔɪ.əl.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Kings, queens and their families.",
+"ex": "She met royalty in London.",
+"m": {
+"tr": "kraliyet ailesi",
+"es": "realeza",
+"pt": "realeza",
+"de": "Königshaus",
+"ru": "члены королевской семьи",
+"uk": "королівська родина"
+},
+"d": {
+"tr": "Krallar, kraliçeler ve aileleri.",
+"es": "Reyes y su familia.",
+"pt": "Reis e a sua família.",
+"de": "Könige und ihre Familien.",
+"ru": "Короли и их семьи.",
+"uk": "Королі та їхні родини."
+},
+"e": "👑",
+"c": "people"
+},
+{
+"id": "b2-rub",
+"w": "rub",
+"ipa": "rʌb",
+"pos": "v",
+"lvl": "B2",
+"def": "To move your hand on something while pressing.",
+"ex": "He rubbed his eyes.",
+"m": {
+"tr": "ovmak",
+"es": "frotar",
+"pt": "esfregar",
+"de": "reiben",
+"ru": "тереть",
+"uk": "терти"
+},
+"d": {
+"tr": "Bastırarak elini bir şeyin üstünde gezdirmek.",
+"es": "Mover la mano apretando.",
+"pt": "Mover a mão apertando.",
+"de": "Mit Druck streichen.",
+"ru": "Двигать рукой с нажимом.",
+"uk": "Рухати рукою з натиском."
+},
+"e": "✋",
+"c": "home"
+},
+{
+"id": "b2-rubble",
+"w": "rubble",
+"ipa": "ˈrʌb.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "Broken pieces of a building.",
+"ex": "The house was a pile of rubble.",
+"m": {
+"tr": "moloz",
+"es": "escombros",
+"pt": "entulho",
+"de": "Schutt",
+"ru": "обломки (щебень)",
+"uk": "уламки (щебінь)"
+},
+"d": {
+"tr": "Bir binanın kırık parçaları.",
+"es": "Restos rotos de un edificio.",
+"pt": "Restos partidos de um edifício.",
+"de": "Reste eines Gebäudes.",
+"ru": "Остатки разрушенного здания.",
+"uk": "Рештки зруйнованої будівлі."
+},
+"e": "🧱",
+"c": "problems"
+},
+{
+"id": "b2-rusty",
+"w": "rusty",
+"ipa": "ˈrʌs.ti",
+"pos": "adj",
+"lvl": "B2",
+"def": "Covered with rust, or out of practice.",
+"ex": "My French is a bit rusty.",
+"m": {
+"tr": "paslı",
+"es": "oxidado",
+"pt": "enferrujado",
+"de": "rostig (eingerostet)",
+"ru": "ржавый",
+"uk": "іржавий"
+},
+"d": {
+"tr": "Pas tutmuş ya da pratiği az.",
+"es": "Con óxido o sin práctica.",
+"pt": "Com ferrugem ou sem prática.",
+"de": "Mit Rost oder aus der Übung.",
+"ru": "Покрытый ржавчиной.",
+"uk": "Покритий іржею."
+},
+"e": "🔩",
+"c": "describing"
+},
+{
+"id": "b2-sack",
+"w": "sack",
+"ipa": "sæk",
+"pos": "n",
+"lvl": "B2",
+"def": "A large bag.",
+"ex": "He carried a sack of potatoes.",
+"m": {
+"tr": "çuval",
+"es": "saco",
+"pt": "saco",
+"de": "Sack",
+"ru": "мешок",
+"uk": "мішок"
+},
+"d": {
+"tr": "Büyük torba.",
+"es": "Bolsa grande.",
+"pt": "Bolsa grande.",
+"de": "Großer Beutel.",
+"ru": "Большая сумка из ткани.",
+"uk": "Велика торба з тканини."
+},
+"e": "🛍️",
+"c": "home"
+},
+{
+"id": "b2-salon",
+"w": "salon",
+"ipa": "səˈlɑn",
+"pos": "n",
+"lvl": "B2",
+"def": "A shop for hair or beauty treatment.",
+"ex": "She works at a hair salon.",
+"m": {
+"tr": "salon (kuaför)",
+"es": "salón (peluquería)",
+"pt": "salão (cabeleireiro)",
+"de": "Salon (Friseur)",
+"ru": "салон (красоты)",
+"uk": "салон (краси)"
+},
+"d": {
+"tr": "Saç ya da güzellik dükkânı.",
+"es": "Tienda de belleza o peluquería.",
+"pt": "Loja de beleza ou cabeleireiro.",
+"de": "Laden für Haare oder Schönheit.",
+"ru": "Место для стрижки и красоты.",
+"uk": "Місце для стрижки та краси."
+},
+"e": "💇",
+"c": "people"
+},
+{
+"id": "b2-salty",
+"w": "salty",
+"ipa": "ˈsɔl.ti",
+"pos": "adj",
+"lvl": "B2",
+"def": "Tasting of salt.",
+"ex": "The soup is too salty.",
+"m": {
+"tr": "tuzlu",
+"es": "salado",
+"pt": "salgado",
+"de": "salzig",
+"ru": "солёный",
+"uk": "солоний"
+},
+"d": {
+"tr": "Tuz tadı olan.",
+"es": "Con sabor a sal.",
+"pt": "Com sabor a sal.",
+"de": "Schmeckt nach Salz.",
+"ru": "Со вкусом соли.",
+"uk": "Зі смаком солі."
+},
+"e": "🧂",
+"c": "food"
+},
+{
+"id": "b2-sanitation",
+"w": "sanitation",
+"ipa": "ˌsæn.ɪˈteɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Systems for clean water and taking away waste.",
+"ex": "Good sanitation stops disease.",
+"m": {
+"tr": "sanitasyon, altyapı",
+"es": "saneamiento",
+"pt": "saneamento",
+"de": "Abwasserentsorgung",
+"ru": "санитария",
+"uk": "санітарія"
+},
+"d": {
+"tr": "Temiz su ve atık sistemleri.",
+"es": "Sistemas de agua limpia y residuos.",
+"pt": "Sistemas de água limpa e resíduos.",
+"de": "Wasser- und Abfallsysteme.",
+"ru": "Системы воды и отходов.",
+"uk": "Системи води та відходів."
+},
+"e": "🚰",
+"c": "townServices"
+},
+{
+"id": "b2-sandstone",
+"w": "sandstone",
+"ipa": "ˈsænd.stoʊn",
+"pos": "n",
+"lvl": "B2",
+"def": "A soft rock made of sand.",
+"ex": "The walls are made of sandstone.",
+"m": {
+"tr": "kumtaşı",
+"es": "arenisca",
+"pt": "arenito",
+"de": "Sandstein",
+"ru": "песчаник",
+"uk": "пісковик"
+},
+"d": {
+"tr": "Kumdan oluşan yumuşak kaya.",
+"es": "Roca blanda hecha de arena.",
+"pt": "Rocha macia feita de areia.",
+"de": "Weicher Stein aus Sand.",
+"ru": "Мягкая порода из песка.",
+"uk": "М'яка порода з піску."
+},
+"e": "🏜️",
+"c": "nature"
+},
+{
+"id": "b2-satisfactory",
+"w": "satisfactory",
+"ipa": "ˌsæt.ɪsˈfæk.tə.ri",
+"pos": "adj",
+"lvl": "B2",
+"def": "Good enough.",
+"ex": "Your work is satisfactory.",
+"m": {
+"tr": "tatmin edici",
+"es": "satisfactorio",
+"pt": "satisfatório",
+"de": "zufriedenstellend",
+"ru": "удовлетворительный",
+"uk": "задовільний"
+},
+"d": {
+"tr": "Yeterince iyi.",
+"es": "Lo bastante bueno.",
+"pt": "Bom o suficiente.",
+"de": "Gut genug.",
+"ru": "Достаточно хороший.",
+"uk": "Досить добрий."
+},
+"e": "👌",
+"c": "describing"
+},
+{
+"id": "b2-saw",
+"w": "saw",
+"ipa": "sɔ",
+"pos": "n",
+"lvl": "B2",
+"def": "A tool with teeth for cutting wood.",
+"ex": "He cut the wood with a saw.",
+"m": {
+"tr": "testere",
+"es": "sierra",
+"pt": "serra",
+"de": "Säge",
+"ru": "пила",
+"uk": "пилка"
+},
+"d": {
+"tr": "Tahta kesmek için dişli alet.",
+"es": "Herramienta con dientes para cortar madera.",
+"pt": "Ferramenta com dentes para cortar madeira.",
+"de": "Werkzeug zum Holzschneiden.",
+"ru": "Инструмент для резки дерева.",
+"uk": "Інструмент для різання дерева."
+},
+"e": "🪚",
+"c": "home"
+},
+{
+"id": "b2-scandal",
+"w": "scandal",
+"ipa": "ˈskæn.dəl",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that shocks people.",
+"ex": "There was a scandal at the company.",
+"m": {
+"tr": "skandal",
+"es": "escándalo",
+"pt": "escândalo",
+"de": "Skandal",
+"ru": "скандал",
+"uk": "скандал"
+},
+"d": {
+"tr": "İnsanları şoke eden bir olay.",
+"es": "Algo que escandaliza a la gente.",
+"pt": "Algo que choca as pessoas.",
+"de": "Was Menschen schockiert.",
+"ru": "Позорное событие.",
+"uk": "Ганебна подія."
+},
+"e": "📰",
+"c": "people"
+},
+{
+"id": "b2-scar",
+"w": "scar",
+"ipa": "skɑr",
+"pos": "n",
+"lvl": "B2",
+"def": "A mark left on skin after a cut heals.",
+"ex": "He has a scar on his arm.",
+"m": {
+"tr": "yara izi",
+"es": "cicatriz",
+"pt": "cicatriz",
+"de": "Narbe",
+"ru": "шрам",
+"uk": "шрам"
+},
+"d": {
+"tr": "Kesik iyileştikten sonra kalan iz.",
+"es": "Marca que queda tras una herida.",
+"pt": "Marca que fica após uma ferida.",
+"de": "Zeichen nach einer Wunde.",
+"ru": "След от зажившей раны.",
+"uk": "Слід від загоєної рани."
+},
+"e": "🩹",
+"c": "support"
+},
+{
+"id": "b2-scarlet",
+"w": "scarlet",
+"ipa": "ˈskɑr.lət",
+"pos": "adj",
+"lvl": "B2",
+"def": "Bright red.",
+"ex": "She wore a scarlet dress.",
+"m": {
+"tr": "al (kırmızı)",
+"es": "escarlata",
+"pt": "escarlate",
+"de": "scharlachrot",
+"ru": "алый",
+"uk": "яскраво-червоний"
+},
+"d": {
+"tr": "Parlak kırmızı.",
+"es": "Rojo intenso.",
+"pt": "Vermelho vivo.",
+"de": "Leuchtend rot.",
+"ru": "Ярко-красный.",
+"uk": "Яскраво-червоний колір."
+},
+"e": "🟥",
+"c": "describing"
+},
+{
+"id": "b2-scent",
+"w": "scent",
+"ipa": "sɛnt",
+"pos": "n",
+"lvl": "B2",
+"def": "A pleasant smell.",
+"ex": "I love the scent of roses.",
+"m": {
+"tr": "koku (hoş)",
+"es": "aroma (fragancia)",
+"pt": "aroma (fragrância)",
+"de": "Geruch (angenehm)",
+"ru": "благоухание",
+"uk": "пахощі"
+},
+"d": {
+"tr": "Hoş bir koku.",
+"es": "Olor agradable.",
+"pt": "Cheiro agradável.",
+"de": "Angenehmer Geruch.",
+"ru": "Приятный запах.",
+"uk": "Приємний запах."
+},
+"e": "🌸",
+"c": "describing"
+},
+{
+"id": "b2-scheduled",
+"w": "scheduled",
+"ipa": "ˈskɛdʒ.uld",
+"pos": "adj",
+"lvl": "B2",
+"def": "Planned for a certain time.",
+"ex": "The scheduled flight leaves at six.",
+"m": {
+"tr": "planlanmış",
+"es": "programado",
+"pt": "programado",
+"de": "planmäßig",
+"ru": "запланированный",
+"uk": "запланований"
+},
+"d": {
+"tr": "Belli bir zaman için planlanmış.",
+"es": "Planeado para una hora.",
+"pt": "Planeado para uma hora.",
+"de": "Für eine Zeit geplant.",
+"ru": "Назначенный на время.",
+"uk": "Призначений на час."
+},
+"e": "📅",
+"c": "time"
+},
+{
+"id": "b2-scheme",
+"w": "scheme",
+"ipa": "skim",
+"pos": "n",
+"lvl": "B2",
+"def": "An official plan.",
+"ex": "There's a new scheme to help students.",
+"m": {
+"tr": "plan, program",
+"es": "plan (programa)",
+"pt": "esquema (programa)",
+"de": "Programm (Plan)",
+"ru": "программа (схема)",
+"uk": "програма (схема)"
+},
+"d": {
+"tr": "Resmî bir plan.",
+"es": "Plan oficial.",
+"pt": "Plano oficial.",
+"de": "Offizieller Plan.",
+"ru": "Официальный план.",
+"uk": "Офіційний план."
+},
+"e": "📋",
+"c": "goals"
+},
+{
+"id": "b2-scramble",
+"w": "scramble",
+"ipa": "ˈskræm.bəl",
+"pos": "v",
+"lvl": "B2",
+"def": "To move quickly with hands and feet, or to rush.",
+"ex": "We scrambled up the hill.",
+"m": {
+"tr": "tırmanmak (telaşla)",
+"es": "trepar (con prisa)",
+"pt": "trepar (à pressa)",
+"de": "klettern (hastig)",
+"ru": "карабкаться",
+"uk": "дертися"
+},
+"d": {
+"tr": "Eller ve ayaklarla hızlıca hareket etmek.",
+"es": "Moverse rápido con manos y pies.",
+"pt": "Mover-se rápido com mãos e pés.",
+"de": "Schnell mit Händen klettern.",
+"ru": "Быстро лезть на руках.",
+"uk": "Швидко лізти на руках."
+},
+"e": "🧗",
+"c": "problems"
+},
+{
+"id": "b2-scuba",
+"w": "scuba",
+"ipa": "ˈsku.bə",
+"pos": "n",
+"lvl": "B2",
+"def": "Diving with air tanks.",
+"ex": "We went scuba diving.",
+"m": {
+"tr": "tüplü dalış",
+"es": "buceo con botella",
+"pt": "mergulho com garrafa",
+"de": "Gerätetauchen",
+"ru": "дайвинг (с аквалангом)",
+"uk": "дайвінг (з аквалангом)"
+},
+"d": {
+"tr": "Hava tüpleriyle dalış.",
+"es": "Buceo con tanques de aire.",
+"pt": "Mergulho com tanques de ar.",
+"de": "Tauchen mit Flasche.",
+"ru": "Ныряние с баллоном.",
+"uk": "Пірнання з балоном."
+},
+"e": "🤿",
+"c": "hobbies"
+},
+{
+"id": "b2-seal",
+"w": "seal",
+"ipa": "sil",
+"pos": "v",
+"lvl": "B2",
+"def": "To close tightly.",
+"ex": "Seal the envelope.",
+"m": {
+"tr": "kapatmak (sıkıca)",
+"es": "sellar",
+"pt": "selar",
+"de": "versiegeln",
+"ru": "запечатывать",
+"uk": "запечатувати"
+},
+"d": {
+"tr": "Sıkıca kapatmak.",
+"es": "Cerrar bien.",
+"pt": "Fechar bem.",
+"de": "Fest verschließen.",
+"ru": "Плотно закрывать.",
+"uk": "Щільно закривати."
+},
+"e": "✉️",
+"c": "home"
+},
+{
+"id": "b2-segment",
+"w": "segment",
+"ipa": "ˈsɛɡ.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "One part of something.",
+"ex": "Cut the orange into segments.",
+"m": {
+"tr": "bölüm, dilim",
+"es": "segmento",
+"pt": "segmento",
+"de": "Segment",
+"ru": "сегмент (долька)",
+"uk": "сегмент (часточка)"
+},
+"d": {
+"tr": "Bir şeyin bir parçası.",
+"es": "Una parte de algo.",
+"pt": "Uma parte de algo.",
+"de": "Ein Teil von etwas.",
+"ru": "Одна из частей.",
+"uk": "Одна з частин."
+},
+"e": "🍊",
+"c": "describing"
+},
+{
+"id": "b2-seldom",
+"w": "seldom",
+"ipa": "ˈsɛl.dəm",
+"pos": "adv",
+"lvl": "B2",
+"def": "Not often.",
+"ex": "I seldom eat meat.",
+"m": {
+"tr": "nadiren",
+"es": "rara vez",
+"pt": "raramente",
+"de": "selten",
+"ru": "редко",
+"uk": "рідко"
+},
+"d": {
+"tr": "Sık değil.",
+"es": "Pocas veces.",
+"pt": "Poucas vezes.",
+"de": "Nicht oft.",
+"ru": "Нечасто.",
+"uk": "Нечасто."
+},
+"e": "🌙",
+"c": "time"
+},
+{
+"id": "b2-self-confidence",
+"w": "self-confidence",
+"ipa": "ˌsɛlfˈkɑn.fə.dəns",
+"pos": "n",
+"lvl": "B2",
+"def": "Believing in yourself.",
+"ex": "She has a lot of self-confidence.",
+"m": {
+"tr": "özgüven",
+"es": "confianza en uno mismo",
+"pt": "autoconfiança",
+"de": "Selbstvertrauen",
+"ru": "уверенность в себе",
+"uk": "впевненість у собі"
+},
+"d": {
+"tr": "Kendine inanma.",
+"es": "Creer en ti mismo.",
+"pt": "Acreditar em ti.",
+"de": "An sich glauben.",
+"ru": "Вера в себя.",
+"uk": "Віра в себе."
+},
+"e": "💪",
+"c": "feelings"
+},
+{
+"id": "b2-self-confident",
+"w": "self-confident",
+"ipa": "ˌsɛlfˈkɑn.fə.dənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Sure of yourself.",
+"ex": "He is very self-confident.",
+"m": {
+"tr": "kendine güvenen",
+"es": "seguro de sí mismo",
+"pt": "autoconfiante",
+"de": "selbstbewusst",
+"ru": "уверенный в себе",
+"uk": "упевнений у собі"
+},
+"d": {
+"tr": "Kendinden emin.",
+"es": "Seguro de sí.",
+"pt": "Seguro de si.",
+"de": "Sich seiner sicher.",
+"ru": "Не сомневающийся в себе.",
+"uk": "Що не сумнівається в собі."
+},
+"e": "😎",
+"c": "feelings"
+},
+{
+"id": "b2-selfless",
+"w": "selfless",
+"ipa": "ˈsɛlf.ləs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Caring more about others than yourself.",
+"ex": "She is a selfless mother.",
+"m": {
+"tr": "özverili",
+"es": "abnegado",
+"pt": "altruísta",
+"de": "selbstlos",
+"ru": "самоотверженный",
+"uk": "самовідданий"
+},
+"d": {
+"tr": "Başkalarını kendinden çok düşünen.",
+"es": "Que piensa más en los demás.",
+"pt": "Que pensa mais nos outros.",
+"de": "Denkt an andere zuerst.",
+"ru": "Думающий о других больше.",
+"uk": "Що дбає про інших більше."
+},
+"e": "🤲",
+"c": "people"
+},
+{
+"id": "b2-seller",
+"w": "seller",
+"ipa": "ˈsɛl.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who sells something.",
+"ex": "The seller lowered the price.",
+"m": {
+"tr": "satıcı",
+"es": "vendedor",
+"pt": "vendedor",
+"de": "Verkäufer",
+"ru": "продавец",
+"uk": "продавець"
+},
+"d": {
+"tr": "Bir şey satan kişi.",
+"es": "Persona que vende.",
+"pt": "Pessoa que vende.",
+"de": "Wer etwas verkauft.",
+"ru": "Тот, кто продаёт.",
+"uk": "Той, хто продає."
+},
+"e": "🏷️",
+"c": "work"
+},
+{
+"id": "b2-senator",
+"w": "senator",
+"ipa": "ˈsɛn.ə.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A member of a senate.",
+"ex": "The senator gave a speech.",
+"m": {
+"tr": "senatör",
+"es": "senador",
+"pt": "senador",
+"de": "Senator",
+"ru": "сенатор",
+"uk": "сенатор"
+},
+"d": {
+"tr": "Senato üyesi.",
+"es": "Miembro del senado.",
+"pt": "Membro do senado.",
+"de": "Mitglied des Senats.",
+"ru": "Член сената.",
+"uk": "Член сенату."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b2-sensible",
+"w": "sensible",
+"ipa": "ˈsɛn.sə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Showing good judgment.",
+"ex": "That's a sensible idea.",
+"m": {
+"tr": "akıllıca",
+"es": "sensato",
+"pt": "sensato",
+"de": "vernünftig",
+"ru": "разумный (здравый)",
+"uk": "розсудливий"
+},
+"d": {
+"tr": "İyi yargı gösteren.",
+"es": "Que muestra buen juicio.",
+"pt": "Que mostra bom juízo.",
+"de": "Mit gutem Urteil.",
+"ru": "Проявляющий здравый смысл.",
+"uk": "Що має здоровий глузд."
+},
+"e": "🧠",
+"c": "thinking"
+},
+{
+"id": "b2-serene",
+"w": "serene",
+"ipa": "səˈrin",
+"pos": "adj",
+"lvl": "B2",
+"def": "Calm and peaceful.",
+"ex": "The lake was serene.",
+"m": {
+"tr": "dingin",
+"es": "sereno",
+"pt": "sereno",
+"de": "heiter (gelassen)",
+"ru": "безмятежный",
+"uk": "безтурботний"
+},
+"d": {
+"tr": "Sakin ve huzurlu.",
+"es": "Tranquilo y en paz.",
+"pt": "Tranquilo e em paz.",
+"de": "Ruhig und friedlich.",
+"ru": "Тихий и спокойный.",
+"uk": "Тихий і мирний."
+},
+"e": "🧘",
+"c": "feelings"
+},
+{
+"id": "b2-serial",
+"w": "serial",
+"ipa": "ˈsɪr.i.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "A story told in parts on TV or radio.",
+"ex": "I'm watching a new serial.",
+"m": {
+"tr": "dizi",
+"es": "serie (por capítulos)",
+"pt": "série (por episódios)",
+"de": "Serie (Fortsetzung)",
+"ru": "сериал",
+"uk": "серіал"
+},
+"d": {
+"tr": "TV ya da radyoda bölümler halinde anlatılan hikâye.",
+"es": "Historia en partes en la tele.",
+"pt": "História em partes na TV.",
+"de": "Geschichte in Folgen.",
+"ru": "История по частям на ТВ.",
+"uk": "Історія частинами на ТБ."
+},
+"e": "📺",
+"c": "hobbies"
+},
+{
+"id": "b2-servant",
+"w": "servant",
+"ipa": "ˈsɜr.vənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who works in someone's house.",
+"ex": "The family had two servants.",
+"m": {
+"tr": "hizmetçi",
+"es": "sirviente",
+"pt": "criado",
+"de": "Diener",
+"ru": "слуга",
+"uk": "слуга"
+},
+"d": {
+"tr": "Birinin evinde çalışan kişi.",
+"es": "Persona que trabaja en una casa ajena.",
+"pt": "Pessoa que trabalha em casa alheia.",
+"de": "Wer im Haushalt dient.",
+"ru": "Работник в чужом доме.",
+"uk": "Працівник у чужому домі."
+},
+"e": "🧹",
+"c": "work"
+},
+{
+"id": "b2-shabby",
+"w": "shabby",
+"ipa": "ˈʃæb.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Old and in bad condition.",
+"ex": "He wore a shabby coat.",
+"m": {
+"tr": "eski püskü",
+"es": "raído",
+"pt": "surrado",
+"de": "schäbig",
+"ru": "потрёпанный",
+"uk": "пошарпаний"
+},
+"d": {
+"tr": "Eski ve kötü durumda.",
+"es": "Viejo y gastado.",
+"pt": "Velho e gasto.",
+"de": "Alt und abgenutzt.",
+"ru": "Старый и изношенный.",
+"uk": "Старий і зношений."
+},
+"e": "👖",
+"c": "describing"
+},
+{
+"id": "b2-shaken",
+"w": "shaken",
+"ipa": "ˈʃeɪ.kən",
+"pos": "adj",
+"lvl": "B2",
+"def": "Upset and shocked.",
+"ex": "She was shaken after the accident.",
+"m": {
+"tr": "sarsılmış",
+"es": "conmocionado",
+"pt": "abalado",
+"de": "erschüttert",
+"ru": "потрясённый",
+"uk": "приголомшений"
+},
+"d": {
+"tr": "Üzgün ve şokta.",
+"es": "Afectado y en shock.",
+"pt": "Afetado e em choque.",
+"de": "Aufgewühlt.",
+"ru": "В шоке после события.",
+"uk": "У шоці після події."
+},
+"e": "😨",
+"c": "feelings"
+},
+{
+"id": "b2-shaky",
+"w": "shaky",
+"ipa": "ˈʃeɪ.ki",
+"pos": "adj",
+"lvl": "B2",
+"def": "Moving a little, not steady.",
+"ex": "My hands were shaky.",
+"m": {
+"tr": "titrek",
+"es": "tembloroso",
+"pt": "trémulo",
+"de": "zittrig",
+"ru": "дрожащий",
+"uk": "тремтячий"
+},
+"d": {
+"tr": "Biraz hareket eden, sabit olmayan.",
+"es": "Que se mueve, no firme.",
+"pt": "Que se mexe, não firme.",
+"de": "Nicht ruhig.",
+"ru": "Не твёрдый, трясущийся.",
+"uk": "Не твердий, труский."
+},
+"e": "🫨",
+"c": "describing"
+},
+{
+"id": "b2-shatter",
+"w": "shatter",
+"ipa": "ˈʃæt.ər",
+"pos": "v",
+"lvl": "B2",
+"def": "To break into many small pieces.",
+"ex": "The glass shattered.",
+"m": {
+"tr": "paramparça olmak",
+"es": "hacerse añicos",
+"pt": "estilhaçar",
+"de": "zersplittern",
+"ru": "разбиваться вдребезги",
+"uk": "розбиватися вщент"
+},
+"d": {
+"tr": "Birçok küçük parçaya kırılmak.",
+"es": "Romperse en trozos pequeños.",
+"pt": "Partir-se em pedaços pequenos.",
+"de": "In Stücke brechen.",
+"ru": "Ломаться на мелкие куски.",
+"uk": "Ламатися на дрібні шматки."
+},
+"e": "💥",
+"c": "problems"
+},
+{
+"id": "b2-short-term",
+"w": "short-term",
+"ipa": "ˌʃɔrtˈtɜrm",
+"pos": "adj",
+"lvl": "B2",
+"def": "For a short time.",
+"ex": "It's only a short-term job.",
+"m": {
+"tr": "kısa vadeli",
+"es": "a corto plazo",
+"pt": "a curto prazo",
+"de": "kurzfristig",
+"ru": "краткосрочный",
+"uk": "короткостроковий"
+},
+"d": {
+"tr": "Kısa bir süre için.",
+"es": "Para poco tiempo.",
+"pt": "Para pouco tempo.",
+"de": "Für kurze Zeit.",
+"ru": "На недолгое время.",
+"uk": "На недовгий час."
+},
+"e": "⏳",
+"c": "time"
+},
+{
+"id": "b2-shrink",
+"w": "shrink",
+"ipa": "ʃrɪŋk",
+"pos": "v",
+"lvl": "B2",
+"def": "To become smaller.",
+"ex": "Wool can shrink in hot water.",
+"m": {
+"tr": "çekmek (küçülmek)",
+"es": "encoger",
+"pt": "encolher",
+"de": "schrumpfen",
+"ru": "садиться (уменьшаться)",
+"uk": "сідати (зменшуватися)"
+},
+"d": {
+"tr": "Küçülmek.",
+"es": "Hacerse más pequeño.",
+"pt": "Ficar mais pequeno.",
+"de": "Kleiner werden.",
+"ru": "Становиться меньше.",
+"uk": "Ставати меншим."
+},
+"e": "👕",
+"c": "home"
+},
+{
+"id": "b2-shrug",
+"w": "shrug",
+"ipa": "ʃrʌɡ",
+"pos": "v",
+"lvl": "B2",
+"def": "To move your shoulders up to show you don't know.",
+"ex": "He just shrugged.",
+"m": {
+"tr": "omuz silkmek",
+"es": "encogerse de hombros",
+"pt": "encolher os ombros",
+"de": "mit den Achseln zucken",
+"ru": "пожимать плечами",
+"uk": "знизувати плечима"
+},
+"d": {
+"tr": "Bilmediğini göstermek için omuzlarını kaldırmak.",
+"es": "Subir los hombros por no saber.",
+"pt": "Subir os ombros por não saber.",
+"de": "Schultern heben.",
+"ru": "Поднимать плечи в знак незнания.",
+"uk": "Піднімати плечі на знак незнання."
+},
+"e": "🤷",
+"c": "communication"
+},
+{
+"id": "b2-signify",
+"w": "signify",
+"ipa": "ˈsɪɡ.nə.faɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To mean or show.",
+"ex": "What does this sign signify?",
+"m": {
+"tr": "anlamına gelmek",
+"es": "significar",
+"pt": "significar",
+"de": "bedeuten (bezeichnen)",
+"ru": "означать",
+"uk": "означати"
+},
+"d": {
+"tr": "Anlamak ya da göstermek.",
+"es": "Querer decir.",
+"pt": "Querer dizer.",
+"de": "Etwas bedeuten.",
+"ru": "Иметь смысл.",
+"uk": "Мати значення."
+},
+"e": "🔣",
+"c": "communication"
+},
+{
+"id": "b2-silverware",
+"w": "silverware",
+"ipa": "ˈsɪl.vər.wɛr",
+"pos": "n",
+"lvl": "B2",
+"def": "Knives, forks and spoons.",
+"ex": "Put the silverware on the table.",
+"m": {
+"tr": "çatal bıçak takımı",
+"es": "cubiertos",
+"pt": "talheres",
+"de": "Besteck",
+"ru": "столовые приборы",
+"uk": "столові прибори"
+},
+"d": {
+"tr": "Bıçak, çatal ve kaşıklar.",
+"es": "Cuchillos, tenedores y cucharas.",
+"pt": "Facas, garfos e colheres.",
+"de": "Messer, Gabeln, Löffel.",
+"ru": "Ножи, вилки и ложки.",
+"uk": "Ножі, виделки та ложки."
+},
+"e": "🍴",
+"c": "home"
+},
+{
+"id": "b2-simultaneous",
+"w": "simultaneous",
+"ipa": "ˌsaɪ.məlˈteɪ.ni.əs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Happening at the same time.",
+"ex": "The two events were simultaneous.",
+"m": {
+"tr": "eş zamanlı",
+"es": "simultáneo",
+"pt": "simultâneo",
+"de": "gleichzeitig",
+"ru": "одновременный",
+"uk": "одночасний"
+},
+"d": {
+"tr": "Aynı anda olan.",
+"es": "Que pasa al mismo tiempo.",
+"pt": "Que acontece ao mesmo tempo.",
+"de": "Zur selben Zeit.",
+"ru": "Происходящий в тот же момент.",
+"uk": "Що стається в ту ж мить."
+},
+"e": "⏸️",
+"c": "time"
+},
+{
+"id": "b2-sincere",
+"w": "sincere",
+"ipa": "sɪnˈsɪr",
+"pos": "adj",
+"lvl": "B2",
+"def": "Honest and real.",
+"ex": "Please accept my sincere thanks.",
+"m": {
+"tr": "içten (yürekten)",
+"es": "sincero",
+"pt": "sincero",
+"de": "aufrichtig",
+"ru": "искренний",
+"uk": "щирий"
+},
+"d": {
+"tr": "Dürüst ve gerçek.",
+"es": "Honesto y real.",
+"pt": "Honesto e verdadeiro.",
+"de": "Ehrlich gemeint.",
+"ru": "Честный и настоящий.",
+"uk": "Чесний і справжній."
+},
+"e": "💗",
+"c": "people"
+},
+{
+"id": "b2-sincerity",
+"w": "sincerity",
+"ipa": "sɪnˈsɛr.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Being honest and real.",
+"ex": "I don't doubt her sincerity.",
+"m": {
+"tr": "samimiyet",
+"es": "sinceridad",
+"pt": "sinceridade",
+"de": "Aufrichtigkeit",
+"ru": "искренность",
+"uk": "щирість"
+},
+"d": {
+"tr": "Dürüst ve gerçek olma.",
+"es": "Ser honesto.",
+"pt": "Ser honesto.",
+"de": "Ehrlich sein.",
+"ru": "Честность в чувствах.",
+"uk": "Чесність у почуттях."
+},
+"e": "🤝",
+"c": "people"
+},
+{
+"id": "b2-sketch",
+"w": "sketch",
+"ipa": "skɛtʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "A quick simple drawing.",
+"ex": "She drew a sketch of the house.",
+"m": {
+"tr": "eskiz, taslak çizim",
+"es": "boceto",
+"pt": "esboço (desenho)",
+"de": "Skizze",
+"ru": "набросок",
+"uk": "ескіз"
+},
+"d": {
+"tr": "Hızlı ve basit çizim.",
+"es": "Dibujo rápido y simple.",
+"pt": "Desenho rápido e simples.",
+"de": "Schnelle Zeichnung.",
+"ru": "Быстрый простой рисунок.",
+"uk": "Швидкий простий малюнок."
+},
+"e": "✏️",
+"c": "hobbies"
+},
+{
+"id": "b2-skateboard",
+"w": "skateboard",
+"ipa": "ˈskeɪt.bɔrd",
+"pos": "n",
+"lvl": "B2",
+"def": "A board with wheels you stand on.",
+"ex": "He rides his skateboard to school.",
+"m": {
+"tr": "kaykay",
+"es": "monopatín",
+"pt": "skate",
+"de": "Skateboard",
+"ru": "скейтборд",
+"uk": "скейтборд"
+},
+"d": {
+"tr": "Üstünde durulan tekerlekli tahta.",
+"es": "Tabla con ruedas.",
+"pt": "Prancha com rodas.",
+"de": "Brett mit Rollen.",
+"ru": "Доска на колёсах.",
+"uk": "Дошка на колесах."
+},
+"e": "🛹",
+"c": "hobbies"
+},
+{
+"id": "b2-skateboarder",
+"w": "skateboarder",
+"ipa": "ˈskeɪt.bɔr.dər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who rides a skateboard.",
+"ex": "The skateboarder did a trick.",
+"m": {
+"tr": "kaykaycı",
+"es": "skater (monopatinador)",
+"pt": "skatista",
+"de": "Skater",
+"ru": "скейтбордист",
+"uk": "скейтбордист"
+},
+"d": {
+"tr": "Kaykay süren kişi.",
+"es": "Persona que va en monopatín.",
+"pt": "Pessoa que anda de skate.",
+"de": "Wer Skateboard fährt.",
+"ru": "Тот, кто катается на скейте.",
+"uk": "Той, хто катається на скейті."
+},
+"e": "🛹",
+"c": "hobbies"
+},
+{
+"id": "b2-skilled",
+"w": "skilled",
+"ipa": "skɪld",
+"pos": "adj",
+"lvl": "B2",
+"def": "Having training and ability.",
+"ex": "We need skilled workers.",
+"m": {
+"tr": "vasıflı",
+"es": "cualificado",
+"pt": "qualificado",
+"de": "qualifiziert (gelernt)",
+"ru": "квалифицированный",
+"uk": "кваліфікований"
+},
+"d": {
+"tr": "Eğitimi ve yeteneği olan.",
+"es": "Con formación y capacidad.",
+"pt": "Com formação e capacidade.",
+"de": "Mit Ausbildung.",
+"ru": "Обученный и умелый.",
+"uk": "Навчений і вмілий."
+},
+"e": "🛠️",
+"c": "work"
+},
+{
+"id": "b2-skillful",
+"w": "skillful",
+"ipa": "ˈskɪl.fəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Good at doing something.",
+"ex": "He is a skillful driver.",
+"m": {
+"tr": "becerikli",
+"es": "hábil",
+"pt": "habilidoso",
+"de": "geschickt",
+"ru": "умелый",
+"uk": "умілий"
+},
+"d": {
+"tr": "Bir şeyi yapmakta iyi.",
+"es": "Que hace algo bien.",
+"pt": "Que faz algo bem.",
+"de": "Kann etwas gut.",
+"ru": "Хорошо что-то делающий.",
+"uk": "Що добре щось робить."
+},
+"e": "🎯",
+"c": "describing"
+},
+{
+"id": "b2-skim",
+"w": "skim",
+"ipa": "skɪm",
+"pos": "v",
+"lvl": "B2",
+"def": "To read quickly for the main ideas.",
+"ex": "Skim the text first.",
+"m": {
+"tr": "hızlıca okumak",
+"es": "leer por encima",
+"pt": "ler por alto",
+"de": "überfliegen",
+"ru": "просматривать (бегло)",
+"uk": "переглядати (побіжно)"
+},
+"d": {
+"tr": "Ana fikirler için hızlıca okumak.",
+"es": "Leer rápido las ideas principales.",
+"pt": "Ler rápido as ideias principais.",
+"de": "Schnell lesen.",
+"ru": "Быстро читать главное.",
+"uk": "Швидко читати головне."
+},
+"e": "📖",
+"c": "college"
+},
+{
+"id": "b2-skip",
+"w": "skip",
+"ipa": "skɪp",
+"pos": "v",
+"lvl": "B2",
+"def": "To not do something, or jump lightly.",
+"ex": "Don't skip breakfast.",
+"m": {
+"tr": "atlamak (es geçmek)",
+"es": "saltarse",
+"pt": "saltar (não fazer)",
+"de": "auslassen",
+"ru": "пропускать",
+"uk": "пропускати"
+},
+"d": {
+"tr": "Bir şeyi yapmamak ya da hafifçe zıplamak.",
+"es": "No hacer algo.",
+"pt": "Não fazer algo.",
+"de": "Etwas weglassen.",
+"ru": "Не делать что-то.",
+"uk": "Не робити чогось."
+},
+"e": "⏭️",
+"c": "time"
+},
+{
+"id": "b2-slam",
+"w": "slam",
+"ipa": "slæm",
+"pos": "v",
+"lvl": "B2",
+"def": "To close loudly and with force.",
+"ex": "Don't slam the door!",
+"m": {
+"tr": "çarpmak (kapıyı)",
+"es": "dar un portazo",
+"pt": "bater (com força)",
+"de": "zuknallen",
+"ru": "хлопать (дверью)",
+"uk": "грюкати (дверима)"
+},
+"d": {
+"tr": "Sertçe ve gürültüyle kapatmak.",
+"es": "Cerrar con fuerza y ruido.",
+"pt": "Fechar com força e ruído.",
+"de": "Laut zuschlagen.",
+"ru": "Громко захлопывать.",
+"uk": "Голосно зачиняти."
+},
+"e": "🚪",
+"c": "home"
+},
+{
+"id": "b2-slang",
+"w": "slang",
+"ipa": "slæŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Very informal words.",
+"ex": "\"Cool\" is slang.",
+"m": {
+"tr": "argo",
+"es": "jerga",
+"pt": "gíria",
+"de": "Slang",
+"ru": "сленг",
+"uk": "сленг"
+},
+"d": {
+"tr": "Çok gündelik kelimeler.",
+"es": "Palabras muy informales.",
+"pt": "Palavras muito informais.",
+"de": "Sehr lockere Wörter.",
+"ru": "Очень неформальные слова.",
+"uk": "Дуже неформальні слова."
+},
+"e": "💬",
+"c": "communication"
+},
+{
+"id": "b2-sloppy",
+"w": "sloppy",
+"ipa": "ˈslɑp.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Careless, not tidy.",
+"ex": "This is sloppy work.",
+"m": {
+"tr": "özensiz",
+"es": "descuidado",
+"pt": "desleixado",
+"de": "schlampig",
+"ru": "небрежный",
+"uk": "недбалий"
+},
+"d": {
+"tr": "Dikkatsiz, düzensiz.",
+"es": "Hecho sin cuidado.",
+"pt": "Feito sem cuidado.",
+"de": "Ohne Sorgfalt.",
+"ru": "Сделанный без старания.",
+"uk": "Зроблений без старання."
+},
+"e": "🫠",
+"c": "work"
+},
+{
+"id": "b2-smash",
+"w": "smash",
+"ipa": "smæʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To break into pieces with force.",
+"ex": "The ball smashed the window.",
+"m": {
+"tr": "kırmak (parçalamak)",
+"es": "destrozar",
+"pt": "despedaçar",
+"de": "zerschmettern",
+"ru": "разбивать (вдребезги)",
+"uk": "трощити"
+},
+"d": {
+"tr": "Bir şeyi güçle parçalara ayırmak.",
+"es": "Romper con fuerza.",
+"pt": "Partir com força.",
+"de": "Mit Kraft zerbrechen.",
+"ru": "Разбивать с силой.",
+"uk": "Розбивати з силою."
+},
+"e": "🔨",
+"c": "problems"
+},
+{
+"id": "b2-snap",
+"w": "snap",
+"ipa": "snæp",
+"pos": "v",
+"lvl": "B2",
+"def": "To break suddenly with a sharp sound.",
+"ex": "The pencil snapped.",
+"m": {
+"tr": "çat diye kırılmak",
+"es": "partirse (con chasquido)",
+"pt": "estalar (partir)",
+"de": "zerbrechen (knacken)",
+"ru": "ломаться с треском",
+"uk": "ламатися з тріском"
+},
+"d": {
+"tr": "Keskin bir sesle aniden kırılmak.",
+"es": "Romperse de golpe con ruido.",
+"pt": "Partir-se de repente com ruído.",
+"de": "Plötzlich knackend brechen.",
+"ru": "Внезапно ломаться со звуком.",
+"uk": "Раптово ламатися зі звуком."
+},
+"e": "🫰",
+"c": "problems"
+},
+{
+"id": "b2-sneak",
+"w": "sneak",
+"ipa": "snik",
+"pos": "v",
+"lvl": "B2",
+"def": "To go somewhere secretly.",
+"ex": "He tried to sneak out of the house.",
+"m": {
+"tr": "gizlice gitmek",
+"es": "escabullirse",
+"pt": "esgueirar-se",
+"de": "schleichen",
+"ru": "красться",
+"uk": "крастися"
+},
+"d": {
+"tr": "Bir yere gizlice gitmek.",
+"es": "Ir a un sitio a escondidas.",
+"pt": "Ir a um sítio às escondidas.",
+"de": "Heimlich gehen.",
+"ru": "Идти тайком.",
+"uk": "Іти потай."
+},
+"e": "🥷",
+"c": "people"
+},
+{
+"id": "b2-sniff",
+"w": "sniff",
+"ipa": "snɪf",
+"pos": "v",
+"lvl": "B2",
+"def": "To breathe in through your nose to smell.",
+"ex": "The dog sniffed the bag.",
+"m": {
+"tr": "koklamak",
+"es": "olfatear",
+"pt": "farejar",
+"de": "schnüffeln",
+"ru": "нюхать",
+"uk": "нюхати"
+},
+"d": {
+"tr": "Koku almak için burnundan nefes çekmek.",
+"es": "Respirar por la nariz para oler.",
+"pt": "Respirar pelo nariz para cheirar.",
+"de": "Durch die Nase riechen.",
+"ru": "Втягивать воздух носом.",
+"uk": "Втягувати повітря носом."
+},
+"e": "👃",
+"c": "describing"
+},
+{
+"id": "b2-snore",
+"w": "snore",
+"ipa": "snɔr",
+"pos": "v",
+"lvl": "B2",
+"def": "To breathe loudly while sleeping.",
+"ex": "My dad snores at night.",
+"m": {
+"tr": "horlamak",
+"es": "roncar",
+"pt": "ressonar",
+"de": "schnarchen",
+"ru": "храпеть",
+"uk": "хропіти"
+},
+"d": {
+"tr": "Uyurken gürültüyle nefes almak.",
+"es": "Respirar con ruido al dormir.",
+"pt": "Respirar com ruído ao dormir.",
+"de": "Im Schlaf laut atmen.",
+"ru": "Громко дышать во сне.",
+"uk": "Голосно дихати уві сні."
+},
+"e": "😴",
+"c": "home"
+},
+{
+"id": "b2-snowball",
+"w": "snowball",
+"ipa": "ˈsnoʊ.bɔl",
+"pos": "n",
+"lvl": "B2",
+"def": "A ball of snow.",
+"ex": "The kids threw snowballs.",
+"m": {
+"tr": "kartopu",
+"es": "bola de nieve",
+"pt": "bola de neve",
+"de": "Schneeball",
+"ru": "снежок",
+"uk": "сніжка"
+},
+"d": {
+"tr": "Kardan top.",
+"es": "Nieve apretada en forma redonda.",
+"pt": "Neve apertada em forma redonda.",
+"de": "Ball aus Schnee.",
+"ru": "Шар из снега.",
+"uk": "Куля зі снігу."
+},
+"e": "☃️",
+"c": "nature"
+},
+{
+"id": "b2-soak",
+"w": "soak",
+"ipa": "soʊk",
+"pos": "v",
+"lvl": "B2",
+"def": "To make very wet, or leave in water.",
+"ex": "Soak the beans overnight.",
+"m": {
+"tr": "ıslatmak (suda bekletmek)",
+"es": "remojar",
+"pt": "pôr de molho",
+"de": "einweichen",
+"ru": "замачивать",
+"uk": "замочувати"
+},
+"d": {
+"tr": "Çok ıslatmak ya da suda bırakmak.",
+"es": "Dejar en agua.",
+"pt": "Deixar em água.",
+"de": "In Wasser legen.",
+"ru": "Оставлять в воде.",
+"uk": "Залишати у воді."
+},
+"e": "💧",
+"c": "home"
+},
+{
+"id": "b2-soaked",
+"w": "soaked",
+"ipa": "soʊkt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very wet.",
+"ex": "I got soaked in the rain.",
+"m": {
+"tr": "sırılsıklam",
+"es": "empapado",
+"pt": "encharcado",
+"de": "durchnässt",
+"ru": "промокший",
+"uk": "змоклий"
+},
+"d": {
+"tr": "Çok ıslak.",
+"es": "Muy mojado.",
+"pt": "Muito molhado.",
+"de": "Sehr nass.",
+"ru": "Совсем мокрый.",
+"uk": "Зовсім мокрий."
+},
+"e": "🌧️",
+"c": "nature"
+},
+{
+"id": "b2-soar",
+"w": "soar",
+"ipa": "sɔr",
+"pos": "v",
+"lvl": "B2",
+"def": "To fly high, or rise quickly.",
+"ex": "Birds soar above the hills.",
+"m": {
+"tr": "süzülmek, fırlamak",
+"es": "elevarse, dispararse",
+"pt": "planar, disparar",
+"de": "in die Höhe steigen",
+"ru": "парить, взлетать",
+"uk": "ширяти, злітати"
+},
+"d": {
+"tr": "Yükseklerde uçmak ya da hızla yükselmek.",
+"es": "Volar alto o subir rápido.",
+"pt": "Voar alto ou subir rápido.",
+"de": "Hoch fliegen.",
+"ru": "Летать высоко.",
+"uk": "Літати високо."
+},
+"e": "🦅",
+"c": "nature"
+},
+{
+"id": "b2-sob",
+"w": "sob",
+"ipa": "sɑb",
+"pos": "v",
+"lvl": "B2",
+"def": "To cry loudly.",
+"ex": "I heard her sob in her room.",
+"m": {
+"tr": "hıçkıra hıçkıra ağlamak",
+"es": "sollozar",
+"pt": "soluçar",
+"de": "schluchzen",
+"ru": "рыдать",
+"uk": "ридати"
+},
+"d": {
+"tr": "Yüksek sesle ağlamak.",
+"es": "Llorar con fuerza.",
+"pt": "Chorar com força.",
+"de": "Laut weinen.",
+"ru": "Громко плакать.",
+"uk": "Голосно плакати."
+},
+"e": "😭",
+"c": "feelings"
+},
+{
+"id": "b2-so-called",
+"w": "so-called",
+"ipa": "ˌsoʊˈkɔld",
+"pos": "adj",
+"lvl": "B2",
+"def": "Named this, maybe wrongly.",
+"ex": "Where is your so-called friend?",
+"m": {
+"tr": "sözde",
+"es": "supuesto (así llamado)",
+"pt": "suposto (dito)",
+"de": "sogenannt",
+"ru": "так называемый",
+"uk": "так званий"
+},
+"d": {
+"tr": "Böyle adlandırılan, belki yanlışlıkla.",
+"es": "Llamado así, quizá sin razón.",
+"pt": "Chamado assim, talvez sem razão.",
+"de": "So benannt, vielleicht falsch.",
+"ru": "Названный так, возможно зря.",
+"uk": "Названий так, можливо даремно."
+},
+"e": "🙄",
+"c": "thinking"
+},
+{
+"id": "b2-socialize",
+"w": "socialize",
+"ipa": "ˈsoʊ.ʃə.laɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To spend time with other people for fun.",
+"ex": "I like to socialize after work.",
+"m": {
+"tr": "sosyalleşmek",
+"es": "socializar",
+"pt": "socializar",
+"de": "unter Leute gehen",
+"ru": "общаться (проводить время с людьми)",
+"uk": "спілкуватися (проводити час з людьми)"
+},
+"d": {
+"tr": "Eğlence için başkalarıyla vakit geçirmek.",
+"es": "Pasar tiempo con otros.",
+"pt": "Passar tempo com outros.",
+"de": "Zeit mit anderen verbringen.",
+"ru": "Проводить время с людьми.",
+"uk": "Проводити час з людьми."
+},
+"e": "🥂",
+"c": "people"
+},
+{
+"id": "b2-softness",
+"w": "softness",
+"ipa": "ˈsɔft.nəs",
+"pos": "n",
+"lvl": "B2",
+"def": "Being soft.",
+"ex": "I love the softness of this blanket.",
+"m": {
+"tr": "yumuşaklık",
+"es": "suavidad",
+"pt": "suavidade",
+"de": "Weichheit",
+"ru": "мягкость",
+"uk": "м'якість"
+},
+"d": {
+"tr": "Yumuşak olma.",
+"es": "Ser suave.",
+"pt": "Ser macio.",
+"de": "Das Weichsein.",
+"ru": "Свойство мягкого.",
+"uk": "Властивість м'якого."
+},
+"e": "🧸",
+"c": "describing"
+},
+{
+"id": "b2-solar",
+"w": "solar",
+"ipa": "ˈsoʊ.lər",
+"pos": "adj",
+"lvl": "B2",
+"def": "About the sun.",
+"ex": "We have solar panels on the roof.",
+"m": {
+"tr": "güneş (enerjisi)",
+"es": "solar",
+"pt": "solar",
+"de": "Solar-",
+"ru": "солнечный (энергия)",
+"uk": "сонячний (енергія)"
+},
+"d": {
+"tr": "Güneşle ilgili.",
+"es": "Relacionado con el sol.",
+"pt": "Relacionado com o sol.",
+"de": "Die Sonne betreffend.",
+"ru": "Связанный с солнцем.",
+"uk": "Пов'язаний із сонцем."
+},
+"e": "☀️",
+"c": "nature"
+},
+{
+"id": "b2-solo",
+"w": "solo",
+"ipa": "ˈsoʊ.loʊ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Done alone.",
+"ex": "She went on a solo trip.",
+"m": {
+"tr": "tek başına, solo",
+"es": "en solitario",
+"pt": "a solo",
+"de": "solo (allein)",
+"ru": "сольный (в одиночку)",
+"uk": "сольний (самотужки)"
+},
+"d": {
+"tr": "Yalnız yapılan.",
+"es": "Hecho a solas.",
+"pt": "Feito sozinho.",
+"de": "Allein gemacht.",
+"ru": "Сделанный одним.",
+"uk": "Зроблений одним."
+},
+"e": "🎸",
+"c": "hobbies"
+},
+{
+"id": "b2-sophisticated",
+"w": "sophisticated",
+"ipa": "səˈfɪs.tɪ.keɪ.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Advanced, or stylish and experienced.",
+"ex": "It's a sophisticated system.",
+"m": {
+"tr": "sofistike",
+"es": "sofisticado",
+"pt": "sofisticado",
+"de": "anspruchsvoll (raffiniert)",
+"ru": "сложный, изысканный",
+"uk": "складний, вишуканий"
+},
+"d": {
+"tr": "Gelişmiş ya da şık ve deneyimli.",
+"es": "Avanzado o elegante.",
+"pt": "Avançado ou elegante.",
+"de": "Hochentwickelt.",
+"ru": "Продвинутый или утончённый.",
+"uk": "Просунутий або витончений."
+},
+"e": "🎩",
+"c": "describing"
+},
+{
+"id": "b2-soundtrack",
+"w": "soundtrack",
+"ipa": "ˈsaʊnd.træk",
+"pos": "n",
+"lvl": "B2",
+"def": "The music of a film.",
+"ex": "The film has a great soundtrack.",
+"m": {
+"tr": "film müziği",
+"es": "banda sonora",
+"pt": "banda sonora",
+"de": "Soundtrack",
+"ru": "саундтрек",
+"uk": "саундтрек"
+},
+"d": {
+"tr": "Bir filmin müziği.",
+"es": "Música de una película.",
+"pt": "Música de um filme.",
+"de": "Musik eines Films.",
+"ru": "Музыка из фильма.",
+"uk": "Музика з фільму."
+},
+"e": "🎬",
+"c": "hobbies"
+},
+{
+"id": "b2-soybean",
+"w": "soybean",
+"ipa": "ˈsɔɪ.bin",
+"pos": "n",
+"lvl": "B2",
+"def": "A bean used for food and oil.",
+"ex": "Tofu is made from soybeans.",
+"m": {
+"tr": "soya fasulyesi",
+"es": "soja (grano)",
+"pt": "soja (grão)",
+"de": "Sojabohne",
+"ru": "соевый боб",
+"uk": "соєвий біб"
+},
+"d": {
+"tr": "Yiyecek ve yağ için kullanılan fasulye.",
+"es": "Grano usado para comida y aceite.",
+"pt": "Grão usado para comida e óleo.",
+"de": "Bohne für Essen und Öl.",
+"ru": "Боб для еды и масла.",
+"uk": "Біб для їжі та олії."
+},
+"e": "🫘",
+"c": "food"
+},
+{
+"id": "b2-spa",
+"w": "spa",
+"ipa": "spɑ",
+"pos": "n",
+"lvl": "B2",
+"def": "A place for health and beauty treatments.",
+"ex": "We spent a day at the spa.",
+"m": {
+"tr": "kaplıca, spa",
+"es": "balneario (spa)",
+"pt": "termas (spa)",
+"de": "Wellness (Spa)",
+"ru": "спа",
+"uk": "спа"
+},
+"d": {
+"tr": "Sağlık ve güzellik bakımı yeri.",
+"es": "Lugar para tratamientos de belleza.",
+"pt": "Lugar para tratamentos de beleza.",
+"de": "Ort für Wellness.",
+"ru": "Место для процедур.",
+"uk": "Місце для процедур."
+},
+"e": "🧖",
+"c": "hobbies"
+},
+{
+"id": "b2-span",
+"w": "span",
+"ipa": "spæn",
+"pos": "n",
+"lvl": "B2",
+"def": "A length of time or space.",
+"ex": "He has a short attention span.",
+"m": {
+"tr": "süre, aralık",
+"es": "lapso",
+"pt": "duração (intervalo)",
+"de": "Spanne",
+"ru": "промежуток",
+"uk": "проміжок"
+},
+"d": {
+"tr": "Bir zaman ya da alan uzunluğu.",
+"es": "Periodo de tiempo o espacio.",
+"pt": "Período de tempo ou espaço.",
+"de": "Zeitraum oder Abstand.",
+"ru": "Отрезок времени.",
+"uk": "Відрізок часу."
+},
+"e": "📏",
+"c": "time"
+},
+{
+"id": "b2-spare",
+"w": "spare",
+"ipa": "spɛr",
+"pos": "adj",
+"lvl": "B2",
+"def": "Extra, not used now.",
+"ex": "Do you have a spare key?",
+"m": {
+"tr": "yedek (fazladan)",
+"es": "de repuesto",
+"pt": "sobressalente",
+"de": "Ersatz-",
+"ru": "запасной",
+"uk": "запасний"
+},
+"d": {
+"tr": "Fazladan, şimdi kullanılmayan.",
+"es": "Extra, que no se usa ahora.",
+"pt": "Extra, que não se usa agora.",
+"de": "Zusätzlich, unbenutzt.",
+"ru": "Лишний про запас.",
+"uk": "Зайвий про запас."
+},
+"e": "🔑",
+"c": "home"
+},
+{
+"id": "b2-spark",
+"w": "spark",
+"ipa": "spɑrk",
+"pos": "n",
+"lvl": "B2",
+"def": "A very small piece of fire.",
+"ex": "A spark started the fire.",
+"m": {
+"tr": "kıvılcım",
+"es": "chispa",
+"pt": "faísca",
+"de": "Funke",
+"ru": "искра",
+"uk": "іскра"
+},
+"d": {
+"tr": "Çok küçük ateş parçası.",
+"es": "Trocito de fuego.",
+"pt": "Pedacinho de fogo.",
+"de": "Kleines Feuerteilchen.",
+"ru": "Крошечная частица огня.",
+"uk": "Крихітна частка вогню."
+},
+"e": "✨",
+"c": "nature"
+},
+{
+"id": "b2-sparkling",
+"w": "sparkling",
+"ipa": "ˈspɑr.klɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Shining, or with bubbles.",
+"ex": "I'd like sparkling water.",
+"m": {
+"tr": "köpüklü, parıldayan",
+"es": "con gas, brillante",
+"pt": "com gás, brilhante",
+"de": "sprudelnd, funkelnd",
+"ru": "газированный, сверкающий",
+"uk": "газований, блискучий"
+},
+"d": {
+"tr": "Parlayan ya da kabarcıklı.",
+"es": "Que brilla o tiene burbujas.",
+"pt": "Que brilha ou tem bolhas.",
+"de": "Glänzend oder mit Blasen.",
+"ru": "Блестящий или с пузырьками.",
+"uk": "Блискучий або з бульбашками."
+},
+"e": "🥂",
+"c": "food"
+},
+{
+"id": "b2-sparrow",
+"w": "sparrow",
+"ipa": "ˈspær.oʊ",
+"pos": "n",
+"lvl": "B2",
+"def": "A small brown bird.",
+"ex": "A sparrow sat on the window.",
+"m": {
+"tr": "serçe",
+"es": "gorrión",
+"pt": "pardal",
+"de": "Spatz",
+"ru": "воробей",
+"uk": "горобець"
+},
+"d": {
+"tr": "Küçük kahverengi kuş.",
+"es": "Pájaro pequeño y marrón.",
+"pt": "Pássaro pequeno e castanho.",
+"de": "Kleiner brauner Vogel.",
+"ru": "Маленькая коричневая птица.",
+"uk": "Маленький коричневий птах."
+},
+"e": "🐦",
+"c": "nature"
+},
+{
+"id": "b2-spectacle",
+"w": "spectacle",
+"ipa": "ˈspɛk.tə.kəl",
+"pos": "n",
+"lvl": "B2",
+"def": "An exciting thing to watch.",
+"ex": "The fireworks were a great spectacle.",
+"m": {
+"tr": "gösteri, seyirlik",
+"es": "espectáculo",
+"pt": "espetáculo",
+"de": "Spektakel",
+"ru": "зрелище",
+"uk": "видовище"
+},
+"d": {
+"tr": "İzlemesi heyecanlı bir şey.",
+"es": "Algo emocionante de ver.",
+"pt": "Algo emocionante de ver.",
+"de": "Etwas Spannendes zum Sehen.",
+"ru": "То, на что интересно смотреть.",
+"uk": "Те, на що цікаво дивитися."
+},
+"e": "🎆",
+"c": "hobbies"
+},
+{
+"id": "b2-spin",
+"w": "spin",
+"ipa": "spɪn",
+"pos": "v",
+"lvl": "B2",
+"def": "To turn around quickly.",
+"ex": "The wheel spins fast.",
+"m": {
+"tr": "dönmek (hızla)",
+"es": "girar (rápido)",
+"pt": "girar (depressa)",
+"de": "sich drehen (schnell)",
+"ru": "крутиться",
+"uk": "крутитися"
+},
+"d": {
+"tr": "Hızla dönmek.",
+"es": "Dar vueltas rápido.",
+"pt": "Dar voltas depressa.",
+"de": "Schnell drehen.",
+"ru": "Быстро вращаться.",
+"uk": "Швидко обертатися."
+},
+"e": "🌀",
+"c": "describing"
+},
+{
+"id": "b2-spokesman",
+"w": "spokesman",
+"ipa": "ˈspoʊks.mən",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who speaks for a group.",
+"ex": "A company spokesman answered.",
+"m": {
+"tr": "sözcü",
+"es": "portavoz",
+"pt": "porta-voz",
+"de": "Sprecher",
+"ru": "представитель (пресс-секретарь)",
+"uk": "речник"
+},
+"d": {
+"tr": "Bir grup adına konuşan kişi.",
+"es": "Persona que habla por un grupo.",
+"pt": "Pessoa que fala por um grupo.",
+"de": "Wer für eine Gruppe spricht.",
+"ru": "Говорящий от имени группы.",
+"uk": "Той, хто говорить від імені групи."
+},
+"e": "🎤",
+"c": "work"
+},
+{
+"id": "b2-spray",
+"w": "spray",
+"ipa": "spreɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To put liquid on something in small drops.",
+"ex": "Spray the plants with water.",
+"m": {
+"tr": "püskürtmek",
+"es": "rociar",
+"pt": "borrifar",
+"de": "sprühen",
+"ru": "брызгать (распылять)",
+"uk": "бризкати (розпилювати)"
+},
+"d": {
+"tr": "Sıvıyı küçük damlalarla sıkmak.",
+"es": "Echar líquido en gotitas.",
+"pt": "Deitar líquido em gotinhas.",
+"de": "Flüssigkeit fein verteilen.",
+"ru": "Разбрызгивать жидкость.",
+"uk": "Розбризкувати рідину."
+},
+"e": "🧴",
+"c": "home"
+},
+{
+"id": "b2-spreadsheet",
+"w": "spreadsheet",
+"ipa": "ˈsprɛd.ʃit",
+"pos": "n",
+"lvl": "B2",
+"def": "A computer table for numbers.",
+"ex": "I put the costs in a spreadsheet.",
+"m": {
+"tr": "hesap tablosu",
+"es": "hoja de cálculo",
+"pt": "folha de cálculo",
+"de": "Tabelle (Tabellenkalkulation)",
+"ru": "электронная таблица",
+"uk": "електронна таблиця"
+},
+"d": {
+"tr": "Sayılar için bilgisayar tablosu.",
+"es": "Tabla de números en el ordenador.",
+"pt": "Tabela de números no computador.",
+"de": "Tabelle am Computer.",
+"ru": "Таблица чисел на компьютере.",
+"uk": "Таблиця чисел на комп'ютері."
+},
+"e": "📊",
+"c": "work"
+},
+{
+"id": "b2-spur",
+"w": "spur",
+"ipa": "spɜr",
+"pos": "v",
+"lvl": "B2",
+"def": "To encourage to do something.",
+"ex": "Her words spurred me on.",
+"m": {
+"tr": "teşvik etmek (kamçılamak)",
+"es": "espolear",
+"pt": "incitar",
+"de": "anspornen",
+"ru": "подстёгивать",
+"uk": "підганяти"
+},
+"d": {
+"tr": "Bir şeyi yapmaya teşvik etmek.",
+"es": "Animar a actuar.",
+"pt": "Estimular a agir.",
+"de": "Antreiben.",
+"ru": "Побуждать действовать.",
+"uk": "Спонукати діяти."
+},
+"e": "🐎",
+"c": "goals"
+},
+{
+"id": "b2-squad",
+"w": "squad",
+"ipa": "skwɑd",
+"pos": "n",
+"lvl": "B2",
+"def": "A small team.",
+"ex": "He is in the national squad.",
+"m": {
+"tr": "ekip, kadro",
+"es": "equipo (plantilla)",
+"pt": "equipa (plantel)",
+"de": "Kader (Trupp)",
+"ru": "отряд, состав",
+"uk": "загін, склад"
+},
+"d": {
+"tr": "Küçük bir takım.",
+"es": "Grupo pequeño.",
+"pt": "Grupo pequeno.",
+"de": "Kleine Mannschaft.",
+"ru": "Небольшая команда.",
+"uk": "Невелика команда."
+},
+"e": "👥",
+"c": "work"
+},
+{
+"id": "b2-squash",
+"w": "squash",
+"ipa": "skwɑʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "A sport with rackets in a small room.",
+"ex": "Let's play squash.",
+"m": {
+"tr": "squash",
+"es": "squash",
+"pt": "squash",
+"de": "Squash",
+"ru": "сквош",
+"uk": "сквош"
+},
+"d": {
+"tr": "Küçük bir odada raketle oynanan spor.",
+"es": "Deporte de raqueta en una sala.",
+"pt": "Desporto de raquete numa sala.",
+"de": "Schlägersport im Raum.",
+"ru": "Игра с ракеткой в зале.",
+"uk": "Гра з ракеткою в залі."
+},
+"e": "🎾",
+"c": "hobbies"
+},
+{
+"id": "b2-squeeze",
+"w": "squeeze",
+"ipa": "skwiz",
+"pos": "v",
+"lvl": "B2",
+"def": "To press hard.",
+"ex": "Squeeze the lemon.",
+"m": {
+"tr": "sıkmak",
+"es": "exprimir (apretar)",
+"pt": "espremer",
+"de": "auspressen (drücken)",
+"ru": "выжимать (сжимать)",
+"uk": "вичавлювати (стискати)"
+},
+"d": {
+"tr": "Sertçe bastırmak.",
+"es": "Apretar fuerte.",
+"pt": "Apertar com força.",
+"de": "Fest drücken.",
+"ru": "Сильно сжимать.",
+"uk": "Сильно стискати."
+},
+"e": "🍋",
+"c": "food"
+},
+{
+"id": "b2-stability",
+"w": "stability",
+"ipa": "stəˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Being steady and not changing.",
+"ex": "Children need stability.",
+"m": {
+"tr": "istikrar",
+"es": "estabilidad",
+"pt": "estabilidade",
+"de": "Stabilität",
+"ru": "стабильность",
+"uk": "стабільність"
+},
+"d": {
+"tr": "Sabit olma, değişmeme.",
+"es": "Ser firme, sin cambios.",
+"pt": "Ser firme, sem mudanças.",
+"de": "Gleichbleibend sein.",
+"ru": "Постоянство.",
+"uk": "Сталість."
+},
+"e": "⚖️",
+"c": "describing"
+},
+{
+"id": "b2-stack",
+"w": "stack",
+"ipa": "stæk",
+"pos": "n",
+"lvl": "B2",
+"def": "A neat pile.",
+"ex": "There's a stack of books on the desk.",
+"m": {
+"tr": "yığın (düzgün)",
+"es": "pila (montón ordenado)",
+"pt": "pilha",
+"de": "Stapel",
+"ru": "стопка",
+"uk": "стос"
+},
+"d": {
+"tr": "Düzgün bir yığın.",
+"es": "Montón ordenado.",
+"pt": "Monte arrumado.",
+"de": "Ordentlicher Haufen.",
+"ru": "Аккуратная груда.",
+"uk": "Акуратна купа."
+},
+"e": "📚",
+"c": "home"
+},
+{
+"id": "b2-stagger",
+"w": "stagger",
+"ipa": "ˈstæɡ.ər",
+"pos": "v",
+"lvl": "B2",
+"def": "To walk as if you might fall.",
+"ex": "He staggered to the door.",
+"m": {
+"tr": "sendelemek",
+"es": "tambalearse",
+"pt": "cambalear",
+"de": "taumeln",
+"ru": "шататься (идти)",
+"uk": "хитатися"
+},
+"d": {
+"tr": "Düşecekmiş gibi yürümek.",
+"es": "Andar casi cayéndose.",
+"pt": "Andar quase a cair.",
+"de": "Unsicher gehen.",
+"ru": "Идти, едва не падая.",
+"uk": "Іти, ледь не падаючи."
+},
+"e": "🥴",
+"c": "problems"
+},
+{
+"id": "b2-stain",
+"w": "stain",
+"ipa": "steɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A dirty mark that is hard to remove.",
+"ex": "There's a coffee stain on my shirt.",
+"m": {
+"tr": "leke",
+"es": "mancha",
+"pt": "nódoa",
+"de": "Fleck",
+"ru": "пятно",
+"uk": "пляма"
+},
+"d": {
+"tr": "Çıkması zor kirli iz.",
+"es": "Marca sucia difícil de quitar.",
+"pt": "Marca suja difícil de tirar.",
+"de": "Schmutz, schwer zu entfernen.",
+"ru": "Трудновыводимый след грязи.",
+"uk": "Важковивідний слід бруду."
+},
+"e": "🫗",
+"c": "home"
+},
+{
+"id": "b2-stake",
+"w": "stake",
+"ipa": "steɪk",
+"pos": "n",
+"lvl": "B2",
+"def": "Money risked, or a share in a business.",
+"ex": "He has a stake in the company.",
+"m": {
+"tr": "pay, hisse",
+"es": "participación (en una empresa)",
+"pt": "participação",
+"de": "Anteil",
+"ru": "доля (ставка)",
+"uk": "частка (ставка)"
+},
+"d": {
+"tr": "Riske atılan para ya da bir işteki pay.",
+"es": "Dinero arriesgado o parte de un negocio.",
+"pt": "Dinheiro arriscado ou parte de um negócio.",
+"de": "Einsatz oder Beteiligung.",
+"ru": "Вложенная доля.",
+"uk": "Вкладена частка."
+},
+"e": "🎲",
+"c": "bank"
+},
+{
+"id": "b2-stammer",
+"w": "stammer",
+"ipa": "ˈstæm.ər",
+"pos": "v",
+"lvl": "B2",
+"def": "To speak with pauses and repeated sounds.",
+"ex": "He stammered when he was nervous.",
+"m": {
+"tr": "kekelemek",
+"es": "tartamudear",
+"pt": "gaguejar",
+"de": "stottern",
+"ru": "заикаться",
+"uk": "заїкатися"
+},
+"d": {
+"tr": "Duraksayarak ve sesleri tekrar ederek konuşmak.",
+"es": "Hablar repitiendo sonidos.",
+"pt": "Falar repetindo sons.",
+"de": "Mit Wiederholungen sprechen.",
+"ru": "Говорить с запинками.",
+"uk": "Говорити із запинками."
+},
+"e": "🗣️",
+"c": "communication"
+},
+{
+"id": "b2-standby",
+"w": "standby",
+"ipa": "ˈstænd.baɪ",
+"pos": "n",
+"lvl": "B2",
+"def": "Ready to be used if needed.",
+"ex": "Keep a phone on standby.",
+"m": {
+"tr": "bekleme, yedek",
+"es": "reserva (en espera)",
+"pt": "prontidão (espera)",
+"de": "Bereitschaft",
+"ru": "режим ожидания",
+"uk": "режим очікування"
+},
+"d": {
+"tr": "Gerekirse kullanılmaya hazır.",
+"es": "Listo por si hace falta.",
+"pt": "Pronto se for preciso.",
+"de": "Bereit, wenn nötig.",
+"ru": "Готовность при нужде.",
+"uk": "Готовність у разі потреби."
+},
+"e": "🔋",
+"c": "support"
+},
+{
+"id": "b2-standstill",
+"w": "standstill",
+"ipa": "ˈstænd.stɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "A stop, no movement.",
+"ex": "Traffic came to a standstill.",
+"m": {
+"tr": "durma (tamamen)",
+"es": "paralización",
+"pt": "paralisação",
+"de": "Stillstand",
+"ru": "остановка (полная)",
+"uk": "зупинка (повна)"
+},
+"d": {
+"tr": "Hareket yok, durma.",
+"es": "Parada total.",
+"pt": "Paragem total.",
+"de": "Kein Bewegen.",
+"ru": "Полное прекращение движения.",
+"uk": "Повне припинення руху."
+},
+"e": "🚦",
+"c": "license"
+},
+{
+"id": "b2-stanza",
+"w": "stanza",
+"ipa": "ˈstæn.zə",
+"pos": "n",
+"lvl": "B2",
+"def": "A group of lines in a poem.",
+"ex": "Read the first stanza.",
+"m": {
+"tr": "kıta (şiir)",
+"es": "estrofa",
+"pt": "estrofe",
+"de": "Strophe",
+"ru": "строфа",
+"uk": "строфа"
+},
+"d": {
+"tr": "Şiirde bir grup satır.",
+"es": "Grupo de versos de un poema.",
+"pt": "Grupo de versos de um poema.",
+"de": "Versgruppe im Gedicht.",
+"ru": "Группа строк стиха.",
+"uk": "Група рядків вірша."
+},
+"e": "📜",
+"c": "college"
+},
+{
+"id": "b2-startle",
+"w": "startle",
+"ipa": "ˈstɑr.təl",
+"pos": "v",
+"lvl": "B2",
+"def": "To surprise and frighten suddenly.",
+"ex": "The noise startled me.",
+"m": {
+"tr": "ürkütmek",
+"es": "sobresaltar",
+"pt": "sobressaltar",
+"de": "aufschrecken",
+"ru": "вспугнуть",
+"uk": "налякати (раптово)"
+},
+"d": {
+"tr": "Aniden şaşırtıp korkutmak.",
+"es": "Asustar de repente.",
+"pt": "Assustar de repente.",
+"de": "Plötzlich erschrecken.",
+"ru": "Внезапно напугать.",
+"uk": "Раптово злякати."
+},
+"e": "😲",
+"c": "feelings"
+},
+{
+"id": "b2-statewide",
+"w": "statewide",
+"ipa": "ˈsteɪt.waɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "In all parts of a state.",
+"ex": "There's a statewide ban.",
+"m": {
+"tr": "eyalet çapında",
+"es": "en todo el estado",
+"pt": "em todo o estado",
+"de": "im ganzen Bundesstaat",
+"ru": "по всему штату",
+"uk": "по всьому штату"
+},
+"d": {
+"tr": "Bir eyaletin her yerinde.",
+"es": "En cada parte de un estado.",
+"pt": "Em cada parte de um estado.",
+"de": "Im ganzen Bundesland.",
+"ru": "По всей территории штата.",
+"uk": "На всій території штату."
+},
+"e": "🗺️",
+"c": "townServices"
+},
+{
+"id": "b2-statistics",
+"w": "statistics",
+"ipa": "stəˈtɪs.tɪks",
+"pos": "n",
+"lvl": "B2",
+"def": "Numbers that show facts.",
+"ex": "The statistics show a rise.",
+"m": {
+"tr": "istatistik",
+"es": "estadística",
+"pt": "estatística",
+"de": "Statistik",
+"ru": "статистика",
+"uk": "статистика"
+},
+"d": {
+"tr": "Gerçekleri gösteren sayılar.",
+"es": "Números que muestran hechos.",
+"pt": "Números que mostram factos.",
+"de": "Zahlen zu Fakten.",
+"ru": "Числа, отражающие факты.",
+"uk": "Числа, що відображають факти."
+},
+"e": "📈",
+"c": "college"
+},
+{
+"id": "b2-statesman",
+"w": "statesman",
+"ipa": "ˈsteɪts.mən",
+"pos": "n",
+"lvl": "B2",
+"def": "A respected political leader.",
+"ex": "He was a great statesman.",
+"m": {
+"tr": "devlet adamı",
+"es": "estadista",
+"pt": "estadista",
+"de": "Staatsmann",
+"ru": "государственный деятель",
+"uk": "державний діяч"
+},
+"d": {
+"tr": "Saygın siyasi lider.",
+"es": "Líder político respetado.",
+"pt": "Líder político respeitado.",
+"de": "Angesehener Politiker.",
+"ru": "Уважаемый политический лидер.",
+"uk": "Шанований політичний лідер."
+},
+"e": "🎩",
+"c": "townServices"
+},
+{
+"id": "b2-steer",
+"w": "steer",
+"ipa": "stɪr",
+"pos": "v",
+"lvl": "B2",
+"def": "To control the direction of a vehicle.",
+"ex": "Steer the car to the left.",
+"m": {
+"tr": "direksiyonu çevirmek",
+"es": "conducir (dirigir)",
+"pt": "conduzir (dirigir)",
+"de": "lenken",
+"ru": "управлять (рулём)",
+"uk": "кермувати"
+},
+"d": {
+"tr": "Bir aracın yönünü kontrol etmek.",
+"es": "Controlar la dirección de un vehículo.",
+"pt": "Controlar a direção de um veículo.",
+"de": "Die Richtung steuern.",
+"ru": "Направлять транспорт.",
+"uk": "Спрямовувати транспорт."
+},
+"e": "🛞",
+"c": "license"
+},
+{
+"id": "b2-stereotype",
+"w": "stereotype",
+"ipa": "ˈstɛr.i.ə.taɪp",
+"pos": "n",
+"lvl": "B2",
+"def": "A fixed, often wrong, idea about a group.",
+"ex": "That's just a stereotype.",
+"m": {
+"tr": "kalıp yargı",
+"es": "estereotipo",
+"pt": "estereótipo",
+"de": "Klischee (Stereotyp)",
+"ru": "стереотип",
+"uk": "стереотип"
+},
+"d": {
+"tr": "Bir grup hakkında çoğu zaman yanlış sabit fikir.",
+"es": "Idea fija y a menudo falsa sobre un grupo.",
+"pt": "Ideia fixa e muitas vezes falsa sobre um grupo.",
+"de": "Feste, oft falsche Vorstellung.",
+"ru": "Устойчивое, часто ложное мнение.",
+"uk": "Стале, часто хибне уявлення."
+},
+"e": "🏷️",
+"c": "thinking"
 }
 ]
