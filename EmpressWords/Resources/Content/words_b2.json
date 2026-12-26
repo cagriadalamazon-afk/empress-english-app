@@ -21301,5 +21301,2381 @@
 },
 "e": "🤝",
 "c": "people"
+},
+{
+"id": "b2-deputy",
+"w": "deputy",
+"ipa": "ˈdɛp.jə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "The second most important person, who helps the leader.",
+"ex": "She is the deputy manager.",
+"m": {
+"tr": "yardımcı (müdür)",
+"es": "subdirector, adjunto",
+"pt": "adjunto, vice",
+"de": "Stellvertreter",
+"ru": "заместитель",
+"uk": "заступник"
+},
+"d": {
+"tr": "Lidere yardım eden ikinci kişi.",
+"es": "Segundo al mando.",
+"pt": "Segundo no comando.",
+"de": "Zweiter nach dem Chef.",
+"ru": "Второе лицо после руководителя.",
+"uk": "Друга особа після керівника."
+},
+"e": "🧑‍💼",
+"c": "work"
+},
+{
+"id": "b2-descend",
+"w": "descend",
+"ipa": "dɪˈsɛnd",
+"pos": "v",
+"lvl": "B2",
+"def": "To go down.",
+"ex": "The plane began to descend.",
+"m": {
+"tr": "inmek, alçalmak",
+"es": "descender",
+"pt": "descer",
+"de": "absteigen, sinken",
+"ru": "спускаться",
+"uk": "спускатися"
+},
+"d": {
+"tr": "Aşağı inmek.",
+"es": "Ir hacia abajo.",
+"pt": "Ir para baixo.",
+"de": "Nach unten gehen.",
+"ru": "Двигаться вниз.",
+"uk": "Рухатися вниз."
+},
+"e": "⬇️",
+"c": "describing"
+},
+{
+"id": "b2-desirable",
+"w": "desirable",
+"ipa": "dɪˈzaɪr.ə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Worth having; wanted by many.",
+"ex": "It's a desirable area to live in.",
+"m": {
+"tr": "arzu edilen, cazip",
+"es": "deseable",
+"pt": "desejável",
+"de": "begehrt",
+"ru": "желанный, привлекательный",
+"uk": "бажаний, привабливий"
+},
+"d": {
+"tr": "Sahip olmaya değer, çok istenen.",
+"es": "Que muchos quieren tener.",
+"pt": "Que muitos querem ter.",
+"de": "Sehr gefragt.",
+"ru": "Такой, что многие хотят.",
+"uk": "Такий, що багато хто хоче."
+},
+"e": "✨",
+"c": "describing"
+},
+{
+"id": "b2-desktop",
+"w": "desktop",
+"ipa": "ˈdɛsk.tɑp",
+"pos": "n",
+"lvl": "B2",
+"def": "A computer screen's main area, or a computer for a desk.",
+"ex": "Save the file on your desktop.",
+"m": {
+"tr": "masaüstü",
+"es": "escritorio (pantalla)",
+"pt": "área de trabalho",
+"de": "Desktop",
+"ru": "рабочий стол (экран)",
+"uk": "робочий стіл (екран)"
+},
+"d": {
+"tr": "Bilgisayar ekranının ana alanı.",
+"es": "Pantalla principal del ordenador.",
+"pt": "Ecrã principal do computador.",
+"de": "Hauptfläche des Bildschirms.",
+"ru": "Главный экран компьютера.",
+"uk": "Головний екран комп'ютера."
+},
+"e": "🖥️",
+"c": "support"
+},
+{
+"id": "b2-desperation",
+"w": "desperation",
+"ipa": "ˌdɛs.pəˈreɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A feeling of having no hope.",
+"ex": "In desperation, he called the police.",
+"m": {
+"tr": "çaresizlik",
+"es": "desesperación",
+"pt": "desespero",
+"de": "Verzweiflung",
+"ru": "отчаяние",
+"uk": "відчай"
+},
+"d": {
+"tr": "Hiç umut olmadığı hissi.",
+"es": "Sensación de no tener salida.",
+"pt": "Sensação de não ter saída.",
+"de": "Gefühl ohne Hoffnung.",
+"ru": "Состояние безнадёжности.",
+"uk": "Стан безнадії."
+},
+"e": "😩",
+"c": "feelings"
+},
+{
+"id": "b2-despise",
+"w": "despise",
+"ipa": "dɪˈspaɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To hate very much.",
+"ex": "I despise people who lie.",
+"m": {
+"tr": "tiksinmek, hor görmek",
+"es": "despreciar",
+"pt": "abominar",
+"de": "verachten",
+"ru": "презирать",
+"uk": "зневажати"
+},
+"d": {
+"tr": "Çok nefret etmek.",
+"es": "Sentir mucho desprecio.",
+"pt": "Sentir muito desprezo.",
+"de": "Zutiefst verachten.",
+"ru": "Испытывать презрение.",
+"uk": "Відчувати зневагу."
+},
+"e": "😤",
+"c": "feelings"
+},
+{
+"id": "b2-destiny",
+"w": "destiny",
+"ipa": "ˈdɛs.tə.ni",
+"pos": "n",
+"lvl": "B2",
+"def": "What will happen to someone in the future.",
+"ex": "She believes it was her destiny.",
+"m": {
+"tr": "kader",
+"es": "destino",
+"pt": "destino",
+"de": "Schicksal",
+"ru": "судьба",
+"uk": "доля"
+},
+"d": {
+"tr": "Birinin geleceğinde olacaklar.",
+"es": "Lo que le espera a alguien.",
+"pt": "O que espera alguém.",
+"de": "Was einem bestimmt ist.",
+"ru": "Предначертанное будущее.",
+"uk": "Наперед визначене майбутнє."
+},
+"e": "🌠",
+"c": "thinking"
+},
+{
+"id": "b2-detach",
+"w": "detach",
+"ipa": "dɪˈtætʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To separate one part from another.",
+"ex": "Detach the form and send it.",
+"m": {
+"tr": "ayırmak (koparmak)",
+"es": "separar, desprender",
+"pt": "destacar, separar",
+"de": "abtrennen",
+"ru": "отсоединять",
+"uk": "від'єднувати"
+},
+"d": {
+"tr": "Bir parçayı diğerinden ayırmak.",
+"es": "Separar una parte de otra.",
+"pt": "Separar uma parte da outra.",
+"de": "Ein Teil abnehmen.",
+"ru": "Отделять часть.",
+"uk": "Відокремлювати частину."
+},
+"e": "✂️",
+"c": "describing"
+},
+{
+"id": "b2-detailed",
+"w": "detailed",
+"ipa": "ˈdi.teɪld",
+"pos": "adj",
+"lvl": "B2",
+"def": "With many details.",
+"ex": "He gave a detailed answer.",
+"m": {
+"tr": "ayrıntılı",
+"es": "detallado",
+"pt": "detalhado",
+"de": "ausführlich",
+"ru": "подробный",
+"uk": "докладний"
+},
+"d": {
+"tr": "Çok ayrıntılı.",
+"es": "Con muchos detalles.",
+"pt": "Com muitos pormenores.",
+"de": "Mit vielen Details.",
+"ru": "Со многими деталями.",
+"uk": "З багатьма деталями."
+},
+"e": "🔎",
+"c": "describing"
+},
+{
+"id": "b2-detect",
+"w": "detect",
+"ipa": "dɪˈtɛkt",
+"pos": "v",
+"lvl": "B2",
+"def": "To notice or find something.",
+"ex": "The test can detect the problem early.",
+"m": {
+"tr": "tespit etmek",
+"es": "detectar",
+"pt": "detetar",
+"de": "erkennen (aufspüren)",
+"ru": "обнаруживать",
+"uk": "виявляти"
+},
+"d": {
+"tr": "Bir şeyi fark etmek ya da bulmak.",
+"es": "Descubrir algo oculto.",
+"pt": "Descobrir algo oculto.",
+"de": "Etwas aufspüren.",
+"ru": "Находить скрытое.",
+"uk": "Знаходити приховане."
+},
+"e": "📡",
+"c": "thinking"
+},
+{
+"id": "b2-determined",
+"w": "determined",
+"ipa": "dɪˈtɜr.mɪnd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Wanting very much to do something.",
+"ex": "She is determined to win.",
+"m": {
+"tr": "azimli, kararlı",
+"es": "decidido, resuelto",
+"pt": "determinado",
+"de": "entschlossen (fest)",
+"ru": "полный решимости",
+"uk": "сповнений рішучості"
+},
+"d": {
+"tr": "Bir şeyi yapmayı çok isteyen.",
+"es": "Con firme voluntad.",
+"pt": "Com firme vontade.",
+"de": "Fest entschlossen.",
+"ru": "С твёрдым намерением.",
+"uk": "З твердим наміром."
+},
+"e": "💪",
+"c": "goals"
+},
+{
+"id": "b2-developing",
+"w": "developing",
+"ipa": "dɪˈvɛl.ə.pɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Growing or becoming more advanced.",
+"ex": "It's a developing country.",
+"m": {
+"tr": "gelişmekte olan",
+"es": "en desarrollo",
+"pt": "em desenvolvimento",
+"de": "Entwicklungs-",
+"ru": "развивающийся",
+"uk": "що розвивається"
+},
+"d": {
+"tr": "Büyüyen ya da gelişen.",
+"es": "Que está creciendo.",
+"pt": "Que está a crescer.",
+"de": "Im Wachsen begriffen.",
+"ru": "Находящийся в развитии.",
+"uk": "Що перебуває в розвитку."
+},
+"e": "🌱",
+"c": "describing"
+},
+{
+"id": "b2-devote",
+"w": "devote",
+"ipa": "dɪˈvoʊt",
+"pos": "v",
+"lvl": "B2",
+"def": "To give time or energy to something.",
+"ex": "He devotes his weekends to his kids.",
+"m": {
+"tr": "adamak (zaman)",
+"es": "dedicar (tiempo)",
+"pt": "dedicar (tempo)",
+"de": "widmen (Zeit)",
+"ru": "посвящать (время)",
+"uk": "присвячувати (час)"
+},
+"d": {
+"tr": "Bir şeye zaman ya da enerji vermek.",
+"es": "Dar tiempo o energía a algo.",
+"pt": "Dar tempo ou energia a algo.",
+"de": "Zeit oder Kraft schenken.",
+"ru": "Отдавать время или силы.",
+"uk": "Віддавати час або сили."
+},
+"e": "💝",
+"c": "goals"
+},
+{
+"id": "b2-devoted",
+"w": "devoted",
+"ipa": "dɪˈvoʊ.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Loving and loyal.",
+"ex": "She is a devoted mother.",
+"m": {
+"tr": "kendini adamış",
+"es": "entregado, devoto",
+"pt": "dedicado",
+"de": "hingebungsvoll",
+"ru": "преданный",
+"uk": "відданий"
+},
+"d": {
+"tr": "Seven ve sadık.",
+"es": "Muy entregado y leal.",
+"pt": "Muito dedicado e leal.",
+"de": "Liebevoll und treu.",
+"ru": "Любящий и верный.",
+"uk": "Люблячий і вірний."
+},
+"e": "❤️",
+"c": "people"
+},
+{
+"id": "b2-digest",
+"w": "digest",
+"ipa": "daɪˈdʒɛst",
+"pos": "v",
+"lvl": "B2",
+"def": "To change food in your stomach so your body can use it.",
+"ex": "Some foods are hard to digest.",
+"m": {
+"tr": "sindirmek",
+"es": "digerir",
+"pt": "digerir",
+"de": "verdauen",
+"ru": "переваривать",
+"uk": "перетравлювати"
+},
+"d": {
+"tr": "Yemeği vücudun kullanacağı şekle çevirmek.",
+"es": "Procesar la comida en el estómago.",
+"pt": "Processar a comida no estômago.",
+"de": "Essen im Magen verarbeiten.",
+"ru": "Обрабатывать пищу в желудке.",
+"uk": "Обробляти їжу в шлунку."
+},
+"e": "🍽️",
+"c": "support"
+},
+{
+"id": "b2-dignity",
+"w": "dignity",
+"ipa": "ˈdɪɡ.nə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Being calm and respected.",
+"ex": "Everyone deserves dignity.",
+"m": {
+"tr": "onur, haysiyet",
+"es": "dignidad",
+"pt": "dignidade",
+"de": "Würde",
+"ru": "достоинство",
+"uk": "гідність"
+},
+"d": {
+"tr": "Sakin ve saygın olma.",
+"es": "Valor de ser respetado.",
+"pt": "Valor de ser respeitado.",
+"de": "Achtung vor sich selbst.",
+"ru": "Чувство самоуважения.",
+"uk": "Почуття самоповаги."
+},
+"e": "👑",
+"c": "people"
+},
+{
+"id": "b2-dim",
+"w": "dim",
+"ipa": "dɪm",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not bright.",
+"ex": "The light is too dim to read.",
+"m": {
+"tr": "loş",
+"es": "tenue",
+"pt": "fraco (luz)",
+"de": "schwach (Licht)",
+"ru": "тусклый",
+"uk": "тьмяний"
+},
+"d": {
+"tr": "Parlak olmayan.",
+"es": "Con poca luz.",
+"pt": "Com pouca luz.",
+"de": "Wenig Licht.",
+"ru": "Слабо освещённый.",
+"uk": "Слабо освітлений."
+},
+"e": "🌑",
+"c": "describing"
+},
+{
+"id": "b2-dimension",
+"w": "dimension",
+"ipa": "dɪˈmɛn.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A measurement like length or height, or an aspect.",
+"ex": "What are the dimensions of the room?",
+"m": {
+"tr": "boyut",
+"es": "dimensión",
+"pt": "dimensão",
+"de": "Abmessung",
+"ru": "размер, измерение",
+"uk": "розмір, вимір"
+},
+"d": {
+"tr": "Uzunluk ya da yükseklik gibi ölçü.",
+"es": "Medida como largo o alto.",
+"pt": "Medida como comprimento ou altura.",
+"de": "Maß wie Länge.",
+"ru": "Мера вроде длины.",
+"uk": "Міра на кшталт довжини."
+},
+"e": "📐",
+"c": "thinking"
+},
+{
+"id": "b2-dip",
+"w": "dip",
+"ipa": "dɪp",
+"pos": "v",
+"lvl": "B2",
+"def": "To put something into liquid quickly.",
+"ex": "Dip the bread in the soup.",
+"m": {
+"tr": "batırmak",
+"es": "mojar",
+"pt": "molhar",
+"de": "eintauchen",
+"ru": "окунать",
+"uk": "макати"
+},
+"d": {
+"tr": "Bir şeyi sıvıya kısa süre sokmak.",
+"es": "Meter algo en un líquido un momento.",
+"pt": "Meter algo num líquido por instantes.",
+"de": "Kurz in Flüssigkeit tauchen.",
+"ru": "Ненадолго погружать в жидкость.",
+"uk": "Ненадовго занурювати в рідину."
+},
+"e": "🫕",
+"c": "describing"
+},
+{
+"id": "b2-diploma",
+"w": "diploma",
+"ipa": "dɪˈploʊ.mə",
+"pos": "n",
+"lvl": "B2",
+"def": "A paper that shows you finished a course.",
+"ex": "She got her diploma last year.",
+"m": {
+"tr": "diploma",
+"es": "diploma",
+"pt": "diploma",
+"de": "Diplom",
+"ru": "диплом",
+"uk": "диплом"
+},
+"d": {
+"tr": "Bir eğitimi bitirdiğini gösteren belge.",
+"es": "Papel que acredita unos estudios.",
+"pt": "Papel que comprova uns estudos.",
+"de": "Urkunde über einen Abschluss.",
+"ru": "Документ об окончании учёбы.",
+"uk": "Документ про закінчення навчання."
+},
+"e": "📜",
+"c": "college"
+},
+{
+"id": "b2-diplomat",
+"w": "diplomat",
+"ipa": "ˈdɪp.lə.mæt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who represents their country.",
+"ex": "He is a diplomat in Paris.",
+"m": {
+"tr": "diplomat",
+"es": "diplomático",
+"pt": "diplomata",
+"de": "Diplomat",
+"ru": "дипломат",
+"uk": "дипломат"
+},
+"d": {
+"tr": "Ülkesini temsil eden kişi.",
+"es": "Persona que representa a su país.",
+"pt": "Pessoa que representa o seu país.",
+"de": "Vertreter eines Staates.",
+"ru": "Представитель государства.",
+"uk": "Представник держави."
+},
+"e": "🌐",
+"c": "work"
+},
+{
+"id": "b2-disappearance",
+"w": "disappearance",
+"ipa": "ˌdɪs.əˈpɪr.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "When someone or something goes missing.",
+"ex": "The police are investigating her disappearance.",
+"m": {
+"tr": "kaybolma",
+"es": "desaparición",
+"pt": "desaparecimento",
+"de": "Verschwinden",
+"ru": "исчезновение",
+"uk": "зникнення"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin kaybolması.",
+"es": "Cuando alguien o algo desaparece.",
+"pt": "Quando alguém ou algo desaparece.",
+"de": "Wenn etwas verschwindet.",
+"ru": "Пропажа кого-то.",
+"uk": "Пропажа когось."
+},
+"e": "🫥",
+"c": "problems"
+},
+{
+"id": "b2-disapprove",
+"w": "disapprove",
+"ipa": "ˌdɪs.əˈpruv",
+"pos": "v",
+"lvl": "B2",
+"def": "To think something is wrong.",
+"ex": "My parents disapprove of my plan.",
+"m": {
+"tr": "onaylamamak",
+"es": "desaprobar",
+"pt": "desaprovar",
+"de": "missbilligen",
+"ru": "не одобрять",
+"uk": "не схвалювати"
+},
+"d": {
+"tr": "Bir şeyin yanlış olduğunu düşünmek.",
+"es": "Pensar que algo está mal.",
+"pt": "Pensar que algo está mal.",
+"de": "Für falsch halten.",
+"ru": "Считать неправильным.",
+"uk": "Вважати неправильним."
+},
+"e": "👎",
+"c": "thinking"
+},
+{
+"id": "b2-discipline",
+"w": "discipline",
+"ipa": "ˈdɪs.ə.plɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "Control of behavior, often by rules.",
+"ex": "Learning needs discipline.",
+"m": {
+"tr": "disiplin",
+"es": "disciplina",
+"pt": "disciplina",
+"de": "Disziplin",
+"ru": "дисциплина",
+"uk": "дисципліна"
+},
+"d": {
+"tr": "Davranışın kurallarla kontrolü.",
+"es": "Control del comportamiento.",
+"pt": "Controlo do comportamento.",
+"de": "Selbstbeherrschung.",
+"ru": "Самоконтроль, порядок.",
+"uk": "Самоконтроль, порядок."
+},
+"e": "📏",
+"c": "goals"
+},
+{
+"id": "b2-disconnect",
+"w": "disconnect",
+"ipa": "ˌdɪs.kəˈnɛkt",
+"pos": "v",
+"lvl": "B2",
+"def": "To stop a connection.",
+"ex": "The call was disconnected.",
+"m": {
+"tr": "bağlantıyı kesmek",
+"es": "desconectar",
+"pt": "desconectar",
+"de": "trennen (Verbindung)",
+"ru": "отключать",
+"uk": "відключати"
+},
+"d": {
+"tr": "Bir bağlantıyı durdurmak.",
+"es": "Cortar una conexión.",
+"pt": "Cortar uma ligação.",
+"de": "Eine Verbindung beenden.",
+"ru": "Прерывать соединение.",
+"uk": "Переривати з'єднання."
+},
+"e": "🔌",
+"c": "support"
+},
+{
+"id": "b2-discriminate",
+"w": "discriminate",
+"ipa": "dɪˈskrɪm.ə.neɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To treat a group unfairly.",
+"ex": "It's illegal to discriminate.",
+"m": {
+"tr": "ayrımcılık yapmak",
+"es": "discriminar",
+"pt": "discriminar",
+"de": "diskriminieren",
+"ru": "дискриминировать",
+"uk": "дискримінувати"
+},
+"d": {
+"tr": "Bir gruba haksız davranmak.",
+"es": "Tratar mal a un grupo.",
+"pt": "Tratar mal um grupo.",
+"de": "Eine Gruppe benachteiligen.",
+"ru": "Ущемлять группу людей.",
+"uk": "Утискати групу людей."
+},
+"e": "⚖️",
+"c": "people"
+},
+{
+"id": "b2-disgrace",
+"w": "disgrace",
+"ipa": "dɪsˈɡreɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "Loss of respect because of bad behavior.",
+"ex": "It's a disgrace!",
+"m": {
+"tr": "rezalet",
+"es": "vergüenza (deshonra)",
+"pt": "desonra",
+"de": "Schande",
+"ru": "позор",
+"uk": "ганьба"
+},
+"d": {
+"tr": "Kötü davranış yüzünden saygı kaybı.",
+"es": "Pérdida de respeto por mal actuar.",
+"pt": "Perda de respeito por agir mal.",
+"de": "Verlust von Ansehen.",
+"ru": "Потеря уважения.",
+"uk": "Втрата поваги."
+},
+"e": "😞",
+"c": "feelings"
+},
+{
+"id": "b2-disguise",
+"w": "disguise",
+"ipa": "dɪsˈɡaɪz",
+"pos": "n",
+"lvl": "B2",
+"def": "Clothes or things to hide who you are.",
+"ex": "He wore a disguise.",
+"m": {
+"tr": "kılık değiştirme",
+"es": "disfraz (para ocultarse)",
+"pt": "disfarce",
+"de": "Verkleidung (Tarnung)",
+"ru": "маскировка",
+"uk": "маскування"
+},
+"d": {
+"tr": "Kim olduğunu saklamak için kıyafet.",
+"es": "Ropa para ocultar quién eres.",
+"pt": "Roupa para esconder quem és.",
+"de": "Kleidung zur Tarnung.",
+"ru": "Одежда, скрывающая личность.",
+"uk": "Одяг, що приховує особу."
+},
+"e": "🥸",
+"c": "people"
+},
+{
+"id": "b2-dismiss",
+"w": "dismiss",
+"ipa": "dɪsˈmɪs",
+"pos": "v",
+"lvl": "B2",
+"def": "To say an idea is not important, or to fire someone.",
+"ex": "He was dismissed from his job.",
+"m": {
+"tr": "işten çıkarmak, göz ardı etmek",
+"es": "despedir, descartar",
+"pt": "despedir, descartar",
+"de": "entlassen",
+"ru": "увольнять, отвергать",
+"uk": "звільняти, відкидати"
+},
+"d": {
+"tr": "Bir fikri önemsememek ya da birini kovmak.",
+"es": "Echar del trabajo o descartar.",
+"pt": "Despedir ou descartar.",
+"de": "Entlassen oder abtun.",
+"ru": "Увольнять или отметать.",
+"uk": "Звільняти або відкидати."
+},
+"e": "🚪",
+"c": "work"
+},
+{
+"id": "b2-disorder",
+"w": "disorder",
+"ipa": "dɪsˈɔr.dər",
+"pos": "n",
+"lvl": "B2",
+"def": "Untidiness, or an illness.",
+"ex": "The room was in disorder.",
+"m": {
+"tr": "düzensizlik, bozukluk",
+"es": "desorden, trastorno",
+"pt": "desordem, perturbação",
+"de": "Unordnung, Störung",
+"ru": "беспорядок, расстройство",
+"uk": "безлад, розлад"
+},
+"d": {
+"tr": "Dağınıklık ya da bir rahatsızlık.",
+"es": "Desorden o enfermedad.",
+"pt": "Desordem ou doença.",
+"de": "Unordnung oder Krankheit.",
+"ru": "Беспорядок или нарушение.",
+"uk": "Безлад або порушення."
+},
+"e": "🌀",
+"c": "problems"
+},
+{
+"id": "b2-disorganized",
+"w": "disorganized",
+"ipa": "dɪsˈɔr.ɡə.naɪzd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not well planned or ordered.",
+"ex": "He is very disorganized.",
+"m": {
+"tr": "dağınık (düzensiz)",
+"es": "desorganizado",
+"pt": "desorganizado",
+"de": "chaotisch (ungeordnet)",
+"ru": "неорганизованный",
+"uk": "неорганізований"
+},
+"d": {
+"tr": "İyi planlanmamış.",
+"es": "Sin buena organización.",
+"pt": "Sem boa organização.",
+"de": "Schlecht organisiert.",
+"ru": "Плохо организованный.",
+"uk": "Погано організований."
+},
+"e": "🗃️",
+"c": "people"
+},
+{
+"id": "b2-disposal",
+"w": "disposal",
+"ipa": "dɪˈspoʊ.zəl",
+"pos": "n",
+"lvl": "B2",
+"def": "Getting rid of something.",
+"ex": "The town handles waste disposal.",
+"m": {
+"tr": "imha, atma",
+"es": "eliminación (desechos)",
+"pt": "eliminação (resíduos)",
+"de": "Entsorgung",
+"ru": "утилизация",
+"uk": "утилізація"
+},
+"d": {
+"tr": "Bir şeyden kurtulma.",
+"es": "Deshacerse de algo.",
+"pt": "Livrar-se de algo.",
+"de": "Das Loswerden.",
+"ru": "Избавление от чего-то.",
+"uk": "Позбавлення від чогось."
+},
+"e": "🗑️",
+"c": "townServices"
+},
+{
+"id": "b2-disqualify",
+"w": "disqualify",
+"ipa": "dɪsˈkwɑl.ə.faɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To stop someone from taking part because of a rule.",
+"ex": "He was disqualified from the race.",
+"m": {
+"tr": "diskalifiye etmek",
+"es": "descalificar",
+"pt": "desqualificar",
+"de": "disqualifizieren",
+"ru": "дисквалифицировать",
+"uk": "дискваліфікувати"
+},
+"d": {
+"tr": "Kural yüzünden birinin katılımını durdurmak.",
+"es": "Excluir por romper una regla.",
+"pt": "Excluir por quebrar uma regra.",
+"de": "Wegen Regelverstoß ausschließen.",
+"ru": "Отстранять за нарушение.",
+"uk": "Усувати за порушення."
+},
+"e": "🚫",
+"c": "people"
+},
+{
+"id": "b2-disregard",
+"w": "disregard",
+"ipa": "ˌdɪs.rɪˈɡɑrd",
+"pos": "v",
+"lvl": "B2",
+"def": "To ignore.",
+"ex": "Please disregard my last email.",
+"m": {
+"tr": "dikkate almamak",
+"es": "hacer caso omiso",
+"pt": "desconsiderar",
+"de": "nicht beachten",
+"ru": "пренебрегать",
+"uk": "нехтувати"
+},
+"d": {
+"tr": "Önemsememek.",
+"es": "No tener en cuenta.",
+"pt": "Não ter em conta.",
+"de": "Außer Acht lassen.",
+"ru": "Не принимать во внимание.",
+"uk": "Не брати до уваги."
+},
+"e": "🙈",
+"c": "thinking"
+},
+{
+"id": "b2-disrupt",
+"w": "disrupt",
+"ipa": "dɪsˈrʌpt",
+"pos": "v",
+"lvl": "B2",
+"def": "To stop something from continuing normally.",
+"ex": "The strike disrupted flights.",
+"m": {
+"tr": "aksatmak",
+"es": "interrumpir (alterar)",
+"pt": "perturbar",
+"de": "stören (unterbrechen)",
+"ru": "нарушать (ход)",
+"uk": "порушувати (хід)"
+},
+"d": {
+"tr": "Bir şeyin normal devamını engellemek.",
+"es": "Impedir que algo siga normal.",
+"pt": "Impedir que algo siga normal.",
+"de": "Normalen Ablauf stören.",
+"ru": "Мешать нормальному ходу.",
+"uk": "Заважати нормальному ходу."
+},
+"e": "⛔",
+"c": "problems"
+},
+{
+"id": "b2-dissatisfied",
+"w": "dissatisfied",
+"ipa": "dɪsˈsæt.ɪs.faɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not happy with something.",
+"ex": "Many customers are dissatisfied.",
+"m": {
+"tr": "memnuniyetsiz",
+"es": "insatisfecho",
+"pt": "insatisfeito",
+"de": "unzufrieden",
+"ru": "недовольный",
+"uk": "незадоволений"
+},
+"d": {
+"tr": "Bir şeyden memnun olmayan.",
+"es": "No contento con algo.",
+"pt": "Não contente com algo.",
+"de": "Nicht zufrieden.",
+"ru": "Не удовлетворённый.",
+"uk": "Не вдоволений."
+},
+"e": "😒",
+"c": "feelings"
+},
+{
+"id": "b2-distinguished",
+"w": "distinguished",
+"ipa": "dɪˈstɪŋ.ɡwɪʃt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Famous and respected.",
+"ex": "He is a distinguished scientist.",
+"m": {
+"tr": "seçkin, saygın",
+"es": "distinguido",
+"pt": "distinto (ilustre)",
+"de": "angesehen",
+"ru": "именитый",
+"uk": "уславлений"
+},
+"d": {
+"tr": "Ünlü ve saygın.",
+"es": "Famoso y respetado.",
+"pt": "Famoso e respeitado.",
+"de": "Berühmt und geachtet.",
+"ru": "Знаменитый и уважаемый.",
+"uk": "Знаменитий і шанований."
+},
+"e": "🎖️",
+"c": "people"
+},
+{
+"id": "b2-distract",
+"w": "distract",
+"ipa": "dɪˈstrækt",
+"pos": "v",
+"lvl": "B2",
+"def": "To take someone's attention away.",
+"ex": "Don't distract the driver.",
+"m": {
+"tr": "dikkatini dağıtmak",
+"es": "distraer",
+"pt": "distrair",
+"de": "ablenken",
+"ru": "отвлекать",
+"uk": "відволікати"
+},
+"d": {
+"tr": "Birinin dikkatini başka yöne çekmek.",
+"es": "Quitar la atención de alguien.",
+"pt": "Tirar a atenção de alguém.",
+"de": "Aufmerksamkeit wegnehmen.",
+"ru": "Уводить чьё-то внимание.",
+"uk": "Відводити чиюсь увагу."
+},
+"e": "📱",
+"c": "thinking"
+},
+{
+"id": "b2-distraction",
+"w": "distraction",
+"ipa": "dɪˈstræk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that takes your attention away.",
+"ex": "My phone is a big distraction.",
+"m": {
+"tr": "dikkat dağıtıcı şey",
+"es": "distracción",
+"pt": "distração",
+"de": "Ablenkung",
+"ru": "отвлечение",
+"uk": "відволікання"
+},
+"d": {
+"tr": "Dikkatini başka yere çeken şey.",
+"es": "Algo que te distrae.",
+"pt": "Algo que te distrai.",
+"de": "Etwas, das ablenkt.",
+"ru": "То, что отвлекает.",
+"uk": "Те, що відволікає."
+},
+"e": "🔔",
+"c": "thinking"
+},
+{
+"id": "b2-distressing",
+"w": "distressing",
+"ipa": "dɪˈstrɛs.ɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Making you very upset.",
+"ex": "It was a distressing experience.",
+"m": {
+"tr": "üzücü (sıkıntı veren)",
+"es": "angustiante",
+"pt": "angustiante",
+"de": "belastend",
+"ru": "тяжёлый (огорчительный)",
+"uk": "тяжкий (засмучувальний)"
+},
+"d": {
+"tr": "Çok üzen.",
+"es": "Que causa mucha angustia.",
+"pt": "Que causa muita angústia.",
+"de": "Sehr belastend.",
+"ru": "Сильно огорчающий.",
+"uk": "Сильно засмучувальний."
+},
+"e": "😢",
+"c": "feelings"
+},
+{
+"id": "b2-divert",
+"w": "divert",
+"ipa": "daɪˈvɜrt",
+"pos": "v",
+"lvl": "B2",
+"def": "To change the direction of something.",
+"ex": "Traffic was diverted.",
+"m": {
+"tr": "yönünü değiştirmek",
+"es": "desviar",
+"pt": "desviar",
+"de": "umleiten",
+"ru": "перенаправлять",
+"uk": "перенаправляти"
+},
+"d": {
+"tr": "Bir şeyin yönünü değiştirmek.",
+"es": "Cambiar la dirección de algo.",
+"pt": "Mudar a direção de algo.",
+"de": "Richtung ändern.",
+"ru": "Менять направление.",
+"uk": "Змінювати напрямок."
+},
+"e": "↪️",
+"c": "townServices"
+},
+{
+"id": "b2-divided",
+"w": "divided",
+"ipa": "dɪˈvaɪ.dɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Separated into parts, or disagreeing.",
+"ex": "Opinions are divided.",
+"m": {
+"tr": "bölünmüş",
+"es": "dividido",
+"pt": "dividido",
+"de": "geteilt",
+"ru": "разделённый",
+"uk": "розділений"
+},
+"d": {
+"tr": "Parçalara ayrılmış ya da anlaşamayan.",
+"es": "Separado en partes.",
+"pt": "Separado em partes.",
+"de": "In Teile getrennt.",
+"ru": "Разбитый на части.",
+"uk": "Розбитий на частини."
+},
+"e": "➗",
+"c": "people"
+},
+{
+"id": "b2-division",
+"w": "division",
+"ipa": "dɪˈvɪʒ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A part of a company, or dividing numbers.",
+"ex": "She works in the sales division.",
+"m": {
+"tr": "bölüm, bölme",
+"es": "división, departamento",
+"pt": "divisão, departamento",
+"de": "Abteilung, Division",
+"ru": "отдел, деление",
+"uk": "відділ, ділення"
+},
+"d": {
+"tr": "Şirketin bir kısmı ya da bölme işlemi.",
+"es": "Parte de una empresa o división.",
+"pt": "Parte de uma empresa ou divisão.",
+"de": "Teil einer Firma.",
+"ru": "Подразделение или деление.",
+"uk": "Підрозділ або ділення."
+},
+"e": "🏢",
+"c": "work"
+},
+{
+"id": "b2-divorce",
+"w": "divorce",
+"ipa": "dɪˈvɔrs",
+"pos": "n",
+"lvl": "B2",
+"def": "The legal end of a marriage.",
+"ex": "They are getting a divorce.",
+"m": {
+"tr": "boşanma",
+"es": "divorcio",
+"pt": "divórcio",
+"de": "Scheidung",
+"ru": "развод",
+"uk": "розлучення"
+},
+"d": {
+"tr": "Evliliğin yasal sonu.",
+"es": "Fin legal de un matrimonio.",
+"pt": "Fim legal de um casamento.",
+"de": "Rechtliches Ende der Ehe.",
+"ru": "Законное прекращение брака.",
+"uk": "Законне припинення шлюбу."
+},
+"e": "💔",
+"c": "people"
+},
+{
+"id": "b2-dock",
+"w": "dock",
+"ipa": "dɑk",
+"pos": "n",
+"lvl": "B2",
+"def": "A place where ships stop.",
+"ex": "The ship is at the dock.",
+"m": {
+"tr": "rıhtım",
+"es": "muelle",
+"pt": "cais",
+"de": "Dock",
+"ru": "причал",
+"uk": "причал"
+},
+"d": {
+"tr": "Gemilerin durduğu yer.",
+"es": "Lugar donde paran los barcos.",
+"pt": "Lugar onde param os navios.",
+"de": "Anlegeplatz für Schiffe.",
+"ru": "Место стоянки судов.",
+"uk": "Місце стоянки суден."
+},
+"e": "⚓",
+"c": "townServices"
+},
+{
+"id": "b2-domestic",
+"w": "domestic",
+"ipa": "dəˈmɛs.tɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "About the home, or inside one country.",
+"ex": "We took a domestic flight.",
+"m": {
+"tr": "yurt içi, evcil",
+"es": "nacional, doméstico",
+"pt": "doméstico, nacional",
+"de": "Inlands-, häuslich",
+"ru": "внутренний, домашний",
+"uk": "внутрішній, домашній"
+},
+"d": {
+"tr": "Evle ya da ülke içiyle ilgili.",
+"es": "De la casa o del propio país.",
+"pt": "Da casa ou do próprio país.",
+"de": "Häuslich oder inländisch.",
+"ru": "Домашний или внутри страны.",
+"uk": "Домашній або всередині країни."
+},
+"e": "🏠",
+"c": "describing"
+},
+{
+"id": "b2-dominate",
+"w": "dominate",
+"ipa": "ˈdɑm.ə.neɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To have power over others.",
+"ex": "He tends to dominate conversations.",
+"m": {
+"tr": "hâkim olmak",
+"es": "dominar",
+"pt": "dominar",
+"de": "dominieren",
+"ru": "доминировать",
+"uk": "домінувати"
+},
+"d": {
+"tr": "Başkaları üzerinde güç sahibi olmak.",
+"es": "Tener poder sobre otros.",
+"pt": "Ter poder sobre outros.",
+"de": "Über andere bestimmen.",
+"ru": "Властвовать над другими.",
+"uk": "Панувати над іншими."
+},
+"e": "👑",
+"c": "people"
+},
+{
+"id": "b2-donate",
+"w": "donate",
+"ipa": "ˈdoʊ.neɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To give money or things to help others.",
+"ex": "We donated clothes to charity.",
+"m": {
+"tr": "bağış yapmak",
+"es": "donar",
+"pt": "doar",
+"de": "spenden",
+"ru": "жертвовать",
+"uk": "жертвувати"
+},
+"d": {
+"tr": "Başkalarına yardım için para ya da eşya vermek.",
+"es": "Dar dinero o cosas para ayudar.",
+"pt": "Dar dinheiro ou coisas para ajudar.",
+"de": "Geld oder Dinge geben.",
+"ru": "Отдавать деньги на помощь.",
+"uk": "Віддавати гроші на допомогу."
+},
+"e": "🎁",
+"c": "support"
+},
+{
+"id": "b2-donkey",
+"w": "donkey",
+"ipa": "ˈdɑŋ.ki",
+"pos": "n",
+"lvl": "B2",
+"def": "An animal like a small horse with long ears.",
+"ex": "The donkey carried the bags.",
+"m": {
+"tr": "eşek",
+"es": "burro",
+"pt": "burro",
+"de": "Esel",
+"ru": "осёл",
+"uk": "віслюк"
+},
+"d": {
+"tr": "Uzun kulaklı küçük ata benzeyen hayvan.",
+"es": "Animal como un caballo pequeño.",
+"pt": "Animal como um cavalo pequeno.",
+"de": "Tier wie ein kleines Pferd.",
+"ru": "Животное вроде маленькой лошади.",
+"uk": "Тварина, схожа на маленького коня."
+},
+"e": "🫏",
+"c": "college"
+},
+{
+"id": "b2-doorway",
+"w": "doorway",
+"ipa": "ˈdɔr.weɪ",
+"pos": "n",
+"lvl": "B2",
+"def": "The space where a door opens.",
+"ex": "She stood in the doorway.",
+"m": {
+"tr": "kapı aralığı",
+"es": "umbral, entrada",
+"pt": "vão da porta",
+"de": "Türrahmen",
+"ru": "дверной проём",
+"uk": "дверний проріз"
+},
+"d": {
+"tr": "Kapının açıldığı yer.",
+"es": "Espacio donde se abre la puerta.",
+"pt": "Espaço onde a porta abre.",
+"de": "Öffnung für eine Tür.",
+"ru": "Проём для двери.",
+"uk": "Проріз для дверей."
+},
+"e": "🚪",
+"c": "apartment"
+},
+{
+"id": "b2-dormitory",
+"w": "dormitory",
+"ipa": "ˈdɔr.mə.tɔr.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A building where students live.",
+"ex": "I live in the university dormitory.",
+"m": {
+"tr": "yurt",
+"es": "residencia de estudiantes",
+"pt": "residência estudantil",
+"de": "Wohnheim (Schlafsaal)",
+"ru": "общежитие",
+"uk": "гуртожиток"
+},
+"d": {
+"tr": "Öğrencilerin yaşadığı bina.",
+"es": "Edificio donde viven estudiantes.",
+"pt": "Edifício onde vivem estudantes.",
+"de": "Haus für Studenten.",
+"ru": "Дом для студентов.",
+"uk": "Будинок для студентів."
+},
+"e": "🛏️",
+"c": "college"
+},
+{
+"id": "b2-doubtful",
+"w": "doubtful",
+"ipa": "ˈdaʊt.fəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not sure.",
+"ex": "I'm doubtful about the plan.",
+"m": {
+"tr": "şüpheli (emin olmayan)",
+"es": "dudoso",
+"pt": "duvidoso",
+"de": "zweifelnd",
+"ru": "сомневающийся",
+"uk": "сумнівний"
+},
+"d": {
+"tr": "Emin olmayan.",
+"es": "Que tiene dudas.",
+"pt": "Que tem dúvidas.",
+"de": "Voller Zweifel.",
+"ru": "Испытывающий сомнение.",
+"uk": "Що має сумнів."
+},
+"e": "🤔",
+"c": "thinking"
+},
+{
+"id": "b2-downfall",
+"w": "downfall",
+"ipa": "ˈdaʊn.fɔl",
+"pos": "n",
+"lvl": "B2",
+"def": "The loss of power or success.",
+"ex": "Greed was his downfall.",
+"m": {
+"tr": "çöküş",
+"es": "caída (ruina)",
+"pt": "queda (ruína)",
+"de": "Untergang",
+"ru": "падение, крах",
+"uk": "падіння, крах"
+},
+"d": {
+"tr": "Güç ya da başarı kaybı.",
+"es": "Pérdida de poder o éxito.",
+"pt": "Perda de poder ou sucesso.",
+"de": "Verlust von Macht.",
+"ru": "Утрата власти или успеха.",
+"uk": "Втрата влади чи успіху."
+},
+"e": "📉",
+"c": "problems"
+},
+{
+"id": "b2-drain",
+"w": "drain",
+"ipa": "dreɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A pipe that takes water away.",
+"ex": "The drain is blocked.",
+"m": {
+"tr": "gider (su)",
+"es": "sumidero",
+"pt": "ralo",
+"de": "Abfluss",
+"ru": "сток",
+"uk": "стік"
+},
+"d": {
+"tr": "Suyu uzaklaştıran boru.",
+"es": "Tubo que se lleva el agua.",
+"pt": "Tubo que leva a água.",
+"de": "Rohr für Abwasser.",
+"ru": "Труба для отвода воды.",
+"uk": "Труба для відведення води."
+},
+"e": "🚿",
+"c": "apartment"
+},
+{
+"id": "b2-dread",
+"w": "dread",
+"ipa": "drɛd",
+"pos": "v",
+"lvl": "B2",
+"def": "To be very afraid of something that will happen.",
+"ex": "I dread going to the dentist.",
+"m": {
+"tr": "çok korkmak (olacak şeyden)",
+"es": "temer (algo futuro)",
+"pt": "recear",
+"de": "fürchten (vor etwas grauen)",
+"ru": "бояться (предстоящего)",
+"uk": "боятися (майбутнього)"
+},
+"d": {
+"tr": "Olacak bir şeyden çok korkmak.",
+"es": "Tener miedo de algo que va a pasar.",
+"pt": "Ter medo de algo que vai acontecer.",
+"de": "Vor Kommendem Angst haben.",
+"ru": "Страшиться предстоящего.",
+"uk": "Страхатися майбутнього."
+},
+"e": "😨",
+"c": "feelings"
+},
+{
+"id": "b2-dreadful",
+"w": "dreadful",
+"ipa": "ˈdrɛd.fəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very bad.",
+"ex": "The weather was dreadful.",
+"m": {
+"tr": "berbat (korkunç)",
+"es": "espantoso",
+"pt": "horroroso",
+"de": "grauenhaft",
+"ru": "ужасный (отвратительный)",
+"uk": "жахливий (огидний)"
+},
+"d": {
+"tr": "Çok kötü.",
+"es": "Malísimo.",
+"pt": "Péssimo.",
+"de": "Ganz schlimm.",
+"ru": "Крайне плохой.",
+"uk": "Вкрай поганий."
+},
+"e": "😫",
+"c": "describing"
+},
+{
+"id": "b2-dropout",
+"w": "dropout",
+"ipa": "ˈdrɑp.aʊt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who leaves school before finishing.",
+"ex": "He was a college dropout.",
+"m": {
+"tr": "okulu bırakan",
+"es": "que abandona los estudios",
+"pt": "desistente (escola)",
+"de": "Schulabbrecher",
+"ru": "бросивший учёбу",
+"uk": "той, хто кинув навчання"
+},
+"d": {
+"tr": "Okulu bitirmeden bırakan kişi.",
+"es": "Persona que deja los estudios.",
+"pt": "Pessoa que abandona os estudos.",
+"de": "Wer die Schule abbricht.",
+"ru": "Тот, кто бросил учёбу.",
+"uk": "Учень, що не довчився."
+},
+"e": "🎒",
+"c": "college"
+},
+{
+"id": "b2-duplicate",
+"w": "duplicate",
+"ipa": "ˈdu.plɪ.keɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To make an exact copy.",
+"ex": "Please duplicate this key.",
+"m": {
+"tr": "kopyalamak (çoğaltmak)",
+"es": "duplicar",
+"pt": "duplicar",
+"de": "duplizieren",
+"ru": "дублировать",
+"uk": "дублювати"
+},
+"d": {
+"tr": "Tam bir kopya yapmak.",
+"es": "Hacer una copia exacta.",
+"pt": "Fazer uma cópia exata.",
+"de": "Genau kopieren.",
+"ru": "Делать точную копию.",
+"uk": "Робити точну копію."
+},
+"e": "📄",
+"c": "work"
+},
+{
+"id": "b2-dynamic",
+"w": "dynamic",
+"ipa": "daɪˈnæm.ɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "Full of energy and new ideas.",
+"ex": "She is a dynamic leader.",
+"m": {
+"tr": "dinamik",
+"es": "dinámico",
+"pt": "dinâmico",
+"de": "dynamisch",
+"ru": "динамичный",
+"uk": "динамічний"
+},
+"d": {
+"tr": "Enerji ve yeni fikirlerle dolu.",
+"es": "Lleno de energía e ideas.",
+"pt": "Cheio de energia e ideias.",
+"de": "Voller Energie und Ideen.",
+"ru": "Полный энергии и идей.",
+"uk": "Повний енергії та ідей."
+},
+"e": "⚡",
+"c": "people"
+},
+{
+"id": "b2-eagle",
+"w": "eagle",
+"ipa": "ˈi.ɡəl",
+"pos": "n",
+"lvl": "B2",
+"def": "A large strong bird.",
+"ex": "An eagle flew over the mountains.",
+"m": {
+"tr": "kartal",
+"es": "águila",
+"pt": "águia",
+"de": "Adler",
+"ru": "орёл",
+"uk": "орел"
+},
+"d": {
+"tr": "Büyük güçlü kuş.",
+"es": "Ave grande y fuerte.",
+"pt": "Ave grande e forte.",
+"de": "Großer, starker Vogel.",
+"ru": "Крупная сильная птица.",
+"uk": "Великий сильний птах."
+},
+"e": "🦅",
+"c": "college"
+},
+{
+"id": "b2-earnings",
+"w": "earnings",
+"ipa": "ˈɜr.nɪŋz",
+"pos": "n",
+"lvl": "B2",
+"def": "Money you earn.",
+"ex": "His earnings went up this year.",
+"m": {
+"tr": "kazanç",
+"es": "ingresos (ganancias)",
+"pt": "rendimentos (ganhos)",
+"de": "Verdienst",
+"ru": "заработок",
+"uk": "заробіток"
+},
+"d": {
+"tr": "Kazandığın para.",
+"es": "Dinero que ganas.",
+"pt": "Dinheiro que ganhas.",
+"de": "Verdientes Geld.",
+"ru": "Полученные за работу деньги.",
+"uk": "Отримані за роботу гроші."
+},
+"e": "💵",
+"c": "bank"
+},
+{
+"id": "b2-ease",
+"w": "ease",
+"ipa": "iz",
+"pos": "n",
+"lvl": "B2",
+"def": "With no difficulty.",
+"ex": "She won with ease.",
+"m": {
+"tr": "kolaylık, rahatlık",
+"es": "facilidad",
+"pt": "facilidade",
+"de": "Leichtigkeit",
+"ru": "лёгкость",
+"uk": "легкість"
+},
+"d": {
+"tr": "Zorluk olmadan.",
+"es": "Sin dificultad.",
+"pt": "Sem dificuldade.",
+"de": "Ohne Mühe.",
+"ru": "Отсутствие трудностей.",
+"uk": "Відсутність труднощів."
+},
+"e": "😌",
+"c": "describing"
+},
+{
+"id": "b2-economical",
+"w": "economical",
+"ipa": "ˌɛk.əˈnɑm.ɪ.kəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not using a lot of money or fuel.",
+"ex": "This car is very economical.",
+"m": {
+"tr": "ekonomik (tasarruflu)",
+"es": "económico (ahorrador)",
+"pt": "económico (poupado)",
+"de": "sparsam",
+"ru": "экономичный",
+"uk": "економний"
+},
+"d": {
+"tr": "Çok para ya da yakıt kullanmayan.",
+"es": "Que gasta poco.",
+"pt": "Que gasta pouco.",
+"de": "Verbraucht wenig.",
+"ru": "Расходующий мало.",
+"uk": "Що витрачає мало."
+},
+"e": "💡",
+"c": "bills"
+},
+{
+"id": "b2-economist",
+"w": "economist",
+"ipa": "ɪˈkɑn.ə.mɪst",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who studies the economy.",
+"ex": "She works as an economist.",
+"m": {
+"tr": "ekonomist",
+"es": "economista",
+"pt": "economista",
+"de": "Ökonom",
+"ru": "экономист",
+"uk": "економіст"
+},
+"d": {
+"tr": "Ekonomiyi inceleyen kişi.",
+"es": "Persona que estudia la economía.",
+"pt": "Pessoa que estuda a economia.",
+"de": "Wer die Wirtschaft erforscht.",
+"ru": "Специалист по экономике.",
+"uk": "Фахівець з економіки."
+},
+"e": "📈",
+"c": "work"
+},
+{
+"id": "b2-ecstatic",
+"w": "ecstatic",
+"ipa": "ɛkˈstæt.ɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "Extremely happy.",
+"ex": "She was ecstatic about the news.",
+"m": {
+"tr": "kendinden geçmiş (çok mutlu)",
+"es": "eufórico",
+"pt": "extasiado",
+"de": "überglücklich",
+"ru": "в восторге",
+"uk": "у захваті"
+},
+"d": {
+"tr": "Son derece mutlu.",
+"es": "Felicísimo.",
+"pt": "Felicíssimo.",
+"de": "Außer sich vor Freude.",
+"ru": "Безмерно счастливый.",
+"uk": "Безмежно щасливий."
+},
+"e": "🤩",
+"c": "feelings"
+},
+{
+"id": "b2-edit",
+"w": "edit",
+"ipa": "ˈɛd.ɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To change and improve a text or video.",
+"ex": "I need to edit this video.",
+"m": {
+"tr": "düzenlemek (metin)",
+"es": "editar",
+"pt": "editar",
+"de": "bearbeiten",
+"ru": "редактировать",
+"uk": "редагувати"
+},
+"d": {
+"tr": "Bir metni ya da videoyu değiştirip iyileştirmek.",
+"es": "Cambiar y mejorar un texto.",
+"pt": "Mudar e melhorar um texto.",
+"de": "Text verbessern.",
+"ru": "Править текст или видео.",
+"uk": "Правити текст або відео."
+},
+"e": "✏️",
+"c": "work"
+},
+{
+"id": "b2-editorial",
+"w": "editorial",
+"ipa": "ˌɛd.ɪˈtɔr.i.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "A newspaper article giving the editor's opinion.",
+"ex": "Did you read today's editorial?",
+"m": {
+"tr": "başyazı",
+"es": "editorial",
+"pt": "editorial",
+"de": "Leitartikel",
+"ru": "передовица",
+"uk": "редакційна стаття"
+},
+"d": {
+"tr": "Editörün fikrini veren gazete yazısı.",
+"es": "Artículo de opinión del periódico.",
+"pt": "Artigo de opinião do jornal.",
+"de": "Meinungsartikel der Redaktion.",
+"ru": "Статья с мнением редакции.",
+"uk": "Стаття з думкою редакції."
+},
+"e": "📰",
+"c": "communication"
+},
+{
+"id": "b2-educated",
+"w": "educated",
+"ipa": "ˈɛdʒ.ə.keɪ.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Having a good education.",
+"ex": "She is a well-educated woman.",
+"m": {
+"tr": "eğitimli",
+"es": "culto, instruido",
+"pt": "instruído",
+"de": "gebildet",
+"ru": "образованный",
+"uk": "освічений"
+},
+"d": {
+"tr": "İyi eğitim almış.",
+"es": "Con buena formación.",
+"pt": "Com boa formação.",
+"de": "Mit guter Bildung.",
+"ru": "Получивший хорошее образование.",
+"uk": "Що здобув добру освіту."
+},
+"e": "🎓",
+"c": "college"
+},
+{
+"id": "b2-educator",
+"w": "educator",
+"ipa": "ˈɛdʒ.ə.keɪ.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A teacher.",
+"ex": "He is a respected educator.",
+"m": {
+"tr": "eğitimci",
+"es": "educador",
+"pt": "educador",
+"de": "Pädagoge",
+"ru": "педагог",
+"uk": "педагог"
+},
+"d": {
+"tr": "Öğretmen.",
+"es": "Persona que enseña.",
+"pt": "Pessoa que ensina.",
+"de": "Wer lehrt.",
+"ru": "Тот, кто обучает.",
+"uk": "Той, хто навчає."
+},
+"e": "👩‍🏫",
+"c": "college"
+},
+{
+"id": "b2-elect",
+"w": "elect",
+"ipa": "ɪˈlɛkt",
+"pos": "v",
+"lvl": "B2",
+"def": "To choose someone by voting.",
+"ex": "They elected a new mayor.",
+"m": {
+"tr": "seçmek (oyla)",
+"es": "elegir (votar)",
+"pt": "eleger",
+"de": "wählen (Politik)",
+"ru": "избирать",
+"uk": "обирати"
+},
+"d": {
+"tr": "Oy vererek birini seçmek.",
+"es": "Escoger a alguien votando.",
+"pt": "Escolher alguém votando.",
+"de": "Durch Wahl bestimmen.",
+"ru": "Выбирать голосованием.",
+"uk": "Вибирати голосуванням."
+},
+"e": "🗳️",
+"c": "townServices"
+},
+{
+"id": "b2-electronics",
+"w": "electronics",
+"ipa": "ɪˌlɛkˈtrɑn.ɪks",
+"pos": "n",
+"lvl": "B2",
+"def": "Devices like phones and computers, or their science.",
+"ex": "He works in an electronics shop.",
+"m": {
+"tr": "elektronik (eşya)",
+"es": "electrónica",
+"pt": "eletrónica",
+"de": "Elektronik",
+"ru": "электроника",
+"uk": "електроніка"
+},
+"d": {
+"tr": "Telefon ve bilgisayar gibi cihazlar.",
+"es": "Aparatos como móviles y ordenadores.",
+"pt": "Aparelhos como telemóveis e computadores.",
+"de": "Geräte wie Handys.",
+"ru": "Устройства вроде телефонов.",
+"uk": "Пристрої на кшталт телефонів."
+},
+"e": "📟",
+"c": "support"
+},
+{
+"id": "b2-elegant",
+"w": "elegant",
+"ipa": "ˈɛl.ə.ɡənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Beautiful in a simple, stylish way.",
+"ex": "She wore an elegant dress.",
+"m": {
+"tr": "zarif",
+"es": "elegante (distinguido)",
+"pt": "elegante (requintado)",
+"de": "elegant",
+"ru": "элегантный",
+"uk": "елегантний"
+},
+"d": {
+"tr": "Sade ve şık biçimde güzel.",
+"es": "Bello de forma sencilla.",
+"pt": "Belo de forma simples.",
+"de": "Schlicht und schön.",
+"ru": "Изящно красивый.",
+"uk": "Витончено гарний."
+},
+"e": "👗",
+"c": "describing"
+},
+{
+"id": "b2-eligible",
+"w": "eligible",
+"ipa": "ˈɛl.ɪ.dʒə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Having the right to do or get something.",
+"ex": "You are eligible for a discount.",
+"m": {
+"tr": "uygun (hak sahibi)",
+"es": "apto, con derecho",
+"pt": "elegível",
+"de": "berechtigt",
+"ru": "имеющий право",
+"uk": "що має право"
+},
+"d": {
+"tr": "Bir şeyi yapma ya da alma hakkı olan.",
+"es": "Que tiene derecho a algo.",
+"pt": "Que tem direito a algo.",
+"de": "Hat Anspruch auf etwas.",
+"ru": "Имеющий право на что-то.",
+"uk": "Що має право на щось."
+},
+"e": "✅",
+"c": "townServices"
+},
+{
+"id": "b2-elite",
+"w": "elite",
+"ipa": "ɪˈlit",
+"pos": "n",
+"lvl": "B2",
+"def": "The best or most powerful group.",
+"ex": "Only the elite can afford it.",
+"m": {
+"tr": "seçkinler",
+"es": "élite",
+"pt": "elite",
+"de": "Elite",
+"ru": "элита",
+"uk": "еліта"
+},
+"d": {
+"tr": "En iyi ya da en güçlü grup.",
+"es": "El grupo mejor o más poderoso.",
+"pt": "O grupo melhor ou mais poderoso.",
+"de": "Beste oder mächtigste Gruppe.",
+"ru": "Лучшая или влиятельная группа.",
+"uk": "Найкраща або впливова група."
+},
+"e": "💎",
+"c": "people"
+},
+{
+"id": "b2-embassy",
+"w": "embassy",
+"ipa": "ˈɛm.bə.si",
+"pos": "n",
+"lvl": "B2",
+"def": "The office of a country's diplomats in another country.",
+"ex": "Go to the embassy for a visa.",
+"m": {
+"tr": "büyükelçilik",
+"es": "embajada",
+"pt": "embaixada",
+"de": "Botschaft (Gebäude)",
+"ru": "посольство",
+"uk": "посольство"
+},
+"d": {
+"tr": "Bir ülkenin başka ülkedeki diplomatik ofisi.",
+"es": "Oficina de un país en otro país.",
+"pt": "Escritório de um país noutro país.",
+"de": "Vertretung eines Landes im Ausland.",
+"ru": "Представительство страны за рубежом.",
+"uk": "Представництво країни за кордоном."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b2-embrace",
+"w": "embrace",
+"ipa": "ɪmˈbreɪs",
+"pos": "v",
+"lvl": "B2",
+"def": "To hug, or to accept happily.",
+"ex": "They embraced at the airport.",
+"m": {
+"tr": "kucaklamak",
+"es": "abrazar (aceptar)",
+"pt": "abraçar (aceitar)",
+"de": "umarmen (annehmen)",
+"ru": "обнимать, принимать",
+"uk": "обіймати, приймати"
+},
+"d": {
+"tr": "Sarılmak ya da memnuniyetle kabul etmek.",
+"es": "Abrazar o aceptar con gusto.",
+"pt": "Abraçar ou aceitar com gosto.",
+"de": "Umarmen oder annehmen.",
+"ru": "Обнимать или охотно принимать.",
+"uk": "Обіймати або охоче приймати."
+},
+"e": "🫂",
+"c": "people"
+},
+{
+"id": "b2-employ",
+"w": "employ",
+"ipa": "ɪmˈplɔɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To give someone a job.",
+"ex": "The company employs 50 people.",
+"m": {
+"tr": "istihdam etmek",
+"es": "emplear",
+"pt": "empregar",
+"de": "beschäftigen",
+"ru": "давать работу (штат)",
+"uk": "працевлаштовувати"
+},
+"d": {
+"tr": "Birine iş vermek.",
+"es": "Dar trabajo a alguien.",
+"pt": "Dar trabalho a alguém.",
+"de": "Jemandem Arbeit geben.",
+"ru": "Давать работу.",
+"uk": "Давати роботу."
+},
+"e": "👔",
+"c": "work"
+},
+{
+"id": "b2-endeavor",
+"w": "endeavor",
+"ipa": "ɪnˈdɛv.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A serious attempt.",
+"ex": "Good luck in your new endeavor.",
+"m": {
+"tr": "çaba, girişim",
+"es": "esfuerzo, empeño",
+"pt": "empenho",
+"de": "Bemühung",
+"ru": "старание, начинание",
+"uk": "зусилля, починання"
+},
+"d": {
+"tr": "Ciddi bir girişim.",
+"es": "Intento serio.",
+"pt": "Tentativa séria.",
+"de": "Ernsthafter Versuch.",
+"ru": "Серьёзная попытка.",
+"uk": "Серйозна спроба."
+},
+"e": "🧗",
+"c": "goals"
+},
+{
+"id": "b2-enterprise",
+"w": "enterprise",
+"ipa": "ˈɛn.tər.praɪz",
+"pos": "n",
+"lvl": "B2",
+"def": "A business, or a new project.",
+"ex": "She started her own enterprise.",
+"m": {
+"tr": "girişim, işletme",
+"es": "empresa",
+"pt": "empresa",
+"de": "Unternehmen (Betrieb)",
+"ru": "предприятие",
+"uk": "підприємство"
+},
+"d": {
+"tr": "Bir işletme ya da yeni proje.",
+"es": "Negocio o proyecto nuevo.",
+"pt": "Negócio ou projeto novo.",
+"de": "Betrieb oder neues Projekt.",
+"ru": "Дело или новый проект.",
+"uk": "Справа або новий проєкт."
+},
+"e": "🏢",
+"c": "work"
+},
+{
+"id": "b2-entertaining",
+"w": "entertaining",
+"ipa": "ˌɛn.tərˈteɪ.nɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Fun and interesting.",
+"ex": "The show was very entertaining.",
+"m": {
+"tr": "eğlenceli (keyifli)",
+"es": "entretenido",
+"pt": "divertido (cativante)",
+"de": "unterhaltsam",
+"ru": "увлекательный (занимательный)",
+"uk": "розважальний"
+},
+"d": {
+"tr": "Eğlenceli ve ilginç.",
+"es": "Que divierte y atrae.",
+"pt": "Que diverte e atrai.",
+"de": "Macht Spaß und ist spannend.",
+"ru": "Занятный и интересный.",
+"uk": "Цікавий і веселий."
+},
+"e": "🎪",
+"c": "describing"
+},
+{
+"id": "b2-entitle",
+"w": "entitle",
+"ipa": "ɪnˈtaɪ.təl",
+"pos": "v",
+"lvl": "B2",
+"def": "To give someone the right to have something.",
+"ex": "The ticket entitles you to free entry.",
+"m": {
+"tr": "hak vermek",
+"es": "dar derecho a",
+"pt": "dar direito a",
+"de": "berechtigen",
+"ru": "давать право",
+"uk": "давати право"
+},
+"d": {
+"tr": "Birine bir şeye sahip olma hakkı vermek.",
+"es": "Dar el derecho de tener algo.",
+"pt": "Dar o direito de ter algo.",
+"de": "Ein Recht geben.",
+"ru": "Наделять правом.",
+"uk": "Наділяти правом."
+},
+"e": "🎟️",
+"c": "townServices"
+},
+{
+"id": "b2-envy",
+"w": "envy",
+"ipa": "ˈɛn.vi",
+"pos": "n",
+"lvl": "B2",
+"def": "Wanting what someone else has.",
+"ex": "She was full of envy.",
+"m": {
+"tr": "kıskançlık (haset)",
+"es": "envidia",
+"pt": "inveja",
+"de": "Neid",
+"ru": "зависть",
+"uk": "заздрість"
+},
+"d": {
+"tr": "Başkasının sahip olduğunu isteme.",
+"es": "Querer lo que tiene otro.",
+"pt": "Querer o que outro tem.",
+"de": "Wollen, was andere haben.",
+"ru": "Желание чужого.",
+"uk": "Бажання чужого."
+},
+"e": "😒",
+"c": "feelings"
+},
+{
+"id": "b2-equation",
+"w": "equation",
+"ipa": "ɪˈkweɪ.ʒən",
+"pos": "n",
+"lvl": "B2",
+"def": "A math statement with an equals sign.",
+"ex": "Solve the equation.",
+"m": {
+"tr": "denklem",
+"es": "ecuación",
+"pt": "equação",
+"de": "Gleichung",
+"ru": "уравнение",
+"uk": "рівняння"
+},
+"d": {
+"tr": "Eşittir işaretli matematik ifadesi.",
+"es": "Expresión matemática con un igual.",
+"pt": "Expressão matemática com um igual.",
+"de": "Rechnung mit Gleichheitszeichen.",
+"ru": "Математика со знаком «равно».",
+"uk": "Математика зі знаком «дорівнює»."
+},
+"e": "🧮",
+"c": "college"
+},
+{
+"id": "b2-equip",
+"w": "equip",
+"ipa": "ɪˈkwɪp",
+"pos": "v",
+"lvl": "B2",
+"def": "To give someone the tools they need.",
+"ex": "The kitchen is fully equipped.",
+"m": {
+"tr": "donatmak",
+"es": "equipar",
+"pt": "equipar",
+"de": "ausstatten",
+"ru": "оснащать",
+"uk": "обладнувати"
+},
+"d": {
+"tr": "Birine gereken aletleri vermek.",
+"es": "Dar las herramientas necesarias.",
+"pt": "Dar as ferramentas necessárias.",
+"de": "Mit Nötigem versehen.",
+"ru": "Снабжать нужным.",
+"uk": "Постачати потрібним."
+},
+"e": "🧰",
+"c": "work"
+},
+{
+"id": "b2-erupt",
+"w": "erupt",
+"ipa": "ɪˈrʌpt",
+"pos": "v",
+"lvl": "B2",
+"def": "When a volcano explodes.",
+"ex": "The volcano erupted last year.",
+"m": {
+"tr": "patlamak (yanardağ)",
+"es": "entrar en erupción",
+"pt": "entrar em erupção",
+"de": "ausbrechen",
+"ru": "извергаться",
+"uk": "вивергатися"
+},
+"d": {
+"tr": "Bir yanardağın patlaması.",
+"es": "Cuando un volcán explota.",
+"pt": "Quando um vulcão explode.",
+"de": "Wenn ein Vulkan ausbricht.",
+"ru": "Когда вулкан выбрасывает лаву.",
+"uk": "Коли вулкан викидає лаву."
+},
+"e": "🌋",
+"c": "problems"
+},
+{
+"id": "b2-estate",
+"w": "estate",
+"ipa": "ɪˈsteɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "Land and property, or a big house with land.",
+"ex": "He left his estate to his children.",
+"m": {
+"tr": "mülk, emlak",
+"es": "patrimonio, finca",
+"pt": "património, propriedade",
+"de": "Vermögen, Anwesen",
+"ru": "имущество, поместье",
+"uk": "майно, маєток"
+},
+"d": {
+"tr": "Arazi ve mülk ya da büyük bahçeli ev.",
+"es": "Tierras y bienes de alguien.",
+"pt": "Terras e bens de alguém.",
+"de": "Land und Besitz.",
+"ru": "Земля и собственность.",
+"uk": "Земля й власність."
+},
+"e": "🏡",
+"c": "bank"
+},
+{
+"id": "b2-estimated",
+"w": "estimated",
+"ipa": "ˈɛs.tə.meɪ.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Guessed, not exact.",
+"ex": "The estimated cost is $500.",
+"m": {
+"tr": "tahmini",
+"es": "estimado",
+"pt": "estimado",
+"de": "geschätzt",
+"ru": "примерный (оценочный)",
+"uk": "орієнтовний"
+},
+"d": {
+"tr": "Tahmin edilen, kesin olmayan.",
+"es": "Calculado de forma aproximada.",
+"pt": "Calculado de forma aproximada.",
+"de": "Ungefähr berechnet.",
+"ru": "Определённый на глаз.",
+"uk": "Визначений на око."
+},
+"e": "📊",
+"c": "thinking"
+},
+{
+"id": "b2-ethnic",
+"w": "ethnic",
+"ipa": "ˈɛθ.nɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "About a group with the same culture or origin.",
+"ex": "There are many ethnic restaurants here.",
+"m": {
+"tr": "etnik",
+"es": "étnico",
+"pt": "étnico",
+"de": "ethnisch",
+"ru": "этнический",
+"uk": "етнічний"
+},
+"d": {
+"tr": "Aynı kültür ya da kökene sahip grupla ilgili.",
+"es": "De un grupo con la misma cultura.",
+"pt": "De um grupo com a mesma cultura.",
+"de": "Eine Kulturgruppe betreffend.",
+"ru": "Относящийся к народу.",
+"uk": "Що стосується народу."
+},
+"e": "🌍",
+"c": "people"
 }
 ]
