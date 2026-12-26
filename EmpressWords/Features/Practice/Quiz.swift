@@ -52,17 +52,23 @@ struct QuestionView: View {
     @EnvironmentObject private var voice: Voice
     let question: QuizQuestion
     @Binding var picked: Int?
+    /// False in the placement test: a tap only selects (and can be changed), with no right/wrong shown.
+    var revealsAnswer = true
 
     var body: some View {
         VStack(spacing: 18) {
             prompt
             VStack(spacing: 12) {
                 ForEach(Array(question.options.enumerated()), id: \.offset) { index, option in
-                    Button { if picked == nil { choose(index) } } label: {
+                    Button { if !revealsAnswer { picked = index } else if picked == nil { choose(index) } } label: {
                         HStack(spacing: 14) {
                             ZStack {
                                 Circle().stroke(Theme.amber.opacity(0.6), lineWidth: 1.5).frame(width: 34, height: 34)
-                                if picked != nil, index == question.correctIndex {
+                                if !revealsAnswer, picked == index {
+                                    Circle().fill(Theme.amber).frame(width: 14, height: 14)
+                                } else if !revealsAnswer {
+                                    Text(["A", "B", "C", "D"][safe: index] ?? "").font(.headline).foregroundStyle(Theme.amber)
+                                } else if picked != nil, index == question.correctIndex {
                                     Image(systemName: "checkmark").foregroundStyle(Theme.good)
                                 } else if picked == index {
                                     Image(systemName: "xmark").foregroundStyle(Theme.bad)
@@ -78,10 +84,10 @@ struct QuestionView: View {
                         .background(background(for: index), in: RoundedRectangle(cornerRadius: 20))
                         .overlay(RoundedRectangle(cornerRadius: 20).stroke(border(for: index), lineWidth: 1.5))
                     }
-                    .disabled(picked != nil)
+                    .disabled(revealsAnswer && picked != nil)
                 }
             }
-            if let picked, picked != question.correctIndex {
+            if revealsAnswer, let picked, picked != question.correctIndex {
                 VStack(alignment: .leading, spacing: 6) {
                     Label(language.t("quiz.notQuite"), systemImage: "lightbulb.fill").font(.headline).foregroundStyle(Theme.bad)
                     Text("\(question.word.w) = \(question.word.meaning(in: language.current))").foregroundStyle(Theme.cream)
@@ -141,6 +147,7 @@ struct QuestionView: View {
 
     private func background(for index: Int) -> Color {
         guard let picked else { return Theme.surface }
+        if !revealsAnswer { return index == picked ? Theme.amber.opacity(0.18) : Theme.surface }
         if index == question.correctIndex { return Theme.good.opacity(0.18) }
         if index == picked { return Theme.bad.opacity(0.18) }
         return Theme.surface
@@ -148,6 +155,7 @@ struct QuestionView: View {
 
     private func border(for index: Int) -> Color {
         guard let picked else { return Theme.amber.opacity(0.3) }
+        if !revealsAnswer { return index == picked ? Theme.amber : Theme.amber.opacity(0.3) }
         if index == question.correctIndex { return Theme.good }
         if index == picked { return Theme.bad }
         return Theme.amber.opacity(0.15)

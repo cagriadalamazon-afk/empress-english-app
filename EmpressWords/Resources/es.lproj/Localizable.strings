@@ -104,6 +104,7 @@
 "onb.result.level" = "Tu nivel: %@";
 "onb.result.missed" = "Te faltaron palabras como estas. Aprendámoslas juntos:";
 "onb.result.perfect" = "¡Impresionante! En C1–C2 encontrarás palabras más avanzadas.";
+"onb.result.review" = "Tus respuestas";
 "onb.result.score" = "%ld de %ld respuestas correctas";
 "onb.result.vocab" = "palabras en inglés que probablemente ya conoces";
 "onb.test.progress" = "%ld/%ld palabras";

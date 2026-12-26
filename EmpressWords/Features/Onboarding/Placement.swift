@@ -8,6 +8,15 @@ struct PlacementEngine {
     static let start: WordLevel = .b1
 
     struct Answer: Hashable { let level: WordLevel; let correct: Bool }
+    /// One answered word, for the review shown after the test.
+    struct Review: Identifiable, Hashable {
+        let id = UUID()
+        let word: Word
+        let picked: String
+        let answer: String
+        var isCorrect: Bool { picked == answer }
+    }
+    private(set) var reviews: [Review] = []
 
     let language: NativeLanguage
     private(set) var current: WordLevel = PlacementEngine.start
@@ -25,6 +34,13 @@ struct PlacementEngine {
         else { return nil }
         used.insert(word.id)
         return QuizQuestion.make(for: word, kind: .meaning, language: language, pool: pool, using: &rng)
+    }
+
+    /// Records a picked option of a question (the test uses this).
+    mutating func record(_ question: QuizQuestion, picked: Int) {
+        reviews.append(Review(word: question.word, picked: question.options[safe: picked] ?? "",
+                              answer: question.options[safe: question.correctIndex] ?? ""))
+        record(correct: picked == question.correctIndex)
     }
 
     mutating func record(correct: Bool) {

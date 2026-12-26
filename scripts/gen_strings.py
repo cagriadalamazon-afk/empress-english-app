@@ -51,6 +51,7 @@ S = {
     "Без стресса, просто выбирай, что думаешь. Тест подстраивается под твои ответы.",
     "Без стресу, просто обирай, що думаєш. Тест підлаштовується під твої відповіді."),
 "onb.result.vocab": ("English words you probably already know", "Muhtemelen zaten bildiğin İngilizce kelime", "palabras en inglés que probablemente ya conoces", "palavras em inglês que você provavelmente já conhece", "englische Wörter, die du wahrscheinlich schon kennst", "английских слов ты, вероятно, уже знаешь", "англійських слів ти, ймовірно, вже знаєш"),
+"onb.result.review": ("Your answers", "Cevapların", "Tus respuestas", "Suas respostas", "Deine Antworten", "Твои ответы", "Твої відповіді"),
 "onb.result.journey": ("Start my %@ journey", "%@ yolculuğuma başla", "Empezar mi camino en %@", "Começar minha jornada no %@", "Meine %@-Reise starten", "Начать путь с уровня %@", "Почати шлях з рівня %@"),
 "level.a1": ("Beginner", "Başlangıç", "Principiante", "Iniciante", "Anfänger", "Начальный", "Початковий"),
 "level.a2": ("Elementary", "Temel", "Elemental", "Básico", "Grundstufe", "Элементарный", "Елементарний"),

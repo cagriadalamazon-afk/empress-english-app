@@ -104,6 +104,7 @@
 "onb.result.level" = "Dein Niveau: %@";
 "onb.result.missed" = "Diese Wörter kanntest du noch nicht. Lernen wir sie zusammen:";
 "onb.result.perfect" = "Beeindruckend! In C1–C2 warten noch schwierigere Wörter.";
+"onb.result.review" = "Deine Antworten";
 "onb.result.score" = "%ld von %ld Antworten richtig";
 "onb.result.vocab" = "englische Wörter, die du wahrscheinlich schon kennst";
 "onb.test.progress" = "%ld/%ld Wörter";

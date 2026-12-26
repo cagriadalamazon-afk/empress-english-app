@@ -229,13 +229,15 @@ struct PlacementTestView: View {
     var body: some View {
         VStack(spacing: 18) {
             Text(language.t("onb.test.title")).font(.title.bold()).foregroundStyle(Theme.amber).padding(.top, 24)
+                .multilineTextAlignment(.center).lineLimit(2).minimumScaleFactor(0.7)
+                .fixedSize(horizontal: false, vertical: true)
             Text(language.t("onb.test.subtitle")).font(.subheadline).foregroundStyle(Theme.muted)
-                .multilineTextAlignment(.center)
+                .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
             ProgressView(value: Double(engine.answers.count + (picked == nil ? 0 : 1)),
                          total: Double(PlacementEngine.maxQuestions))
                 .tint(Theme.amber)
             if let question {
-                QuestionView(question: question, picked: $picked).id(question.id)
+                QuestionView(question: question, picked: $picked, revealsAnswer: false).id(question.id)
             }
             Spacer()
             if picked != nil {
@@ -248,7 +250,7 @@ struct PlacementTestView: View {
 
     private func next() {
         guard let picked, let question else { return }
-        engine.record(correct: picked == question.correctIndex)
+        engine.record(question, picked: picked)
         self.picked = nil
         if engine.isFinished {
             onDone(engine)
@@ -268,28 +270,60 @@ struct PlacementResultView: View {
     private var level: WordLevel { engine.result }
 
     var body: some View {
-        VStack(spacing: 20) {
-            Spacer()
-            CrownMark(size: 48)
-            Text(language.t("onb.result.level", level.rawValue))
-                .font(.system(size: 34, weight: .bold, design: .serif)).foregroundStyle(Theme.cream)
-                .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
-            Text(language.t("level.\(level.rawValue.lowercased())"))
-                .font(.title3.weight(.semibold)).foregroundStyle(Theme.amber)
-            VStack(spacing: 6) {
-                Text("~\(engine.estimatedWords(counts: PlacementEngine.levelCounts))")
-                    .font(.system(size: 56, weight: .heavy, design: .rounded)).foregroundStyle(Theme.amber)
-                    .monospacedDigit()
-                Text(language.t("onb.result.vocab")).font(.headline).foregroundStyle(Theme.muted)
-                    .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(spacing: 18) {
+                    CrownMark(size: 48).padding(.top, 36)
+                    Text(language.t("onb.result.level", level.rawValue))
+                        .font(.system(size: 34, weight: .bold, design: .serif)).foregroundStyle(Theme.cream)
+                        .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+                    Text(language.t("level.\(level.rawValue.lowercased())"))
+                        .font(.title3.weight(.semibold)).foregroundStyle(Theme.amber)
+                    VStack(spacing: 6) {
+                        Text("~\(engine.estimatedWords(counts: PlacementEngine.levelCounts))")
+                            .font(.system(size: 56, weight: .heavy, design: .rounded)).foregroundStyle(Theme.amber)
+                            .monospacedDigit()
+                        Text(language.t("onb.result.vocab")).font(.headline).foregroundStyle(Theme.muted)
+                            .multilineTextAlignment(.center).fixedSize(horizontal: false, vertical: true)
+                    }
+                    .frame(maxWidth: .infinity)
+                    .cardStyle()
+                    Text(language.t("onb.result.score", engine.correctCount, engine.answers.count))
+                        .font(.subheadline).foregroundStyle(Theme.muted)
+                    if !engine.reviews.isEmpty { review }
+                }
+                .padding(.horizontal, 24).padding(.bottom, 16)
             }
-            .cardStyle()
-            Text(language.t("onb.result.score", engine.correctCount, engine.answers.count))
-                .font(.subheadline).foregroundStyle(Theme.muted)
-            Spacer()
             Button(language.t("onb.result.journey", level.rawValue), action: onNext).buttonStyle(PrimaryButtonStyle())
+                .padding(.horizontal, 24).padding(.bottom, 20).padding(.top, 8)
         }
-        .padding(28)
+    }
+
+    /// Every word of the test with the learner's answer and the right one.
+    private var review: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text(language.t("onb.result.review")).font(.headline).foregroundStyle(Theme.cream)
+            ForEach(engine.reviews) { item in
+                HStack(alignment: .top, spacing: 12) {
+                    Image(systemName: item.isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
+                        .font(.title3).foregroundStyle(item.isCorrect ? Theme.good : Theme.bad)
+                    VStack(alignment: .leading, spacing: 3) {
+                        HStack(spacing: 6) {
+                            Text(item.word.w).font(.headline).foregroundStyle(Theme.amber)
+                            Text(item.word.lvl.rawValue).font(.caption2.weight(.heavy)).foregroundStyle(Theme.muted)
+                        }
+                        Text(item.answer).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.cream)
+                        if !item.isCorrect {
+                            Text(item.picked).font(.subheadline).strikethrough().foregroundStyle(Theme.bad)
+                        }
+                    }
+                    Spacer(minLength: 0)
+                }
+                .padding(12)
+                .background(Theme.surface, in: RoundedRectangle(cornerRadius: 16))
+            }
+        }
+        .padding(.top, 6)
     }
 }
 

@@ -104,6 +104,7 @@
 "onb.result.level" = "Твой уровень: %@";
 "onb.result.missed" = "Ты не знал(а) такие слова. Давай выучим их вместе:";
 "onb.result.perfect" = "Отлично! На уровне C1–C2 тебя ждут более сложные слова.";
+"onb.result.review" = "Твои ответы";
 "onb.result.score" = "Верных ответов: %ld из %ld";
 "onb.result.vocab" = "английских слов ты, вероятно, уже знаешь";
 "onb.test.progress" = "%ld/%ld слов";

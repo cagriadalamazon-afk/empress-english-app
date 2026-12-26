@@ -104,6 +104,7 @@
 "onb.result.level" = "Seviyen: %@";
 "onb.result.missed" = "Bu kelimeleri kaçırdın. Hadi birlikte öğrenelim:";
 "onb.result.perfect" = "Harika! C1–C2 seviyesinde seni daha ileri kelimeler bekliyor.";
+"onb.result.review" = "Cevapların";
 "onb.result.score" = "%ld/%ld doğru cevap";
 "onb.result.vocab" = "Muhtemelen zaten bildiğin İngilizce kelime";
 "onb.test.progress" = "%ld/%ld kelime";
