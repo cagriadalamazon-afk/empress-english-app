@@ -63,6 +63,10 @@ extension WordCategory {
         case .medical: [.b1, .b2, .c1]
         case .legal: [.b1, .b2, .c1]
         case .tech: [.b1, .b2, .c1]
+        case .engineering: [.b1, .b2, .c1]
+        case .hospitality: [.b1, .b2, .c1]
+        case .aviation: [.b1, .b2, .c1]
+        case .trucking: [.b1, .b2, .c1]
         default: Set(WordLevel.allCases)
         }
     }

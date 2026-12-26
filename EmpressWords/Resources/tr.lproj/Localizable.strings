@@ -2,6 +2,7 @@
 "cat.animals" = "Evcil hayvanlar ve hayvanlar";
 "cat.apartment" = "Ev sorunları";
 "cat.atSchool" = "Okulda";
+"cat.aviation" = "Havacılık";
 "cat.bank" = "Bankada";
 "cat.bills" = "Faturalar ve abonelikler";
 "cat.bizEmails" = "E-posta ve aramalar";
@@ -22,6 +23,7 @@
 "cat.describing" = "Tarif etme";
 "cat.doctor" = "Doktor randevusu";
 "cat.emergency" = "Acil durum dili";
+"cat.engineering" = "Mühendislik";
 "cat.everyday" = "Günlük kelimeler";
 "cat.family" = "Aile";
 "cat.feelings" = "Duygular";
@@ -31,6 +33,7 @@
 "cat.health" = "Sağlık ve doktor";
 "cat.hobbies" = "Hobiler ve ilgi alanları";
 "cat.home" = "Evim";
+"cat.hospitality" = "Otel ve restoran";
 "cat.ideas" = "Fikirler ve soyut";
 "cat.jobs" = "Meslekler";
 "cat.legal" = "Hukuk";
@@ -57,6 +60,7 @@
 "cat.trafficSafety" = "Trafik işaretleri ve güvenlik";
 "cat.transport" = "Ulaşım";
 "cat.travel" = "Seyahat ve tatil";
+"cat.trucking" = "Kamyonculuk";
 "cat.weather" = "Hava ve mevsimler";
 "cat.work" = "İş";
 "common.close" = "Kapat";

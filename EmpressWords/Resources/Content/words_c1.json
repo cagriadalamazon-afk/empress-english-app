@@ -27079,5 +27079,1571 @@
 },
 "e": "🔄",
 "c": "tech"
+},
+{
+"id": "c1-calibration",
+"w": "calibration",
+"ipa": "ˌkæl.əˈbreɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "Adjusting a tool so it is accurate.",
+"ex": "The sensor needs calibration.",
+"m": {
+"tr": "kalibrasyon",
+"es": "calibración",
+"pt": "calibração",
+"de": "Kalibrierung",
+"ru": "калибровка",
+"uk": "калібрування"
+},
+"d": {
+"tr": "Bir aleti doğru olması için ayarlama.",
+"es": "Ajuste para que sea exacto.",
+"pt": "Ajuste para que seja exato.",
+"de": "Genau einstellen.",
+"ru": "Настройка точности.",
+"uk": "Налаштування точності."
+},
+"e": "🎚️",
+"c": "engineering"
+},
+{
+"id": "c1-structural-engineer",
+"w": "structural engineer",
+"ipa": "ˈstrʌk.tʃər.əl ˌɛn.dʒəˈnɪr",
+"pos": "n",
+"lvl": "C1",
+"def": "An engineer who makes sure buildings are safe.",
+"ex": "A structural engineer checked the cracks.",
+"m": {
+"tr": "inşaat statik mühendisi",
+"es": "ingeniero estructural",
+"pt": "engenheiro de estruturas",
+"de": "Statiker",
+"ru": "инженер-конструктор",
+"uk": "інженер-конструктор"
+},
+"d": {
+"tr": "Binaların güvenli olmasını sağlayan mühendis.",
+"es": "Ingeniero que asegura los edificios.",
+"pt": "Engenheiro que garante os edifícios.",
+"de": "Prüft die Stabilität.",
+"ru": "Отвечает за прочность зданий.",
+"uk": "Відповідає за міцність будівель."
+},
+"e": "🏢",
+"c": "engineering"
+},
+{
+"id": "c1-civil-engineering",
+"w": "civil engineering",
+"ipa": "ˌsɪv.əl ˌɛn.dʒəˈnɪr.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Designing roads, bridges and buildings.",
+"ex": "He studied civil engineering.",
+"m": {
+"tr": "inşaat mühendisliği",
+"es": "ingeniería civil",
+"pt": "engenharia civil",
+"de": "Bauingenieurwesen",
+"ru": "гражданское строительство",
+"uk": "цивільне будівництво"
+},
+"d": {
+"tr": "Yol, köprü ve bina tasarlama.",
+"es": "Diseño de carreteras y puentes.",
+"pt": "Desenho de estradas e pontes.",
+"de": "Planung von Straßen.",
+"ru": "Проектирование дорог и мостов.",
+"uk": "Проєктування доріг і мостів."
+},
+"e": "🌉",
+"c": "engineering"
+},
+{
+"id": "c1-mechanical-engineering",
+"w": "mechanical engineering",
+"ipa": "məˌkæn.ɪ.kəl ˌɛn.dʒəˈnɪr.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Designing machines and engines.",
+"ex": "She has a degree in mechanical engineering.",
+"m": {
+"tr": "makine mühendisliği",
+"es": "ingeniería mecánica",
+"pt": "engenharia mecânica",
+"de": "Maschinenbau",
+"ru": "машиностроение",
+"uk": "машинобудування"
+},
+"d": {
+"tr": "Makine ve motor tasarlama.",
+"es": "Diseño de máquinas.",
+"pt": "Desenho de máquinas.",
+"de": "Planung von Maschinen.",
+"ru": "Создание машин.",
+"uk": "Створення машин."
+},
+"e": "⚙️",
+"c": "engineering"
+},
+{
+"id": "c1-electrical-engineering",
+"w": "electrical engineering",
+"ipa": "ɪˌlɛk.trɪ.kəl ˌɛn.dʒəˈnɪr.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Designing electric systems.",
+"ex": "Electrical engineering is a hard course.",
+"m": {
+"tr": "elektrik mühendisliği",
+"es": "ingeniería eléctrica",
+"pt": "engenharia eletrotécnica",
+"de": "Elektrotechnik",
+"ru": "электротехника",
+"uk": "електротехніка"
+},
+"d": {
+"tr": "Elektrik sistemleri tasarlama.",
+"es": "Diseño de sistemas eléctricos.",
+"pt": "Desenho de sistemas elétricos.",
+"de": "Planung elektrischer Systeme.",
+"ru": "Создание электросистем.",
+"uk": "Створення електросистем."
+},
+"e": "💡",
+"c": "engineering"
+},
+{
+"id": "c1-chemical-engineering",
+"w": "chemical engineering",
+"ipa": "ˌkɛm.ɪ.kəl ˌɛn.dʒəˈnɪr.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Using chemistry to make products in factories.",
+"ex": "He works in chemical engineering.",
+"m": {
+"tr": "kimya mühendisliği",
+"es": "ingeniería química",
+"pt": "engenharia química",
+"de": "Chemieingenieurwesen",
+"ru": "химическая технология",
+"uk": "хімічна технологія"
+},
+"d": {
+"tr": "Fabrikalarda kimyayla ürün yapma.",
+"es": "Uso de la química en la industria.",
+"pt": "Uso da química na indústria.",
+"de": "Chemie in der Produktion.",
+"ru": "Химия в производстве.",
+"uk": "Хімія у виробництві."
+},
+"e": "⚗️",
+"c": "engineering"
+},
+{
+"id": "c1-pneumatic",
+"w": "pneumatic",
+"ipa": "nuˈmæt.ɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Working by air pressure.",
+"ex": "They used a pneumatic drill.",
+"m": {
+"tr": "pnömatik (hava basınçlı)",
+"es": "neumático (de aire)",
+"pt": "pneumático (de ar)",
+"de": "pneumatisch",
+"ru": "пневматический",
+"uk": "пневматичний"
+},
+"d": {
+"tr": "Hava basıncıyla çalışan.",
+"es": "Que funciona con aire a presión.",
+"pt": "Que funciona com ar comprimido.",
+"de": "Mit Druckluft.",
+"ru": "Работающий на сжатом воздухе.",
+"uk": "Що працює на стисненому повітрі."
+},
+"e": "💨",
+"c": "engineering"
+},
+{
+"id": "c1-resistor",
+"w": "resistor",
+"ipa": "rɪˈzɪs.tər",
+"pos": "n",
+"lvl": "C1",
+"def": "A part that slows electric current.",
+"ex": "Add a resistor to the circuit.",
+"m": {
+"tr": "direnç (elektronik)",
+"es": "resistencia (electrónica)",
+"pt": "resistência (eletrónica)",
+"de": "Widerstand (Bauteil)",
+"ru": "резистор",
+"uk": "резистор"
+},
+"d": {
+"tr": "Elektrik akımını yavaşlatan parça.",
+"es": "Pieza que frena la corriente.",
+"pt": "Peça que trava a corrente.",
+"de": "Bremst den Strom.",
+"ru": "Деталь, сдерживающая ток.",
+"uk": "Деталь, що стримує струм."
+},
+"e": "〰️",
+"c": "engineering"
+},
+{
+"id": "c1-capacitor",
+"w": "capacitor",
+"ipa": "kəˈpæs.ɪ.tər",
+"pos": "n",
+"lvl": "C1",
+"def": "A part that stores electricity for a short time.",
+"ex": "The capacitor stores charge.",
+"m": {
+"tr": "kondansatör",
+"es": "condensador",
+"pt": "condensador",
+"de": "Kondensator",
+"ru": "конденсатор",
+"uk": "конденсатор"
+},
+"d": {
+"tr": "Elektriği kısa süre saklayan parça.",
+"es": "Pieza que guarda carga un rato.",
+"pt": "Peça que guarda carga um pouco.",
+"de": "Speichert kurz Strom.",
+"ru": "Ненадолго хранит заряд.",
+"uk": "Недовго зберігає заряд."
+},
+"e": "🔋",
+"c": "engineering"
+},
+{
+"id": "c1-transistor",
+"w": "transistor",
+"ipa": "trænˈzɪs.tər",
+"pos": "n",
+"lvl": "C1",
+"def": "A small part that controls electric signals.",
+"ex": "A chip has millions of transistors.",
+"m": {
+"tr": "transistör",
+"es": "transistor",
+"pt": "transístor",
+"de": "Transistor",
+"ru": "транзистор",
+"uk": "транзистор"
+},
+"d": {
+"tr": "Elektrik sinyallerini kontrol eden küçük parça.",
+"es": "Pieza que controla señales.",
+"pt": "Peça que controla sinais.",
+"de": "Steuert Signale.",
+"ru": "Управляет сигналами.",
+"uk": "Керує сигналами."
+},
+"e": "📟",
+"c": "engineering"
+},
+{
+"id": "c1-semiconductor",
+"w": "semiconductor",
+"ipa": "ˌsɛm.i.kənˈdʌk.tər",
+"pos": "n",
+"lvl": "C1",
+"def": "A material used to make microchips.",
+"ex": "There is a semiconductor shortage.",
+"m": {
+"tr": "yarı iletken",
+"es": "semiconductor",
+"pt": "semicondutor",
+"de": "Halbleiter",
+"ru": "полупроводник",
+"uk": "напівпровідник"
+},
+"d": {
+"tr": "Mikroçip yapmak için kullanılan malzeme.",
+"es": "Material para hacer chips.",
+"pt": "Material para fazer chips.",
+"de": "Stoff für Chips.",
+"ru": "Материал для чипов.",
+"uk": "Матеріал для чипів."
+},
+"e": "🧩",
+"c": "engineering"
+},
+{
+"id": "c1-cog",
+"w": "cog",
+"ipa": "kɑɡ",
+"pos": "n",
+"lvl": "C1",
+"def": "A tooth on a wheel in a machine.",
+"ex": "He's just a small cog in a big machine.",
+"m": {
+"tr": "dişli (çark dişi)",
+"es": "diente de engranaje",
+"pt": "dente de engrenagem",
+"de": "Zahnrad (Zahn)",
+"ru": "зубец (шестерёнка)",
+"uk": "зубець (шестірня)"
+},
+"d": {
+"tr": "Makinedeki tekerlekte bir diş.",
+"es": "Diente de una rueda dentada.",
+"pt": "Dente de uma roda dentada.",
+"de": "Zahn eines Zahnrads.",
+"ru": "Зуб на колесе машины.",
+"uk": "Зуб на колесі машини."
+},
+"e": "⚙️",
+"c": "engineering"
+},
+{
+"id": "c1-sustainability",
+"w": "sustainability",
+"ipa": "səˌsteɪ.nəˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "Using resources without harming the future.",
+"ex": "Sustainability is key in design.",
+"m": {
+"tr": "sürdürülebilirlik",
+"es": "sostenibilidad",
+"pt": "sustentabilidade",
+"de": "Nachhaltigkeit",
+"ru": "устойчивое развитие",
+"uk": "сталий розвиток"
+},
+"d": {
+"tr": "Kaynakları geleceğe zarar vermeden kullanma.",
+"es": "Usar recursos sin dañar el futuro.",
+"pt": "Usar recursos sem prejudicar o futuro.",
+"de": "Ressourcen schonend nutzen.",
+"ru": "Бережное использование ресурсов.",
+"uk": "Дбайливе використання ресурсів."
+},
+"e": "🌍",
+"c": "engineering"
+},
+{
+"id": "c1-stress-test",
+"w": "stress test",
+"ipa": "ˈstrɛs tɛst",
+"pos": "n",
+"lvl": "C1",
+"def": "A test to see how much a thing can take.",
+"ex": "The bridge passed the stress test.",
+"m": {
+"tr": "dayanıklılık testi (stres testi)",
+"es": "prueba de resistencia",
+"pt": "teste de esforço",
+"de": "Belastungstest",
+"ru": "нагрузочное испытание",
+"uk": "навантажувальне випробування"
+},
+"d": {
+"tr": "Bir şeyin ne kadar dayanabileceğini gösteren test.",
+"es": "Prueba de cuánto aguanta algo.",
+"pt": "Teste de quanto aguenta algo.",
+"de": "Prüft die Belastbarkeit.",
+"ru": "Проверка выносливости.",
+"uk": "Перевірка витривалості."
+},
+"e": "🧪",
+"c": "engineering"
+},
+{
+"id": "c1-schematic",
+"w": "schematic",
+"ipa": "skiˈmæt.ɪk",
+"pos": "n",
+"lvl": "C1",
+"def": "A simple drawing of how a system works.",
+"ex": "Follow the wiring schematic.",
+"m": {
+"tr": "şema",
+"es": "esquema",
+"pt": "esquema",
+"de": "Schaltplan",
+"ru": "схема",
+"uk": "схема"
+},
+"d": {
+"tr": "Bir sistemin nasıl çalıştığını gösteren basit çizim.",
+"es": "Dibujo simple de un sistema.",
+"pt": "Desenho simples de um sistema.",
+"de": "Einfache Systemzeichnung.",
+"ru": "Простой рисунок системы.",
+"uk": "Простий рисунок системи."
+},
+"e": "🗺️",
+"c": "engineering"
+},
+{
+"id": "c1-tensile-strength",
+"w": "tensile strength",
+"ipa": "ˈtɛn.səl ˌstrɛŋkθ",
+"pos": "n",
+"lvl": "C1",
+"def": "How much pulling a material can take before breaking.",
+"ex": "Steel has high tensile strength.",
+"m": {
+"tr": "çekme dayanımı",
+"es": "resistencia a la tracción",
+"pt": "resistência à tração",
+"de": "Zugfestigkeit",
+"ru": "предел прочности на разрыв",
+"uk": "міцність на розрив"
+},
+"d": {
+"tr": "Bir malzemenin kopmadan önce ne kadar çekmeye dayandığı.",
+"es": "Cuánto aguanta estirarse.",
+"pt": "Quanto aguenta ser esticado.",
+"de": "Wie viel Zug es aushält.",
+"ru": "Сколько выдержит на разрыв.",
+"uk": "Скільки витримає на розрив."
+},
+"e": "🪢",
+"c": "engineering"
+},
+{
+"id": "c1-corrosion",
+"w": "corrosion",
+"ipa": "kəˈroʊ.ʒən",
+"pos": "n",
+"lvl": "C1",
+"def": "Slow damage to metal by water or air.",
+"ex": "Paint protects against corrosion.",
+"m": {
+"tr": "korozyon (aşınma)",
+"es": "corrosión",
+"pt": "corrosão",
+"de": "Korrosion",
+"ru": "коррозия",
+"uk": "корозія"
+},
+"d": {
+"tr": "Su ya da havayla metalin yavaş bozulması.",
+"es": "Daño lento del metal.",
+"pt": "Dano lento do metal.",
+"de": "Langsamer Metallschaden.",
+"ru": "Медленное разрушение металла.",
+"uk": "Повільне руйнування металу."
+},
+"e": "🟫",
+"c": "engineering"
+},
+{
+"id": "c1-insulator",
+"w": "insulator",
+"ipa": "ˈɪn.sə.leɪ.tər",
+"pos": "n",
+"lvl": "C1",
+"def": "A material that stops heat or electricity.",
+"ex": "Rubber is a good insulator.",
+"m": {
+"tr": "yalıtkan",
+"es": "aislante",
+"pt": "isolante",
+"de": "Isolator",
+"ru": "изолятор",
+"uk": "ізолятор"
+},
+"d": {
+"tr": "Isıyı ya da elektriği durduran malzeme.",
+"es": "Material que frena el calor o la luz.",
+"pt": "Material que trava o calor ou a corrente.",
+"de": "Hält Wärme oder Strom ab.",
+"ru": "Не пропускает ток или тепло.",
+"uk": "Не пропускає струм чи тепло."
+},
+"e": "🧤",
+"c": "engineering"
+},
+{
+"id": "c1-conveyor-belt",
+"w": "conveyor belt",
+"ipa": "kənˈveɪ.ər bɛlt",
+"pos": "n",
+"lvl": "C1",
+"def": "A moving belt that carries things.",
+"ex": "Boxes move along the conveyor belt.",
+"m": {
+"tr": "konveyör bandı",
+"es": "cinta transportadora",
+"pt": "tapete rolante (transportador)",
+"de": "Förderband",
+"ru": "конвейерная лента",
+"uk": "конвеєрна стрічка"
+},
+"d": {
+"tr": "Eşyaları taşıyan hareketli bant.",
+"es": "Cinta que mueve objetos.",
+"pt": "Tapete que move objetos.",
+"de": "Laufendes Band.",
+"ru": "Движущаяся лента.",
+"uk": "Рухома стрічка."
+},
+"e": "➡️",
+"c": "engineering"
+},
+{
+"id": "c1-lathe",
+"w": "lathe",
+"ipa": "leɪð",
+"pos": "n",
+"lvl": "C1",
+"def": "A machine that turns wood or metal to shape it.",
+"ex": "He shaped the part on a lathe.",
+"m": {
+"tr": "torna tezgâhı",
+"es": "torno",
+"pt": "torno mecânico",
+"de": "Drehbank",
+"ru": "токарный станок",
+"uk": "токарний верстат"
+},
+"d": {
+"tr": "Ahşap ya da metali döndürerek şekillendiren makine.",
+"es": "Máquina que gira piezas para darles forma.",
+"pt": "Máquina que gira peças para lhes dar forma.",
+"de": "Maschine zum Drehen.",
+"ru": "Станок для вращения деталей.",
+"uk": "Верстат для обертання деталей."
+},
+"e": "🛠️",
+"c": "engineering"
+},
+{
+"id": "c1-circuit-board",
+"w": "circuit board",
+"ipa": "ˈsɜr.kɪt bɔrd",
+"pos": "n",
+"lvl": "C1",
+"def": "A board that holds electronic parts.",
+"ex": "The circuit board was damaged.",
+"m": {
+"tr": "devre kartı",
+"es": "placa de circuito",
+"pt": "placa de circuito",
+"de": "Platine",
+"ru": "печатная плата",
+"uk": "друкована плата"
+},
+"d": {
+"tr": "Elektronik parçaları taşıyan kart.",
+"es": "Placa con piezas electrónicas.",
+"pt": "Placa com peças eletrónicas.",
+"de": "Träger für Elektronik.",
+"ru": "Плата с электроникой.",
+"uk": "Плата з електронікою."
+},
+"e": "🟩",
+"c": "engineering"
+},
+{
+"id": "c1-load-bearing",
+"w": "load-bearing",
+"ipa": "ˈloʊd ˌbɛr.ɪŋ",
+"pos": "adj",
+"lvl": "C1",
+"def": "Supporting the weight of a building.",
+"ex": "Don't remove a load-bearing wall.",
+"m": {
+"tr": "taşıyıcı (yük taşıyan)",
+"es": "de carga (portante)",
+"pt": "de suporte (resistente)",
+"de": "tragend",
+"ru": "несущий",
+"uk": "несучий"
+},
+"d": {
+"tr": "Binanın ağırlığını taşıyan.",
+"es": "Que sostiene el peso del edificio.",
+"pt": "Que sustenta o peso do edifício.",
+"de": "Trägt das Gebäude.",
+"ru": "Держащий вес здания.",
+"uk": "Що тримає вагу будівлі."
+},
+"e": "🧱",
+"c": "engineering"
+},
+{
+"id": "c1-thermodynamics",
+"w": "thermodynamics",
+"ipa": "ˌθɜr.moʊ.daɪˈnæm.ɪks",
+"pos": "n",
+"lvl": "C1",
+"def": "The science of heat and energy.",
+"ex": "Engines follow the laws of thermodynamics.",
+"m": {
+"tr": "termodinamik",
+"es": "termodinámica",
+"pt": "termodinâmica",
+"de": "Thermodynamik",
+"ru": "термодинамика",
+"uk": "термодинаміка"
+},
+"d": {
+"tr": "Isı ve enerji bilimi.",
+"es": "Ciencia del calor y la energía.",
+"pt": "Ciência do calor e da energia.",
+"de": "Lehre von Wärme.",
+"ru": "Наука о тепле и энергии.",
+"uk": "Наука про тепло й енергію."
+},
+"e": "🔥",
+"c": "engineering"
+},
+{
+"id": "c1-gearbox",
+"w": "gearbox",
+"ipa": "ˈɡɪr.bɑks",
+"pos": "n",
+"lvl": "C1",
+"def": "The part of a vehicle that changes gears.",
+"ex": "The gearbox needs repair.",
+"m": {
+"tr": "şanzıman (vites kutusu)",
+"es": "caja de cambios",
+"pt": "caixa de velocidades",
+"de": "Getriebe (Schaltgetriebe)",
+"ru": "коробка передач (редуктор)",
+"uk": "коробка передач (редуктор)"
+},
+"d": {
+"tr": "Aracın vitesleri değiştiren parçası.",
+"es": "Pieza que cambia las marchas.",
+"pt": "Peça que muda as mudanças.",
+"de": "Teil zum Gangwechsel.",
+"ru": "Узел для смены передач.",
+"uk": "Вузол для зміни передач."
+},
+"e": "⚙️",
+"c": "engineering"
+},
+{
+"id": "c1-ergonomics",
+"w": "ergonomics",
+"ipa": "ˌɜr.ɡəˈnɑm.ɪks",
+"pos": "n",
+"lvl": "C1",
+"def": "Designing things to be comfortable and safe to use.",
+"ex": "Good ergonomics prevent back pain.",
+"m": {
+"tr": "ergonomi",
+"es": "ergonomía",
+"pt": "ergonomia",
+"de": "Ergonomie",
+"ru": "эргономика",
+"uk": "ергономіка"
+},
+"d": {
+"tr": "Şeyleri rahat ve güvenli kullanım için tasarlama.",
+"es": "Diseño cómodo y seguro.",
+"pt": "Desenho cómodo e seguro.",
+"de": "Bequemes, sicheres Design.",
+"ru": "Удобный и безопасный дизайн.",
+"uk": "Зручний і безпечний дизайн."
+},
+"e": "🪑",
+"c": "engineering"
+},
+{
+"id": "c1-prefabricated",
+"w": "prefabricated",
+"ipa": "priˈfæb.rɪ.keɪ.tɪd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Made in parts in a factory, then built on site.",
+"ex": "They live in a prefabricated house.",
+"m": {
+"tr": "prefabrik",
+"es": "prefabricado",
+"pt": "pré-fabricado",
+"de": "vorgefertigt (Fertig-)",
+"ru": "сборный (заводского изготовления)",
+"uk": "збірний (заводського виготовлення)"
+},
+"d": {
+"tr": "Fabrikada parça parça yapılıp yerinde kurulan.",
+"es": "Hecho en fábrica y montado después.",
+"pt": "Feito em fábrica e montado depois.",
+"de": "Im Werk gebaut.",
+"ru": "Сделанный на заводе.",
+"uk": "Зроблений на заводі."
+},
+"e": "🏠",
+"c": "engineering"
+},
+{
+"id": "c1-reinforced-concrete",
+"w": "reinforced concrete",
+"ipa": "ˌri.ɪnˌfɔrst ˈkɑn.krit",
+"pos": "n",
+"lvl": "C1",
+"def": "Concrete with steel bars inside.",
+"ex": "The bridge is made of reinforced concrete.",
+"m": {
+"tr": "betonarme",
+"es": "hormigón armado",
+"pt": "betão armado",
+"de": "Stahlbeton",
+"ru": "железобетон",
+"uk": "залізобетон"
+},
+"d": {
+"tr": "İçinde çelik çubuklar olan beton.",
+"es": "Hormigón con barras de acero.",
+"pt": "Betão com barras de aço.",
+"de": "Beton mit Stahl.",
+"ru": "Бетон со стальной арматурой.",
+"uk": "Бетон зі сталевою арматурою."
+},
+"e": "🏗️",
+"c": "engineering"
+},
+{
+"id": "c1-throughput",
+"w": "throughput",
+"ipa": "ˈθru.pʊt",
+"pos": "n",
+"lvl": "C1",
+"def": "How much a system can process in a time.",
+"ex": "The new line doubled our throughput.",
+"m": {
+"tr": "verim (işleme kapasitesi)",
+"es": "rendimiento (volumen procesado)",
+"pt": "débito (volume processado)",
+"de": "Durchsatz",
+"ru": "пропускная способность (производительность)",
+"uk": "продуктивність (обсяг обробки)"
+},
+"d": {
+"tr": "Bir sistemin belli sürede işleyebildiği miktar.",
+"es": "Cuánto procesa un sistema.",
+"pt": "Quanto processa um sistema.",
+"de": "Menge pro Zeit.",
+"ru": "Объём работы за время.",
+"uk": "Обсяг роботи за час."
+},
+"e": "📈",
+"c": "engineering"
+},
+{
+"id": "c1-sommelier",
+"w": "sommelier",
+"ipa": "ˌsʌm.əlˈjeɪ",
+"pos": "n",
+"lvl": "C1",
+"def": "A wine expert in a restaurant.",
+"ex": "The sommelier chose a red wine.",
+"m": {
+"tr": "şarap uzmanı (somelye)",
+"es": "sumiller",
+"pt": "escanção",
+"de": "Sommelier",
+"ru": "сомелье",
+"uk": "сомельє"
+},
+"d": {
+"tr": "Restoranda şarap uzmanı.",
+"es": "Experto en vinos de un restaurante.",
+"pt": "Perito em vinhos de um restaurante.",
+"de": "Weinexperte im Lokal.",
+"ru": "Знаток вин в ресторане.",
+"uk": "Знавець вин у ресторані."
+},
+"e": "🍷",
+"c": "hospitality"
+},
+{
+"id": "c1-turndown-service",
+"w": "turndown service",
+"ipa": "ˈtɜrn.daʊn ˌsɜr.vɪs",
+"pos": "n",
+"lvl": "C1",
+"def": "Preparing a hotel bed for the night.",
+"ex": "Turndown service is at eight.",
+"m": {
+"tr": "akşam yatak hazırlama servisi",
+"es": "servicio de cobertura",
+"pt": "serviço de preparação noturna",
+"de": "Abendservice (Bettenmachen)",
+"ru": "вечерняя подготовка номера",
+"uk": "вечірня підготовка номера"
+},
+"d": {
+"tr": "Otel yatağını gece için hazırlama.",
+"es": "Preparar la cama para la noche.",
+"pt": "Preparar a cama para a noite.",
+"de": "Bett für die Nacht richten.",
+"ru": "Подготовка кровати к ночи.",
+"uk": "Підготовка ліжка до ночі."
+},
+"e": "🌙",
+"c": "hospitality"
+},
+{
+"id": "c1-dry-cleaning",
+"w": "dry cleaning",
+"ipa": "ˌdraɪ ˈkli.nɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Cleaning clothes with chemicals, not water.",
+"ex": "Send the suit for dry cleaning.",
+"m": {
+"tr": "kuru temizleme",
+"es": "limpieza en seco",
+"pt": "limpeza a seco",
+"de": "chemische Reinigung",
+"ru": "химчистка",
+"uk": "хімчистка"
+},
+"d": {
+"tr": "Kıyafetleri su yerine kimyasalla temizleme.",
+"es": "Limpiar ropa sin agua.",
+"pt": "Limpar roupa sem água.",
+"de": "Reinigen ohne Wasser.",
+"ru": "Чистка одежды без воды.",
+"uk": "Чищення одягу без води."
+},
+"e": "👔",
+"c": "hospitality"
+},
+{
+"id": "c1-room-rate",
+"w": "room rate",
+"ipa": "ˈrum reɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "The price of a hotel room for one night.",
+"ex": "The room rate includes breakfast.",
+"m": {
+"tr": "oda fiyatı",
+"es": "tarifa de habitación",
+"pt": "tarifa do quarto",
+"de": "Zimmerpreis",
+"ru": "стоимость номера",
+"uk": "вартість номера"
+},
+"d": {
+"tr": "Bir otel odasının bir gecelik fiyatı.",
+"es": "Precio de la habitación por noche.",
+"pt": "Preço do quarto por noite.",
+"de": "Preis pro Nacht.",
+"ru": "Цена за ночь.",
+"uk": "Ціна за ніч."
+},
+"e": "💲",
+"c": "hospitality"
+},
+{
+"id": "c1-peak-season",
+"w": "peak season",
+"ipa": "ˈpik ˌsi.zən",
+"pos": "n",
+"lvl": "C1",
+"def": "The busiest time of year.",
+"ex": "Prices are higher in peak season.",
+"m": {
+"tr": "yoğun sezon",
+"es": "temporada alta",
+"pt": "época alta",
+"de": "Hochsaison",
+"ru": "высокий сезон",
+"uk": "високий сезон"
+},
+"d": {
+"tr": "Yılın en yoğun zamanı.",
+"es": "Época de más clientes.",
+"pt": "Época de mais clientes.",
+"de": "Belebteste Zeit.",
+"ru": "Самое загруженное время.",
+"uk": "Найзавантаженіший час."
+},
+"e": "📈",
+"c": "hospitality"
+},
+{
+"id": "c1-off-season",
+"w": "off-season",
+"ipa": "ˈɔf ˌsi.zən",
+"pos": "n",
+"lvl": "C1",
+"def": "The quiet time of year.",
+"ex": "The resort is cheap in the off-season.",
+"m": {
+"tr": "sezon dışı",
+"es": "temporada baja",
+"pt": "época baixa",
+"de": "Nebensaison",
+"ru": "межсезонье",
+"uk": "міжсезоння"
+},
+"d": {
+"tr": "Yılın sakin zamanı.",
+"es": "Época tranquila del año.",
+"pt": "Época calma do ano.",
+"de": "Ruhige Zeit.",
+"ru": "Спокойное время года.",
+"uk": "Спокійний час року."
+},
+"e": "📉",
+"c": "hospitality"
+},
+{
+"id": "c1-guest-list",
+"w": "guest list",
+"ipa": "ˈɡɛst lɪst",
+"pos": "n",
+"lvl": "C1",
+"def": "A list of people invited to an event.",
+"ex": "Is my name on the guest list?",
+"m": {
+"tr": "davetli listesi",
+"es": "lista de invitados",
+"pt": "lista de convidados",
+"de": "Gästeliste",
+"ru": "список гостей",
+"uk": "список гостей"
+},
+"d": {
+"tr": "Bir etkinliğe davet edilenlerin listesi.",
+"es": "Lista de invitados a un evento.",
+"pt": "Lista de convidados para um evento.",
+"de": "Liste der Gäste.",
+"ru": "Перечень приглашённых.",
+"uk": "Перелік запрошених."
+},
+"e": "📝",
+"c": "hospitality"
+},
+{
+"id": "c1-walk-in",
+"w": "walk-in",
+"ipa": "ˈwɔk.ɪn",
+"pos": "n",
+"lvl": "C1",
+"def": "A guest who arrives without a booking.",
+"ex": "We accept walk-ins.",
+"m": {
+"tr": "rezervasyonsuz gelen müşteri",
+"es": "cliente sin reserva",
+"pt": "cliente sem reserva",
+"de": "Gast ohne Reservierung",
+"ru": "гость без брони",
+"uk": "гість без броні"
+},
+"d": {
+"tr": "Rezervasyonsuz gelen misafir.",
+"es": "Cliente que llega sin reservar.",
+"pt": "Cliente que chega sem reservar.",
+"de": "Gast ohne Buchung.",
+"ru": "Гость, пришедший без брони.",
+"uk": "Гість, що прийшов без броні."
+},
+"e": "🚶",
+"c": "hospitality"
+},
+{
+"id": "c1-ma-tre-d",
+"w": "maître d'",
+"ipa": "ˌmeɪ.trə ˈdi",
+"pos": "n",
+"lvl": "C1",
+"def": "The head waiter who greets guests.",
+"ex": "The maître d' found us a table.",
+"m": {
+"tr": "baş garson (maitre)",
+"es": "maître",
+"pt": "chefe de sala",
+"de": "Oberkellner",
+"ru": "метрдотель",
+"uk": "метрдотель"
+},
+"d": {
+"tr": "Misafirleri karşılayan baş garson.",
+"es": "Jefe de camareros.",
+"pt": "Chefe dos empregados de mesa.",
+"de": "Chef der Kellner.",
+"ru": "Старший официант.",
+"uk": "Старший офіціант."
+},
+"e": "🤵",
+"c": "hospitality"
+},
+{
+"id": "c1-overbooking",
+"w": "overbooking",
+"ipa": "ˌoʊ.vərˈbʊk.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Selling more rooms or seats than there are.",
+"ex": "Overbooking caused problems at reception.",
+"m": {
+"tr": "fazla rezervasyon",
+"es": "sobreventa",
+"pt": "overbooking (sobrerreserva)",
+"de": "Überbuchung",
+"ru": "овербукинг (перебронирование)",
+"uk": "овербукінг (перебронювання)"
+},
+"d": {
+"tr": "Var olandan fazla oda ya da koltuk satma.",
+"es": "Vender más plazas de las que hay.",
+"pt": "Vender mais lugares do que há.",
+"de": "Mehr verkaufen als vorhanden.",
+"ru": "Продажа сверх мест.",
+"uk": "Продаж понад місця."
+},
+"e": "📛",
+"c": "hospitality"
+},
+{
+"id": "c1-revenue-management",
+"w": "revenue management",
+"ipa": "ˈrɛv.ə.nu ˌmæn.ɪdʒ.mənt",
+"pos": "n",
+"lvl": "C1",
+"def": "Setting prices to earn the most money.",
+"ex": "She works in hotel revenue management.",
+"m": {
+"tr": "gelir yönetimi",
+"es": "gestión de ingresos",
+"pt": "gestão de receitas",
+"de": "Ertragsmanagement",
+"ru": "управление доходами",
+"uk": "управління доходами"
+},
+"d": {
+"tr": "En çok para için fiyat belirleme.",
+"es": "Fijar precios para ganar más.",
+"pt": "Definir preços para ganhar mais.",
+"de": "Preise für maximalen Ertrag.",
+"ru": "Цены ради максимума дохода.",
+"uk": "Ціни заради максимуму доходу."
+},
+"e": "📊",
+"c": "hospitality"
+},
+{
+"id": "c1-mise-en-place",
+"w": "mise en place",
+"ipa": "ˌmiz ɑn ˈplɑs",
+"pos": "n",
+"lvl": "C1",
+"def": "Preparing all ingredients before cooking.",
+"ex": "Good chefs always do their mise en place.",
+"m": {
+"tr": "ön hazırlık (mutfak)",
+"es": "mise en place (preparación previa)",
+"pt": "mise en place (preparação prévia)",
+"de": "Mise en place (Vorbereitung)",
+"ru": "подготовка (мизанплас)",
+"uk": "підготовка (мізанплас)"
+},
+"d": {
+"tr": "Pişirmeden önce tüm malzemeleri hazırlama.",
+"es": "Preparar todo antes de cocinar.",
+"pt": "Preparar tudo antes de cozinhar.",
+"de": "Alles vor dem Kochen bereiten.",
+"ru": "Подготовка всего до готовки.",
+"uk": "Підготовка всього до готування."
+},
+"e": "🔪",
+"c": "hospitality"
+},
+{
+"id": "c1-la-carte",
+"w": "à la carte",
+"ipa": "ˌɑ lə ˈkɑrt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Choosing dishes one by one from a menu.",
+"ex": "We ordered à la carte.",
+"m": {
+"tr": "alakart",
+"es": "a la carta",
+"pt": "à la carte",
+"de": "à la carte",
+"ru": "à la carte (по меню)",
+"uk": "à la carte (за меню)"
+},
+"d": {
+"tr": "Menüden yemekleri tek tek seçme.",
+"es": "Elegir platos sueltos del menú.",
+"pt": "Escolher pratos soltos do menu.",
+"de": "Einzelne Gerichte wählen.",
+"ru": "Выбор отдельных блюд.",
+"uk": "Вибір окремих страв."
+},
+"e": "📜",
+"c": "hospitality"
+},
+{
+"id": "c1-upselling",
+"w": "upselling",
+"ipa": "ˈʌp.sɛl.ɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Getting a customer to buy something more expensive.",
+"ex": "Staff are trained in upselling.",
+"m": {
+"tr": "üst satış",
+"es": "venta adicional (upselling)",
+"pt": "venda adicional (upselling)",
+"de": "Upselling",
+"ru": "допродажа (апселл)",
+"uk": "допродаж (апсел)"
+},
+"d": {
+"tr": "Müşteriye daha pahalı bir şey aldırma.",
+"es": "Lograr que el cliente compre algo más caro.",
+"pt": "Levar o cliente a comprar algo mais caro.",
+"de": "Teureres verkaufen.",
+"ru": "Продажа более дорогого.",
+"uk": "Продаж дорожчого."
+},
+"e": "⬆️",
+"c": "hospitality"
+},
+{
+"id": "c1-guest-relations",
+"w": "guest relations",
+"ipa": "ˈɡɛst rɪˌleɪ.ʃənz",
+"pos": "n",
+"lvl": "C1",
+"def": "The work of keeping guests happy.",
+"ex": "He is the guest relations manager.",
+"m": {
+"tr": "misafir ilişkileri",
+"es": "relaciones con clientes",
+"pt": "relações com hóspedes",
+"de": "Gästebetreuung",
+"ru": "работа с гостями",
+"uk": "робота з гостями"
+},
+"d": {
+"tr": "Misafirleri mutlu tutma işi.",
+"es": "Trabajo de cuidar a los huéspedes.",
+"pt": "Trabalho de cuidar dos hóspedes.",
+"de": "Arbeit für zufriedene Gäste.",
+"ru": "Забота о гостях.",
+"uk": "Турбота про гостей."
+},
+"e": "🤝",
+"c": "hospitality"
+},
+{
+"id": "c1-amenity-kit",
+"w": "amenity kit",
+"ipa": "əˈmɛn.ə.ti kɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "A small bag of soap, shampoo and toiletries.",
+"ex": "Each room has an amenity kit.",
+"m": {
+"tr": "bakım seti (otel)",
+"es": "kit de amenidades",
+"pt": "kit de amenidades",
+"de": "Pflegeset",
+"ru": "набор принадлежностей",
+"uk": "набір засобів"
+},
+"d": {
+"tr": "Sabun, şampuan ve bakım ürünleri çantası.",
+"es": "Bolsa de jabón y champú.",
+"pt": "Saco de sabonete e champô.",
+"de": "Tasche mit Pflegemitteln.",
+"ru": "Набор мыла и шампуня.",
+"uk": "Набір мила й шампуню."
+},
+"e": "🧴",
+"c": "hospitality"
+},
+{
+"id": "c1-no-show",
+"w": "no-show",
+"ipa": "ˈnoʊ.ʃoʊ",
+"pos": "n",
+"lvl": "C1",
+"def": "A guest who books but does not come.",
+"ex": "No-shows are charged for one night.",
+"m": {
+"tr": "gelmeyen müşteri",
+"es": "cliente que no se presenta",
+"pt": "cliente que não aparece",
+"de": "Nichterscheinen",
+"ru": "неявка",
+"uk": "неприбуття"
+},
+"d": {
+"tr": "Rezervasyon yapıp gelmeyen misafir.",
+"es": "Cliente que reserva y no viene.",
+"pt": "Cliente que reserva e não vem.",
+"de": "Gast, der nicht kommt.",
+"ru": "Гость, не приехавший по брони.",
+"uk": "Гість, що не приїхав за бронню."
+},
+"e": "❌",
+"c": "hospitality"
+},
+{
+"id": "c1-rack-rate",
+"w": "rack rate",
+"ipa": "ˈræk reɪt",
+"pos": "n",
+"lvl": "C1",
+"def": "The full official price of a room.",
+"ex": "We paid less than the rack rate.",
+"m": {
+"tr": "liste fiyatı (resmî oda fiyatı)",
+"es": "tarifa oficial",
+"pt": "tarifa de balcão",
+"de": "Listenpreis",
+"ru": "базовый тариф",
+"uk": "базовий тариф"
+},
+"d": {
+"tr": "Bir odanın tam resmî fiyatı.",
+"es": "Precio oficial completo.",
+"pt": "Preço oficial completo.",
+"de": "Voller offizieller Preis.",
+"ru": "Полная официальная цена.",
+"uk": "Повна офіційна ціна."
+},
+"e": "🏷️",
+"c": "hospitality"
+},
+{
+"id": "c1-corkage-fee",
+"w": "corkage fee",
+"ipa": "ˈkɔr.kɪdʒ fi",
+"pos": "n",
+"lvl": "C1",
+"def": "A charge for drinking your own wine in a restaurant.",
+"ex": "There's a corkage fee for your own wine.",
+"m": {
+"tr": "mantar açma ücreti",
+"es": "descorche",
+"pt": "taxa de rolha",
+"de": "Korkgeld",
+"ru": "пробковый сбор",
+"uk": "коркова плата"
+},
+"d": {
+"tr": "Restoranda kendi şarabını içme ücreti.",
+"es": "Cargo por beber tu propio vino.",
+"pt": "Taxa por beber o teu vinho.",
+"de": "Gebühr für eigenen Wein.",
+"ru": "Плата за своё вино.",
+"uk": "Плата за своє вино."
+},
+"e": "🍾",
+"c": "hospitality"
+},
+{
+"id": "c1-food-and-beverage",
+"w": "food and beverage",
+"ipa": "ˌfud ən ˈbɛv.ər.ɪdʒ",
+"pos": "n",
+"lvl": "C1",
+"def": "The part of a hotel that serves food and drinks.",
+"ex": "He is the food and beverage manager.",
+"m": {
+"tr": "yiyecek-içecek (departmanı)",
+"es": "alimentos y bebidas",
+"pt": "comidas e bebidas",
+"de": "Gastronomie (F&B)",
+"ru": "отдел питания",
+"uk": "відділ харчування"
+},
+"d": {
+"tr": "Otelin yiyecek ve içecek veren bölümü.",
+"es": "Área que sirve comidas y bebidas.",
+"pt": "Área que serve comidas e bebidas.",
+"de": "Bereich für Speisen.",
+"ru": "Служба еды и напитков.",
+"uk": "Служба їжі й напоїв."
+},
+"e": "🥂",
+"c": "hospitality"
+},
+{
+"id": "c1-banqueting-manager",
+"w": "banqueting manager",
+"ipa": "ˈbæŋ.kwɪ.tɪŋ ˌmæn.ɪ.dʒər",
+"pos": "n",
+"lvl": "C1",
+"def": "The person who runs large events and dinners.",
+"ex": "The banqueting manager planned the menu.",
+"m": {
+"tr": "ziyafet müdürü",
+"es": "jefe de banquetes",
+"pt": "gestor de banquetes",
+"de": "Bankettleiter",
+"ru": "менеджер банкетов",
+"uk": "менеджер банкетів"
+},
+"d": {
+"tr": "Büyük etkinlikleri ve yemekleri yöneten kişi.",
+"es": "Quien dirige banquetes.",
+"pt": "Quem dirige banquetes.",
+"de": "Leitet Festessen.",
+"ru": "Руководит банкетами.",
+"uk": "Керує банкетами."
+},
+"e": "🎉",
+"c": "hospitality"
+},
+{
+"id": "c1-guest-feedback",
+"w": "guest feedback",
+"ipa": "ˈɡɛst ˌfid.bæk",
+"pos": "n",
+"lvl": "C1",
+"def": "What guests say about their stay.",
+"ex": "We read all guest feedback.",
+"m": {
+"tr": "misafir geri bildirimi",
+"es": "opiniones de los huéspedes",
+"pt": "opiniões dos hóspedes",
+"de": "Gästefeedback",
+"ru": "отзывы гостей",
+"uk": "відгуки гостей"
+},
+"d": {
+"tr": "Misafirlerin konaklamaları hakkında söyledikleri.",
+"es": "Lo que dicen los huéspedes.",
+"pt": "O que dizem os hóspedes.",
+"de": "Was Gäste sagen.",
+"ru": "Мнения гостей.",
+"uk": "Думки гостей."
+},
+"e": "💬",
+"c": "hospitality"
+},
+{
+"id": "c1-service-recovery",
+"w": "service recovery",
+"ipa": "ˈsɜr.vɪs rɪˌkʌv.ə.ri",
+"pos": "n",
+"lvl": "C1",
+"def": "Fixing a problem to keep a guest happy.",
+"ex": "Good service recovery wins loyal guests.",
+"m": {
+"tr": "hizmet telafisi",
+"es": "recuperación del servicio",
+"pt": "recuperação do serviço",
+"de": "Service-Wiedergutmachung",
+"ru": "исправление сервисных ошибок",
+"uk": "виправлення сервісних помилок"
+},
+"d": {
+"tr": "Misafiri mutlu tutmak için sorunu düzeltme.",
+"es": "Arreglar un fallo para el cliente.",
+"pt": "Corrigir uma falha para o cliente.",
+"de": "Fehler für Gäste beheben.",
+"ru": "Исправление ошибки для гостя.",
+"uk": "Виправлення помилки для гостя."
+},
+"e": "🛠️",
+"c": "hospitality"
+},
+{
+"id": "c1-five-star",
+"w": "five-star",
+"ipa": "ˌfaɪvˈstɑr",
+"pos": "adj",
+"lvl": "C1",
+"def": "Of the highest quality.",
+"ex": "They stayed in a five-star hotel.",
+"m": {
+"tr": "beş yıldızlı",
+"es": "de cinco estrellas",
+"pt": "de cinco estrelas",
+"de": "Fünf-Sterne-",
+"ru": "пятизвёздочный",
+"uk": "п'ятизірковий"
+},
+"d": {
+"tr": "En yüksek kalitede.",
+"es": "De la mejor calidad.",
+"pt": "Da melhor qualidade.",
+"de": "Höchste Qualität.",
+"ru": "Высшего класса.",
+"uk": "Найвищого класу."
+},
+"e": "⭐",
+"c": "hospitality"
+},
+{
+"id": "c1-star-rating",
+"w": "star rating",
+"ipa": "ˈstɑr ˌreɪ.tɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "A score from one to five stars for a hotel.",
+"ex": "The hotel lost its star rating.",
+"m": {
+"tr": "yıldız derecesi",
+"es": "categoría (estrellas)",
+"pt": "classificação (estrelas)",
+"de": "Sterneklassifizierung",
+"ru": "звёздность",
+"uk": "зірковість"
+},
+"d": {
+"tr": "Bir otel için birden beşe yıldız puanı.",
+"es": "Nota de una a cinco estrellas.",
+"pt": "Nota de uma a cinco estrelas.",
+"de": "Bewertung mit Sternen.",
+"ru": "Оценка в звёздах.",
+"uk": "Оцінка в зірках."
+},
+"e": "🌟",
+"c": "hospitality"
+},
+{
+"id": "c1-mystery-guest",
+"w": "mystery guest",
+"ipa": "ˈmɪs.tə.ri ɡɛst",
+"pos": "n",
+"lvl": "C1",
+"def": "A secret visitor who checks service quality.",
+"ex": "A mystery guest reviewed the restaurant.",
+"m": {
+"tr": "gizli müşteri",
+"es": "cliente misterioso",
+"pt": "cliente mistério",
+"de": "Testgast",
+"ru": "тайный гость",
+"uk": "таємний гість"
+},
+"d": {
+"tr": "Hizmet kalitesini gizlice kontrol eden ziyaretçi.",
+"es": "Visitante que evalúa en secreto.",
+"pt": "Visitante que avalia em segredo.",
+"de": "Geheimer Prüfgast.",
+"ru": "Скрытый проверяющий.",
+"uk": "Прихований перевіряльник."
+},
+"e": "🕵️",
+"c": "hospitality"
+},
+{
+"id": "c1-front-line-staff",
+"w": "front-line staff",
+"ipa": "ˈfrʌnt.laɪn stæf",
+"pos": "n",
+"lvl": "C1",
+"def": "Workers who deal directly with customers.",
+"ex": "Front-line staff need good English.",
+"m": {
+"tr": "müşteriyle doğrudan çalışan personel",
+"es": "personal de primera línea",
+"pt": "pessoal da linha da frente",
+"de": "Personal mit Kundenkontakt",
+"ru": "персонал первой линии",
+"uk": "персонал першої лінії"
+},
+"d": {
+"tr": "Müşterilerle doğrudan ilgilenen çalışanlar.",
+"es": "Empleados que tratan con clientes.",
+"pt": "Funcionários que lidam com clientes.",
+"de": "Mitarbeiter mit Kundenkontakt.",
+"ru": "Те, кто общается с клиентами.",
+"uk": "Ті, хто спілкується з клієнтами."
+},
+"e": "🧑‍💼",
+"c": "hospitality"
+},
+{
+"id": "c1-tasting-menu",
+"w": "tasting menu",
+"ipa": "ˈteɪ.stɪŋ ˌmɛn.ju",
+"pos": "n",
+"lvl": "C1",
+"def": "Many small dishes chosen by the chef.",
+"ex": "We tried the seven-course tasting menu.",
+"m": {
+"tr": "tadım menüsü",
+"es": "menú degustación",
+"pt": "menu de degustação",
+"de": "Degustationsmenü",
+"ru": "дегустационное меню",
+"uk": "дегустаційне меню"
+},
+"d": {
+"tr": "Şefin seçtiği birçok küçük yemek.",
+"es": "Muchos platos pequeños del chef.",
+"pt": "Muitos pratos pequenos do chef.",
+"de": "Viele kleine Gänge.",
+"ru": "Много маленьких блюд от шефа.",
+"uk": "Багато маленьких страв від шефа."
+},
+"e": "🍣",
+"c": "hospitality"
+},
+{
+"id": "c1-set-menu",
+"w": "set menu",
+"ipa": "ˈsɛt ˌmɛn.ju",
+"pos": "n",
+"lvl": "C1",
+"def": "A fixed meal at a fixed price.",
+"ex": "The set menu has three courses.",
+"m": {
+"tr": "fiks menü",
+"es": "menú del día",
+"pt": "menu fixo",
+"de": "Festmenü",
+"ru": "комплексное меню",
+"uk": "комплексне меню"
+},
+"d": {
+"tr": "Sabit fiyatlı sabit yemek.",
+"es": "Comida fija a precio fijo.",
+"pt": "Refeição fixa a preço fixo.",
+"de": "Festes Essen zum Festpreis.",
+"ru": "Набор блюд по одной цене.",
+"uk": "Набір страв за однією ціною."
+},
+"e": "📋",
+"c": "hospitality"
+},
+{
+"id": "c1-table-turnover",
+"w": "table turnover",
+"ipa": "ˈteɪ.bəl ˌtɜrn.oʊ.vər",
+"pos": "n",
+"lvl": "C1",
+"def": "How often a table is used by new guests.",
+"ex": "Fast table turnover means more money.",
+"m": {
+"tr": "masa devir hızı",
+"es": "rotación de mesas",
+"pt": "rotatividade de mesas",
+"de": "Tischumschlag",
+"ru": "оборачиваемость столов",
+"uk": "оборотність столів"
+},
+"d": {
+"tr": "Bir masanın yeni misafirlerce ne sıklıkla kullanıldığı.",
+"es": "Cuántas veces se ocupa una mesa.",
+"pt": "Quantas vezes se ocupa uma mesa.",
+"de": "Wie oft ein Tisch wechselt.",
+"ru": "Как часто меняются гости за столом.",
+"uk": "Як часто змінюються гості за столом."
+},
+"e": "🔄",
+"c": "hospitality"
 }
 ]

@@ -49786,5 +49786,1598 @@
 },
 "e": "🚨",
 "c": "tech"
+},
+{
+"id": "b2-pulley",
+"w": "pulley",
+"ipa": "ˈpʊl.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A wheel with a rope for lifting things.",
+"ex": "They used a pulley to lift the box.",
+"m": {
+"tr": "makara",
+"es": "polea",
+"pt": "roldana",
+"de": "Flaschenzug (Rolle)",
+"ru": "блок (шкив)",
+"uk": "блок (шків)"
+},
+"d": {
+"tr": "Bir şeyleri kaldırmak için ipli tekerlek.",
+"es": "Rueda con cuerda para levantar.",
+"pt": "Roda com corda para levantar.",
+"de": "Rad mit Seil.",
+"ru": "Колесо с верёвкой.",
+"uk": "Колесо з мотузкою."
+},
+"e": "🛞",
+"c": "engineering"
+},
+{
+"id": "b2-weld",
+"w": "weld",
+"ipa": "wɛld",
+"pos": "v",
+"lvl": "B2",
+"def": "To join metal pieces by heating them.",
+"ex": "Weld the two pipes together.",
+"m": {
+"tr": "kaynak yapmak",
+"es": "soldar",
+"pt": "soldar",
+"de": "schweißen",
+"ru": "сваривать",
+"uk": "зварювати"
+},
+"d": {
+"tr": "Metal parçaları ısıtarak birleştirmek.",
+"es": "Unir metales con calor.",
+"pt": "Unir metais com calor.",
+"de": "Metallteile verbinden.",
+"ru": "Соединять металл нагревом.",
+"uk": "З'єднувати метал нагрівом."
+},
+"e": "🔥",
+"c": "engineering"
+},
+{
+"id": "b2-welder",
+"w": "welder",
+"ipa": "ˈwɛl.dər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who joins metal by heating it.",
+"ex": "She works as a welder.",
+"m": {
+"tr": "kaynakçı",
+"es": "soldador",
+"pt": "soldador",
+"de": "Schweißer",
+"ru": "сварщик",
+"uk": "зварник"
+},
+"d": {
+"tr": "Metali ısıtarak birleştiren kişi.",
+"es": "Persona que suelda metal.",
+"pt": "Pessoa que solda metal.",
+"de": "Wer Metall schweißt.",
+"ru": "Тот, кто варит металл.",
+"uk": "Той, хто зварює метал."
+},
+"e": "👨‍🏭",
+"c": "engineering"
+},
+{
+"id": "b2-load",
+"w": "load",
+"ipa": "loʊd",
+"pos": "n",
+"lvl": "B2",
+"def": "The weight a structure or machine carries.",
+"ex": "The bridge can take a heavy load.",
+"m": {
+"tr": "yük",
+"es": "carga",
+"pt": "carga",
+"de": "Last",
+"ru": "нагрузка",
+"uk": "навантаження"
+},
+"d": {
+"tr": "Bir yapının ya da makinenin taşıdığı ağırlık.",
+"es": "Peso que soporta una estructura.",
+"pt": "Peso que suporta uma estrutura.",
+"de": "Gewicht, das getragen wird.",
+"ru": "Вес, который держит конструкция.",
+"uk": "Вага, яку тримає конструкція."
+},
+"e": "🏋️",
+"c": "engineering"
+},
+{
+"id": "b2-turbine",
+"w": "turbine",
+"ipa": "ˈtɜr.bɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A machine with blades that turn to make power.",
+"ex": "Water turns the turbine.",
+"m": {
+"tr": "türbin",
+"es": "turbina",
+"pt": "turbina",
+"de": "Turbine",
+"ru": "турбина",
+"uk": "турбіна"
+},
+"d": {
+"tr": "Güç üretmek için dönen kanatlı makine.",
+"es": "Máquina con aspas que giran.",
+"pt": "Máquina com pás que giram.",
+"de": "Maschine mit Schaufeln.",
+"ru": "Машина с лопастями.",
+"uk": "Машина з лопатями."
+},
+"e": "🌀",
+"c": "engineering"
+},
+{
+"id": "b2-friction",
+"w": "friction",
+"ipa": "ˈfrɪk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "The force when two surfaces rub.",
+"ex": "Oil reduces friction.",
+"m": {
+"tr": "sürtünme",
+"es": "fricción",
+"pt": "fricção (atrito)",
+"de": "Reibung",
+"ru": "трение",
+"uk": "тертя"
+},
+"d": {
+"tr": "İki yüzey sürtündüğünde oluşan kuvvet.",
+"es": "Fuerza al rozar dos superficies.",
+"pt": "Força ao roçar duas superfícies.",
+"de": "Kraft beim Reiben.",
+"ru": "Сила при соприкосновении.",
+"uk": "Сила при зіткненні поверхонь."
+},
+"e": "🔥",
+"c": "engineering"
+},
+{
+"id": "b2-torque",
+"w": "torque",
+"ipa": "tɔrk",
+"pos": "n",
+"lvl": "B2",
+"def": "A force that makes something turn.",
+"ex": "The engine has a lot of torque.",
+"m": {
+"tr": "tork (döndürme momenti)",
+"es": "par motor",
+"pt": "binário",
+"de": "Drehmoment",
+"ru": "крутящий момент",
+"uk": "крутний момент"
+},
+"d": {
+"tr": "Bir şeyi döndüren kuvvet.",
+"es": "Fuerza que hace girar.",
+"pt": "Força que faz girar.",
+"de": "Kraft zum Drehen.",
+"ru": "Сила вращения.",
+"uk": "Сила обертання."
+},
+"e": "🔧",
+"c": "engineering"
+},
+{
+"id": "b2-durability",
+"w": "durability",
+"ipa": "ˌdʊr.əˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "How long something lasts.",
+"ex": "We tested the durability of the material.",
+"m": {
+"tr": "dayanıklılık (malzeme)",
+"es": "durabilidad",
+"pt": "durabilidade",
+"de": "Haltbarkeit",
+"ru": "долговечность",
+"uk": "довговічність"
+},
+"d": {
+"tr": "Bir şeyin ne kadar dayandığı.",
+"es": "Cuánto dura algo.",
+"pt": "Quanto dura algo.",
+"de": "Wie lange etwas hält.",
+"ru": "Срок службы.",
+"uk": "Термін служби."
+},
+"e": "🧱",
+"c": "engineering"
+},
+{
+"id": "b2-tolerance",
+"w": "tolerance",
+"ipa": "ˈtɑl.ər.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "How much a size can differ from the plan.",
+"ex": "The tolerance is 0.1 millimeters.",
+"m": {
+"tr": "tolerans (ölçü payı)",
+"es": "tolerancia",
+"pt": "tolerância",
+"de": "Toleranz",
+"ru": "допуск",
+"uk": "допуск"
+},
+"d": {
+"tr": "Bir ölçünün plandan ne kadar farklı olabileceği.",
+"es": "Margen permitido en una medida.",
+"pt": "Margem permitida numa medida.",
+"de": "Erlaubte Abweichung.",
+"ru": "Допустимое отклонение.",
+"uk": "Допустиме відхилення."
+},
+"e": "📏",
+"c": "engineering"
+},
+{
+"id": "b2-calibrate",
+"w": "calibrate",
+"ipa": "ˈkæl.ə.breɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To adjust a tool so it measures correctly.",
+"ex": "Calibrate the scale every week.",
+"m": {
+"tr": "kalibre etmek",
+"es": "calibrar",
+"pt": "calibrar",
+"de": "kalibrieren",
+"ru": "калибровать",
+"uk": "калібрувати"
+},
+"d": {
+"tr": "Bir aleti doğru ölçmesi için ayarlamak.",
+"es": "Ajustar un aparato para medir bien.",
+"pt": "Ajustar um aparelho para medir bem.",
+"de": "Gerät genau einstellen.",
+"ru": "Настраивать прибор точно.",
+"uk": "Налаштовувати прилад точно."
+},
+"e": "🎛️",
+"c": "engineering"
+},
+{
+"id": "b2-manufacturing",
+"w": "manufacturing",
+"ipa": "ˌmæn.jəˈfæk.tʃər.ɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Making products in large numbers.",
+"ex": "He works in car manufacturing.",
+"m": {
+"tr": "imalat (üretim)",
+"es": "fabricación",
+"pt": "fabrico",
+"de": "Fertigung (Herstellung)",
+"ru": "производство",
+"uk": "виробництво"
+},
+"d": {
+"tr": "Çok sayıda ürün yapma.",
+"es": "Producción en gran cantidad.",
+"pt": "Produção em grande quantidade.",
+"de": "Herstellung in Masse.",
+"ru": "Выпуск продукции.",
+"uk": "Випуск продукції."
+},
+"e": "🏭",
+"c": "engineering"
+},
+{
+"id": "b2-surveyor",
+"w": "surveyor",
+"ipa": "sərˈveɪ.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who measures land or checks buildings.",
+"ex": "The surveyor checked the house.",
+"m": {
+"tr": "harita mühendisi (eksper)",
+"es": "topógrafo (perito)",
+"pt": "topógrafo (perito)",
+"de": "Gutachter (Vermesser)",
+"ru": "геодезист (оценщик)",
+"uk": "геодезист (оцінювач)"
+},
+"d": {
+"tr": "Arazi ölçen ya da binaları kontrol eden kişi.",
+"es": "Persona que mide terrenos.",
+"pt": "Pessoa que mede terrenos.",
+"de": "Vermisst Land.",
+"ru": "Тот, кто измеряет землю.",
+"uk": "Той, хто вимірює землю."
+},
+"e": "🗺️",
+"c": "engineering"
+},
+{
+"id": "b2-cad",
+"w": "CAD",
+"ipa": "kæd",
+"pos": "n",
+"lvl": "B2",
+"def": "Software for making technical drawings.",
+"ex": "We design parts in CAD.",
+"m": {
+"tr": "CAD (bilgisayar destekli tasarım)",
+"es": "CAD (diseño asistido)",
+"pt": "CAD (desenho assistido)",
+"de": "CAD",
+"ru": "САПР (CAD)",
+"uk": "САПР (CAD)"
+},
+"d": {
+"tr": "Teknik çizim yapmak için yazılım.",
+"es": "Programa para dibujos técnicos.",
+"pt": "Programa para desenhos técnicos.",
+"de": "Software für Konstruktion.",
+"ru": "Программа для чертежей.",
+"uk": "Програма для креслень."
+},
+"e": "🖥️",
+"c": "engineering"
+},
+{
+"id": "b2-3d-printing",
+"w": "3D printing",
+"ipa": "ˌθri.di ˈprɪn.tɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Making objects layer by layer with a machine.",
+"ex": "3D printing makes prototypes fast.",
+"m": {
+"tr": "3D baskı",
+"es": "impresión 3D",
+"pt": "impressão 3D",
+"de": "3D-Druck",
+"ru": "3D-печать",
+"uk": "3D-друк"
+},
+"d": {
+"tr": "Nesneleri makineyle katman katman yapma.",
+"es": "Crear objetos capa a capa.",
+"pt": "Criar objetos camada a camada.",
+"de": "Objekte Schicht für Schicht.",
+"ru": "Создание предметов слоями.",
+"uk": "Створення предметів шарами."
+},
+"e": "🖨️",
+"c": "engineering"
+},
+{
+"id": "b2-alloy",
+"w": "alloy",
+"ipa": "ˈæl.ɔɪ",
+"pos": "n",
+"lvl": "B2",
+"def": "A metal made by mixing metals.",
+"ex": "Bronze is an alloy.",
+"m": {
+"tr": "alaşım",
+"es": "aleación",
+"pt": "liga (metálica)",
+"de": "Legierung",
+"ru": "сплав",
+"uk": "сплав"
+},
+"d": {
+"tr": "Metallerin karışımından yapılan metal.",
+"es": "Metal hecho de mezclar metales.",
+"pt": "Metal feito de misturar metais.",
+"de": "Gemisch aus Metallen.",
+"ru": "Смесь металлов.",
+"uk": "Суміш металів."
+},
+"e": "🔗",
+"c": "engineering"
+},
+{
+"id": "b2-hydraulic",
+"w": "hydraulic",
+"ipa": "haɪˈdrɔ.lɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "Working by liquid pressure.",
+"ex": "The truck has hydraulic brakes.",
+"m": {
+"tr": "hidrolik",
+"es": "hidráulico",
+"pt": "hidráulico",
+"de": "hydraulisch",
+"ru": "гидравлический",
+"uk": "гідравлічний"
+},
+"d": {
+"tr": "Sıvı basıncıyla çalışan.",
+"es": "Que funciona con presión de líquido.",
+"pt": "Que funciona com pressão de líquido.",
+"de": "Mit Flüssigkeitsdruck.",
+"ru": "Работающий на давлении жидкости.",
+"uk": "Що працює на тиску рідини."
+},
+"e": "💧",
+"c": "engineering"
+},
+{
+"id": "b2-thermal",
+"w": "thermal",
+"ipa": "ˈθɜr.məl",
+"pos": "adj",
+"lvl": "B2",
+"def": "About heat.",
+"ex": "The camera shows thermal images.",
+"m": {
+"tr": "termal (ısıl)",
+"es": "térmico",
+"pt": "térmico",
+"de": "thermisch",
+"ru": "тепловой",
+"uk": "тепловий"
+},
+"d": {
+"tr": "Isıyla ilgili.",
+"es": "Relacionado con el calor.",
+"pt": "Relacionado com o calor.",
+"de": "Die Wärme betreffend.",
+"ru": "Связанный с теплом.",
+"uk": "Пов'язаний із теплом."
+},
+"e": "🌡️",
+"c": "engineering"
+},
+{
+"id": "b2-microchip",
+"w": "microchip",
+"ipa": "ˈmaɪ.kroʊ.tʃɪp",
+"pos": "n",
+"lvl": "B2",
+"def": "A tiny electronic part in computers.",
+"ex": "Every phone has many microchips.",
+"m": {
+"tr": "mikroçip",
+"es": "microchip",
+"pt": "microchip",
+"de": "Mikrochip",
+"ru": "микрочип",
+"uk": "мікрочип"
+},
+"d": {
+"tr": "Bilgisayarlardaki küçük elektronik parça.",
+"es": "Pieza electrónica diminuta.",
+"pt": "Peça eletrónica minúscula.",
+"de": "Winziges Elektronikteil.",
+"ru": "Крошечная электронная деталь.",
+"uk": "Крихітна електронна деталь."
+},
+"e": "💾",
+"c": "engineering"
+},
+{
+"id": "b2-feasibility-study",
+"w": "feasibility study",
+"ipa": "ˌfi.zəˈbɪl.ə.ti ˌstʌd.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A study to see if a project can work.",
+"ex": "They did a feasibility study first.",
+"m": {
+"tr": "fizibilite çalışması",
+"es": "estudio de viabilidad",
+"pt": "estudo de viabilidade",
+"de": "Machbarkeitsstudie",
+"ru": "технико-экономическое обоснование",
+"uk": "техніко-економічне обґрунтування"
+},
+"d": {
+"tr": "Bir projenin işe yarayıp yaramayacağına bakan çalışma.",
+"es": "Estudio para ver si un plan funciona.",
+"pt": "Estudo para ver se um plano funciona.",
+"de": "Prüft, ob ein Projekt geht.",
+"ru": "Проверка осуществимости проекта.",
+"uk": "Перевірка здійсненності проєкту."
+},
+"e": "📋",
+"c": "engineering"
+},
+{
+"id": "b2-fault",
+"w": "fault",
+"ipa": "fɔlt",
+"pos": "n",
+"lvl": "B2",
+"def": "A problem that stops something working.",
+"ex": "There is an electrical fault.",
+"m": {
+"tr": "arıza (hata)",
+"es": "avería (fallo)",
+"pt": "avaria (falha)",
+"de": "Störung (Defekt)",
+"ru": "неисправность",
+"uk": "несправність (збій)"
+},
+"d": {
+"tr": "Bir şeyin çalışmasını durduran sorun.",
+"es": "Problema que impide funcionar.",
+"pt": "Problema que impede funcionar.",
+"de": "Fehler, der stört.",
+"ru": "Сбой в работе.",
+"uk": "Збій у роботі."
+},
+"e": "⚠️",
+"c": "engineering"
+},
+{
+"id": "b2-overhaul",
+"w": "overhaul",
+"ipa": "ˈoʊ.vər.hɔl",
+"pos": "n",
+"lvl": "B2",
+"def": "A full check and repair.",
+"ex": "The engine needs an overhaul.",
+"m": {
+"tr": "revizyon (büyük bakım)",
+"es": "revisión a fondo",
+"pt": "revisão geral",
+"de": "Generalüberholung",
+"ru": "капитальный ремонт",
+"uk": "капітальний ремонт"
+},
+"d": {
+"tr": "Tam kontrol ve onarım.",
+"es": "Revisión y reparación completa.",
+"pt": "Revisão e reparação completa.",
+"de": "Komplette Prüfung.",
+"ru": "Полный осмотр и ремонт.",
+"uk": "Повний огляд і ремонт."
+},
+"e": "🔧",
+"c": "engineering"
+},
+{
+"id": "b2-axle",
+"w": "axle",
+"ipa": "ˈæk.səl",
+"pos": "n",
+"lvl": "B2",
+"def": "A bar that connects two wheels.",
+"ex": "The truck's axle broke.",
+"m": {
+"tr": "aks (dingil)",
+"es": "eje (de ruedas)",
+"pt": "eixo (das rodas)",
+"de": "Achse",
+"ru": "ось (колёсная)",
+"uk": "вісь (колісна)"
+},
+"d": {
+"tr": "İki tekerleği birleştiren çubuk.",
+"es": "Barra que une dos ruedas.",
+"pt": "Barra que une duas rodas.",
+"de": "Stange zwischen Rädern.",
+"ru": "Стержень между колёсами.",
+"uk": "Стрижень між колесами."
+},
+"e": "🛞",
+"c": "engineering"
+},
+{
+"id": "b2-bearing",
+"w": "bearing",
+"ipa": "ˈbɛr.ɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "A part that helps a wheel turn smoothly.",
+"ex": "Replace the worn bearing.",
+"m": {
+"tr": "rulman",
+"es": "rodamiento",
+"pt": "rolamento",
+"de": "Lager (Kugellager)",
+"ru": "подшипник",
+"uk": "підшипник"
+},
+"d": {
+"tr": "Tekerleğin düzgün dönmesine yardım eden parça.",
+"es": "Pieza que ayuda a girar suave.",
+"pt": "Peça que ajuda a rodar suave.",
+"de": "Teil für leichtes Drehen.",
+"ru": "Деталь для плавного вращения.",
+"uk": "Деталь для плавного обертання."
+},
+"e": "⚪",
+"c": "engineering"
+},
+{
+"id": "b2-shaft",
+"w": "shaft",
+"ipa": "ʃæft",
+"pos": "n",
+"lvl": "B2",
+"def": "A long bar that turns in a machine.",
+"ex": "The motor turns the shaft.",
+"m": {
+"tr": "mil (şaft)",
+"es": "eje (árbol)",
+"pt": "veio",
+"de": "Welle",
+"ru": "вал",
+"uk": "вал"
+},
+"d": {
+"tr": "Makinede dönen uzun çubuk.",
+"es": "Barra larga que gira.",
+"pt": "Barra comprida que gira.",
+"de": "Lange drehende Stange.",
+"ru": "Длинный вращающийся стержень.",
+"uk": "Довгий обертовий стрижень."
+},
+"e": "🔩",
+"c": "engineering"
+},
+{
+"id": "b2-piston",
+"w": "piston",
+"ipa": "ˈpɪs.tən",
+"pos": "n",
+"lvl": "B2",
+"def": "A part that moves up and down in an engine.",
+"ex": "The piston moves very fast.",
+"m": {
+"tr": "piston",
+"es": "pistón",
+"pt": "pistão",
+"de": "Kolben",
+"ru": "поршень",
+"uk": "поршень"
+},
+"d": {
+"tr": "Motorda aşağı yukarı hareket eden parça.",
+"es": "Pieza que sube y baja en un motor.",
+"pt": "Peça que sobe e desce num motor.",
+"de": "Teil, das auf und ab geht.",
+"ru": "Деталь, ходящая вверх-вниз.",
+"uk": "Деталь, що ходить угору-вниз."
+},
+"e": "⚙️",
+"c": "engineering"
+},
+{
+"id": "b2-cylinder",
+"w": "cylinder",
+"ipa": "ˈsɪl.ən.dər",
+"pos": "n",
+"lvl": "B2",
+"def": "A tube shape, or a part of an engine.",
+"ex": "It's a four-cylinder engine.",
+"m": {
+"tr": "silindir",
+"es": "cilindro",
+"pt": "cilindro",
+"de": "Zylinder",
+"ru": "цилиндр",
+"uk": "циліндр"
+},
+"d": {
+"tr": "Tüp şekli ya da motor parçası.",
+"es": "Forma de tubo o parte del motor.",
+"pt": "Forma de tubo ou parte do motor.",
+"de": "Rohrform oder Motorteil.",
+"ru": "Трубчатая форма или часть мотора.",
+"uk": "Трубчаста форма або частина мотора."
+},
+"e": "🛢️",
+"c": "engineering"
+},
+{
+"id": "b2-fuel-efficiency",
+"w": "fuel efficiency",
+"ipa": "ˈfju.əl ɪˌfɪʃ.ən.si",
+"pos": "n",
+"lvl": "B2",
+"def": "How far a vehicle goes on its fuel.",
+"ex": "New engines have better fuel efficiency.",
+"m": {
+"tr": "yakıt verimliliği",
+"es": "eficiencia de combustible",
+"pt": "eficiência de combustível",
+"de": "Kraftstoffeffizienz",
+"ru": "экономичность топлива",
+"uk": "паливна ефективність"
+},
+"d": {
+"tr": "Bir aracın yakıtıyla ne kadar gittiği.",
+"es": "Distancia que recorre con su combustible.",
+"pt": "Distância que faz com o combustível.",
+"de": "Wie weit Treibstoff reicht.",
+"ru": "Расход топлива на расстояние.",
+"uk": "Витрата пального на відстань."
+},
+"e": "⛽",
+"c": "engineering"
+},
+{
+"id": "b2-renewable-energy",
+"w": "renewable energy",
+"ipa": "rɪˌnu.ə.bəl ˈɛn.ər.dʒi",
+"pos": "n",
+"lvl": "B2",
+"def": "Power from sun, wind or water.",
+"ex": "The country uses more renewable energy.",
+"m": {
+"tr": "yenilenebilir enerji",
+"es": "energía renovable",
+"pt": "energia renovável",
+"de": "erneuerbare Energie",
+"ru": "возобновляемая энергия",
+"uk": "відновлювана енергія"
+},
+"d": {
+"tr": "Güneş, rüzgâr ya da sudan gelen güç.",
+"es": "Energía del sol, viento o agua.",
+"pt": "Energia do sol, vento ou água.",
+"de": "Strom aus Sonne und Wind.",
+"ru": "Энергия солнца, ветра, воды.",
+"uk": "Енергія сонця, вітру, води."
+},
+"e": "♻️",
+"c": "engineering"
+},
+{
+"id": "b2-power-grid",
+"w": "power grid",
+"ipa": "ˈpaʊ.ər ɡrɪd",
+"pos": "n",
+"lvl": "B2",
+"def": "The network that carries electricity to homes.",
+"ex": "The storm damaged the power grid.",
+"m": {
+"tr": "elektrik şebekesi",
+"es": "red eléctrica",
+"pt": "rede elétrica",
+"de": "Stromnetz",
+"ru": "электросеть",
+"uk": "електромережа"
+},
+"d": {
+"tr": "Elektriği evlere taşıyan ağ.",
+"es": "Red que lleva electricidad a casas.",
+"pt": "Rede que leva eletricidade às casas.",
+"de": "Netz für Strom.",
+"ru": "Сеть, несущая ток в дома.",
+"uk": "Мережа, що несе струм у домівки."
+},
+"e": "🗼",
+"c": "engineering"
+},
+{
+"id": "b2-emissions",
+"w": "emissions",
+"ipa": "ɪˈmɪʃ.ənz",
+"pos": "n",
+"lvl": "B2",
+"def": "Gas sent into the air, like from cars.",
+"ex": "We must cut carbon emissions.",
+"m": {
+"tr": "emisyon (salınım)",
+"es": "emisiones",
+"pt": "emissões",
+"de": "Emissionen",
+"ru": "выбросы",
+"uk": "викиди"
+},
+"d": {
+"tr": "Arabalardan çıkan gibi havaya verilen gaz.",
+"es": "Gases que salen al aire.",
+"pt": "Gases que saem para o ar.",
+"de": "Gase in die Luft.",
+"ru": "Газы в атмосферу.",
+"uk": "Гази в атмосферу."
+},
+"e": "🏭",
+"c": "engineering"
+},
+{
+"id": "b2-bellboy",
+"w": "bellboy",
+"ipa": "ˈbɛl.bɔɪ",
+"pos": "n",
+"lvl": "B2",
+"def": "A young hotel worker who carries bags.",
+"ex": "The bellboy brought our suitcases.",
+"m": {
+"tr": "otel garsonu (bavul görevlisi)",
+"es": "botones",
+"pt": "paquete (mensageiro)",
+"de": "Page (Hotelpage)",
+"ru": "коридорный",
+"uk": "коридорний"
+},
+"d": {
+"tr": "Bavul taşıyan genç otel çalışanı.",
+"es": "Chico que lleva maletas en un hotel.",
+"pt": "Rapaz que leva malas num hotel.",
+"de": "Junger Hotelangestellter.",
+"ru": "Молодой работник отеля.",
+"uk": "Молодий працівник готелю."
+},
+"e": "🧑‍✈️",
+"c": "hospitality"
+},
+{
+"id": "b2-twin-room",
+"w": "twin room",
+"ipa": "ˈtwɪn rum",
+"pos": "n",
+"lvl": "B2",
+"def": "A room with two single beds.",
+"ex": "We asked for a twin room.",
+"m": {
+"tr": "iki yataklı oda",
+"es": "habitación con dos camas",
+"pt": "quarto com duas camas",
+"de": "Zweibettzimmer",
+"ru": "номер с двумя кроватями",
+"uk": "номер з двома ліжками"
+},
+"d": {
+"tr": "İki tek kişilik yataklı oda.",
+"es": "Cuarto con dos camas separadas.",
+"pt": "Quarto com duas camas separadas.",
+"de": "Zimmer mit zwei Betten.",
+"ru": "Комната с двумя отдельными кроватями.",
+"uk": "Номер із двома ліжками."
+},
+"e": "🛏️",
+"c": "hospitality"
+},
+{
+"id": "b2-complimentary-breakfast",
+"w": "complimentary breakfast",
+"ipa": "ˌkɑm.pləˈmɛn.tə.ri ˈbrɛk.fəst",
+"pos": "n",
+"lvl": "B2",
+"def": "Free breakfast included in the price.",
+"ex": "There is complimentary breakfast.",
+"m": {
+"tr": "ücretsiz kahvaltı",
+"es": "desayuno incluido",
+"pt": "pequeno-almoço incluído",
+"de": "kostenloses Frühstück",
+"ru": "бесплатный завтрак",
+"uk": "безкоштовний сніданок"
+},
+"d": {
+"tr": "Fiyata dahil ücretsiz kahvaltı.",
+"es": "Desayuno gratis incluido.",
+"pt": "Pequeno-almoço grátis incluído.",
+"de": "Frühstück inklusive.",
+"ru": "Завтрак включён в цену.",
+"uk": "Сніданок включено в ціну."
+},
+"e": "🥐",
+"c": "hospitality"
+},
+{
+"id": "b2-sous-chef",
+"w": "sous-chef",
+"ipa": "ˈsu ʃɛf",
+"pos": "n",
+"lvl": "B2",
+"def": "The second most important cook in a kitchen.",
+"ex": "The sous-chef runs the kitchen tonight.",
+"m": {
+"tr": "şef yardımcısı",
+"es": "segundo de cocina",
+"pt": "subchefe de cozinha",
+"de": "Sous-Chef",
+"ru": "су-шеф",
+"uk": "су-шеф"
+},
+"d": {
+"tr": "Mutfaktaki ikinci en önemli aşçı.",
+"es": "Segundo cocinero en importancia.",
+"pt": "Segundo cozinheiro em importância.",
+"de": "Stellvertretender Küchenchef.",
+"ru": "Заместитель шеф-повара.",
+"uk": "Заступник шеф-кухаря."
+},
+"e": "👩‍🍳",
+"c": "hospitality"
+},
+{
+"id": "b2-kitchen-staff",
+"w": "kitchen staff",
+"ipa": "ˈkɪtʃ.ən stæf",
+"pos": "n",
+"lvl": "B2",
+"def": "The people who work in a kitchen.",
+"ex": "The kitchen staff start at six.",
+"m": {
+"tr": "mutfak personeli",
+"es": "personal de cocina",
+"pt": "pessoal da cozinha",
+"de": "Küchenpersonal",
+"ru": "кухонный персонал",
+"uk": "кухонний персонал"
+},
+"d": {
+"tr": "Mutfakta çalışan kişiler.",
+"es": "Personas que trabajan en la cocina.",
+"pt": "Pessoas que trabalham na cozinha.",
+"de": "Wer in der Küche arbeitet.",
+"ru": "Работники кухни.",
+"uk": "Працівники кухні."
+},
+"e": "🧑‍🍳",
+"c": "hospitality"
+},
+{
+"id": "b2-no-vacancies",
+"w": "no vacancies",
+"ipa": "ˌnoʊ ˈveɪ.kən.siz",
+"pos": "phr",
+"lvl": "B2",
+"def": "A sign meaning the hotel is full.",
+"ex": "The sign says no vacancies.",
+"m": {
+"tr": "boş oda yok",
+"es": "no hay habitaciones",
+"pt": "sem vagas",
+"de": "keine Zimmer frei",
+"ru": "мест нет",
+"uk": "вільних номерів немає"
+},
+"d": {
+"tr": "Otelin dolu olduğunu gösteren tabela.",
+"es": "Cartel de hotel completo.",
+"pt": "Placa de hotel cheio.",
+"de": "Schild: Hotel voll.",
+"ru": "Табличка о том, что всё занято.",
+"uk": "Табличка про те, що все зайнято."
+},
+"e": "🈵",
+"c": "hospitality"
+},
+{
+"id": "b2-occupancy-rate",
+"w": "occupancy rate",
+"ipa": "ˈɑk.jə.pən.si reɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "The percentage of rooms that are used.",
+"ex": "The occupancy rate is 90% in summer.",
+"m": {
+"tr": "doluluk oranı",
+"es": "tasa de ocupación",
+"pt": "taxa de ocupação",
+"de": "Auslastung",
+"ru": "заполняемость",
+"uk": "заповнюваність"
+},
+"d": {
+"tr": "Kullanılan odaların yüzdesi.",
+"es": "Porcentaje de habitaciones ocupadas.",
+"pt": "Percentagem de quartos ocupados.",
+"de": "Anteil belegter Zimmer.",
+"ru": "Доля занятых номеров.",
+"uk": "Частка зайнятих номерів."
+},
+"e": "📊",
+"c": "hospitality"
+},
+{
+"id": "b2-front-of-house",
+"w": "front of house",
+"ipa": "ˌfrʌnt əv ˈhaʊs",
+"pos": "n",
+"lvl": "B2",
+"def": "The staff and areas that guests see.",
+"ex": "She works front of house.",
+"m": {
+"tr": "müşteriyle temas alanı (salon)",
+"es": "sala (atención al cliente)",
+"pt": "sala (atendimento)",
+"de": "Gästebereich (Service)",
+"ru": "зал (работа с гостями)",
+"uk": "зала (робота з гостями)"
+},
+"d": {
+"tr": "Misafirlerin gördüğü personel ve alanlar.",
+"es": "Personal y zonas que ven los clientes.",
+"pt": "Pessoal e zonas que os clientes veem.",
+"de": "Bereich, den Gäste sehen.",
+"ru": "Сотрудники и зоны для гостей.",
+"uk": "Працівники й зони для гостей."
+},
+"e": "🙂",
+"c": "hospitality"
+},
+{
+"id": "b2-back-of-house",
+"w": "back of house",
+"ipa": "ˌbæk əv ˈhaʊs",
+"pos": "n",
+"lvl": "B2",
+"def": "The staff and areas guests don't see, like the kitchen.",
+"ex": "He works back of house as a cook.",
+"m": {
+"tr": "arka alan (mutfak tarafı)",
+"es": "trastienda (cocina y almacén)",
+"pt": "bastidores (cozinha e armazém)",
+"de": "Hinterbereich (Küche)",
+"ru": "подсобка (кухня)",
+"uk": "підсобка (кухня)"
+},
+"d": {
+"tr": "Misafirlerin görmediği alanlar, mutfak gibi.",
+"es": "Zonas que no ve el cliente.",
+"pt": "Zonas que o cliente não vê.",
+"de": "Bereich ohne Gäste.",
+"ru": "Зоны, скрытые от гостей.",
+"uk": "Зони, приховані від гостей."
+},
+"e": "🚪",
+"c": "hospitality"
+},
+{
+"id": "b2-banquet",
+"w": "banquet",
+"ipa": "ˈbæŋ.kwɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A large formal dinner for many people.",
+"ex": "The wedding banquet was beautiful.",
+"m": {
+"tr": "ziyafet",
+"es": "banquete",
+"pt": "banquete",
+"de": "Bankett",
+"ru": "банкет",
+"uk": "банкет"
+},
+"d": {
+"tr": "Birçok kişi için büyük resmî yemek.",
+"es": "Gran cena formal.",
+"pt": "Grande jantar formal.",
+"de": "Großes Festessen.",
+"ru": "Большой торжественный ужин.",
+"uk": "Велика урочиста вечеря."
+},
+"e": "🍷",
+"c": "hospitality"
+},
+{
+"id": "b2-event-planner",
+"w": "event planner",
+"ipa": "ɪˈvɛnt ˌplæn.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who organizes events.",
+"ex": "The event planner chose the venue.",
+"m": {
+"tr": "etkinlik planlayıcısı",
+"es": "organizador de eventos",
+"pt": "organizador de eventos",
+"de": "Eventplaner",
+"ru": "организатор мероприятий",
+"uk": "організатор заходів"
+},
+"d": {
+"tr": "Etkinlik düzenleyen kişi.",
+"es": "Persona que organiza eventos.",
+"pt": "Pessoa que organiza eventos.",
+"de": "Organisiert Events.",
+"ru": "Тот, кто устраивает события.",
+"uk": "Той, хто влаштовує події."
+},
+"e": "🗓️",
+"c": "hospitality"
+},
+{
+"id": "b2-early-check-in",
+"w": "early check-in",
+"ipa": "ˌɜr.li ˈtʃɛk.ɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "Getting your room earlier than usual.",
+"ex": "Is early check-in possible?",
+"m": {
+"tr": "erken giriş",
+"es": "entrada anticipada",
+"pt": "entrada antecipada",
+"de": "früher Check-in",
+"ru": "ранний заезд",
+"uk": "раннє поселення"
+},
+"d": {
+"tr": "Odanı normalden önce alma.",
+"es": "Recibir la habitación antes.",
+"pt": "Receber o quarto mais cedo.",
+"de": "Früher einziehen.",
+"ru": "Заселение раньше времени.",
+"uk": "Поселення раніше часу."
+},
+"e": "🌅",
+"c": "hospitality"
+},
+{
+"id": "b2-guest-satisfaction",
+"w": "guest satisfaction",
+"ipa": "ˈɡɛst ˌsæt.ɪsˈfæk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "How happy guests are with their stay.",
+"ex": "Guest satisfaction is our priority.",
+"m": {
+"tr": "misafir memnuniyeti",
+"es": "satisfacción de los huéspedes",
+"pt": "satisfação dos hóspedes",
+"de": "Gästezufriedenheit",
+"ru": "удовлетворённость гостей",
+"uk": "задоволеність гостей"
+},
+"d": {
+"tr": "Misafirlerin konaklamalarından ne kadar mutlu olduğu.",
+"es": "Lo contentos que están los huéspedes.",
+"pt": "O quão contentes estão os hóspedes.",
+"de": "Wie zufrieden Gäste sind.",
+"ru": "Насколько довольны гости.",
+"uk": "Наскільки задоволені гості."
+},
+"e": "😊",
+"c": "hospitality"
+},
+{
+"id": "b2-hotel-manager",
+"w": "hotel manager",
+"ipa": "hoʊˈtɛl ˌmæn.ɪ.dʒər",
+"pos": "n",
+"lvl": "B2",
+"def": "The person in charge of a hotel.",
+"ex": "The hotel manager apologized.",
+"m": {
+"tr": "otel müdürü",
+"es": "director de hotel",
+"pt": "diretor de hotel",
+"de": "Hoteldirektor",
+"ru": "управляющий отелем",
+"uk": "керівник готелю"
+},
+"d": {
+"tr": "Bir otelden sorumlu kişi.",
+"es": "Persona al mando de un hotel.",
+"pt": "Pessoa à frente de um hotel.",
+"de": "Leitet ein Hotel.",
+"ru": "Руководит отелем.",
+"uk": "Керує готелем."
+},
+"e": "👔",
+"c": "hospitality"
+},
+{
+"id": "b2-duty-manager",
+"w": "duty manager",
+"ipa": "ˈdu.ti ˌmæn.ɪ.dʒər",
+"pos": "n",
+"lvl": "B2",
+"def": "The manager in charge during a shift.",
+"ex": "Please call the duty manager.",
+"m": {
+"tr": "nöbetçi müdür",
+"es": "encargado de turno",
+"pt": "gerente de turno",
+"de": "Schichtleiter",
+"ru": "дежурный менеджер",
+"uk": "черговий менеджер"
+},
+"d": {
+"tr": "Bir vardiyada sorumlu müdür.",
+"es": "Encargado durante un turno.",
+"pt": "Responsável durante um turno.",
+"de": "Leiter der Schicht.",
+"ru": "Старший в смене.",
+"uk": "Старший у зміні."
+},
+"e": "🕰️",
+"c": "hospitality"
+},
+{
+"id": "b2-night-shift",
+"w": "night shift",
+"ipa": "ˈnaɪt ʃɪft",
+"pos": "n",
+"lvl": "B2",
+"def": "Working at night.",
+"ex": "She works the night shift at reception.",
+"m": {
+"tr": "gece vardiyası",
+"es": "turno de noche",
+"pt": "turno da noite",
+"de": "Nachtschicht",
+"ru": "ночная смена",
+"uk": "нічна зміна"
+},
+"d": {
+"tr": "Gece çalışma.",
+"es": "Trabajar de noche.",
+"pt": "Trabalhar à noite.",
+"de": "Arbeit in der Nacht.",
+"ru": "Работа ночью.",
+"uk": "Робота вночі."
+},
+"e": "🌙",
+"c": "hospitality"
+},
+{
+"id": "b2-food-safety",
+"w": "food safety",
+"ipa": "ˈfud ˌseɪf.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Rules that keep food clean and safe to eat.",
+"ex": "All cooks get food safety training.",
+"m": {
+"tr": "gıda güvenliği",
+"es": "seguridad alimentaria",
+"pt": "segurança alimentar",
+"de": "Lebensmittelsicherheit",
+"ru": "безопасность пищи",
+"uk": "безпека харчування"
+},
+"d": {
+"tr": "Yiyeceği temiz ve güvenli tutan kurallar.",
+"es": "Normas para comida segura.",
+"pt": "Regras para comida segura.",
+"de": "Regeln für sicheres Essen.",
+"ru": "Правила безопасной еды.",
+"uk": "Правила безпечної їжі."
+},
+"e": "🧼",
+"c": "hospitality"
+},
+{
+"id": "b2-dietary-requirements",
+"w": "dietary requirements",
+"ipa": "ˈdaɪ.ə.tɛr.i rɪˌkwaɪər.mənts",
+"pos": "n",
+"lvl": "B2",
+"def": "Food a person can or cannot eat.",
+"ex": "Tell us about any dietary requirements.",
+"m": {
+"tr": "beslenme gereksinimleri",
+"es": "necesidades dietéticas",
+"pt": "restrições alimentares",
+"de": "Ernährungswünsche",
+"ru": "особенности питания",
+"uk": "харчові вимоги"
+},
+"d": {
+"tr": "Bir kişinin yiyebildiği ya da yiyemediği şeyler.",
+"es": "Lo que una persona puede comer.",
+"pt": "O que uma pessoa pode comer.",
+"de": "Was man essen darf.",
+"ru": "Что человеку можно есть.",
+"uk": "Що людині можна їсти."
+},
+"e": "📋",
+"c": "hospitality"
+},
+{
+"id": "b2-wine-list",
+"w": "wine list",
+"ipa": "ˈwaɪn lɪst",
+"pos": "n",
+"lvl": "B2",
+"def": "A list of wines in a restaurant.",
+"ex": "Can I see the wine list?",
+"m": {
+"tr": "şarap listesi",
+"es": "carta de vinos",
+"pt": "carta de vinhos",
+"de": "Weinkarte",
+"ru": "винная карта",
+"uk": "винна карта"
+},
+"d": {
+"tr": "Restorandaki şarapların listesi.",
+"es": "Lista de vinos del restaurante.",
+"pt": "Lista de vinhos do restaurante.",
+"de": "Liste der Weine.",
+"ru": "Список вин.",
+"uk": "Перелік вин."
+},
+"e": "🍷",
+"c": "hospitality"
+},
+{
+"id": "b2-happy-hour",
+"w": "happy hour",
+"ipa": "ˌhæp.i ˈaʊər",
+"pos": "n",
+"lvl": "B2",
+"def": "A time when drinks are cheaper.",
+"ex": "Happy hour is from five to seven.",
+"m": {
+"tr": "indirimli saat (happy hour)",
+"es": "hora feliz",
+"pt": "happy hour",
+"de": "Happy Hour",
+"ru": "счастливые часы",
+"uk": "щаслива година"
+},
+"d": {
+"tr": "İçeceklerin daha ucuz olduğu saat.",
+"es": "Hora de bebidas más baratas.",
+"pt": "Hora de bebidas mais baratas.",
+"de": "Zeit mit billigen Drinks.",
+"ru": "Время дешёвых напитков.",
+"uk": "Час дешевих напоїв."
+},
+"e": "🍹",
+"c": "hospitality"
+},
+{
+"id": "b2-all-inclusive",
+"w": "all-inclusive",
+"ipa": "ˌɔl.ɪnˈklu.sɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "With all food and drinks in the price.",
+"ex": "We booked an all-inclusive holiday.",
+"m": {
+"tr": "her şey dahil",
+"es": "todo incluido",
+"pt": "tudo incluído",
+"de": "all-inclusive",
+"ru": "всё включено",
+"uk": "все включено"
+},
+"d": {
+"tr": "Tüm yiyecek ve içecekler fiyata dahil.",
+"es": "Con toda la comida incluida.",
+"pt": "Com toda a comida incluída.",
+"de": "Essen und Trinken inklusive.",
+"ru": "Еда и напитки включены.",
+"uk": "Їжа й напої включені."
+},
+"e": "🏝️",
+"c": "hospitality"
+},
+{
+"id": "b2-half-board",
+"w": "half board",
+"ipa": "ˌhæf ˈbɔrd",
+"pos": "n",
+"lvl": "B2",
+"def": "Hotel price with breakfast and dinner.",
+"ex": "We chose half board.",
+"m": {
+"tr": "yarım pansiyon",
+"es": "media pensión",
+"pt": "meia pensão",
+"de": "Halbpension",
+"ru": "полупансион",
+"uk": "напівпансіон"
+},
+"d": {
+"tr": "Kahvaltı ve akşam yemeği dahil otel fiyatı.",
+"es": "Precio con desayuno y cena.",
+"pt": "Preço com pequeno-almoço e jantar.",
+"de": "Mit Frühstück und Abendessen.",
+"ru": "С завтраком и ужином.",
+"uk": "Зі сніданком і вечерею."
+},
+"e": "🍽️",
+"c": "hospitality"
+},
+{
+"id": "b2-full-board",
+"w": "full board",
+"ipa": "ˌfʊl ˈbɔrd",
+"pos": "n",
+"lvl": "B2",
+"def": "Hotel price with all three meals.",
+"ex": "Full board costs more.",
+"m": {
+"tr": "tam pansiyon",
+"es": "pensión completa",
+"pt": "pensão completa",
+"de": "Vollpension",
+"ru": "полный пансион",
+"uk": "повний пансіон"
+},
+"d": {
+"tr": "Üç öğün dahil otel fiyatı.",
+"es": "Precio con las tres comidas.",
+"pt": "Preço com as três refeições.",
+"de": "Mit allen drei Mahlzeiten.",
+"ru": "С трёхразовым питанием.",
+"uk": "З триразовим харчуванням."
+},
+"e": "🍲",
+"c": "hospitality"
+},
+{
+"id": "b2-bed-and-breakfast",
+"w": "bed and breakfast",
+"ipa": "ˌbɛd ən ˈbrɛk.fəst",
+"pos": "n",
+"lvl": "B2",
+"def": "A small guesthouse that gives a bed and breakfast.",
+"ex": "We stayed at a lovely bed and breakfast.",
+"m": {
+"tr": "pansiyon (oda-kahvaltı)",
+"es": "casa de huéspedes (alojamiento y desayuno)",
+"pt": "alojamento com pequeno-almoço",
+"de": "Pension (Übernachtung mit Frühstück)",
+"ru": "гостевой дом (ночлег и завтрак)",
+"uk": "гостьовий дім (нічліг і сніданок)"
+},
+"d": {
+"tr": "Yatak ve kahvaltı veren küçük konukevi.",
+"es": "Casa pequeña con cama y desayuno.",
+"pt": "Casa pequena com cama e pequeno-almoço.",
+"de": "Kleines Gästehaus.",
+"ru": "Небольшой гостевой дом.",
+"uk": "Невеликий гостьовий дім."
+},
+"e": "🏡",
+"c": "hospitality"
+},
+{
+"id": "b2-boutique-hotel",
+"w": "boutique hotel",
+"ipa": "buˈtik hoʊˌtɛl",
+"pos": "n",
+"lvl": "B2",
+"def": "A small, stylish hotel.",
+"ex": "They own a boutique hotel in Kaş.",
+"m": {
+"tr": "butik otel",
+"es": "hotel boutique",
+"pt": "hotel boutique",
+"de": "Boutique-Hotel",
+"ru": "бутик-отель",
+"uk": "бутик-готель"
+},
+"d": {
+"tr": "Küçük, şık bir otel.",
+"es": "Hotel pequeño y con estilo.",
+"pt": "Hotel pequeno e com estilo.",
+"de": "Kleines stilvolles Hotel.",
+"ru": "Небольшой стильный отель.",
+"uk": "Невеликий стильний готель."
+},
+"e": "🏩",
+"c": "hospitality"
+},
+{
+"id": "b2-luggage-storage",
+"w": "luggage storage",
+"ipa": "ˈlʌɡ.ɪdʒ ˌstɔr.ɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "A place to leave your bags.",
+"ex": "You can use our luggage storage.",
+"m": {
+"tr": "emanet (bavul saklama)",
+"es": "consigna",
+"pt": "depósito de bagagem",
+"de": "Gepäckaufbewahrung",
+"ru": "камера хранения",
+"uk": "камера схову"
+},
+"d": {
+"tr": "Çantalarını bırakabileceğin yer.",
+"es": "Lugar para dejar maletas.",
+"pt": "Lugar para deixar malas.",
+"de": "Ort für Koffer.",
+"ru": "Место для сумок.",
+"uk": "Місце для сумок."
+},
+"e": "🧳",
+"c": "hospitality"
+},
+{
+"id": "b2-laundry-service",
+"w": "laundry service",
+"ipa": "ˈlɔn.dri ˌsɜr.vɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "A service that washes guests' clothes.",
+"ex": "The hotel has a laundry service.",
+"m": {
+"tr": "çamaşır hizmeti",
+"es": "servicio de lavandería",
+"pt": "serviço de lavandaria",
+"de": "Wäscheservice",
+"ru": "прачечная (услуга)",
+"uk": "пральня (послуга)"
+},
+"d": {
+"tr": "Misafirlerin kıyafetlerini yıkayan hizmet.",
+"es": "Servicio que lava la ropa.",
+"pt": "Serviço que lava a roupa.",
+"de": "Dienst zum Waschen.",
+"ru": "Услуга стирки.",
+"uk": "Послуга прання."
+},
+"e": "👕",
+"c": "hospitality"
+},
+{
+"id": "b2-valet-parking",
+"w": "valet parking",
+"ipa": "ˌvæl.eɪ ˈpɑr.kɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "A service where staff park your car.",
+"ex": "The restaurant offers valet parking.",
+"m": {
+"tr": "vale park hizmeti",
+"es": "aparcacoches",
+"pt": "serviço de valet",
+"de": "Parkservice",
+"ru": "парковка с водителем",
+"uk": "паркування з водієм"
+},
+"d": {
+"tr": "Personelin arabanı park ettiği hizmet.",
+"es": "Servicio que aparca tu coche.",
+"pt": "Serviço que estaciona o teu carro.",
+"de": "Personal parkt das Auto.",
+"ru": "Персонал паркует машину.",
+"uk": "Персонал паркує машину."
+},
+"e": "🚗",
+"c": "hospitality"
+},
+{
+"id": "b2-shuttle-bus",
+"w": "shuttle bus",
+"ipa": "ˈʃʌt.əl bʌs",
+"pos": "n",
+"lvl": "B2",
+"def": "A bus that goes between two places often.",
+"ex": "Take the shuttle bus to the airport.",
+"m": {
+"tr": "servis otobüsü",
+"es": "autobús lanzadera",
+"pt": "autocarro de ligação",
+"de": "Shuttlebus",
+"ru": "трансферный автобус",
+"uk": "трансферний автобус"
+},
+"d": {
+"tr": "İki yer arasında sık giden otobüs.",
+"es": "Autobús entre dos lugares.",
+"pt": "Autocarro entre dois lugares.",
+"de": "Bus zwischen zwei Orten.",
+"ru": "Автобус между двумя точками.",
+"uk": "Автобус між двома точками."
+},
+"e": "🚐",
+"c": "hospitality"
 }
 ]

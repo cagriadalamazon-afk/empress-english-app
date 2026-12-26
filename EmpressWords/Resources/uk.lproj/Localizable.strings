@@ -2,6 +2,7 @@
 "cat.animals" = "Улюбленці й тварини";
 "cat.apartment" = "Проблеми в квартирі";
 "cat.atSchool" = "У школі";
+"cat.aviation" = "Авіація";
 "cat.bank" = "У банку";
 "cat.bills" = "Рахунки й комунальні послуги";
 "cat.bizEmails" = "Листи й дзвінки";
@@ -22,6 +23,7 @@
 "cat.describing" = "Опис";
 "cat.doctor" = "Прийом у лікаря";
 "cat.emergency" = "Екстрені ситуації";
+"cat.engineering" = "Інженерія";
 "cat.everyday" = "Повсякденні слова";
 "cat.family" = "Сім'я";
 "cat.feelings" = "Почуття";
@@ -31,6 +33,7 @@
 "cat.health" = "Здоров'я й лікар";
 "cat.hobbies" = "Хобі й інтереси";
 "cat.home" = "Мій дім";
+"cat.hospitality" = "Готелі й ресторани";
 "cat.ideas" = "Ідеї й абстракції";
 "cat.jobs" = "Професії";
 "cat.legal" = "Право";
@@ -57,6 +60,7 @@
 "cat.trafficSafety" = "Дорожні знаки й безпека";
 "cat.transport" = "Транспорт";
 "cat.travel" = "Подорожі й відпустка";
+"cat.trucking" = "Вантажоперевезення";
 "cat.weather" = "Погода й пори року";
 "cat.work" = "Робота";
 "common.close" = "Закрити";

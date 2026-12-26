@@ -2,6 +2,7 @@
 "cat.animals" = "Animais de estimação e animais";
 "cat.apartment" = "Problemas no apartamento";
 "cat.atSchool" = "Na escola";
+"cat.aviation" = "Aviação";
 "cat.bank" = "No banco";
 "cat.bills" = "Contas e serviços";
 "cat.bizEmails" = "E-mails e ligações";
@@ -22,6 +23,7 @@
 "cat.describing" = "Descrever coisas";
 "cat.doctor" = "Consulta médica";
 "cat.emergency" = "Linguagem de emergência";
+"cat.engineering" = "Engenharia";
 "cat.everyday" = "Palavras do dia a dia";
 "cat.family" = "Família";
 "cat.feelings" = "Sentimentos";
@@ -31,6 +33,7 @@
 "cat.health" = "Saúde e médico";
 "cat.hobbies" = "Hobbies e interesses";
 "cat.home" = "Minha casa";
+"cat.hospitality" = "Hotéis e restaurantes";
 "cat.ideas" = "Ideias e abstratos";
 "cat.jobs" = "Profissões";
 "cat.legal" = "Direito";
@@ -57,6 +60,7 @@
 "cat.trafficSafety" = "Sinais de trânsito e segurança";
 "cat.transport" = "Locomoção";
 "cat.travel" = "Viagem e férias";
+"cat.trucking" = "Transporte rodoviário";
 "cat.weather" = "Clima e estações";
 "cat.work" = "Trabalho";
 "common.close" = "Fechar";

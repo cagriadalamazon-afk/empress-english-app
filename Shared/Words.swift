@@ -162,7 +162,7 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
     // Business English
     case bizMeetings, bizEmails, bizPresentations, bizMarketing, bizSales, bizManagement, bizFinance, bizNegotiation
     // Professional English (specialist vocabulary)
-    case medical, legal, tech
+    case medical, legal, tech, engineering, hospitality, aviation, trucking
 
     var section: WordSection {
         switch self {
@@ -172,7 +172,7 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .bizMeetings, .bizEmails, .bizPresentations, .bizMarketing, .bizSales, .bizManagement, .bizFinance,
              .bizNegotiation:
             return .business
-        case .medical, .legal, .tech:
+        case .medical, .legal, .tech, .engineering, .hospitality, .aviation, .trucking:
             return .professional
         default:
             return .topics
@@ -243,6 +243,10 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .medical: "🩻"
         case .legal: "⚖️"
         case .tech: "💻"
+        case .engineering: "⚙️"
+        case .hospitality: "🛎️"
+        case .aviation: "✈️"
+        case .trucking: "🚚"
         }
     }
 

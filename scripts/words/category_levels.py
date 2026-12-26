@@ -16,4 +16,5 @@ CATEGORY_LEVELS = {
     "bizMeetings": "B1", "bizEmails": "B1", "bizPresentations": "B2", "bizMarketing": "B2", "bizSales": "B2",
     "bizManagement": "B2", "bizFinance": "C1", "bizNegotiation": "C1",
     "medical": "B1 B2 C1", "legal": "B1 B2 C1", "tech": "B1 B2 C1",
+    "engineering": "B1 B2 C1", "hospitality": "B1 B2 C1", "aviation": "B1 B2 C1", "trucking": "B1 B2 C1",
 }
