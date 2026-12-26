@@ -35746,5 +35746,1976 @@
 },
 "e": "🙋‍♂️",
 "c": "thinking"
+},
+{
+"id": "b1-phenomenon",
+"w": "phenomenon",
+"ipa": "fəˈnɑm.ə.nɑn",
+"pos": "n",
+"lvl": "B1",
+"def": "Something that happens and can be seen or studied.",
+"ex": "The northern lights are a natural phenomenon.",
+"m": {
+"tr": "olgu, fenomen",
+"es": "fenómeno",
+"pt": "fenômeno",
+"de": "Phänomen",
+"ru": "явление",
+"uk": "явище"
+},
+"d": {
+"tr": "Görülebilen ya da incelenebilen bir olay.",
+"es": "Hecho que se observa o estudia.",
+"pt": "Facto que se observa ou estuda.",
+"de": "Beobachtbares Ereignis.",
+"ru": "Наблюдаемое событие.",
+"uk": "Спостережувана подія."
+},
+"e": "🌌",
+"c": "thinking"
+},
+{
+"id": "b1-philosophy",
+"w": "philosophy",
+"ipa": "fɪˈlɑs.ə.fi",
+"pos": "n",
+"lvl": "B1",
+"def": "The study of ideas about life and truth.",
+"ex": "He studies philosophy.",
+"m": {
+"tr": "felsefe",
+"es": "filosofía",
+"pt": "filosofia",
+"de": "Philosophie",
+"ru": "философия",
+"uk": "філософія"
+},
+"d": {
+"tr": "Hayat ve gerçek hakkındaki fikirlerin incelenmesi.",
+"es": "Estudio de ideas sobre la vida.",
+"pt": "Estudo de ideias sobre a vida.",
+"de": "Lehre über Leben und Wahrheit.",
+"ru": "Учение о жизни и истине.",
+"uk": "Вчення про життя та істину."
+},
+"e": "🤔",
+"c": "thinking"
+},
+{
+"id": "b1-photocopy",
+"w": "photocopy",
+"ipa": "ˈfoʊ.toʊˌkɑp.i",
+"pos": "n",
+"lvl": "B1",
+"def": "A copy made with a machine.",
+"ex": "Make a photocopy of your passport.",
+"m": {
+"tr": "fotokopi",
+"es": "fotocopia",
+"pt": "fotocópia",
+"de": "Fotokopie",
+"ru": "ксерокопия",
+"uk": "ксерокопія"
+},
+"d": {
+"tr": "Makineyle yapılan kopya.",
+"es": "Copia hecha con una máquina.",
+"pt": "Cópia feita com uma máquina.",
+"de": "Kopie mit einem Gerät.",
+"ru": "Копия, сделанная аппаратом.",
+"uk": "Копія, зроблена апаратом."
+},
+"e": "🖨️",
+"c": "work"
+},
+{
+"id": "b1-phrasal-verb",
+"w": "phrasal verb",
+"ipa": "ˌfreɪ.zəl ˈvɜrb",
+"pos": "n",
+"lvl": "B1",
+"def": "A verb with a small word, like \"give up\".",
+"ex": "\"Look after\" is a phrasal verb.",
+"m": {
+"tr": "deyimsel fiil",
+"es": "verbo frasal",
+"pt": "phrasal verb",
+"de": "Phrasal Verb",
+"ru": "фразовый глагол",
+"uk": "фразове дієслово"
+},
+"d": {
+"tr": "\"Give up\" gibi küçük kelimeli fiil.",
+"es": "Verbo con una partícula, como \"give up\".",
+"pt": "Verbo com uma partícula, como \"give up\".",
+"de": "Verb mit Partikel wie „give up\".",
+"ru": "Глагол с частицей, как «give up».",
+"uk": "Дієслово з часткою, як «give up»."
+},
+"e": "🧩",
+"c": "school"
+},
+{
+"id": "b1-phrase",
+"w": "phrase",
+"ipa": "freɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "A small group of words.",
+"ex": "Learn these useful phrases.",
+"m": {
+"tr": "ifade, kalıp",
+"es": "frase",
+"pt": "frase (expressão)",
+"de": "Ausdruck, Wendung",
+"ru": "фраза",
+"uk": "фраза"
+},
+"d": {
+"tr": "Küçük kelime grubu.",
+"es": "Grupo pequeño de palabras.",
+"pt": "Grupo pequeno de palavras.",
+"de": "Kleine Wortgruppe.",
+"ru": "Небольшая группа слов.",
+"uk": "Невелика група слів."
+},
+"e": "💬",
+"c": "school"
+},
+{
+"id": "b1-physics",
+"w": "physics",
+"ipa": "ˈfɪz.ɪks",
+"pos": "n",
+"lvl": "B1",
+"def": "The science of energy and forces.",
+"ex": "Physics is difficult for me.",
+"m": {
+"tr": "fizik",
+"es": "física",
+"pt": "física",
+"de": "Physik",
+"ru": "физика",
+"uk": "фізика"
+},
+"d": {
+"tr": "Enerji ve kuvvet bilimi.",
+"es": "Ciencia de la energía.",
+"pt": "Ciência da energia.",
+"de": "Lehre von Energie.",
+"ru": "Наука об энергии и силах.",
+"uk": "Наука про енергію та сили."
+},
+"e": "⚛️",
+"c": "school"
+},
+{
+"id": "b1-pick",
+"w": "pick",
+"ipa": "pɪk",
+"pos": "v",
+"lvl": "B1",
+"def": "To choose, or to take a fruit or flower.",
+"ex": "Pick a number.",
+"m": {
+"tr": "seçmek, toplamak",
+"es": "elegir, recoger",
+"pt": "escolher, colher",
+"de": "aussuchen, pflücken",
+"ru": "выбирать, срывать",
+"uk": "вибирати, зривати"
+},
+"d": {
+"tr": "Seçmek ya da meyve, çiçek toplamak.",
+"es": "Escoger o recoger frutas.",
+"pt": "Escolher ou colher frutos.",
+"de": "Wählen oder Obst pflücken.",
+"ru": "Выбирать или собирать плоды.",
+"uk": "Вибирати або збирати плоди."
+},
+"e": "👆",
+"c": "people"
+},
+{
+"id": "b1-pie",
+"w": "pie",
+"ipa": "paɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "Food baked in pastry.",
+"ex": "I made an apple pie.",
+"m": {
+"tr": "turta",
+"es": "pastel, tarta",
+"pt": "torta, empadão",
+"de": "Pastete, Kuchen",
+"ru": "пирог",
+"uk": "пиріг"
+},
+"d": {
+"tr": "Hamur içinde pişmiş yiyecek.",
+"es": "Comida horneada en masa.",
+"pt": "Comida assada em massa.",
+"de": "In Teig gebacken.",
+"ru": "Выпечка с начинкой.",
+"uk": "Випічка з начинкою."
+},
+"e": "🥧",
+"c": "food"
+},
+{
+"id": "b1-pineapple",
+"w": "pineapple",
+"ipa": "ˈpaɪnˌæp.əl",
+"pos": "n",
+"lvl": "B1",
+"def": "A big, sweet tropical fruit.",
+"ex": "Do you like pineapple on pizza?",
+"m": {
+"tr": "ananas",
+"es": "piña",
+"pt": "abacaxi",
+"de": "Ananas",
+"ru": "ананас",
+"uk": "ананас"
+},
+"d": {
+"tr": "Büyük, tatlı tropik meyve.",
+"es": "Fruta tropical grande y dulce.",
+"pt": "Fruta tropical grande e doce.",
+"de": "Große süße Tropenfrucht.",
+"ru": "Крупный сладкий тропический фрукт.",
+"uk": "Великий солодкий тропічний фрукт."
+},
+"e": "🍍",
+"c": "food"
+},
+{
+"id": "b1-pipe",
+"w": "pipe",
+"ipa": "paɪp",
+"pos": "n",
+"lvl": "B1",
+"def": "A tube that carries water or gas.",
+"ex": "A pipe is leaking in the kitchen.",
+"m": {
+"tr": "boru",
+"es": "tubería",
+"pt": "cano",
+"de": "Rohr",
+"ru": "труба",
+"uk": "труба"
+},
+"d": {
+"tr": "Su ya da gaz taşıyan tüp.",
+"es": "Tubo que lleva agua o gas.",
+"pt": "Tubo que leva água ou gás.",
+"de": "Rohr für Wasser oder Gas.",
+"ru": "Трубка для воды или газа.",
+"uk": "Трубка для води чи газу."
+},
+"e": "🚰",
+"c": "apartment"
+},
+{
+"id": "b1-plain",
+"w": "plain",
+"ipa": "pleɪn",
+"pos": "adj",
+"lvl": "B1",
+"def": "Simple, with nothing added.",
+"ex": "I like plain yogurt.",
+"m": {
+"tr": "sade",
+"es": "sencillo, natural",
+"pt": "simples, natural",
+"de": "schlicht, natur",
+"ru": "простой, без добавок",
+"uk": "простий, без добавок"
+},
+"d": {
+"tr": "Basit, eklenmemiş.",
+"es": "Simple, sin nada añadido.",
+"pt": "Simples, sem nada.",
+"de": "Einfach, ohne Zusatz.",
+"ru": "Без всяких добавок.",
+"uk": "Без будь-яких добавок."
+},
+"e": "⬜",
+"c": "describing"
+},
+{
+"id": "b1-poet",
+"w": "poet",
+"ipa": "ˈpoʊ.ət",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who writes poems.",
+"ex": "Nazım Hikmet is a famous poet.",
+"m": {
+"tr": "şair",
+"es": "poeta",
+"pt": "poeta",
+"de": "Dichter",
+"ru": "поэт",
+"uk": "поет"
+},
+"d": {
+"tr": "Şiir yazan kişi.",
+"es": "Persona que escribe poemas.",
+"pt": "Pessoa que escreve poemas.",
+"de": "Wer Gedichte schreibt.",
+"ru": "Тот, кто пишет стихи.",
+"uk": "Той, хто пише вірші."
+},
+"e": "🖋️",
+"c": "hobbies"
+},
+{
+"id": "b1-poetry",
+"w": "poetry",
+"ipa": "ˈpoʊ.ə.tri",
+"pos": "n",
+"lvl": "B1",
+"def": "Poems.",
+"ex": "She loves reading poetry.",
+"m": {
+"tr": "şiir (sanatı)",
+"es": "poesía",
+"pt": "poesia",
+"de": "Lyrik",
+"ru": "поэзия",
+"uk": "поезія"
+},
+"d": {
+"tr": "Şiirler.",
+"es": "Poemas en general.",
+"pt": "Poemas em geral.",
+"de": "Gedichte allgemein.",
+"ru": "Стихи в целом.",
+"uk": "Вірші загалом."
+},
+"e": "📜",
+"c": "hobbies"
+},
+{
+"id": "b1-point-of-view",
+"w": "point of view",
+"ipa": "ˌpɔɪnt əv ˈvju",
+"pos": "n",
+"lvl": "B1",
+"def": "A way of thinking about something.",
+"ex": "From my point of view, it's fair.",
+"m": {
+"tr": "bakış açısı",
+"es": "punto de vista",
+"pt": "ponto de vista",
+"de": "Standpunkt",
+"ru": "точка зрения",
+"uk": "точка зору"
+},
+"d": {
+"tr": "Bir şey hakkında düşünme biçimi.",
+"es": "Forma de ver algo.",
+"pt": "Forma de ver algo.",
+"de": "Sichtweise.",
+"ru": "Взгляд на что-то.",
+"uk": "Погляд на щось."
+},
+"e": "👁️",
+"c": "thinking"
+},
+{
+"id": "b1-poisonous",
+"w": "poisonous",
+"ipa": "ˈpɔɪ.zə.nəs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Able to kill or hurt you if you eat or touch it.",
+"ex": "Some mushrooms are poisonous.",
+"m": {
+"tr": "zehirli",
+"es": "venenoso",
+"pt": "venenoso",
+"de": "giftig",
+"ru": "ядовитый",
+"uk": "отруйний"
+},
+"d": {
+"tr": "Yenirse ya da dokunulursa zarar veren.",
+"es": "Que hace daño si lo tocas o comes.",
+"pt": "Que faz mal se tocares ou comeres.",
+"de": "Schadet beim Essen oder Berühren.",
+"ru": "Вредный при поедании или касании.",
+"uk": "Шкідливий при вживанні чи дотику."
+},
+"e": "☠️",
+"c": "nature"
+},
+{
+"id": "b1-pole",
+"w": "pole",
+"ipa": "poʊl",
+"pos": "n",
+"lvl": "B1",
+"def": "A long stick, or the top or bottom of the Earth.",
+"ex": "Penguins live near the South Pole.",
+"m": {
+"tr": "direk, kutup",
+"es": "poste, polo",
+"pt": "poste, polo",
+"de": "Stange, Pol",
+"ru": "столб, полюс",
+"uk": "стовп, полюс"
+},
+"d": {
+"tr": "Uzun çubuk ya da Dünya'nın en üst/alt ucu.",
+"es": "Palo largo o extremo de la Tierra.",
+"pt": "Pau longo ou extremo da Terra.",
+"de": "Lange Stange oder Erdpol.",
+"ru": "Длинная палка или край Земли.",
+"uk": "Довга палиця або край Землі."
+},
+"e": "🧊",
+"c": "nature"
+},
+{
+"id": "b1-policy",
+"w": "policy",
+"ipa": "ˈpɑl.ə.si",
+"pos": "n",
+"lvl": "B1",
+"def": "A plan or rule of a company or government.",
+"ex": "What's your return policy?",
+"m": {
+"tr": "politika (kural)",
+"es": "política (norma)",
+"pt": "política (norma)",
+"de": "Richtlinie",
+"ru": "политика (правила)",
+"uk": "політика (правила)"
+},
+"d": {
+"tr": "Bir şirketin ya da hükümetin kuralı.",
+"es": "Norma de una empresa o gobierno.",
+"pt": "Norma de uma empresa ou governo.",
+"de": "Regel einer Firma.",
+"ru": "Правила компании или власти.",
+"uk": "Правила компанії чи влади."
+},
+"e": "📜",
+"c": "work"
+},
+{
+"id": "b1-politely",
+"w": "politely",
+"ipa": "pəˈlaɪt.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "In a polite way.",
+"ex": "Ask politely.",
+"m": {
+"tr": "kibarca",
+"es": "educadamente",
+"pt": "educadamente",
+"de": "höflich (Adverb)",
+"ru": "вежливо",
+"uk": "ввічливо"
+},
+"d": {
+"tr": "Nazik bir şekilde.",
+"es": "Con buenos modales.",
+"pt": "Com boas maneiras.",
+"de": "Mit Höflichkeit.",
+"ru": "С учтивостью.",
+"uk": "Чемно."
+},
+"e": "🙇",
+"c": "communication"
+},
+{
+"id": "b1-politician",
+"w": "politician",
+"ipa": "ˌpɑl.əˈtɪʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who works in politics.",
+"ex": "He is a famous politician.",
+"m": {
+"tr": "politikacı",
+"es": "político (persona)",
+"pt": "político (pessoa)",
+"de": "Politiker",
+"ru": "политик",
+"uk": "політик"
+},
+"d": {
+"tr": "Siyasette çalışan kişi.",
+"es": "Persona que trabaja en política.",
+"pt": "Pessoa que trabalha em política.",
+"de": "Wer in der Politik arbeitet.",
+"ru": "Тот, кто занят политикой.",
+"uk": "Той, хто займається політикою."
+},
+"e": "🎙️",
+"c": "townServices"
+},
+{
+"id": "b1-politics",
+"w": "politics",
+"ipa": "ˈpɑl.ə.tɪks",
+"pos": "n",
+"lvl": "B1",
+"def": "Activities about governing a country.",
+"ex": "I'm not interested in politics.",
+"m": {
+"tr": "siyaset",
+"es": "política",
+"pt": "política",
+"de": "Politik",
+"ru": "политика",
+"uk": "політика"
+},
+"d": {
+"tr": "Bir ülkeyi yönetmeyle ilgili işler.",
+"es": "Actividades de gobierno de un país.",
+"pt": "Atividades de governo de um país.",
+"de": "Regierung eines Landes.",
+"ru": "Дела управления страной.",
+"uk": "Справи управління країною."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b1-popcorn",
+"w": "popcorn",
+"ipa": "ˈpɑp.kɔrn",
+"pos": "n",
+"lvl": "B1",
+"def": "Corn that is heated until it opens.",
+"ex": "We eat popcorn at the cinema.",
+"m": {
+"tr": "patlamış mısır",
+"es": "palomitas",
+"pt": "pipoca",
+"de": "Popcorn",
+"ru": "попкорн",
+"uk": "попкорн"
+},
+"d": {
+"tr": "Isıtılınca patlayan mısır.",
+"es": "Maíz que se abre con el calor.",
+"pt": "Milho que abre com o calor.",
+"de": "Aufgeplatzter Mais.",
+"ru": "Кукуруза, лопнувшая от жара.",
+"uk": "Кукурудза, що лопнула від жару."
+},
+"e": "🍿",
+"c": "food"
+},
+{
+"id": "b1-pork",
+"w": "pork",
+"ipa": "pɔrk",
+"pos": "n",
+"lvl": "B1",
+"def": "Meat from a pig.",
+"ex": "I don't eat pork.",
+"m": {
+"tr": "domuz eti",
+"es": "cerdo (carne)",
+"pt": "carne de porco",
+"de": "Schweinefleisch",
+"ru": "свинина",
+"uk": "свинина"
+},
+"d": {
+"tr": "Domuzdan elde edilen et.",
+"es": "Carne de cerdo.",
+"pt": "Carne que vem do porco.",
+"de": "Fleisch vom Schwein.",
+"ru": "Мясо свиньи.",
+"uk": "М'ясо свині."
+},
+"e": "🥓",
+"c": "food"
+},
+{
+"id": "b1-positive",
+"w": "positive",
+"ipa": "ˈpɑz.ə.tɪv",
+"pos": "adj",
+"lvl": "B1",
+"def": "Hopeful, or good.",
+"ex": "Try to stay positive.",
+"m": {
+"tr": "olumlu",
+"es": "positivo",
+"pt": "positivo",
+"de": "positiv",
+"ru": "позитивный",
+"uk": "позитивний"
+},
+"d": {
+"tr": "Umutlu ya da iyi.",
+"es": "Optimista o bueno.",
+"pt": "Otimista ou bom.",
+"de": "Zuversichtlich.",
+"ru": "Настроенный на лучшее.",
+"uk": "Налаштований на краще."
+},
+"e": "➕",
+"c": "feelings"
+},
+{
+"id": "b1-possess",
+"w": "possess",
+"ipa": "pəˈzɛs",
+"pos": "v",
+"lvl": "B1",
+"def": "To own or have.",
+"ex": "He possesses great talent.",
+"m": {
+"tr": "sahip olmak",
+"es": "poseer",
+"pt": "possuir",
+"de": "besitzen",
+"ru": "обладать",
+"uk": "володіти"
+},
+"d": {
+"tr": "Bir şeye sahip olmak.",
+"es": "Ser dueño de algo.",
+"pt": "Ser dono de algo.",
+"de": "Eigentümer sein.",
+"ru": "Иметь в собственности.",
+"uk": "Мати у власності."
+},
+"e": "👜",
+"c": "personal"
+},
+{
+"id": "b1-possession",
+"w": "possession",
+"ipa": "pəˈzɛʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "Something you own.",
+"ex": "Keep your possessions safe.",
+"m": {
+"tr": "eşya, mülk",
+"es": "pertenencia",
+"pt": "pertence",
+"de": "Besitz",
+"ru": "имущество, вещь",
+"uk": "майно, річ"
+},
+"d": {
+"tr": "Sahip olduğun bir şey.",
+"es": "Algo que tienes.",
+"pt": "Algo que tens.",
+"de": "Etwas, das man besitzt.",
+"ru": "То, чем владеешь.",
+"uk": "Те, чим володієш."
+},
+"e": "🎒",
+"c": "personal"
+},
+{
+"id": "b1-possibility",
+"w": "possibility",
+"ipa": "ˌpɑs.əˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "Something that might happen.",
+"ex": "There's a possibility of rain.",
+"m": {
+"tr": "olasılık",
+"es": "posibilidad",
+"pt": "possibilidade",
+"de": "Möglichkeit",
+"ru": "вероятность",
+"uk": "ймовірність"
+},
+"d": {
+"tr": "Olabilecek bir şey.",
+"es": "Algo que puede pasar.",
+"pt": "Algo que pode acontecer.",
+"de": "Etwas, das sein kann.",
+"ru": "То, что может случиться.",
+"uk": "Те, що може статися."
+},
+"e": "🎲",
+"c": "thinking"
+},
+{
+"id": "b1-pot",
+"w": "pot",
+"ipa": "pɑt",
+"pos": "n",
+"lvl": "B1",
+"def": "A deep round container for cooking or plants.",
+"ex": "Cook the rice in a big pot.",
+"m": {
+"tr": "tencere, saksı",
+"es": "olla, maceta",
+"pt": "panela, vaso",
+"de": "Topf",
+"ru": "кастрюля, горшок",
+"uk": "каструля, горщик"
+},
+"d": {
+"tr": "Yemek ya da bitki için derin kap.",
+"es": "Recipiente hondo para cocinar o plantas.",
+"pt": "Recipiente fundo para cozinhar ou plantas.",
+"de": "Tiefer Behälter zum Kochen.",
+"ru": "Глубокая посуда для варки.",
+"uk": "Глибокий посуд для варіння."
+},
+"e": "🍲",
+"c": "home"
+},
+{
+"id": "b1-pound",
+"w": "pound",
+"ipa": "paʊnd",
+"pos": "n",
+"lvl": "B1",
+"def": "Money in the UK, or a unit of weight.",
+"ex": "It costs ten pounds.",
+"m": {
+"tr": "sterlin, libre",
+"es": "libra",
+"pt": "libra",
+"de": "Pfund",
+"ru": "фунт",
+"uk": "фунт"
+},
+"d": {
+"tr": "İngiltere parası ya da ağırlık birimi.",
+"es": "Moneda del Reino Unido o peso.",
+"pt": "Moeda do Reino Unido ou peso.",
+"de": "Britisches Geld oder Gewicht.",
+"ru": "Валюта Британии или мера веса.",
+"uk": "Валюта Британії або міра ваги."
+},
+"e": "💷",
+"c": "shopping"
+},
+{
+"id": "b1-poverty",
+"w": "poverty",
+"ipa": "ˈpɑv.ər.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "Being very poor.",
+"ex": "Many families live in poverty.",
+"m": {
+"tr": "yoksulluk",
+"es": "pobreza",
+"pt": "pobreza",
+"de": "Armut",
+"ru": "бедность",
+"uk": "бідність"
+},
+"d": {
+"tr": "Çok fakir olma.",
+"es": "Estado de ser muy pobre.",
+"pt": "Estado de ser muito pobre.",
+"de": "Das Sehr-arm-Sein.",
+"ru": "Крайняя нужда.",
+"uk": "Крайня нужда."
+},
+"e": "🏚️",
+"c": "people"
+},
+{
+"id": "b1-powder",
+"w": "powder",
+"ipa": "ˈpaʊ.dər",
+"pos": "n",
+"lvl": "B1",
+"def": "A very fine dry substance.",
+"ex": "Add the milk powder.",
+"m": {
+"tr": "toz (madde)",
+"es": "polvo (sustancia)",
+"pt": "pó (substância)",
+"de": "Pulver",
+"ru": "порошок",
+"uk": "порошок"
+},
+"d": {
+"tr": "Çok ince kuru madde.",
+"es": "Sustancia seca muy fina.",
+"pt": "Substância seca muito fina.",
+"de": "Sehr feiner trockener Stoff.",
+"ru": "Очень мелкое сухое вещество.",
+"uk": "Дуже дрібна суха речовина."
+},
+"e": "🧂",
+"c": "home"
+},
+{
+"id": "b1-practical",
+"w": "practical",
+"ipa": "ˈpræk.tɪ.kəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Useful and sensible.",
+"ex": "These shoes are very practical.",
+"m": {
+"tr": "pratik",
+"es": "práctico (útil)",
+"pt": "prático (útil)",
+"de": "praktisch (sinnvoll)",
+"ru": "практичный",
+"uk": "практичний"
+},
+"d": {
+"tr": "Faydalı ve mantıklı.",
+"es": "Útil y sensato.",
+"pt": "Útil e sensato.",
+"de": "Nützlich und vernünftig.",
+"ru": "Полезный и разумный.",
+"uk": "Корисний і розумний."
+},
+"e": "🛠️",
+"c": "describing"
+},
+{
+"id": "b1-praise",
+"w": "praise",
+"ipa": "preɪz",
+"pos": "v",
+"lvl": "B1",
+"def": "To say someone did something well.",
+"ex": "The teacher praised my work.",
+"m": {
+"tr": "övmek",
+"es": "elogiar",
+"pt": "elogiar",
+"de": "loben",
+"ru": "хвалить",
+"uk": "хвалити"
+},
+"d": {
+"tr": "Birinin iyi iş yaptığını söylemek.",
+"es": "Decir que alguien lo hizo bien.",
+"pt": "Dizer que alguém fez bem.",
+"de": "Gute Leistung anerkennen.",
+"ru": "Отмечать чьи-то успехи.",
+"uk": "Відзначати чиїсь успіхи."
+},
+"e": "👏",
+"c": "communication"
+},
+{
+"id": "b1-prayer",
+"w": "prayer",
+"ipa": "prɛr",
+"pos": "n",
+"lvl": "B1",
+"def": "Words you say to God.",
+"ex": "They said a prayer before dinner.",
+"m": {
+"tr": "dua",
+"es": "oración",
+"pt": "oração",
+"de": "Gebet",
+"ru": "молитва",
+"uk": "молитва"
+},
+"d": {
+"tr": "Tanrı'ya söylenen sözler.",
+"es": "Palabras dirigidas a Dios.",
+"pt": "Palavras dirigidas a Deus.",
+"de": "Worte an Gott.",
+"ru": "Слова к Богу.",
+"uk": "Слова до Бога."
+},
+"e": "🙏",
+"c": "people"
+},
+{
+"id": "b1-precious",
+"w": "precious",
+"ipa": "ˈprɛʃ.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very valuable.",
+"ex": "Time is precious.",
+"m": {
+"tr": "değerli (kıymetli)",
+"es": "precioso (valioso)",
+"pt": "precioso (valioso)",
+"de": "kostbar",
+"ru": "драгоценный",
+"uk": "дорогоцінний"
+},
+"d": {
+"tr": "Çok kıymetli.",
+"es": "De mucho valor.",
+"pt": "De muito valor.",
+"de": "Sehr wertvoll.",
+"ru": "Очень ценный.",
+"uk": "Дуже цінний."
+},
+"e": "💎",
+"c": "describing"
+},
+{
+"id": "b1-preference",
+"w": "preference",
+"ipa": "ˈprɛf.ər.əns",
+"pos": "n",
+"lvl": "B1",
+"def": "Liking one thing more than another.",
+"ex": "Do you have a preference?",
+"m": {
+"tr": "tercih",
+"es": "preferencia",
+"pt": "predileção",
+"de": "Vorliebe",
+"ru": "предпочтение",
+"uk": "перевага (вибір)"
+},
+"d": {
+"tr": "Bir şeyi diğerinden çok sevme.",
+"es": "Gustar más una cosa que otra.",
+"pt": "Gostar mais de uma coisa que de outra.",
+"de": "Etwas lieber mögen.",
+"ru": "Склонность к одному больше.",
+"uk": "Схильність до одного більше."
+},
+"e": "💗",
+"c": "thinking"
+},
+{
+"id": "b1-prefix",
+"w": "prefix",
+"ipa": "ˈpri.fɪks",
+"pos": "n",
+"lvl": "B1",
+"def": "Letters added at the start of a word, like \"un-\".",
+"ex": "\"Re-\" is a prefix.",
+"m": {
+"tr": "ön ek",
+"es": "prefijo",
+"pt": "prefixo",
+"de": "Vorsilbe",
+"ru": "приставка",
+"uk": "префікс"
+},
+"d": {
+"tr": "Kelimenin başına eklenen harfler.",
+"es": "Letras al inicio de una palabra.",
+"pt": "Letras no início de uma palavra.",
+"de": "Silbe am Wortanfang.",
+"ru": "Часть в начале слова.",
+"uk": "Частина на початку слова."
+},
+"e": "🔤",
+"c": "school"
+},
+{
+"id": "b1-pregnant",
+"w": "pregnant",
+"ipa": "ˈprɛɡ.nənt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Having a baby growing inside.",
+"ex": "She is six months pregnant.",
+"m": {
+"tr": "hamile",
+"es": "embarazada",
+"pt": "grávida",
+"de": "schwanger",
+"ru": "беременная",
+"uk": "вагітна"
+},
+"d": {
+"tr": "Karnında bebek büyüyen.",
+"es": "Que espera un bebé.",
+"pt": "Que espera um bebé.",
+"de": "Erwartet ein Baby.",
+"ru": "Ожидающая ребёнка.",
+"uk": "Що чекає дитину."
+},
+"e": "🤰",
+"c": "doctor"
+},
+{
+"id": "b1-prejudice",
+"w": "prejudice",
+"ipa": "ˈprɛdʒ.ə.dɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "An unfair opinion before knowing the facts.",
+"ex": "We must fight prejudice.",
+"m": {
+"tr": "önyargı",
+"es": "prejuicio",
+"pt": "preconceito",
+"de": "Vorurteil",
+"ru": "предрассудок",
+"uk": "упередження"
+},
+"d": {
+"tr": "Gerçekleri bilmeden haksız fikir.",
+"es": "Opinión injusta sin conocer los hechos.",
+"pt": "Opinião injusta sem conhecer os factos.",
+"de": "Unfaire Meinung ohne Fakten.",
+"ru": "Несправедливое мнение без фактов.",
+"uk": "Несправедлива думка без фактів."
+},
+"e": "🚫",
+"c": "people"
+},
+{
+"id": "b1-preparation",
+"w": "preparation",
+"ipa": "ˌprɛp.əˈreɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Getting ready.",
+"ex": "Preparation is the key to success.",
+"m": {
+"tr": "hazırlık",
+"es": "preparación",
+"pt": "preparação",
+"de": "Vorbereitung",
+"ru": "подготовка",
+"uk": "підготовка"
+},
+"d": {
+"tr": "Hazırlanma.",
+"es": "Acción de prepararse.",
+"pt": "Ação de se preparar.",
+"de": "Das Vorbereiten.",
+"ru": "Приготовление к чему-то.",
+"uk": "Приготування до чогось."
+},
+"e": "📋",
+"c": "goals"
+},
+{
+"id": "b1-prepared",
+"w": "prepared",
+"ipa": "prɪˈpɛrd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Ready.",
+"ex": "Are you prepared for the exam?",
+"m": {
+"tr": "hazırlıklı",
+"es": "preparado",
+"pt": "preparado",
+"de": "vorbereitet",
+"ru": "подготовленный",
+"uk": "підготовлений"
+},
+"d": {
+"tr": "Hazır.",
+"es": "Listo para algo.",
+"pt": "Pronto para algo.",
+"de": "Bereit.",
+"ru": "Готовый к чему-то.",
+"uk": "Готовий до чогось."
+},
+"e": "✅",
+"c": "goals"
+},
+{
+"id": "b1-preposition",
+"w": "preposition",
+"ipa": "ˌprɛp.əˈzɪʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A word like \"in\", \"on\" or \"under\".",
+"ex": "\"At\" is a preposition.",
+"m": {
+"tr": "edat",
+"es": "preposición",
+"pt": "preposição",
+"de": "Präposition",
+"ru": "предлог",
+"uk": "прийменник"
+},
+"d": {
+"tr": "\"In\", \"on\" gibi kelime.",
+"es": "Palabra como \"in\" u \"on\".",
+"pt": "Palavra como \"in\" ou \"on\".",
+"de": "Wort wie „in\" oder „auf\".",
+"ru": "Слово вроде «в», «на».",
+"uk": "Слово на кшталт «в», «на»."
+},
+"e": "🔤",
+"c": "school"
+},
+{
+"id": "b1-presence",
+"w": "presence",
+"ipa": "ˈprɛz.əns",
+"pos": "n",
+"lvl": "B1",
+"def": "Being in a place.",
+"ex": "Your presence is important.",
+"m": {
+"tr": "varlık, bulunma",
+"es": "presencia",
+"pt": "presença",
+"de": "Gegenwart (Dasein)",
+"ru": "присутствие",
+"uk": "присутність"
+},
+"d": {
+"tr": "Bir yerde bulunma.",
+"es": "Estar en un lugar.",
+"pt": "Estar num lugar.",
+"de": "Das Dasein.",
+"ru": "Нахождение где-то.",
+"uk": "Перебування десь."
+},
+"e": "🧍",
+"c": "people"
+},
+{
+"id": "b1-preserve",
+"w": "preserve",
+"ipa": "prɪˈzɜrv",
+"pos": "v",
+"lvl": "B1",
+"def": "To keep something safe or in good condition.",
+"ex": "We must preserve old buildings.",
+"m": {
+"tr": "korumak (muhafaza)",
+"es": "preservar",
+"pt": "preservar",
+"de": "bewahren",
+"ru": "сохранять",
+"uk": "зберігати (охороняти)"
+},
+"d": {
+"tr": "Bir şeyi güvende ya da iyi tutmak.",
+"es": "Mantener algo a salvo.",
+"pt": "Manter algo a salvo.",
+"de": "Etwas schützen und erhalten.",
+"ru": "Беречь от порчи.",
+"uk": "Берегти від псування."
+},
+"e": "🏺",
+"c": "nature"
+},
+{
+"id": "b1-president",
+"w": "president",
+"ipa": "ˈprɛz.ə.dənt",
+"pos": "n",
+"lvl": "B1",
+"def": "The leader of a country or company.",
+"ex": "The president gave a speech.",
+"m": {
+"tr": "cumhurbaşkanı, başkan",
+"es": "presidente",
+"pt": "presidente",
+"de": "Präsident",
+"ru": "президент",
+"uk": "президент"
+},
+"d": {
+"tr": "Bir ülkenin ya da şirketin lideri.",
+"es": "Líder de un país o empresa.",
+"pt": "Líder de um país ou empresa.",
+"de": "Leiter eines Landes.",
+"ru": "Глава страны или компании.",
+"uk": "Голова країни чи компанії."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b1-press",
+"w": "press",
+"ipa": "prɛs",
+"pos": "v",
+"lvl": "B1",
+"def": "To push something with your finger.",
+"ex": "Press the green button.",
+"m": {
+"tr": "basmak (düğme)",
+"es": "pulsar, apretar",
+"pt": "apertar (botão)",
+"de": "drücken (Knopf)",
+"ru": "нажимать",
+"uk": "натискати"
+},
+"d": {
+"tr": "Parmakla bir şeye bastırmak.",
+"es": "Empujar algo con el dedo.",
+"pt": "Empurrar algo com o dedo.",
+"de": "Mit dem Finger drücken.",
+"ru": "Давить пальцем.",
+"uk": "Тиснути пальцем."
+},
+"e": "👇",
+"c": "onlineSafety"
+},
+{
+"id": "b1-previous",
+"w": "previous",
+"ipa": "ˈpri.vi.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Coming before.",
+"ex": "I met her the previous day.",
+"m": {
+"tr": "önceki",
+"es": "anterior",
+"pt": "anterior",
+"de": "vorherig",
+"ru": "предыдущий",
+"uk": "попередній"
+},
+"d": {
+"tr": "Daha önce gelen.",
+"es": "Que va antes.",
+"pt": "Que vem antes.",
+"de": "Davor kommend.",
+"ru": "Шедший раньше.",
+"uk": "Що був раніше."
+},
+"e": "⏮️",
+"c": "time"
+},
+{
+"id": "b1-priest",
+"w": "priest",
+"ipa": "prist",
+"pos": "n",
+"lvl": "B1",
+"def": "A religious leader in a church.",
+"ex": "The priest blessed the couple.",
+"m": {
+"tr": "rahip",
+"es": "sacerdote",
+"pt": "padre (sacerdote)",
+"de": "Priester",
+"ru": "священник",
+"uk": "священник"
+},
+"d": {
+"tr": "Kilisedeki din önderi.",
+"es": "Líder religioso de una iglesia.",
+"pt": "Líder religioso de uma igreja.",
+"de": "Geistlicher in der Kirche.",
+"ru": "Служитель церкви.",
+"uk": "Служитель церкви."
+},
+"e": "⛪",
+"c": "people"
+},
+{
+"id": "b1-primary-school",
+"w": "primary school",
+"ipa": "ˈpraɪ.mɛr.i ˌskul",
+"pos": "n",
+"lvl": "B1",
+"def": "A school for children aged about 5 to 11.",
+"ex": "My son goes to primary school.",
+"m": {
+"tr": "ilkokul",
+"es": "escuela primaria",
+"pt": "escola primária",
+"de": "Grundschule",
+"ru": "начальная школа",
+"uk": "початкова школа"
+},
+"d": {
+"tr": "Yaklaşık 5-11 yaş çocuklar için okul.",
+"es": "Escuela para niños de 5 a 11 años.",
+"pt": "Escola para crianças dos 5 aos 11 anos.",
+"de": "Schule für 5- bis 11-Jährige.",
+"ru": "Школа для детей 5–11 лет.",
+"uk": "Школа для дітей 5–11 років."
+},
+"e": "🏫",
+"c": "atSchool"
+},
+{
+"id": "b1-primitive",
+"w": "primitive",
+"ipa": "ˈprɪm.ə.tɪv",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very simple and old.",
+"ex": "They lived in primitive houses.",
+"m": {
+"tr": "ilkel",
+"es": "primitivo",
+"pt": "primitivo",
+"de": "primitiv",
+"ru": "первобытный, примитивный",
+"uk": "первісний, примітивний"
+},
+"d": {
+"tr": "Çok basit ve eski.",
+"es": "Muy simple y antiguo.",
+"pt": "Muito simples e antigo.",
+"de": "Sehr einfach und alt.",
+"ru": "Очень простой и древний.",
+"uk": "Дуже простий і давній."
+},
+"e": "🪨",
+"c": "describing"
+},
+{
+"id": "b1-prince",
+"w": "prince",
+"ipa": "prɪns",
+"pos": "n",
+"lvl": "B1",
+"def": "The son of a king or queen.",
+"ex": "The prince lives in a castle.",
+"m": {
+"tr": "prens",
+"es": "príncipe",
+"pt": "príncipe",
+"de": "Prinz",
+"ru": "принц",
+"uk": "принц"
+},
+"d": {
+"tr": "Kral ya da kraliçenin oğlu.",
+"es": "Hijo de un rey.",
+"pt": "Filho de um rei.",
+"de": "Sohn eines Königs.",
+"ru": "Сын короля.",
+"uk": "Син короля."
+},
+"e": "🤴",
+"c": "people"
+},
+{
+"id": "b1-principle",
+"w": "principle",
+"ipa": "ˈprɪn.sə.pəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A basic rule or belief.",
+"ex": "It's against my principles.",
+"m": {
+"tr": "ilke",
+"es": "principio",
+"pt": "princípio",
+"de": "Prinzip",
+"ru": "принцип",
+"uk": "принцип"
+},
+"d": {
+"tr": "Temel kural ya da inanç.",
+"es": "Regla o creencia básica.",
+"pt": "Regra ou crença básica.",
+"de": "Grundregel.",
+"ru": "Основное правило.",
+"uk": "Основне правило."
+},
+"e": "📏",
+"c": "thinking"
+},
+{
+"id": "b1-prison",
+"w": "prison",
+"ipa": "ˈprɪz.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A building where criminals are kept.",
+"ex": "He spent two years in prison.",
+"m": {
+"tr": "hapishane",
+"es": "cárcel",
+"pt": "prisão",
+"de": "Gefängnis",
+"ru": "тюрьма",
+"uk": "в'язниця"
+},
+"d": {
+"tr": "Suçluların tutulduğu bina.",
+"es": "Edificio donde se encierra a criminales.",
+"pt": "Edifício onde se fecham criminosos.",
+"de": "Gebäude für Verbrecher.",
+"ru": "Здание для преступников.",
+"uk": "Будівля для злочинців."
+},
+"e": "⛓️",
+"c": "emergency"
+},
+{
+"id": "b1-prisoner",
+"w": "prisoner",
+"ipa": "ˈprɪz.ə.nər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person in prison.",
+"ex": "The prisoner escaped.",
+"m": {
+"tr": "mahkum",
+"es": "prisionero",
+"pt": "prisioneiro",
+"de": "Gefangener",
+"ru": "заключённый",
+"uk": "в'язень"
+},
+"d": {
+"tr": "Hapisteki kişi.",
+"es": "Persona en la cárcel.",
+"pt": "Pessoa na prisão.",
+"de": "Person im Gefängnis.",
+"ru": "Человек в тюрьме.",
+"uk": "Людина у в'язниці."
+},
+"e": "🧑‍⚖️",
+"c": "emergency"
+},
+{
+"id": "b1-prize",
+"w": "prize",
+"ipa": "praɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "Something you win.",
+"ex": "She won first prize.",
+"m": {
+"tr": "ödül (yarışma)",
+"es": "premio (concurso)",
+"pt": "prêmio (concurso)",
+"de": "Preis (Gewinn)",
+"ru": "приз",
+"uk": "приз"
+},
+"d": {
+"tr": "Kazandığın bir şey.",
+"es": "Lo que ganas en un concurso.",
+"pt": "O que ganhas num concurso.",
+"de": "Was man gewinnt.",
+"ru": "То, что выигрываешь.",
+"uk": "Те, що виграєш."
+},
+"e": "🏅",
+"c": "sports"
+},
+{
+"id": "b1-process",
+"w": "process",
+"ipa": "ˈprɑs.ɛs",
+"pos": "n",
+"lvl": "B1",
+"def": "A series of steps to do something.",
+"ex": "Applying for a visa is a long process.",
+"m": {
+"tr": "süreç",
+"es": "proceso",
+"pt": "processo",
+"de": "Prozess, Verfahren",
+"ru": "процесс",
+"uk": "процес"
+},
+"d": {
+"tr": "Bir şeyi yapmak için adımlar dizisi.",
+"es": "Serie de pasos para hacer algo.",
+"pt": "Série de passos para fazer algo.",
+"de": "Abfolge von Schritten.",
+"ru": "Последовательность шагов.",
+"uk": "Послідовність кроків."
+},
+"e": "⚙️",
+"c": "work"
+},
+{
+"id": "b1-producer",
+"w": "producer",
+"ipa": "prəˈdu.sər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person or company that makes products or films.",
+"ex": "He is a music producer.",
+"m": {
+"tr": "yapımcı, üretici",
+"es": "productor",
+"pt": "produtor",
+"de": "Produzent",
+"ru": "продюсер, производитель",
+"uk": "продюсер, виробник"
+},
+"d": {
+"tr": "Ürün ya da film yapan kişi veya şirket.",
+"es": "Quien fabrica productos o hace películas.",
+"pt": "Quem fabrica produtos ou faz filmes.",
+"de": "Wer Produkte oder Filme macht.",
+"ru": "Тот, кто выпускает товар или фильм.",
+"uk": "Той, хто випускає товар чи фільм."
+},
+"e": "🎬",
+"c": "work"
+},
+{
+"id": "b1-productive",
+"w": "productive",
+"ipa": "prəˈdʌk.tɪv",
+"pos": "adj",
+"lvl": "B1",
+"def": "Doing or making a lot.",
+"ex": "I had a productive day.",
+"m": {
+"tr": "verimli",
+"es": "productivo",
+"pt": "produtivo",
+"de": "produktiv",
+"ru": "продуктивный",
+"uk": "продуктивний"
+},
+"d": {
+"tr": "Çok iş yapan ya da üreten.",
+"es": "Que hace o produce mucho.",
+"pt": "Que faz ou produz muito.",
+"de": "Schafft viel.",
+"ru": "Делающий много.",
+"uk": "Що робить багато."
+},
+"e": "📈",
+"c": "goals"
+},
+{
+"id": "b1-profession",
+"w": "profession",
+"ipa": "prəˈfɛʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A job that needs special training.",
+"ex": "Teaching is a great profession.",
+"m": {
+"tr": "meslek (uzmanlık)",
+"es": "profesión (titulada)",
+"pt": "profissão (qualificada)",
+"de": "Beruf (mit Ausbildung)",
+"ru": "профессия",
+"uk": "професія"
+},
+"d": {
+"tr": "Özel eğitim gerektiren iş.",
+"es": "Trabajo que requiere formación.",
+"pt": "Trabalho que requer formação.",
+"de": "Beruf mit Ausbildung.",
+"ru": "Работа, требующая обучения.",
+"uk": "Робота, що потребує навчання."
+},
+"e": "👩‍⚕️",
+"c": "jobs"
+},
+{
+"id": "b1-professor",
+"w": "professor",
+"ipa": "prəˈfɛs.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A teacher at a university.",
+"ex": "My professor is very helpful.",
+"m": {
+"tr": "profesör",
+"es": "catedrático, profesor",
+"pt": "professor (universidade)",
+"de": "Professor",
+"ru": "профессор",
+"uk": "професор"
+},
+"d": {
+"tr": "Üniversitede öğretmen.",
+"es": "Docente de universidad.",
+"pt": "Docente universitário.",
+"de": "Lehrer an der Uni.",
+"ru": "Преподаватель вуза.",
+"uk": "Викладач університету."
+},
+"e": "👨‍🏫",
+"c": "jobs"
+},
+{
+"id": "b1-promote",
+"w": "promote",
+"ipa": "prəˈmoʊt",
+"pos": "v",
+"lvl": "B1",
+"def": "To give someone a better job, or to advertise.",
+"ex": "She was promoted to manager.",
+"m": {
+"tr": "terfi ettirmek, tanıtmak",
+"es": "ascender, promocionar",
+"pt": "promover",
+"de": "befördern, bewerben",
+"ru": "повышать в должности, продвигать",
+"uk": "підвищувати, просувати"
+},
+"d": {
+"tr": "Birini yükseltmek ya da tanıtmak.",
+"es": "Dar un puesto mejor o anunciar.",
+"pt": "Dar um cargo melhor ou anunciar.",
+"de": "Höher stellen oder werben.",
+"ru": "Повышать или рекламировать.",
+"uk": "Підвищувати або рекламувати."
+},
+"e": "📣",
+"c": "work"
+},
+{
+"id": "b1-pronoun",
+"w": "pronoun",
+"ipa": "ˈproʊ.naʊn",
+"pos": "n",
+"lvl": "B1",
+"def": "A word like \"he\", \"she\" or \"it\".",
+"ex": "\"They\" is a pronoun.",
+"m": {
+"tr": "zamir",
+"es": "pronombre",
+"pt": "pronome",
+"de": "Pronomen",
+"ru": "местоимение",
+"uk": "займенник"
+},
+"d": {
+"tr": "\"He\", \"she\" gibi kelime.",
+"es": "Palabra como \"he\" o \"she\".",
+"pt": "Palavra como \"he\" ou \"she\".",
+"de": "Wort wie „er\" oder „sie\".",
+"ru": "Слово вроде «он», «она».",
+"uk": "Слово на кшталт «він», «вона»."
+},
+"e": "🔤",
+"c": "school"
+},
+{
+"id": "b1-proof",
+"w": "proof",
+"ipa": "pruf",
+"pos": "n",
+"lvl": "B1",
+"def": "Facts that show something is true.",
+"ex": "Do you have proof?",
+"m": {
+"tr": "kanıt",
+"es": "prueba",
+"pt": "prova",
+"de": "Beweis",
+"ru": "доказательство",
+"uk": "доказ"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğunu gösteren bilgiler.",
+"es": "Hechos que muestran que algo es cierto.",
+"pt": "Factos que mostram que algo é verdade.",
+"de": "Fakten als Beweis.",
+"ru": "Факты, подтверждающие истину.",
+"uk": "Факти, що підтверджують істину."
+},
+"e": "🧾",
+"c": "thinking"
+},
+{
+"id": "b1-properly",
+"w": "properly",
+"ipa": "ˈprɑp.ər.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "Correctly.",
+"ex": "Close the door properly.",
+"m": {
+"tr": "düzgünce",
+"es": "bien, correctamente",
+"pt": "devidamente",
+"de": "richtig (ordentlich)",
+"ru": "как следует",
+"uk": "як слід"
+},
+"d": {
+"tr": "Doğru biçimde.",
+"es": "De la forma adecuada.",
+"pt": "Da forma adequada.",
+"de": "Wie es sich gehört.",
+"ru": "Надлежащим образом.",
+"uk": "Належним чином."
+},
+"e": "👍",
+"c": "describing"
+},
+{
+"id": "b1-proposal",
+"w": "proposal",
+"ipa": "prəˈpoʊ.zəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A plan or suggestion, or asking someone to marry you.",
+"ex": "They accepted our proposal.",
+"m": {
+"tr": "teklif, öneri",
+"es": "propuesta",
+"pt": "proposta",
+"de": "Vorschlag, Antrag",
+"ru": "предложение (план)",
+"uk": "пропозиція (план)"
+},
+"d": {
+"tr": "Bir plan, öneri ya da evlilik teklifi.",
+"es": "Plan sugerido o petición de matrimonio.",
+"pt": "Plano sugerido ou pedido de casamento.",
+"de": "Plan oder Heiratsantrag.",
+"ru": "План или предложение руки.",
+"uk": "План або освідчення."
+},
+"e": "💍",
+"c": "work"
+},
+{
+"id": "b1-propose",
+"w": "propose",
+"ipa": "prəˈpoʊz",
+"pos": "v",
+"lvl": "B1",
+"def": "To suggest a plan, or ask someone to marry you.",
+"ex": "He proposed to her in Paris.",
+"m": {
+"tr": "önermek, evlenme teklif etmek",
+"es": "proponer",
+"pt": "propor",
+"de": "vorschlagen, einen Antrag machen",
+"ru": "выдвигать, делать предложение",
+"uk": "висувати, освідчуватися"
+},
+"d": {
+"tr": "Bir plan önermek ya da evlilik teklif etmek.",
+"es": "Sugerir un plan o pedir matrimonio.",
+"pt": "Sugerir um plano ou pedir em casamento.",
+"de": "Etwas vorschlagen.",
+"ru": "Выдвигать план.",
+"uk": "Висувати план."
+},
+"e": "🗣️",
+"c": "work"
+},
+{
+"id": "b1-protect",
+"w": "protect",
+"ipa": "prəˈtɛkt",
+"pos": "v",
+"lvl": "B1",
+"def": "To keep safe from harm.",
+"ex": "Sunscreen protects your skin.",
+"m": {
+"tr": "korumak",
+"es": "proteger",
+"pt": "proteger",
+"de": "schützen",
+"ru": "защищать (от вреда)",
+"uk": "захищати (від шкоди)"
+},
+"d": {
+"tr": "Zarardan korumak.",
+"es": "Mantener a salvo del daño.",
+"pt": "Manter a salvo do dano.",
+"de": "Vor Schaden bewahren.",
+"ru": "Оберегать от вреда.",
+"uk": "Оберігати від шкоди."
+},
+"e": "🛡️",
+"c": "emergency"
+},
+{
+"id": "b1-protection",
+"w": "protection",
+"ipa": "prəˈtɛk.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Keeping safe.",
+"ex": "Wear a helmet for protection.",
+"m": {
+"tr": "koruma",
+"es": "protección",
+"pt": "proteção",
+"de": "Schutz",
+"ru": "защита",
+"uk": "захист"
+},
+"d": {
+"tr": "Güvende tutma.",
+"es": "Acción de mantener a salvo.",
+"pt": "Ação de manter a salvo.",
+"de": "Das Schützen.",
+"ru": "Сбережение от вреда.",
+"uk": "Збереження від шкоди."
+},
+"e": "☂️",
+"c": "emergency"
+},
+{
+"id": "b1-protest",
+"w": "protest",
+"ipa": "ˈproʊ.tɛst",
+"pos": "n",
+"lvl": "B1",
+"def": "When people show they disagree, often in public.",
+"ex": "There was a protest in the square.",
+"m": {
+"tr": "protesto",
+"es": "protesta",
+"pt": "protesto",
+"de": "Protest",
+"ru": "протест",
+"uk": "протест"
+},
+"d": {
+"tr": "İnsanların karşı olduklarını göstermesi.",
+"es": "Cuando la gente muestra desacuerdo.",
+"pt": "Quando as pessoas mostram desacordo.",
+"de": "Öffentlicher Widerspruch.",
+"ru": "Публичное несогласие.",
+"uk": "Публічна незгода."
+},
+"e": "📢",
+"c": "townServices"
+},
+{
+"id": "b1-prove",
+"w": "prove",
+"ipa": "pruv",
+"pos": "v",
+"lvl": "B1",
+"def": "To show something is true.",
+"ex": "Can you prove it?",
+"m": {
+"tr": "kanıtlamak",
+"es": "demostrar (probar)",
+"pt": "provar",
+"de": "beweisen",
+"ru": "доказывать",
+"uk": "доводити"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğunu göstermek.",
+"es": "Mostrar que algo es cierto.",
+"pt": "Mostrar que algo é verdade.",
+"de": "Zeigen, dass es stimmt.",
+"ru": "Показывать истинность.",
+"uk": "Показувати істинність."
+},
+"e": "🧾",
+"c": "thinking"
+},
+{
+"id": "b1-proverb",
+"w": "proverb",
+"ipa": "ˈprɑv.ɜrb",
+"pos": "n",
+"lvl": "B1",
+"def": "A short well-known saying with advice.",
+"ex": "\"Practice makes perfect\" is a proverb.",
+"m": {
+"tr": "atasözü",
+"es": "refrán",
+"pt": "provérbio",
+"de": "Sprichwort",
+"ru": "пословица",
+"uk": "прислів'я"
+},
+"d": {
+"tr": "Öğüt veren kısa, bilinen söz.",
+"es": "Dicho corto y conocido con consejo.",
+"pt": "Ditado curto e conhecido com conselho.",
+"de": "Bekannter Spruch mit Rat.",
+"ru": "Известное короткое изречение.",
+"uk": "Відомий короткий вислів."
+},
+"e": "📜",
+"c": "communication"
+},
+{
+"id": "b1-psychological",
+"w": "psychological",
+"ipa": "ˌsaɪ.kəˈlɑdʒ.ɪ.kəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "About the mind.",
+"ex": "Stress has psychological effects.",
+"m": {
+"tr": "psikolojik",
+"es": "psicológico",
+"pt": "psicológico",
+"de": "psychologisch",
+"ru": "психологический",
+"uk": "психологічний"
+},
+"d": {
+"tr": "Zihinle ilgili.",
+"es": "Relacionado con la mente.",
+"pt": "Relacionado com a mente.",
+"de": "Die Psyche betreffend.",
+"ru": "Относящийся к психике.",
+"uk": "Що стосується психіки."
+},
+"e": "🧠",
+"c": "health"
+},
+{
+"id": "b1-publicly",
+"w": "publicly",
+"ipa": "ˈpʌb.lɪk.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "In front of other people.",
+"ex": "He apologized publicly.",
+"m": {
+"tr": "açıkça, alenen",
+"es": "públicamente",
+"pt": "publicamente",
+"de": "öffentlich (Adverb)",
+"ru": "публично",
+"uk": "публічно"
+},
+"d": {
+"tr": "Başkalarının önünde.",
+"es": "Delante de otras personas.",
+"pt": "À frente de outras pessoas.",
+"de": "Vor anderen Menschen.",
+"ru": "На людях.",
+"uk": "На людях."
+},
+"e": "📢",
+"c": "communication"
+},
+{
+"id": "b1-publisher",
+"w": "publisher",
+"ipa": "ˈpʌb.lɪ.ʃər",
+"pos": "n",
+"lvl": "B1",
+"def": "A company that makes books or magazines.",
+"ex": "She sent her book to a publisher.",
+"m": {
+"tr": "yayıncı",
+"es": "editorial",
+"pt": "editora",
+"de": "Verlag",
+"ru": "издательство",
+"uk": "видавництво"
+},
+"d": {
+"tr": "Kitap ya da dergi yapan şirket.",
+"es": "Empresa que publica libros.",
+"pt": "Empresa que publica livros.",
+"de": "Firma, die Bücher macht.",
+"ru": "Компания, выпускающая книги.",
+"uk": "Компанія, що випускає книжки."
+},
+"e": "📚",
+"c": "work"
 }
 ]
