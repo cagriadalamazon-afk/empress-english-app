@@ -31939,5 +31939,1733 @@
 },
 "e": "🍞",
 "c": "food"
+},
+{
+"id": "b1-locate",
+"w": "locate",
+"ipa": "loʊˈkeɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "To find where something is.",
+"ex": "I can't locate the hotel on the map.",
+"m": {
+"tr": "yerini bulmak",
+"es": "localizar",
+"pt": "localizar",
+"de": "ausfindig machen",
+"ru": "находить (местоположение)",
+"uk": "знаходити (розташування)"
+},
+"d": {
+"tr": "Bir şeyin nerede olduğunu bulmak.",
+"es": "Encontrar dónde está algo.",
+"pt": "Encontrar onde está algo.",
+"de": "Herausfinden, wo etwas ist.",
+"ru": "Определять, где что-то.",
+"uk": "Визначати, де щось."
+},
+"e": "📍",
+"c": "travel"
+},
+{
+"id": "b1-location",
+"w": "location",
+"ipa": "loʊˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A place.",
+"ex": "The hotel has a great location.",
+"m": {
+"tr": "konum",
+"es": "ubicación",
+"pt": "localização",
+"de": "Lage, Standort",
+"ru": "местоположение",
+"uk": "розташування"
+},
+"d": {
+"tr": "Bir yer.",
+"es": "Sitio donde está algo.",
+"pt": "Sítio onde está algo.",
+"de": "Ort, an dem etwas ist.",
+"ru": "Место, где что-то находится.",
+"uk": "Місце, де щось розташоване."
+},
+"e": "🗺️",
+"c": "travel"
+},
+{
+"id": "b1-lodge",
+"w": "lodge",
+"ipa": "lɑdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "A small house in the country for holidays.",
+"ex": "We stayed at a ski lodge.",
+"m": {
+"tr": "dağ evi, pansiyon",
+"es": "albergue, refugio",
+"pt": "chalé, pousada",
+"de": "Hütte (Ferien)",
+"ru": "домик (на отдыхе)",
+"uk": "будиночок (для відпочинку)"
+},
+"d": {
+"tr": "Tatil için kırsaldaki küçük ev.",
+"es": "Casa en el campo para vacaciones.",
+"pt": "Casa no campo para férias.",
+"de": "Ferienhaus auf dem Land.",
+"ru": "Загородный домик для отдыха.",
+"uk": "Заміський будиночок для відпочинку."
+},
+"e": "🏕️",
+"c": "travel"
+},
+{
+"id": "b1-logic",
+"w": "logic",
+"ipa": "ˈlɑdʒ.ɪk",
+"pos": "n",
+"lvl": "B1",
+"def": "Clear and reasonable thinking.",
+"ex": "There's no logic in his plan.",
+"m": {
+"tr": "mantık",
+"es": "lógica",
+"pt": "lógica",
+"de": "Logik",
+"ru": "логика",
+"uk": "логіка"
+},
+"d": {
+"tr": "Açık ve makul düşünme.",
+"es": "Pensamiento claro y razonable.",
+"pt": "Pensamento claro e razoável.",
+"de": "Klares, vernünftiges Denken.",
+"ru": "Ясное разумное мышление.",
+"uk": "Ясне розумне мислення."
+},
+"e": "🧠",
+"c": "thinking"
+},
+{
+"id": "b1-loss",
+"w": "loss",
+"ipa": "lɔs",
+"pos": "n",
+"lvl": "B1",
+"def": "Losing something.",
+"ex": "The company had a big loss.",
+"m": {
+"tr": "kayıp, zarar",
+"es": "pérdida",
+"pt": "perda",
+"de": "Verlust",
+"ru": "потеря, убыток",
+"uk": "втрата, збиток"
+},
+"d": {
+"tr": "Bir şeyi kaybetme.",
+"es": "Hecho de perder algo.",
+"pt": "Facto de perder algo.",
+"de": "Das Verlieren.",
+"ru": "Утрата чего-то.",
+"uk": "Втрата чогось."
+},
+"e": "📉",
+"c": "problems"
+},
+{
+"id": "b1-lottery",
+"w": "lottery",
+"ipa": "ˈlɑt.ə.ri",
+"pos": "n",
+"lvl": "B1",
+"def": "A game where you buy tickets to win money.",
+"ex": "He won the lottery!",
+"m": {
+"tr": "piyango",
+"es": "lotería",
+"pt": "loteria",
+"de": "Lotterie",
+"ru": "лотерея",
+"uk": "лотерея"
+},
+"d": {
+"tr": "Para kazanmak için bilet alınan oyun.",
+"es": "Juego de billetes para ganar dinero.",
+"pt": "Jogo de bilhetes para ganhar dinheiro.",
+"de": "Spiel mit Losen um Geld.",
+"ru": "Игра с билетами на выигрыш.",
+"uk": "Гра з квитками на виграш."
+},
+"e": "🎟️",
+"c": "hobbies"
+},
+{
+"id": "b1-loud",
+"w": "loud",
+"ipa": "laʊd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Making a lot of noise.",
+"ex": "The music is too loud.",
+"m": {
+"tr": "yüksek sesli",
+"es": "alto (volumen)",
+"pt": "alto (volume)",
+"de": "laut (Lautstärke)",
+"ru": "громкий",
+"uk": "гучний"
+},
+"d": {
+"tr": "Çok ses çıkaran.",
+"es": "Con mucho volumen.",
+"pt": "Com muito volume.",
+"de": "Mit großer Lautstärke.",
+"ru": "С большой громкостью.",
+"uk": "З великою гучністю."
+},
+"e": "🔊",
+"c": "describing"
+},
+{
+"id": "b1-loudspeaker",
+"w": "loudspeaker",
+"ipa": "ˈlaʊdˌspi.kər",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine that makes sounds louder.",
+"ex": "They called his name over the loudspeaker.",
+"m": {
+"tr": "hoparlör (anons)",
+"es": "megafonía",
+"pt": "alto-falante (anúncios)",
+"de": "Lautsprecher (Durchsage)",
+"ru": "громкоговоритель",
+"uk": "гучномовець"
+},
+"d": {
+"tr": "Sesleri yükselten alet.",
+"es": "Aparato que sube el volumen.",
+"pt": "Aparelho que aumenta o som.",
+"de": "Gerät, das Töne lauter macht.",
+"ru": "Устройство для громкого звука.",
+"uk": "Пристрій для гучного звуку."
+},
+"e": "📢",
+"c": "publicTransport"
+},
+{
+"id": "b1-loyalty",
+"w": "loyalty",
+"ipa": "ˈlɔɪ.əl.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "Being loyal.",
+"ex": "Dogs are famous for their loyalty.",
+"m": {
+"tr": "sadakat",
+"es": "lealtad",
+"pt": "lealdade",
+"de": "Treue",
+"ru": "верность",
+"uk": "вірність"
+},
+"d": {
+"tr": "Sadık olma.",
+"es": "Cualidad de ser leal.",
+"pt": "Qualidade de ser leal.",
+"de": "Das Treusein.",
+"ru": "Преданность.",
+"uk": "Відданість."
+},
+"e": "🤞",
+"c": "people"
+},
+{
+"id": "b1-luxury",
+"w": "luxury",
+"ipa": "ˈlʌk.ʃə.ri",
+"pos": "n",
+"lvl": "B1",
+"def": "Great comfort that costs a lot.",
+"ex": "They stayed in a luxury hotel.",
+"m": {
+"tr": "lüks",
+"es": "lujo",
+"pt": "luxo",
+"de": "Luxus",
+"ru": "роскошь",
+"uk": "розкіш"
+},
+"d": {
+"tr": "Çok pahalı büyük rahatlık.",
+"es": "Gran comodidad muy cara.",
+"pt": "Grande conforto muito caro.",
+"de": "Großer, teurer Komfort.",
+"ru": "Дорогой комфорт.",
+"uk": "Дорогий комфорт."
+},
+"e": "💎",
+"c": "travel"
+},
+{
+"id": "b1-magical",
+"w": "magical",
+"ipa": "ˈmædʒ.ɪ.kəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Special and wonderful, or using magic.",
+"ex": "It was a magical evening.",
+"m": {
+"tr": "büyülü",
+"es": "mágico",
+"pt": "mágico",
+"de": "magisch",
+"ru": "волшебный",
+"uk": "чарівний (магічний)"
+},
+"d": {
+"tr": "Özel ve harika ya da sihirli.",
+"es": "Especial y maravilloso.",
+"pt": "Especial e maravilhoso.",
+"de": "Wunderbar besonders.",
+"ru": "Сказочно прекрасный.",
+"uk": "Казково прекрасний."
+},
+"e": "✨",
+"c": "describing"
+},
+{
+"id": "b1-magician",
+"w": "magician",
+"ipa": "məˈdʒɪʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who does magic tricks.",
+"ex": "The magician pulled a rabbit from a hat.",
+"m": {
+"tr": "sihirbaz",
+"es": "mago",
+"pt": "mágico (pessoa)",
+"de": "Zauberer",
+"ru": "фокусник",
+"uk": "фокусник"
+},
+"d": {
+"tr": "Sihirbazlık numaraları yapan kişi.",
+"es": "Persona que hace trucos de magia.",
+"pt": "Pessoa que faz truques de magia.",
+"de": "Wer Zaubertricks macht.",
+"ru": "Тот, кто показывает фокусы.",
+"uk": "Той, хто показує фокуси."
+},
+"e": "🎩",
+"c": "hobbies"
+},
+{
+"id": "b1-magnificent",
+"w": "magnificent",
+"ipa": "mæɡˈnɪf.ə.sənt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very beautiful and impressive.",
+"ex": "The palace is magnificent.",
+"m": {
+"tr": "görkemli",
+"es": "magnífico",
+"pt": "magnífico",
+"de": "prächtig",
+"ru": "великолепный (величественный)",
+"uk": "величний"
+},
+"d": {
+"tr": "Çok güzel ve etkileyici.",
+"es": "Bellísimo e impresionante.",
+"pt": "Belíssimo e impressionante.",
+"de": "Sehr schön und beeindruckend.",
+"ru": "Величественно прекрасный.",
+"uk": "Величезно прекрасний."
+},
+"e": "🏰",
+"c": "describing"
+},
+{
+"id": "b1-mailbox",
+"w": "mailbox",
+"ipa": "ˈmeɪl.bɑks",
+"pos": "n",
+"lvl": "B1",
+"def": "A box for letters.",
+"ex": "Check the mailbox.",
+"m": {
+"tr": "posta kutusu",
+"es": "buzón",
+"pt": "caixa de correio",
+"de": "Briefkasten",
+"ru": "почтовый ящик",
+"uk": "поштова скринька"
+},
+"d": {
+"tr": "Mektuplar için kutu.",
+"es": "Caja para cartas.",
+"pt": "Caixa para cartas.",
+"de": "Kasten für Briefe.",
+"ru": "Ящик для писем.",
+"uk": "Скринька для листів."
+},
+"e": "📬",
+"c": "apartment"
+},
+{
+"id": "b1-main",
+"w": "main",
+"ipa": "meɪn",
+"pos": "adj",
+"lvl": "B1",
+"def": "Most important.",
+"ex": "This is the main road.",
+"m": {
+"tr": "ana, başlıca",
+"es": "principal",
+"pt": "principal",
+"de": "Haupt-",
+"ru": "главный",
+"uk": "головний"
+},
+"d": {
+"tr": "En önemli olan.",
+"es": "El más importante.",
+"pt": "O mais importante.",
+"de": "Am wichtigsten.",
+"ru": "Самый важный.",
+"uk": "Найважливіший."
+},
+"e": "⭐",
+"c": "describing"
+},
+{
+"id": "b1-maintain",
+"w": "maintain",
+"ipa": "meɪnˈteɪn",
+"pos": "v",
+"lvl": "B1",
+"def": "To keep something in good condition.",
+"ex": "The landlord maintains the building.",
+"m": {
+"tr": "bakımını yapmak, korumak",
+"es": "mantener",
+"pt": "manter",
+"de": "instand halten",
+"ru": "поддерживать, обслуживать",
+"uk": "підтримувати, обслуговувати"
+},
+"d": {
+"tr": "Bir şeyi iyi durumda tutmak.",
+"es": "Conservar algo en buen estado.",
+"pt": "Conservar algo em bom estado.",
+"de": "In gutem Zustand halten.",
+"ru": "Сохранять в порядке.",
+"uk": "Зберігати в порядку."
+},
+"e": "🔧",
+"c": "apartment"
+},
+{
+"id": "b1-majority",
+"w": "majority",
+"ipa": "məˈdʒɔr.ə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "More than half.",
+"ex": "The majority of students passed.",
+"m": {
+"tr": "çoğunluk",
+"es": "mayoría",
+"pt": "maioria",
+"de": "Mehrheit",
+"ru": "большинство",
+"uk": "більшість"
+},
+"d": {
+"tr": "Yarısından fazlası.",
+"es": "Más de la mitad.",
+"pt": "Mais de metade.",
+"de": "Mehr als die Hälfte.",
+"ru": "Больше половины.",
+"uk": "Більше половини."
+},
+"e": "📊",
+"c": "people"
+},
+{
+"id": "b1-mankind",
+"w": "mankind",
+"ipa": "mænˈkaɪnd",
+"pos": "n",
+"lvl": "B1",
+"def": "All humans.",
+"ex": "It was a great step for mankind.",
+"m": {
+"tr": "insanoğlu",
+"es": "humanidad (género humano)",
+"pt": "humanidade (género humano)",
+"de": "Menschheit (alle)",
+"ru": "род людской",
+"uk": "рід людський"
+},
+"d": {
+"tr": "Bütün insanlar.",
+"es": "Todos los seres humanos.",
+"pt": "Todos os seres humanos.",
+"de": "Alle Menschen.",
+"ru": "Все люди на земле.",
+"uk": "Усі люди на землі."
+},
+"e": "🌍",
+"c": "people"
+},
+{
+"id": "b1-management",
+"w": "management",
+"ipa": "ˈmæn.ɪdʒ.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "Running a business, or the people who run it.",
+"ex": "Talk to the management.",
+"m": {
+"tr": "yönetim",
+"es": "dirección, gestión",
+"pt": "gestão, direção",
+"de": "Geschäftsleitung",
+"ru": "руководство",
+"uk": "керівництво"
+},
+"d": {
+"tr": "Bir işi yönetme ya da yönetenler.",
+"es": "Dirigir un negocio o sus jefes.",
+"pt": "Dirigir um negócio ou os seus chefes.",
+"de": "Führung eines Betriebs.",
+"ru": "Управление или начальство.",
+"uk": "Управління або начальство."
+},
+"e": "📋",
+"c": "work"
+},
+{
+"id": "b1-marble",
+"w": "marble",
+"ipa": "ˈmɑr.bəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A hard, smooth stone used in buildings.",
+"ex": "The floor is made of marble.",
+"m": {
+"tr": "mermer",
+"es": "mármol",
+"pt": "mármore",
+"de": "Marmor",
+"ru": "мрамор",
+"uk": "мармур"
+},
+"d": {
+"tr": "Binalarda kullanılan sert, pürüzsüz taş.",
+"es": "Piedra dura y lisa de edificios.",
+"pt": "Pedra dura e lisa de edifícios.",
+"de": "Harter, glatter Stein.",
+"ru": "Твёрдый гладкий камень.",
+"uk": "Твердий гладкий камінь."
+},
+"e": "🏛️",
+"c": "home"
+},
+{
+"id": "b1-marriage",
+"w": "marriage",
+"ipa": "ˈmær.ɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "Being married.",
+"ex": "They have a happy marriage.",
+"m": {
+"tr": "evlilik",
+"es": "matrimonio",
+"pt": "casamento",
+"de": "Ehe",
+"ru": "брак",
+"uk": "шлюб"
+},
+"d": {
+"tr": "Evli olma durumu.",
+"es": "Estado de estar casado.",
+"pt": "Estado de estar casado.",
+"de": "Das Verheiratetsein.",
+"ru": "Супружество.",
+"uk": "Подружжя."
+},
+"e": "💍",
+"c": "people"
+},
+{
+"id": "b1-marine",
+"w": "marine",
+"ipa": "məˈrin",
+"pos": "adj",
+"lvl": "B1",
+"def": "About the sea.",
+"ex": "We study marine animals.",
+"m": {
+"tr": "deniz (canlıları)",
+"es": "marino",
+"pt": "marinho",
+"de": "Meeres-",
+"ru": "морской",
+"uk": "морський"
+},
+"d": {
+"tr": "Denizle ilgili.",
+"es": "Relacionado con el mar.",
+"pt": "Relacionado com o mar.",
+"de": "Das Meer betreffend.",
+"ru": "Связанный с морем.",
+"uk": "Пов'язаний із морем."
+},
+"e": "🐬",
+"c": "nature"
+},
+{
+"id": "b1-massive",
+"w": "massive",
+"ipa": "ˈmæs.ɪv",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very big and heavy.",
+"ex": "There was a massive storm.",
+"m": {
+"tr": "devasa, muazzam",
+"es": "masivo, enorme",
+"pt": "maciço, enorme",
+"de": "massiv, gewaltig",
+"ru": "массивный",
+"uk": "масивний"
+},
+"d": {
+"tr": "Çok büyük ve ağır.",
+"es": "Grandísimo y pesado.",
+"pt": "Grandíssimo e pesado.",
+"de": "Sehr groß und schwer.",
+"ru": "Огромный и тяжёлый.",
+"uk": "Величезний і важкий."
+},
+"e": "🏔️",
+"c": "describing"
+},
+{
+"id": "b1-mathematics",
+"w": "mathematics",
+"ipa": "ˌmæθ.əˈmæt.ɪks",
+"pos": "n",
+"lvl": "B1",
+"def": "The study of numbers and shapes.",
+"ex": "Mathematics is my favorite subject.",
+"m": {
+"tr": "matematik",
+"es": "matemáticas",
+"pt": "matemática",
+"de": "Mathematik",
+"ru": "математика",
+"uk": "математика"
+},
+"d": {
+"tr": "Sayı ve şekil bilimi.",
+"es": "Ciencia de los números.",
+"pt": "Ciência dos números.",
+"de": "Lehre von Zahlen.",
+"ru": "Наука о числах.",
+"uk": "Наука про числа."
+},
+"e": "➗",
+"c": "school"
+},
+{
+"id": "b1-maximum",
+"w": "maximum",
+"ipa": "ˈmæk.sɪ.məm",
+"pos": "n",
+"lvl": "B1",
+"def": "The largest amount possible.",
+"ex": "The maximum is 30 people.",
+"m": {
+"tr": "en fazla, maksimum",
+"es": "máximo",
+"pt": "máximo",
+"de": "Maximum",
+"ru": "максимум",
+"uk": "максимум"
+},
+"d": {
+"tr": "Mümkün olan en çok miktar.",
+"es": "La mayor cantidad posible.",
+"pt": "A maior quantidade possível.",
+"de": "Größtmögliche Menge.",
+"ru": "Наибольшее количество.",
+"uk": "Найбільша кількість."
+},
+"e": "⬆️",
+"c": "trafficSafety"
+},
+{
+"id": "b1-mayor",
+"w": "mayor",
+"ipa": "ˈmeɪ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "The leader of a town or city.",
+"ex": "The mayor opened the new park.",
+"m": {
+"tr": "belediye başkanı",
+"es": "alcalde",
+"pt": "prefeito",
+"de": "Bürgermeister",
+"ru": "мэр",
+"uk": "мер"
+},
+"d": {
+"tr": "Bir şehrin yöneticisi.",
+"es": "Persona que dirige una ciudad.",
+"pt": "Pessoa que governa uma cidade.",
+"de": "Leiter einer Stadt.",
+"ru": "Глава города.",
+"uk": "Голова міста."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b1-meaningful",
+"w": "meaningful",
+"ipa": "ˈmi.nɪŋ.fəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Important and with a purpose.",
+"ex": "I want a meaningful job.",
+"m": {
+"tr": "anlamlı",
+"es": "significativo",
+"pt": "significativo",
+"de": "sinnvoll",
+"ru": "значимый",
+"uk": "змістовний"
+},
+"d": {
+"tr": "Önemli ve amacı olan.",
+"es": "Importante y con sentido.",
+"pt": "Importante e com sentido.",
+"de": "Wichtig und mit Sinn.",
+"ru": "Важный и осмысленный.",
+"uk": "Важливий і осмислений."
+},
+"e": "💬",
+"c": "goals"
+},
+{
+"id": "b1-measurement",
+"w": "measurement",
+"ipa": "ˈmɛʒ.ər.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "The size of something.",
+"ex": "Take the measurements of the room.",
+"m": {
+"tr": "ölçü",
+"es": "medida",
+"pt": "medida",
+"de": "Maß",
+"ru": "измерение, размер",
+"uk": "вимір, розмір"
+},
+"d": {
+"tr": "Bir şeyin boyutu.",
+"es": "Tamaño de algo.",
+"pt": "Tamanho de algo.",
+"de": "Größe von etwas.",
+"ru": "Размер чего-то.",
+"uk": "Розмір чогось."
+},
+"e": "📏",
+"c": "school"
+},
+{
+"id": "b1-mechanical",
+"w": "mechanical",
+"ipa": "məˈkæn.ɪ.kəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "About machines.",
+"ex": "The car has a mechanical problem.",
+"m": {
+"tr": "mekanik",
+"es": "mecánico (adj.)",
+"pt": "mecânico (adj.)",
+"de": "mechanisch",
+"ru": "механический",
+"uk": "механічний"
+},
+"d": {
+"tr": "Makinelerle ilgili.",
+"es": "Relacionado con las máquinas.",
+"pt": "Relacionado com máquinas.",
+"de": "Maschinen betreffend.",
+"ru": "Связанный с машинами.",
+"uk": "Пов'язаний із машинами."
+},
+"e": "⚙️",
+"c": "license"
+},
+{
+"id": "b1-meditation",
+"w": "meditation",
+"ipa": "ˌmɛd.ɪˈteɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Sitting quietly to relax your mind.",
+"ex": "Meditation helps me sleep.",
+"m": {
+"tr": "meditasyon",
+"es": "meditación",
+"pt": "meditação",
+"de": "Meditation",
+"ru": "медитация",
+"uk": "медитація"
+},
+"d": {
+"tr": "Zihni rahatlatmak için sessizce oturma.",
+"es": "Sentarse en calma para relajar la mente.",
+"pt": "Sentar em calma para relaxar a mente.",
+"de": "Ruhiges Sitzen zur Entspannung.",
+"ru": "Тихое сидение для покоя ума.",
+"uk": "Тихе сидіння для спокою розуму."
+},
+"e": "🧘",
+"c": "health"
+},
+{
+"id": "b1-medium",
+"w": "medium",
+"ipa": "ˈmi.di.əm",
+"pos": "adj",
+"lvl": "B1",
+"def": "In the middle; not big or small.",
+"ex": "A medium coffee, please.",
+"m": {
+"tr": "orta (boy)",
+"es": "mediano",
+"pt": "médio",
+"de": "mittel",
+"ru": "средний (размер)",
+"uk": "середній (розмір)"
+},
+"d": {
+"tr": "Ortada, ne büyük ne küçük.",
+"es": "Ni grande ni pequeño.",
+"pt": "Nem grande nem pequeno.",
+"de": "Weder groß noch klein.",
+"ru": "Ни большой, ни маленький.",
+"uk": "Ні великий, ні малий."
+},
+"e": "🔸",
+"c": "shopping"
+},
+{
+"id": "b1-membership",
+"w": "membership",
+"ipa": "ˈmɛm.bər.ʃɪp",
+"pos": "n",
+"lvl": "B1",
+"def": "Being a member of a group.",
+"ex": "My gym membership ends in May.",
+"m": {
+"tr": "üyelik",
+"es": "membresía",
+"pt": "associação, assinatura",
+"de": "Mitgliedschaft",
+"ru": "членство",
+"uk": "членство"
+},
+"d": {
+"tr": "Bir grubun üyesi olma.",
+"es": "Ser miembro de un grupo.",
+"pt": "Ser membro de um grupo.",
+"de": "Das Mitgliedsein.",
+"ru": "Принадлежность к группе.",
+"uk": "Належність до групи."
+},
+"e": "🪪",
+"c": "sports"
+},
+{
+"id": "b1-memorable",
+"w": "memorable",
+"ipa": "ˈmɛm.ər.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Easy to remember because it was special.",
+"ex": "It was a memorable trip.",
+"m": {
+"tr": "unutulmayacak, akılda kalıcı",
+"es": "memorable",
+"pt": "memorável",
+"de": "denkwürdig",
+"ru": "запоминающийся",
+"uk": "пам'ятний"
+},
+"d": {
+"tr": "Özel olduğu için kolayca hatırlanan.",
+"es": "Fácil de recordar por especial.",
+"pt": "Fácil de lembrar por especial.",
+"de": "Gut in Erinnerung.",
+"ru": "Легко запоминающийся.",
+"uk": "Що легко запам'ятовується."
+},
+"e": "📸",
+"c": "describing"
+},
+{
+"id": "b1-memorize",
+"w": "memorize",
+"ipa": "ˈmɛm.ə.raɪz",
+"pos": "v",
+"lvl": "B1",
+"def": "To learn something so you remember it exactly.",
+"ex": "Memorize these ten words.",
+"m": {
+"tr": "ezberlemek",
+"es": "memorizar",
+"pt": "memorizar",
+"de": "auswendig lernen",
+"ru": "заучивать",
+"uk": "завчати"
+},
+"d": {
+"tr": "Bir şeyi aynen hatırlayacak şekilde öğrenmek.",
+"es": "Aprender algo de memoria.",
+"pt": "Aprender algo de cor.",
+"de": "Etwas genau einprägen.",
+"ru": "Учить наизусть.",
+"uk": "Вчити напам'ять."
+},
+"e": "🧠",
+"c": "school"
+},
+{
+"id": "b1-mend",
+"w": "mend",
+"ipa": "mɛnd",
+"pos": "v",
+"lvl": "B1",
+"def": "To repair.",
+"ex": "Can you mend my jeans?",
+"m": {
+"tr": "onarmak",
+"es": "remendar",
+"pt": "remendar",
+"de": "flicken",
+"ru": "чинить, штопать",
+"uk": "лагодити, латати"
+},
+"d": {
+"tr": "Tamir etmek.",
+"es": "Arreglar algo roto.",
+"pt": "Arranjar algo partido.",
+"de": "Reparieren.",
+"ru": "Чинить сломанное.",
+"uk": "Лагодити зламане."
+},
+"e": "🪡",
+"c": "home"
+},
+{
+"id": "b1-mental",
+"w": "mental",
+"ipa": "ˈmɛn.təl",
+"pos": "adj",
+"lvl": "B1",
+"def": "About the mind.",
+"ex": "Mental health is important.",
+"m": {
+"tr": "zihinsel, ruhsal",
+"es": "mental",
+"pt": "mental",
+"de": "geistig, psychisch",
+"ru": "психический",
+"uk": "психічний"
+},
+"d": {
+"tr": "Zihinle ilgili.",
+"es": "Relacionado con la mente.",
+"pt": "Relacionado com a mente.",
+"de": "Den Geist betreffend.",
+"ru": "Связанный с психикой.",
+"uk": "Пов'язаний із психікою."
+},
+"e": "🧠",
+"c": "health"
+},
+{
+"id": "b1-merchant",
+"w": "merchant",
+"ipa": "ˈmɜr.tʃənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who buys and sells goods.",
+"ex": "Merchants sold spices in the market.",
+"m": {
+"tr": "tüccar",
+"es": "comerciante",
+"pt": "mercador",
+"de": "Händler (Kaufmann)",
+"ru": "торговец, купец",
+"uk": "торговець, купець"
+},
+"d": {
+"tr": "Mal alıp satan kişi.",
+"es": "Persona que compra y vende mercancías.",
+"pt": "Pessoa que compra e vende mercadorias.",
+"de": "Kaufmann.",
+"ru": "Тот, кто торгует товарами.",
+"uk": "Той, хто торгує товарами."
+},
+"e": "🧺",
+"c": "work"
+},
+{
+"id": "b1-mess",
+"w": "mess",
+"ipa": "mɛs",
+"pos": "n",
+"lvl": "B1",
+"def": "When things are dirty or not tidy.",
+"ex": "Your room is a mess!",
+"m": {
+"tr": "dağınıklık",
+"es": "desorden",
+"pt": "bagunça",
+"de": "Unordnung",
+"ru": "беспорядок",
+"uk": "безлад"
+},
+"d": {
+"tr": "Şeylerin kirli ya da dağınık olması.",
+"es": "Cuando todo está sucio o revuelto.",
+"pt": "Quando está tudo sujo ou desarrumado.",
+"de": "Wenn alles unordentlich ist.",
+"ru": "Когда всё разбросано.",
+"uk": "Коли все розкидане."
+},
+"e": "🗑️",
+"c": "home"
+},
+{
+"id": "b1-middle-aged",
+"w": "middle-aged",
+"ipa": "ˌmɪd.əlˈeɪdʒd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Between about 45 and 65 years old.",
+"ex": "He is a middle-aged man.",
+"m": {
+"tr": "orta yaşlı",
+"es": "de mediana edad",
+"pt": "de meia-idade",
+"de": "mittleren Alters",
+"ru": "средних лет",
+"uk": "середнього віку"
+},
+"d": {
+"tr": "Yaklaşık 45-65 yaş arası.",
+"es": "De unos 45 a 65 años.",
+"pt": "De cerca de 45 a 65 anos.",
+"de": "Etwa 45 bis 65 Jahre alt.",
+"ru": "В возрасте около 45–65 лет.",
+"uk": "Віком близько 45–65 років."
+},
+"e": "🧔",
+"c": "people"
+},
+{
+"id": "b1-mile",
+"w": "mile",
+"ipa": "maɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "A unit of distance, about 1.6 kilometers.",
+"ex": "The beach is two miles away.",
+"m": {
+"tr": "mil",
+"es": "milla",
+"pt": "milha",
+"de": "Meile",
+"ru": "миля",
+"uk": "миля"
+},
+"d": {
+"tr": "Yaklaşık 1,6 km'lik mesafe birimi.",
+"es": "Medida de unos 1,6 km.",
+"pt": "Medida de cerca de 1,6 km.",
+"de": "Etwa 1,6 Kilometer.",
+"ru": "Около 1,6 км.",
+"uk": "Близько 1,6 км."
+},
+"e": "🛣️",
+"c": "transport"
+},
+{
+"id": "b1-mineral",
+"w": "mineral",
+"ipa": "ˈmɪn.ər.əl",
+"pos": "n",
+"lvl": "B1",
+"def": "A natural substance, like iron, in rocks or food.",
+"ex": "Milk has many minerals.",
+"m": {
+"tr": "mineral",
+"es": "mineral",
+"pt": "mineral",
+"de": "Mineral",
+"ru": "минерал",
+"uk": "мінерал"
+},
+"d": {
+"tr": "Kayalarda ya da yiyecekte bulunan doğal madde.",
+"es": "Sustancia natural como el hierro.",
+"pt": "Substância natural como o ferro.",
+"de": "Natürlicher Stoff wie Eisen.",
+"ru": "Природное вещество вроде железа.",
+"uk": "Природна речовина на кшталт заліза."
+},
+"e": "💎",
+"c": "health"
+},
+{
+"id": "b1-minimum",
+"w": "minimum",
+"ipa": "ˈmɪn.ə.məm",
+"pos": "n",
+"lvl": "B1",
+"def": "The smallest amount possible.",
+"ex": "The minimum payment is $25.",
+"m": {
+"tr": "en az, asgari",
+"es": "mínimo",
+"pt": "mínimo",
+"de": "Minimum",
+"ru": "минимум",
+"uk": "мінімум"
+},
+"d": {
+"tr": "Mümkün olan en az miktar.",
+"es": "La menor cantidad posible.",
+"pt": "A menor quantidade possível.",
+"de": "Kleinstmögliche Menge.",
+"ru": "Наименьшее количество.",
+"uk": "Найменша кількість."
+},
+"e": "⬇️",
+"c": "bills"
+},
+{
+"id": "b1-minister",
+"w": "minister",
+"ipa": "ˈmɪn.ə.stər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person in charge of a government department.",
+"ex": "She is the health minister.",
+"m": {
+"tr": "bakan",
+"es": "ministro",
+"pt": "ministro",
+"de": "Minister",
+"ru": "министр",
+"uk": "міністр"
+},
+"d": {
+"tr": "Hükümette bir bakanlığın başı.",
+"es": "Jefe de un ministerio.",
+"pt": "Chefe de um ministério.",
+"de": "Leiter eines Ministeriums.",
+"ru": "Глава министерства.",
+"uk": "Голова міністерства."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b1-minor",
+"w": "minor",
+"ipa": "ˈmaɪ.nər",
+"pos": "adj",
+"lvl": "B1",
+"def": "Small or not important.",
+"ex": "It's only a minor problem.",
+"m": {
+"tr": "küçük, önemsiz",
+"es": "menor (leve)",
+"pt": "menor (ligeiro)",
+"de": "geringfügig",
+"ru": "незначительный",
+"uk": "незначний"
+},
+"d": {
+"tr": "Küçük ya da önemsiz.",
+"es": "Pequeño o poco importante.",
+"pt": "Pequeno ou pouco importante.",
+"de": "Klein oder unwichtig.",
+"ru": "Маленький, неважный.",
+"uk": "Маленький, неважливий."
+},
+"e": "🔹",
+"c": "problems"
+},
+{
+"id": "b1-minority",
+"w": "minority",
+"ipa": "maɪˈnɔr.ə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "Less than half.",
+"ex": "Only a minority voted no.",
+"m": {
+"tr": "azınlık",
+"es": "minoría",
+"pt": "minoria",
+"de": "Minderheit",
+"ru": "меньшинство",
+"uk": "меншість"
+},
+"d": {
+"tr": "Yarısından az.",
+"es": "Menos de la mitad.",
+"pt": "Menos de metade.",
+"de": "Weniger als die Hälfte.",
+"ru": "Меньше половины.",
+"uk": "Менше половини."
+},
+"e": "📊",
+"c": "people"
+},
+{
+"id": "b1-miracle",
+"w": "miracle",
+"ipa": "ˈmɪr.ə.kəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A very surprising and lucky event.",
+"ex": "It's a miracle that he survived.",
+"m": {
+"tr": "mucize",
+"es": "milagro",
+"pt": "milagre",
+"de": "Wunder",
+"ru": "чудо",
+"uk": "диво"
+},
+"d": {
+"tr": "Çok şaşırtıcı ve şanslı olay.",
+"es": "Hecho sorprendente y afortunado.",
+"pt": "Acontecimento surpreendente e feliz.",
+"de": "Überraschendes Glück.",
+"ru": "Невероятное везение.",
+"uk": "Неймовірний щасливий випадок."
+},
+"e": "🌟",
+"c": "feelings"
+},
+{
+"id": "b1-mischief",
+"w": "mischief",
+"ipa": "ˈmɪs.tʃɪf",
+"pos": "n",
+"lvl": "B1",
+"def": "Naughty behavior, mostly by children.",
+"ex": "The boys are always up to mischief.",
+"m": {
+"tr": "yaramazlık",
+"es": "travesura",
+"pt": "travessura",
+"de": "Unfug",
+"ru": "шалость",
+"uk": "пустощі"
+},
+"d": {
+"tr": "Çoğunlukla çocukların yaramaz davranışı.",
+"es": "Mal comportamiento de niños.",
+"pt": "Mau comportamento de crianças.",
+"de": "Freche Streiche.",
+"ru": "Детское озорство.",
+"uk": "Дитячі витівки."
+},
+"e": "😜",
+"c": "people"
+},
+{
+"id": "b1-misty",
+"w": "misty",
+"ipa": "ˈmɪs.ti",
+"pos": "adj",
+"lvl": "B1",
+"def": "With light fog.",
+"ex": "It's a misty morning.",
+"m": {
+"tr": "puslu",
+"es": "neblinoso",
+"pt": "enevoado",
+"de": "dunstig",
+"ru": "туманный (дымка)",
+"uk": "туманний (серпанок)"
+},
+"d": {
+"tr": "Hafif sisli.",
+"es": "Con un poco de niebla.",
+"pt": "Com um pouco de neblina.",
+"de": "Leicht neblig.",
+"ru": "С лёгкой дымкой.",
+"uk": "Із легким серпанком."
+},
+"e": "🌫️",
+"c": "nature"
+},
+{
+"id": "b1-mission",
+"w": "mission",
+"ipa": "ˈmɪʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "An important job you are sent to do.",
+"ex": "Their mission is to help children.",
+"m": {
+"tr": "görev, misyon",
+"es": "misión",
+"pt": "missão",
+"de": "Mission, Auftrag",
+"ru": "миссия",
+"uk": "місія"
+},
+"d": {
+"tr": "Yapman için gönderildiğin önemli iş.",
+"es": "Tarea importante que te encargan.",
+"pt": "Tarefa importante que te dão.",
+"de": "Wichtiger Auftrag.",
+"ru": "Важное поручение.",
+"uk": "Важливе доручення."
+},
+"e": "🚀",
+"c": "goals"
+},
+{
+"id": "b1-moderate",
+"w": "moderate",
+"ipa": "ˈmɑd.ər.ət",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not too much and not too little.",
+"ex": "Do moderate exercise every day.",
+"m": {
+"tr": "ılımlı, orta",
+"es": "moderado",
+"pt": "moderado",
+"de": "mäßig",
+"ru": "умеренный",
+"uk": "помірний"
+},
+"d": {
+"tr": "Ne çok fazla ne çok az.",
+"es": "Ni mucho ni poco.",
+"pt": "Nem muito nem pouco.",
+"de": "Weder zu viel noch zu wenig.",
+"ru": "Ни много ни мало.",
+"uk": "Ні багато ні мало."
+},
+"e": "〰️",
+"c": "describing"
+},
+{
+"id": "b1-modify",
+"w": "modify",
+"ipa": "ˈmɑd.ə.faɪ",
+"pos": "v",
+"lvl": "B1",
+"def": "To change a little.",
+"ex": "We modified the plan.",
+"m": {
+"tr": "değiştirmek (biraz)",
+"es": "modificar",
+"pt": "modificar",
+"de": "abändern",
+"ru": "видоизменять",
+"uk": "видозмінювати"
+},
+"d": {
+"tr": "Biraz değiştirmek.",
+"es": "Cambiar un poco.",
+"pt": "Mudar um pouco.",
+"de": "Etwas leicht ändern.",
+"ru": "Немного менять.",
+"uk": "Трохи змінювати."
+},
+"e": "✏️",
+"c": "work"
+},
+{
+"id": "b1-monitor",
+"w": "monitor",
+"ipa": "ˈmɑn.ə.tər",
+"pos": "v",
+"lvl": "B1",
+"def": "To watch and check over time.",
+"ex": "Doctors monitor her heart.",
+"m": {
+"tr": "izlemek (takip)",
+"es": "vigilar, monitorear",
+"pt": "monitorar",
+"de": "überwachen",
+"ru": "наблюдать, отслеживать",
+"uk": "відстежувати"
+},
+"d": {
+"tr": "Zaman içinde izleyip kontrol etmek.",
+"es": "Observar y controlar en el tiempo.",
+"pt": "Observar e controlar ao longo do tempo.",
+"de": "Über Zeit beobachten.",
+"ru": "Следить в течение времени.",
+"uk": "Стежити протягом часу."
+},
+"e": "📈",
+"c": "health"
+},
+{
+"id": "b1-monk",
+"w": "monk",
+"ipa": "mʌŋk",
+"pos": "n",
+"lvl": "B1",
+"def": "A religious man who lives in a monastery.",
+"ex": "The monks live in the mountains.",
+"m": {
+"tr": "keşiş",
+"es": "monje",
+"pt": "monge",
+"de": "Mönch",
+"ru": "монах",
+"uk": "чернець"
+},
+"d": {
+"tr": "Manastırda yaşayan din adamı.",
+"es": "Religioso que vive en un monasterio.",
+"pt": "Religioso que vive num mosteiro.",
+"de": "Ordensmann im Kloster.",
+"ru": "Служитель, живущий в монастыре.",
+"uk": "Служитель, що живе в монастирі."
+},
+"e": "🧘‍♂️",
+"c": "people"
+},
+{
+"id": "b1-monster",
+"w": "monster",
+"ipa": "ˈmɑn.stər",
+"pos": "n",
+"lvl": "B1",
+"def": "A big, scary creature in stories.",
+"ex": "Kids are afraid of monsters.",
+"m": {
+"tr": "canavar",
+"es": "monstruo",
+"pt": "monstro",
+"de": "Monster",
+"ru": "чудовище",
+"uk": "чудовисько"
+},
+"d": {
+"tr": "Hikâyelerdeki büyük, korkunç yaratık.",
+"es": "Criatura grande y aterradora.",
+"pt": "Criatura grande e assustadora.",
+"de": "Großes, gruseliges Wesen.",
+"ru": "Огромное страшное существо.",
+"uk": "Величезна страшна істота."
+},
+"e": "👹",
+"c": "hobbies"
+},
+{
+"id": "b1-moral",
+"w": "moral",
+"ipa": "ˈmɔr.əl",
+"pos": "adj",
+"lvl": "B1",
+"def": "About right and wrong.",
+"ex": "It's a moral question.",
+"m": {
+"tr": "ahlaki",
+"es": "moral",
+"pt": "moral",
+"de": "moralisch",
+"ru": "нравственный",
+"uk": "моральний"
+},
+"d": {
+"tr": "Doğru ve yanlışla ilgili.",
+"es": "Sobre el bien y el mal.",
+"pt": "Sobre o bem e o mal.",
+"de": "Gut und Böse betreffend.",
+"ru": "Касающийся добра и зла.",
+"uk": "Що стосується добра і зла."
+},
+"e": "⚖️",
+"c": "thinking"
+},
+{
+"id": "b1-moreover",
+"w": "moreover",
+"ipa": "mɔrˈoʊ.vər",
+"pos": "adv",
+"lvl": "B1",
+"def": "Also, and more importantly.",
+"ex": "The flat is cheap. Moreover, it's near the sea.",
+"m": {
+"tr": "üstelik",
+"es": "además (es más)",
+"pt": "além disso (mais ainda)",
+"de": "darüber hinaus",
+"ru": "более того",
+"uk": "ба більше"
+},
+"d": {
+"tr": "Ayrıca ve daha önemlisi.",
+"es": "Y lo que es más.",
+"pt": "E o que é mais.",
+"de": "Und noch dazu.",
+"ru": "И что ещё важнее.",
+"uk": "І що ще важливіше."
+},
+"e": "➕",
+"c": "communication"
+},
+{
+"id": "b1-mosquito",
+"w": "mosquito",
+"ipa": "məˈski.toʊ",
+"pos": "n",
+"lvl": "B1",
+"def": "A small insect that bites.",
+"ex": "There are many mosquitoes at night.",
+"m": {
+"tr": "sivrisinek",
+"es": "mosquito",
+"pt": "mosquito",
+"de": "Mücke",
+"ru": "комар",
+"uk": "комар"
+},
+"d": {
+"tr": "Isıran küçük böcek.",
+"es": "Insecto pequeño que pica.",
+"pt": "Inseto pequeno que pica.",
+"de": "Kleines stechendes Insekt.",
+"ru": "Маленькое кусачее насекомое.",
+"uk": "Маленька кусюча комаха."
+},
+"e": "🦟",
+"c": "nature"
+},
+{
+"id": "b1-motivate",
+"w": "motivate",
+"ipa": "ˈmoʊ.tə.veɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "To make someone want to do something.",
+"ex": "Good teachers motivate students.",
+"m": {
+"tr": "motive etmek",
+"es": "motivar",
+"pt": "motivar",
+"de": "motivieren",
+"ru": "мотивировать",
+"uk": "мотивувати"
+},
+"d": {
+"tr": "Birine bir şey yapma isteği vermek.",
+"es": "Dar ganas de hacer algo.",
+"pt": "Dar vontade de fazer algo.",
+"de": "Lust auf etwas machen.",
+"ru": "Вызывать желание действовать.",
+"uk": "Викликати бажання діяти."
+},
+"e": "🔥",
+"c": "goals"
+},
+{
+"id": "b1-motive",
+"w": "motive",
+"ipa": "ˈmoʊ.tɪv",
+"pos": "n",
+"lvl": "B1",
+"def": "A reason for doing something.",
+"ex": "What was his motive?",
+"m": {
+"tr": "güdü, sebep",
+"es": "motivo",
+"pt": "móbil",
+"de": "Motiv",
+"ru": "мотив",
+"uk": "мотив"
+},
+"d": {
+"tr": "Bir şeyi yapma sebebi.",
+"es": "Razón para hacer algo.",
+"pt": "Razão para fazer algo.",
+"de": "Grund für eine Tat.",
+"ru": "Причина поступка.",
+"uk": "Причина вчинку."
+},
+"e": "❔",
+"c": "thinking"
+},
+{
+"id": "b1-motor",
+"w": "motor",
+"ipa": "ˈmoʊ.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "The part of a machine that makes it move.",
+"ex": "The boat has an electric motor.",
+"m": {
+"tr": "motor",
+"es": "motor",
+"pt": "motor",
+"de": "Motor",
+"ru": "мотор",
+"uk": "мотор"
+},
+"d": {
+"tr": "Bir makineyi hareket ettiren kısım.",
+"es": "Pieza que hace moverse una máquina.",
+"pt": "Peça que faz mover uma máquina.",
+"de": "Teil, das eine Maschine bewegt.",
+"ru": "Часть, двигающая машину.",
+"uk": "Частина, що рухає машину."
+},
+"e": "⚙️",
+"c": "license"
+},
+{
+"id": "b1-motorcycle",
+"w": "motorcycle",
+"ipa": "ˈmoʊ.tərˌsaɪ.kəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A big bike with an engine.",
+"ex": "He rides a motorcycle to work.",
+"m": {
+"tr": "motosiklet",
+"es": "motocicleta",
+"pt": "motocicleta",
+"de": "Motorrad",
+"ru": "мотоцикл",
+"uk": "мотоцикл"
+},
+"d": {
+"tr": "Motorlu büyük bisiklet.",
+"es": "Moto grande con motor.",
+"pt": "Mota grande com motor.",
+"de": "Großes Rad mit Motor.",
+"ru": "Двухколёсная машина с мотором.",
+"uk": "Двоколісна машина з мотором."
+},
+"e": "🏍️",
+"c": "license"
+},
+{
+"id": "b1-motto",
+"w": "motto",
+"ipa": "ˈmɑt.oʊ",
+"pos": "n",
+"lvl": "B1",
+"def": "A short phrase that shows your beliefs.",
+"ex": "My motto is \"never give up\".",
+"m": {
+"tr": "slogan, düstur",
+"es": "lema",
+"pt": "lema",
+"de": "Motto",
+"ru": "девиз",
+"uk": "девіз"
+},
+"d": {
+"tr": "İnançlarını gösteren kısa söz.",
+"es": "Frase corta que muestra tus ideas.",
+"pt": "Frase curta que mostra as tuas ideias.",
+"de": "Kurzer Leitspruch.",
+"ru": "Короткое изречение-принцип.",
+"uk": "Короткий вислів-принцип."
+},
+"e": "📜",
+"c": "goals"
+},
+{
+"id": "b1-mourn",
+"w": "mourn",
+"ipa": "mɔrn",
+"pos": "v",
+"lvl": "B1",
+"def": "To feel and show sadness after someone dies.",
+"ex": "The city mourned the loss of its hero.",
+"m": {
+"tr": "matem tutmak",
+"es": "guardar luto",
+"pt": "chorar (a perda)",
+"de": "trauern um",
+"ru": "оплакивать",
+"uk": "оплакувати"
+},
+"d": {
+"tr": "Biri öldükten sonra üzüntü duyup göstermek.",
+"es": "Mostrar dolor por una muerte.",
+"pt": "Mostrar dor por uma morte.",
+"de": "Nach einem Tod Trauer zeigen.",
+"ru": "Скорбеть о погибшем.",
+"uk": "Сумувати за загиблим."
+},
+"e": "🖤",
+"c": "people"
+},
+{
+"id": "b1-movement",
+"w": "movement",
+"ipa": "ˈmuv.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "Moving, or a group of people with the same aim.",
+"ex": "Yoga helps your body movement.",
+"m": {
+"tr": "hareket",
+"es": "movimiento",
+"pt": "movimento",
+"de": "Bewegung",
+"ru": "движение",
+"uk": "рух"
+},
+"d": {
+"tr": "Hareket etme ya da aynı amaçlı grup.",
+"es": "Acción de moverse.",
+"pt": "Ação de mexer-se.",
+"de": "Das Sich-Bewegen.",
+"ru": "Перемещение тела.",
+"uk": "Переміщення тіла."
+},
+"e": "🏃‍♀️",
+"c": "sports"
 }
 ]
