@@ -24,20 +24,17 @@ struct HomeView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 18) {
-                SectionChips(selection: $section)
+                TopicSelector(section: $section, category: $category, levels: levels, count: deck.count)
                     .onChange(of: section) { _, _ in
-                        category = nil
-                        allLevels = section == .everyday || section == .business
+                        if category?.section != section { category = nil }
+                        allLevels = section != .topics || category != nil
                         // Only levels with enough words are offered; move to the first one if needed.
                         let offered = WordBank.levels(with: section)
                         if !offered.contains(level), let first = offered.first { level = first }
                         index = hourIndex ?? 0
                     }
+                    .onChange(of: category) { _, _ in index = hourIndex ?? 0 }
                 levelPicker
-                if section.hasCategories {
-                    CategoryChips(levels: levels, section: section, selection: $category)
-                        .onChange(of: category) { _, _ in index = hourIndex ?? 0 }
-                }
                 if let word = deck[safe: index] {
                     HStack {
                         Text(index == hourIndex ? language.t("home.wordOfHour") : language.t("home.card", index + 1, deck.count))

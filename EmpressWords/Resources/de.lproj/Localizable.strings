@@ -203,6 +203,10 @@
 "tab.practice" = "Üben";
 "tab.speak" = "Sprechen";
 "tab.widgets" = "Widgets";
+"topic.allTopics" = "Alle Themen";
+"topic.change" = "Ändern";
+"topic.choose" = "Thema wählen";
+"topic.words" = "%d Wörter";
 "widgets.configure" = "Halte das Widget gedrückt und tippe auf Widget bearbeiten, um Sprache und Niveau zu wählen.";
 "widgets.home" = "Home-Bildschirm-Widgets";
 "widgets.home.1" = "Halte eine freie Stelle auf dem Home-Bildschirm gedrückt.";

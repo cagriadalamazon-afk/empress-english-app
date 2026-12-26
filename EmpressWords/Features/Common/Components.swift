@@ -379,3 +379,166 @@ struct EmptyLevelNote: View {
         .frame(maxWidth: .infinity).cardStyle()
     }
 }
+
+// MARK: - Topic picker
+
+extension WordBank {
+    /// Subsections of `section` worth offering for these levels, with their word counts.
+    /// One level: only topics offered there with 25+ words. All levels: every topic with words.
+    struct TopicCount: Identifiable {
+        let category: WordCategory
+        let count: Int
+        var id: String { category.rawValue }
+    }
+
+    static func topics(in section: WordSection, levels: ClosedRange<WordLevel>) -> [TopicCount] {
+        let single = levels.lowerBound == levels.upperBound ? levels.lowerBound : nil
+        let minimum = single == nil ? 1 : minimumPerLevel
+        let pool = words(levels: levels, section: section, category: nil)
+        return WordCategory.allCases.compactMap { category in
+            guard category.section == section else { return nil }
+            if let single, !category.offeredLevels.contains(single) { return nil }
+            let count = pool.filter { $0.category == category }.count
+            return count >= minimum ? TopicCount(category: category, count: count) : nil
+        }
+    }
+}
+
+/// The big "what am I studying" button: shows the current topic and opens the topic grid.
+struct TopicSelector: View {
+    @EnvironmentObject private var language: LanguageStore
+    @Binding var section: WordSection
+    @Binding var category: WordCategory?
+    let levels: ClosedRange<WordLevel>
+    let count: Int
+    @State private var showPicker = false
+
+    var body: some View {
+        Button { showPicker = true } label: {
+            HStack(spacing: 14) {
+                Text(category?.emoji ?? section.emoji)
+                    .font(.system(size: 30))
+                    .frame(width: 52, height: 52)
+                    .background(Theme.surfaceHigh, in: RoundedRectangle(cornerRadius: 14))
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(language.t(section.key))
+                        .font(.caption.weight(.heavy)).textCase(.uppercase)
+                        .foregroundStyle(Theme.muted)
+                    Text(category.map { language.t($0.key) } ?? language.t("topic.allTopics"))
+                        .font(.headline).foregroundStyle(Theme.cream)
+                        .lineLimit(1).minimumScaleFactor(0.8)
+                    Text(language.t("topic.words", count))
+                        .font(.caption.weight(.semibold)).foregroundStyle(Theme.amber)
+                }
+                Spacer(minLength: 4)
+                HStack(spacing: 4) {
+                    Text(language.t("topic.change")).font(.subheadline.weight(.bold))
+                    Image(systemName: "chevron.down").font(.caption.weight(.heavy))
+                }
+                .padding(.horizontal, 12).padding(.vertical, 8)
+                .foregroundStyle(Theme.background)
+                .background(Theme.amber, in: Capsule())
+            }
+            .padding(12)
+            .background(Theme.surface, in: RoundedRectangle(cornerRadius: 20))
+            .overlay(RoundedRectangle(cornerRadius: 20).stroke(Theme.amber.opacity(0.3), lineWidth: 1))
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(language.t("topic.choose"))
+        .sheet(isPresented: $showPicker) {
+            TopicPickerSheet(section: $section, category: $category, levels: levels)
+        }
+        .onChange(of: levels) { _, newLevels in
+            if let current = category,
+               !WordBank.topics(in: section, levels: newLevels).contains(where: { $0.category == current }) {
+                category = nil
+            }
+        }
+    }
+}
+
+/// Full-screen grid of topics, with the three parts (Topics / Everyday / Business) as tabs on top.
+struct TopicPickerSheet: View {
+    @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject private var language: LanguageStore
+    @Binding var section: WordSection
+    @Binding var category: WordCategory?
+    let levels: ClosedRange<WordLevel>
+    @State private var browsing: WordSection = .topics
+
+    /// Counts for the part being browsed: the current levels if it is the current part, otherwise the levels it offers.
+    private var browseLevels: ClosedRange<WordLevel> {
+        if browsing == section { return levels }
+        let offered = WordBank.levels(with: browsing)
+        guard let first = offered.first, let last = offered.last else { return levels }
+        return first...last
+    }
+
+    private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 18) {
+                    Picker("", selection: $browsing) {
+                        ForEach(WordSection.allCases) { part in
+                            Text(language.t(part.key)).tag(part)
+                        }
+                    }
+                    .pickerStyle(.segmented)
+
+                    let topics = WordBank.topics(in: browsing, levels: browseLevels)
+                    let total = WordBank.words(levels: browseLevels, section: browsing, category: nil).count
+                    LazyVGrid(columns: columns, spacing: 12) {
+                        tile(emoji: "✨", title: language.t("topic.allTopics"), count: total,
+                             selected: section == browsing && category == nil) { choose(nil) }
+                        ForEach(topics) { item in
+                            tile(emoji: item.category.emoji, title: language.t(item.category.key), count: item.count,
+                                 selected: section == browsing && category == item.category) { choose(item.category) }
+                        }
+                    }
+                }
+                .padding(20)
+            }
+            .screenBackground()
+            .navigationTitle(language.t("topic.choose"))
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbarBackground(Theme.background, for: .navigationBar)
+            .toolbarBackground(.visible, for: .navigationBar)
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) { Button(language.t("common.close")) { dismiss() } }
+            }
+        }
+        .tint(Theme.amber)
+        .onAppear { browsing = section }
+        .presentationDragIndicator(.visible)
+    }
+
+    private func choose(_ picked: WordCategory?) {
+        section = browsing
+        category = picked
+        dismiss()
+    }
+
+    private func tile(emoji: String, title: String, count: Int, selected: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 8) {
+                Text(emoji).font(.system(size: 34))
+                Text(title)
+                    .font(.subheadline.weight(.bold))
+                    .foregroundStyle(selected ? Theme.background : Theme.cream)
+                    .multilineTextAlignment(.leading)
+                    .lineLimit(2).minimumScaleFactor(0.85)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                Text(language.t("topic.words", count))
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(selected ? Theme.background.opacity(0.8) : Theme.amber)
+            }
+            .padding(14)
+            .frame(maxWidth: .infinity, minHeight: 128, alignment: .topLeading)
+            .background(selected ? Theme.amber : Theme.surface, in: RoundedRectangle(cornerRadius: 18))
+            .overlay(RoundedRectangle(cornerRadius: 18).stroke(Theme.amber.opacity(selected ? 0 : 0.2), lineWidth: 1))
+        }
+        .buttonStyle(.plain)
+    }
+}

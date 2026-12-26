@@ -203,6 +203,10 @@
 "tab.practice" = "Practice";
 "tab.speak" = "Speak";
 "tab.widgets" = "Widgets";
+"topic.allTopics" = "All topics";
+"topic.change" = "Change";
+"topic.choose" = "Choose a topic";
+"topic.words" = "%d words";
 "widgets.configure" = "Long-press the widget and tap Edit Widget to choose your language and level.";
 "widgets.home" = "Home Screen widgets";
 "widgets.home.1" = "Touch and hold an empty spot on your Home Screen.";

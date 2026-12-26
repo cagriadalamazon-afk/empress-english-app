@@ -203,6 +203,10 @@
 "tab.practice" = "Alıştırma";
 "tab.speak" = "Söyle";
 "tab.widgets" = "Widgetlar";
+"topic.allTopics" = "Tüm konular";
+"topic.change" = "Değiştir";
+"topic.choose" = "Konu seç";
+"topic.words" = "%d kelime";
 "widgets.configure" = "Widget'a basılı tut ve Widget'ı Düzenle'ye dokunarak dilini ve seviyeni seç.";
 "widgets.home" = "Ana Ekran widgetları";
 "widgets.home.1" = "Ana ekranında boş bir yere basılı tut.";
