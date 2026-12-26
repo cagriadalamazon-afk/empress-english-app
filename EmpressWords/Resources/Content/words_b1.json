@@ -45763,5 +45763,1490 @@
 },
 "e": "🌌",
 "c": "nature"
+},
+{
+"id": "b1-unless",
+"w": "unless",
+"ipa": "ənˈlɛs",
+"pos": "conj",
+"lvl": "B1",
+"def": "Except if.",
+"ex": "I won't go unless you come too.",
+"m": {
+"tr": "-medikçe, olmadıkça",
+"es": "a menos que",
+"pt": "a não ser que",
+"de": "es sei denn",
+"ru": "если не",
+"uk": "якщо не"
+},
+"d": {
+"tr": "Eğer olmazsa.",
+"es": "Salvo que ocurra algo.",
+"pt": "Salvo se acontecer algo.",
+"de": "Außer wenn.",
+"ru": "Кроме случая, когда.",
+"uk": "Окрім випадку, коли."
+},
+"e": "⚠️",
+"c": "communication"
+},
+{
+"id": "b1-unlikely",
+"w": "unlikely",
+"ipa": "ʌnˈlaɪ.kli",
+"pos": "adj",
+"lvl": "B1",
+"def": "Probably not going to happen.",
+"ex": "It's unlikely to snow.",
+"m": {
+"tr": "olası olmayan",
+"es": "improbable",
+"pt": "improvável",
+"de": "unwahrscheinlich",
+"ru": "маловероятный",
+"uk": "малоймовірний"
+},
+"d": {
+"tr": "Büyük ihtimalle olmayacak.",
+"es": "Que seguramente no pasará.",
+"pt": "Que provavelmente não acontecerá.",
+"de": "Wird kaum passieren.",
+"ru": "Едва ли случится.",
+"uk": "Навряд чи станеться."
+},
+"e": "🎲",
+"c": "thinking"
+},
+{
+"id": "b1-unlucky",
+"w": "unlucky",
+"ipa": "ʌnˈlʌk.i",
+"pos": "adj",
+"lvl": "B1",
+"def": "Having bad luck.",
+"ex": "I was unlucky in the game.",
+"m": {
+"tr": "şanssız",
+"es": "desafortunado (mala suerte)",
+"pt": "azarado",
+"de": "unglücklich (Pech)",
+"ru": "невезучий",
+"uk": "невдаха (якому не щастить)"
+},
+"d": {
+"tr": "Kötü şansı olan.",
+"es": "Que tiene mala suerte.",
+"pt": "Que tem azar.",
+"de": "Hat Pech.",
+"ru": "Тот, кому не везёт.",
+"uk": "Той, кому не щастить."
+},
+"e": "🐈‍⬛",
+"c": "feelings"
+},
+{
+"id": "b1-unpack",
+"w": "unpack",
+"ipa": "ʌnˈpæk",
+"pos": "v",
+"lvl": "B1",
+"def": "To take things out of a bag.",
+"ex": "I need to unpack my suitcase.",
+"m": {
+"tr": "bavulu boşaltmak",
+"es": "deshacer la maleta",
+"pt": "desfazer a mala",
+"de": "auspacken",
+"ru": "распаковывать",
+"uk": "розпаковувати"
+},
+"d": {
+"tr": "Çantadan eşyaları çıkarmak.",
+"es": "Sacar las cosas de la maleta.",
+"pt": "Tirar as coisas da mala.",
+"de": "Sachen aus dem Koffer nehmen.",
+"ru": "Вынимать вещи из сумки.",
+"uk": "Виймати речі із сумки."
+},
+"e": "🧳",
+"c": "travel"
+},
+{
+"id": "b1-unpredictable",
+"w": "unpredictable",
+"ipa": "ˌʌn.prɪˈdɪk.tə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Hard to know what will happen.",
+"ex": "The weather is unpredictable.",
+"m": {
+"tr": "öngörülemez",
+"es": "impredecible",
+"pt": "imprevisível",
+"de": "unberechenbar",
+"ru": "непредсказуемый",
+"uk": "непередбачуваний"
+},
+"d": {
+"tr": "Ne olacağını bilmek zor.",
+"es": "Difícil de prever.",
+"pt": "Difícil de prever.",
+"de": "Schwer vorherzusagen.",
+"ru": "Трудно предвидеть.",
+"uk": "Важко передбачити."
+},
+"e": "🎲",
+"c": "describing"
+},
+{
+"id": "b1-unusually",
+"w": "unusually",
+"ipa": "ʌnˈju.ʒu.ə.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "More than is usual.",
+"ex": "It's unusually warm today.",
+"m": {
+"tr": "alışılmadık şekilde",
+"es": "inusualmente",
+"pt": "invulgarmente",
+"de": "ungewöhnlich (Adverb)",
+"ru": "необычно",
+"uk": "незвично"
+},
+"d": {
+"tr": "Normalden fazla.",
+"es": "Más de lo normal.",
+"pt": "Mais do que o normal.",
+"de": "Mehr als üblich.",
+"ru": "Сверх обычного.",
+"uk": "Понад звичайне."
+},
+"e": "❗",
+"c": "describing"
+},
+{
+"id": "b1-unwanted",
+"w": "unwanted",
+"ipa": "ʌnˈwɑn.tɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not wanted.",
+"ex": "Block unwanted calls.",
+"m": {
+"tr": "istenmeyen",
+"es": "no deseado",
+"pt": "indesejado",
+"de": "unerwünscht",
+"ru": "нежелательный",
+"uk": "небажаний"
+},
+"d": {
+"tr": "İstenmeyen.",
+"es": "Que no se quiere.",
+"pt": "Que não se quer.",
+"de": "Nicht gewollt.",
+"ru": "Нежеланный.",
+"uk": "Небажаний (непрошений)."
+},
+"e": "🚫",
+"c": "onlineSafety"
+},
+{
+"id": "b1-unwell",
+"w": "unwell",
+"ipa": "ʌnˈwɛl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Ill.",
+"ex": "I feel unwell today.",
+"m": {
+"tr": "rahatsız (hasta)",
+"es": "indispuesto",
+"pt": "indisposto",
+"de": "unwohl",
+"ru": "нездоровый",
+"uk": "нездоровий"
+},
+"d": {
+"tr": "Hasta.",
+"es": "Que no se encuentra bien.",
+"pt": "Que não se sente bem.",
+"de": "Nicht gesund.",
+"ru": "Плохо себя чувствующий.",
+"uk": "Що погано почувається."
+},
+"e": "🤒",
+"c": "health"
+},
+{
+"id": "b1-upload",
+"w": "upload",
+"ipa": "ˈʌp.loʊd",
+"pos": "v",
+"lvl": "B1",
+"def": "To put a file onto the internet.",
+"ex": "Upload your photo here.",
+"m": {
+"tr": "yüklemek (internete)",
+"es": "subir (archivo)",
+"pt": "carregar (arquivo)",
+"de": "hochladen",
+"ru": "загружать (в сеть)",
+"uk": "завантажувати (в мережу)"
+},
+"d": {
+"tr": "Bir dosyayı internete koymak.",
+"es": "Poner un archivo en internet.",
+"pt": "Pôr um ficheiro na internet.",
+"de": "Datei ins Netz stellen.",
+"ru": "Размещать файл в сети.",
+"uk": "Розміщувати файл у мережі."
+},
+"e": "⬆️",
+"c": "onlineSafety"
+},
+{
+"id": "b1-upper",
+"w": "upper",
+"ipa": "ˈʌp.ər",
+"pos": "adj",
+"lvl": "B1",
+"def": "Higher.",
+"ex": "The bedrooms are on the upper floor.",
+"m": {
+"tr": "üst",
+"es": "superior (de arriba)",
+"pt": "superior (de cima)",
+"de": "obere",
+"ru": "верхний",
+"uk": "верхній"
+},
+"d": {
+"tr": "Daha yukarıda olan.",
+"es": "Que está más arriba.",
+"pt": "Que está mais acima.",
+"de": "Weiter oben.",
+"ru": "Расположенный выше.",
+"uk": "Розташований вище."
+},
+"e": "⬆️",
+"c": "describing"
+},
+{
+"id": "b1-up-to-date",
+"w": "up-to-date",
+"ipa": "ˌʌp.təˈdeɪt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Modern, with the newest information.",
+"ex": "Keep your apps up-to-date.",
+"m": {
+"tr": "güncel",
+"es": "actualizado",
+"pt": "atualizado",
+"de": "aktuell (auf dem neuesten Stand)",
+"ru": "современный, обновлённый",
+"uk": "актуальний, оновлений"
+},
+"d": {
+"tr": "Modern, en yeni bilgili.",
+"es": "Con la información más nueva.",
+"pt": "Com a informação mais nova.",
+"de": "Auf dem neuesten Stand.",
+"ru": "С новейшими данными.",
+"uk": "З найновішими даними."
+},
+"e": "🔄",
+"c": "onlineSafety"
+},
+{
+"id": "b1-upward",
+"w": "upward",
+"ipa": "ˈʌp.wərd",
+"pos": "adv",
+"lvl": "B1",
+"def": "Toward a higher place.",
+"ex": "The bird flew upward.",
+"m": {
+"tr": "yukarıya doğru",
+"es": "hacia arriba",
+"pt": "para cima",
+"de": "aufwärts",
+"ru": "вверх (по направлению)",
+"uk": "догори"
+},
+"d": {
+"tr": "Daha yükseğe doğru.",
+"es": "En dirección a lo alto.",
+"pt": "Em direção ao alto.",
+"de": "In Richtung oben.",
+"ru": "По направлению вверх.",
+"uk": "У напрямку вгору."
+},
+"e": "⤴️",
+"c": "describing"
+},
+{
+"id": "b1-urge",
+"w": "urge",
+"ipa": "ɜrdʒ",
+"pos": "v",
+"lvl": "B1",
+"def": "To strongly ask someone to do something.",
+"ex": "The doctor urged him to rest.",
+"m": {
+"tr": "ısrarla tavsiye etmek",
+"es": "instar, exhortar",
+"pt": "instar",
+"de": "eindringlich bitten",
+"ru": "настоятельно призывать",
+"uk": "наполегливо закликати"
+},
+"d": {
+"tr": "Birinden bir şeyi ısrarla istemek.",
+"es": "Pedir con fuerza que alguien haga algo.",
+"pt": "Pedir com força que alguém faça algo.",
+"de": "Jemanden dringend auffordern.",
+"ru": "Убедительно просить.",
+"uk": "Переконливо просити."
+},
+"e": "👉",
+"c": "communication"
+},
+{
+"id": "b1-used-to",
+"w": "used to",
+"ipa": "ˈjust tu",
+"pos": "v",
+"lvl": "B1",
+"def": "Something that was true or done in the past but not now.",
+"ex": "I used to live in Istanbul.",
+"m": {
+"tr": "eskiden ...-ırdı",
+"es": "solía",
+"pt": "costumava",
+"de": "früher (pflegte)",
+"ru": "раньше (бывало)",
+"uk": "колись (бувало)"
+},
+"d": {
+"tr": "Geçmişte olan ama şimdi olmayan.",
+"es": "Algo que se hacía antes y ya no.",
+"pt": "Algo que se fazia antes e já não.",
+"de": "Früher, aber nicht mehr.",
+"ru": "Было раньше, но не теперь.",
+"uk": "Було раніше, але не тепер."
+},
+"e": "⏪",
+"c": "time"
+},
+{
+"id": "b1-useless",
+"w": "useless",
+"ipa": "ˈjus.ləs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not useful.",
+"ex": "This old phone is useless.",
+"m": {
+"tr": "işe yaramaz",
+"es": "inútil",
+"pt": "inútil",
+"de": "nutzlos",
+"ru": "бесполезный",
+"uk": "марний"
+},
+"d": {
+"tr": "Faydası olmayan.",
+"es": "Que no sirve.",
+"pt": "Que não serve.",
+"de": "Bringt nichts.",
+"ru": "Не приносящий пользы.",
+"uk": "Що не приносить користі."
+},
+"e": "🗑️",
+"c": "describing"
+},
+{
+"id": "b1-variety",
+"w": "variety",
+"ipa": "vəˈraɪ.ə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "Many different kinds.",
+"ex": "The shop has a variety of fruit.",
+"m": {
+"tr": "çeşitlilik",
+"es": "variedad",
+"pt": "variedade",
+"de": "Vielfalt",
+"ru": "разнообразие",
+"uk": "різноманітність"
+},
+"d": {
+"tr": "Birçok farklı tür.",
+"es": "Muchos tipos distintos.",
+"pt": "Muitos tipos diferentes.",
+"de": "Viele verschiedene Arten.",
+"ru": "Много разных видов.",
+"uk": "Багато різних видів."
+},
+"e": "🌈",
+"c": "shopping"
+},
+{
+"id": "b1-various",
+"w": "various",
+"ipa": "ˈvɛr.i.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Several different.",
+"ex": "There are various ways to learn.",
+"m": {
+"tr": "türlü türlü",
+"es": "varios, diversos",
+"pt": "vários, diversos",
+"de": "verschiedene",
+"ru": "различные",
+"uk": "різні"
+},
+"d": {
+"tr": "Birkaç farklı.",
+"es": "Distintos, de varios tipos.",
+"pt": "Diferentes, de vários tipos.",
+"de": "Mehrere unterschiedliche.",
+"ru": "Несколько разных.",
+"uk": "Кілька відмінних."
+},
+"e": "🔢",
+"c": "describing"
+},
+{
+"id": "b1-vary",
+"w": "vary",
+"ipa": "ˈvɛr.i",
+"pos": "v",
+"lvl": "B1",
+"def": "To be different, or to change.",
+"ex": "Prices vary from shop to shop.",
+"m": {
+"tr": "değişmek, farklılık göstermek",
+"es": "variar",
+"pt": "variar",
+"de": "variieren",
+"ru": "варьироваться",
+"uk": "варіюватися"
+},
+"d": {
+"tr": "Farklı olmak ya da değişmek.",
+"es": "Ser distinto o cambiar.",
+"pt": "Ser diferente ou mudar.",
+"de": "Unterschiedlich sein.",
+"ru": "Быть разным, меняться.",
+"uk": "Бути різним, змінюватися."
+},
+"e": "〰️",
+"c": "thinking"
+},
+{
+"id": "b1-vast",
+"w": "vast",
+"ipa": "væst",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very big.",
+"ex": "The desert is vast.",
+"m": {
+"tr": "uçsuz bucaksız",
+"es": "vasto",
+"pt": "vasto",
+"de": "riesig (weit)",
+"ru": "обширный",
+"uk": "неосяжний"
+},
+"d": {
+"tr": "Çok geniş.",
+"es": "Muy extenso.",
+"pt": "Muito extenso.",
+"de": "Sehr weit.",
+"ru": "Огромный по площади.",
+"uk": "Величезний за площею."
+},
+"e": "🌌",
+"c": "describing"
+},
+{
+"id": "b1-via",
+"w": "via",
+"ipa": "ˈvaɪ.ə",
+"pos": "prep",
+"lvl": "B1",
+"def": "Through a place, or using something.",
+"ex": "We flew to Rome via Istanbul.",
+"m": {
+"tr": "üzerinden",
+"es": "vía, a través de",
+"pt": "via",
+"de": "über (via)",
+"ru": "через",
+"uk": "через (транзитом)"
+},
+"d": {
+"tr": "Bir yerden geçerek ya da bir şeyle.",
+"es": "Pasando por un lugar.",
+"pt": "Passando por um lugar.",
+"de": "Über einen Ort.",
+"ru": "Проходя через что-то.",
+"uk": "Проходячи через щось."
+},
+"e": "➡️",
+"c": "travel"
+},
+{
+"id": "b1-victim",
+"w": "victim",
+"ipa": "ˈvɪk.tɪm",
+"pos": "n",
+"lvl": "B1",
+"def": "A person hurt by a crime or accident.",
+"ex": "The victim was taken to hospital.",
+"m": {
+"tr": "kurban, mağdur",
+"es": "víctima",
+"pt": "vítima",
+"de": "Opfer",
+"ru": "жертва",
+"uk": "жертва"
+},
+"d": {
+"tr": "Suç ya da kazada zarar gören kişi.",
+"es": "Persona dañada por un delito.",
+"pt": "Pessoa ferida por um crime.",
+"de": "Wer zu Schaden kam.",
+"ru": "Пострадавший.",
+"uk": "Потерпілий."
+},
+"e": "🩹",
+"c": "emergency"
+},
+{
+"id": "b1-victory",
+"w": "victory",
+"ipa": "ˈvɪk.tə.ri",
+"pos": "n",
+"lvl": "B1",
+"def": "Winning.",
+"ex": "It was a great victory.",
+"m": {
+"tr": "zafer (galibiyet)",
+"es": "victoria",
+"pt": "vitória",
+"de": "Sieg",
+"ru": "победа",
+"uk": "перемога"
+},
+"d": {
+"tr": "Kazanma.",
+"es": "Hecho de ganar.",
+"pt": "Facto de ganhar.",
+"de": "Das Gewinnen.",
+"ru": "Выигрыш.",
+"uk": "Виграш."
+},
+"e": "🏆",
+"c": "sports"
+},
+{
+"id": "b1-video-clip",
+"w": "video clip",
+"ipa": "ˈvɪd.i.oʊ ˌklɪp",
+"pos": "n",
+"lvl": "B1",
+"def": "A short video.",
+"ex": "She shared a funny video clip.",
+"m": {
+"tr": "video klip",
+"es": "videoclip",
+"pt": "videoclipe",
+"de": "Videoclip",
+"ru": "видеоклип",
+"uk": "відеокліп"
+},
+"d": {
+"tr": "Kısa video.",
+"es": "Vídeo corto.",
+"pt": "Vídeo curto.",
+"de": "Kurzes Video.",
+"ru": "Короткое видео.",
+"uk": "Коротке відео."
+},
+"e": "🎬",
+"c": "onlineSafety"
+},
+{
+"id": "b1-viewpoint",
+"w": "viewpoint",
+"ipa": "ˈvju.pɔɪnt",
+"pos": "n",
+"lvl": "B1",
+"def": "A place with a good view, or an opinion.",
+"ex": "We stopped at a viewpoint.",
+"m": {
+"tr": "seyir noktası, görüş",
+"es": "mirador, punto de vista",
+"pt": "miradouro",
+"de": "Aussichtspunkt",
+"ru": "смотровая площадка",
+"uk": "оглядовий майданчик"
+},
+"d": {
+"tr": "İyi manzaralı yer ya da görüş.",
+"es": "Lugar con buenas vistas.",
+"pt": "Lugar com boas vistas.",
+"de": "Ort mit guter Sicht.",
+"ru": "Место с хорошим видом.",
+"uk": "Місце з гарним краєвидом."
+},
+"e": "🔭",
+"c": "travel"
+},
+{
+"id": "b1-violence",
+"w": "violence",
+"ipa": "ˈvaɪ.ə.ləns",
+"pos": "n",
+"lvl": "B1",
+"def": "Using force to hurt people.",
+"ex": "We are against violence.",
+"m": {
+"tr": "şiddet",
+"es": "violencia",
+"pt": "violência",
+"de": "Gewalt",
+"ru": "насилие",
+"uk": "насильство"
+},
+"d": {
+"tr": "İnsanlara zarar vermek için güç kullanma.",
+"es": "Uso de la fuerza para hacer daño.",
+"pt": "Uso da força para fazer mal.",
+"de": "Gebrauch von Gewalt.",
+"ru": "Применение силы во вред.",
+"uk": "Застосування сили на шкоду."
+},
+"e": "🚫",
+"c": "emergency"
+},
+{
+"id": "b1-virtual",
+"w": "virtual",
+"ipa": "ˈvɜr.tʃu.əl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Made by computers, not real.",
+"ex": "We had a virtual meeting.",
+"m": {
+"tr": "sanal",
+"es": "virtual",
+"pt": "virtual",
+"de": "virtuell",
+"ru": "виртуальный",
+"uk": "віртуальний"
+},
+"d": {
+"tr": "Bilgisayarla yapılmış, gerçek olmayan.",
+"es": "Hecho por ordenador, no real.",
+"pt": "Feito por computador, não real.",
+"de": "Per Computer, nicht echt.",
+"ru": "Созданный компьютером.",
+"uk": "Створений комп'ютером."
+},
+"e": "🥽",
+"c": "onlineSafety"
+},
+{
+"id": "b1-visible",
+"w": "visible",
+"ipa": "ˈvɪz.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Able to be seen.",
+"ex": "The mountain is visible from here.",
+"m": {
+"tr": "görünür",
+"es": "visible",
+"pt": "visível",
+"de": "sichtbar",
+"ru": "видимый",
+"uk": "видимий"
+},
+"d": {
+"tr": "Görülebilen.",
+"es": "Que se puede ver.",
+"pt": "Que se pode ver.",
+"de": "Kann man sehen.",
+"ru": "То, что можно увидеть.",
+"uk": "Те, що можна побачити."
+},
+"e": "👁️",
+"c": "describing"
+},
+{
+"id": "b1-vision",
+"w": "vision",
+"ipa": "ˈvɪʒ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "The ability to see, or an idea of the future.",
+"ex": "Her vision is very good.",
+"m": {
+"tr": "görme, vizyon",
+"es": "visión, vista",
+"pt": "visão",
+"de": "Sehvermögen, Vision",
+"ru": "зрение, видение",
+"uk": "зір, бачення"
+},
+"d": {
+"tr": "Görme yetisi ya da gelecek fikri.",
+"es": "Capacidad de ver o idea de futuro.",
+"pt": "Capacidade de ver ou ideia de futuro.",
+"de": "Sehen oder Zukunftsbild.",
+"ru": "Способность видеть или замысел.",
+"uk": "Здатність бачити або задум."
+},
+"e": "👓",
+"c": "health"
+},
+{
+"id": "b1-visual",
+"w": "visual",
+"ipa": "ˈvɪʒ.u.əl",
+"pos": "adj",
+"lvl": "B1",
+"def": "About seeing.",
+"ex": "I'm a visual learner.",
+"m": {
+"tr": "görsel",
+"es": "visual",
+"pt": "visual",
+"de": "visuell",
+"ru": "визуальный",
+"uk": "візуальний"
+},
+"d": {
+"tr": "Görmeyle ilgili.",
+"es": "Relacionado con la vista.",
+"pt": "Relacionado com a visão.",
+"de": "Das Sehen betreffend.",
+"ru": "Связанный со зрением.",
+"uk": "Пов'язаний із зором."
+},
+"e": "🖼️",
+"c": "school"
+},
+{
+"id": "b1-volume",
+"w": "volume",
+"ipa": "ˈvɑl.jum",
+"pos": "n",
+"lvl": "B1",
+"def": "How loud something is, or one book in a series.",
+"ex": "Turn down the volume.",
+"m": {
+"tr": "ses seviyesi, cilt",
+"es": "volumen",
+"pt": "volume",
+"de": "Lautstärke, Band",
+"ru": "громкость, том",
+"uk": "гучність, том"
+},
+"d": {
+"tr": "Bir şeyin ne kadar yüksek olduğu ya da cilt.",
+"es": "Nivel de sonido o tomo de un libro.",
+"pt": "Nível de som ou tomo de um livro.",
+"de": "Lautstärke oder Buchband.",
+"ru": "Уровень звука или книга серии.",
+"uk": "Рівень звуку або книга серії."
+},
+"e": "🔊",
+"c": "onlineSafety"
+},
+{
+"id": "b1-vowel",
+"w": "vowel",
+"ipa": "ˈvaʊ.əl",
+"pos": "n",
+"lvl": "B1",
+"def": "The letters a, e, i, o, u.",
+"ex": "\"A\" is a vowel.",
+"m": {
+"tr": "ünlü harf",
+"es": "vocal",
+"pt": "vogal",
+"de": "Vokal",
+"ru": "гласный звук",
+"uk": "голосний"
+},
+"d": {
+"tr": "a, e, i, o, u harfleri.",
+"es": "Las letras a, e, i, o, u.",
+"pt": "As letras a, e, i, o, u.",
+"de": "Die Buchstaben a, e, i, o, u.",
+"ru": "Буквы а, е, и, о, у.",
+"uk": "Літери а, е, и, о, у."
+},
+"e": "🔤",
+"c": "school"
+},
+{
+"id": "b1-voyage",
+"w": "voyage",
+"ipa": "ˈvɔɪ.ɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "A long trip, often by sea.",
+"ex": "It was a long voyage across the ocean.",
+"m": {
+"tr": "deniz yolculuğu",
+"es": "travesía",
+"pt": "viagem (por mar)",
+"de": "Seereise",
+"ru": "плавание (путешествие)",
+"uk": "морська подорож"
+},
+"d": {
+"tr": "Çoğu zaman denizde uzun yolculuk.",
+"es": "Viaje largo por el mar.",
+"pt": "Viagem longa pelo mar.",
+"de": "Lange Reise übers Meer.",
+"ru": "Долгое путешествие по морю.",
+"uk": "Довга подорож морем."
+},
+"e": "🚢",
+"c": "travel"
+},
+{
+"id": "b1-wake",
+"w": "wake",
+"ipa": "weɪk",
+"pos": "v",
+"lvl": "B1",
+"def": "To stop sleeping.",
+"ex": "I wake at six every day.",
+"m": {
+"tr": "uyanmak",
+"es": "despertarse",
+"pt": "acordar",
+"de": "aufwachen",
+"ru": "просыпаться",
+"uk": "прокидатися"
+},
+"d": {
+"tr": "Uyumayı bırakmak.",
+"es": "Dejar de dormir.",
+"pt": "Deixar de dormir.",
+"de": "Aufhören zu schlafen.",
+"ru": "Прерывать сон.",
+"uk": "Переривати сон."
+},
+"e": "⏰",
+"c": "routine"
+},
+{
+"id": "b1-warmly",
+"w": "warmly",
+"ipa": "ˈwɔrm.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "In a friendly way, or to keep warm.",
+"ex": "They welcomed us warmly.",
+"m": {
+"tr": "sıcak bir şekilde",
+"es": "cálidamente",
+"pt": "calorosamente",
+"de": "herzlich",
+"ru": "тепло (радушно)",
+"uk": "тепло (привітно)"
+},
+"d": {
+"tr": "Dostça ya da sıcak tutacak şekilde.",
+"es": "De forma amable y cariñosa.",
+"pt": "De forma amável e carinhosa.",
+"de": "Herzlich und freundlich.",
+"ru": "Радушно, приветливо.",
+"uk": "Привітно, гостинно."
+},
+"e": "🤗",
+"c": "people"
+},
+{
+"id": "b1-warmth",
+"w": "warmth",
+"ipa": "wɔrmθ",
+"pos": "n",
+"lvl": "B1",
+"def": "Being warm, or kindness.",
+"ex": "I love the warmth of the sun.",
+"m": {
+"tr": "sıcaklık (sıcak olma)",
+"es": "calidez",
+"pt": "calor (aconchego)",
+"de": "Wärme",
+"ru": "тепло (теплота)",
+"uk": "тепло (теплота)"
+},
+"d": {
+"tr": "Sıcak olma ya da iyilik.",
+"es": "Calor o cariño.",
+"pt": "Calor ou carinho.",
+"de": "Wärme oder Herzlichkeit.",
+"ru": "Тепло или сердечность.",
+"uk": "Тепло або сердечність."
+},
+"e": "🔥",
+"c": "feelings"
+},
+{
+"id": "b1-warning",
+"w": "warning",
+"ipa": "ˈwɔr.nɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Something that tells you about danger.",
+"ex": "There's a storm warning.",
+"m": {
+"tr": "uyarı",
+"es": "advertencia, aviso",
+"pt": "aviso",
+"de": "Warnung",
+"ru": "предупреждение",
+"uk": "попередження"
+},
+"d": {
+"tr": "Tehlike hakkında haber veren şey.",
+"es": "Aviso de un peligro.",
+"pt": "Aviso de um perigo.",
+"de": "Hinweis auf Gefahr.",
+"ru": "Сообщение об опасности.",
+"uk": "Повідомлення про небезпеку."
+},
+"e": "⚠️",
+"c": "emergency"
+},
+{
+"id": "b1-warrior",
+"w": "warrior",
+"ipa": "ˈwɔr.i.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A brave fighter, often in old times.",
+"ex": "The story is about a young warrior.",
+"m": {
+"tr": "savaşçı",
+"es": "guerrero",
+"pt": "guerreiro",
+"de": "Krieger",
+"ru": "воин",
+"uk": "воїн"
+},
+"d": {
+"tr": "Çoğu zaman eski zamanlarda cesur savaşan kişi.",
+"es": "Luchador valiente de otros tiempos.",
+"pt": "Lutador corajoso de outros tempos.",
+"de": "Mutiger Kämpfer aus alter Zeit.",
+"ru": "Храбрый боец прошлых времён.",
+"uk": "Хоробрий боєць минулих часів."
+},
+"e": "🛡️",
+"c": "hobbies"
+},
+{
+"id": "b1-waste",
+"w": "waste",
+"ipa": "weɪst",
+"pos": "v",
+"lvl": "B1",
+"def": "To use more than needed, or badly.",
+"ex": "Don't waste water.",
+"m": {
+"tr": "israf etmek",
+"es": "desperdiciar",
+"pt": "desperdiçar",
+"de": "verschwenden",
+"ru": "тратить впустую",
+"uk": "марнувати"
+},
+"d": {
+"tr": "Gereğinden fazla ya da kötü kullanmak.",
+"es": "Gastar más de lo necesario.",
+"pt": "Gastar mais do que o necessário.",
+"de": "Mehr verbrauchen als nötig.",
+"ru": "Тратить больше нужного.",
+"uk": "Витрачати більше потрібного."
+},
+"e": "🗑️",
+"c": "nature"
+},
+{
+"id": "b1-weakness",
+"w": "weakness",
+"ipa": "ˈwik.nəs",
+"pos": "n",
+"lvl": "B1",
+"def": "Not being strong, or a bad point.",
+"ex": "Chocolate is my weakness.",
+"m": {
+"tr": "zayıflık",
+"es": "debilidad",
+"pt": "fraqueza",
+"de": "Schwäche",
+"ru": "слабость",
+"uk": "слабкість"
+},
+"d": {
+"tr": "Güçlü olmama ya da kötü yan.",
+"es": "Falta de fuerza o punto débil.",
+"pt": "Falta de força ou ponto fraco.",
+"de": "Fehlende Kraft.",
+"ru": "Отсутствие силы.",
+"uk": "Відсутність сили."
+},
+"e": "💔",
+"c": "people"
+},
+{
+"id": "b1-webcam",
+"w": "webcam",
+"ipa": "ˈwɛb.kæm",
+"pos": "n",
+"lvl": "B1",
+"def": "A camera on a computer.",
+"ex": "Turn on your webcam.",
+"m": {
+"tr": "web kamerası",
+"es": "cámara web",
+"pt": "webcam",
+"de": "Webcam",
+"ru": "веб-камера",
+"uk": "вебкамера"
+},
+"d": {
+"tr": "Bilgisayardaki kamera.",
+"es": "Cámara de un ordenador.",
+"pt": "Câmara de um computador.",
+"de": "Kamera am Computer.",
+"ru": "Камера на компьютере.",
+"uk": "Камера на комп'ютері."
+},
+"e": "📷",
+"c": "onlineSafety"
+},
+{
+"id": "b1-weird",
+"w": "weird",
+"ipa": "wɪrd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very strange.",
+"ex": "That's weird!",
+"m": {
+"tr": "acayip",
+"es": "raro (extraño)",
+"pt": "esquisito",
+"de": "komisch, seltsam",
+"ru": "чудной, странный",
+"uk": "чудний"
+},
+"d": {
+"tr": "Çok garip.",
+"es": "Muy extraño.",
+"pt": "Muito estranho.",
+"de": "Sehr merkwürdig.",
+"ru": "Очень странный.",
+"uk": "Дуже дивний."
+},
+"e": "🤪",
+"c": "describing"
+},
+{
+"id": "b1-well-dressed",
+"w": "well-dressed",
+"ipa": "ˌwɛlˈdrɛst",
+"pos": "adj",
+"lvl": "B1",
+"def": "Wearing nice clothes.",
+"ex": "He is always well-dressed.",
+"m": {
+"tr": "şık giyimli",
+"es": "bien vestido",
+"pt": "bem-vestido",
+"de": "gut gekleidet",
+"ru": "хорошо одетый",
+"uk": "добре вдягнений"
+},
+"d": {
+"tr": "Güzel kıyafetler giymiş.",
+"es": "Con ropa bonita.",
+"pt": "Com roupa bonita.",
+"de": "Mit schöner Kleidung.",
+"ru": "Одетый со вкусом.",
+"uk": "Вдягнений зі смаком."
+},
+"e": "🤵",
+"c": "clothes"
+},
+{
+"id": "b1-whenever",
+"w": "whenever",
+"ipa": "wɛnˈɛv.ər",
+"pos": "conj",
+"lvl": "B1",
+"def": "At any time.",
+"ex": "Call me whenever you want.",
+"m": {
+"tr": "ne zaman istersen",
+"es": "cuando quieras",
+"pt": "quando quiser",
+"de": "wann immer",
+"ru": "когда угодно",
+"uk": "будь-коли"
+},
+"d": {
+"tr": "Herhangi bir zamanda.",
+"es": "En cualquier momento.",
+"pt": "Em qualquer momento.",
+"de": "Jederzeit.",
+"ru": "В любое время.",
+"uk": "У будь-який час."
+},
+"e": "🕰️",
+"c": "time"
+},
+{
+"id": "b1-wherever",
+"w": "wherever",
+"ipa": "wɛrˈɛv.ər",
+"pos": "conj",
+"lvl": "B1",
+"def": "In any place.",
+"ex": "Sit wherever you like.",
+"m": {
+"tr": "nereye/nerede olursa",
+"es": "dondequiera",
+"pt": "onde quiser",
+"de": "wo auch immer",
+"ru": "где угодно (куда угодно)",
+"uk": "де завгодно"
+},
+"d": {
+"tr": "Herhangi bir yerde.",
+"es": "En cualquier sitio.",
+"pt": "Em qualquer sítio.",
+"de": "An jedem Ort.",
+"ru": "В любом месте.",
+"uk": "У будь-якому місці."
+},
+"e": "🗺️",
+"c": "travel"
+},
+{
+"id": "b1-whether",
+"w": "whether",
+"ipa": "ˈwɛð.ər",
+"pos": "conj",
+"lvl": "B1",
+"def": "If; used when there are two choices.",
+"ex": "I don't know whether to go or stay.",
+"m": {
+"tr": "-ip -mediği",
+"es": "si (entre dos opciones)",
+"pt": "se (entre duas opções)",
+"de": "ob",
+"ru": "ли (выбор)",
+"uk": "чи (вибір)"
+},
+"d": {
+"tr": "İki seçenek olduğunda kullanılır.",
+"es": "Se usa ante dos opciones.",
+"pt": "Usa-se perante duas opções.",
+"de": "Bei zwei Möglichkeiten.",
+"ru": "Используется при двух вариантах.",
+"uk": "Вживається при двох варіантах."
+},
+"e": "❔",
+"c": "communication"
+},
+{
+"id": "b1-whisper",
+"w": "whisper",
+"ipa": "ˈwɪs.pər",
+"pos": "v",
+"lvl": "B1",
+"def": "To speak very quietly.",
+"ex": "She whispered in my ear.",
+"m": {
+"tr": "fısıldamak",
+"es": "susurrar",
+"pt": "sussurrar",
+"de": "flüstern",
+"ru": "шептать",
+"uk": "шепотіти"
+},
+"d": {
+"tr": "Çok sessizce konuşmak.",
+"es": "Hablar muy bajo.",
+"pt": "Falar muito baixo.",
+"de": "Ganz leise sprechen.",
+"ru": "Говорить очень тихо.",
+"uk": "Говорити дуже тихо."
+},
+"e": "🤫",
+"c": "communication"
+},
+{
+"id": "b1-whoever",
+"w": "whoever",
+"ipa": "huˈɛv.ər",
+"pos": "phr",
+"lvl": "B1",
+"def": "Any person.",
+"ex": "Whoever wins gets a prize.",
+"m": {
+"tr": "her kim",
+"es": "quienquiera",
+"pt": "quem quer que",
+"de": "wer auch immer",
+"ru": "кто бы ни",
+"uk": "хто б не"
+},
+"d": {
+"tr": "Herhangi bir kişi.",
+"es": "Cualquier persona.",
+"pt": "Qualquer pessoa.",
+"de": "Jede Person.",
+"ru": "Любой человек.",
+"uk": "Будь-яка людина."
+},
+"e": "🧑",
+"c": "people"
+},
+{
+"id": "b1-widespread",
+"w": "widespread",
+"ipa": "ˈwaɪd.sprɛd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Happening in many places.",
+"ex": "The problem is widespread.",
+"m": {
+"tr": "yaygın (geniş alanda)",
+"es": "generalizado",
+"pt": "generalizado",
+"de": "weit verbreitet (Problem)",
+"ru": "широко распространённый",
+"uk": "широко поширений"
+},
+"d": {
+"tr": "Birçok yerde olan.",
+"es": "Que ocurre en muchos sitios.",
+"pt": "Que acontece em muitos sítios.",
+"de": "An vielen Orten.",
+"ru": "Происходящий повсюду.",
+"uk": "Що відбувається повсюди."
+},
+"e": "🌐",
+"c": "describing"
+},
+{
+"id": "b1-wizard",
+"w": "wizard",
+"ipa": "ˈwɪz.ərd",
+"pos": "n",
+"lvl": "B1",
+"def": "A man with magic powers in stories.",
+"ex": "The wizard waved his wand.",
+"m": {
+"tr": "büyücü",
+"es": "mago (hechicero)",
+"pt": "feiticeiro",
+"de": "Zauberer (Magier)",
+"ru": "волшебник",
+"uk": "чарівник"
+},
+"d": {
+"tr": "Hikâyelerde sihirli güçleri olan adam.",
+"es": "Hombre con poderes mágicos en cuentos.",
+"pt": "Homem com poderes mágicos nas histórias.",
+"de": "Mann mit Zauberkraft.",
+"ru": "Человек с волшебной силой.",
+"uk": "Людина з чарівною силою."
+},
+"e": "🧙",
+"c": "hobbies"
+},
+{
+"id": "b1-workshop",
+"w": "workshop",
+"ipa": "ˈwɜrk.ʃɑp",
+"pos": "n",
+"lvl": "B1",
+"def": "A class to learn a skill, or a room for making things.",
+"ex": "I went to a writing workshop.",
+"m": {
+"tr": "atölye",
+"es": "taller",
+"pt": "oficina (workshop)",
+"de": "Workshop, Werkstatt",
+"ru": "мастерская, семинар",
+"uk": "майстерня, семінар"
+},
+"d": {
+"tr": "Beceri öğrenme dersi ya da yapım odası.",
+"es": "Clase práctica o sala de trabajo.",
+"pt": "Aula prática ou sala de trabalho.",
+"de": "Kurs oder Werkstatt.",
+"ru": "Практическое занятие или цех.",
+"uk": "Практичне заняття або цех."
+},
+"e": "🛠️",
+"c": "work"
+},
+{
+"id": "b1-worn",
+"w": "worn",
+"ipa": "wɔrn",
+"pos": "adj",
+"lvl": "B1",
+"def": "Old and damaged from use.",
+"ex": "My shoes are worn.",
+"m": {
+"tr": "eskimiş, yıpranmış",
+"es": "gastado",
+"pt": "gasto",
+"de": "abgenutzt",
+"ru": "изношенный",
+"uk": "зношений"
+},
+"d": {
+"tr": "Kullanılmaktan eskimiş.",
+"es": "Estropeado por el uso.",
+"pt": "Estragado pelo uso.",
+"de": "Durch Gebrauch alt.",
+"ru": "Испорченный ноской.",
+"uk": "Зіпсований носінням."
+},
+"e": "👖",
+"c": "clothes"
+},
+{
+"id": "b1-worth",
+"w": "worth",
+"ipa": "wɜrθ",
+"pos": "adj",
+"lvl": "B1",
+"def": "Having a value, or good enough to do.",
+"ex": "The film is worth watching.",
+"m": {
+"tr": "değer, değmek",
+"es": "vale (la pena)",
+"pt": "vale (a pena)",
+"de": "wert",
+"ru": "стоящий",
+"uk": "вартий"
+},
+"d": {
+"tr": "Bir değeri olan ya da yapmaya değer.",
+"es": "Que tiene valor o merece la pena.",
+"pt": "Que tem valor ou vale a pena.",
+"de": "Hat einen Wert.",
+"ru": "Имеющий ценность.",
+"uk": "Що має цінність."
+},
+"e": "💰",
+"c": "shopping"
+},
+{
+"id": "b1-worthwhile",
+"w": "worthwhile",
+"ipa": "ˌwɜrθˈwaɪl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Good enough to spend time or money on.",
+"ex": "Learning English is worthwhile.",
+"m": {
+"tr": "zahmetine değer",
+"es": "que vale la pena",
+"pt": "que vale a pena",
+"de": "lohnenswert",
+"ru": "стоящий (усилий)",
+"uk": "вартий (зусиль)"
+},
+"d": {
+"tr": "Zaman ya da paraya değer.",
+"es": "Que merece el esfuerzo.",
+"pt": "Que merece o esforço.",
+"de": "Lohnt sich.",
+"ru": "Заслуживающий усилий.",
+"uk": "Що заслуговує зусиль."
+},
+"e": "✅",
+"c": "goals"
+},
+{
+"id": "b1-wrap",
+"w": "wrap",
+"ipa": "ræp",
+"pos": "v",
+"lvl": "B1",
+"def": "To cover something with paper or cloth.",
+"ex": "Can you wrap this gift?",
+"m": {
+"tr": "sarmak, paketlemek",
+"es": "envolver",
+"pt": "embrulhar",
+"de": "einpacken",
+"ru": "заворачивать",
+"uk": "загортати"
+},
+"d": {
+"tr": "Bir şeyi kâğıt ya da bezle örtmek.",
+"es": "Cubrir algo con papel.",
+"pt": "Cobrir algo com papel.",
+"de": "In Papier hüllen.",
+"ru": "Оборачивать бумагой.",
+"uk": "Обгортати папером."
+},
+"e": "🎁",
+"c": "shopping"
+},
+{
+"id": "b1-yell",
+"w": "yell",
+"ipa": "jɛl",
+"pos": "v",
+"lvl": "B1",
+"def": "To shout loudly.",
+"ex": "Don't yell at me!",
+"m": {
+"tr": "haykırmak",
+"es": "gritar (a alguien)",
+"pt": "berrar",
+"de": "anschreien",
+"ru": "орать",
+"uk": "кричати (горлати)"
+},
+"d": {
+"tr": "Yüksek sesle bağırmak.",
+"es": "Hablar a gritos.",
+"pt": "Falar aos berros.",
+"de": "Sehr laut rufen.",
+"ru": "Громко вопить.",
+"uk": "Голосно горлати."
+},
+"e": "📢",
+"c": "communication"
 }
 ]

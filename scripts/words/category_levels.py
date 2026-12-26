@@ -1,9 +1,9 @@
 """Levels at which each topic is offered. Each (topic, level) pair must hold 25+ words."""
 CATEGORY_LEVELS = {
     "animals": "A1 A2", "body": "A1 A2", "calendar": "A1", "city": "A1 A2", "clothes": "A1 A2",
-    "colours": "A1", "everyday": "A1 A2", "family": "A1 A2", "food": "A1 A2", "home": "A1 A2",
+    "colours": "A1", "everyday": "A1 A2", "family": "A1 A2", "food": "A1 A2 B1", "home": "A1 A2 B1",
     "nature": "A1 A2 B1", "numbers": "A1", "routine": "A1 A2", "school": "A1 A2 B1", "shopping": "A1 A2",
-    "time": "A1 A2", "transport": "A1 A2", "weather": "A1 A2",
+    "time": "A1 A2 B1", "transport": "A1 A2", "weather": "A1 A2",
     "furniture": "A2", "hobbies": "A1 A2 B1",
     "atSchool": "A2 B1", "doctor": "A2 B1", "emergency": "A2 B1", "feelings": "A2 B1", "health": "A2 B1",
     "jobs": "A2 B1", "onlineSafety": "A2 B1", "personal": "A2 B1", "pharmacy": "A2 B1",
