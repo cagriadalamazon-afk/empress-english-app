@@ -27862,5 +27862,1652 @@
 },
 "e": "🤖",
 "c": "everyday"
+},
+{
+"id": "a2-across",
+"w": "across",
+"ipa": "əˈkrɔs",
+"pos": "prep",
+"lvl": "A2",
+"def": "From one side to the other.",
+"ex": "We walked across the bridge.",
+"m": {
+"tr": "karşısına, bir uçtan öbürüne",
+"es": "a través de, al otro lado",
+"pt": "através de, de um lado ao outro",
+"de": "über (hinüber)",
+"ru": "через, поперёк",
+"uk": "через, упоперек"
+},
+"d": {
+"tr": "Bir taraftan öbür tarafa.",
+"es": "De un lado al otro.",
+"pt": "De um lado ao outro.",
+"de": "Von einer Seite zur anderen.",
+"ru": "С одной стороны на другую.",
+"uk": "З одного боку на інший."
+},
+"e": "↔️",
+"c": "everyday"
+},
+{
+"id": "a2-against",
+"w": "against",
+"ipa": "əˈɡɛnst",
+"pos": "prep",
+"lvl": "A2",
+"def": "Not agreeing with, or touching something.",
+"ex": "I'm against the plan.",
+"m": {
+"tr": "karşı",
+"es": "contra",
+"pt": "contra",
+"de": "gegen",
+"ru": "против",
+"uk": "проти"
+},
+"d": {
+"tr": "Bir şeye katılmayan ya da ona dayanan.",
+"es": "En oposición a algo o apoyado en ello.",
+"pt": "Em oposição a algo ou encostado.",
+"de": "Nicht einverstanden oder angelehnt.",
+"ru": "Не согласный или прислонённый.",
+"uk": "Не згодний або притулений."
+},
+"e": "🆚",
+"c": "everyday"
+},
+{
+"id": "a2-ahead",
+"w": "ahead",
+"ipa": "əˈhɛd",
+"pos": "adv",
+"lvl": "A2",
+"def": "In front, or in the future.",
+"ex": "Go ahead, I'll follow you.",
+"m": {
+"tr": "önde, ileride",
+"es": "adelante",
+"pt": "em frente, adiante",
+"de": "voraus, vorne",
+"ru": "впереди, вперёд",
+"uk": "попереду, вперед"
+},
+"d": {
+"tr": "Önde ya da gelecekte.",
+"es": "Delante o en el futuro.",
+"pt": "À frente ou no futuro.",
+"de": "Vorne oder in der Zukunft.",
+"ru": "Спереди или в будущем.",
+"uk": "Спереду або в майбутньому."
+},
+"e": "⏩",
+"c": "everyday"
+},
+{
+"id": "a2-among",
+"w": "among",
+"ipa": "əˈmʌŋ",
+"pos": "prep",
+"lvl": "A2",
+"def": "In the middle of a group.",
+"ex": "She is popular among her friends.",
+"m": {
+"tr": "arasında (grup)",
+"es": "entre (muchos)",
+"pt": "entre (vários)",
+"de": "unter (inmitten)",
+"ru": "среди",
+"uk": "серед"
+},
+"d": {
+"tr": "Bir grubun ortasında.",
+"es": "En medio de un grupo.",
+"pt": "No meio de um grupo.",
+"de": "Mitten in einer Gruppe.",
+"ru": "В окружении группы.",
+"uk": "В оточенні групи."
+},
+"e": "👥",
+"c": "everyday"
+},
+{
+"id": "a2-anymore",
+"w": "anymore",
+"ipa": "ˌɛn.iˈmɔr",
+"pos": "adv",
+"lvl": "A2",
+"def": "Not now, though it was true before.",
+"ex": "I don't live there anymore.",
+"m": {
+"tr": "artık (değil)",
+"es": "ya no",
+"pt": "não mais",
+"de": "nicht mehr",
+"ru": "больше не",
+"uk": "більше не"
+},
+"d": {
+"tr": "Önceden doğruydu ama şimdi değil.",
+"es": "Antes sí, pero ahora no.",
+"pt": "Antes sim, mas agora não.",
+"de": "Früher ja, jetzt nicht.",
+"ru": "Раньше было, теперь нет.",
+"uk": "Раніше було, тепер ні."
+},
+"e": "🚫",
+"c": "everyday"
+},
+{
+"id": "a2-anyway",
+"w": "anyway",
+"ipa": "ˈɛn.iˌweɪ",
+"pos": "adv",
+"lvl": "A2",
+"def": "Despite that, or to change the subject.",
+"ex": "It was raining, but we went anyway.",
+"m": {
+"tr": "yine de, neyse",
+"es": "de todos modos",
+"pt": "de qualquer forma",
+"de": "trotzdem, jedenfalls",
+"ru": "всё равно, в любом случае",
+"uk": "все одно, у будь-якому разі"
+},
+"d": {
+"tr": "Buna rağmen ya da konuyu değiştirmek için.",
+"es": "A pesar de eso o para cambiar de tema.",
+"pt": "Apesar disso ou para mudar de assunto.",
+"de": "Trotzdem oder zum Themenwechsel.",
+"ru": "Несмотря на это или чтобы сменить тему.",
+"uk": "Попри це або щоб змінити тему."
+},
+"e": "🤷‍♀️",
+"c": "everyday"
+},
+{
+"id": "a2-anywhere",
+"w": "anywhere",
+"ipa": "ˈɛn.iˌwɛr",
+"pos": "adv",
+"lvl": "A2",
+"def": "In or to any place.",
+"ex": "You can sit anywhere.",
+"m": {
+"tr": "herhangi bir yere/yerde",
+"es": "en cualquier parte",
+"pt": "em qualquer lugar",
+"de": "irgendwo, überall",
+"ru": "где угодно",
+"uk": "будь-де"
+},
+"d": {
+"tr": "Herhangi bir yerde ya da yere.",
+"es": "En cualquier lugar.",
+"pt": "Seja qual for o sítio.",
+"de": "An jedem Ort.",
+"ru": "В любом месте.",
+"uk": "У будь-якому місці."
+},
+"e": "🗺️",
+"c": "everyday"
+},
+{
+"id": "a2-apart",
+"w": "apart",
+"ipa": "əˈpɑrt",
+"pos": "adv",
+"lvl": "A2",
+"def": "Separated by space or time.",
+"ex": "The two towns are 10 km apart.",
+"m": {
+"tr": "ayrı, uzakta",
+"es": "separados, aparte",
+"pt": "separados, à parte",
+"de": "auseinander",
+"ru": "врозь, отдельно",
+"uk": "окремо, нарізно"
+},
+"d": {
+"tr": "Mekân ya da zamanla ayrılmış.",
+"es": "Separados por espacio o tiempo.",
+"pt": "Separados por espaço ou tempo.",
+"de": "Durch Raum oder Zeit getrennt.",
+"ru": "Разделённые расстоянием.",
+"uk": "Розділені відстанню."
+},
+"e": "↔️",
+"c": "everyday"
+},
+{
+"id": "a2-badly",
+"w": "badly",
+"ipa": "ˈbæd.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a bad way.",
+"ex": "He played badly today.",
+"m": {
+"tr": "kötü (biçimde)",
+"es": "mal",
+"pt": "mal",
+"de": "schlecht (Adverb)",
+"ru": "плохо",
+"uk": "погано"
+},
+"d": {
+"tr": "Kötü bir şekilde.",
+"es": "De mala manera.",
+"pt": "De má maneira.",
+"de": "Auf schlechte Art.",
+"ru": "Нехорошим образом.",
+"uk": "Недобрим чином."
+},
+"e": "👎",
+"c": "everyday"
+},
+{
+"id": "a2-besides",
+"w": "besides",
+"ipa": "bɪˈsaɪdz",
+"pos": "adv",
+"lvl": "A2",
+"def": "Also, in addition.",
+"ex": "Besides English, she speaks French.",
+"m": {
+"tr": "-nın yanı sıra, ayrıca",
+"es": "además de",
+"pt": "além de",
+"de": "außerdem",
+"ru": "кроме того",
+"uk": "крім того"
+},
+"d": {
+"tr": "Buna ek olarak.",
+"es": "Además de esto.",
+"pt": "Além disto.",
+"de": "Zusätzlich dazu.",
+"ru": "Вдобавок к этому.",
+"uk": "На додачу до цього."
+},
+"e": "➕",
+"c": "everyday"
+},
+{
+"id": "a2-beyond",
+"w": "beyond",
+"ipa": "bɪˈjɑnd",
+"pos": "prep",
+"lvl": "A2",
+"def": "On the far side of something.",
+"ex": "There's a village beyond the hills.",
+"m": {
+"tr": "ötesinde",
+"es": "más allá de",
+"pt": "além de (mais longe)",
+"de": "jenseits",
+"ru": "за пределами",
+"uk": "за межами"
+},
+"d": {
+"tr": "Bir şeyin uzak tarafında.",
+"es": "Al otro lado, más lejos.",
+"pt": "Do outro lado, mais longe.",
+"de": "Auf der anderen, fernen Seite.",
+"ru": "По ту сторону чего-то.",
+"uk": "По той бік чогось."
+},
+"e": "🌄",
+"c": "everyday"
+},
+{
+"id": "a2-certainly",
+"w": "certainly",
+"ipa": "ˈsɜr.tən.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Surely, without any doubt.",
+"ex": "I will certainly come.",
+"m": {
+"tr": "kesinlikle",
+"es": "ciertamente, claro",
+"pt": "certamente",
+"de": "sicherlich",
+"ru": "конечно, безусловно",
+"uk": "звичайно, безумовно"
+},
+"d": {
+"tr": "Hiç şüphesiz.",
+"es": "Sin ninguna duda.",
+"pt": "Sem nenhuma dúvida.",
+"de": "Ganz ohne Zweifel.",
+"ru": "Без всякого сомнения.",
+"uk": "Без жодного сумніву."
+},
+"e": "✅",
+"c": "everyday"
+},
+{
+"id": "a2-clearly",
+"w": "clearly",
+"ipa": "ˈklɪr.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a way that is easy to see, hear or understand.",
+"ex": "Please speak clearly.",
+"m": {
+"tr": "açıkça, net",
+"es": "claramente",
+"pt": "claramente",
+"de": "deutlich",
+"ru": "ясно, чётко",
+"uk": "чітко, ясно"
+},
+"d": {
+"tr": "Kolay görülecek ya da anlaşılacak şekilde.",
+"es": "De forma fácil de ver u oír.",
+"pt": "De forma fácil de ver ou ouvir.",
+"de": "Leicht zu hören oder zu sehen.",
+"ru": "Так, что легко понять.",
+"uk": "Так, що легко зрозуміти."
+},
+"e": "🔊",
+"c": "everyday"
+},
+{
+"id": "a2-correctly",
+"w": "correctly",
+"ipa": "kəˈrɛkt.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In the right way.",
+"ex": "Did I spell your name correctly?",
+"m": {
+"tr": "doğru şekilde",
+"es": "correctamente",
+"pt": "corretamente",
+"de": "richtig (Adverb)",
+"ru": "правильно",
+"uk": "правильно"
+},
+"d": {
+"tr": "Doğru bir biçimde.",
+"es": "De la forma correcta.",
+"pt": "Da forma correta.",
+"de": "Auf die richtige Art.",
+"ru": "Верным образом.",
+"uk": "Вірним чином."
+},
+"e": "✔️",
+"c": "school"
+},
+{
+"id": "a2-easily",
+"w": "easily",
+"ipa": "ˈi.zə.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Without difficulty.",
+"ex": "She won the race easily.",
+"m": {
+"tr": "kolayca",
+"es": "fácilmente",
+"pt": "facilmente",
+"de": "leicht (mühelos)",
+"ru": "легко",
+"uk": "легко"
+},
+"d": {
+"tr": "Zorluk çekmeden.",
+"es": "Sin dificultad.",
+"pt": "Sem dificuldade.",
+"de": "Ohne Mühe.",
+"ru": "Без труда.",
+"uk": "Без труднощів."
+},
+"e": "😌",
+"c": "everyday"
+},
+{
+"id": "a2-especially",
+"w": "especially",
+"ipa": "ɪˈspɛʃ.ə.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "More than usual; above all.",
+"ex": "I love fruit, especially mangoes.",
+"m": {
+"tr": "özellikle",
+"es": "especialmente",
+"pt": "especialmente",
+"de": "besonders",
+"ru": "особенно",
+"uk": "особливо"
+},
+"d": {
+"tr": "Her şeyden çok.",
+"es": "Sobre todo.",
+"pt": "Sobretudo.",
+"de": "Vor allem.",
+"ru": "Прежде всего.",
+"uk": "Насамперед."
+},
+"e": "⭐",
+"c": "everyday"
+},
+{
+"id": "a2-even",
+"w": "even",
+"ipa": "ˈi.vən",
+"pos": "adv",
+"lvl": "A2",
+"def": "Used to show something is surprising.",
+"ex": "Even my dad likes this song.",
+"m": {
+"tr": "bile",
+"es": "incluso",
+"pt": "até, mesmo",
+"de": "sogar",
+"ru": "даже",
+"uk": "навіть"
+},
+"d": {
+"tr": "Şaşırtıcı bir şeyi vurgular.",
+"es": "Muestra que algo sorprende.",
+"pt": "Mostra que algo surpreende.",
+"de": "Zeigt etwas Überraschendes.",
+"ru": "Подчёркивает неожиданность.",
+"uk": "Підкреслює несподіванку."
+},
+"e": "😲",
+"c": "everyday"
+},
+{
+"id": "a2-ever",
+"w": "ever",
+"ipa": "ˈɛv.ər",
+"pos": "adv",
+"lvl": "A2",
+"def": "At any time.",
+"ex": "Have you ever been to Paris?",
+"m": {
+"tr": "hiç (herhangi bir zaman)",
+"es": "alguna vez",
+"pt": "alguma vez",
+"de": "jemals",
+"ru": "когда-нибудь",
+"uk": "колись"
+},
+"d": {
+"tr": "Herhangi bir zamanda.",
+"es": "En algún momento.",
+"pt": "Em algum momento.",
+"de": "Zu irgendeiner Zeit.",
+"ru": "В какое-либо время.",
+"uk": "У будь-який час."
+},
+"e": "❔",
+"c": "everyday"
+},
+{
+"id": "a2-exactly",
+"w": "exactly",
+"ipa": "ɪɡˈzækt.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Completely correct, no more or less.",
+"ex": "It's exactly six o'clock.",
+"m": {
+"tr": "tam olarak",
+"es": "exactamente",
+"pt": "exatamente",
+"de": "genau",
+"ru": "точно",
+"uk": "точно"
+},
+"d": {
+"tr": "Tamamen doğru, ne fazla ne eksik.",
+"es": "Ni más ni menos.",
+"pt": "Nem mais nem menos.",
+"de": "Weder mehr noch weniger.",
+"ru": "Ни больше ни меньше.",
+"uk": "Ні більше ні менше."
+},
+"e": "🎯",
+"c": "everyday"
+},
+{
+"id": "a2-except",
+"w": "except",
+"ipa": "ɪkˈsɛpt",
+"pos": "prep",
+"lvl": "A2",
+"def": "Not including.",
+"ex": "Everyone came except Tom.",
+"m": {
+"tr": "hariç",
+"es": "excepto",
+"pt": "exceto",
+"de": "außer",
+"ru": "кроме",
+"uk": "крім"
+},
+"d": {
+"tr": "Dahil etmeden.",
+"es": "Sin incluir.",
+"pt": "Sem incluir.",
+"de": "Nicht eingeschlossen.",
+"ru": "Не включая.",
+"uk": "Не включаючи."
+},
+"e": "🚫",
+"c": "everyday"
+},
+{
+"id": "a2-extremely",
+"w": "extremely",
+"ipa": "ɪkˈstrim.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Very, very.",
+"ex": "It's extremely hot today.",
+"m": {
+"tr": "son derece",
+"es": "extremadamente",
+"pt": "extremamente",
+"de": "äußerst",
+"ru": "чрезвычайно",
+"uk": "надзвичайно"
+},
+"d": {
+"tr": "Çok çok.",
+"es": "Muchísimo.",
+"pt": "Muitíssimo.",
+"de": "Sehr, sehr.",
+"ru": "Крайне.",
+"uk": "Вкрай."
+},
+"e": "🔥",
+"c": "everyday"
+},
+{
+"id": "a2-fairly",
+"w": "fairly",
+"ipa": "ˈfɛr.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Quite, but not very.",
+"ex": "The test was fairly easy.",
+"m": {
+"tr": "oldukça",
+"es": "bastante (moderado)",
+"pt": "razoavelmente",
+"de": "ziemlich",
+"ru": "довольно",
+"uk": "досить"
+},
+"d": {
+"tr": "Biraz, ama çok değil.",
+"es": "Algo, pero no mucho.",
+"pt": "Algo, mas não muito.",
+"de": "Etwas, aber nicht sehr.",
+"ru": "В некоторой мере.",
+"uk": "Певною мірою."
+},
+"e": "〰️",
+"c": "everyday"
+},
+{
+"id": "a2-far",
+"w": "far",
+"ipa": "fɑr",
+"pos": "adv",
+"lvl": "A2",
+"def": "A long way.",
+"ex": "Is the station far from here?",
+"m": {
+"tr": "uzak",
+"es": "lejos",
+"pt": "longe",
+"de": "weit",
+"ru": "далеко",
+"uk": "далеко"
+},
+"d": {
+"tr": "Uzun bir mesafe.",
+"es": "A mucha distancia.",
+"pt": "A muita distância.",
+"de": "Eine lange Strecke.",
+"ru": "На большом расстоянии.",
+"uk": "На великій відстані."
+},
+"e": "🛣️",
+"c": "everyday"
+},
+{
+"id": "a2-finally",
+"w": "finally",
+"ipa": "ˈfaɪ.nə.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "After a long time, or last.",
+"ex": "We finally arrived home.",
+"m": {
+"tr": "sonunda",
+"es": "por fin",
+"pt": "finalmente",
+"de": "endlich",
+"ru": "наконец",
+"uk": "нарешті"
+},
+"d": {
+"tr": "Uzun bir süreden sonra.",
+"es": "Después de mucho tiempo.",
+"pt": "Depois de muito tempo.",
+"de": "Nach langer Zeit.",
+"ru": "После долгого ожидания.",
+"uk": "Після довгого очікування."
+},
+"e": "🏁",
+"c": "time"
+},
+{
+"id": "a2-fortunately",
+"w": "fortunately",
+"ipa": "ˈfɔr.tʃə.nət.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Luckily.",
+"ex": "Fortunately, no one was hurt.",
+"m": {
+"tr": "neyse ki",
+"es": "afortunadamente",
+"pt": "felizmente",
+"de": "glücklicherweise",
+"ru": "к счастью",
+"uk": "на щастя"
+},
+"d": {
+"tr": "Şans eseri.",
+"es": "Por suerte.",
+"pt": "Por sorte.",
+"de": "Zum Glück.",
+"ru": "По счастливой случайности.",
+"uk": "Через щасливий збіг."
+},
+"e": "🍀",
+"c": "everyday"
+},
+{
+"id": "a2-forever",
+"w": "forever",
+"ipa": "fərˈɛv.ər",
+"pos": "adv",
+"lvl": "A2",
+"def": "For all time.",
+"ex": "I will love you forever.",
+"m": {
+"tr": "sonsuza dek",
+"es": "para siempre",
+"pt": "para sempre",
+"de": "für immer",
+"ru": "навсегда",
+"uk": "назавжди"
+},
+"d": {
+"tr": "Her zaman için.",
+"es": "Durante todo el tiempo.",
+"pt": "Durante todo o tempo.",
+"de": "Für alle Zeit.",
+"ru": "На всё время.",
+"uk": "На весь час."
+},
+"e": "♾️",
+"c": "time"
+},
+{
+"id": "a2-happily",
+"w": "happily",
+"ipa": "ˈhæp.ə.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a happy way.",
+"ex": "The kids played happily.",
+"m": {
+"tr": "mutlu bir şekilde",
+"es": "felizmente (con alegría)",
+"pt": "alegremente",
+"de": "glücklich (Adverb)",
+"ru": "радостно",
+"uk": "радісно"
+},
+"d": {
+"tr": "Mutlu bir biçimde.",
+"es": "Con alegría.",
+"pt": "Com alegria.",
+"de": "Auf fröhliche Art.",
+"ru": "С радостью.",
+"uk": "З радістю."
+},
+"e": "😊",
+"c": "feelings"
+},
+{
+"id": "a2-hardly",
+"w": "hardly",
+"ipa": "ˈhɑrd.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Almost not.",
+"ex": "I can hardly hear you.",
+"m": {
+"tr": "neredeyse hiç",
+"es": "apenas",
+"pt": "mal (quase não)",
+"de": "kaum",
+"ru": "едва",
+"uk": "ледве"
+},
+"d": {
+"tr": "Çok az, zar zor.",
+"es": "Casi nada.",
+"pt": "Quase nada.",
+"de": "Fast gar nicht.",
+"ru": "Почти совсем не.",
+"uk": "Майже зовсім не."
+},
+"e": "🤏",
+"c": "everyday"
+},
+{
+"id": "a2-heavily",
+"w": "heavily",
+"ipa": "ˈhɛv.ə.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "A lot, or with great weight.",
+"ex": "It's raining heavily.",
+"m": {
+"tr": "şiddetle, yoğun biçimde",
+"es": "fuertemente, mucho",
+"pt": "intensamente",
+"de": "stark",
+"ru": "сильно",
+"uk": "сильно"
+},
+"d": {
+"tr": "Çok fazla ya da ağır biçimde.",
+"es": "Con mucha fuerza o cantidad.",
+"pt": "Com muita força ou quantidade.",
+"de": "In großer Menge.",
+"ru": "В большом количестве.",
+"uk": "У великій кількості."
+},
+"e": "🌧️",
+"c": "weather"
+},
+{
+"id": "a2-however",
+"w": "however",
+"ipa": "haʊˈɛv.ər",
+"pos": "adv",
+"lvl": "A2",
+"def": "But; used to add something different.",
+"ex": "It was cold. However, we went out.",
+"m": {
+"tr": "ancak, bununla birlikte",
+"es": "sin embargo",
+"pt": "no entanto",
+"de": "jedoch",
+"ru": "однако",
+"uk": "однак"
+},
+"d": {
+"tr": "Ama; farklı bir şey eklemek için.",
+"es": "Pero, para añadir algo distinto.",
+"pt": "Mas, para acrescentar algo diferente.",
+"de": "Aber; leitet einen Gegensatz ein.",
+"ru": "Но; вводит противопоставление.",
+"uk": "Але; вводить протиставлення."
+},
+"e": "🔀",
+"c": "everyday"
+},
+{
+"id": "a2-indeed",
+"w": "indeed",
+"ipa": "ɪnˈdid",
+"pos": "adv",
+"lvl": "A2",
+"def": "Really, truly.",
+"ex": "It was indeed a great day.",
+"m": {
+"tr": "gerçekten de",
+"es": "en efecto",
+"pt": "de facto",
+"de": "tatsächlich",
+"ru": "действительно (в самом деле)",
+"uk": "справді (дійсно)"
+},
+"d": {
+"tr": "Gerçekten, hakikaten.",
+"es": "Realmente, de verdad.",
+"pt": "Realmente, de verdade.",
+"de": "In der Tat.",
+"ru": "В самом деле.",
+"uk": "Насправді."
+},
+"e": "💯",
+"c": "everyday"
+},
+{
+"id": "a2-instead",
+"w": "instead",
+"ipa": "ɪnˈstɛd",
+"pos": "adv",
+"lvl": "A2",
+"def": "In place of something else.",
+"ex": "Let's have tea instead of coffee.",
+"m": {
+"tr": "yerine",
+"es": "en lugar de",
+"pt": "em vez de",
+"de": "stattdessen",
+"ru": "вместо",
+"uk": "замість"
+},
+"d": {
+"tr": "Başka bir şeyin yerine.",
+"es": "En el lugar de otra cosa.",
+"pt": "No lugar de outra coisa.",
+"de": "An Stelle von etwas.",
+"ru": "На месте другого.",
+"uk": "На місці іншого."
+},
+"e": "🔄",
+"c": "everyday"
+},
+{
+"id": "a2-luckily",
+"w": "luckily",
+"ipa": "ˈlʌk.ɪ.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Because of good luck.",
+"ex": "Luckily, I had an umbrella.",
+"m": {
+"tr": "şansa",
+"es": "por suerte",
+"pt": "por sorte",
+"de": "zum Glück",
+"ru": "по счастью",
+"uk": "щастям"
+},
+"d": {
+"tr": "İyi şans sayesinde.",
+"es": "Gracias a la buena suerte.",
+"pt": "Graças à boa sorte.",
+"de": "Durch Glück.",
+"ru": "Благодаря удаче.",
+"uk": "Завдяки удачі."
+},
+"e": "🍀",
+"c": "everyday"
+},
+{
+"id": "a2-mainly",
+"w": "mainly",
+"ipa": "ˈmeɪn.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Mostly, more than anything.",
+"ex": "I mainly eat vegetables.",
+"m": {
+"tr": "esas olarak",
+"es": "principalmente",
+"pt": "principalmente",
+"de": "hauptsächlich",
+"ru": "главным образом",
+"uk": "головним чином"
+},
+"d": {
+"tr": "Her şeyden çok.",
+"es": "Más que nada.",
+"pt": "Mais do que tudo.",
+"de": "Mehr als alles andere.",
+"ru": "Больше всего.",
+"uk": "Найбільше."
+},
+"e": "🎯",
+"c": "everyday"
+},
+{
+"id": "a2-mostly",
+"w": "mostly",
+"ipa": "ˈmoʊst.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Almost all, or usually.",
+"ex": "The students are mostly girls.",
+"m": {
+"tr": "çoğunlukla",
+"es": "en su mayoría",
+"pt": "na maioria",
+"de": "meistens",
+"ru": "в основном",
+"uk": "переважно"
+},
+"d": {
+"tr": "Neredeyse hepsi ya da genelde.",
+"es": "Casi todos o casi siempre.",
+"pt": "Quase todos ou quase sempre.",
+"de": "Fast alle oder fast immer.",
+"ru": "Почти все или почти всегда.",
+"uk": "Майже всі або майже завжди."
+},
+"e": "📊",
+"c": "everyday"
+},
+{
+"id": "a2-nearly",
+"w": "nearly",
+"ipa": "ˈnɪr.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Almost.",
+"ex": "It's nearly ten o'clock.",
+"m": {
+"tr": "neredeyse",
+"es": "casi",
+"pt": "quase",
+"de": "fast",
+"ru": "почти",
+"uk": "майже"
+},
+"d": {
+"tr": "Hemen hemen.",
+"es": "Por poco.",
+"pt": "Por pouco.",
+"de": "Beinahe.",
+"ru": "Чуть ли не.",
+"uk": "Мало не."
+},
+"e": "🔜",
+"c": "everyday"
+},
+{
+"id": "a2-perfectly",
+"w": "perfectly",
+"ipa": "ˈpɜr.fɪkt.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a perfect way, or completely.",
+"ex": "The dress fits perfectly.",
+"m": {
+"tr": "mükemmel şekilde",
+"es": "perfectamente",
+"pt": "perfeitamente",
+"de": "perfekt (Adverb)",
+"ru": "отлично, идеально",
+"uk": "ідеально"
+},
+"d": {
+"tr": "Kusursuz biçimde.",
+"es": "De forma perfecta.",
+"pt": "De forma perfeita.",
+"de": "Auf perfekte Art.",
+"ru": "Безупречно.",
+"uk": "Бездоганно."
+},
+"e": "💎",
+"c": "everyday"
+},
+{
+"id": "a2-perhaps",
+"w": "perhaps",
+"ipa": "pərˈhæps",
+"pos": "adv",
+"lvl": "A2",
+"def": "Maybe.",
+"ex": "Perhaps she is busy.",
+"m": {
+"tr": "belki de",
+"es": "tal vez",
+"pt": "porventura",
+"de": "vielleicht (eventuell)",
+"ru": "пожалуй",
+"uk": "мабуть"
+},
+"d": {
+"tr": "Olabilir.",
+"es": "Es posible que.",
+"pt": "É possível que.",
+"de": "Es kann sein.",
+"ru": "Может статься.",
+"uk": "Може бути."
+},
+"e": "🤔",
+"c": "everyday"
+},
+{
+"id": "a2-probably",
+"w": "probably",
+"ipa": "ˈprɑb.ə.bli",
+"pos": "adv",
+"lvl": "A2",
+"def": "Almost surely.",
+"ex": "It will probably rain.",
+"m": {
+"tr": "muhtemelen",
+"es": "probablemente",
+"pt": "provavelmente",
+"de": "wahrscheinlich (Adverb)",
+"ru": "вероятно",
+"uk": "ймовірно"
+},
+"d": {
+"tr": "Büyük ihtimalle.",
+"es": "Casi con seguridad.",
+"pt": "Quase com certeza.",
+"de": "Fast sicher.",
+"ru": "Скорее всего.",
+"uk": "Найпевніше."
+},
+"e": "🎲",
+"c": "everyday"
+},
+{
+"id": "a2-quietly",
+"w": "quietly",
+"ipa": "ˈkwaɪ.ət.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Without much noise.",
+"ex": "Please close the door quietly.",
+"m": {
+"tr": "sessizce",
+"es": "en silencio",
+"pt": "silenciosamente",
+"de": "leise",
+"ru": "тихо",
+"uk": "тихо"
+},
+"d": {
+"tr": "Az ses çıkararak.",
+"es": "Haciendo poco ruido.",
+"pt": "Fazendo pouco barulho.",
+"de": "Mit wenig Lärm.",
+"ru": "Не шумя.",
+"uk": "Не шумлячи."
+},
+"e": "🤫",
+"c": "everyday"
+},
+{
+"id": "a2-quite",
+"w": "quite",
+"ipa": "kwaɪt",
+"pos": "adv",
+"lvl": "A2",
+"def": "Fairly, or completely.",
+"ex": "The film was quite good.",
+"m": {
+"tr": "oldukça, epey",
+"es": "bastante",
+"pt": "bastante",
+"de": "ziemlich, recht",
+"ru": "вполне, довольно",
+"uk": "цілком, досить"
+},
+"d": {
+"tr": "Epeyce ya da tamamen.",
+"es": "Bastante o del todo.",
+"pt": "Bastante ou completamente.",
+"de": "Recht oder völlig.",
+"ru": "Весьма или полностью.",
+"uk": "Вельми або повністю."
+},
+"e": "〽️",
+"c": "everyday"
+},
+{
+"id": "a2-rather",
+"w": "rather",
+"ipa": "ˈræð.ər",
+"pos": "adv",
+"lvl": "A2",
+"def": "Quite, or more willingly.",
+"ex": "I'd rather stay at home.",
+"m": {
+"tr": "tercihen, oldukça",
+"es": "más bien, preferiblemente",
+"pt": "de preferência, um tanto",
+"de": "lieber, ziemlich",
+"ru": "скорее, довольно",
+"uk": "радше, досить"
+},
+"d": {
+"tr": "Biraz ya da daha istekli biçimde.",
+"es": "Más bien o preferiblemente.",
+"pt": "Mais propriamente ou de preferência.",
+"de": "Eher oder lieber.",
+"ru": "Охотнее или в некоторой мере.",
+"uk": "Охочіше або певною мірою."
+},
+"e": "⚖️",
+"c": "everyday"
+},
+{
+"id": "a2-regularly",
+"w": "regularly",
+"ipa": "ˈrɛɡ.jə.lər.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Often, at the same times.",
+"ex": "I exercise regularly.",
+"m": {
+"tr": "düzenli olarak",
+"es": "regularmente",
+"pt": "regularmente",
+"de": "regelmäßig (Adverb)",
+"ru": "регулярно",
+"uk": "регулярно"
+},
+"d": {
+"tr": "Sık ve belli aralıklarla.",
+"es": "A menudo y con orden.",
+"pt": "Com frequência e ordem.",
+"de": "Oft und zu festen Zeiten.",
+"ru": "Часто, через равные промежутки.",
+"uk": "Часто, через рівні проміжки."
+},
+"e": "📅",
+"c": "routine"
+},
+{
+"id": "a2-sadly",
+"w": "sadly",
+"ipa": "ˈsæd.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a sad way, or unfortunately.",
+"ex": "Sadly, the shop is closed.",
+"m": {
+"tr": "ne yazık ki, üzgünce",
+"es": "tristemente",
+"pt": "tristemente",
+"de": "leider, traurig",
+"ru": "к сожалению, грустно",
+"uk": "на жаль, сумно"
+},
+"d": {
+"tr": "Üzgün biçimde ya da maalesef.",
+"es": "Con tristeza o por desgracia.",
+"pt": "Com tristeza ou infelizmente.",
+"de": "Traurig oder bedauerlicherweise.",
+"ru": "С грустью или к несчастью.",
+"uk": "Із сумом або на лихо."
+},
+"e": "😢",
+"c": "feelings"
+},
+{
+"id": "a2-seriously",
+"w": "seriously",
+"ipa": "ˈsɪr.i.əs.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a serious way.",
+"ex": "Take your health seriously.",
+"m": {
+"tr": "ciddi olarak",
+"es": "en serio",
+"pt": "a sério",
+"de": "ernsthaft",
+"ru": "серьёзно",
+"uk": "серйозно"
+},
+"d": {
+"tr": "Ciddi bir şekilde.",
+"es": "De forma seria.",
+"pt": "De forma séria.",
+"de": "Auf ernste Art.",
+"ru": "Всерьёз.",
+"uk": "Всерйоз."
+},
+"e": "😐",
+"c": "everyday"
+},
+{
+"id": "a2-simply",
+"w": "simply",
+"ipa": "ˈsɪm.pli",
+"pos": "adv",
+"lvl": "A2",
+"def": "In an easy way, or just.",
+"ex": "Explain it simply, please.",
+"m": {
+"tr": "basitçe",
+"es": "simplemente",
+"pt": "simplesmente",
+"de": "einfach (Adverb)",
+"ru": "просто",
+"uk": "просто"
+},
+"d": {
+"tr": "Kolay bir biçimde ya da sadece.",
+"es": "De forma sencilla.",
+"pt": "De forma simples.",
+"de": "Auf einfache Art.",
+"ru": "Без сложностей.",
+"uk": "Без складнощів."
+},
+"e": "🔹",
+"c": "everyday"
+},
+{
+"id": "a2-since",
+"w": "since",
+"ipa": "sɪns",
+"pos": "prep",
+"lvl": "A2",
+"def": "From a time in the past until now.",
+"ex": "I have lived here since 2020.",
+"m": {
+"tr": "-den beri",
+"es": "desde",
+"pt": "desde",
+"de": "seit",
+"ru": "с (какого-то времени)",
+"uk": "з (якогось часу)"
+},
+"d": {
+"tr": "Geçmişteki bir zamandan şimdiye kadar.",
+"es": "Desde un momento pasado hasta ahora.",
+"pt": "Desde um momento passado até agora.",
+"de": "Von einem Zeitpunkt bis jetzt.",
+"ru": "От момента в прошлом до сейчас.",
+"uk": "Від моменту в минулому до тепер."
+},
+"e": "📆",
+"c": "time"
+},
+{
+"id": "a2-slowly",
+"w": "slowly",
+"ipa": "ˈsloʊ.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Not quickly.",
+"ex": "Please speak slowly.",
+"m": {
+"tr": "yavaşça",
+"es": "despacio",
+"pt": "devagar",
+"de": "langsam (Adverb)",
+"ru": "медленно",
+"uk": "повільно"
+},
+"d": {
+"tr": "Hızlı olmadan.",
+"es": "Sin rapidez.",
+"pt": "Sem rapidez.",
+"de": "Ohne Eile.",
+"ru": "Без спешки.",
+"uk": "Без поспіху."
+},
+"e": "🐢",
+"c": "everyday"
+},
+{
+"id": "a2-somewhere",
+"w": "somewhere",
+"ipa": "ˈsʌm.wɛr",
+"pos": "adv",
+"lvl": "A2",
+"def": "In or to a place you don't name.",
+"ex": "I left my phone somewhere.",
+"m": {
+"tr": "bir yerde, bir yere",
+"es": "en algún sitio",
+"pt": "em algum lugar",
+"de": "irgendwo",
+"ru": "где-то",
+"uk": "десь"
+},
+"d": {
+"tr": "Adı söylenmeyen bir yerde.",
+"es": "En un lugar que no se dice.",
+"pt": "Num lugar que não se diz.",
+"de": "An einem unbestimmten Ort.",
+"ru": "В неопределённом месте.",
+"uk": "У невизначеному місці."
+},
+"e": "📍",
+"c": "everyday"
+},
+{
+"id": "a2-someday",
+"w": "someday",
+"ipa": "ˈsʌm.deɪ",
+"pos": "adv",
+"lvl": "A2",
+"def": "At some time in the future.",
+"ex": "I want to visit Japan someday.",
+"m": {
+"tr": "bir gün",
+"es": "algún día",
+"pt": "algum dia",
+"de": "eines Tages",
+"ru": "когда-нибудь (в будущем)",
+"uk": "колись (у майбутньому)"
+},
+"d": {
+"tr": "Gelecekte bir zaman.",
+"es": "En algún momento futuro.",
+"pt": "Num momento futuro.",
+"de": "Irgendwann in der Zukunft.",
+"ru": "В какой-то момент будущего.",
+"uk": "У якийсь момент майбутнього."
+},
+"e": "🌠",
+"c": "time"
+},
+{
+"id": "a2-somebody",
+"w": "somebody",
+"ipa": "ˈsʌm.bɑd.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A person you don't name.",
+"ex": "Somebody is at the door.",
+"m": {
+"tr": "birisi",
+"es": "alguien",
+"pt": "alguém",
+"de": "jemand",
+"ru": "кто-то",
+"uk": "хтось"
+},
+"d": {
+"tr": "Adı söylenmeyen bir kişi.",
+"es": "Una persona que no se nombra.",
+"pt": "Uma pessoa que não se nomeia.",
+"de": "Eine unbestimmte Person.",
+"ru": "Неназванный человек.",
+"uk": "Неназвана людина."
+},
+"e": "🧑",
+"c": "everyday"
+},
+{
+"id": "a2-nobody",
+"w": "nobody",
+"ipa": "ˈnoʊ.bɑd.i",
+"pos": "n",
+"lvl": "A2",
+"def": "No person.",
+"ex": "Nobody knows the answer.",
+"m": {
+"tr": "hiç kimse",
+"es": "nadie",
+"pt": "ninguém",
+"de": "niemand",
+"ru": "никто",
+"uk": "ніхто"
+},
+"d": {
+"tr": "Hiçbir kişi.",
+"es": "Ninguna persona.",
+"pt": "Nenhuma pessoa.",
+"de": "Keine Person.",
+"ru": "Ни один человек.",
+"uk": "Жодна людина."
+},
+"e": "🚷",
+"c": "everyday"
+},
+{
+"id": "a2-though",
+"w": "though",
+"ipa": "ðoʊ",
+"pos": "conj",
+"lvl": "A2",
+"def": "But, although.",
+"ex": "It's cold, though it's sunny.",
+"m": {
+"tr": "gerçi, -e rağmen",
+"es": "aunque",
+"pt": "embora",
+"de": "obwohl",
+"ru": "хотя",
+"uk": "хоча"
+},
+"d": {
+"tr": "Ama, -e rağmen.",
+"es": "A pesar de que.",
+"pt": "Apesar de que.",
+"de": "Obgleich.",
+"ru": "Несмотря на то что.",
+"uk": "Незважаючи на те що."
+},
+"e": "🔀",
+"c": "everyday"
+},
+{
+"id": "a2-while",
+"w": "while",
+"ipa": "waɪl",
+"pos": "conj",
+"lvl": "A2",
+"def": "During the time that.",
+"ex": "I listen to music while I cook.",
+"m": {
+"tr": "-ken",
+"es": "mientras",
+"pt": "enquanto",
+"de": "während",
+"ru": "пока, в то время как",
+"uk": "поки, у той час як"
+},
+"d": {
+"tr": "Bir şey olurken.",
+"es": "Durante el tiempo en que.",
+"pt": "Durante o tempo em que.",
+"de": "In der Zeit, in der.",
+"ru": "В течение того времени, как.",
+"uk": "Протягом того часу, як."
+},
+"e": "⏳",
+"c": "time"
+},
+{
+"id": "a2-towards",
+"w": "towards",
+"ipa": "tɔrdz",
+"pos": "prep",
+"lvl": "A2",
+"def": "In the direction of.",
+"ex": "He walked towards the door.",
+"m": {
+"tr": "-e doğru",
+"es": "hacia",
+"pt": "em direção a",
+"de": "auf ... zu",
+"ru": "по направлению к",
+"uk": "у напрямку до"
+},
+"d": {
+"tr": "Bir şeyin yönüne.",
+"es": "En dirección a.",
+"pt": "Na direção de.",
+"de": "In Richtung von.",
+"ru": "В сторону чего-то.",
+"uk": "У бік чогось."
+},
+"e": "➡️",
+"c": "everyday"
+},
+{
+"id": "a2-within",
+"w": "within",
+"ipa": "wɪˈðɪn",
+"pos": "prep",
+"lvl": "A2",
+"def": "Inside a period of time or an area.",
+"ex": "I'll reply within an hour.",
+"m": {
+"tr": "içinde (süre)",
+"es": "dentro de (plazo)",
+"pt": "dentro de (prazo)",
+"de": "innerhalb",
+"ru": "в пределах, в течение",
+"uk": "протягом, у межах"
+},
+"d": {
+"tr": "Belli bir süre ya da alan içinde.",
+"es": "Antes de que pase un plazo.",
+"pt": "Antes de passar um prazo.",
+"de": "Vor Ablauf einer Zeit.",
+"ru": "До истечения срока.",
+"uk": "До закінчення строку."
+},
+"e": "⏱️",
+"c": "time"
+},
+{
+"id": "a2-without",
+"w": "without",
+"ipa": "wɪˈðaʊt",
+"pos": "prep",
+"lvl": "A2",
+"def": "Not having.",
+"ex": "I drink coffee without sugar.",
+"m": {
+"tr": "-sız, -sız olarak",
+"es": "sin",
+"pt": "sem",
+"de": "ohne",
+"ru": "без",
+"uk": "без"
+},
+"d": {
+"tr": "Bir şeye sahip olmadan.",
+"es": "No teniendo algo.",
+"pt": "Não tendo algo.",
+"de": "Ohne etwas zu haben.",
+"ru": "Не имея чего-то.",
+"uk": "Не маючи чогось."
+},
+"e": "🚫",
+"c": "everyday"
+},
+{
+"id": "a2-whatever",
+"w": "whatever",
+"ipa": "wətˈɛv.ər",
+"pos": "phr",
+"lvl": "A2",
+"def": "Anything at all.",
+"ex": "Eat whatever you want.",
+"m": {
+"tr": "her ne",
+"es": "lo que sea",
+"pt": "o que quer que",
+"de": "was auch immer",
+"ru": "что угодно",
+"uk": "що завгодно"
+},
+"d": {
+"tr": "Ne olursa olsun.",
+"es": "Cualquier cosa.",
+"pt": "Qualquer coisa.",
+"de": "Egal was.",
+"ru": "Всё что угодно.",
+"uk": "Будь-що."
+},
+"e": "🤷",
+"c": "everyday"
+},
+{
+"id": "a2-next-to",
+"w": "next to",
+"ipa": "ˈnɛkst tu",
+"pos": "prep",
+"lvl": "A2",
+"def": "Beside.",
+"ex": "The bank is next to the school.",
+"m": {
+"tr": "yanında (bitişik)",
+"es": "junto a",
+"pt": "ao lado de (pegado)",
+"de": "direkt neben",
+"ru": "возле, рядом",
+"uk": "поряд, біля"
+},
+"d": {
+"tr": "Hemen yan tarafında.",
+"es": "Pegado al lado de algo.",
+"pt": "Mesmo ao lado de algo.",
+"de": "Direkt daneben.",
+"ru": "Совсем рядом с чем-то.",
+"uk": "Зовсім поряд із чимось."
+},
+"e": "🧍‍♂️",
+"c": "everyday"
+},
+{
+"id": "a2-outside",
+"w": "outside",
+"ipa": "ˌaʊtˈsaɪd",
+"pos": "adv",
+"lvl": "A2",
+"def": "Not in a building.",
+"ex": "Let's eat outside.",
+"m": {
+"tr": "dışarıda",
+"es": "afuera",
+"pt": "lá fora",
+"de": "draußen",
+"ru": "на улице, снаружи",
+"uk": "надворі, ззовні"
+},
+"d": {
+"tr": "Bir binanın içinde olmayan.",
+"es": "Fuera de un edificio.",
+"pt": "Fora de um edifício.",
+"de": "Außerhalb eines Gebäudes.",
+"ru": "Вне здания.",
+"uk": "Поза будівлею."
+},
+"e": "🌳",
+"c": "everyday"
+},
+{
+"id": "a2-overseas",
+"w": "overseas",
+"ipa": "ˌoʊ.vərˈsiz",
+"pos": "adv",
+"lvl": "A2",
+"def": "In or to a foreign country across the sea.",
+"ex": "She studied overseas.",
+"m": {
+"tr": "yurt dışında",
+"es": "en el extranjero",
+"pt": "no exterior",
+"de": "im Ausland",
+"ru": "за границей",
+"uk": "за кордоном"
+},
+"d": {
+"tr": "Denizin ötesindeki yabancı bir ülkede.",
+"es": "En otro país, al otro lado del mar.",
+"pt": "Noutro país, do outro lado do mar.",
+"de": "In einem fernen Land.",
+"ru": "В другой стране за морем.",
+"uk": "В іншій країні за морем."
+},
+"e": "✈️",
+"c": "travel"
 }
 ]
