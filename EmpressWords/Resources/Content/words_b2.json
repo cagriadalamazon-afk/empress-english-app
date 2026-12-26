@@ -4912,5 +4912,1598 @@
 },
 "e": "🖊️",
 "c": "college"
+},
+{
+"id": "b2-refurbish",
+"w": "refurbish",
+"ipa": "ˌriˈfɜr.bɪʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To repair and decorate a building so it looks new.",
+"ex": "The landlord refurbished the kitchen.",
+"m": {
+"tr": "yenilemek, tadilat yapmak",
+"es": "reformar",
+"pt": "reformar",
+"de": "renovieren",
+"ru": "обновлять, делать ремонт",
+"uk": "оновлювати, робити ремонт"
+},
+"d": {
+"tr": "Bir binayı yeni görünecek şekilde onarıp düzenlemek.",
+"es": "Reparar y decorar un edificio para que parezca nuevo.",
+"pt": "Consertar e decorar um prédio para parecer novo.",
+"de": "Ein Gebäude reparieren und neu gestalten.",
+"ru": "Ремонтировать и отделывать помещение заново.",
+"uk": "Ремонтувати й оздоблювати приміщення наново."
+},
+"e": "🛠️",
+"c": "apartment"
+},
+{
+"id": "b2-insulation",
+"w": "insulation",
+"ipa": "ˌɪn.səˈleɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Material that stops heat from leaving a building.",
+"ex": "Good insulation keeps heating bills low.",
+"m": {
+"tr": "yalıtım",
+"es": "aislamiento",
+"pt": "isolamento",
+"de": "Dämmung",
+"ru": "утепление, изоляция",
+"uk": "утеплення, ізоляція"
+},
+"d": {
+"tr": "Isının binadan çıkmasını önleyen malzeme.",
+"es": "Material que impide que el calor salga del edificio.",
+"pt": "Material que impede o calor de sair do prédio.",
+"de": "Material, das Wärme im Gebäude hält.",
+"ru": "Материал, сохраняющий тепло в здании.",
+"uk": "Матеріал, що зберігає тепло в будівлі."
+},
+"e": "🧱",
+"c": "apartment"
+},
+{
+"id": "b2-condensation",
+"w": "condensation",
+"ipa": "ˌkɑn.denˈseɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Small drops of water on cold windows or walls.",
+"ex": "There's condensation on the windows every morning.",
+"m": {
+"tr": "yoğuşma, buğu",
+"es": "condensación",
+"pt": "condensação",
+"de": "Kondenswasser",
+"ru": "конденсат",
+"uk": "конденсат"
+},
+"d": {
+"tr": "Soğuk camlarda ya da duvarlarda oluşan küçük su damlaları.",
+"es": "Gotas pequeñas de agua en ventanas o paredes frías.",
+"pt": "Gotinhas de água em janelas ou paredes frias.",
+"de": "Kleine Wassertropfen an kalten Fenstern.",
+"ru": "Капли воды на холодных окнах или стенах.",
+"uk": "Краплі води на холодних вікнах чи стінах."
+},
+"e": "💦",
+"c": "apartment"
+},
+{
+"id": "b2-notice-period",
+"w": "notice period",
+"ipa": "ˈnoʊ.tɪs ˌpɪr.i.əd",
+"pos": "n",
+"lvl": "B2",
+"def": "The time you must tell someone before you leave.",
+"ex": "The notice period is two months.",
+"m": {
+"tr": "ihbar süresi",
+"es": "plazo de preaviso",
+"pt": "aviso prévio",
+"de": "Kündigungsfrist",
+"ru": "срок уведомления",
+"uk": "строк повідомлення"
+},
+"d": {
+"tr": "Ayrılmadan önce birine haber vermen gereken süre.",
+"es": "El tiempo que debes avisar antes de irte.",
+"pt": "O tempo que se deve avisar antes de sair.",
+"de": "Zeit, die man vor dem Auszug Bescheid geben muss.",
+"ru": "Срок, за который нужно предупредить об уходе.",
+"uk": "Строк, за який треба попередити про вихід."
+},
+"e": "⏳",
+"c": "apartment"
+},
+{
+"id": "b2-inventory",
+"w": "inventory",
+"ipa": "ˈɪn.vən.tɔr.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A list of everything in a rented home.",
+"ex": "Check the inventory when you move in.",
+"m": {
+"tr": "demirbaş listesi",
+"es": "inventario",
+"pt": "inventário",
+"de": "Inventarliste",
+"ru": "опись имущества",
+"uk": "опис майна"
+},
+"d": {
+"tr": "Kiralık bir evdeki her şeyin listesi.",
+"es": "Lista de todo lo que hay en una casa alquilada.",
+"pt": "Lista de tudo que há numa casa alugada.",
+"de": "Liste aller Dinge in einer Mietwohnung.",
+"ru": "Список всего в арендованном жилье.",
+"uk": "Список усього в орендованому житлі."
+},
+"e": "📋",
+"c": "apartment"
+},
+{
+"id": "b2-fixtures-and-fittings",
+"w": "fixtures and fittings",
+"ipa": "ˌfɪks.tʃərz ən ˈfɪt.ɪŋz",
+"pos": "n",
+"lvl": "B2",
+"def": "Things that are fixed in a home, like taps and lights.",
+"ex": "The rent includes all fixtures and fittings.",
+"m": {
+"tr": "sabit tesisat ve donanım",
+"es": "instalaciones y accesorios",
+"pt": "instalações e acessórios",
+"de": "Einbauten und Zubehör",
+"ru": "оборудование и фурнитура",
+"uk": "обладнання й фурнітура"
+},
+"d": {
+"tr": "Musluk ve lamba gibi evde sabit olan şeyler.",
+"es": "Cosas fijas de la casa, como grifos y luces.",
+"pt": "Coisas fixas da casa, como torneiras e luzes.",
+"de": "Fest eingebaute Dinge wie Hähne und Lampen.",
+"ru": "Встроенные вещи: краны, светильники.",
+"uk": "Вбудовані речі: крани, світильники."
+},
+"e": "🚿",
+"c": "apartment"
+},
+{
+"id": "b2-letting-agent",
+"w": "letting agent",
+"ipa": "ˈlet.ɪŋ ˌeɪ.dʒənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A company that rents homes for landlords.",
+"ex": "Call the letting agent about the boiler.",
+"m": {
+"tr": "kiralama acentesi",
+"es": "agencia de alquiler",
+"pt": "imobiliária de aluguel",
+"de": "Vermietungsagentur",
+"ru": "агентство по аренде",
+"uk": "агентство з оренди"
+},
+"d": {
+"tr": "Ev sahipleri adına ev kiralayan şirket.",
+"es": "Empresa que alquila casas en nombre de los dueños.",
+"pt": "Empresa que aluga imóveis pelos proprietários.",
+"de": "Firma, die für Vermieter Wohnungen vermietet.",
+"ru": "Компания, сдающая жильё за владельцев.",
+"uk": "Компанія, що здає житло за власників."
+},
+"e": "🏢",
+"c": "apartment"
+},
+{
+"id": "b2-burst-pipe",
+"w": "burst pipe",
+"ipa": "ˌbɜrst ˈpaɪp",
+"pos": "n",
+"lvl": "B2",
+"def": "A water pipe that has broken open.",
+"ex": "A burst pipe flooded the kitchen.",
+"m": {
+"tr": "patlamış boru",
+"es": "tubería reventada",
+"pt": "cano estourado",
+"de": "geplatztes Rohr",
+"ru": "лопнувшая труба",
+"uk": "лопнула труба"
+},
+"d": {
+"tr": "Kırılıp açılmış su borusu.",
+"es": "Tubería de agua que se ha roto.",
+"pt": "Cano de água que se rompeu.",
+"de": "Wasserrohr, das aufgeplatzt ist.",
+"ru": "Разорвавшаяся водопроводная труба.",
+"uk": "Розірвана водопровідна труба."
+},
+"e": "💥",
+"c": "apartment"
+},
+{
+"id": "b2-drainage",
+"w": "drainage",
+"ipa": "ˈdreɪ.nɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "The system of pipes that takes away waste water.",
+"ex": "The drainage is blocked again.",
+"m": {
+"tr": "drenaj, kanalizasyon",
+"es": "desagüe",
+"pt": "drenagem",
+"de": "Entwässerung",
+"ru": "канализация, водоотвод",
+"uk": "каналізація, водовідведення"
+},
+"d": {
+"tr": "Atık suyu götüren boru sistemi.",
+"es": "Sistema de tuberías que se lleva el agua sucia.",
+"pt": "Sistema de canos que leva a água suja.",
+"de": "Rohrsystem, das Abwasser ableitet.",
+"ru": "Система труб для отвода сточных вод.",
+"uk": "Система труб для відведення стічних вод."
+},
+"e": "🕳️",
+"c": "apartment"
+},
+{
+"id": "b2-extractor-fan",
+"w": "extractor fan",
+"ipa": "ɪkˈstræk.tər ˌfæn",
+"pos": "n",
+"lvl": "B2",
+"def": "A fan that takes steam or smells out of a room.",
+"ex": "Turn on the extractor fan when you shower.",
+"m": {
+"tr": "aspiratör",
+"es": "extractor de aire",
+"pt": "exaustor",
+"de": "Abluftventilator",
+"ru": "вытяжка",
+"uk": "витяжка"
+},
+"d": {
+"tr": "Odadan buharı ya da kokuyu çeken fan.",
+"es": "Ventilador que saca el vapor o los olores.",
+"pt": "Ventilador que tira vapor ou cheiros.",
+"de": "Lüfter, der Dampf oder Gerüche absaugt.",
+"ru": "Вентилятор, убирающий пар и запахи.",
+"uk": "Вентилятор, що прибирає пару й запахи."
+},
+"e": "🌀",
+"c": "apartment"
+},
+{
+"id": "b2-double-glazing",
+"w": "double glazing",
+"ipa": "ˌdʌb.əl ˈɡleɪ.zɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Windows with two layers of glass to keep heat in.",
+"ex": "Double glazing makes the flat quieter.",
+"m": {
+"tr": "çift cam",
+"es": "doble acristalamiento",
+"pt": "vidro duplo",
+"de": "Doppelverglasung",
+"ru": "двойные стеклопакеты",
+"uk": "подвійне скління"
+},
+"d": {
+"tr": "Isıyı içeride tutmak için iki kat camlı pencereler.",
+"es": "Ventanas con dos capas de cristal para guardar el calor.",
+"pt": "Janelas com duas camadas de vidro para manter o calor.",
+"de": "Fenster mit zwei Glasschichten.",
+"ru": "Окна с двумя слоями стекла.",
+"uk": "Вікна з двома шарами скла."
+},
+"e": "🪟",
+"c": "apartment"
+},
+{
+"id": "b2-wear-and-tear",
+"w": "wear and tear",
+"ipa": "ˌwer ən ˈter",
+"pos": "n",
+"lvl": "B2",
+"def": "Normal damage from using something over time.",
+"ex": "The landlord can't charge for normal wear and tear.",
+"m": {
+"tr": "normal yıpranma",
+"es": "desgaste natural",
+"pt": "desgaste natural",
+"de": "Abnutzung",
+"ru": "естественный износ",
+"uk": "природний знос"
+},
+"d": {
+"tr": "Bir şeyi zamanla kullanmaktan gelen normal hasar.",
+"es": "Daño normal por usar algo con el tiempo.",
+"pt": "Dano normal pelo uso com o tempo.",
+"de": "Normale Schäden durch Gebrauch.",
+"ru": "Обычный износ от использования.",
+"uk": "Звичайний знос від використання."
+},
+"e": "🧦",
+"c": "apartment"
+},
+{
+"id": "b2-safety-certificate",
+"w": "safety certificate",
+"ipa": "ˈseɪf.ti sərˌtɪf.ɪ.kət",
+"pos": "n",
+"lvl": "B2",
+"def": "A document that shows gas or electricity is safe.",
+"ex": "Ask the landlord for the gas safety certificate.",
+"m": {
+"tr": "güvenlik belgesi",
+"es": "certificado de seguridad",
+"pt": "certificado de segurança",
+"de": "Sicherheitszertifikat",
+"ru": "сертификат безопасности",
+"uk": "сертифікат безпеки"
+},
+"d": {
+"tr": "Gazın ya da elektriğin güvenli olduğunu gösteren belge.",
+"es": "Documento que muestra que el gas o la luz son seguros.",
+"pt": "Documento que mostra que gás ou luz são seguros.",
+"de": "Dokument, dass Gas oder Strom sicher ist.",
+"ru": "Документ о безопасности газа или электричества.",
+"uk": "Документ про безпеку газу чи електрики."
+},
+"e": "📜",
+"c": "apartment"
+},
+{
+"id": "b2-disrepair",
+"w": "disrepair",
+"ipa": "ˌdɪs.rɪˈper",
+"pos": "n",
+"lvl": "B2",
+"def": "A bad condition because repairs have not been done.",
+"ex": "The building fell into disrepair.",
+"m": {
+"tr": "bakımsızlık",
+"es": "mal estado",
+"pt": "mau estado de conservação",
+"de": "Verfall",
+"ru": "ветхость",
+"uk": "занепад"
+},
+"d": {
+"tr": "Onarım yapılmadığı için kötü durum.",
+"es": "Mal estado porque no se han hecho reparaciones.",
+"pt": "Mau estado por falta de reparos.",
+"de": "Schlechter Zustand, weil nicht repariert wurde.",
+"ru": "Плохое состояние из-за отсутствия ремонта.",
+"uk": "Поганий стан через відсутність ремонту."
+},
+"e": "🏚️",
+"c": "apartment"
+},
+{
+"id": "b2-infestation",
+"w": "infestation",
+"ipa": "ˌɪn.fesˈteɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A large number of insects or animals living where they shouldn't.",
+"ex": "The flat had an infestation of ants.",
+"m": {
+"tr": "haşere istilası",
+"es": "plaga",
+"pt": "infestação",
+"de": "Befall",
+"ru": "нашествие (вредителей)",
+"uk": "навала (шкідників)"
+},
+"d": {
+"tr": "Olmamaları gereken yerde yaşayan çok sayıda böcek ya da hayvan.",
+"es": "Muchos insectos o animales viviendo donde no deberían.",
+"pt": "Muitos insetos ou animais vivendo onde não deviam.",
+"de": "Viele Insekten oder Tiere, wo sie nicht sein sollten.",
+"ru": "Множество вредителей там, где их быть не должно.",
+"uk": "Безліч шкідників там, де їх не має бути."
+},
+"e": "🐜",
+"c": "apartment"
+},
+{
+"id": "b2-renew",
+"w": "renew",
+"ipa": "rɪˈnu",
+"pos": "v",
+"lvl": "B2",
+"def": "To make an agreement continue for longer.",
+"ex": "We decided to renew the lease for another year.",
+"m": {
+"tr": "yenilemek (sözleşme)",
+"es": "renovar",
+"pt": "renovar",
+"de": "verlängern",
+"ru": "продлевать",
+"uk": "продовжувати"
+},
+"d": {
+"tr": "Bir anlaşmanın daha uzun süre devam etmesini sağlamak.",
+"es": "Hacer que un acuerdo dure más tiempo.",
+"pt": "Fazer um acordo durar mais tempo.",
+"de": "Einen Vertrag länger laufen lassen.",
+"ru": "Продлить действие соглашения.",
+"uk": "Продовжити дію угоди."
+},
+"e": "🔄",
+"c": "apartment"
+},
+{
+"id": "b2-terminate",
+"w": "terminate",
+"ipa": "ˈtɜr.mə.neɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To end something officially.",
+"ex": "You can terminate the contract with one month's notice.",
+"m": {
+"tr": "feshetmek",
+"es": "rescindir",
+"pt": "rescindir",
+"de": "kündigen",
+"ru": "расторгать",
+"uk": "розривати"
+},
+"d": {
+"tr": "Bir şeyi resmî olarak bitirmek.",
+"es": "Terminar algo oficialmente.",
+"pt": "Encerrar algo oficialmente.",
+"de": "Etwas offiziell beenden.",
+"ru": "Официально прекращать.",
+"uk": "Офіційно припиняти."
+},
+"e": "🛑",
+"c": "apartment"
+},
+{
+"id": "b2-rental-market",
+"w": "rental market",
+"ipa": "ˈren.təl ˌmɑr.kɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "All the homes available to rent and their prices.",
+"ex": "The rental market in Istanbul is very expensive.",
+"m": {
+"tr": "kiralık konut piyasası",
+"es": "mercado del alquiler",
+"pt": "mercado de aluguel",
+"de": "Mietmarkt",
+"ru": "рынок аренды",
+"uk": "ринок оренди"
+},
+"d": {
+"tr": "Kiralık tüm evler ve fiyatları.",
+"es": "Todas las viviendas en alquiler y sus precios.",
+"pt": "Todos os imóveis para alugar e seus preços.",
+"de": "Alle Mietwohnungen und ihre Preise.",
+"ru": "Всё жильё в аренду и его цены.",
+"uk": "Усе житло в оренду та його ціни."
+},
+"e": "📊",
+"c": "apartment"
+},
+{
+"id": "b2-faulty-wiring",
+"w": "faulty wiring",
+"ipa": "ˌfɔl.ti ˈwaɪr.ɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Electrical wires that don't work safely.",
+"ex": "The fire was caused by faulty wiring.",
+"m": {
+"tr": "arızalı elektrik tesisatı",
+"es": "instalación eléctrica defectuosa",
+"pt": "fiação defeituosa",
+"de": "fehlerhafte Verkabelung",
+"ru": "неисправная проводка",
+"uk": "несправна проводка"
+},
+"d": {
+"tr": "Güvenli çalışmayan elektrik kabloları.",
+"es": "Cables eléctricos que no funcionan de forma segura.",
+"pt": "Fios elétricos que não funcionam com segurança.",
+"de": "Stromleitungen, die nicht sicher sind.",
+"ru": "Электропроводка, работающая небезопасно.",
+"uk": "Електропроводка, що працює небезпечно."
+},
+"e": "🔌",
+"c": "apartment"
+},
+{
+"id": "b2-current-account",
+"w": "current account",
+"ipa": "ˈkɜr.ənt əˌkaʊnt",
+"pos": "n",
+"lvl": "B2",
+"def": "A bank account for everyday money.",
+"ex": "My salary goes into my current account.",
+"m": {
+"tr": "vadesiz hesap",
+"es": "cuenta corriente",
+"pt": "conta corrente",
+"de": "Girokonto",
+"ru": "текущий счёт",
+"uk": "поточний рахунок"
+},
+"d": {
+"tr": "Günlük para için banka hesabı.",
+"es": "Cuenta bancaria para el dinero del día a día.",
+"pt": "Conta bancária para o dinheiro do dia a dia.",
+"de": "Bankkonto für das tägliche Geld.",
+"ru": "Счёт для повседневных денег.",
+"uk": "Рахунок для щоденних грошей."
+},
+"e": "🏦",
+"c": "bank"
+},
+{
+"id": "b2-joint-account",
+"w": "joint account",
+"ipa": "ˌdʒɔɪnt əˈkaʊnt",
+"pos": "n",
+"lvl": "B2",
+"def": "A bank account shared by two people.",
+"ex": "We have a joint account for the bills.",
+"m": {
+"tr": "ortak hesap",
+"es": "cuenta conjunta",
+"pt": "conta conjunta",
+"de": "Gemeinschaftskonto",
+"ru": "совместный счёт",
+"uk": "спільний рахунок"
+},
+"d": {
+"tr": "İki kişinin paylaştığı banka hesabı.",
+"es": "Cuenta bancaria que comparten dos personas.",
+"pt": "Conta bancária dividida por duas pessoas.",
+"de": "Bankkonto für zwei Personen.",
+"ru": "Счёт, общий для двоих.",
+"uk": "Рахунок, спільний для двох."
+},
+"e": "👫",
+"c": "bank"
+},
+{
+"id": "b2-standing-order",
+"w": "standing order",
+"ipa": "ˌstæn.dɪŋ ˈɔr.dər",
+"pos": "n",
+"lvl": "B2",
+"def": "An instruction to pay the same amount regularly.",
+"ex": "I pay my rent by standing order.",
+"m": {
+"tr": "düzenli ödeme talimatı",
+"es": "orden permanente",
+"pt": "transferência programada",
+"de": "Dauerauftrag",
+"ru": "регулярный платёж",
+"uk": "регулярний платіж"
+},
+"d": {
+"tr": "Düzenli olarak aynı tutarı ödeme talimatı.",
+"es": "Orden de pagar la misma cantidad con regularidad.",
+"pt": "Ordem para pagar o mesmo valor regularmente.",
+"de": "Auftrag, regelmäßig denselben Betrag zu zahlen.",
+"ru": "Поручение регулярно платить одну сумму.",
+"uk": "Доручення регулярно сплачувати одну суму."
+},
+"e": "🔁",
+"c": "bank"
+},
+{
+"id": "b2-overdrawn",
+"w": "overdrawn",
+"ipa": "ˌoʊ.vərˈdrɔn",
+"pos": "adj",
+"lvl": "B2",
+"def": "Having taken out more money than you have in the bank.",
+"ex": "I'm overdrawn until payday.",
+"m": {
+"tr": "hesabı eksiye düşmüş",
+"es": "en descubierto",
+"pt": "no vermelho",
+"de": "überzogen",
+"ru": "в минусе (по счёту)",
+"uk": "у мінусі (на рахунку)"
+},
+"d": {
+"tr": "Bankada olandan fazla para çekmiş.",
+"es": "Que ha sacado más dinero del que tiene.",
+"pt": "Que tirou mais dinheiro do que tem.",
+"de": "Mehr Geld abgehoben, als auf dem Konto ist.",
+"ru": "Снявший больше, чем есть на счёте.",
+"uk": "Що зняв більше, ніж є на рахунку."
+},
+"e": "🔻",
+"c": "bank"
+},
+{
+"id": "b2-iban",
+"w": "IBAN",
+"ipa": "ˈaɪ.bæn",
+"pos": "n",
+"lvl": "B2",
+"def": "An international number for a bank account.",
+"ex": "Send me your IBAN for the transfer.",
+"m": {
+"tr": "IBAN",
+"es": "IBAN",
+"pt": "IBAN",
+"de": "IBAN",
+"ru": "IBAN",
+"uk": "IBAN"
+},
+"d": {
+"tr": "Banka hesabının uluslararası numarası.",
+"es": "Número internacional de una cuenta bancaria.",
+"pt": "Número internacional de uma conta bancária.",
+"de": "Internationale Kontonummer.",
+"ru": "Международный номер банковского счёта.",
+"uk": "Міжнародний номер банківського рахунку."
+},
+"e": "🌍",
+"c": "bank"
+},
+{
+"id": "b2-security-question",
+"w": "security question",
+"ipa": "sɪˈkjʊr.ə.ti ˌkwes.tʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A personal question that checks it is really you.",
+"ex": "Answer the security question to log in.",
+"m": {
+"tr": "güvenlik sorusu",
+"es": "pregunta de seguridad",
+"pt": "pergunta de segurança",
+"de": "Sicherheitsfrage",
+"ru": "контрольный вопрос",
+"uk": "контрольне питання"
+},
+"d": {
+"tr": "Gerçekten sen olduğunu kontrol eden kişisel soru.",
+"es": "Pregunta personal que comprueba que eres tú.",
+"pt": "Pergunta pessoal que confere que é você.",
+"de": "Persönliche Frage zur Bestätigung der Identität.",
+"ru": "Личный вопрос для проверки личности.",
+"uk": "Особисте питання для перевірки особи."
+},
+"e": "❓",
+"c": "bank"
+},
+{
+"id": "b2-identity-check",
+"w": "identity check",
+"ipa": "aɪˈden.tə.ti ˌtʃek",
+"pos": "n",
+"lvl": "B2",
+"def": "Making sure a person is who they say.",
+"ex": "The bank did an identity check before opening the account.",
+"m": {
+"tr": "kimlik doğrulama",
+"es": "verificación de identidad",
+"pt": "verificação de identidade",
+"de": "Identitätsprüfung",
+"ru": "проверка личности",
+"uk": "перевірка особи"
+},
+"d": {
+"tr": "Bir kişinin söylediği kişi olduğundan emin olmak.",
+"es": "Comprobar que una persona es quien dice ser.",
+"pt": "Confirmar que a pessoa é quem diz ser.",
+"de": "Prüfen, ob jemand ist, wer er sagt.",
+"ru": "Проверка, что человек тот, за кого себя выдаёт.",
+"uk": "Перевірка, що людина та, за кого себе видає."
+},
+"e": "🪪",
+"c": "bank"
+},
+{
+"id": "b2-authorise",
+"w": "authorise",
+"ipa": "ˈɔ.θə.raɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To give official permission for something.",
+"ex": "Please authorise the payment in your app.",
+"m": {
+"tr": "onaylamak, yetki vermek",
+"es": "autorizar",
+"pt": "autorizar",
+"de": "genehmigen",
+"ru": "разрешать, подтверждать",
+"uk": "дозволяти, підтверджувати"
+},
+"d": {
+"tr": "Bir şeye resmî izin vermek.",
+"es": "Dar permiso oficial para algo.",
+"pt": "Dar permissão oficial para algo.",
+"de": "Offiziell erlauben.",
+"ru": "Официально давать разрешение.",
+"uk": "Офіційно давати дозвіл."
+},
+"e": "✅",
+"c": "bank"
+},
+{
+"id": "b2-declined",
+"w": "declined",
+"ipa": "dɪˈklaɪnd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not accepted (about a card payment).",
+"ex": "My card was declined at the shop.",
+"m": {
+"tr": "reddedildi",
+"es": "rechazada",
+"pt": "recusado",
+"de": "abgelehnt",
+"ru": "отклонён",
+"uk": "відхилено"
+},
+"d": {
+"tr": "Kabul edilmedi (kart ödemesi için).",
+"es": "No aceptada (pago con tarjeta).",
+"pt": "Não aceito (pagamento com cartão).",
+"de": "Nicht akzeptiert (Kartenzahlung).",
+"ru": "Не принят (о платеже картой).",
+"uk": "Не прийнято (про платіж карткою)."
+},
+"e": "🚫",
+"c": "bank"
+},
+{
+"id": "b2-dispute",
+"w": "dispute",
+"ipa": "dɪˈspjut",
+"pos": "v",
+"lvl": "B2",
+"def": "To say officially that something is wrong.",
+"ex": "I disputed the payment with my bank.",
+"m": {
+"tr": "itiraz etmek",
+"es": "reclamar, impugnar",
+"pt": "contestar",
+"de": "anfechten",
+"ru": "оспаривать",
+"uk": "оскаржувати"
+},
+"d": {
+"tr": "Bir şeyin yanlış olduğunu resmî olarak söylemek.",
+"es": "Decir oficialmente que algo está mal.",
+"pt": "Dizer oficialmente que algo está errado.",
+"de": "Offiziell widersprechen.",
+"ru": "Официально заявлять, что что-то неверно.",
+"uk": "Офіційно заявляти, що щось неправильно."
+},
+"e": "⚖️",
+"c": "bank"
+},
+{
+"id": "b2-credit-limit",
+"w": "credit limit",
+"ipa": "ˈkred.ɪt ˌlɪm.ɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "The most money you can spend on a credit card.",
+"ex": "My credit limit is 20,000 lira.",
+"m": {
+"tr": "kredi limiti",
+"es": "límite de crédito",
+"pt": "limite de crédito",
+"de": "Kreditrahmen",
+"ru": "кредитный лимит",
+"uk": "кредитний ліміт"
+},
+"d": {
+"tr": "Kredi kartıyla harcayabileceğin en fazla para.",
+"es": "El dinero máximo que puedes gastar con la tarjeta.",
+"pt": "O máximo que você pode gastar no cartão.",
+"de": "Höchstbetrag auf der Kreditkarte.",
+"ru": "Максимум, который можно потратить по карте.",
+"uk": "Максимум, який можна витратити карткою."
+},
+"e": "📏",
+"c": "bank"
+},
+{
+"id": "b2-minimum-payment",
+"w": "minimum payment",
+"ipa": "ˌmɪn.ə.məm ˈpeɪ.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "The smallest amount you must pay on a credit card each month.",
+"ex": "Paying only the minimum payment costs more in interest.",
+"m": {
+"tr": "asgari ödeme",
+"es": "pago mínimo",
+"pt": "pagamento mínimo",
+"de": "Mindestzahlung",
+"ru": "минимальный платёж",
+"uk": "мінімальний платіж"
+},
+"d": {
+"tr": "Kredi kartına her ay ödemen gereken en az miktar.",
+"es": "La cantidad más pequeña que debes pagar cada mes.",
+"pt": "O menor valor a pagar no cartão por mês.",
+"de": "Kleinster monatlicher Betrag auf der Kreditkarte.",
+"ru": "Наименьшая ежемесячная сумма по карте.",
+"uk": "Найменша щомісячна сума за карткою."
+},
+"e": "💲",
+"c": "bank"
+},
+{
+"id": "b2-financial-adviser",
+"w": "financial adviser",
+"ipa": "faɪˌnæn.ʃəl ədˈvaɪ.zər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who helps you plan your money.",
+"ex": "Talk to a financial adviser before you invest.",
+"m": {
+"tr": "mali danışman",
+"es": "asesor financiero",
+"pt": "consultor financeiro",
+"de": "Finanzberater",
+"ru": "финансовый консультант",
+"uk": "фінансовий консультант"
+},
+"d": {
+"tr": "Paranı planlamana yardım eden kişi.",
+"es": "Persona que te ayuda a planificar tu dinero.",
+"pt": "Pessoa que ajuda a planejar seu dinheiro.",
+"de": "Person, die bei der Geldplanung hilft.",
+"ru": "Человек, помогающий планировать деньги.",
+"uk": "Людина, що допомагає планувати гроші."
+},
+"e": "📈",
+"c": "bank"
+},
+{
+"id": "b2-shares",
+"w": "shares",
+"ipa": "ʃerz",
+"pos": "n",
+"lvl": "B2",
+"def": "Parts of a company that you can buy.",
+"ex": "He bought shares in a tech company.",
+"m": {
+"tr": "hisse senedi",
+"es": "acciones",
+"pt": "ações",
+"de": "Aktien",
+"ru": "акции",
+"uk": "акції"
+},
+"d": {
+"tr": "Satın alabileceğin şirket parçaları.",
+"es": "Partes de una empresa que puedes comprar.",
+"pt": "Partes de uma empresa que se pode comprar.",
+"de": "Teile eines Unternehmens, die man kaufen kann.",
+"ru": "Доли компании, которые можно купить.",
+"uk": "Частки компанії, які можна купити."
+},
+"e": "📉",
+"c": "bank"
+},
+{
+"id": "b2-inflation",
+"w": "inflation",
+"ipa": "ɪnˈfleɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "When prices go up and money buys less.",
+"ex": "Inflation is very high this year.",
+"m": {
+"tr": "enflasyon",
+"es": "inflación",
+"pt": "inflação",
+"de": "Inflation",
+"ru": "инфляция",
+"uk": "інфляція"
+},
+"d": {
+"tr": "Fiyatların artıp paranın daha az şey alması.",
+"es": "Cuando suben los precios y el dinero compra menos.",
+"pt": "Quando os preços sobem e o dinheiro compra menos.",
+"de": "Wenn Preise steigen und Geld weniger wert ist.",
+"ru": "Рост цен, когда деньги дешевеют.",
+"uk": "Зростання цін, коли гроші дешевшають."
+},
+"e": "🎈",
+"c": "bank"
+},
+{
+"id": "b2-insurance",
+"w": "insurance",
+"ipa": "ɪnˈʃʊr.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "Paying a company so it pays you if something bad happens.",
+"ex": "We have home insurance.",
+"m": {
+"tr": "sigorta",
+"es": "seguro",
+"pt": "seguro",
+"de": "Versicherung",
+"ru": "страхование",
+"uk": "страхування"
+},
+"d": {
+"tr": "Kötü bir şey olursa sana ödesin diye bir şirkete ödeme yapmak.",
+"es": "Pagar a una empresa para que te pague si pasa algo malo.",
+"pt": "Pagar uma empresa para ela pagar se algo ruim acontecer.",
+"de": "Eine Firma bezahlen, die bei Schäden zahlt.",
+"ru": "Плата компании за выплату при беде.",
+"uk": "Плата компанії за виплату в разі лиха."
+},
+"e": "☂️",
+"c": "bank"
+},
+{
+"id": "b2-transaction",
+"w": "transaction",
+"ipa": "trænˈzæk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "One payment or movement of money.",
+"ex": "I don't recognise this transaction.",
+"m": {
+"tr": "işlem",
+"es": "transacción",
+"pt": "transação",
+"de": "Transaktion",
+"ru": "операция",
+"uk": "операція"
+},
+"d": {
+"tr": "Tek bir ödeme ya da para hareketi.",
+"es": "Un pago o movimiento de dinero.",
+"pt": "Um pagamento ou movimentação de dinheiro.",
+"de": "Eine Zahlung oder Geldbewegung.",
+"ru": "Один платёж или движение денег.",
+"uk": "Один платіж чи рух грошей."
+},
+"e": "🔀",
+"c": "bank"
+},
+{
+"id": "b2-payee",
+"w": "payee",
+"ipa": "peɪˈi",
+"pos": "n",
+"lvl": "B2",
+"def": "The person or company you send money to.",
+"ex": "Add a new payee in your banking app.",
+"m": {
+"tr": "alıcı (ödeme)",
+"es": "beneficiario",
+"pt": "favorecido",
+"de": "Zahlungsempfänger",
+"ru": "получатель платежа",
+"uk": "отримувач платежу"
+},
+"d": {
+"tr": "Para gönderdiğin kişi ya da şirket.",
+"es": "La persona o empresa a la que mandas dinero.",
+"pt": "A pessoa ou empresa para quem se manda dinheiro.",
+"de": "Person oder Firma, die das Geld bekommt.",
+"ru": "Человек или компания, получающие деньги.",
+"uk": "Людина чи компанія, що отримує гроші."
+},
+"e": "🙋",
+"c": "bank"
+},
+{
+"id": "b2-two-factor-authentication",
+"w": "two-factor authentication",
+"ipa": "ˌtu ˌfæk.tər ɔˌθen.təˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Logging in with a password and a second code.",
+"ex": "Turn on two-factor authentication for safety.",
+"m": {
+"tr": "iki adımlı doğrulama",
+"es": "autenticación en dos pasos",
+"pt": "autenticação de dois fatores",
+"de": "Zwei-Faktor-Authentifizierung",
+"ru": "двухфакторная аутентификация",
+"uk": "двофакторна автентифікація"
+},
+"d": {
+"tr": "Şifre ve ikinci bir kodla giriş yapmak.",
+"es": "Entrar con contraseña y un segundo código.",
+"pt": "Entrar com senha e um segundo código.",
+"de": "Anmelden mit Passwort und zweitem Code.",
+"ru": "Вход с паролем и вторым кодом.",
+"uk": "Вхід із паролем і другим кодом."
+},
+"e": "🔐",
+"c": "bank"
+},
+{
+"id": "b2-itemised-bill",
+"w": "itemised bill",
+"ipa": "ˌaɪ.tə.maɪzd ˈbɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "A bill that shows every cost separately.",
+"ex": "Ask for an itemised bill to check the calls.",
+"m": {
+"tr": "ayrıntılı fatura",
+"es": "factura detallada",
+"pt": "conta detalhada",
+"de": "Einzelverbindungsnachweis",
+"ru": "детализированный счёт",
+"uk": "деталізований рахунок"
+},
+"d": {
+"tr": "Her masrafı ayrı gösteren fatura.",
+"es": "Factura que muestra cada coste por separado.",
+"pt": "Conta que mostra cada custo separado.",
+"de": "Rechnung mit jedem Posten einzeln.",
+"ru": "Счёт с каждой статьёй отдельно.",
+"uk": "Рахунок із кожною статтею окремо."
+},
+"e": "📑",
+"c": "bills"
+},
+{
+"id": "b2-estimated-bill",
+"w": "estimated bill",
+"ipa": "ˌes.tə.meɪ.tɪd ˈbɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "A bill based on a guess, not a real meter reading.",
+"ex": "Send a meter reading to avoid an estimated bill.",
+"m": {
+"tr": "tahmini fatura",
+"es": "factura estimada",
+"pt": "conta estimada",
+"de": "geschätzte Rechnung",
+"ru": "счёт по расчётным данным",
+"uk": "рахунок за орієнтовними даними"
+},
+"d": {
+"tr": "Gerçek sayaç okumasına değil tahmine dayalı fatura.",
+"es": "Factura basada en una estimación, no en una lectura real.",
+"pt": "Conta baseada numa estimativa, não numa leitura real.",
+"de": "Rechnung nach Schätzung, nicht nach Zählerstand.",
+"ru": "Счёт по примерным, а не реальным показаниям.",
+"uk": "Рахунок за приблизними, а не реальними показниками."
+},
+"e": "🤔",
+"c": "bills"
+},
+{
+"id": "b2-final-demand",
+"w": "final demand",
+"ipa": "ˌfaɪ.nəl dɪˈmænd",
+"pos": "n",
+"lvl": "B2",
+"def": "The last letter asking you to pay before action is taken.",
+"ex": "We got a final demand for the water bill.",
+"m": {
+"tr": "son ödeme ihtarı",
+"es": "último aviso de pago",
+"pt": "aviso final de cobrança",
+"de": "letzte Mahnung",
+"ru": "последнее требование оплаты",
+"uk": "остання вимога оплати"
+},
+"d": {
+"tr": "İşlem başlatılmadan önce ödeme isteyen son mektup.",
+"es": "Última carta pidiendo el pago antes de tomar medidas.",
+"pt": "Última carta pedindo pagamento antes de medidas.",
+"de": "Letzter Brief vor weiteren Schritten.",
+"ru": "Последнее письмо с требованием оплаты.",
+"uk": "Останній лист із вимогою оплати."
+},
+"e": "⚠️",
+"c": "bills"
+},
+{
+"id": "b2-payment-plan",
+"w": "payment plan",
+"ipa": "ˈpeɪ.mənt ˌplæn",
+"pos": "n",
+"lvl": "B2",
+"def": "An agreement to pay a debt in small amounts.",
+"ex": "We set up a payment plan with the energy company.",
+"m": {
+"tr": "ödeme planı",
+"es": "plan de pagos",
+"pt": "plano de pagamento",
+"de": "Ratenplan",
+"ru": "план платежей",
+"uk": "план платежів"
+},
+"d": {
+"tr": "Bir borcu küçük miktarlarla ödeme anlaşması.",
+"es": "Acuerdo para pagar una deuda poco a poco.",
+"pt": "Acordo para pagar uma dívida aos poucos.",
+"de": "Vereinbarung, Schulden in Raten zu zahlen.",
+"ru": "Договорённость платить долг частями.",
+"uk": "Домовленість сплачувати борг частинами."
+},
+"e": "🗓️",
+"c": "bills"
+},
+{
+"id": "b2-consumption",
+"w": "consumption",
+"ipa": "kənˈsʌmp.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "How much of something you use.",
+"ex": "Our gas consumption went down this year.",
+"m": {
+"tr": "tüketim",
+"es": "consumo",
+"pt": "consumo",
+"de": "Verbrauch",
+"ru": "потребление",
+"uk": "споживання"
+},
+"d": {
+"tr": "Bir şeyden ne kadar kullandığın.",
+"es": "Cuánto usas de algo.",
+"pt": "Quanto se usa de algo.",
+"de": "Wie viel man von etwas verbraucht.",
+"ru": "Сколько чего-то расходуешь.",
+"uk": "Скільки чогось витрачаєш."
+},
+"e": "📉",
+"c": "bills"
+},
+{
+"id": "b2-peak-hours",
+"w": "peak hours",
+"ipa": "ˈpik ˌaʊ.ərz",
+"pos": "n",
+"lvl": "B2",
+"def": "The times when most people use something.",
+"ex": "Electricity costs more during peak hours.",
+"m": {
+"tr": "yoğun saatler",
+"es": "horas punta",
+"pt": "horário de pico",
+"de": "Spitzenzeiten",
+"ru": "часы пик",
+"uk": "години пік"
+},
+"d": {
+"tr": "Çoğu insanın bir şeyi kullandığı saatler.",
+"es": "Las horas en que más gente usa algo.",
+"pt": "Os horários em que mais gente usa algo.",
+"de": "Zeiten, in denen die meisten etwas nutzen.",
+"ru": "Время, когда больше всего людей пользуются.",
+"uk": "Час, коли найбільше людей користуються."
+},
+"e": "⏰",
+"c": "bills"
+},
+{
+"id": "b2-fixed-rate",
+"w": "fixed rate",
+"ipa": "ˌfɪkst ˈreɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A price that does not change for a period.",
+"ex": "We chose a fixed rate for two years.",
+"m": {
+"tr": "sabit tarife",
+"es": "tarifa fija",
+"pt": "tarifa fixa",
+"de": "Festpreis",
+"ru": "фиксированный тариф",
+"uk": "фіксований тариф"
+},
+"d": {
+"tr": "Bir süre değişmeyen fiyat.",
+"es": "Precio que no cambia durante un tiempo.",
+"pt": "Preço que não muda por um período.",
+"de": "Preis, der eine Zeit lang gleich bleibt.",
+"ru": "Цена, не меняющаяся какое-то время.",
+"uk": "Ціна, що не змінюється певний час."
+},
+"e": "🔒",
+"c": "bills"
+},
+{
+"id": "b2-variable-rate",
+"w": "variable rate",
+"ipa": "ˌver.i.ə.bəl ˈreɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A price that can go up or down.",
+"ex": "A variable rate can be cheaper, but it's riskier.",
+"m": {
+"tr": "değişken tarife",
+"es": "tarifa variable",
+"pt": "tarifa variável",
+"de": "variabler Tarif",
+"ru": "переменный тариф",
+"uk": "змінний тариф"
+},
+"d": {
+"tr": "Yükselebilen ya da düşebilen fiyat.",
+"es": "Precio que puede subir o bajar.",
+"pt": "Preço que pode subir ou descer.",
+"de": "Preis, der steigen oder fallen kann.",
+"ru": "Цена, которая может меняться.",
+"uk": "Ціна, що може змінюватися."
+},
+"e": "🔀",
+"c": "bills"
+},
+{
+"id": "b2-vat",
+"w": "VAT",
+"ipa": "ˌvi.eɪˈti",
+"pos": "n",
+"lvl": "B2",
+"def": "A tax added to the price of goods and services.",
+"ex": "The price includes VAT.",
+"m": {
+"tr": "KDV",
+"es": "IVA",
+"pt": "IVA",
+"de": "Mehrwertsteuer",
+"ru": "НДС",
+"uk": "ПДВ"
+},
+"d": {
+"tr": "Mal ve hizmet fiyatına eklenen vergi.",
+"es": "Impuesto añadido al precio de productos y servicios.",
+"pt": "Imposto somado ao preço de produtos e serviços.",
+"de": "Steuer auf Waren und Dienstleistungen.",
+"ru": "Налог, добавляемый к цене товаров.",
+"uk": "Податок, що додається до ціни товарів."
+},
+"e": "🧮",
+"c": "bills"
+},
+{
+"id": "b2-surcharge",
+"w": "surcharge",
+"ipa": "ˈsɜr.tʃɑrdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "An extra amount added to a price.",
+"ex": "There's a 2% surcharge for paying by credit card.",
+"m": {
+"tr": "ek ücret",
+"es": "recargo",
+"pt": "sobretaxa",
+"de": "Aufpreis",
+"ru": "надбавка",
+"uk": "надбавка"
+},
+"d": {
+"tr": "Fiyata eklenen ekstra miktar.",
+"es": "Cantidad extra añadida al precio.",
+"pt": "Valor extra somado ao preço.",
+"de": "Zusätzlicher Betrag auf den Preis.",
+"ru": "Дополнительная сумма к цене.",
+"uk": "Додаткова сума до ціни."
+},
+"e": "➕",
+"c": "bills"
+},
+{
+"id": "b2-rebate",
+"w": "rebate",
+"ipa": "ˈri.beɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "Money given back because you paid too much.",
+"ex": "We got a tax rebate this year.",
+"m": {
+"tr": "geri ödeme (fazla ödeme)",
+"es": "devolución",
+"pt": "restituição",
+"de": "Rückvergütung",
+"ru": "возврат переплаты",
+"uk": "повернення переплати"
+},
+"d": {
+"tr": "Fazla ödediğin için geri verilen para.",
+"es": "Dinero devuelto porque pagaste de más.",
+"pt": "Dinheiro devolvido por ter pago a mais.",
+"de": "Geld zurück, weil man zu viel gezahlt hat.",
+"ru": "Деньги, возвращённые за переплату.",
+"uk": "Гроші, повернуті за переплату."
+},
+"e": "💰",
+"c": "bills"
+},
+{
+"id": "b2-billing-period",
+"w": "billing period",
+"ipa": "ˈbɪl.ɪŋ ˌpɪr.i.əd",
+"pos": "n",
+"lvl": "B2",
+"def": "The time that one bill covers.",
+"ex": "The billing period is one month.",
+"m": {
+"tr": "fatura dönemi",
+"es": "periodo de facturación",
+"pt": "período de cobrança",
+"de": "Abrechnungszeitraum",
+"ru": "расчётный период",
+"uk": "розрахунковий період"
+},
+"d": {
+"tr": "Bir faturanın kapsadığı süre.",
+"es": "El tiempo que cubre una factura.",
+"pt": "O tempo que uma conta cobre.",
+"de": "Der Zeitraum einer Rechnung.",
+"ru": "Период, за который выставлен счёт.",
+"uk": "Період, за який виставлено рахунок."
+},
+"e": "📅",
+"c": "bills"
+},
+{
+"id": "b2-switch-supplier",
+"w": "switch supplier",
+"ipa": "ˌswɪtʃ səˈplaɪ.ər",
+"pos": "phr",
+"lvl": "B2",
+"def": "To move to a different company for gas or electricity.",
+"ex": "We saved money when we switched supplier.",
+"m": {
+"tr": "tedarikçi değiştirmek",
+"es": "cambiar de compañía",
+"pt": "trocar de fornecedor",
+"de": "Anbieter wechseln",
+"ru": "сменить поставщика",
+"uk": "змінити постачальника"
+},
+"d": {
+"tr": "Gaz ya da elektrik için başka şirkete geçmek.",
+"es": "Pasarte a otra compañía de gas o luz.",
+"pt": "Mudar para outra empresa de gás ou luz.",
+"de": "Zu einem anderen Gas- oder Stromanbieter wechseln.",
+"ru": "Перейти к другому поставщику энергии.",
+"uk": "Перейти до іншого постачальника енергії."
+},
+"e": "🔃",
+"c": "bills"
+},
+{
+"id": "b2-price-cap",
+"w": "price cap",
+"ipa": "ˈpraɪs ˌkæp",
+"pos": "n",
+"lvl": "B2",
+"def": "The highest price a company is allowed to charge.",
+"ex": "The government set a price cap on energy.",
+"m": {
+"tr": "tavan fiyat",
+"es": "precio máximo",
+"pt": "teto de preço",
+"de": "Preisobergrenze",
+"ru": "предельная цена",
+"uk": "гранична ціна"
+},
+"d": {
+"tr": "Bir şirketin alabileceği en yüksek fiyat.",
+"es": "El precio más alto que se permite cobrar.",
+"pt": "O preço mais alto que se pode cobrar.",
+"de": "Höchster erlaubter Preis.",
+"ru": "Максимальная разрешённая цена.",
+"uk": "Максимальна дозволена ціна."
+},
+"e": "🧢",
+"c": "bills"
+},
+{
+"id": "b2-penalty-charge",
+"w": "penalty charge",
+"ipa": "ˈpen.əl.ti ˌtʃɑrdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "Money you must pay because you broke a rule.",
+"ex": "There's a penalty charge for late payment.",
+"m": {
+"tr": "ceza ücreti",
+"es": "recargo por penalización",
+"pt": "multa contratual",
+"de": "Strafgebühr",
+"ru": "штрафной сбор",
+"uk": "штрафний збір"
+},
+"d": {
+"tr": "Bir kuralı çiğnediğin için ödemen gereken para.",
+"es": "Dinero que pagas por romper una norma.",
+"pt": "Dinheiro a pagar por quebrar uma regra.",
+"de": "Geld, das man wegen eines Verstoßes zahlt.",
+"ru": "Плата за нарушение правил.",
+"uk": "Плата за порушення правил."
+},
+"e": "💢",
+"c": "bills"
+},
+{
+"id": "b2-outstanding-balance",
+"w": "outstanding balance",
+"ipa": "ˌaʊtˌstæn.dɪŋ ˈbæl.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "Money that still needs to be paid.",
+"ex": "Please pay the outstanding balance by Friday.",
+"m": {
+"tr": "ödenmemiş bakiye",
+"es": "saldo pendiente",
+"pt": "saldo devedor",
+"de": "offener Betrag",
+"ru": "непогашенный остаток",
+"uk": "непогашений залишок"
+},
+"d": {
+"tr": "Hâlâ ödenmesi gereken para.",
+"es": "Dinero que aún falta por pagar.",
+"pt": "Dinheiro que ainda falta pagar.",
+"de": "Geld, das noch bezahlt werden muss.",
+"ru": "Деньги, которые ещё нужно заплатить.",
+"uk": "Гроші, які ще треба заплатити."
+},
+"e": "🧾",
+"c": "bills"
+},
+{
+"id": "b2-smart-meter",
+"w": "smart meter",
+"ipa": "ˈsmɑrt ˌmi.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A meter that sends readings to the company by itself.",
+"ex": "With a smart meter, you don't need to send readings.",
+"m": {
+"tr": "akıllı sayaç",
+"es": "contador inteligente",
+"pt": "medidor inteligente",
+"de": "intelligenter Zähler",
+"ru": "умный счётчик",
+"uk": "розумний лічильник"
+},
+"d": {
+"tr": "Okumaları şirkete kendisi gönderen sayaç.",
+"es": "Contador que envía las lecturas solo a la compañía.",
+"pt": "Medidor que envia as leituras sozinho à empresa.",
+"de": "Zähler, der Stände selbst übermittelt.",
+"ru": "Счётчик, сам передающий показания.",
+"uk": "Лічильник, що сам передає показники."
+},
+"e": "📲",
+"c": "bills"
+},
+{
+"id": "b2-overcharge",
+"w": "overcharge",
+"ipa": "ˌoʊ.vərˈtʃɑrdʒ",
+"pos": "v",
+"lvl": "B2",
+"def": "To ask someone to pay too much.",
+"ex": "I think they overcharged us this month.",
+"m": {
+"tr": "fazla ücret almak",
+"es": "cobrar de más",
+"pt": "cobrar a mais",
+"de": "zu viel berechnen",
+"ru": "брать лишнее",
+"uk": "брати зайве"
+},
+"d": {
+"tr": "Birinden çok fazla ödeme istemek.",
+"es": "Pedir a alguien que pague demasiado.",
+"pt": "Cobrar demais de alguém.",
+"de": "Von jemandem zu viel verlangen.",
+"ru": "Требовать слишком большую плату.",
+"uk": "Вимагати надто велику плату."
+},
+"e": "🤨",
+"c": "bills"
+},
+{
+"id": "b2-energy-efficient",
+"w": "energy-efficient",
+"ipa": "ˌen.ər.dʒi ɪˈfɪʃ.ənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Using little energy to work well.",
+"ex": "Energy-efficient bulbs lower your bills.",
+"m": {
+"tr": "enerji tasarruflu",
+"es": "de bajo consumo",
+"pt": "eficiente em energia",
+"de": "energiesparend",
+"ru": "энергосберегающий",
+"uk": "енергоощадний"
+},
+"d": {
+"tr": "İyi çalışmak için az enerji kullanan.",
+"es": "Que usa poca energía para funcionar bien.",
+"pt": "Que usa pouca energia para funcionar bem.",
+"de": "Braucht wenig Energie, um gut zu funktionieren.",
+"ru": "Расходующий мало энергии.",
+"uk": "Що витрачає мало енергії."
+},
+"e": "🌱",
+"c": "bills"
+},
+{
+"id": "b2-credit-balance",
+"w": "credit balance",
+"ipa": "ˈkred.ɪt ˌbæl.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "Money the company owes you because you paid too much.",
+"ex": "Your account is in credit balance.",
+"m": {
+"tr": "alacak bakiyesi",
+"es": "saldo a favor",
+"pt": "saldo credor",
+"de": "Guthaben",
+"ru": "положительный баланс",
+"uk": "позитивний баланс"
+},
+"d": {
+"tr": "Fazla ödediğin için şirketin sana borçlu olduğu para.",
+"es": "Dinero que te debe la compañía por pagar de más.",
+"pt": "Dinheiro que a empresa te deve por ter pago a mais.",
+"de": "Geld, das die Firma dir schuldet.",
+"ru": "Деньги, которые компания должна тебе.",
+"uk": "Гроші, які компанія винна тобі."
+},
+"e": "➕",
+"c": "bills"
+},
+{
+"id": "b2-late-payment",
+"w": "late payment",
+"ipa": "ˌleɪt ˈpeɪ.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "Paying after the date it was due.",
+"ex": "Late payment can hurt your credit score.",
+"m": {
+"tr": "geç ödeme",
+"es": "pago atrasado",
+"pt": "pagamento atrasado",
+"de": "verspätete Zahlung",
+"ru": "просроченный платёж",
+"uk": "прострочений платіж"
+},
+"d": {
+"tr": "Son tarihten sonra ödeme yapmak.",
+"es": "Pagar después de la fecha límite.",
+"pt": "Pagar depois da data de vencimento.",
+"de": "Nach dem Fälligkeitsdatum zahlen.",
+"ru": "Оплата после установленного срока.",
+"uk": "Оплата після встановленого строку."
+},
+"e": "🐌",
+"c": "bills"
 }
 ]
