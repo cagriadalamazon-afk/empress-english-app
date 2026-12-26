@@ -32722,5 +32722,1733 @@
 },
 "e": "🌙",
 "c": "food"
+},
+{
+"id": "a2-astronaut",
+"w": "astronaut",
+"ipa": "ˈæs.trə.nɔt",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who travels into space.",
+"ex": "She wants to be an astronaut.",
+"m": {
+"tr": "astronot",
+"es": "astronauta",
+"pt": "astronauta",
+"de": "Astronaut",
+"ru": "космонавт",
+"uk": "космонавт"
+},
+"d": {
+"tr": "Uzaya giden kişi.",
+"es": "Persona que viaja al espacio.",
+"pt": "Pessoa que viaja para o espaço.",
+"de": "Mensch, der ins All fliegt.",
+"ru": "Человек, летающий в космос.",
+"uk": "Людина, що літає в космос."
+},
+"e": "👩‍🚀",
+"c": "jobs"
+},
+{
+"id": "a2-barber",
+"w": "barber",
+"ipa": "ˈbɑr.bər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who cuts men's hair.",
+"ex": "I go to the barber every month.",
+"m": {
+"tr": "berber",
+"es": "barbero",
+"pt": "barbeiro",
+"de": "Herrenfriseur",
+"ru": "парикмахер (мужской)",
+"uk": "перукар (чоловічий)"
+},
+"d": {
+"tr": "Erkeklerin saçını kesen kişi.",
+"es": "Persona que corta el pelo a hombres.",
+"pt": "Pessoa que corta o cabelo a homens.",
+"de": "Wer Männern die Haare schneidet.",
+"ru": "Тот, кто стрижёт мужчин.",
+"uk": "Той, хто стриже чоловіків."
+},
+"e": "💈",
+"c": "jobs"
+},
+{
+"id": "a2-businessman",
+"w": "businessman",
+"ipa": "ˈbɪz.nəs.mæn",
+"pos": "n",
+"lvl": "A2",
+"def": "A man who works in business.",
+"ex": "He is a successful businessman.",
+"m": {
+"tr": "iş adamı",
+"es": "hombre de negocios",
+"pt": "homem de negócios",
+"de": "Geschäftsmann",
+"ru": "бизнесмен",
+"uk": "бізнесмен"
+},
+"d": {
+"tr": "Ticaretle uğraşan adam.",
+"es": "Hombre que trabaja en los negocios.",
+"pt": "Homem que trabalha em negócios.",
+"de": "Mann, der Geschäfte macht.",
+"ru": "Мужчина, занятый бизнесом.",
+"uk": "Чоловік, що займається бізнесом."
+},
+"e": "💼",
+"c": "jobs"
+},
+{
+"id": "a2-clerk",
+"w": "clerk",
+"ipa": "klɜrk",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who works in an office or store.",
+"ex": "Ask the clerk for help.",
+"m": {
+"tr": "memur, tezgâhtar",
+"es": "empleado, dependiente",
+"pt": "funcionário, balconista",
+"de": "Angestellter",
+"ru": "служащий, продавец",
+"uk": "службовець, продавець"
+},
+"d": {
+"tr": "Ofiste ya da mağazada çalışan kişi.",
+"es": "Persona que trabaja en una oficina o tienda.",
+"pt": "Pessoa que trabalha num escritório ou loja.",
+"de": "Wer im Büro oder Laden arbeitet.",
+"ru": "Работник конторы или магазина.",
+"uk": "Працівник контори чи магазину."
+},
+"e": "🗃️",
+"c": "jobs"
+},
+{
+"id": "a2-clown",
+"w": "clown",
+"ipa": "klaʊn",
+"pos": "n",
+"lvl": "A2",
+"def": "A funny person with a red nose who makes people laugh.",
+"ex": "There was a clown at the party.",
+"m": {
+"tr": "palyaço",
+"es": "payaso",
+"pt": "palhaço",
+"de": "Clown",
+"ru": "клоун",
+"uk": "клоун"
+},
+"d": {
+"tr": "Kırmızı burunlu, insanları güldüren komik kişi.",
+"es": "Persona graciosa de nariz rojo que hace reír.",
+"pt": "Pessoa engraçada de nariz vermelho que faz rir.",
+"de": "Lustige Person mit roter Nase.",
+"ru": "Смешной человек с красным носом.",
+"uk": "Смішна людина з червоним носом."
+},
+"e": "🤡",
+"c": "hobbies"
+},
+{
+"id": "a2-composer",
+"w": "composer",
+"ipa": "kəmˈpoʊ.zər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who writes music.",
+"ex": "Mozart was a famous composer.",
+"m": {
+"tr": "besteci",
+"es": "compositor",
+"pt": "compositor",
+"de": "Komponist",
+"ru": "композитор",
+"uk": "композитор"
+},
+"d": {
+"tr": "Müzik yazan kişi.",
+"es": "Persona que escribe música.",
+"pt": "Pessoa que escreve música.",
+"de": "Wer Musik schreibt.",
+"ru": "Тот, кто пишет музыку.",
+"uk": "Той, хто пише музику."
+},
+"e": "🎼",
+"c": "hobbies"
+},
+{
+"id": "a2-dancer",
+"w": "dancer",
+"ipa": "ˈdæn.sər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who dances.",
+"ex": "She is a great dancer.",
+"m": {
+"tr": "dansçı",
+"es": "bailarín",
+"pt": "dançarino",
+"de": "Tänzer",
+"ru": "танцор",
+"uk": "танцюрист"
+},
+"d": {
+"tr": "Dans eden kişi.",
+"es": "Persona que baila.",
+"pt": "Pessoa que dança.",
+"de": "Wer tanzt.",
+"ru": "Тот, кто танцует.",
+"uk": "Той, хто танцює."
+},
+"e": "🩰",
+"c": "hobbies"
+},
+{
+"id": "a2-director",
+"w": "director",
+"ipa": "dəˈrɛk.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who manages a company or makes a film.",
+"ex": "The director of the film is Turkish.",
+"m": {
+"tr": "yönetmen, müdür",
+"es": "director",
+"pt": "diretor",
+"de": "Regisseur, Direktor",
+"ru": "режиссёр, директор",
+"uk": "режисер, директор"
+},
+"d": {
+"tr": "Bir şirketi yöneten ya da film çeken kişi.",
+"es": "Persona que dirige una empresa o película.",
+"pt": "Pessoa que dirige uma empresa ou filme.",
+"de": "Wer eine Firma oder einen Film leitet.",
+"ru": "Тот, кто руководит фирмой или фильмом.",
+"uk": "Той, хто керує фірмою чи фільмом."
+},
+"e": "🎬",
+"c": "jobs"
+},
+{
+"id": "a2-expert",
+"w": "expert",
+"ipa": "ˈɛk.spərt",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who knows a lot about something.",
+"ex": "He is an expert in computers.",
+"m": {
+"tr": "uzman",
+"es": "experto",
+"pt": "especialista",
+"de": "Experte",
+"ru": "эксперт",
+"uk": "експерт"
+},
+"d": {
+"tr": "Bir konuda çok şey bilen kişi.",
+"es": "Persona que sabe mucho de algo.",
+"pt": "Pessoa que sabe muito de algo.",
+"de": "Wer viel über etwas weiß.",
+"ru": "Знаток своего дела.",
+"uk": "Знавець своєї справи."
+},
+"e": "🎓",
+"c": "jobs"
+},
+{
+"id": "a2-guard",
+"w": "guard",
+"ipa": "ɡɑrd",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who protects a place or people.",
+"ex": "The guard checked our bags.",
+"m": {
+"tr": "bekçi, muhafız",
+"es": "guardia",
+"pt": "guarda, segurança",
+"de": "Wächter",
+"ru": "охранник",
+"uk": "охоронець"
+},
+"d": {
+"tr": "Bir yeri ya da insanları koruyan kişi.",
+"es": "Persona que protege un lugar.",
+"pt": "Pessoa que protege um lugar.",
+"de": "Wer einen Ort beschützt.",
+"ru": "Тот, кто охраняет место.",
+"uk": "Той, хто охороняє місце."
+},
+"e": "💂",
+"c": "jobs"
+},
+{
+"id": "a2-host",
+"w": "host",
+"ipa": "hoʊst",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who invites guests, or presents a TV show.",
+"ex": "The host welcomed everyone.",
+"m": {
+"tr": "ev sahibi, sunucu",
+"es": "anfitrión, presentador",
+"pt": "anfitrião, apresentador",
+"de": "Gastgeber, Moderator",
+"ru": "хозяин, ведущий",
+"uk": "господар, ведучий"
+},
+"d": {
+"tr": "Misafir ağırlayan ya da program sunan kişi.",
+"es": "Quien recibe invitados o presenta un programa.",
+"pt": "Quem recebe convidados ou apresenta um programa.",
+"de": "Wer Gäste empfängt oder moderiert.",
+"ru": "Тот, кто принимает гостей или ведёт шоу.",
+"uk": "Той, хто приймає гостей або веде шоу."
+},
+"e": "🎙️",
+"c": "hobbies"
+},
+{
+"id": "a2-hunter",
+"w": "hunter",
+"ipa": "ˈhʌn.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who hunts animals.",
+"ex": "The hunter walked into the forest.",
+"m": {
+"tr": "avcı",
+"es": "cazador",
+"pt": "caçador",
+"de": "Jäger",
+"ru": "охотник",
+"uk": "мисливець"
+},
+"d": {
+"tr": "Hayvan avlayan kişi.",
+"es": "Persona que caza animales.",
+"pt": "Pessoa que caça animais.",
+"de": "Wer Tiere jagt.",
+"ru": "Тот, кто охотится на зверей.",
+"uk": "Той, хто полює на звірів."
+},
+"e": "🏹",
+"c": "nature"
+},
+{
+"id": "a2-learner",
+"w": "learner",
+"ipa": "ˈlɜr.nər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who is learning something.",
+"ex": "This book is for English learners.",
+"m": {
+"tr": "öğrenen",
+"es": "estudiante, aprendiz",
+"pt": "aprendiz",
+"de": "Lernender",
+"ru": "изучающий, ученик",
+"uk": "той, хто вчиться"
+},
+"d": {
+"tr": "Bir şeyi öğrenmekte olan kişi.",
+"es": "Persona que está aprendiendo algo.",
+"pt": "Pessoa que está a aprender algo.",
+"de": "Wer gerade etwas lernt.",
+"ru": "Тот, кто что-то осваивает.",
+"uk": "Той, хто щось опановує."
+},
+"e": "📝",
+"c": "school"
+},
+{
+"id": "a2-painter",
+"w": "painter",
+"ipa": "ˈpeɪn.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who paints pictures or walls.",
+"ex": "Picasso was a famous painter.",
+"m": {
+"tr": "ressam, boyacı",
+"es": "pintor",
+"pt": "pintor",
+"de": "Maler",
+"ru": "художник, маляр",
+"uk": "художник, маляр"
+},
+"d": {
+"tr": "Resim yapan ya da duvar boyayan kişi.",
+"es": "Persona que pinta cuadros o paredes.",
+"pt": "Pessoa que pinta quadros ou paredes.",
+"de": "Wer Bilder oder Wände malt.",
+"ru": "Тот, кто пишет картины или красит.",
+"uk": "Той, хто малює картини або фарбує."
+},
+"e": "🖌️",
+"c": "jobs"
+},
+{
+"id": "a2-psychologist",
+"w": "psychologist",
+"ipa": "saɪˈkɑl.ə.dʒɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who studies how people think and feel.",
+"ex": "She talks to a psychologist.",
+"m": {
+"tr": "psikolog",
+"es": "psicólogo",
+"pt": "psicólogo",
+"de": "Psychologe",
+"ru": "психолог",
+"uk": "психолог"
+},
+"d": {
+"tr": "İnsanların düşünme ve hissetme biçimini inceleyen kişi.",
+"es": "Persona que estudia la mente.",
+"pt": "Pessoa que estuda a mente.",
+"de": "Wer das Denken und Fühlen erforscht.",
+"ru": "Специалист по мыслям и чувствам.",
+"uk": "Фахівець із думок і почуттів."
+},
+"e": "🧠",
+"c": "jobs"
+},
+{
+"id": "a2-queen",
+"w": "queen",
+"ipa": "kwin",
+"pos": "n",
+"lvl": "A2",
+"def": "A woman who rules a country, or a king's wife.",
+"ex": "The queen lives in a palace.",
+"m": {
+"tr": "kraliçe",
+"es": "reina",
+"pt": "rainha",
+"de": "Königin",
+"ru": "королева",
+"uk": "королева"
+},
+"d": {
+"tr": "Bir ülkeyi yöneten kadın ya da kralın eşi.",
+"es": "Mujer que reina o esposa del rey.",
+"pt": "Mulher que reina ou esposa do rei.",
+"de": "Herrscherin oder Frau des Königs.",
+"ru": "Правительница или жена короля.",
+"uk": "Правителька або дружина короля."
+},
+"e": "👸",
+"c": "family"
+},
+{
+"id": "a2-runner",
+"w": "runner",
+"ipa": "ˈrʌn.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who runs, often in races.",
+"ex": "She is a fast runner.",
+"m": {
+"tr": "koşucu",
+"es": "corredor",
+"pt": "corredor",
+"de": "Läufer",
+"ru": "бегун",
+"uk": "бігун"
+},
+"d": {
+"tr": "Çoğu zaman yarışlarda koşan kişi.",
+"es": "Persona que corre, a menudo en carreras.",
+"pt": "Pessoa que corre, muitas vezes em provas.",
+"de": "Wer läuft, oft bei Rennen.",
+"ru": "Тот, кто бегает на соревнованиях.",
+"uk": "Той, хто бігає на змаганнях."
+},
+"e": "🏃",
+"c": "sports"
+},
+{
+"id": "a2-visitor",
+"w": "visitor",
+"ipa": "ˈvɪz.ɪ.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who visits a place or person.",
+"ex": "The museum has many visitors.",
+"m": {
+"tr": "ziyaretçi",
+"es": "visitante",
+"pt": "visitante",
+"de": "Besucher",
+"ru": "посетитель",
+"uk": "відвідувач"
+},
+"d": {
+"tr": "Bir yeri ya da kişiyi ziyaret eden.",
+"es": "Persona que visita un lugar.",
+"pt": "Pessoa que visita um lugar.",
+"de": "Wer einen Ort besucht.",
+"ru": "Тот, кто приходит куда-то.",
+"uk": "Той, хто приходить кудись."
+},
+"e": "🧳",
+"c": "travel"
+},
+{
+"id": "a2-winner",
+"w": "winner",
+"ipa": "ˈwɪn.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "The person who wins.",
+"ex": "The winner gets a prize.",
+"m": {
+"tr": "kazanan",
+"es": "ganador",
+"pt": "vencedor",
+"de": "Gewinner",
+"ru": "победитель",
+"uk": "переможець"
+},
+"d": {
+"tr": "Kazanan kişi.",
+"es": "Persona que gana.",
+"pt": "Pessoa que ganha.",
+"de": "Wer gewinnt.",
+"ru": "Тот, кто выиграл.",
+"uk": "Той, хто виграв."
+},
+"e": "🥇",
+"c": "sports"
+},
+{
+"id": "a2-superstar",
+"w": "superstar",
+"ipa": "ˈsu.pər.stɑr",
+"pos": "n",
+"lvl": "A2",
+"def": "A very famous singer, actor or sports player.",
+"ex": "He became a superstar at 20.",
+"m": {
+"tr": "süperstar",
+"es": "superestrella",
+"pt": "superstar",
+"de": "Superstar",
+"ru": "суперзвезда",
+"uk": "суперзірка"
+},
+"d": {
+"tr": "Çok ünlü şarkıcı, oyuncu ya da sporcu.",
+"es": "Cantante o actor muy famoso.",
+"pt": "Cantor ou ator muito famoso.",
+"de": "Sehr berühmter Star.",
+"ru": "Очень известная знаменитость.",
+"uk": "Дуже відома знаменитість."
+},
+"e": "🌟",
+"c": "hobbies"
+},
+{
+"id": "a2-orphan",
+"w": "orphan",
+"ipa": "ˈɔr.fən",
+"pos": "n",
+"lvl": "A2",
+"def": "A child whose parents are dead.",
+"ex": "The orphan lived with his aunt.",
+"m": {
+"tr": "yetim",
+"es": "huérfano",
+"pt": "órfão",
+"de": "Waise",
+"ru": "сирота",
+"uk": "сирота"
+},
+"d": {
+"tr": "Anne babası ölmüş çocuk.",
+"es": "Niño cuyos padres han muerto.",
+"pt": "Criança cujos pais morreram.",
+"de": "Kind ohne lebende Eltern.",
+"ru": "Ребёнок без родителей.",
+"uk": "Дитина без батьків."
+},
+"e": "🧒",
+"c": "family"
+},
+{
+"id": "a2-granny",
+"w": "granny",
+"ipa": "ˈɡræn.i",
+"pos": "n",
+"lvl": "A2",
+"def": "An informal word for grandmother.",
+"ex": "Granny makes the best soup.",
+"m": {
+"tr": "ninecik",
+"es": "abuelita (cariñoso)",
+"pt": "avozinha",
+"de": "Omi",
+"ru": "бабуля",
+"uk": "бабуня"
+},
+"d": {
+"tr": "Büyükanne için sevgi dolu kelime.",
+"es": "Forma muy cariñosa de decir abuela.",
+"pt": "Forma muito carinhosa de dizer avó.",
+"de": "Liebevolles Wort für Oma.",
+"ru": "Очень ласково о бабушке.",
+"uk": "Дуже лагідно про бабусю."
+},
+"e": "👵",
+"c": "family"
+},
+{
+"id": "a2-ancestor",
+"w": "ancestor",
+"ipa": "ˈæn.sɛs.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A family member who lived long ago.",
+"ex": "My ancestors came from Greece.",
+"m": {
+"tr": "ata",
+"es": "antepasado",
+"pt": "antepassado",
+"de": "Vorfahre",
+"ru": "предок",
+"uk": "предок"
+},
+"d": {
+"tr": "Çok önce yaşamış aile üyesi.",
+"es": "Familiar que vivió hace mucho.",
+"pt": "Familiar que viveu há muito tempo.",
+"de": "Verwandter aus alter Zeit.",
+"ru": "Родственник из далёкого прошлого.",
+"uk": "Родич із далекого минулого."
+},
+"e": "🌳",
+"c": "family"
+},
+{
+"id": "a2-angel",
+"w": "angel",
+"ipa": "ˈeɪn.dʒəl",
+"pos": "n",
+"lvl": "A2",
+"def": "A spirit with wings, or a very kind person.",
+"ex": "You're an angel, thank you!",
+"m": {
+"tr": "melek",
+"es": "ángel",
+"pt": "anjo",
+"de": "Engel",
+"ru": "ангел",
+"uk": "ангел"
+},
+"d": {
+"tr": "Kanatlı ruh ya da çok iyi kalpli biri.",
+"es": "Espíritu con alas o persona muy buena.",
+"pt": "Espírito com asas ou pessoa muito boa.",
+"de": "Geist mit Flügeln oder sehr lieber Mensch.",
+"ru": "Дух с крыльями или очень добрый человек.",
+"uk": "Дух із крилами або дуже добра людина."
+},
+"e": "😇",
+"c": "everyday"
+},
+{
+"id": "a2-creature",
+"w": "creature",
+"ipa": "ˈkri.tʃər",
+"pos": "n",
+"lvl": "A2",
+"def": "Any living animal.",
+"ex": "Strange creatures live in the deep sea.",
+"m": {
+"tr": "yaratık, canlı",
+"es": "criatura",
+"pt": "criatura",
+"de": "Lebewesen",
+"ru": "существо",
+"uk": "істота"
+},
+"d": {
+"tr": "Herhangi bir canlı hayvan.",
+"es": "Cualquier animal vivo.",
+"pt": "Qualquer animal vivo.",
+"de": "Jedes lebende Tier.",
+"ru": "Любое живое создание.",
+"uk": "Будь-яке живе створіння."
+},
+"e": "🦑",
+"c": "nature"
+},
+{
+"id": "a2-gallery",
+"w": "gallery",
+"ipa": "ˈɡæl.ə.ri",
+"pos": "n",
+"lvl": "A2",
+"def": "A building where you can see art.",
+"ex": "We visited an art gallery.",
+"m": {
+"tr": "galeri",
+"es": "galería",
+"pt": "galeria",
+"de": "Galerie",
+"ru": "галерея",
+"uk": "галерея"
+},
+"d": {
+"tr": "Sanat eserlerinin sergilendiği bina.",
+"es": "Edificio donde se ve arte.",
+"pt": "Edifício onde se vê arte.",
+"de": "Gebäude mit Kunst.",
+"ru": "Здание для показа картин.",
+"uk": "Будівля для показу картин."
+},
+"e": "🖼️",
+"c": "city"
+},
+{
+"id": "a2-exhibition",
+"w": "exhibition",
+"ipa": "ˌɛk.səˈbɪʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A public show of art or other things.",
+"ex": "There's a photo exhibition in town.",
+"m": {
+"tr": "sergi",
+"es": "exposición",
+"pt": "exposição",
+"de": "Ausstellung",
+"ru": "выставка",
+"uk": "виставка"
+},
+"d": {
+"tr": "Sanat ya da başka şeylerin halka gösterimi.",
+"es": "Muestra pública de arte u objetos.",
+"pt": "Mostra pública de arte ou objetos.",
+"de": "Öffentliche Schau von Kunst.",
+"ru": "Публичный показ работ.",
+"uk": "Публічний показ робіт."
+},
+"e": "🏛️",
+"c": "city"
+},
+{
+"id": "a2-high-school",
+"w": "high school",
+"ipa": "ˈhaɪ ˌskul",
+"pos": "n",
+"lvl": "A2",
+"def": "A school for students aged about 14 to 18.",
+"ex": "My sister is in high school.",
+"m": {
+"tr": "lise",
+"es": "instituto, secundaria",
+"pt": "ensino médio",
+"de": "Oberschule, Gymnasium",
+"ru": "старшая школа",
+"uk": "старша школа"
+},
+"d": {
+"tr": "Yaklaşık 14-18 yaş öğrenciler için okul.",
+"es": "Escuela para alumnos de 14 a 18 años.",
+"pt": "Escola para alunos dos 14 aos 18 anos.",
+"de": "Schule für 14- bis 18-Jährige.",
+"ru": "Школа для учеников 14–18 лет.",
+"uk": "Школа для учнів 14–18 років."
+},
+"e": "🏫",
+"c": "school"
+},
+{
+"id": "a2-highway",
+"w": "highway",
+"ipa": "ˈhaɪ.weɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "A big, fast road between cities.",
+"ex": "Take the highway to Ankara.",
+"m": {
+"tr": "otoyol",
+"es": "autopista",
+"pt": "rodovia",
+"de": "Autobahn, Fernstraße",
+"ru": "шоссе",
+"uk": "шосе"
+},
+"d": {
+"tr": "Şehirler arası büyük, hızlı yol.",
+"es": "Carretera grande y rápida entre ciudades.",
+"pt": "Estrada grande e rápida entre cidades.",
+"de": "Große, schnelle Straße zwischen Städten.",
+"ru": "Большая скоростная дорога.",
+"uk": "Велика швидкісна дорога."
+},
+"e": "🛣️",
+"c": "transport"
+},
+{
+"id": "a2-mall",
+"w": "mall",
+"ipa": "mɔl",
+"pos": "n",
+"lvl": "A2",
+"def": "A big building with many stores.",
+"ex": "Let's go to the mall.",
+"m": {
+"tr": "alışveriş merkezi",
+"es": "centro comercial",
+"pt": "shopping",
+"de": "Einkaufszentrum",
+"ru": "торговый центр",
+"uk": "торговий центр"
+},
+"d": {
+"tr": "Birçok mağazanın olduğu büyük bina.",
+"es": "Edificio grande con muchas tiendas.",
+"pt": "Edifício grande com muitas lojas.",
+"de": "Großes Gebäude mit vielen Läden.",
+"ru": "Большое здание с магазинами.",
+"uk": "Велика будівля з крамницями."
+},
+"e": "🛍️",
+"c": "shopping"
+},
+{
+"id": "a2-path",
+"w": "path",
+"ipa": "pæθ",
+"pos": "n",
+"lvl": "A2",
+"def": "A small road for walking.",
+"ex": "Follow the path to the lake.",
+"m": {
+"tr": "patika",
+"es": "sendero",
+"pt": "trilha, caminho",
+"de": "Pfad",
+"ru": "тропинка",
+"uk": "стежка"
+},
+"d": {
+"tr": "Yürümek için küçük yol.",
+"es": "Camino pequeño para andar.",
+"pt": "Caminho pequeno para andar.",
+"de": "Kleiner Weg zum Gehen.",
+"ru": "Узкая дорожка для ходьбы.",
+"uk": "Вузька доріжка для ходьби."
+},
+"e": "🥾",
+"c": "nature"
+},
+{
+"id": "a2-seaside",
+"w": "seaside",
+"ipa": "ˈsi.saɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "A place by the sea where people go on holiday.",
+"ex": "We spent a week at the seaside.",
+"m": {
+"tr": "deniz kenarı",
+"es": "costa, playa",
+"pt": "beira-mar",
+"de": "Küste, Meer (Urlaub)",
+"ru": "морское побережье",
+"uk": "морський курорт"
+},
+"d": {
+"tr": "İnsanların tatile gittiği deniz kıyısı.",
+"es": "Lugar junto al mar para vacaciones.",
+"pt": "Lugar à beira do mar para férias.",
+"de": "Ort am Meer für den Urlaub.",
+"ru": "Место у моря для отдыха.",
+"uk": "Місце біля моря для відпочинку."
+},
+"e": "🏖️",
+"c": "travel"
+},
+{
+"id": "a2-grocery-store",
+"w": "grocery store",
+"ipa": "ˈɡroʊ.sə.ri ˌstɔr",
+"pos": "n",
+"lvl": "A2",
+"def": "A store that sells food.",
+"ex": "I'm going to the grocery store.",
+"m": {
+"tr": "bakkal, market",
+"es": "tienda de comestibles",
+"pt": "mercearia",
+"de": "Lebensmittelgeschäft",
+"ru": "продуктовый магазин",
+"uk": "продуктовий магазин"
+},
+"d": {
+"tr": "Yiyecek satan dükkân.",
+"es": "Tienda que vende comida.",
+"pt": "Loja que vende comida.",
+"de": "Laden für Lebensmittel.",
+"ru": "Магазин еды.",
+"uk": "Магазин їжі."
+},
+"e": "🛒",
+"c": "shopping"
+},
+{
+"id": "a2-earth",
+"w": "earth",
+"ipa": "ɜrθ",
+"pos": "n",
+"lvl": "A2",
+"def": "The planet we live on, or soil.",
+"ex": "The Earth goes around the sun.",
+"m": {
+"tr": "dünya, toprak",
+"es": "tierra",
+"pt": "terra",
+"de": "Erde",
+"ru": "земля",
+"uk": "земля"
+},
+"d": {
+"tr": "Üzerinde yaşadığımız gezegen ya da toprak.",
+"es": "Planeta donde vivimos o el suelo.",
+"pt": "Planeta onde vivemos ou o solo.",
+"de": "Unser Planet oder Boden.",
+"ru": "Наша планета или почва.",
+"uk": "Наша планета або ґрунт."
+},
+"e": "🌎",
+"c": "nature"
+},
+{
+"id": "a2-east",
+"w": "east",
+"ipa": "ist",
+"pos": "n",
+"lvl": "A2",
+"def": "The direction where the sun comes up.",
+"ex": "The sun rises in the east.",
+"m": {
+"tr": "doğu",
+"es": "este",
+"pt": "leste",
+"de": "Osten",
+"ru": "восток",
+"uk": "схід"
+},
+"d": {
+"tr": "Güneşin doğduğu yön.",
+"es": "Dirección por donde sale el sol.",
+"pt": "Direção por onde nasce o sol.",
+"de": "Richtung des Sonnenaufgangs.",
+"ru": "Сторона восхода солнца.",
+"uk": "Сторона сходу сонця."
+},
+"e": "➡️",
+"c": "travel"
+},
+{
+"id": "a2-west",
+"w": "west",
+"ipa": "wɛst",
+"pos": "n",
+"lvl": "A2",
+"def": "The direction where the sun goes down.",
+"ex": "The sun sets in the west.",
+"m": {
+"tr": "batı",
+"es": "oeste",
+"pt": "oeste",
+"de": "Westen",
+"ru": "запад",
+"uk": "захід"
+},
+"d": {
+"tr": "Güneşin battığı yön.",
+"es": "Dirección por donde se pone el sol.",
+"pt": "Direção por onde o sol se põe.",
+"de": "Richtung des Sonnenuntergangs.",
+"ru": "Сторона заката.",
+"uk": "Сторона заходу сонця."
+},
+"e": "⬅️",
+"c": "travel"
+},
+{
+"id": "a2-north",
+"w": "north",
+"ipa": "nɔrθ",
+"pos": "n",
+"lvl": "A2",
+"def": "The direction toward the top of a map.",
+"ex": "It's colder in the north.",
+"m": {
+"tr": "kuzey",
+"es": "norte",
+"pt": "norte",
+"de": "Norden",
+"ru": "север",
+"uk": "північ"
+},
+"d": {
+"tr": "Haritanın üst tarafına doğru yön.",
+"es": "Dirección hacia la parte de arriba del mapa.",
+"pt": "Direção para o topo do mapa.",
+"de": "Richtung nach oben auf der Karte.",
+"ru": "Направление к верху карты.",
+"uk": "Напрямок до верху мапи."
+},
+"e": "⬆️",
+"c": "travel"
+},
+{
+"id": "a2-south",
+"w": "south",
+"ipa": "saʊθ",
+"pos": "n",
+"lvl": "A2",
+"def": "The direction toward the bottom of a map.",
+"ex": "We drove to the south of Spain.",
+"m": {
+"tr": "güney",
+"es": "sur",
+"pt": "sul",
+"de": "Süden",
+"ru": "юг",
+"uk": "південь"
+},
+"d": {
+"tr": "Haritanın alt tarafına doğru yön.",
+"es": "Dirección hacia la parte de abajo del mapa.",
+"pt": "Direção para o fundo do mapa.",
+"de": "Richtung nach unten auf der Karte.",
+"ru": "Направление к низу карты.",
+"uk": "Напрямок до низу мапи."
+},
+"e": "⬇️",
+"c": "travel"
+},
+{
+"id": "a2-land",
+"w": "land",
+"ipa": "lænd",
+"pos": "n",
+"lvl": "A2",
+"def": "The ground, not the sea.",
+"ex": "After the boat trip, we were happy to be on land.",
+"m": {
+"tr": "kara, arazi",
+"es": "tierra firme",
+"pt": "terra firme",
+"de": "Land (Boden)",
+"ru": "суша",
+"uk": "суходіл"
+},
+"d": {
+"tr": "Denizin aksine yer yüzü.",
+"es": "El suelo, no el mar.",
+"pt": "O solo, não o mar.",
+"de": "Der Boden, nicht das Meer.",
+"ru": "Твёрдая поверхность, не море.",
+"uk": "Тверда поверхня, не море."
+},
+"e": "🏞️",
+"c": "nature"
+},
+{
+"id": "a2-landscape",
+"w": "landscape",
+"ipa": "ˈlænd.skeɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "Everything you can see in an area of land.",
+"ex": "The landscape here is beautiful.",
+"m": {
+"tr": "manzara",
+"es": "paisaje",
+"pt": "paisagem",
+"de": "Landschaft",
+"ru": "пейзаж",
+"uk": "краєвид"
+},
+"d": {
+"tr": "Bir arazide görebildiğin her şey.",
+"es": "Todo lo que se ve en una zona.",
+"pt": "Tudo o que se vê numa zona.",
+"de": "Alles, was man in einer Gegend sieht.",
+"ru": "Всё, что видно на местности.",
+"uk": "Усе, що видно на місцевості."
+},
+"e": "🏔️",
+"c": "nature"
+},
+{
+"id": "a2-sunlight",
+"w": "sunlight",
+"ipa": "ˈsʌn.laɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "The light from the sun.",
+"ex": "Plants need sunlight.",
+"m": {
+"tr": "güneş ışığı",
+"es": "luz del sol",
+"pt": "luz do sol",
+"de": "Sonnenlicht",
+"ru": "солнечный свет",
+"uk": "сонячне світло"
+},
+"d": {
+"tr": "Güneşten gelen ışık.",
+"es": "La luz que viene del sol.",
+"pt": "A luz que vem do sol.",
+"de": "Licht von der Sonne.",
+"ru": "Свет от солнца.",
+"uk": "Світло від сонця."
+},
+"e": "🌞",
+"c": "weather"
+},
+{
+"id": "a2-shadow",
+"w": "shadow",
+"ipa": "ˈʃæd.oʊ",
+"pos": "n",
+"lvl": "A2",
+"def": "A dark shape made when something blocks light.",
+"ex": "My shadow is long in the evening.",
+"m": {
+"tr": "gölge",
+"es": "sombra",
+"pt": "sombra",
+"de": "Schatten",
+"ru": "тень",
+"uk": "тінь"
+},
+"d": {
+"tr": "Bir şey ışığı kestiğinde oluşan karanlık şekil.",
+"es": "Forma oscura cuando algo tapa la luz.",
+"pt": "Forma escura quando algo tapa a luz.",
+"de": "Dunkle Form, wenn Licht blockiert wird.",
+"ru": "Тёмный силуэт от преграды свету.",
+"uk": "Темний силует від перешкоди світлу."
+},
+"e": "👤",
+"c": "nature"
+},
+{
+"id": "a2-shell",
+"w": "shell",
+"ipa": "ʃɛl",
+"pos": "n",
+"lvl": "A2",
+"def": "The hard outside part of an egg, nut or sea animal.",
+"ex": "We found shells on the beach.",
+"m": {
+"tr": "kabuk, deniz kabuğu",
+"es": "concha, cáscara",
+"pt": "concha, casca",
+"de": "Muschel, Schale",
+"ru": "ракушка, скорлупа",
+"uk": "мушля, шкаралупа"
+},
+"d": {
+"tr": "Yumurta, ceviz ya da deniz canlısının sert dış kısmı.",
+"es": "Parte dura de fuera de un huevo o animal.",
+"pt": "Parte dura de fora de um ovo ou animal.",
+"de": "Harte Außenseite.",
+"ru": "Твёрдая наружная оболочка.",
+"uk": "Тверда зовнішня оболонка."
+},
+"e": "🐚",
+"c": "nature"
+},
+{
+"id": "a2-sunflower",
+"w": "sunflower",
+"ipa": "ˈsʌnˌflaʊ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A tall plant with a big yellow flower.",
+"ex": "Sunflowers follow the sun.",
+"m": {
+"tr": "ayçiçeği",
+"es": "girasol",
+"pt": "girassol",
+"de": "Sonnenblume",
+"ru": "подсолнух",
+"uk": "соняшник"
+},
+"d": {
+"tr": "Büyük sarı çiçekli uzun bitki.",
+"es": "Planta alta de flor grande y amarilla.",
+"pt": "Planta alta de flor grande e amarela.",
+"de": "Hohe Pflanze mit großer gelber Blüte.",
+"ru": "Высокое растение с большим жёлтым цветком.",
+"uk": "Висока рослина з великою жовтою квіткою."
+},
+"e": "🌻",
+"c": "nature"
+},
+{
+"id": "a2-badminton",
+"w": "badminton",
+"ipa": "ˈbæd.mɪn.tən",
+"pos": "n",
+"lvl": "A2",
+"def": "A game where you hit a light object over a net with rackets.",
+"ex": "We play badminton in the garden.",
+"m": {
+"tr": "badminton",
+"es": "bádminton",
+"pt": "badminton",
+"de": "Federball",
+"ru": "бадминтон",
+"uk": "бадмінтон"
+},
+"d": {
+"tr": "Raketle hafif bir nesneyi fileden geçirme oyunu.",
+"es": "Juego con raquetas y una red.",
+"pt": "Jogo com raquetes e uma rede.",
+"de": "Spiel mit Schlägern und Netz.",
+"ru": "Игра с ракетками через сетку.",
+"uk": "Гра з ракетками через сітку."
+},
+"e": "🏸",
+"c": "sports"
+},
+{
+"id": "a2-hockey",
+"w": "hockey",
+"ipa": "ˈhɑk.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A game played with sticks and a small ball or puck.",
+"ex": "He plays ice hockey in winter.",
+"m": {
+"tr": "hokey",
+"es": "hockey",
+"pt": "hóquei",
+"de": "Hockey",
+"ru": "хоккей",
+"uk": "хокей"
+},
+"d": {
+"tr": "Sopalarla küçük top ya da diskle oynanan oyun.",
+"es": "Juego con palos y una bola o disco.",
+"pt": "Jogo com tacos e uma bola ou disco.",
+"de": "Spiel mit Schlägern und Puck.",
+"ru": "Игра клюшками с шайбой.",
+"uk": "Гра ключками з шайбою."
+},
+"e": "🏒",
+"c": "sports"
+},
+{
+"id": "a2-rugby",
+"w": "rugby",
+"ipa": "ˈrʌɡ.bi",
+"pos": "n",
+"lvl": "A2",
+"def": "A game where players carry and kick an oval ball.",
+"ex": "Rugby is popular in New Zealand.",
+"m": {
+"tr": "ragbi",
+"es": "rugby",
+"pt": "rúgbi",
+"de": "Rugby",
+"ru": "регби",
+"uk": "регбі"
+},
+"d": {
+"tr": "Oyuncuların oval topu taşıyıp tekmelediği oyun.",
+"es": "Juego con un balón ovalado.",
+"pt": "Jogo com uma bola oval.",
+"de": "Spiel mit ovalem Ball.",
+"ru": "Игра с овальным мячом.",
+"uk": "Гра з овальним м'ячем."
+},
+"e": "🏉",
+"c": "sports"
+},
+{
+"id": "a2-table-tennis",
+"w": "table tennis",
+"ipa": "ˈteɪ.bəl ˌtɛn.ɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A game where you hit a small ball over a net on a table.",
+"ex": "Do you play table tennis?",
+"m": {
+"tr": "masa tenisi",
+"es": "tenis de mesa",
+"pt": "tênis de mesa",
+"de": "Tischtennis",
+"ru": "настольный теннис",
+"uk": "настільний теніс"
+},
+"d": {
+"tr": "Masada fileden küçük top geçirme oyunu.",
+"es": "Juego de pelota pequeña sobre una mesa.",
+"pt": "Jogo de bola pequena sobre uma mesa.",
+"de": "Spiel mit kleinem Ball am Tisch.",
+"ru": "Игра маленьким мячом на столе.",
+"uk": "Гра маленьким м'ячем на столі."
+},
+"e": "🏓",
+"c": "sports"
+},
+{
+"id": "a2-sailing",
+"w": "sailing",
+"ipa": "ˈseɪ.lɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The sport of traveling in a boat with sails.",
+"ex": "We went sailing on the lake.",
+"m": {
+"tr": "yelken sporu",
+"es": "vela",
+"pt": "vela (esporte)",
+"de": "Segeln",
+"ru": "парусный спорт",
+"uk": "вітрильний спорт"
+},
+"d": {
+"tr": "Yelkenli tekneyle yapılan spor.",
+"es": "Deporte de navegar en barco de vela.",
+"pt": "Desporto de navegar num barco à vela.",
+"de": "Sport mit einem Segelboot.",
+"ru": "Плавание на парусной лодке.",
+"uk": "Плавання на вітрильному човні."
+},
+"e": "⛵",
+"c": "sports"
+},
+{
+"id": "a2-snowboarding",
+"w": "snowboarding",
+"ipa": "ˈsnoʊ.bɔr.dɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The sport of going down snow on a board.",
+"ex": "I tried snowboarding last winter.",
+"m": {
+"tr": "snowboard",
+"es": "snowboard",
+"pt": "snowboard",
+"de": "Snowboarden",
+"ru": "сноубординг",
+"uk": "сноубординг"
+},
+"d": {
+"tr": "Tahtayla karda kayma sporu.",
+"es": "Deporte de bajar la nieve en una tabla.",
+"pt": "Desporto de descer a neve numa prancha.",
+"de": "Auf einem Brett den Schnee hinab.",
+"ru": "Спуск по снегу на доске.",
+"uk": "Спуск по снігу на дошці."
+},
+"e": "🏂",
+"c": "sports"
+},
+{
+"id": "a2-skateboarding",
+"w": "skateboarding",
+"ipa": "ˈskeɪt.bɔr.dɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The sport of riding a board with wheels.",
+"ex": "He loves skateboarding in the park.",
+"m": {
+"tr": "kaykay",
+"es": "monopatín (deporte)",
+"pt": "skate",
+"de": "Skateboarden",
+"ru": "скейтбординг",
+"uk": "скейтбординг"
+},
+"d": {
+"tr": "Tekerlekli tahtaya binme sporu.",
+"es": "Deporte de ir en una tabla con ruedas.",
+"pt": "Desporto de andar numa prancha com rodas.",
+"de": "Fahren auf einem Brett mit Rollen.",
+"ru": "Катание на доске с колёсами.",
+"uk": "Катання на дошці з колесами."
+},
+"e": "🛹",
+"c": "sports"
+},
+{
+"id": "a2-climbing",
+"w": "climbing",
+"ipa": "ˈklaɪ.mɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The sport of going up rocks or mountains.",
+"ex": "Rock climbing is exciting.",
+"m": {
+"tr": "tırmanış",
+"es": "escalada",
+"pt": "escalada",
+"de": "Klettern",
+"ru": "скалолазание",
+"uk": "скелелазіння"
+},
+"d": {
+"tr": "Kayalara ya da dağlara tırmanma sporu.",
+"es": "Deporte de subir rocas o montañas.",
+"pt": "Desporto de subir rochas ou montanhas.",
+"de": "Sport, Felsen hochzusteigen.",
+"ru": "Подъём на скалы или горы.",
+"uk": "Підйом на скелі чи гори."
+},
+"e": "🧗",
+"c": "sports"
+},
+{
+"id": "a2-cooking",
+"w": "cooking",
+"ipa": "ˈkʊk.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Making food.",
+"ex": "My hobby is cooking.",
+"m": {
+"tr": "yemek yapma",
+"es": "cocina (cocinar)",
+"pt": "culinária",
+"de": "das Kochen (Hobby)",
+"ru": "кулинария",
+"uk": "кулінарія"
+},
+"d": {
+"tr": "Yemek hazırlama.",
+"es": "Preparar comida.",
+"pt": "Preparar comida.",
+"de": "Essen zubereiten.",
+"ru": "Приготовление еды.",
+"uk": "Приготування їжі."
+},
+"e": "🍲",
+"c": "hobbies"
+},
+{
+"id": "a2-singing",
+"w": "singing",
+"ipa": "ˈsɪŋ.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Making music with your voice.",
+"ex": "She takes singing lessons.",
+"m": {
+"tr": "şarkı söyleme",
+"es": "canto",
+"pt": "canto",
+"de": "Singen",
+"ru": "пение",
+"uk": "спів"
+},
+"d": {
+"tr": "Sesle müzik yapma.",
+"es": "Hacer música con la voz.",
+"pt": "Fazer música com a voz.",
+"de": "Musik mit der Stimme.",
+"ru": "Музыка голосом.",
+"uk": "Музика голосом."
+},
+"e": "🎤",
+"c": "hobbies"
+},
+{
+"id": "a2-walking",
+"w": "walking",
+"ipa": "ˈwɔ.kɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Going on foot, often for fun.",
+"ex": "Walking is good exercise.",
+"m": {
+"tr": "yürüyüş",
+"es": "caminar, senderismo",
+"pt": "caminhada",
+"de": "Wandern, Spazierengehen",
+"ru": "ходьба",
+"uk": "ходьба"
+},
+"d": {
+"tr": "Çoğu zaman keyif için yürüme.",
+"es": "Ir a pie, a menudo por placer.",
+"pt": "Ir a pé, muitas vezes por prazer.",
+"de": "Zu Fuß gehen, oft zum Spaß.",
+"ru": "Передвижение пешком.",
+"uk": "Пересування пішки."
+},
+"e": "🚶‍♀️",
+"c": "hobbies"
+},
+{
+"id": "a2-violin",
+"w": "violin",
+"ipa": "ˌvaɪ.əˈlɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A music instrument with strings that you play with a bow.",
+"ex": "She plays the violin.",
+"m": {
+"tr": "keman",
+"es": "violín",
+"pt": "violino",
+"de": "Geige",
+"ru": "скрипка",
+"uk": "скрипка"
+},
+"d": {
+"tr": "Yayla çalınan telli çalgı.",
+"es": "Instrumento de cuerda con arco.",
+"pt": "Instrumento de cordas com arco.",
+"de": "Streichinstrument mit Bogen.",
+"ru": "Струнный инструмент со смычком.",
+"uk": "Струнний інструмент зі смичком."
+},
+"e": "🎻",
+"c": "hobbies"
+},
+{
+"id": "a2-instrument",
+"w": "instrument",
+"ipa": "ˈɪn.strə.mənt",
+"pos": "n",
+"lvl": "A2",
+"def": "A thing you play to make music.",
+"ex": "Do you play an instrument?",
+"m": {
+"tr": "çalgı",
+"es": "instrumento",
+"pt": "instrumento",
+"de": "Instrument",
+"ru": "инструмент (музыкальный)",
+"uk": "інструмент (музичний)"
+},
+"d": {
+"tr": "Müzik yapmak için çalınan şey.",
+"es": "Objeto que se toca para hacer música.",
+"pt": "Objeto que se toca para fazer música.",
+"de": "Ding zum Musizieren.",
+"ru": "Предмет для игры музыки.",
+"uk": "Предмет для гри музики."
+},
+"e": "🎷",
+"c": "hobbies"
+},
+{
+"id": "a2-quiz",
+"w": "quiz",
+"ipa": "kwɪz",
+"pos": "n",
+"lvl": "A2",
+"def": "A short test or game with questions.",
+"ex": "We have a quiz on Friday.",
+"m": {
+"tr": "kısa sınav, bilgi yarışması",
+"es": "prueba corta, concurso",
+"pt": "teste rápido, quiz",
+"de": "Quiz",
+"ru": "викторина",
+"uk": "вікторина"
+},
+"d": {
+"tr": "Sorulardan oluşan kısa sınav ya da oyun.",
+"es": "Prueba o juego corto de preguntas.",
+"pt": "Teste ou jogo curto de perguntas.",
+"de": "Kurzer Test oder Fragespiel.",
+"ru": "Короткая игра из вопросов.",
+"uk": "Коротка гра із запитань."
+},
+"e": "❓",
+"c": "school"
+},
+{
+"id": "a2-comic",
+"w": "comic",
+"ipa": "ˈkɑm.ɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A magazine with stories told in pictures.",
+"ex": "He reads comics every week.",
+"m": {
+"tr": "çizgi roman",
+"es": "cómic",
+"pt": "gibi, história em quadrinhos",
+"de": "Comic",
+"ru": "комикс",
+"uk": "комікс"
+},
+"d": {
+"tr": "Hikâyeleri resimlerle anlatılan dergi.",
+"es": "Revista con historias en dibujos.",
+"pt": "Revista com histórias em desenhos.",
+"de": "Heft mit Bildergeschichten.",
+"ru": "Журнал с историями в картинках.",
+"uk": "Журнал з історіями в малюнках."
+},
+"e": "💥",
+"c": "hobbies"
+},
+{
+"id": "a2-novel",
+"w": "novel",
+"ipa": "ˈnɑv.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A long book that tells a story.",
+"ex": "I'm reading a new novel.",
+"m": {
+"tr": "roman",
+"es": "novela",
+"pt": "romance (livro)",
+"de": "Roman",
+"ru": "роман",
+"uk": "роман"
+},
+"d": {
+"tr": "Bir hikâye anlatan uzun kitap.",
+"es": "Libro largo que cuenta una historia.",
+"pt": "Livro longo que conta uma história.",
+"de": "Langes Buch mit einer Geschichte.",
+"ru": "Длинная книга с историей.",
+"uk": "Довга книжка з історією."
+},
+"e": "📕",
+"c": "hobbies"
+},
+{
+"id": "a2-episode",
+"w": "episode",
+"ipa": "ˈɛp.ə.soʊd",
+"pos": "n",
+"lvl": "A2",
+"def": "One part of a TV show.",
+"ex": "I watched the last episode.",
+"m": {
+"tr": "bölüm (dizi)",
+"es": "episodio",
+"pt": "episódio",
+"de": "Folge",
+"ru": "серия",
+"uk": "серія"
+},
+"d": {
+"tr": "Bir dizinin bir bölümü.",
+"es": "Una parte de una serie.",
+"pt": "Uma parte de uma série.",
+"de": "Ein Teil einer Serie.",
+"ru": "Одна часть сериала.",
+"uk": "Одна частина серіалу."
+},
+"e": "📺",
+"c": "hobbies"
+},
+{
+"id": "a2-magic",
+"w": "magic",
+"ipa": "ˈmædʒ.ɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "Tricks that seem impossible, or special powers in stories.",
+"ex": "The kids loved the magic show.",
+"m": {
+"tr": "sihir",
+"es": "magia",
+"pt": "magia",
+"de": "Zauberei",
+"ru": "магия, фокусы",
+"uk": "магія, фокуси"
+},
+"d": {
+"tr": "İmkânsız görünen numaralar ya da masal güçleri.",
+"es": "Trucos imposibles o poderes de los cuentos.",
+"pt": "Truques impossíveis ou poderes das histórias.",
+"de": "Unmögliche Tricks oder Zauberkraft.",
+"ru": "Невероятные трюки или волшебная сила.",
+"uk": "Неймовірні трюки або чарівна сила."
+},
+"e": "🪄",
+"c": "hobbies"
+},
+{
+"id": "a2-horror",
+"w": "horror",
+"ipa": "ˈhɔr.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A kind of film or story that makes you scared.",
+"ex": "I don't watch horror movies.",
+"m": {
+"tr": "korku (türü)",
+"es": "terror",
+"pt": "terror (gênero)",
+"de": "Horror",
+"ru": "ужасы (жанр)",
+"uk": "жахи (жанр)"
+},
+"d": {
+"tr": "İnsanı korkutan film ya da hikâye türü.",
+"es": "Tipo de película que da miedo.",
+"pt": "Tipo de filme que mete medo.",
+"de": "Filmart, die Angst macht.",
+"ru": "Жанр, который пугает.",
+"uk": "Жанр, що лякає."
+},
+"e": "🧟",
+"c": "hobbies"
+},
+{
+"id": "a2-leisure",
+"w": "leisure",
+"ipa": "ˈli.ʒər",
+"pos": "n",
+"lvl": "A2",
+"def": "Free time when you are not working.",
+"ex": "What do you do in your leisure time?",
+"m": {
+"tr": "boş zaman",
+"es": "ocio",
+"pt": "lazer",
+"de": "Freizeit",
+"ru": "досуг",
+"uk": "дозвілля"
+},
+"d": {
+"tr": "Çalışmadığın serbest zaman.",
+"es": "Tiempo libre sin trabajo.",
+"pt": "Tempo livre sem trabalho.",
+"de": "Zeit ohne Arbeit.",
+"ru": "Время вне работы.",
+"uk": "Час поза роботою."
+},
+"e": "🧘",
+"c": "hobbies"
 }
 ]
