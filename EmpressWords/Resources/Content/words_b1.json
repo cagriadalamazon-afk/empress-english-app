@@ -8827,5 +8827,1760 @@
 },
 "e": "🚪",
 "c": "college"
+},
+{
+"id": "b1-coursework",
+"w": "coursework",
+"ipa": "ˈkɔrs.wɜrk",
+"pos": "n",
+"lvl": "B1",
+"def": "Work students do during a course that counts towards the final mark.",
+"ex": "Coursework is 40% of the final grade.",
+"m": {
+"tr": "dönem ödevi",
+"es": "trabajos del curso",
+"pt": "trabalhos do curso",
+"de": "Kursarbeit",
+"ru": "курсовые задания",
+"uk": "курсові завдання"
+},
+"d": {
+"tr": "Öğrencilerin dönem boyunca yaptığı, final notuna sayılan çalışma.",
+"es": "Trabajo durante el curso que cuenta para la nota final.",
+"pt": "Trabalho durante o curso que conta na nota final.",
+"de": "Arbeit während des Kurses, die zur Endnote zählt.",
+"ru": "Работа в течение курса, влияющая на итоговую оценку.",
+"uk": "Робота протягом курсу, що впливає на підсумкову оцінку."
+},
+"e": "📂",
+"c": "atSchool"
+},
+{
+"id": "b1-attend",
+"w": "attend",
+"ipa": "əˈtend",
+"pos": "v",
+"lvl": "B1",
+"def": "To go to a class, school or event regularly.",
+"ex": "All students must attend every lesson.",
+"m": {
+"tr": "devam etmek, katılmak",
+"es": "asistir",
+"pt": "frequentar",
+"de": "besuchen, teilnehmen",
+"ru": "посещать",
+"uk": "відвідувати"
+},
+"d": {
+"tr": "Bir derse, okula ya da etkinliğe düzenli gitmek.",
+"es": "Ir a una clase, escuela o evento con regularidad.",
+"pt": "Ir a uma aula, escola ou evento com regularidade.",
+"de": "Regelmäßig zu Unterricht oder Schule gehen.",
+"ru": "Регулярно ходить на занятия.",
+"uk": "Регулярно ходити на заняття."
+},
+"e": "🙋",
+"c": "atSchool"
+},
+{
+"id": "b1-presentation",
+"w": "presentation",
+"ipa": "ˌprez.ənˈteɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A talk you give to a group about a topic.",
+"ex": "I have to give a presentation in history.",
+"m": {
+"tr": "sunum",
+"es": "presentación",
+"pt": "apresentação",
+"de": "Präsentation",
+"ru": "презентация",
+"uk": "презентація"
+},
+"d": {
+"tr": "Bir gruba bir konu hakkında yaptığın konuşma.",
+"es": "Charla que das a un grupo sobre un tema.",
+"pt": "Fala que você faz para um grupo sobre um tema.",
+"de": "Vortrag vor einer Gruppe über ein Thema.",
+"ru": "Выступление перед группой на тему.",
+"uk": "Виступ перед групою на тему."
+},
+"e": "📽️",
+"c": "atSchool"
+},
+{
+"id": "b1-group-work",
+"w": "group work",
+"ipa": "ˈɡrup ˌwɜrk",
+"pos": "n",
+"lvl": "B1",
+"def": "Work students do together in small teams.",
+"ex": "We did group work on climate change.",
+"m": {
+"tr": "grup çalışması",
+"es": "trabajo en grupo",
+"pt": "trabalho em grupo",
+"de": "Gruppenarbeit",
+"ru": "групповая работа",
+"uk": "групова робота"
+},
+"d": {
+"tr": "Öğrencilerin küçük takımlar halinde birlikte yaptığı çalışma.",
+"es": "Trabajo que los alumnos hacen juntos en equipos.",
+"pt": "Trabalho que os alunos fazem juntos em equipes.",
+"de": "Arbeit, die Schüler in kleinen Teams machen.",
+"ru": "Работа учеников в небольших командах.",
+"uk": "Робота учнів у невеликих командах."
+},
+"e": "👥",
+"c": "atSchool"
+},
+{
+"id": "b1-mock-exam",
+"w": "mock exam",
+"ipa": "ˈmɑk ɪɡˌzæm",
+"pos": "n",
+"lvl": "B1",
+"def": "A practice exam before the real one.",
+"ex": "We have mock exams in January.",
+"m": {
+"tr": "deneme sınavı",
+"es": "simulacro de examen",
+"pt": "simulado",
+"de": "Probeprüfung",
+"ru": "пробный экзамен",
+"uk": "пробний іспит"
+},
+"d": {
+"tr": "Gerçek sınavdan önce yapılan alıştırma sınavı.",
+"es": "Examen de práctica antes del real.",
+"pt": "Prova de treino antes da real.",
+"de": "Übungsprüfung vor der echten.",
+"ru": "Тренировочный экзамен перед настоящим.",
+"uk": "Тренувальний іспит перед справжнім."
+},
+"e": "📝",
+"c": "atSchool"
+},
+{
+"id": "b1-revision",
+"w": "revision",
+"ipa": "rɪˈvɪʒ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "Studying again what you learned before an exam.",
+"ex": "I'm doing revision for my science test.",
+"m": {
+"tr": "sınav tekrarı",
+"es": "repaso",
+"pt": "revisão (estudos)",
+"de": "Wiederholung (Lernen)",
+"ru": "повторение материала",
+"uk": "повторення матеріалу"
+},
+"d": {
+"tr": "Sınavdan önce öğrendiklerini yeniden çalışmak.",
+"es": "Volver a estudiar lo aprendido antes de un examen.",
+"pt": "Estudar de novo o que aprendeu antes de uma prova.",
+"de": "Vor einer Prüfung den Stoff wiederholen.",
+"ru": "Повторное изучение перед экзаменом.",
+"uk": "Повторне вивчення перед іспитом."
+},
+"e": "📖",
+"c": "atSchool"
+},
+{
+"id": "b1-school-council",
+"w": "school council",
+"ipa": "ˌskul ˈkaʊn.səl",
+"pos": "n",
+"lvl": "B1",
+"def": "A group of students chosen to share ideas with teachers.",
+"ex": "She was elected to the school council.",
+"m": {
+"tr": "öğrenci meclisi",
+"es": "consejo escolar",
+"pt": "grêmio estudantil",
+"de": "Schülerrat",
+"ru": "школьный совет",
+"uk": "шкільна рада"
+},
+"d": {
+"tr": "Öğretmenlerle fikir paylaşmak için seçilen öğrenci grubu.",
+"es": "Grupo de alumnos elegidos para dar ideas a los profesores.",
+"pt": "Grupo de alunos eleitos para dar ideias aos professores.",
+"de": "Gewählte Schülergruppe, die mit Lehrern spricht.",
+"ru": "Выборная группа учеников для связи с учителями.",
+"uk": "Обрана група учнів для зв'язку з учителями."
+},
+"e": "🗳️",
+"c": "atSchool"
+},
+{
+"id": "b1-head-of-year",
+"w": "head of year",
+"ipa": "ˌhed əv ˈjɪr",
+"pos": "n",
+"lvl": "B1",
+"def": "A teacher in charge of all the students in one year.",
+"ex": "Talk to the head of year about the problem.",
+"m": {
+"tr": "sınıf seviyesi sorumlusu",
+"es": "jefe de curso",
+"pt": "coordenador de série",
+"de": "Jahrgangsleiter",
+"ru": "руководитель параллели",
+"uk": "керівник паралелі"
+},
+"d": {
+"tr": "Bir sınıf seviyesindeki tüm öğrencilerden sorumlu öğretmen.",
+"es": "Profesor a cargo de todos los alumnos de un curso.",
+"pt": "Professor responsável por todos os alunos de uma série.",
+"de": "Lehrer, der für einen ganzen Jahrgang zuständig ist.",
+"ru": "Учитель, отвечающий за всю параллель.",
+"uk": "Учитель, що відповідає за всю паралель."
+},
+"e": "🧑‍🏫",
+"c": "atSchool"
+},
+{
+"id": "b1-exam-hall",
+"w": "exam hall",
+"ipa": "ɪɡˈzæm ˌhɔl",
+"pos": "n",
+"lvl": "B1",
+"def": "A big room where students take exams.",
+"ex": "No phones in the exam hall.",
+"m": {
+"tr": "sınav salonu",
+"es": "sala de exámenes",
+"pt": "sala de provas",
+"de": "Prüfungssaal",
+"ru": "экзаменационный зал",
+"uk": "екзаменаційна зала"
+},
+"d": {
+"tr": "Öğrencilerin sınava girdiği büyük oda.",
+"es": "Sala grande donde se hacen los exámenes.",
+"pt": "Sala grande onde se fazem as provas.",
+"de": "Großer Raum für Prüfungen.",
+"ru": "Большой зал для экзаменов.",
+"uk": "Велика зала для іспитів."
+},
+"e": "🏛️",
+"c": "atSchool"
+},
+{
+"id": "b1-homework-diary",
+"w": "homework diary",
+"ipa": "ˈhoʊm.wɜrk ˌdaɪ.ər.i",
+"pos": "n",
+"lvl": "B1",
+"def": "A small book where students write their homework.",
+"ex": "Write the task in your homework diary.",
+"m": {
+"tr": "ödev defteri",
+"es": "agenda escolar",
+"pt": "agenda escolar",
+"de": "Hausaufgabenheft",
+"ru": "дневник (школьный)",
+"uk": "щоденник (шкільний)"
+},
+"d": {
+"tr": "Öğrencilerin ödevlerini yazdığı küçük defter.",
+"es": "Libreta donde los alumnos apuntan los deberes.",
+"pt": "Caderninho onde os alunos anotam a lição.",
+"de": "Heft, in das Schüler Hausaufgaben schreiben.",
+"ru": "Тетрадь для записи домашних заданий.",
+"uk": "Зошит для запису домашніх завдань."
+},
+"e": "📔",
+"c": "atSchool"
+},
+{
+"id": "b1-reading-list",
+"w": "reading list",
+"ipa": "ˈri.dɪŋ ˌlɪst",
+"pos": "n",
+"lvl": "B1",
+"def": "A list of books students should read.",
+"ex": "This novel is on our reading list.",
+"m": {
+"tr": "okuma listesi",
+"es": "lista de lecturas",
+"pt": "lista de leitura",
+"de": "Leseliste",
+"ru": "список литературы",
+"uk": "список літератури"
+},
+"d": {
+"tr": "Öğrencilerin okuması gereken kitapların listesi.",
+"es": "Lista de libros que los alumnos deben leer.",
+"pt": "Lista de livros que os alunos devem ler.",
+"de": "Liste von Büchern, die Schüler lesen sollen.",
+"ru": "Список книг для чтения ученикам.",
+"uk": "Список книжок для читання учням."
+},
+"e": "📚",
+"c": "atSchool"
+},
+{
+"id": "b1-pass-mark",
+"w": "pass mark",
+"ipa": "ˈpæs ˌmɑrk",
+"pos": "n",
+"lvl": "B1",
+"def": "The lowest score you need to pass an exam.",
+"ex": "The pass mark is 50%.",
+"m": {
+"tr": "geçme notu",
+"es": "nota de aprobado",
+"pt": "nota mínima",
+"de": "Bestehensgrenze",
+"ru": "проходной балл",
+"uk": "прохідний бал"
+},
+"d": {
+"tr": "Bir sınavı geçmek için gereken en düşük puan.",
+"es": "La puntuación mínima para aprobar.",
+"pt": "A pontuação mínima para passar.",
+"de": "Mindestpunktzahl zum Bestehen.",
+"ru": "Минимальный балл для сдачи.",
+"uk": "Мінімальний бал для складання."
+},
+"e": "🎯",
+"c": "atSchool"
+},
+{
+"id": "b1-punishment",
+"w": "punishment",
+"ipa": "ˈpʌn.ɪʃ.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "Something bad given to someone who did wrong.",
+"ex": "Writing lines was his punishment.",
+"m": {
+"tr": "ceza",
+"es": "castigo",
+"pt": "castigo",
+"de": "Strafe",
+"ru": "наказание",
+"uk": "покарання"
+},
+"d": {
+"tr": "Yanlış yapan birine verilen kötü bir şey.",
+"es": "Algo malo que se da a quien hizo algo mal.",
+"pt": "Algo ruim dado a quem fez algo errado.",
+"de": "Etwas Schlechtes für jemanden, der falsch gehandelt hat.",
+"ru": "Что-то неприятное за проступок.",
+"uk": "Щось неприємне за провину."
+},
+"e": "⛔",
+"c": "atSchool"
+},
+{
+"id": "b1-reward",
+"w": "reward",
+"ipa": "rɪˈwɔrd",
+"pos": "n",
+"lvl": "B1",
+"def": "Something good given for good work or behaviour.",
+"ex": "Stickers are a reward for good work.",
+"m": {
+"tr": "ödül",
+"es": "recompensa",
+"pt": "recompensa",
+"de": "Belohnung",
+"ru": "награда",
+"uk": "винагорода"
+},
+"d": {
+"tr": "İyi çalışma ya da davranış için verilen iyi bir şey.",
+"es": "Algo bueno que se da por un buen trabajo.",
+"pt": "Algo bom dado por um bom trabalho.",
+"de": "Etwas Gutes für gute Arbeit oder Verhalten.",
+"ru": "Что-то хорошее за хорошую работу.",
+"uk": "Щось хороше за хорошу роботу."
+},
+"e": "🏆",
+"c": "atSchool"
+},
+{
+"id": "b1-bullying",
+"w": "bullying",
+"ipa": "ˈbʊl.i.ɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Hurting or frightening a weaker person again and again.",
+"ex": "Our school does not accept bullying.",
+"m": {
+"tr": "zorbalık",
+"es": "acoso escolar",
+"pt": "bullying",
+"de": "Mobbing",
+"ru": "травля",
+"uk": "цькування"
+},
+"d": {
+"tr": "Daha zayıf birini tekrar tekrar incitmek ya da korkutmak.",
+"es": "Hacer daño o asustar a alguien más débil una y otra vez.",
+"pt": "Machucar ou assustar alguém mais fraco repetidamente.",
+"de": "Schwächere wiederholt verletzen oder einschüchtern.",
+"ru": "Многократное запугивание более слабого.",
+"uk": "Багаторазове залякування слабшого."
+},
+"e": "🚫",
+"c": "atSchool"
+},
+{
+"id": "b1-school-counsellor",
+"w": "school counsellor",
+"ipa": "ˌskul ˈkaʊn.sə.lər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person at school who helps students with problems.",
+"ex": "You can talk to the school counsellor in private.",
+"m": {
+"tr": "okul rehber öğretmeni",
+"es": "orientador escolar",
+"pt": "orientador escolar",
+"de": "Schulberater",
+"ru": "школьный психолог",
+"uk": "шкільний психолог"
+},
+"d": {
+"tr": "Okulda öğrencilere sorunlarında yardım eden kişi.",
+"es": "Persona del colegio que ayuda con los problemas.",
+"pt": "Pessoa da escola que ajuda com problemas.",
+"de": "Person in der Schule, die bei Problemen hilft.",
+"ru": "Человек в школе, помогающий с проблемами.",
+"uk": "Людина в школі, що допомагає з проблемами."
+},
+"e": "🗨️",
+"c": "atSchool"
+},
+{
+"id": "b1-term-dates",
+"w": "term dates",
+"ipa": "ˈtɜrm ˌdeɪts",
+"pos": "n",
+"lvl": "B1",
+"def": "The days when each school term starts and ends.",
+"ex": "Check the term dates before you book a holiday.",
+"m": {
+"tr": "dönem tarihleri",
+"es": "calendario escolar",
+"pt": "calendário escolar",
+"de": "Ferientermine",
+"ru": "даты четвертей",
+"uk": "дати семестрів"
+},
+"d": {
+"tr": "Her okul döneminin başladığı ve bittiği günler.",
+"es": "Los días en que empieza y acaba cada trimestre.",
+"pt": "Os dias em que começa e termina cada período.",
+"de": "Tage, an denen jedes Schulhalbjahr beginnt und endet.",
+"ru": "Даты начала и конца каждой четверти.",
+"uk": "Дати початку й кінця кожного семестру."
+},
+"e": "📆",
+"c": "atSchool"
+},
+{
+"id": "b1-progress",
+"w": "progress",
+"ipa": "ˈprɑɡ.res",
+"pos": "n",
+"lvl": "B1",
+"def": "Getting better over time.",
+"ex": "Your son is making good progress in maths.",
+"m": {
+"tr": "ilerleme",
+"es": "progreso",
+"pt": "progresso",
+"de": "Fortschritt",
+"ru": "успехи, прогресс",
+"uk": "успіхи, прогрес"
+},
+"d": {
+"tr": "Zamanla daha iyi olmak.",
+"es": "Mejorar con el tiempo.",
+"pt": "Melhorar com o tempo.",
+"de": "Mit der Zeit besser werden.",
+"ru": "Улучшение со временем.",
+"uk": "Покращення з часом."
+},
+"e": "📈",
+"c": "atSchool"
+},
+{
+"id": "b1-injection",
+"w": "injection",
+"ipa": "ɪnˈdʒek.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Putting medicine into your body with a needle.",
+"ex": "The nurse will give you an injection.",
+"m": {
+"tr": "iğne, enjeksiyon",
+"es": "inyección",
+"pt": "injeção",
+"de": "Spritze",
+"ru": "укол",
+"uk": "укол"
+},
+"d": {
+"tr": "İğneyle vücuda ilaç vermek.",
+"es": "Meter medicina en el cuerpo con una aguja.",
+"pt": "Colocar remédio no corpo com uma agulha.",
+"de": "Medizin mit einer Nadel in den Körper geben.",
+"ru": "Введение лекарства иглой.",
+"uk": "Введення ліків голкою."
+},
+"e": "💉",
+"c": "doctor"
+},
+{
+"id": "b1-sick-leave",
+"w": "sick leave",
+"ipa": "ˈsɪk ˌliv",
+"pos": "n",
+"lvl": "B1",
+"def": "Time off work because you are ill.",
+"ex": "She is on sick leave this week.",
+"m": {
+"tr": "hastalık izni",
+"es": "baja por enfermedad",
+"pt": "licença médica",
+"de": "Krankschreibung",
+"ru": "больничный",
+"uk": "лікарняний"
+},
+"d": {
+"tr": "Hasta olduğun için işten izin.",
+"es": "Tiempo libre del trabajo por estar enfermo.",
+"pt": "Tempo de folga do trabalho por estar doente.",
+"de": "Freie Zeit von der Arbeit wegen Krankheit.",
+"ru": "Отпуск с работы по болезни.",
+"uk": "Відпустка з роботи через хворобу."
+},
+"e": "🛌",
+"c": "doctor"
+},
+{
+"id": "b1-walk-in-clinic",
+"w": "walk-in clinic",
+"ipa": "ˌwɔk.ɪn ˈklɪn.ɪk",
+"pos": "n",
+"lvl": "B1",
+"def": "A clinic where you can see a doctor without an appointment.",
+"ex": "Go to the walk-in clinic if it's urgent.",
+"m": {
+"tr": "randevusuz poliklinik",
+"es": "clínica sin cita",
+"pt": "clínica sem agendamento",
+"de": "Praxis ohne Termin",
+"ru": "клиника без записи",
+"uk": "клініка без запису"
+},
+"d": {
+"tr": "Randevusuz doktora görünebileceğin klinik.",
+"es": "Clínica donde ves a un médico sin cita.",
+"pt": "Clínica onde se consulta sem marcar hora.",
+"de": "Praxis, in der man ohne Termin behandelt wird.",
+"ru": "Клиника, куда можно прийти без записи.",
+"uk": "Клініка, куди можна прийти без запису."
+},
+"e": "🚶‍♂️",
+"c": "doctor"
+},
+{
+"id": "b1-medical-certificate",
+"w": "medical certificate",
+"ipa": "ˈmed.ɪ.kəl sərˌtɪf.ɪ.kət",
+"pos": "n",
+"lvl": "B1",
+"def": "A paper from a doctor about your health.",
+"ex": "You need a medical certificate for the gym.",
+"m": {
+"tr": "sağlık raporu",
+"es": "certificado médico",
+"pt": "laudo médico",
+"de": "ärztliches Attest",
+"ru": "медицинская справка",
+"uk": "медична довідка"
+},
+"d": {
+"tr": "Sağlığın hakkında doktordan alınan belge.",
+"es": "Papel de un médico sobre tu salud.",
+"pt": "Papel de um médico sobre sua saúde.",
+"de": "Papier vom Arzt über die Gesundheit.",
+"ru": "Справка от врача о здоровье.",
+"uk": "Довідка від лікаря про здоров'я."
+},
+"e": "📄",
+"c": "doctor"
+},
+{
+"id": "b1-ear-infection",
+"w": "ear infection",
+"ipa": "ˈɪr ɪnˌfek.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "An illness inside the ear that causes pain.",
+"ex": "The baby has an ear infection.",
+"m": {
+"tr": "kulak enfeksiyonu",
+"es": "otitis",
+"pt": "infecção de ouvido",
+"de": "Ohrenentzündung",
+"ru": "отит",
+"uk": "отит"
+},
+"d": {
+"tr": "Kulağın içinde ağrıya neden olan hastalık.",
+"es": "Enfermedad dentro del oído que causa dolor.",
+"pt": "Doença dentro do ouvido que causa dor.",
+"de": "Krankheit im Ohr, die Schmerzen macht.",
+"ru": "Воспаление внутри уха с болью.",
+"uk": "Запалення всередині вуха з болем."
+},
+"e": "👂",
+"c": "doctor"
+},
+{
+"id": "b1-high-temperature",
+"w": "high temperature",
+"ipa": "ˌhaɪ ˈtem.pər.ə.tʃər",
+"pos": "n",
+"lvl": "B1",
+"def": "A body heat higher than normal, a sign of illness.",
+"ex": "Call the doctor if he has a high temperature.",
+"m": {
+"tr": "yüksek ateş",
+"es": "fiebre alta",
+"pt": "febre alta",
+"de": "hohes Fieber",
+"ru": "высокая температура",
+"uk": "висока температура"
+},
+"d": {
+"tr": "Normalden yüksek vücut ısısı, hastalık belirtisi.",
+"es": "Calor corporal más alto de lo normal, signo de enfermedad.",
+"pt": "Calor do corpo mais alto que o normal, sinal de doença.",
+"de": "Körperwärme über normal, Zeichen von Krankheit.",
+"ru": "Повышенная температура тела, признак болезни.",
+"uk": "Підвищена температура тіла, ознака хвороби."
+},
+"e": "🌡️",
+"c": "doctor"
+},
+{
+"id": "b1-reschedule",
+"w": "reschedule",
+"ipa": "ˌriˈskedʒ.ul",
+"pos": "v",
+"lvl": "B1",
+"def": "To change the time of an appointment.",
+"ex": "Can I reschedule my appointment to Friday?",
+"m": {
+"tr": "ertelemek (yeni tarih)",
+"es": "cambiar la fecha",
+"pt": "remarcar",
+"de": "verschieben",
+"ru": "перенести (встречу)",
+"uk": "перенести (зустріч)"
+},
+"d": {
+"tr": "Bir randevunun zamanını değiştirmek.",
+"es": "Cambiar la hora de una cita.",
+"pt": "Mudar o horário de uma consulta.",
+"de": "Die Zeit eines Termins ändern.",
+"ru": "Изменить время встречи.",
+"uk": "Змінити час зустрічі."
+},
+"e": "🔁",
+"c": "doctor"
+},
+{
+"id": "b1-register-with-a-doctor",
+"w": "register with a doctor",
+"ipa": "ˌredʒ.ɪ.stər wɪð ə ˈdɑk.tər",
+"pos": "phr",
+"lvl": "B1",
+"def": "To join a local doctor's list of patients.",
+"ex": "You should register with a doctor when you move.",
+"m": {
+"tr": "aile hekimine kaydolmak",
+"es": "inscribirse en un médico",
+"pt": "cadastrar-se num médico",
+"de": "sich bei einem Arzt anmelden",
+"ru": "прикрепиться к врачу",
+"uk": "прикріпитися до лікаря"
+},
+"d": {
+"tr": "Yerel bir doktorun hasta listesine katılmak.",
+"es": "Apuntarse en la lista de pacientes de un médico.",
+"pt": "Entrar na lista de pacientes de um médico.",
+"de": "Sich in die Patientenliste eintragen.",
+"ru": "Записаться в список пациентов врача.",
+"uk": "Записатися до списку пацієнтів лікаря."
+},
+"e": "🗂️",
+"c": "doctor"
+},
+{
+"id": "b1-emergency-room",
+"w": "emergency room",
+"ipa": "ɪˈmɜr.dʒən.si ˌrum",
+"pos": "n",
+"lvl": "B1",
+"def": "The part of a hospital for people who need help fast.",
+"ex": "They took him to the emergency room.",
+"m": {
+"tr": "acil servis",
+"es": "urgencias",
+"pt": "pronto-socorro",
+"de": "Notaufnahme",
+"ru": "приёмный покой",
+"uk": "приймальне відділення"
+},
+"d": {
+"tr": "Hastanenin acil yardıma ihtiyacı olanlar için bölümü.",
+"es": "La parte del hospital para quien necesita ayuda rápida.",
+"pt": "A parte do hospital para quem precisa de ajuda rápida.",
+"de": "Teil des Krankenhauses für schnelle Hilfe.",
+"ru": "Отделение больницы для срочной помощи.",
+"uk": "Відділення лікарні для термінової допомоги."
+},
+"e": "🏥",
+"c": "emergency"
+},
+{
+"id": "b1-assembly-point",
+"w": "assembly point",
+"ipa": "əˈsem.bli ˌpɔɪnt",
+"pos": "n",
+"lvl": "B1",
+"def": "A safe place where people meet after leaving a building.",
+"ex": "Go to the assembly point in the car park.",
+"m": {
+"tr": "toplanma noktası",
+"es": "punto de encuentro",
+"pt": "ponto de encontro",
+"de": "Sammelplatz",
+"ru": "место сбора",
+"uk": "місце збору"
+},
+"d": {
+"tr": "Binadan çıktıktan sonra insanların buluştuğu güvenli yer.",
+"es": "Lugar seguro donde se reúne la gente al salir.",
+"pt": "Lugar seguro onde as pessoas se reúnem ao sair.",
+"de": "Sicherer Ort, an dem man sich nach dem Verlassen trifft.",
+"ru": "Безопасное место сбора после выхода.",
+"uk": "Безпечне місце збору після виходу."
+},
+"e": "📍",
+"c": "emergency"
+},
+{
+"id": "b1-collapse",
+"w": "collapse",
+"ipa": "kəˈlæps",
+"pos": "v",
+"lvl": "B1",
+"def": "To fall down suddenly.",
+"ex": "The old building collapsed in the earthquake.",
+"m": {
+"tr": "çökmek",
+"es": "derrumbarse",
+"pt": "desabar",
+"de": "einstürzen",
+"ru": "рухнуть",
+"uk": "обвалитися"
+},
+"d": {
+"tr": "Aniden yıkılmak.",
+"es": "Caerse de repente.",
+"pt": "Cair de repente.",
+"de": "Plötzlich einstürzen.",
+"ru": "Внезапно обрушиться.",
+"uk": "Раптово обвалитися."
+},
+"e": "🏚️",
+"c": "emergency"
+},
+{
+"id": "b1-faint",
+"w": "faint",
+"ipa": "feɪnt",
+"pos": "v",
+"lvl": "B1",
+"def": "To suddenly become unconscious for a short time.",
+"ex": "She fainted in the heat.",
+"m": {
+"tr": "bayılmak",
+"es": "desmayarse",
+"pt": "desmaiar",
+"de": "ohnmächtig werden",
+"ru": "упасть в обморок",
+"uk": "знепритомніти"
+},
+"d": {
+"tr": "Kısa süreliğine aniden bilincini kaybetmek.",
+"es": "Perder el conocimiento de repente un rato.",
+"pt": "Perder a consciência de repente por pouco tempo.",
+"de": "Plötzlich kurz das Bewusstsein verlieren.",
+"ru": "Внезапно ненадолго потерять сознание.",
+"uk": "Раптово ненадовго втратити свідомість."
+},
+"e": "😵",
+"c": "emergency"
+},
+{
+"id": "b1-panic",
+"w": "panic",
+"ipa": "ˈpæn.ɪk",
+"pos": "v",
+"lvl": "B1",
+"def": "To feel so afraid that you can't think clearly.",
+"ex": "Don't panic, help is coming.",
+"m": {
+"tr": "paniğe kapılmak",
+"es": "entrar en pánico",
+"pt": "entrar em pânico",
+"de": "in Panik geraten",
+"ru": "паниковать",
+"uk": "панікувати"
+},
+"d": {
+"tr": "Net düşünemeyecek kadar korkmak.",
+"es": "Tener tanto miedo que no puedes pensar.",
+"pt": "Ter tanto medo que não consegue pensar.",
+"de": "So viel Angst haben, dass man nicht klar denkt.",
+"ru": "Так бояться, что не можешь думать.",
+"uk": "Так боятися, що не можеш думати."
+},
+"e": "😱",
+"c": "emergency"
+},
+{
+"id": "b1-trapped",
+"w": "trapped",
+"ipa": "træpt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not able to get out of a dangerous place.",
+"ex": "Two people are trapped in the car.",
+"m": {
+"tr": "mahsur kalmış",
+"es": "atrapado (en peligro)",
+"pt": "preso (em perigo)",
+"de": "eingeschlossen",
+"ru": "в ловушке",
+"uk": "у пастці"
+},
+"d": {
+"tr": "Tehlikeli bir yerden çıkamayan.",
+"es": "Que no puede salir de un sitio peligroso.",
+"pt": "Que não consegue sair de um lugar perigoso.",
+"de": "Nicht in der Lage, einen gefährlichen Ort zu verlassen.",
+"ru": "Не способный выбраться из опасного места.",
+"uk": "Нездатний вибратися з небезпечного місця."
+},
+"e": "🪤",
+"c": "emergency"
+},
+{
+"id": "b1-operator",
+"w": "operator",
+"ipa": "ˈɑp.ə.reɪ.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "The person who answers an emergency phone call.",
+"ex": "Tell the operator your address.",
+"m": {
+"tr": "operatör (çağrı)",
+"es": "operador",
+"pt": "atendente",
+"de": "Telefonist",
+"ru": "оператор (диспетчер)",
+"uk": "оператор (диспетчер)"
+},
+"d": {
+"tr": "Acil telefon çağrısını yanıtlayan kişi.",
+"es": "La persona que contesta una llamada de emergencia.",
+"pt": "A pessoa que atende uma ligação de emergência.",
+"de": "Person, die einen Notruf entgegennimmt.",
+"ru": "Человек, принимающий экстренный звонок.",
+"uk": "Людина, що приймає екстрений дзвінок."
+},
+"e": "🎧",
+"c": "emergency"
+},
+{
+"id": "b1-gas-leak",
+"w": "gas leak",
+"ipa": "ˈɡæs ˌlik",
+"pos": "n",
+"lvl": "B1",
+"def": "When gas escapes from a pipe.",
+"ex": "If you smell a gas leak, open the windows.",
+"m": {
+"tr": "gaz kaçağı",
+"es": "fuga de gas",
+"pt": "vazamento de gás",
+"de": "Gasleck",
+"ru": "утечка газа",
+"uk": "витік газу"
+},
+"d": {
+"tr": "Gazın borudan kaçması.",
+"es": "Cuando el gas se escapa de una tubería.",
+"pt": "Quando o gás escapa de um cano.",
+"de": "Wenn Gas aus einem Rohr entweicht.",
+"ru": "Выход газа из трубы.",
+"uk": "Вихід газу з труби."
+},
+"e": "💨",
+"c": "emergency"
+},
+{
+"id": "b1-first-aider",
+"w": "first aider",
+"ipa": "ˌfɜrst ˈeɪ.dər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person trained to give first aid.",
+"ex": "Is there a first aider in the office?",
+"m": {
+"tr": "ilk yardımcı",
+"es": "socorrista",
+"pt": "socorrista",
+"de": "Ersthelfer",
+"ru": "человек с навыками первой помощи",
+"uk": "людина з навичками першої допомоги"
+},
+"d": {
+"tr": "İlk yardım vermek için eğitilmiş kişi.",
+"es": "Persona formada para dar primeros auxilios.",
+"pt": "Pessoa treinada para dar primeiros socorros.",
+"de": "Person, die Erste Hilfe leisten kann.",
+"ru": "Человек, обученный первой помощи.",
+"uk": "Людина, навчена першої допомоги."
+},
+"e": "⛑️",
+"c": "emergency"
+},
+{
+"id": "b1-lifeguard",
+"w": "lifeguard",
+"ipa": "ˈlaɪf.ɡɑrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who watches swimmers and saves them.",
+"ex": "The lifeguard pulled the boy out of the sea.",
+"m": {
+"tr": "cankurtaran",
+"es": "socorrista (de playa)",
+"pt": "salva-vidas",
+"de": "Rettungsschwimmer",
+"ru": "спасатель (на воде)",
+"uk": "рятувальник (на воді)"
+},
+"d": {
+"tr": "Yüzücüleri izleyip kurtaran kişi.",
+"es": "Persona que vigila a los bañistas y los salva.",
+"pt": "Pessoa que vigia os banhistas e os salva.",
+"de": "Person, die Schwimmer beobachtet und rettet.",
+"ru": "Человек, следящий за пловцами и спасающий их.",
+"uk": "Людина, що стежить за плавцями й рятує їх."
+},
+"e": "🏖️",
+"c": "emergency"
+},
+{
+"id": "b1-drown",
+"w": "drown",
+"ipa": "draʊn",
+"pos": "v",
+"lvl": "B1",
+"def": "To die under water because you can't breathe.",
+"ex": "He nearly drowned in the river.",
+"m": {
+"tr": "boğulmak (suda)",
+"es": "ahogarse",
+"pt": "afogar-se",
+"de": "ertrinken",
+"ru": "тонуть",
+"uk": "тонути"
+},
+"d": {
+"tr": "Nefes alamadığın için suyun altında ölmek.",
+"es": "Morir bajo el agua por no poder respirar.",
+"pt": "Morrer debaixo da água por não poder respirar.",
+"de": "Unter Wasser sterben, weil man nicht atmen kann.",
+"ru": "Погибать под водой без воздуха.",
+"uk": "Гинути під водою без повітря."
+},
+"e": "🌊",
+"c": "emergency"
+},
+{
+"id": "b1-survivor",
+"w": "survivor",
+"ipa": "sərˈvaɪ.vər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who is still alive after an accident or disaster.",
+"ex": "Rescue teams found three survivors.",
+"m": {
+"tr": "hayatta kalan",
+"es": "superviviente",
+"pt": "sobrevivente",
+"de": "Überlebender",
+"ru": "выживший",
+"uk": "той, хто вижив"
+},
+"d": {
+"tr": "Bir kaza ya da felaketten sonra hâlâ hayatta olan kişi.",
+"es": "Persona que sigue viva tras un accidente o desastre.",
+"pt": "Pessoa que continua viva após um acidente ou desastre.",
+"de": "Person, die einen Unfall oder eine Katastrophe überlebt hat.",
+"ru": "Человек, оставшийся в живых после беды.",
+"uk": "Людина, що залишилася живою після лиха."
+},
+"e": "🙌",
+"c": "emergency"
+},
+{
+"id": "b1-stretcher",
+"w": "stretcher",
+"ipa": "ˈstretʃ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A bed for carrying an injured person.",
+"ex": "They carried him on a stretcher.",
+"m": {
+"tr": "sedye",
+"es": "camilla",
+"pt": "maca",
+"de": "Trage",
+"ru": "носилки",
+"uk": "ноші"
+},
+"d": {
+"tr": "Yaralı birini taşımak için yatak.",
+"es": "Cama para llevar a una persona herida.",
+"pt": "Cama para carregar uma pessoa ferida.",
+"de": "Liege zum Tragen einer verletzten Person.",
+"ru": "Приспособление для переноски раненого.",
+"uk": "Пристосування для перенесення пораненого."
+},
+"e": "🛏️",
+"c": "emergency"
+},
+{
+"id": "b1-fire-drill",
+"w": "fire drill",
+"ipa": "ˈfaɪr ˌdrɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "Practice for leaving a building in a fire.",
+"ex": "We have a fire drill every term.",
+"m": {
+"tr": "yangın tatbikatı",
+"es": "simulacro de incendio",
+"pt": "simulação de incêndio",
+"de": "Feueralarmübung",
+"ru": "учебная пожарная тревога",
+"uk": "навчальна пожежна тривога"
+},
+"d": {
+"tr": "Yangında binadan çıkma alıştırması.",
+"es": "Práctica para salir de un edificio en caso de incendio.",
+"pt": "Treino para sair de um prédio em caso de incêndio.",
+"de": "Übung, ein Gebäude bei Feuer zu verlassen.",
+"ru": "Тренировка эвакуации при пожаре.",
+"uk": "Тренування евакуації під час пожежі."
+},
+"e": "🔔",
+"c": "emergency"
+},
+{
+"id": "b1-poison",
+"w": "poison",
+"ipa": "ˈpɔɪ.zən",
+"pos": "n",
+"lvl": "B1",
+"def": "Something that can kill or hurt you if you eat or drink it.",
+"ex": "Keep poison away from children.",
+"m": {
+"tr": "zehir",
+"es": "veneno",
+"pt": "veneno",
+"de": "Gift",
+"ru": "яд",
+"uk": "отрута"
+},
+"d": {
+"tr": "Yer ya da içersen seni öldürebilecek veya incitebilecek şey.",
+"es": "Algo que puede matarte o dañarte si lo comes o bebes.",
+"pt": "Algo que pode matar ou machucar se comido ou bebido.",
+"de": "Etwas, das beim Essen oder Trinken tötet oder schadet.",
+"ru": "Вещество, опасное при приёме внутрь.",
+"uk": "Речовина, небезпечна при вживанні."
+},
+"e": "☠️",
+"c": "emergency"
+},
+{
+"id": "b1-heart-attack",
+"w": "heart attack",
+"ipa": "ˈhɑrt əˌtæk",
+"pos": "n",
+"lvl": "B1",
+"def": "When the heart suddenly stops working properly.",
+"ex": "Call an ambulance, I think it's a heart attack.",
+"m": {
+"tr": "kalp krizi",
+"es": "infarto",
+"pt": "ataque cardíaco",
+"de": "Herzinfarkt",
+"ru": "сердечный приступ",
+"uk": "серцевий напад"
+},
+"d": {
+"tr": "Kalbin aniden düzgün çalışmayı bırakması.",
+"es": "Cuando el corazón deja de funcionar bien de repente.",
+"pt": "Quando o coração para de funcionar bem de repente.",
+"de": "Wenn das Herz plötzlich nicht richtig arbeitet.",
+"ru": "Внезапный сбой работы сердца.",
+"uk": "Раптовий збій роботи серця."
+},
+"e": "❤️‍🩹",
+"c": "emergency"
+},
+{
+"id": "b1-wound",
+"w": "wound",
+"ipa": "wund",
+"pos": "n",
+"lvl": "B1",
+"def": "A cut or hole in the skin from an injury.",
+"ex": "Clean the wound and cover it.",
+"m": {
+"tr": "yara",
+"es": "herida",
+"pt": "ferida",
+"de": "Wunde",
+"ru": "рана",
+"uk": "рана"
+},
+"d": {
+"tr": "Yaralanmadan kaynaklanan deride kesik ya da delik.",
+"es": "Corte o agujero en la piel por una lesión.",
+"pt": "Corte ou buraco na pele por um ferimento.",
+"de": "Schnitt oder Loch in der Haut durch Verletzung.",
+"ru": "Порез или отверстие на коже от травмы.",
+"uk": "Поріз чи отвір на шкірі від травми."
+},
+"e": "🩹",
+"c": "emergency"
+},
+{
+"id": "b1-calm-down",
+"w": "calm down",
+"ipa": "ˌkɑm ˈdaʊn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To become less upset or excited.",
+"ex": "Calm down and tell me what happened.",
+"m": {
+"tr": "sakinleşmek",
+"es": "calmarse",
+"pt": "acalmar-se",
+"de": "sich beruhigen",
+"ru": "успокоиться",
+"uk": "заспокоїтися"
+},
+"d": {
+"tr": "Daha az üzgün ya da heyecanlı olmak.",
+"es": "Ponerse menos nervioso o alterado.",
+"pt": "Ficar menos nervoso ou agitado.",
+"de": "Weniger aufgeregt werden.",
+"ru": "Стать менее взволнованным.",
+"uk": "Стати менш схвильованим."
+},
+"e": "🧘",
+"c": "emergency"
+},
+{
+"id": "b1-anxious",
+"w": "anxious",
+"ipa": "ˈæŋk.ʃəs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Worried and nervous about something that may happen.",
+"ex": "I feel anxious before exams.",
+"m": {
+"tr": "kaygılı",
+"es": "ansioso",
+"pt": "ansioso",
+"de": "ängstlich, besorgt",
+"ru": "тревожный",
+"uk": "тривожний"
+},
+"d": {
+"tr": "Olabilecek bir şey için endişeli ve gergin.",
+"es": "Preocupado y nervioso por algo que puede pasar.",
+"pt": "Preocupado e nervoso com algo que pode acontecer.",
+"de": "Besorgt wegen etwas, das passieren könnte.",
+"ru": "Беспокойный из-за возможного события.",
+"uk": "Неспокійний через можливу подію."
+},
+"e": "😟",
+"c": "feelings"
+},
+{
+"id": "b1-frustrated",
+"w": "frustrated",
+"ipa": "ˈfrʌs.treɪ.tɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Annoyed because you can't do what you want.",
+"ex": "I get frustrated when my computer is slow.",
+"m": {
+"tr": "hüsrana uğramış",
+"es": "frustrado",
+"pt": "frustrado",
+"de": "frustriert",
+"ru": "раздосадованный",
+"uk": "роздратований (невдачею)"
+},
+"d": {
+"tr": "İstediğini yapamadığı için sinirli.",
+"es": "Molesto porque no puedes hacer lo que quieres.",
+"pt": "Irritado por não conseguir fazer o que quer.",
+"de": "Verärgert, weil man nicht kann, was man will.",
+"ru": "Раздражённый, что не выходит желаемое.",
+"uk": "Роздратований, що не виходить бажане."
+},
+"e": "😣",
+"c": "feelings"
+},
+{
+"id": "b1-grateful",
+"w": "grateful",
+"ipa": "ˈɡreɪt.fəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Feeling thankful for something.",
+"ex": "I'm grateful for your help.",
+"m": {
+"tr": "minnettar",
+"es": "agradecido",
+"pt": "grato",
+"de": "dankbar",
+"ru": "благодарный",
+"uk": "вдячний"
+},
+"d": {
+"tr": "Bir şey için teşekkür hisseden.",
+"es": "Que siente gratitud por algo.",
+"pt": "Que sente gratidão por algo.",
+"de": "Dankbar für etwas.",
+"ru": "Испытывающий благодарность.",
+"uk": "Що відчуває вдячність."
+},
+"e": "🙏",
+"c": "feelings"
+},
+{
+"id": "b1-guilty",
+"w": "guilty",
+"ipa": "ˈɡɪl.ti",
+"pos": "adj",
+"lvl": "B1",
+"def": "Feeling bad because you did something wrong.",
+"ex": "I feel guilty for forgetting her birthday.",
+"m": {
+"tr": "suçlu hisseden",
+"es": "culpable",
+"pt": "culpado",
+"de": "schuldig",
+"ru": "виноватый",
+"uk": "винний"
+},
+"d": {
+"tr": "Yanlış bir şey yaptığı için kötü hisseden.",
+"es": "Que se siente mal por haber hecho algo mal.",
+"pt": "Que se sente mal por ter feito algo errado.",
+"de": "Fühlt sich schlecht wegen eines Fehlers.",
+"ru": "Чувствующий вину за проступок.",
+"uk": "Що відчуває провину за вчинок."
+},
+"e": "😔",
+"c": "feelings"
+},
+{
+"id": "b1-satisfied",
+"w": "satisfied",
+"ipa": "ˈsæt.ɪs.faɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Happy because you got what you wanted.",
+"ex": "Are you satisfied with the result?",
+"m": {
+"tr": "tatmin olmuş",
+"es": "satisfecho (con algo)",
+"pt": "contente (com o resultado)",
+"de": "zufrieden (mit Ergebnis)",
+"ru": "удовлетворённый",
+"uk": "задоволений (результатом)"
+},
+"d": {
+"tr": "İstediğini aldığı için mutlu.",
+"es": "Feliz porque conseguiste lo que querías.",
+"pt": "Feliz porque conseguiu o que queria.",
+"de": "Glücklich, weil man bekommen hat, was man wollte.",
+"ru": "Довольный полученным результатом.",
+"uk": "Вдоволений отриманим результатом."
+},
+"e": "👌",
+"c": "feelings"
+},
+{
+"id": "b1-relieved",
+"w": "relieved",
+"ipa": "rɪˈlivd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Happy because something bad did not happen or is over.",
+"ex": "I was relieved when he called.",
+"m": {
+"tr": "rahatlamış",
+"es": "aliviado",
+"pt": "aliviado",
+"de": "erleichtert",
+"ru": "испытывающий облегчение",
+"uk": "що відчуває полегшення"
+},
+"d": {
+"tr": "Kötü bir şey olmadığı ya da bittiği için mutlu.",
+"es": "Feliz porque algo malo no pasó o terminó.",
+"pt": "Feliz porque algo ruim não aconteceu ou acabou.",
+"de": "Froh, weil etwas Schlimmes vorbei ist.",
+"ru": "Обрадованный, что плохое миновало.",
+"uk": "Зрадів, що погане минуло."
+},
+"e": "😮‍💨",
+"c": "feelings"
+},
+{
+"id": "b1-ashamed",
+"w": "ashamed",
+"ipa": "əˈʃeɪmd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Feeling bad about something you did.",
+"ex": "He was ashamed of his behaviour.",
+"m": {
+"tr": "utanmış",
+"es": "abochornado (por culpa)",
+"pt": "com vergonha (de si)",
+"de": "beschämt",
+"ru": "пристыженный",
+"uk": "присоромлений"
+},
+"d": {
+"tr": "Yaptığı bir şey yüzünden kötü hisseden.",
+"es": "Que se siente mal por algo que hizo.",
+"pt": "Que se sente mal por algo que fez.",
+"de": "Fühlt sich schlecht wegen seines Handelns.",
+"ru": "Испытывающий стыд за поступок.",
+"uk": "Що відчуває сором за вчинок."
+},
+"e": "🫣",
+"c": "feelings"
+},
+{
+"id": "b1-confused",
+"w": "confused",
+"ipa": "kənˈfjuzd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not able to understand something.",
+"ex": "I'm confused, can you explain again?",
+"m": {
+"tr": "kafası karışık",
+"es": "confundido",
+"pt": "confuso",
+"de": "verwirrt",
+"ru": "сбитый с толку",
+"uk": "спантеличений"
+},
+"d": {
+"tr": "Bir şeyi anlayamayan.",
+"es": "Que no consigue entender algo.",
+"pt": "Que não consegue entender algo.",
+"de": "Kann etwas nicht verstehen.",
+"ru": "Не способный понять что-то.",
+"uk": "Нездатний щось зрозуміти."
+},
+"e": "😕",
+"c": "feelings"
+},
+{
+"id": "b1-delighted",
+"w": "delighted",
+"ipa": "dɪˈlaɪ.tɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very pleased.",
+"ex": "We are delighted with our new home.",
+"m": {
+"tr": "çok memnun",
+"es": "encantado",
+"pt": "encantado",
+"de": "hocherfreut",
+"ru": "в восторге",
+"uk": "у захваті"
+},
+"d": {
+"tr": "Çok hoşnut.",
+"es": "Muy contento.",
+"pt": "Muito contente.",
+"de": "Sehr erfreut.",
+"ru": "Очень довольный.",
+"uk": "Дуже задоволений."
+},
+"e": "🤩",
+"c": "feelings"
+},
+{
+"id": "b1-furious",
+"w": "furious",
+"ipa": "ˈfjʊr.i.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very angry.",
+"ex": "Dad was furious when he saw the car.",
+"m": {
+"tr": "öfkeden çılgına dönmüş",
+"es": "furioso",
+"pt": "furioso",
+"de": "wütend (sehr)",
+"ru": "в ярости",
+"uk": "розлючений"
+},
+"d": {
+"tr": "Çok kızgın.",
+"es": "Muy enfadado.",
+"pt": "Muito bravo.",
+"de": "Sehr zornig.",
+"ru": "Очень злой.",
+"uk": "Дуже злий."
+},
+"e": "🤬",
+"c": "feelings"
+},
+{
+"id": "b1-terrified",
+"w": "terrified",
+"ipa": "ˈter.ə.faɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very, very afraid.",
+"ex": "She's terrified of spiders.",
+"m": {
+"tr": "dehşete düşmüş",
+"es": "aterrorizado",
+"pt": "apavorado",
+"de": "zu Tode erschrocken",
+"ru": "в ужасе",
+"uk": "нажаханий"
+},
+"d": {
+"tr": "Çok çok korkmuş.",
+"es": "Con muchísimo miedo.",
+"pt": "Com muitíssimo medo.",
+"de": "Sehr große Angst habend.",
+"ru": "Сильно напуганный.",
+"uk": "Сильно наляканий."
+},
+"e": "😱",
+"c": "feelings"
+},
+{
+"id": "b1-thrilled",
+"w": "thrilled",
+"ipa": "θrɪld",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very happy and excited.",
+"ex": "I'm thrilled about my new job.",
+"m": {
+"tr": "çok heyecanlı ve mutlu",
+"es": "emocionadísimo",
+"pt": "empolgado",
+"de": "begeistert",
+"ru": "в восхищении",
+"uk": "у захопленні"
+},
+"d": {
+"tr": "Çok mutlu ve heyecanlı.",
+"es": "Muy feliz y emocionado.",
+"pt": "Muito feliz e animado.",
+"de": "Sehr glücklich und aufgeregt.",
+"ru": "Очень счастливый и взволнованный.",
+"uk": "Дуже щасливий і схвильований."
+},
+"e": "🥳",
+"c": "feelings"
+},
+{
+"id": "b1-hopeful",
+"w": "hopeful",
+"ipa": "ˈhoʊp.fəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Believing that something good will happen.",
+"ex": "I'm hopeful that we'll win.",
+"m": {
+"tr": "umutlu",
+"es": "esperanzado",
+"pt": "esperançoso",
+"de": "hoffnungsvoll",
+"ru": "полный надежд",
+"uk": "сповнений надії"
+},
+"d": {
+"tr": "İyi bir şey olacağına inanan.",
+"es": "Que cree que pasará algo bueno.",
+"pt": "Que acredita que algo bom vai acontecer.",
+"de": "Glaubt, dass etwas Gutes passiert.",
+"ru": "Верящий в хороший исход.",
+"uk": "Що вірить у добрий результат."
+},
+"e": "🌈",
+"c": "feelings"
+},
+{
+"id": "b1-impatient",
+"w": "impatient",
+"ipa": "ɪmˈpeɪ.ʃənt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not able to wait calmly.",
+"ex": "Don't be so impatient, the bus will come.",
+"m": {
+"tr": "sabırsız",
+"es": "impaciente",
+"pt": "impaciente",
+"de": "ungeduldig",
+"ru": "нетерпеливый",
+"uk": "нетерплячий"
+},
+"d": {
+"tr": "Sakince bekleyemeyen.",
+"es": "Que no puede esperar con calma.",
+"pt": "Que não consegue esperar com calma.",
+"de": "Kann nicht ruhig warten.",
+"ru": "Не способный спокойно ждать.",
+"uk": "Нездатний спокійно чекати."
+},
+"e": "⏳",
+"c": "feelings"
+},
+{
+"id": "b1-miserable",
+"w": "miserable",
+"ipa": "ˈmɪz.ər.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very unhappy.",
+"ex": "The rain made us feel miserable.",
+"m": {
+"tr": "perişan",
+"es": "abatido",
+"pt": "péssimo (triste)",
+"de": "todunglücklich",
+"ru": "несчастный (очень)",
+"uk": "нещасний (дуже)"
+},
+"d": {
+"tr": "Çok mutsuz.",
+"es": "Muy triste.",
+"pt": "Muito infeliz.",
+"de": "Sehr traurig.",
+"ru": "Очень несчастный.",
+"uk": "Дуже нещасний."
+},
+"e": "😩",
+"c": "feelings"
+},
+{
+"id": "b1-envious",
+"w": "envious",
+"ipa": "ˈen.vi.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Wanting what another person has.",
+"ex": "I'm envious of your holiday!",
+"m": {
+"tr": "imrenen",
+"es": "envidioso",
+"pt": "invejoso",
+"de": "neidisch",
+"ru": "завидующий",
+"uk": "заздрісний (до чужого)"
+},
+"d": {
+"tr": "Başkasının sahip olduğu şeyi isteyen.",
+"es": "Que quiere lo que tiene otra persona.",
+"pt": "Que quer o que outra pessoa tem.",
+"de": "Will, was ein anderer hat.",
+"ru": "Желающий того, что есть у другого.",
+"uk": "Що хоче того, що є в іншого."
+},
+"e": "🫤",
+"c": "feelings"
+},
+{
+"id": "b1-moody",
+"w": "moody",
+"ipa": "ˈmu.di",
+"pos": "adj",
+"lvl": "B1",
+"def": "Often changing from happy to sad or angry.",
+"ex": "Teenagers can be very moody.",
+"m": {
+"tr": "huysuz, dengesiz ruh halli",
+"es": "de humor cambiante",
+"pt": "temperamental",
+"de": "launisch",
+"ru": "с переменчивым настроением",
+"uk": "зі змінним настроєм"
+},
+"d": {
+"tr": "Sık sık mutludan üzgüne ya da kızgına geçen.",
+"es": "Que pasa a menudo de feliz a triste o enfadado.",
+"pt": "Que muda muito de feliz para triste ou bravo.",
+"de": "Oft wechselnd zwischen fröhlich und traurig.",
+"ru": "Часто меняющий настроение.",
+"uk": "Що часто змінює настрій."
+},
+"e": "🌦️",
+"c": "feelings"
+},
+{
+"id": "b1-stressed",
+"w": "stressed",
+"ipa": "strest",
+"pos": "adj",
+"lvl": "B1",
+"def": "Worried and tense because of too much work or problems.",
+"ex": "I'm stressed about my exams.",
+"m": {
+"tr": "stresli",
+"es": "estresado",
+"pt": "estressado",
+"de": "gestresst",
+"ru": "в стрессе",
+"uk": "у стресі"
+},
+"d": {
+"tr": "Çok fazla iş ya da sorun yüzünden endişeli ve gergin.",
+"es": "Preocupado y tenso por mucho trabajo o problemas.",
+"pt": "Preocupado e tenso por trabalho demais ou problemas.",
+"de": "Angespannt wegen zu viel Arbeit.",
+"ru": "Напряжённый из-за работы или проблем.",
+"uk": "Напружений через роботу чи проблеми."
+},
+"e": "😫",
+"c": "feelings"
+},
+{
+"id": "b1-amazed",
+"w": "amazed",
+"ipa": "əˈmeɪzd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very surprised.",
+"ex": "I was amazed by the view.",
+"m": {
+"tr": "hayran kalmış, şaşkın",
+"es": "asombrado",
+"pt": "maravilhado",
+"de": "erstaunt",
+"ru": "поражённый",
+"uk": "вражений"
+},
+"d": {
+"tr": "Çok şaşırmış.",
+"es": "Muy sorprendido.",
+"pt": "Muito surpreso.",
+"de": "Sehr überrascht.",
+"ru": "Очень удивлённый.",
+"uk": "Дуже здивований."
+},
+"e": "😲",
+"c": "feelings"
+},
+{
+"id": "b1-shocked",
+"w": "shocked",
+"ipa": "ʃɑkt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very surprised and upset by something bad.",
+"ex": "We were shocked by the news.",
+"m": {
+"tr": "şoke olmuş",
+"es": "conmocionado",
+"pt": "chocado",
+"de": "schockiert",
+"ru": "потрясённый",
+"uk": "шокований"
+},
+"d": {
+"tr": "Kötü bir şeyden dolayı çok şaşırmış ve üzülmüş.",
+"es": "Muy sorprendido y afectado por algo malo.",
+"pt": "Muito surpreso e abalado por algo ruim.",
+"de": "Sehr überrascht und betroffen von etwas Schlimmem.",
+"ru": "Сильно удивлённый и огорчённый плохим.",
+"uk": "Сильно здивований і засмучений поганим."
+},
+"e": "😧",
+"c": "feelings"
+},
+{
+"id": "b1-sympathetic",
+"w": "sympathetic",
+"ipa": "ˌsɪm.pəˈθet.ɪk",
+"pos": "adj",
+"lvl": "B1",
+"def": "Showing you understand someone's problems.",
+"ex": "My boss was very sympathetic when I was ill.",
+"m": {
+"tr": "anlayışlı",
+"es": "comprensivo",
+"pt": "compreensivo",
+"de": "verständnisvoll",
+"ru": "сочувствующий",
+"uk": "співчутливий"
+},
+"d": {
+"tr": "Birinin sorunlarını anladığını gösteren.",
+"es": "Que muestra que entiende los problemas de alguien.",
+"pt": "Que mostra que entende os problemas de alguém.",
+"de": "Zeigt Verständnis für Probleme anderer.",
+"ru": "Проявляющий сочувствие.",
+"uk": "Що виявляє співчуття."
+},
+"e": "🤗",
+"c": "feelings"
 }
 ]
