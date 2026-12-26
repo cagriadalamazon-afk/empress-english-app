@@ -10582,5 +10582,1571 @@
 },
 "e": "🤗",
 "c": "feelings"
+},
+{
+"id": "b1-balanced-diet",
+"w": "balanced diet",
+"ipa": "ˌbæl.ənst ˈdaɪ.ət",
+"pos": "n",
+"lvl": "B1",
+"def": "Eating the right amounts of different kinds of food.",
+"ex": "A balanced diet keeps you healthy.",
+"m": {
+"tr": "dengeli beslenme",
+"es": "dieta equilibrada",
+"pt": "dieta equilibrada",
+"de": "ausgewogene Ernährung",
+"ru": "сбалансированное питание",
+"uk": "збалансоване харчування"
+},
+"d": {
+"tr": "Farklı yiyecek türlerinden doğru miktarlarda yemek.",
+"es": "Comer la cantidad justa de distintos tipos de comida.",
+"pt": "Comer a quantidade certa de diferentes tipos de comida.",
+"de": "Die richtigen Mengen verschiedener Lebensmittel essen.",
+"ru": "Правильное количество разной еды.",
+"uk": "Правильна кількість різної їжі."
+},
+"e": "🥗",
+"c": "health"
+},
+{
+"id": "b1-calories",
+"w": "calories",
+"ipa": "ˈkæl.ər.iz",
+"pos": "n",
+"lvl": "B1",
+"def": "Units that measure the energy in food.",
+"ex": "This drink has a lot of calories.",
+"m": {
+"tr": "kalori",
+"es": "calorías",
+"pt": "calorias",
+"de": "Kalorien",
+"ru": "калории",
+"uk": "калорії"
+},
+"d": {
+"tr": "Yiyecekteki enerjiyi ölçen birimler.",
+"es": "Unidades que miden la energía de la comida.",
+"pt": "Unidades que medem a energia da comida.",
+"de": "Einheiten für die Energie im Essen.",
+"ru": "Единицы энергии в пище.",
+"uk": "Одиниці енергії в їжі."
+},
+"e": "🔥",
+"c": "health"
+},
+{
+"id": "b1-protein",
+"w": "protein",
+"ipa": "ˈproʊ.tin",
+"pos": "n",
+"lvl": "B1",
+"def": "A part of food like meat and eggs that helps your body grow.",
+"ex": "Fish is full of protein.",
+"m": {
+"tr": "protein",
+"es": "proteína",
+"pt": "proteína",
+"de": "Eiweiß",
+"ru": "белок",
+"uk": "білок"
+},
+"d": {
+"tr": "Vücudunun büyümesine yardım eden, et ve yumurta gibi yiyeceklerdeki madde.",
+"es": "Parte de alimentos como la carne y los huevos que ayuda a crecer.",
+"pt": "Parte de alimentos como carne e ovos que ajuda o corpo a crescer.",
+"de": "Bestandteil von Fleisch und Eiern, der beim Wachsen hilft.",
+"ru": "Вещество в мясе и яйцах для роста организма.",
+"uk": "Речовина в м'ясі та яйцях для росту організму."
+},
+"e": "🥚",
+"c": "health"
+},
+{
+"id": "b1-fitness",
+"w": "fitness",
+"ipa": "ˈfɪt.nəs",
+"pos": "n",
+"lvl": "B1",
+"def": "How strong and healthy your body is.",
+"ex": "Swimming is great for fitness.",
+"m": {
+"tr": "kondisyon, zindelik",
+"es": "forma física",
+"pt": "condicionamento físico",
+"de": "Fitness",
+"ru": "физическая форма",
+"uk": "фізична форма"
+},
+"d": {
+"tr": "Vücudunun ne kadar güçlü ve sağlıklı olduğu.",
+"es": "Lo fuerte y sano que está tu cuerpo.",
+"pt": "Quão forte e saudável está seu corpo.",
+"de": "Wie stark und gesund der Körper ist.",
+"ru": "Насколько сильно и здорово тело.",
+"uk": "Наскільки сильне й здорове тіло."
+},
+"e": "🏃‍♀️",
+"c": "health"
+},
+{
+"id": "b1-workout",
+"w": "workout",
+"ipa": "ˈwɜrk.aʊt",
+"pos": "n",
+"lvl": "B1",
+"def": "A period of physical exercise.",
+"ex": "I do a short workout every morning.",
+"m": {
+"tr": "antrenman",
+"es": "sesión de ejercicio",
+"pt": "treino",
+"de": "Training",
+"ru": "тренировка",
+"uk": "тренування"
+},
+"d": {
+"tr": "Bir süre yapılan fiziksel egzersiz.",
+"es": "Rato de ejercicio físico.",
+"pt": "Período de exercício físico.",
+"de": "Eine Zeit körperlicher Übung.",
+"ru": "Период физических упражнений.",
+"uk": "Період фізичних вправ."
+},
+"e": "🏋️‍♀️",
+"c": "health"
+},
+{
+"id": "b1-stretch",
+"w": "stretch",
+"ipa": "stretʃ",
+"pos": "v",
+"lvl": "B1",
+"def": "To make your arms, legs or body long to relax the muscles.",
+"ex": "Always stretch before you run.",
+"m": {
+"tr": "esnemek, gerinmek",
+"es": "estirarse",
+"pt": "alongar-se",
+"de": "sich dehnen",
+"ru": "потягиваться, растягиваться",
+"uk": "розтягуватися"
+},
+"d": {
+"tr": "Kasları gevşetmek için kollarını, bacaklarını ya da vücudunu uzatmak.",
+"es": "Alargar brazos, piernas o el cuerpo para relajar los músculos.",
+"pt": "Esticar braços, pernas ou corpo para relaxar os músculos.",
+"de": "Arme, Beine oder Körper strecken, um Muskeln zu lockern.",
+"ru": "Вытягивать руки и ноги для расслабления мышц.",
+"uk": "Витягувати руки й ноги для розслаблення м'язів."
+},
+"e": "🧘‍♂️",
+"c": "health"
+},
+{
+"id": "b1-posture",
+"w": "posture",
+"ipa": "ˈpɑs.tʃər",
+"pos": "n",
+"lvl": "B1",
+"def": "The way you hold your body when you sit or stand.",
+"ex": "Bad posture can cause back pain.",
+"m": {
+"tr": "duruş",
+"es": "postura",
+"pt": "postura",
+"de": "Haltung",
+"ru": "осанка",
+"uk": "постава"
+},
+"d": {
+"tr": "Otururken ya da ayakta dururken vücudunu tutuş şeklin.",
+"es": "La forma de mantener el cuerpo al sentarte o estar de pie.",
+"pt": "A forma de manter o corpo sentado ou em pé.",
+"de": "Wie man den Körper beim Sitzen oder Stehen hält.",
+"ru": "То, как держишь тело стоя или сидя.",
+"uk": "Те, як тримаєш тіло стоячи чи сидячи."
+},
+"e": "🧍",
+"c": "health"
+},
+{
+"id": "b1-lifestyle",
+"w": "lifestyle",
+"ipa": "ˈlaɪf.staɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "The way you live, eat and spend your time.",
+"ex": "A healthy lifestyle helps you live longer.",
+"m": {
+"tr": "yaşam tarzı",
+"es": "estilo de vida",
+"pt": "estilo de vida",
+"de": "Lebensstil",
+"ru": "образ жизни",
+"uk": "спосіб життя"
+},
+"d": {
+"tr": "Yaşama, yeme ve zaman geçirme şeklin.",
+"es": "La forma en que vives, comes y pasas el tiempo.",
+"pt": "O modo como você vive, come e passa o tempo.",
+"de": "Wie man lebt, isst und seine Zeit verbringt.",
+"ru": "То, как живёшь, ешь и проводишь время.",
+"uk": "Те, як живеш, їси й проводиш час."
+},
+"e": "🌿",
+"c": "health"
+},
+{
+"id": "b1-stress",
+"w": "stress",
+"ipa": "stres",
+"pos": "n",
+"lvl": "B1",
+"def": "A feeling of worry because of problems or too much work.",
+"ex": "Exercise helps reduce stress.",
+"m": {
+"tr": "stres",
+"es": "estrés",
+"pt": "estresse",
+"de": "Stress",
+"ru": "стресс",
+"uk": "стрес"
+},
+"d": {
+"tr": "Sorunlar ya da çok iş yüzünden endişe hissi.",
+"es": "Sensación de preocupación por problemas o mucho trabajo.",
+"pt": "Sensação de preocupação por problemas ou trabalho demais.",
+"de": "Gefühl der Sorge wegen Problemen oder zu viel Arbeit.",
+"ru": "Чувство тревоги из-за проблем или работы.",
+"uk": "Відчуття тривоги через проблеми чи роботу."
+},
+"e": "🤯",
+"c": "health"
+},
+{
+"id": "b1-smoking",
+"w": "smoking",
+"ipa": "ˈsmoʊ.kɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Breathing in smoke from cigarettes.",
+"ex": "Smoking is bad for your lungs.",
+"m": {
+"tr": "sigara içme",
+"es": "fumar (hábito)",
+"pt": "fumo (hábito)",
+"de": "Rauchen",
+"ru": "курение",
+"uk": "куріння"
+},
+"d": {
+"tr": "Sigaradan duman çekmek.",
+"es": "Aspirar el humo de los cigarrillos.",
+"pt": "Inalar a fumaça de cigarros.",
+"de": "Rauch von Zigaretten einatmen.",
+"ru": "Вдыхание дыма сигарет.",
+"uk": "Вдихання диму цигарок."
+},
+"e": "🚭",
+"c": "health"
+},
+{
+"id": "b1-alcohol",
+"w": "alcohol",
+"ipa": "ˈæl.kə.hɔl",
+"pos": "n",
+"lvl": "B1",
+"def": "Drinks like beer and wine that can make you drunk.",
+"ex": "Don't drive after drinking alcohol.",
+"m": {
+"tr": "alkol",
+"es": "alcohol",
+"pt": "álcool",
+"de": "Alkohol",
+"ru": "алкоголь",
+"uk": "алкоголь"
+},
+"d": {
+"tr": "İnsanı sarhoş edebilen bira ve şarap gibi içecekler.",
+"es": "Bebidas como la cerveza y el vino que emborrachan.",
+"pt": "Bebidas como cerveja e vinho que embriagam.",
+"de": "Getränke wie Bier und Wein, die betrunken machen.",
+"ru": "Напитки вроде пива и вина, опьяняющие.",
+"uk": "Напої на кшталт пива й вина, що п'янять."
+},
+"e": "🍷",
+"c": "health"
+},
+{
+"id": "b1-quit",
+"w": "quit",
+"ipa": "kwɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "To stop doing something, often a bad habit.",
+"ex": "My dad quit smoking last year.",
+"m": {
+"tr": "bırakmak (alışkanlık)",
+"es": "dejar (un hábito)",
+"pt": "largar (um hábito)",
+"de": "aufhören",
+"ru": "бросить (привычку)",
+"uk": "кинути (звичку)"
+},
+"d": {
+"tr": "Genelde kötü bir alışkanlığı yapmayı bırakmak.",
+"es": "Dejar de hacer algo, a menudo un mal hábito.",
+"pt": "Parar de fazer algo, muitas vezes um mau hábito.",
+"de": "Mit etwas aufhören, oft einer schlechten Gewohnheit.",
+"ru": "Перестать делать что-то, обычно вредное.",
+"uk": "Перестати робити щось, зазвичай шкідливе."
+},
+"e": "✋",
+"c": "health"
+},
+{
+"id": "b1-nutrients",
+"w": "nutrients",
+"ipa": "ˈnu.tri.ənts",
+"pos": "n",
+"lvl": "B1",
+"def": "Things in food that your body needs to be healthy.",
+"ex": "Vegetables are full of nutrients.",
+"m": {
+"tr": "besin öğeleri",
+"es": "nutrientes",
+"pt": "nutrientes",
+"de": "Nährstoffe",
+"ru": "питательные вещества",
+"uk": "поживні речовини"
+},
+"d": {
+"tr": "Vücudunun sağlıklı olması için yiyeceklerdeki gerekli maddeler.",
+"es": "Sustancias de la comida que el cuerpo necesita.",
+"pt": "Substâncias da comida de que o corpo precisa.",
+"de": "Stoffe im Essen, die der Körper braucht.",
+"ru": "Вещества в еде, нужные организму.",
+"uk": "Речовини в їжі, потрібні організму."
+},
+"e": "🥕",
+"c": "health"
+},
+{
+"id": "b1-heal",
+"w": "heal",
+"ipa": "hil",
+"pos": "v",
+"lvl": "B1",
+"def": "To become healthy again, especially after an injury.",
+"ex": "The cut will heal in a few days.",
+"m": {
+"tr": "iyileşmek (yara)",
+"es": "curarse, cicatrizar",
+"pt": "cicatrizar",
+"de": "verheilen",
+"ru": "заживать",
+"uk": "загоюватися"
+},
+"d": {
+"tr": "Özellikle bir yaralanmadan sonra yeniden sağlıklı olmak.",
+"es": "Volver a estar sano, sobre todo tras una herida.",
+"pt": "Ficar saudável de novo, sobretudo após um ferimento.",
+"de": "Wieder gesund werden, besonders nach einer Verletzung.",
+"ru": "Снова становиться здоровым после травмы.",
+"uk": "Знову ставати здоровим після травми."
+},
+"e": "🩹",
+"c": "health"
+},
+{
+"id": "b1-infection",
+"w": "infection",
+"ipa": "ɪnˈfek.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "An illness caused by germs getting into your body.",
+"ex": "Keep the wound clean to stop infection.",
+"m": {
+"tr": "enfeksiyon",
+"es": "infección",
+"pt": "infecção",
+"de": "Infektion",
+"ru": "инфекция",
+"uk": "інфекція"
+},
+"d": {
+"tr": "Mikropların vücuda girmesiyle oluşan hastalık.",
+"es": "Enfermedad causada por gérmenes que entran en el cuerpo.",
+"pt": "Doença causada por germes que entram no corpo.",
+"de": "Krankheit durch Keime im Körper.",
+"ru": "Болезнь от попавших в тело микробов.",
+"uk": "Хвороба від мікробів, що потрапили в тіло."
+},
+"e": "🦠",
+"c": "health"
+},
+{
+"id": "b1-overweight",
+"w": "overweight",
+"ipa": "ˌoʊ.vərˈweɪt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Heavier than is healthy.",
+"ex": "The doctor said I'm a little overweight.",
+"m": {
+"tr": "fazla kilolu",
+"es": "con sobrepeso",
+"pt": "acima do peso",
+"de": "übergewichtig",
+"ru": "с лишним весом",
+"uk": "із зайвою вагою"
+},
+"d": {
+"tr": "Sağlıklı olandan daha ağır.",
+"es": "Más pesado de lo que es sano.",
+"pt": "Mais pesado do que é saudável.",
+"de": "Schwerer als gesund ist.",
+"ru": "Тяжелее, чем нужно для здоровья.",
+"uk": "Важчий, ніж потрібно для здоров'я."
+},
+"e": "⚖️",
+"c": "health"
+},
+{
+"id": "b1-vegetarian",
+"w": "vegetarian",
+"ipa": "ˌvedʒ.əˈter.i.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who does not eat meat or fish.",
+"ex": "My sister is a vegetarian.",
+"m": {
+"tr": "vejetaryen",
+"es": "vegetariano",
+"pt": "vegetariano",
+"de": "Vegetarier",
+"ru": "вегетарианец",
+"uk": "вегетаріанець"
+},
+"d": {
+"tr": "Et ya da balık yemeyen kişi.",
+"es": "Persona que no come carne ni pescado.",
+"pt": "Pessoa que não come carne nem peixe.",
+"de": "Person, die kein Fleisch und keinen Fisch isst.",
+"ru": "Человек, который не ест мясо и рыбу.",
+"uk": "Людина, яка не їсть м'ясо й рибу."
+},
+"e": "🥬",
+"c": "health"
+},
+{
+"id": "b1-medical-advice",
+"w": "medical advice",
+"ipa": "ˌmed.ɪ.kəl ədˈvaɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "What a doctor tells you to do about your health.",
+"ex": "Get medical advice before you start a diet.",
+"m": {
+"tr": "tıbbi tavsiye",
+"es": "consejo médico",
+"pt": "orientação médica",
+"de": "ärztlicher Rat",
+"ru": "совет врача",
+"uk": "порада лікаря"
+},
+"d": {
+"tr": "Bir doktorun sağlığın hakkında sana söylediği.",
+"es": "Lo que te dice un médico sobre tu salud.",
+"pt": "O que um médico diz sobre sua saúde.",
+"de": "Was ein Arzt zur Gesundheit empfiehlt.",
+"ru": "То, что врач советует о здоровье.",
+"uk": "Те, що лікар радить щодо здоров'я."
+},
+"e": "🩺",
+"c": "health"
+},
+{
+"id": "b1-sleep-pattern",
+"w": "sleep pattern",
+"ipa": "ˈslip ˌpæt.ərn",
+"pos": "n",
+"lvl": "B1",
+"def": "The times you usually go to sleep and wake up.",
+"ex": "Shift work changed my sleep pattern.",
+"m": {
+"tr": "uyku düzeni",
+"es": "patrón de sueño",
+"pt": "padrão de sono",
+"de": "Schlafrhythmus",
+"ru": "режим сна",
+"uk": "режим сну"
+},
+"d": {
+"tr": "Genelde uyuduğun ve uyandığın saatler.",
+"es": "Las horas en que sueles dormirte y despertarte.",
+"pt": "Os horários em que você costuma dormir e acordar.",
+"de": "Die Zeiten, zu denen man meist schläft und aufwacht.",
+"ru": "Обычное время засыпания и пробуждения.",
+"uk": "Звичайний час засинання й пробудження."
+},
+"e": "🛌",
+"c": "health"
+},
+{
+"id": "b1-carpenter",
+"w": "carpenter",
+"ipa": "ˈkɑr.pən.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to make things from wood.",
+"ex": "The carpenter made us a new door.",
+"m": {
+"tr": "marangoz",
+"es": "carpintero",
+"pt": "carpinteiro",
+"de": "Tischler",
+"ru": "плотник",
+"uk": "тесля"
+},
+"d": {
+"tr": "İşi tahtadan eşya yapmak olan kişi.",
+"es": "Persona que hace cosas de madera.",
+"pt": "Pessoa que faz coisas de madeira.",
+"de": "Person, die Dinge aus Holz macht.",
+"ru": "Человек, делающий вещи из дерева.",
+"uk": "Людина, що робить речі з дерева."
+},
+"e": "🪚",
+"c": "jobs"
+},
+{
+"id": "b1-librarian",
+"w": "librarian",
+"ipa": "laɪˈbrer.i.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who works in a library.",
+"ex": "Ask the librarian to help you find the book.",
+"m": {
+"tr": "kütüphaneci",
+"es": "bibliotecario",
+"pt": "bibliotecário",
+"de": "Bibliothekar",
+"ru": "библиотекарь",
+"uk": "бібліотекар"
+},
+"d": {
+"tr": "Kütüphanede çalışan kişi.",
+"es": "Persona que trabaja en una biblioteca.",
+"pt": "Pessoa que trabalha numa biblioteca.",
+"de": "Person, die in einer Bibliothek arbeitet.",
+"ru": "Человек, работающий в библиотеке.",
+"uk": "Людина, що працює в бібліотеці."
+},
+"e": "📚",
+"c": "jobs"
+},
+{
+"id": "b1-scientist",
+"w": "scientist",
+"ipa": "ˈsaɪ.ən.tɪst",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who studies science.",
+"ex": "Scientists are looking for a cure.",
+"m": {
+"tr": "bilim insanı",
+"es": "científico",
+"pt": "cientista",
+"de": "Wissenschaftler",
+"ru": "учёный",
+"uk": "науковець"
+},
+"d": {
+"tr": "Bilim üzerine çalışan kişi.",
+"es": "Persona que estudia la ciencia.",
+"pt": "Pessoa que estuda ciência.",
+"de": "Person, die Wissenschaft betreibt.",
+"ru": "Человек, занимающийся наукой.",
+"uk": "Людина, що займається наукою."
+},
+"e": "🔬",
+"c": "jobs"
+},
+{
+"id": "b1-programmer",
+"w": "programmer",
+"ipa": "ˈproʊ.ɡræm.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who writes computer programs.",
+"ex": "He works as a programmer for a bank.",
+"m": {
+"tr": "programcı",
+"es": "programador",
+"pt": "programador",
+"de": "Programmierer",
+"ru": "программист",
+"uk": "програміст"
+},
+"d": {
+"tr": "Bilgisayar programları yazan kişi.",
+"es": "Persona que escribe programas informáticos.",
+"pt": "Pessoa que escreve programas de computador.",
+"de": "Person, die Computerprogramme schreibt.",
+"ru": "Человек, пишущий компьютерные программы.",
+"uk": "Людина, що пише комп'ютерні програми."
+},
+"e": "👨‍💻",
+"c": "jobs"
+},
+{
+"id": "b1-designer",
+"w": "designer",
+"ipa": "dɪˈzaɪ.nər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who plans how things will look.",
+"ex": "She is a fashion designer.",
+"m": {
+"tr": "tasarımcı",
+"es": "diseñador",
+"pt": "designer",
+"de": "Designer",
+"ru": "дизайнер",
+"uk": "дизайнер"
+},
+"d": {
+"tr": "Şeylerin nasıl görüneceğini planlayan kişi.",
+"es": "Persona que planea cómo se verán las cosas.",
+"pt": "Pessoa que planeja como as coisas vão ficar.",
+"de": "Person, die plant, wie Dinge aussehen.",
+"ru": "Человек, который придумывает вид вещей.",
+"uk": "Людина, що придумує вигляд речей."
+},
+"e": "🎨",
+"c": "jobs"
+},
+{
+"id": "b1-manager",
+"w": "manager",
+"ipa": "ˈmæn.ɪ.dʒər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person in charge of a team or a business.",
+"ex": "I need to speak to the manager.",
+"m": {
+"tr": "yönetici, müdür",
+"es": "gerente",
+"pt": "gerente",
+"de": "Manager, Leiter",
+"ru": "менеджер, руководитель",
+"uk": "менеджер, керівник"
+},
+"d": {
+"tr": "Bir ekipten ya da işletmeden sorumlu kişi.",
+"es": "Persona a cargo de un equipo o negocio.",
+"pt": "Pessoa responsável por uma equipe ou negócio.",
+"de": "Person, die ein Team oder Geschäft leitet.",
+"ru": "Человек, руководящий командой или делом.",
+"uk": "Людина, що керує командою чи справою."
+},
+"e": "👔",
+"c": "jobs"
+},
+{
+"id": "b1-salesperson",
+"w": "salesperson",
+"ipa": "ˈseɪlzˌpɜr.sən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to sell things.",
+"ex": "The salesperson showed us three cars.",
+"m": {
+"tr": "satış elemanı",
+"es": "vendedor (comercial)",
+"pt": "vendedor (comercial)",
+"de": "Verkäufer (Außendienst)",
+"ru": "продавец-консультант",
+"uk": "продавець-консультант"
+},
+"d": {
+"tr": "İşi bir şeyler satmak olan kişi.",
+"es": "Persona cuyo trabajo es vender.",
+"pt": "Pessoa cujo trabalho é vender.",
+"de": "Person, deren Job das Verkaufen ist.",
+"ru": "Человек, чья работа — продавать.",
+"uk": "Людина, чия робота — продавати."
+},
+"e": "🤝",
+"c": "jobs"
+},
+{
+"id": "b1-photographer",
+"w": "photographer",
+"ipa": "fəˈtɑɡ.rə.fər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who takes photos as a job.",
+"ex": "We hired a photographer for the wedding.",
+"m": {
+"tr": "fotoğrafçı",
+"es": "fotógrafo",
+"pt": "fotógrafo",
+"de": "Fotograf",
+"ru": "фотограф",
+"uk": "фотограф"
+},
+"d": {
+"tr": "İş olarak fotoğraf çeken kişi.",
+"es": "Persona que hace fotos como trabajo.",
+"pt": "Pessoa que tira fotos como profissão.",
+"de": "Person, die beruflich fotografiert.",
+"ru": "Человек, фотографирующий профессионально.",
+"uk": "Людина, що фотографує професійно."
+},
+"e": "📸",
+"c": "jobs"
+},
+{
+"id": "b1-soldier",
+"w": "soldier",
+"ipa": "ˈsoʊl.dʒər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person in an army.",
+"ex": "Her brother is a soldier.",
+"m": {
+"tr": "asker",
+"es": "soldado",
+"pt": "soldado",
+"de": "Soldat",
+"ru": "солдат",
+"uk": "солдат"
+},
+"d": {
+"tr": "Orduda olan kişi.",
+"es": "Persona que está en el ejército.",
+"pt": "Pessoa que está no exército.",
+"de": "Person in einer Armee.",
+"ru": "Человек в армии.",
+"uk": "Людина в армії."
+},
+"e": "🪖",
+"c": "jobs"
+},
+{
+"id": "b1-tour-guide",
+"w": "tour guide",
+"ipa": "ˈtʊr ˌɡaɪd",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who shows tourists around a place.",
+"ex": "Our tour guide spoke five languages.",
+"m": {
+"tr": "tur rehberi",
+"es": "guía turístico",
+"pt": "guia turístico",
+"de": "Reiseführer (Person)",
+"ru": "экскурсовод",
+"uk": "екскурсовод"
+},
+"d": {
+"tr": "Turistlere bir yeri gezdiren kişi.",
+"es": "Persona que enseña un lugar a los turistas.",
+"pt": "Pessoa que mostra um lugar aos turistas.",
+"de": "Person, die Touristen herumführt.",
+"ru": "Человек, показывающий туристам место.",
+"uk": "Людина, що показує туристам місце."
+},
+"e": "🚩",
+"c": "jobs"
+},
+{
+"id": "b1-personal-trainer",
+"w": "personal trainer",
+"ipa": "ˌpɜr.sən.əl ˈtreɪ.nər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who helps you exercise and get fit.",
+"ex": "My personal trainer is very strict.",
+"m": {
+"tr": "kişisel antrenör",
+"es": "entrenador personal",
+"pt": "personal trainer",
+"de": "Personal Trainer",
+"ru": "персональный тренер",
+"uk": "персональний тренер"
+},
+"d": {
+"tr": "Egzersiz yapmana ve forma girmene yardım eden kişi.",
+"es": "Persona que te ayuda a hacer ejercicio y ponerte en forma.",
+"pt": "Pessoa que ajuda você a se exercitar e entrar em forma.",
+"de": "Person, die beim Training hilft.",
+"ru": "Человек, помогающий тренироваться.",
+"uk": "Людина, що допомагає тренуватися."
+},
+"e": "💪",
+"c": "jobs"
+},
+{
+"id": "b1-flight-attendant",
+"w": "flight attendant",
+"ipa": "ˈflaɪt əˌten.dənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who looks after passengers on a plane.",
+"ex": "The flight attendant brought us water.",
+"m": {
+"tr": "kabin memuru",
+"es": "azafata, auxiliar de vuelo",
+"pt": "comissário de bordo",
+"de": "Flugbegleiter",
+"ru": "бортпроводник",
+"uk": "бортпровідник"
+},
+"d": {
+"tr": "Uçakta yolculara bakan kişi.",
+"es": "Persona que atiende a los pasajeros en el avión.",
+"pt": "Pessoa que cuida dos passageiros no avião.",
+"de": "Person, die sich im Flugzeug um Fluggäste kümmert.",
+"ru": "Человек, обслуживающий пассажиров самолёта.",
+"uk": "Людина, що обслуговує пасажирів літака."
+},
+"e": "✈️",
+"c": "jobs"
+},
+{
+"id": "b1-security-guard",
+"w": "security guard",
+"ipa": "sɪˈkjʊr.ə.ti ˌɡɑrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to protect a building.",
+"ex": "The security guard checked my bag.",
+"m": {
+"tr": "güvenlik görevlisi",
+"es": "guardia de seguridad",
+"pt": "segurança",
+"de": "Wachmann",
+"ru": "охранник",
+"uk": "охоронець"
+},
+"d": {
+"tr": "İşi bir binayı korumak olan kişi.",
+"es": "Persona cuyo trabajo es proteger un edificio.",
+"pt": "Pessoa cujo trabalho é proteger um prédio.",
+"de": "Person, die ein Gebäude bewacht.",
+"ru": "Человек, охраняющий здание.",
+"uk": "Людина, що охороняє будівлю."
+},
+"e": "💂",
+"c": "jobs"
+},
+{
+"id": "b1-banker",
+"w": "banker",
+"ipa": "ˈbæŋ.kər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who has an important job in a bank.",
+"ex": "Her father is a banker in London.",
+"m": {
+"tr": "bankacı",
+"es": "banquero",
+"pt": "banqueiro",
+"de": "Banker",
+"ru": "банкир",
+"uk": "банкір"
+},
+"d": {
+"tr": "Bankada önemli bir işi olan kişi.",
+"es": "Persona con un trabajo importante en un banco.",
+"pt": "Pessoa com um cargo importante num banco.",
+"de": "Person mit wichtiger Stelle in einer Bank.",
+"ru": "Человек на важной должности в банке.",
+"uk": "Людина на важливій посаді в банку."
+},
+"e": "🏦",
+"c": "jobs"
+},
+{
+"id": "b1-businesswoman",
+"w": "businesswoman",
+"ipa": "ˈbɪz.nɪsˌwʊm.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A woman who works in business.",
+"ex": "She is a successful businesswoman.",
+"m": {
+"tr": "iş kadını",
+"es": "empresaria",
+"pt": "empresária",
+"de": "Geschäftsfrau",
+"ru": "бизнесвумен",
+"uk": "бізнес-леді"
+},
+"d": {
+"tr": "İş dünyasında çalışan kadın.",
+"es": "Mujer que trabaja en los negocios.",
+"pt": "Mulher que trabalha com negócios.",
+"de": "Frau, die in der Wirtschaft arbeitet.",
+"ru": "Женщина, работающая в бизнесе.",
+"uk": "Жінка, що працює в бізнесі."
+},
+"e": "👩‍💼",
+"c": "jobs"
+},
+{
+"id": "b1-estate-agent",
+"w": "estate agent",
+"ipa": "ɪˈsteɪt ˌeɪ.dʒənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who helps people buy, sell or rent homes.",
+"ex": "The estate agent showed us the flat.",
+"m": {
+"tr": "emlakçı",
+"es": "agente inmobiliario",
+"pt": "corretor de imóveis",
+"de": "Immobilienmakler",
+"ru": "риелтор",
+"uk": "рієлтор"
+},
+"d": {
+"tr": "İnsanların ev almasına, satmasına ya da kiralamasına yardım eden kişi.",
+"es": "Persona que ayuda a comprar, vender o alquilar casas.",
+"pt": "Pessoa que ajuda a comprar, vender ou alugar casas.",
+"de": "Person, die beim Kauf oder der Miete von Wohnungen hilft.",
+"ru": "Человек, помогающий купить или снять жильё.",
+"uk": "Людина, що допомагає купити чи винайняти житло."
+},
+"e": "🏘️",
+"c": "jobs"
+},
+{
+"id": "b1-delivery-driver",
+"w": "delivery driver",
+"ipa": "dɪˈlɪv.ər.i ˌdraɪ.vər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who drives to bring things to people.",
+"ex": "The delivery driver left the parcel at the door.",
+"m": {
+"tr": "kurye, teslimat şoförü",
+"es": "repartidor",
+"pt": "entregador",
+"de": "Lieferfahrer",
+"ru": "курьер-водитель",
+"uk": "кур'єр-водій"
+},
+"d": {
+"tr": "İnsanlara bir şeyler götürmek için araç kullanan kişi.",
+"es": "Persona que conduce para llevar cosas a la gente.",
+"pt": "Pessoa que dirige para entregar coisas.",
+"de": "Person, die fährt, um Dinge zu liefern.",
+"ru": "Водитель, доставляющий вещи людям.",
+"uk": "Водій, що доставляє речі людям."
+},
+"e": "🚚",
+"c": "jobs"
+},
+{
+"id": "b1-factory-worker",
+"w": "factory worker",
+"ipa": "ˈfæk.tər.i ˌwɜr.kər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who works in a factory.",
+"ex": "My grandfather was a factory worker.",
+"m": {
+"tr": "fabrika işçisi",
+"es": "obrero de fábrica",
+"pt": "operário",
+"de": "Fabrikarbeiter",
+"ru": "рабочий на заводе",
+"uk": "робітник на заводі"
+},
+"d": {
+"tr": "Fabrikada çalışan kişi.",
+"es": "Persona que trabaja en una fábrica.",
+"pt": "Pessoa que trabalha numa fábrica.",
+"de": "Person, die in einer Fabrik arbeitet.",
+"ru": "Человек, работающий на заводе.",
+"uk": "Людина, що працює на заводі."
+},
+"e": "🏭",
+"c": "jobs"
+},
+{
+"id": "b1-baker",
+"w": "baker",
+"ipa": "ˈbeɪ.kər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to make bread and cakes.",
+"ex": "The baker starts work at 4 a.m.",
+"m": {
+"tr": "fırıncı",
+"es": "panadero",
+"pt": "padeiro",
+"de": "Bäcker",
+"ru": "пекарь",
+"uk": "пекар"
+},
+"d": {
+"tr": "İşi ekmek ve pasta yapmak olan kişi.",
+"es": "Persona cuyo trabajo es hacer pan y pasteles.",
+"pt": "Pessoa cujo trabalho é fazer pão e bolos.",
+"de": "Person, die Brot und Kuchen backt.",
+"ru": "Человек, пекущий хлеб и торты.",
+"uk": "Людина, що пече хліб і торти."
+},
+"e": "👨‍🍳",
+"c": "jobs"
+},
+{
+"id": "b1-taxi-driver",
+"w": "taxi driver",
+"ipa": "ˈtæk.si ˌdraɪ.vər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person whose job is to drive a taxi.",
+"ex": "The taxi driver knew a short way.",
+"m": {
+"tr": "taksi şoförü",
+"es": "taxista",
+"pt": "taxista",
+"de": "Taxifahrer",
+"ru": "таксист",
+"uk": "таксист"
+},
+"d": {
+"tr": "İşi taksi sürmek olan kişi.",
+"es": "Persona cuyo trabajo es conducir un taxi.",
+"pt": "Pessoa cujo trabalho é dirigir táxi.",
+"de": "Person, die beruflich Taxi fährt.",
+"ru": "Человек, работающий водителем такси.",
+"uk": "Людина, що працює водієм таксі."
+},
+"e": "🚕",
+"c": "jobs"
+},
+{
+"id": "b1-hacker",
+"w": "hacker",
+"ipa": "ˈhæk.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who gets into other people's computers without permission.",
+"ex": "Hackers stole millions of passwords.",
+"m": {
+"tr": "bilgisayar korsanı",
+"es": "pirata informático",
+"pt": "hacker",
+"de": "Hacker",
+"ru": "хакер",
+"uk": "хакер"
+},
+"d": {
+"tr": "İzinsiz başkalarının bilgisayarına giren kişi.",
+"es": "Persona que entra en ordenadores ajenos sin permiso.",
+"pt": "Pessoa que invade computadores sem permissão.",
+"de": "Person, die ohne Erlaubnis in fremde Computer eindringt.",
+"ru": "Человек, взламывающий чужие компьютеры.",
+"uk": "Людина, що зламує чужі комп'ютери."
+},
+"e": "🧑‍💻",
+"c": "onlineSafety"
+},
+{
+"id": "b1-spam",
+"w": "spam",
+"ipa": "spæm",
+"pos": "n",
+"lvl": "B1",
+"def": "Emails you don't want, often advertising.",
+"ex": "Most of my emails are spam.",
+"m": {
+"tr": "istenmeyen e-posta",
+"es": "correo basura",
+"pt": "spam",
+"de": "Spam",
+"ru": "спам",
+"uk": "спам"
+},
+"d": {
+"tr": "Genelde reklam olan, istemediğin e-postalar.",
+"es": "Correos que no quieres, a menudo publicidad.",
+"pt": "E-mails indesejados, muitas vezes propaganda.",
+"de": "Unerwünschte E-Mails, oft Werbung.",
+"ru": "Нежелательные письма, часто реклама.",
+"uk": "Небажані листи, часто реклама."
+},
+"e": "📨",
+"c": "onlineSafety"
+},
+{
+"id": "b1-fake-news",
+"w": "fake news",
+"ipa": "ˌfeɪk ˈnuz",
+"pos": "n",
+"lvl": "B1",
+"def": "False stories that look like real news.",
+"ex": "Check the source, it might be fake news.",
+"m": {
+"tr": "sahte haber",
+"es": "noticias falsas",
+"pt": "notícias falsas",
+"de": "Falschmeldungen",
+"ru": "фейковые новости",
+"uk": "фейкові новини"
+},
+"d": {
+"tr": "Gerçek habere benzeyen yalan haberler.",
+"es": "Historias falsas que parecen noticias reales.",
+"pt": "Histórias falsas que parecem notícias reais.",
+"de": "Falsche Geschichten, die echt aussehen.",
+"ru": "Ложные истории под видом новостей.",
+"uk": "Неправдиві історії під виглядом новин."
+},
+"e": "📰",
+"c": "onlineSafety"
+},
+{
+"id": "b1-cookies",
+"w": "cookies",
+"ipa": "ˈkʊk.iz",
+"pos": "n",
+"lvl": "B1",
+"def": "Small files websites save to remember you.",
+"ex": "This site uses cookies.",
+"m": {
+"tr": "çerezler",
+"es": "cookies",
+"pt": "cookies",
+"de": "Cookies",
+"ru": "куки",
+"uk": "файли cookie"
+},
+"d": {
+"tr": "Web sitelerinin seni hatırlamak için kaydettiği küçük dosyalar.",
+"es": "Archivos pequeños que guardan las webs para recordarte.",
+"pt": "Arquivos pequenos que os sites salvam para lembrar de você.",
+"de": "Kleine Dateien, mit denen Websites dich erkennen.",
+"ru": "Небольшие файлы, которые сайты сохраняют о тебе.",
+"uk": "Невеликі файли, які сайти зберігають про тебе."
+},
+"e": "🍪",
+"c": "onlineSafety"
+},
+{
+"id": "b1-back-up",
+"w": "back up",
+"ipa": "ˌbæk ˈʌp",
+"pos": "pv",
+"lvl": "B1",
+"def": "To make a copy of your files in case you lose them.",
+"ex": "Back up your photos every month.",
+"m": {
+"tr": "yedeklemek",
+"es": "hacer una copia de seguridad",
+"pt": "fazer backup",
+"de": "sichern",
+"ru": "делать резервную копию",
+"uk": "робити резервну копію"
+},
+"d": {
+"tr": "Kaybetme ihtimaline karşı dosyalarının kopyasını almak.",
+"es": "Hacer una copia de tus archivos por si los pierdes.",
+"pt": "Fazer uma cópia dos seus arquivos caso os perca.",
+"de": "Eine Kopie der Dateien machen, falls sie verloren gehen.",
+"ru": "Копировать файлы на случай потери.",
+"uk": "Копіювати файли на випадок втрати."
+},
+"e": "💾",
+"c": "onlineSafety"
+},
+{
+"id": "b1-antivirus",
+"w": "antivirus",
+"ipa": "ˈæn.tiˌvaɪ.rəs",
+"pos": "n",
+"lvl": "B1",
+"def": "A program that protects a computer from viruses.",
+"ex": "Install antivirus on your laptop.",
+"m": {
+"tr": "antivirüs",
+"es": "antivirus",
+"pt": "antivírus",
+"de": "Virenschutz",
+"ru": "антивирус",
+"uk": "антивірус"
+},
+"d": {
+"tr": "Bilgisayarı virüslerden koruyan program.",
+"es": "Programa que protege el ordenador de virus.",
+"pt": "Programa que protege o computador de vírus.",
+"de": "Programm, das den Computer vor Viren schützt.",
+"ru": "Программа, защищающая от вирусов.",
+"uk": "Програма, що захищає від вірусів."
+},
+"e": "🛡️",
+"c": "onlineSafety"
+},
+{
+"id": "b1-suspicious",
+"w": "suspicious",
+"ipa": "səˈspɪʃ.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Making you think something is wrong or dishonest.",
+"ex": "Don't click on suspicious links.",
+"m": {
+"tr": "şüpheli",
+"es": "sospechoso",
+"pt": "suspeito",
+"de": "verdächtig",
+"ru": "подозрительный",
+"uk": "підозрілий"
+},
+"d": {
+"tr": "Bir şeyin yanlış ya da dürüst olmadığını düşündüren.",
+"es": "Que te hace pensar que algo va mal o es falso.",
+"pt": "Que faz pensar que algo está errado ou é desonesto.",
+"de": "Lässt vermuten, dass etwas nicht stimmt.",
+"ru": "Вызывающий мысль, что что-то не так.",
+"uk": "Що викликає думку, що щось не так."
+},
+"e": "🤨",
+"c": "onlineSafety"
+},
+{
+"id": "b1-attachment",
+"w": "attachment",
+"ipa": "əˈtætʃ.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A file you send with an email.",
+"ex": "Don't open attachments from strangers.",
+"m": {
+"tr": "ek dosya",
+"es": "archivo adjunto",
+"pt": "anexo",
+"de": "Anhang",
+"ru": "вложение",
+"uk": "вкладення"
+},
+"d": {
+"tr": "E-postayla gönderdiğin dosya.",
+"es": "Archivo que envías con un correo.",
+"pt": "Arquivo que você envia com um e-mail.",
+"de": "Datei, die man mit einer E-Mail schickt.",
+"ru": "Файл, отправленный с письмом.",
+"uk": "Файл, надісланий із листом."
+},
+"e": "📎",
+"c": "onlineSafety"
+},
+{
+"id": "b1-pop-up",
+"w": "pop-up",
+"ipa": "ˈpɑp.ʌp",
+"pos": "n",
+"lvl": "B1",
+"def": "A small window that suddenly opens on a screen.",
+"ex": "Close the pop-up, it's an advert.",
+"m": {
+"tr": "açılır pencere",
+"es": "ventana emergente",
+"pt": "pop-up",
+"de": "Pop-up",
+"ru": "всплывающее окно",
+"uk": "спливаюче вікно"
+},
+"d": {
+"tr": "Ekranda aniden açılan küçük pencere.",
+"es": "Ventana pequeña que aparece de repente.",
+"pt": "Janela pequena que aparece de repente.",
+"de": "Kleines Fenster, das plötzlich aufgeht.",
+"ru": "Маленькое окно, внезапно открывающееся.",
+"uk": "Маленьке вікно, що раптово відкривається."
+},
+"e": "🪟",
+"c": "onlineSafety"
+},
+{
+"id": "b1-location-sharing",
+"w": "location sharing",
+"ipa": "loʊˈkeɪ.ʃən ˌʃer.ɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Letting an app show other people where you are.",
+"ex": "Turn off location sharing on your photos.",
+"m": {
+"tr": "konum paylaşımı",
+"es": "compartir ubicación",
+"pt": "compartilhamento de localização",
+"de": "Standortfreigabe",
+"ru": "передача геолокации",
+"uk": "передача геолокації"
+},
+"d": {
+"tr": "Bir uygulamanın nerede olduğunu başkalarına göstermesine izin vermek.",
+"es": "Dejar que una app muestre dónde estás.",
+"pt": "Deixar um app mostrar onde você está.",
+"de": "Eine App zeigen lassen, wo man ist.",
+"ru": "Разрешение приложению показывать твоё место.",
+"uk": "Дозвіл застосунку показувати твоє місце."
+},
+"e": "📍",
+"c": "onlineSafety"
+},
+{
+"id": "b1-allergy-tablets",
+"w": "allergy tablets",
+"ipa": "ˈæl.ər.dʒi ˌtæb.ləts",
+"pos": "n",
+"lvl": "B1",
+"def": "Medicine that stops sneezing and itching from allergies.",
+"ex": "I take allergy tablets in spring.",
+"m": {
+"tr": "alerji hapı",
+"es": "pastillas para la alergia",
+"pt": "comprimidos para alergia",
+"de": "Allergietabletten",
+"ru": "таблетки от аллергии",
+"uk": "таблетки від алергії"
+},
+"d": {
+"tr": "Alerjiden gelen hapşırık ve kaşıntıyı durduran ilaç.",
+"es": "Medicina que quita los estornudos y picores de la alergia.",
+"pt": "Remédio que para espirros e coceira de alergia.",
+"de": "Medizin gegen Niesen und Jucken bei Allergie.",
+"ru": "Лекарство от чихания и зуда при аллергии.",
+"uk": "Ліки від чхання й свербежу при алергії."
+},
+"e": "🌼",
+"c": "pharmacy"
+},
+{
+"id": "b1-rehydration-salts",
+"w": "rehydration salts",
+"ipa": "ˌri.haɪˈdreɪ.ʃən ˌsɔlts",
+"pos": "n",
+"lvl": "B1",
+"def": "A powder you mix with water when your body has lost too much water.",
+"ex": "Give him rehydration salts after the sickness.",
+"m": {
+"tr": "ağızdan sıvı tuzu",
+"es": "sales de rehidratación",
+"pt": "sais de reidratação",
+"de": "Elektrolytpulver",
+"ru": "регидратационная соль",
+"uk": "регідратаційна сіль"
+},
+"d": {
+"tr": "Vücudun çok su kaybettiğinde suyla karıştırdığın toz.",
+"es": "Polvo que mezclas con agua cuando el cuerpo pierde mucho líquido.",
+"pt": "Pó que se mistura com água quando o corpo perde muito líquido.",
+"de": "Pulver mit Wasser, wenn der Körper viel Flüssigkeit verloren hat.",
+"ru": "Порошок с водой при потере жидкости.",
+"uk": "Порошок із водою при втраті рідини."
+},
+"e": "🥤",
+"c": "pharmacy"
+},
+{
+"id": "b1-store-in-a-cool-place",
+"w": "store in a cool place",
+"ipa": "ˌstɔr ɪn ə ˌkul ˈpleɪs",
+"pos": "phr",
+"lvl": "B1",
+"def": "Keep it somewhere not warm.",
+"ex": "Store in a cool place, away from the sun.",
+"m": {
+"tr": "serin yerde saklayın",
+"es": "conservar en lugar fresco",
+"pt": "guardar em local fresco",
+"de": "kühl lagern",
+"ru": "хранить в прохладном месте",
+"uk": "зберігати в прохолодному місці"
+},
+"d": {
+"tr": "Sıcak olmayan bir yerde tutun.",
+"es": "Guárdalo en un sitio sin calor.",
+"pt": "Guarde em algum lugar sem calor.",
+"de": "An einem nicht warmen Ort aufbewahren.",
+"ru": "Держать там, где не тепло.",
+"uk": "Тримати там, де не тепло."
+},
+"e": "❄️",
+"c": "pharmacy"
+},
+{
+"id": "b1-keep-out-of-reach-of-children",
+"w": "keep out of reach of children",
+"ipa": "ˌkip ˌaʊt əv ˌritʃ əv ˈtʃɪl.drən",
+"pos": "phr",
+"lvl": "B1",
+"def": "Put it where children cannot get it.",
+"ex": "Keep out of reach of children.",
+"m": {
+"tr": "çocukların ulaşamayacağı yerde saklayın",
+"es": "mantener fuera del alcance de los niños",
+"pt": "manter fora do alcance das crianças",
+"de": "für Kinder unzugänglich aufbewahren",
+"ru": "хранить в недоступном для детей месте",
+"uk": "зберігати в недоступному для дітей місці"
+},
+"d": {
+"tr": "Çocukların alamayacağı bir yere koyun.",
+"es": "Ponlo donde los niños no puedan cogerlo.",
+"pt": "Coloque onde as crianças não alcancem.",
+"de": "So hinlegen, dass Kinder nicht drankommen.",
+"ru": "Класть туда, куда дети не дотянутся.",
+"uk": "Класти туди, куди діти не дотягнуться."
+},
+"e": "🚸",
+"c": "pharmacy"
+},
+{
+"id": "b1-not-suitable-for-children",
+"w": "not suitable for children",
+"ipa": "ˌnɑt ˌsu.tə.bəl fər ˈtʃɪl.drən",
+"pos": "phr",
+"lvl": "B1",
+"def": "Children should not use it.",
+"ex": "This medicine is not suitable for children under 12.",
+"m": {
+"tr": "çocuklar için uygun değildir",
+"es": "no apto para niños",
+"pt": "não indicado para crianças",
+"de": "nicht für Kinder geeignet",
+"ru": "не подходит для детей",
+"uk": "не підходить для дітей"
+},
+"d": {
+"tr": "Çocuklar kullanmamalıdır.",
+"es": "Los niños no deben usarlo.",
+"pt": "Crianças não devem usar.",
+"de": "Kinder sollten es nicht benutzen.",
+"ru": "Детям нельзя это использовать.",
+"uk": "Дітям не можна це використовувати."
+},
+"e": "🔞",
+"c": "pharmacy"
+},
+{
+"id": "b1-remedy",
+"w": "remedy",
+"ipa": "ˈrem.ə.di",
+"pos": "n",
+"lvl": "B1",
+"def": "Something that makes an illness or pain better.",
+"ex": "Honey and lemon is a good remedy for a cold.",
+"m": {
+"tr": "çare, deva",
+"es": "remedio",
+"pt": "remédio (caseiro)",
+"de": "Heilmittel",
+"ru": "средство (от болезни)",
+"uk": "засіб (від хвороби)"
+},
+"d": {
+"tr": "Bir hastalığı ya da ağrıyı iyileştiren şey.",
+"es": "Algo que alivia una enfermedad o dolor.",
+"pt": "Algo que alivia uma doença ou dor.",
+"de": "Etwas, das Krankheit oder Schmerz lindert.",
+"ru": "То, что облегчает болезнь или боль.",
+"uk": "Те, що полегшує хворобу чи біль."
+},
+"e": "🍵",
+"c": "pharmacy"
+},
+{
+"id": "b1-pharmacy-assistant",
+"w": "pharmacy assistant",
+"ipa": "ˈfɑr.mə.si əˌsɪs.tənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who helps customers in a pharmacy.",
+"ex": "The pharmacy assistant asked about my symptoms.",
+"m": {
+"tr": "eczane çalışanı",
+"es": "auxiliar de farmacia",
+"pt": "atendente de farmácia",
+"de": "Apothekenhelfer",
+"ru": "помощник фармацевта",
+"uk": "помічник фармацевта"
+},
+"d": {
+"tr": "Eczanede müşterilere yardım eden kişi.",
+"es": "Persona que atiende a los clientes en una farmacia.",
+"pt": "Pessoa que atende os clientes numa farmácia.",
+"de": "Person, die in der Apotheke Kunden hilft.",
+"ru": "Работник аптеки, помогающий покупателям.",
+"uk": "Працівник аптеки, що допомагає покупцям."
+},
+"e": "🧑‍⚕️",
+"c": "pharmacy"
+},
+{
+"id": "b1-chewable",
+"w": "chewable",
+"ipa": "ˈtʃu.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Made to be chewed, not swallowed whole.",
+"ex": "These chewable vitamins are for children.",
+"m": {
+"tr": "çiğnenebilir",
+"es": "masticable",
+"pt": "mastigável",
+"de": "Kau-",
+"ru": "жевательный",
+"uk": "жувальний"
+},
+"d": {
+"tr": "Bütün yutulmak için değil çiğnenmek için yapılmış.",
+"es": "Hecho para masticar, no para tragar entero.",
+"pt": "Feito para mastigar, não engolir inteiro.",
+"de": "Zum Kauen gemacht, nicht zum Schlucken.",
+"ru": "Предназначенный для разжёвывания.",
+"uk": "Призначений для розжовування."
+},
+"e": "😬",
+"c": "pharmacy"
+},
+{
+"id": "b1-dissolve",
+"w": "dissolve",
+"ipa": "dɪˈzɑlv",
+"pos": "v",
+"lvl": "B1",
+"def": "To mix something into a liquid until it disappears.",
+"ex": "Dissolve the tablet in water.",
+"m": {
+"tr": "eritmek, çözmek",
+"es": "disolver",
+"pt": "dissolver",
+"de": "auflösen",
+"ru": "растворять",
+"uk": "розчиняти"
+},
+"d": {
+"tr": "Bir şeyi kaybolana kadar sıvıya karıştırmak.",
+"es": "Mezclar algo en un líquido hasta que desaparezca.",
+"pt": "Misturar algo num líquido até sumir.",
+"de": "Etwas in Flüssigkeit verschwinden lassen.",
+"ru": "Смешивать в жидкости до исчезновения.",
+"uk": "Змішувати в рідині до зникнення."
+},
+"e": "🫗",
+"c": "pharmacy"
 }
 ]
