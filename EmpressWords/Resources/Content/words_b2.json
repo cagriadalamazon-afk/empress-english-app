@@ -19843,5 +19843,1463 @@
 },
 "e": "🍎",
 "c": "thinking"
+},
+{
+"id": "b2-corporate",
+"w": "corporate",
+"ipa": "ˈkɔr.pər.ət",
+"pos": "adj",
+"lvl": "B2",
+"def": "About big companies.",
+"ex": "He has a corporate job.",
+"m": {
+"tr": "kurumsal",
+"es": "corporativo",
+"pt": "corporativo",
+"de": "Unternehmens-",
+"ru": "корпоративный",
+"uk": "корпоративний"
+},
+"d": {
+"tr": "Büyük şirketlerle ilgili.",
+"es": "De las grandes empresas.",
+"pt": "Das grandes empresas.",
+"de": "Große Firmen betreffend.",
+"ru": "Связанный с крупными фирмами.",
+"uk": "Пов'язаний із великими фірмами."
+},
+"e": "🏢",
+"c": "work"
+},
+{
+"id": "b2-corporation",
+"w": "corporation",
+"ipa": "ˌkɔr.pəˈreɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A large company.",
+"ex": "She works for a big corporation.",
+"m": {
+"tr": "şirket (büyük)",
+"es": "corporación",
+"pt": "corporação",
+"de": "Konzern",
+"ru": "корпорация",
+"uk": "корпорація"
+},
+"d": {
+"tr": "Büyük şirket.",
+"es": "Empresa grande.",
+"pt": "Empresa grande.",
+"de": "Großes Unternehmen.",
+"ru": "Крупная компания.",
+"uk": "Велика компанія."
+},
+"e": "🏙️",
+"c": "work"
+},
+{
+"id": "b2-correspond",
+"w": "correspond",
+"ipa": "ˌkɔr.əˈspɑnd",
+"pos": "v",
+"lvl": "B2",
+"def": "To match, or to write letters to someone.",
+"ex": "The numbers don't correspond.",
+"m": {
+"tr": "uyuşmak, yazışmak",
+"es": "corresponder",
+"pt": "corresponder",
+"de": "übereinstimmen",
+"ru": "соответствовать, переписываться",
+"uk": "відповідати, листуватися"
+},
+"d": {
+"tr": "Eşleşmek ya da mektuplaşmak.",
+"es": "Coincidir o escribirse cartas.",
+"pt": "Coincidir ou trocar cartas.",
+"de": "Zusammenpassen oder Briefe schreiben.",
+"ru": "Совпадать или вести переписку.",
+"uk": "Збігатися або листуватися."
+},
+"e": "✉️",
+"c": "communication"
+},
+{
+"id": "b2-correspondent",
+"w": "correspondent",
+"ipa": "ˌkɔr.əˈspɑn.dənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A journalist who reports from a place.",
+"ex": "She is a foreign correspondent.",
+"m": {
+"tr": "muhabir",
+"es": "corresponsal",
+"pt": "correspondente",
+"de": "Korrespondent",
+"ru": "корреспондент",
+"uk": "кореспондент"
+},
+"d": {
+"tr": "Bir yerden haber yapan gazeteci.",
+"es": "Periodista que informa desde un lugar.",
+"pt": "Jornalista que informa de um lugar.",
+"de": "Reporter vor Ort.",
+"ru": "Журналист, сообщающий с места.",
+"uk": "Журналіст, що повідомляє з місця."
+},
+"e": "📰",
+"c": "work"
+},
+{
+"id": "b2-corridor",
+"w": "corridor",
+"ipa": "ˈkɔr.ə.dɔr",
+"pos": "n",
+"lvl": "B2",
+"def": "A long passage in a building.",
+"ex": "The bathroom is down the corridor.",
+"m": {
+"tr": "koridor",
+"es": "pasillo",
+"pt": "corredor",
+"de": "Flur",
+"ru": "коридор",
+"uk": "коридор"
+},
+"d": {
+"tr": "Bir binadaki uzun geçit.",
+"es": "Paso largo dentro de un edificio.",
+"pt": "Passagem longa num edifício.",
+"de": "Langer Gang im Haus.",
+"ru": "Длинный проход в здании.",
+"uk": "Довгий прохід у будівлі."
+},
+"e": "🚪",
+"c": "apartment"
+},
+{
+"id": "b2-corrupt",
+"w": "corrupt",
+"ipa": "kəˈrʌpt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Using power dishonestly for money.",
+"ex": "The official was corrupt.",
+"m": {
+"tr": "yozlaşmış, rüşvetçi",
+"es": "corrupto",
+"pt": "corrupto",
+"de": "korrupt",
+"ru": "коррумпированный",
+"uk": "корумпований"
+},
+"d": {
+"tr": "Gücü para için dürüst olmayan şekilde kullanan.",
+"es": "Que usa el poder con fines deshonestos.",
+"pt": "Que usa o poder de forma desonesta.",
+"de": "Nutzt Macht unehrlich.",
+"ru": "Злоупотребляющий властью за деньги.",
+"uk": "Що зловживає владою за гроші."
+},
+"e": "💸",
+"c": "townServices"
+},
+{
+"id": "b2-corruption",
+"w": "corruption",
+"ipa": "kəˈrʌp.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Dishonest use of power.",
+"ex": "People are angry about corruption.",
+"m": {
+"tr": "yolsuzluk",
+"es": "corrupción",
+"pt": "corrupção",
+"de": "Korruption",
+"ru": "коррупция",
+"uk": "корупція"
+},
+"d": {
+"tr": "Gücün dürüst olmayan kullanımı.",
+"es": "Uso deshonesto del poder.",
+"pt": "Uso desonesto do poder.",
+"de": "Unehrlicher Machtgebrauch.",
+"ru": "Нечестное использование власти.",
+"uk": "Нечесне використання влади."
+},
+"e": "🏦",
+"c": "townServices"
+},
+{
+"id": "b2-costume",
+"w": "costume",
+"ipa": "ˈkɑs.tum",
+"pos": "n",
+"lvl": "B2",
+"def": "Special clothes for a show or party.",
+"ex": "She wore a princess costume.",
+"m": {
+"tr": "kostüm",
+"es": "disfraz, vestuario",
+"pt": "fantasia, traje",
+"de": "Kostüm",
+"ru": "костюм (маскарадный)",
+"uk": "костюм (маскарадний)"
+},
+"d": {
+"tr": "Gösteri ya da parti için özel kıyafet.",
+"es": "Ropa especial para una fiesta.",
+"pt": "Roupa especial para uma festa.",
+"de": "Verkleidung.",
+"ru": "Наряд для праздника.",
+"uk": "Убрання для свята."
+},
+"e": "🎭",
+"c": "people"
+},
+{
+"id": "b2-cottage",
+"w": "cottage",
+"ipa": "ˈkɑt.ɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "A small house in the country.",
+"ex": "They rent a cottage by the lake.",
+"m": {
+"tr": "kır evi",
+"es": "casita de campo",
+"pt": "casa de campo",
+"de": "Landhäuschen",
+"ru": "коттедж, домик",
+"uk": "котедж, хатинка"
+},
+"d": {
+"tr": "Kırsalda küçük ev.",
+"es": "Casa pequeña en el campo.",
+"pt": "Casa pequena no campo.",
+"de": "Kleines Haus auf dem Land.",
+"ru": "Небольшой загородный дом.",
+"uk": "Невеликий заміський будинок."
+},
+"e": "🏡",
+"c": "apartment"
+},
+{
+"id": "b2-courtesy",
+"w": "courtesy",
+"ipa": "ˈkɜr.tə.si",
+"pos": "n",
+"lvl": "B2",
+"def": "Polite behavior.",
+"ex": "Please show some courtesy.",
+"m": {
+"tr": "nezaket (incelik)",
+"es": "cortesía",
+"pt": "cortesia",
+"de": "Höflichkeit",
+"ru": "любезность",
+"uk": "ввічливість"
+},
+"d": {
+"tr": "Kibar davranış.",
+"es": "Buenos modales.",
+"pt": "Boas maneiras.",
+"de": "Höfliches Verhalten.",
+"ru": "Вежливое поведение.",
+"uk": "Чемна поведінка."
+},
+"e": "🙇",
+"c": "communication"
+},
+{
+"id": "b2-coward",
+"w": "coward",
+"ipa": "ˈkaʊ.ərd",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who is not brave.",
+"ex": "Don't be a coward.",
+"m": {
+"tr": "korkak",
+"es": "cobarde",
+"pt": "covarde",
+"de": "Feigling",
+"ru": "трус",
+"uk": "боягуз"
+},
+"d": {
+"tr": "Cesur olmayan kişi.",
+"es": "Persona sin valor.",
+"pt": "Pessoa sem coragem.",
+"de": "Wer keinen Mut hat.",
+"ru": "Нехрабрый человек.",
+"uk": "Нехоробра людина."
+},
+"e": "🐔",
+"c": "people"
+},
+{
+"id": "b2-cozy",
+"w": "cozy",
+"ipa": "ˈkoʊ.zi",
+"pos": "adj",
+"lvl": "B2",
+"def": "Warm and comfortable.",
+"ex": "The café is very cozy.",
+"m": {
+"tr": "rahat ve sıcak",
+"es": "acogedor",
+"pt": "aconchegante",
+"de": "gemütlich",
+"ru": "уютный",
+"uk": "затишний"
+},
+"d": {
+"tr": "Sıcak ve rahat.",
+"es": "Cálido y cómodo.",
+"pt": "Quente e confortável.",
+"de": "Warm und behaglich.",
+"ru": "Тёплый и удобный.",
+"uk": "Теплий і зручний."
+},
+"e": "🛋️",
+"c": "apartment"
+},
+{
+"id": "b2-crab",
+"w": "crab",
+"ipa": "kræb",
+"pos": "n",
+"lvl": "B2",
+"def": "A sea animal with a hard shell and claws.",
+"ex": "We ate crab at the beach.",
+"m": {
+"tr": "yengeç",
+"es": "cangrejo",
+"pt": "caranguejo",
+"de": "Krabbe",
+"ru": "краб",
+"uk": "краб"
+},
+"d": {
+"tr": "Sert kabuklu ve kıskaçlı deniz canlısı.",
+"es": "Animal marino con caparazón y pinzas.",
+"pt": "Animal marinho com carapaça e pinças.",
+"de": "Meerestier mit Scheren.",
+"ru": "Морское животное с клешнями.",
+"uk": "Морська тварина з клешнями."
+},
+"e": "🦀",
+"c": "college"
+},
+{
+"id": "b2-crack",
+"w": "crack",
+"ipa": "kræk",
+"pos": "n",
+"lvl": "B2",
+"def": "A thin line where something has broken.",
+"ex": "There's a crack in the wall.",
+"m": {
+"tr": "çatlak",
+"es": "grieta",
+"pt": "rachadura",
+"de": "Riss",
+"ru": "трещина",
+"uk": "тріщина"
+},
+"d": {
+"tr": "Bir şeyin kırıldığı ince çizgi.",
+"es": "Línea fina por donde algo se rompió.",
+"pt": "Linha fina por onde algo se partiu.",
+"de": "Dünne Bruchlinie.",
+"ru": "Тонкая линия разлома.",
+"uk": "Тонка лінія розлому."
+},
+"e": "🧱",
+"c": "apartment"
+},
+{
+"id": "b2-craftsman",
+"w": "craftsman",
+"ipa": "ˈkræfts.mən",
+"pos": "n",
+"lvl": "B2",
+"def": "A person skilled at making things by hand.",
+"ex": "He is a skilled craftsman.",
+"m": {
+"tr": "zanaatkâr",
+"es": "artesano",
+"pt": "artesão",
+"de": "Handwerker",
+"ru": "мастер (ремесленник)",
+"uk": "ремісник"
+},
+"d": {
+"tr": "Elle bir şeyler yapmada usta kişi.",
+"es": "Persona hábil en trabajos manuales.",
+"pt": "Pessoa hábil em trabalhos manuais.",
+"de": "Wer geschickt mit der Hand arbeitet.",
+"ru": "Умелец ручной работы.",
+"uk": "Умілець ручної роботи."
+},
+"e": "🪚",
+"c": "work"
+},
+{
+"id": "b2-crawl",
+"w": "crawl",
+"ipa": "krɔl",
+"pos": "v",
+"lvl": "B2",
+"def": "To move on your hands and knees.",
+"ex": "The baby is learning to crawl.",
+"m": {
+"tr": "emeklemek",
+"es": "gatear",
+"pt": "engatinhar",
+"de": "krabbeln",
+"ru": "ползать",
+"uk": "повзати"
+},
+"d": {
+"tr": "Eller ve dizler üstünde hareket etmek.",
+"es": "Moverse a cuatro patas.",
+"pt": "Mover-se de gatas.",
+"de": "Auf allen vieren gehen.",
+"ru": "Передвигаться на четвереньках.",
+"uk": "Пересуватися рачки."
+},
+"e": "👶",
+"c": "people"
+},
+{
+"id": "b2-creation",
+"w": "creation",
+"ipa": "kriˈeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Making something new, or the thing made.",
+"ex": "This dish is my own creation.",
+"m": {
+"tr": "yaratım, eser",
+"es": "creación",
+"pt": "criação",
+"de": "Schöpfung",
+"ru": "творение",
+"uk": "творіння"
+},
+"d": {
+"tr": "Yeni bir şey yapma ya da yapılan şey.",
+"es": "Hacer algo nuevo o lo hecho.",
+"pt": "Fazer algo novo ou o feito.",
+"de": "Etwas Neues Geschaffenes.",
+"ru": "Созданное новое.",
+"uk": "Створене нове."
+},
+"e": "🎨",
+"c": "goals"
+},
+{
+"id": "b2-creepy",
+"w": "creepy",
+"ipa": "ˈkri.pi",
+"pos": "adj",
+"lvl": "B2",
+"def": "Strange and a little scary.",
+"ex": "The old house is creepy.",
+"m": {
+"tr": "ürkütücü",
+"es": "espeluznante",
+"pt": "assustador (arrepiante)",
+"de": "unheimlich",
+"ru": "жуткий",
+"uk": "моторошний"
+},
+"d": {
+"tr": "Garip ve biraz korkutucu.",
+"es": "Raro y que da algo de miedo.",
+"pt": "Estranho e que dá algum medo.",
+"de": "Seltsam und etwas gruselig.",
+"ru": "Странный и немного страшный.",
+"uk": "Дивний і трохи страшний."
+},
+"e": "🕷️",
+"c": "feelings"
+},
+{
+"id": "b2-crew",
+"w": "crew",
+"ipa": "kru",
+"pos": "n",
+"lvl": "B2",
+"def": "The people who work on a ship, plane or film.",
+"ex": "The crew welcomed us on board.",
+"m": {
+"tr": "mürettebat, ekip",
+"es": "tripulación, equipo",
+"pt": "tripulação, equipa",
+"de": "Crew, Besatzung",
+"ru": "экипаж, съёмочная группа",
+"uk": "екіпаж, знімальна група"
+},
+"d": {
+"tr": "Gemi, uçak ya da filmde çalışanlar.",
+"es": "Personas que trabajan en un barco o avión.",
+"pt": "Pessoas que trabalham num navio ou avião.",
+"de": "Leute an Bord oder am Set.",
+"ru": "Работники судна или самолёта.",
+"uk": "Працівники судна чи літака."
+},
+"e": "👨‍✈️",
+"c": "work"
+},
+{
+"id": "b2-criticism",
+"w": "criticism",
+"ipa": "ˈkrɪt.ə.sɪz.əm",
+"pos": "n",
+"lvl": "B2",
+"def": "Saying what is bad about something.",
+"ex": "He can't accept criticism.",
+"m": {
+"tr": "eleştiri",
+"es": "crítica",
+"pt": "crítica",
+"de": "Kritik",
+"ru": "критика",
+"uk": "критика"
+},
+"d": {
+"tr": "Bir şeyin kötü yanlarını söyleme.",
+"es": "Decir lo malo de algo.",
+"pt": "Dizer o mau de algo.",
+"de": "Bemängeln.",
+"ru": "Указание на недостатки.",
+"uk": "Вказівка на недоліки."
+},
+"e": "🗯️",
+"c": "communication"
+},
+{
+"id": "b2-crocodile",
+"w": "crocodile",
+"ipa": "ˈkrɑk.ə.daɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "A big reptile with a long mouth.",
+"ex": "Crocodiles live in rivers.",
+"m": {
+"tr": "timsah",
+"es": "cocodrilo",
+"pt": "crocodilo",
+"de": "Krokodil",
+"ru": "крокодил",
+"uk": "крокодил"
+},
+"d": {
+"tr": "Uzun ağızlı büyük sürüngen.",
+"es": "Reptil grande de boca larga.",
+"pt": "Réptil grande de boca longa.",
+"de": "Großes Reptil.",
+"ru": "Крупная рептилия.",
+"uk": "Велика рептилія."
+},
+"e": "🐊",
+"c": "college"
+},
+{
+"id": "b2-cruelty",
+"w": "cruelty",
+"ipa": "ˈkru.əl.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Causing pain on purpose.",
+"ex": "Cruelty to animals is a crime.",
+"m": {
+"tr": "zalimlik",
+"es": "crueldad",
+"pt": "crueldade",
+"de": "Grausamkeit",
+"ru": "жестокость",
+"uk": "жорстокість"
+},
+"d": {
+"tr": "Bilerek acı verme.",
+"es": "Hacer daño a propósito.",
+"pt": "Fazer mal de propósito.",
+"de": "Absichtliches Quälen.",
+"ru": "Причинение боли намеренно.",
+"uk": "Завдання болю навмисно."
+},
+"e": "💔",
+"c": "feelings"
+},
+{
+"id": "b2-cube",
+"w": "cube",
+"ipa": "kjub",
+"pos": "n",
+"lvl": "B2",
+"def": "A shape with six square sides.",
+"ex": "Add an ice cube.",
+"m": {
+"tr": "küp",
+"es": "cubo",
+"pt": "cubo",
+"de": "Würfel",
+"ru": "куб, кубик",
+"uk": "куб, кубик"
+},
+"d": {
+"tr": "Altı kare yüzlü şekil.",
+"es": "Figura de seis caras cuadradas.",
+"pt": "Figura de seis faces quadradas.",
+"de": "Form mit sechs Quadraten.",
+"ru": "Фигура из шести квадратов.",
+"uk": "Фігура з шести квадратів."
+},
+"e": "🧊",
+"c": "college"
+},
+{
+"id": "b2-curl",
+"w": "curl",
+"ipa": "kɜrl",
+"pos": "n",
+"lvl": "B2",
+"def": "A piece of hair that turns in a circle.",
+"ex": "She has beautiful curls.",
+"m": {
+"tr": "bukle",
+"es": "rizo",
+"pt": "caracol (cabelo)",
+"de": "Locke",
+"ru": "локон",
+"uk": "локон"
+},
+"d": {
+"tr": "Daire şeklinde dönen saç.",
+"es": "Mechón de pelo en espiral.",
+"pt": "Madeixa de cabelo em espiral.",
+"de": "Gedrehte Haarsträhne.",
+"ru": "Завиток волос.",
+"uk": "Завиток волосся."
+},
+"e": "➰",
+"c": "people"
+},
+{
+"id": "b2-cursor",
+"w": "cursor",
+"ipa": "ˈkɜr.sər",
+"pos": "n",
+"lvl": "B2",
+"def": "The small moving mark on a computer screen.",
+"ex": "Move the cursor to the top.",
+"m": {
+"tr": "imleç",
+"es": "cursor",
+"pt": "cursor",
+"de": "Cursor",
+"ru": "курсор",
+"uk": "курсор"
+},
+"d": {
+"tr": "Bilgisayar ekranındaki küçük hareketli işaret.",
+"es": "Marca que se mueve en la pantalla.",
+"pt": "Marca que se move no ecrã.",
+"de": "Beweglicher Pfeil am Bildschirm.",
+"ru": "Подвижная метка на экране.",
+"uk": "Рухома позначка на екрані."
+},
+"e": "🖱️",
+"c": "support"
+},
+{
+"id": "b2-cyberspace",
+"w": "cyberspace",
+"ipa": "ˈsaɪ.bər.speɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "The online world.",
+"ex": "We spend a lot of time in cyberspace.",
+"m": {
+"tr": "siber uzay",
+"es": "ciberespacio",
+"pt": "ciberespaço",
+"de": "Cyberspace",
+"ru": "киберпространство",
+"uk": "кіберпростір"
+},
+"d": {
+"tr": "Çevrimiçi dünya.",
+"es": "El mundo en línea.",
+"pt": "O mundo online.",
+"de": "Die Online-Welt.",
+"ru": "Онлайн-мир.",
+"uk": "Онлайн-світ."
+},
+"e": "🌐",
+"c": "support"
+},
+{
+"id": "b2-darling",
+"w": "darling",
+"ipa": "ˈdɑr.lɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "A word for someone you love.",
+"ex": "Good night, darling.",
+"m": {
+"tr": "sevgilim",
+"es": "cariño",
+"pt": "querido(a)",
+"de": "Liebling",
+"ru": "дорогой, милый",
+"uk": "любий, коханий"
+},
+"d": {
+"tr": "Sevdiğin biri için kelime.",
+"es": "Palabra cariñosa para quien amas.",
+"pt": "Palavra carinhosa para quem amas.",
+"de": "Kosewort für Geliebte.",
+"ru": "Ласковое обращение к любимому.",
+"uk": "Лагідне звертання до коханого."
+},
+"e": "💕",
+"c": "people"
+},
+{
+"id": "b2-dash",
+"w": "dash",
+"ipa": "dæʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To run quickly.",
+"ex": "I dashed to catch the bus.",
+"m": {
+"tr": "koşturmak",
+"es": "correr a toda prisa",
+"pt": "correr depressa",
+"de": "sausen, eilen",
+"ru": "мчаться",
+"uk": "мчати"
+},
+"d": {
+"tr": "Hızlıca koşmak.",
+"es": "Ir corriendo muy rápido.",
+"pt": "Ir a correr muito depressa.",
+"de": "Schnell rennen.",
+"ru": "Быстро бежать.",
+"uk": "Швидко бігти."
+},
+"e": "🏃",
+"c": "describing"
+},
+{
+"id": "b2-data",
+"w": "data",
+"ipa": "ˈdeɪ.tə",
+"pos": "n",
+"lvl": "B2",
+"def": "Facts and numbers.",
+"ex": "We collect data about our users.",
+"m": {
+"tr": "veri",
+"es": "datos",
+"pt": "dados",
+"de": "Daten",
+"ru": "данные",
+"uk": "дані"
+},
+"d": {
+"tr": "Bilgiler ve sayılar.",
+"es": "Hechos y cifras.",
+"pt": "Factos e números.",
+"de": "Fakten und Zahlen.",
+"ru": "Сведения и цифры.",
+"uk": "Відомості й цифри."
+},
+"e": "📊",
+"c": "support"
+},
+{
+"id": "b2-database",
+"w": "database",
+"ipa": "ˈdeɪ.təˌbeɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "A large organized collection of data on a computer.",
+"ex": "The names are in our database.",
+"m": {
+"tr": "veri tabanı",
+"es": "base de datos",
+"pt": "banco de dados",
+"de": "Datenbank",
+"ru": "база данных",
+"uk": "база даних"
+},
+"d": {
+"tr": "Bilgisayarda düzenli büyük veri topluluğu.",
+"es": "Conjunto ordenado de datos.",
+"pt": "Conjunto organizado de dados.",
+"de": "Geordnete Datensammlung.",
+"ru": "Упорядоченное собрание данных.",
+"uk": "Упорядкована збірка даних."
+},
+"e": "🗄️",
+"c": "support"
+},
+{
+"id": "b2-dated",
+"w": "dated",
+"ipa": "ˈdeɪ.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Old-fashioned.",
+"ex": "The furniture looks dated.",
+"m": {
+"tr": "modası geçmiş",
+"es": "anticuado (pasado de moda)",
+"pt": "datado",
+"de": "altmodisch (veraltet)",
+"ru": "устаревший (немодный)",
+"uk": "застарілий (немодний)"
+},
+"d": {
+"tr": "Artık eskimiş görünen.",
+"es": "Pasado de moda.",
+"pt": "Fora de moda.",
+"de": "Aus der Mode.",
+"ru": "Вышедший из моды.",
+"uk": "Що вийшов з моди."
+},
+"e": "📼",
+"c": "describing"
+},
+{
+"id": "b2-daughter-in-law",
+"w": "daughter-in-law",
+"ipa": "ˈdɔ.tər.ɪn.lɔ",
+"pos": "n",
+"lvl": "B2",
+"def": "Your son's wife.",
+"ex": "My daughter-in-law is a doctor.",
+"m": {
+"tr": "gelin",
+"es": "nuera",
+"pt": "nora",
+"de": "Schwiegertochter",
+"ru": "невестка (сноха)",
+"uk": "невістка"
+},
+"d": {
+"tr": "Oğlunun karısı.",
+"es": "Esposa de tu hijo.",
+"pt": "Esposa do teu filho.",
+"de": "Frau des Sohnes.",
+"ru": "Жена сына.",
+"uk": "Дружина сина."
+},
+"e": "👰",
+"c": "people"
+},
+{
+"id": "b2-dawn",
+"w": "dawn",
+"ipa": "dɔn",
+"pos": "n",
+"lvl": "B2",
+"def": "The time when the sun comes up.",
+"ex": "We left at dawn.",
+"m": {
+"tr": "şafak",
+"es": "amanecer",
+"pt": "amanhecer",
+"de": "Morgendämmerung",
+"ru": "рассвет",
+"uk": "світанок"
+},
+"d": {
+"tr": "Güneşin doğduğu zaman.",
+"es": "Momento en que sale el sol.",
+"pt": "Momento em que nasce o sol.",
+"de": "Wenn die Sonne aufgeht.",
+"ru": "Восход солнца.",
+"uk": "Схід сонця."
+},
+"e": "🌅",
+"c": "time"
+},
+{
+"id": "b2-daytime",
+"w": "daytime",
+"ipa": "ˈdeɪ.taɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "The time when it is light.",
+"ex": "I sleep in the daytime and work at night.",
+"m": {
+"tr": "gündüz",
+"es": "día (horas de luz)",
+"pt": "dia (horas de luz)",
+"de": "Tageszeit (hell)",
+"ru": "дневное время",
+"uk": "денний час"
+},
+"d": {
+"tr": "Aydınlık olan zaman.",
+"es": "Horas de luz del día.",
+"pt": "Horas de luz do dia.",
+"de": "Wenn es hell ist.",
+"ru": "Светлое время суток.",
+"uk": "Світлий час доби."
+},
+"e": "🌞",
+"c": "time"
+},
+{
+"id": "b2-decay",
+"w": "decay",
+"ipa": "dɪˈkeɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To become rotten or weak over time.",
+"ex": "The old wood is decaying.",
+"m": {
+"tr": "çürümek",
+"es": "descomponerse",
+"pt": "decompor-se",
+"de": "verfallen",
+"ru": "гнить, разрушаться",
+"uk": "гнити, руйнуватися"
+},
+"d": {
+"tr": "Zamanla çürümek ya da zayıflamak.",
+"es": "Pudrirse con el tiempo.",
+"pt": "Apodrecer com o tempo.",
+"de": "Mit der Zeit verrotten.",
+"ru": "Портиться со временем.",
+"uk": "Псуватися з часом."
+},
+"e": "🍂",
+"c": "describing"
+},
+{
+"id": "b2-deceive",
+"w": "deceive",
+"ipa": "dɪˈsiv",
+"pos": "v",
+"lvl": "B2",
+"def": "To make someone believe something false.",
+"ex": "He deceived his customers.",
+"m": {
+"tr": "aldatmak (kandırmak)",
+"es": "engañar",
+"pt": "enganar",
+"de": "täuschen",
+"ru": "обманывать",
+"uk": "ошукувати"
+},
+"d": {
+"tr": "Birinin yanlış bir şeye inanmasını sağlamak.",
+"es": "Hacer creer algo falso.",
+"pt": "Fazer crer algo falso.",
+"de": "Jemanden Falsches glauben lassen.",
+"ru": "Вводить в заблуждение.",
+"uk": "Вводити в оману."
+},
+"e": "🎭",
+"c": "people"
+},
+{
+"id": "b2-decent",
+"w": "decent",
+"ipa": "ˈdi.sənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Good enough, or honest and fair.",
+"ex": "He earns a decent salary.",
+"m": {
+"tr": "düzgün, makul",
+"es": "decente",
+"pt": "decente",
+"de": "anständig",
+"ru": "приличный",
+"uk": "пристойний"
+},
+"d": {
+"tr": "Yeterince iyi ya da dürüst.",
+"es": "Bastante bueno u honrado.",
+"pt": "Bastante bom ou honesto.",
+"de": "Gut genug oder ehrlich.",
+"ru": "Достойный, порядочный.",
+"uk": "Гідний, порядний."
+},
+"e": "👍",
+"c": "describing"
+},
+{
+"id": "b2-deceptive",
+"w": "deceptive",
+"ipa": "dɪˈsɛp.tɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Making you believe something false.",
+"ex": "Looks can be deceptive.",
+"m": {
+"tr": "yanıltıcı",
+"es": "engañoso",
+"pt": "enganador",
+"de": "täuschend",
+"ru": "обманчивый",
+"uk": "оманливий"
+},
+"d": {
+"tr": "Yanlış bir şeye inandıran.",
+"es": "Que hace creer algo falso.",
+"pt": "Que faz crer algo falso.",
+"de": "Lässt Falsches glauben.",
+"ru": "Вводящий в заблуждение.",
+"uk": "Що вводить в оману."
+},
+"e": "🪞",
+"c": "problems"
+},
+{
+"id": "b2-decisive",
+"w": "decisive",
+"ipa": "dɪˈsaɪ.sɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Able to decide quickly, or very important.",
+"ex": "She is a decisive leader.",
+"m": {
+"tr": "kararlı, belirleyici",
+"es": "decidido, decisivo",
+"pt": "decidido, decisivo",
+"de": "entschlossen, entscheidend",
+"ru": "решительный",
+"uk": "рішучий"
+},
+"d": {
+"tr": "Hızlı karar veren ya da çok önemli.",
+"es": "Que decide rápido o muy importante.",
+"pt": "Que decide rápido ou muito importante.",
+"de": "Entscheidet schnell.",
+"ru": "Быстро принимающий решения.",
+"uk": "Що швидко ухвалює рішення."
+},
+"e": "⚡",
+"c": "people"
+},
+{
+"id": "b2-deck",
+"w": "deck",
+"ipa": "dɛk",
+"pos": "n",
+"lvl": "B2",
+"def": "The floor of a ship, or a set of cards.",
+"ex": "We sat on the deck of the ship.",
+"m": {
+"tr": "güverte, deste",
+"es": "cubierta, baraja",
+"pt": "convés, baralho",
+"de": "Deck, Kartenspiel",
+"ru": "палуба, колода",
+"uk": "палуба, колода"
+},
+"d": {
+"tr": "Geminin zemini ya da kart destesi.",
+"es": "Suelo de un barco o mazo de cartas.",
+"pt": "Chão de um navio ou baralho.",
+"de": "Schiffsboden oder Kartenstapel.",
+"ru": "Пол корабля или набор карт.",
+"uk": "Підлога корабля або набір карт."
+},
+"e": "🚢",
+"c": "college"
+},
+{
+"id": "b2-decorate",
+"w": "decorate",
+"ipa": "ˈdɛk.ə.reɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To make a place look nicer.",
+"ex": "We decorated the room for the party.",
+"m": {
+"tr": "süslemek, dekore etmek",
+"es": "decorar",
+"pt": "decorar",
+"de": "dekorieren",
+"ru": "украшать",
+"uk": "прикрашати"
+},
+"d": {
+"tr": "Bir yeri daha güzel göstermek.",
+"es": "Hacer que un sitio se vea mejor.",
+"pt": "Fazer um lugar parecer melhor.",
+"de": "Einen Raum schmücken.",
+"ru": "Делать место красивее.",
+"uk": "Робити місце гарнішим."
+},
+"e": "🎨",
+"c": "apartment"
+},
+{
+"id": "b2-decoration",
+"w": "decoration",
+"ipa": "ˌdɛk.əˈreɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that makes a place look nice.",
+"ex": "We put up Christmas decorations.",
+"m": {
+"tr": "süs, dekorasyon",
+"es": "decoración",
+"pt": "decoração",
+"de": "Dekoration",
+"ru": "украшение",
+"uk": "прикраса"
+},
+"d": {
+"tr": "Bir yeri güzel gösteren şey.",
+"es": "Algo que embellece un sitio.",
+"pt": "Algo que embeleza um sítio.",
+"de": "Schmuck für einen Raum.",
+"ru": "То, что украшает место.",
+"uk": "Те, що прикрашає місце."
+},
+"e": "🎄",
+"c": "apartment"
+},
+{
+"id": "b2-decorative",
+"w": "decorative",
+"ipa": "ˈdɛk.ər.ə.tɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Pretty, used to decorate.",
+"ex": "It's just a decorative plate.",
+"m": {
+"tr": "süs amaçlı",
+"es": "decorativo",
+"pt": "decorativo",
+"de": "dekorativ",
+"ru": "декоративный",
+"uk": "декоративний"
+},
+"d": {
+"tr": "Süslemek için kullanılan.",
+"es": "Que sirve para adornar.",
+"pt": "Que serve para enfeitar.",
+"de": "Zum Schmücken.",
+"ru": "Служащий для украшения.",
+"uk": "Що слугує для прикраси."
+},
+"e": "🪷",
+"c": "describing"
+},
+{
+"id": "b2-dedication",
+"w": "dedication",
+"ipa": "ˌdɛd.ɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Working hard for something important.",
+"ex": "Thanks for your dedication.",
+"m": {
+"tr": "bağlılık, özveri",
+"es": "dedicación",
+"pt": "dedicação",
+"de": "Hingabe",
+"ru": "преданность (делу)",
+"uk": "відданість (справі)"
+},
+"d": {
+"tr": "Önemli bir şey için çok çalışma.",
+"es": "Esfuerzo por algo importante.",
+"pt": "Esforço por algo importante.",
+"de": "Einsatz für etwas Wichtiges.",
+"ru": "Усердие ради важного.",
+"uk": "Старанність заради важливого."
+},
+"e": "💪",
+"c": "goals"
+},
+{
+"id": "b2-deficit",
+"w": "deficit",
+"ipa": "ˈdɛf.ə.sɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "When you spend more money than you have.",
+"ex": "The country has a budget deficit.",
+"m": {
+"tr": "açık (bütçe)",
+"es": "déficit",
+"pt": "défice",
+"de": "Defizit",
+"ru": "дефицит",
+"uk": "дефіцит"
+},
+"d": {
+"tr": "Sahip olunandan fazla para harcama.",
+"es": "Gastar más dinero del que hay.",
+"pt": "Gastar mais dinheiro do que há.",
+"de": "Mehr ausgeben als man hat.",
+"ru": "Расход больше дохода.",
+"uk": "Витрати більші за дохід."
+},
+"e": "📉",
+"c": "bank"
+},
+{
+"id": "b2-defy",
+"w": "defy",
+"ipa": "dɪˈfaɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To refuse to obey.",
+"ex": "He defied his parents.",
+"m": {
+"tr": "meydan okumak, karşı gelmek",
+"es": "desafiar",
+"pt": "desafiar",
+"de": "trotzen",
+"ru": "бросать вызов",
+"uk": "кидати виклик"
+},
+"d": {
+"tr": "İtaat etmeyi reddetmek.",
+"es": "Negarse a obedecer.",
+"pt": "Recusar-se a obedecer.",
+"de": "Sich widersetzen.",
+"ru": "Не подчиняться.",
+"uk": "Не коритися."
+},
+"e": "✊",
+"c": "people"
+},
+{
+"id": "b2-deliberate",
+"w": "deliberate",
+"ipa": "dɪˈlɪb.ər.ət",
+"pos": "adj",
+"lvl": "B2",
+"def": "Done on purpose.",
+"ex": "It was a deliberate mistake.",
+"m": {
+"tr": "kasıtlı",
+"es": "deliberado",
+"pt": "deliberado",
+"de": "absichtlich",
+"ru": "умышленный",
+"uk": "навмисний"
+},
+"d": {
+"tr": "Bilerek yapılmış.",
+"es": "Hecho a propósito.",
+"pt": "Feito de propósito.",
+"de": "Mit Absicht.",
+"ru": "Сделанный нарочно.",
+"uk": "Зроблений навмисно."
+},
+"e": "🎯",
+"c": "thinking"
+},
+{
+"id": "b2-delicacy",
+"w": "delicacy",
+"ipa": "ˈdɛl.ɪ.kə.si",
+"pos": "n",
+"lvl": "B2",
+"def": "A special, rare food.",
+"ex": "Snails are a delicacy in France.",
+"m": {
+"tr": "nadide yiyecek",
+"es": "manjar",
+"pt": "iguaria",
+"de": "Delikatesse",
+"ru": "деликатес",
+"uk": "делікатес"
+},
+"d": {
+"tr": "Özel ve nadir yiyecek.",
+"es": "Comida especial y rara.",
+"pt": "Comida especial e rara.",
+"de": "Besondere Speise.",
+"ru": "Особое редкое блюдо.",
+"uk": "Особлива рідкісна страва."
+},
+"e": "🦪",
+"c": "college"
+},
+{
+"id": "b2-demanding",
+"w": "demanding",
+"ipa": "dɪˈmæn.dɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Needing a lot of effort.",
+"ex": "It's a very demanding job.",
+"m": {
+"tr": "zorlu (çaba isteyen)",
+"es": "exigente",
+"pt": "exigente",
+"de": "anspruchsvoll",
+"ru": "требовательный",
+"uk": "вимогливий"
+},
+"d": {
+"tr": "Çok çaba gerektiren.",
+"es": "Que exige mucho esfuerzo.",
+"pt": "Que exige muito esforço.",
+"de": "Verlangt viel Einsatz.",
+"ru": "Требующий больших усилий.",
+"uk": "Що вимагає великих зусиль."
+},
+"e": "🏋️",
+"c": "work"
+},
+{
+"id": "b2-demolish",
+"w": "demolish",
+"ipa": "dɪˈmɑl.ɪʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To destroy a building.",
+"ex": "They will demolish the old school.",
+"m": {
+"tr": "yıkmak (bina)",
+"es": "demoler",
+"pt": "demolir",
+"de": "abreißen",
+"ru": "сносить (здание)",
+"uk": "зносити (будівлю)"
+},
+"d": {
+"tr": "Bir binayı yıkmak.",
+"es": "Derribar un edificio.",
+"pt": "Deitar abaixo um edifício.",
+"de": "Ein Gebäude abreißen.",
+"ru": "Разрушать постройку.",
+"uk": "Руйнувати споруду."
+},
+"e": "🏚️",
+"c": "townServices"
+},
+{
+"id": "b2-denim",
+"w": "denim",
+"ipa": "ˈdɛn.ɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "Strong blue cotton cloth used for jeans.",
+"ex": "I love my denim jacket.",
+"m": {
+"tr": "kot kumaşı",
+"es": "tela vaquera",
+"pt": "ganga (tecido)",
+"de": "Jeansstoff",
+"ru": "джинсовая ткань",
+"uk": "джинсова тканина"
+},
+"d": {
+"tr": "Kot için kullanılan sağlam mavi kumaş.",
+"es": "Tela azul fuerte para vaqueros.",
+"pt": "Tecido azul forte para calças de ganga.",
+"de": "Fester Stoff für Jeans.",
+"ru": "Плотная ткань для джинсов.",
+"uk": "Щільна тканина для джинсів."
+},
+"e": "👖",
+"c": "describing"
+},
+{
+"id": "b2-dense",
+"w": "dense",
+"ipa": "dɛns",
+"pos": "adj",
+"lvl": "B2",
+"def": "Thick, with things close together.",
+"ex": "The forest is very dense.",
+"m": {
+"tr": "yoğun, sık",
+"es": "denso",
+"pt": "denso",
+"de": "dicht",
+"ru": "густой, плотный",
+"uk": "густий, щільний"
+},
+"d": {
+"tr": "Kalın, şeyler birbirine yakın.",
+"es": "Con todo muy junto.",
+"pt": "Com tudo muito junto.",
+"de": "Eng beieinander.",
+"ru": "С тесно расположенными частями.",
+"uk": "З тісно розташованими частинами."
+},
+"e": "🌲",
+"c": "describing"
+},
+{
+"id": "b2-dental",
+"w": "dental",
+"ipa": "ˈdɛn.təl",
+"pos": "adj",
+"lvl": "B2",
+"def": "About teeth.",
+"ex": "I have a dental appointment.",
+"m": {
+"tr": "diş (ile ilgili)",
+"es": "dental",
+"pt": "dentário",
+"de": "Zahn-",
+"ru": "зубной",
+"uk": "зубний"
+},
+"d": {
+"tr": "Dişlerle ilgili.",
+"es": "Relacionado con los dientes.",
+"pt": "Relacionado com os dentes.",
+"de": "Die Zähne betreffend.",
+"ru": "Относящийся к зубам.",
+"uk": "Що стосується зубів."
+},
+"e": "🦷",
+"c": "support"
+},
+{
+"id": "b2-dependable",
+"w": "dependable",
+"ipa": "dɪˈpɛn.də.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Able to be trusted.",
+"ex": "She is a dependable worker.",
+"m": {
+"tr": "güvenilir (sözünde duran)",
+"es": "fiable",
+"pt": "confiável",
+"de": "zuverlässig (verlässlich)",
+"ru": "надёжный (на которого можно положиться)",
+"uk": "надійний (на кого можна покластися)"
+},
+"d": {
+"tr": "Güvenilebilecek.",
+"es": "En quien se puede confiar.",
+"pt": "Em quem se pode confiar.",
+"de": "Auf den man zählen kann.",
+"ru": "На кого можно рассчитывать.",
+"uk": "На кого можна розраховувати."
+},
+"e": "🤝",
+"c": "people"
 }
 ]
