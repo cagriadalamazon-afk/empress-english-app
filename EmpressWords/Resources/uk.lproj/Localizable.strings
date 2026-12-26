@@ -33,7 +33,9 @@
 "cat.home" = "Мій дім";
 "cat.ideas" = "Ідеї й абстракції";
 "cat.jobs" = "Професії";
+"cat.legal" = "Право";
 "cat.license" = "Отримання прав";
+"cat.medical" = "Медицина";
 "cat.nature" = "Природа";
 "cat.numbers" = "Числа";
 "cat.onlineSafety" = "Безпека в інтернеті";
@@ -48,6 +50,7 @@
 "cat.shopping" = "Покупки й гроші";
 "cat.sports" = "Спорт";
 "cat.support" = "Допомога й послуги";
+"cat.tech" = "Комп'ютери та IT";
 "cat.thinking" = "Думки й погляди";
 "cat.time" = "Час і частота";
 "cat.townServices" = "Міські служби";
@@ -168,6 +171,7 @@
 "section.emptyLevel" = "На цьому рівні поки немає слів. Обери інший рівень.";
 "section.everyday" = "Англійська на кожен день";
 "section.phrasal" = "Фразові дієслова";
+"section.professional" = "Професії";
 "section.topics" = "Теми";
 "settings.about" = "Про застосунок";
 "settings.autoPlay" = "Автоматично озвучувати слова";

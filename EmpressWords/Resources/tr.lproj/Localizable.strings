@@ -33,7 +33,9 @@
 "cat.home" = "Evim";
 "cat.ideas" = "Fikirler ve soyut";
 "cat.jobs" = "Meslekler";
+"cat.legal" = "Hukuk";
 "cat.license" = "Ehliyet almak";
+"cat.medical" = "Tıp";
 "cat.nature" = "Doğa";
 "cat.numbers" = "Sayılar";
 "cat.onlineSafety" = "İnternet güvenliği";
@@ -48,6 +50,7 @@
 "cat.shopping" = "Alışveriş ve para";
 "cat.sports" = "Spor";
 "cat.support" = "Destek ve hizmetler";
+"cat.tech" = "Bilgisayar ve BT";
 "cat.thinking" = "Düşünce ve fikir";
 "cat.time" = "Zaman ve sıklık";
 "cat.townServices" = "Belediye hizmetleri";
@@ -168,6 +171,7 @@
 "section.emptyLevel" = "Bu seviyede henüz kelime yok. Başka bir seviye seç.";
 "section.everyday" = "Günlük İngilizce";
 "section.phrasal" = "Phrasal verb'ler";
+"section.professional" = "Mesleki";
 "section.topics" = "Konular";
 "settings.about" = "Hakkında";
 "settings.autoPlay" = "Kelimeyi otomatik seslendir";

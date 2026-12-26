@@ -47248,5 +47248,2813 @@
 },
 "e": "📢",
 "c": "communication"
+},
+{
+"id": "b1-abdomen",
+"w": "abdomen",
+"ipa": "ˈæb.də.mən",
+"pos": "n",
+"lvl": "B1",
+"def": "The front part of the body below the chest.",
+"ex": "She has pain in her abdomen.",
+"m": {
+"tr": "karın",
+"es": "abdomen",
+"pt": "abdómen",
+"de": "Bauch (Unterleib)",
+"ru": "брюшная полость (живот)",
+"uk": "черевна порожнина (живіт)"
+},
+"d": {
+"tr": "Göğsün altındaki vücut kısmı.",
+"es": "Parte del cuerpo bajo el pecho.",
+"pt": "Parte do corpo abaixo do peito.",
+"de": "Körperteil unter der Brust.",
+"ru": "Часть тела ниже груди.",
+"uk": "Частина тіла нижче грудей."
+},
+"e": "🫃",
+"c": "medical"
+},
+{
+"id": "b1-appendix",
+"w": "appendix",
+"ipa": "əˈpɛn.dɪks",
+"pos": "n",
+"lvl": "B1",
+"def": "A small organ in the body, or extra pages at the end of a book.",
+"ex": "He had his appendix removed.",
+"m": {
+"tr": "apandis, ek (kitap)",
+"es": "apéndice",
+"pt": "apêndice",
+"de": "Blinddarm (Anhang)",
+"ru": "аппендикс (приложение)",
+"uk": "апендикс (додаток)"
+},
+"d": {
+"tr": "Vücutta küçük bir organ ya da kitap sonundaki ek.",
+"es": "Órgano pequeño o parte final de un libro.",
+"pt": "Órgão pequeno ou parte final de um livro.",
+"de": "Kleines Organ oder Anhang.",
+"ru": "Маленький орган или приложение.",
+"uk": "Маленький орган або додаток."
+},
+"e": "🩺",
+"c": "medical"
+},
+{
+"id": "b1-bacteria",
+"w": "bacteria",
+"ipa": "bækˈtɪr.i.ə",
+"pos": "n",
+"lvl": "B1",
+"def": "Very small living things that can cause illness.",
+"ex": "Wash your hands to kill bacteria.",
+"m": {
+"tr": "bakteri",
+"es": "bacterias",
+"pt": "bactérias",
+"de": "Bakterien",
+"ru": "бактерии",
+"uk": "бактерії"
+},
+"d": {
+"tr": "Hastalığa yol açabilen çok küçük canlılar.",
+"es": "Seres diminutos que causan enfermedades.",
+"pt": "Seres minúsculos que causam doenças.",
+"de": "Winzige Lebewesen.",
+"ru": "Микроскопические организмы.",
+"uk": "Мікроскопічні організми."
+},
+"e": "🦠",
+"c": "medical"
+},
+{
+"id": "b1-blood-type",
+"w": "blood type",
+"ipa": "ˈblʌd taɪp",
+"pos": "n",
+"lvl": "B1",
+"def": "The group your blood belongs to, like A or O.",
+"ex": "What is your blood type?",
+"m": {
+"tr": "kan grubu",
+"es": "grupo sanguíneo",
+"pt": "tipo de sangue",
+"de": "Blutgruppe",
+"ru": "группа крови",
+"uk": "група крові"
+},
+"d": {
+"tr": "A ya da 0 gibi kanının ait olduğu grup.",
+"es": "Grupo al que pertenece tu sangre.",
+"pt": "Grupo a que pertence o teu sangue.",
+"de": "Gruppe deines Blutes.",
+"ru": "К какой группе относится кровь.",
+"uk": "До якої групи належить кров."
+},
+"e": "🅰️",
+"c": "medical"
+},
+{
+"id": "b1-blood-donor",
+"w": "blood donor",
+"ipa": "ˈblʌd ˌdoʊ.nər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who gives blood to help others.",
+"ex": "He is a regular blood donor.",
+"m": {
+"tr": "kan bağışçısı",
+"es": "donante de sangre",
+"pt": "dador de sangue",
+"de": "Blutspender",
+"ru": "донор крови",
+"uk": "донор крові"
+},
+"d": {
+"tr": "Başkalarına yardım için kan veren kişi.",
+"es": "Persona que da sangre.",
+"pt": "Pessoa que dá sangue.",
+"de": "Wer Blut spendet.",
+"ru": "Тот, кто сдаёт кровь.",
+"uk": "Той, хто здає кров."
+},
+"e": "🩸",
+"c": "medical"
+},
+{
+"id": "b1-crutches",
+"w": "crutches",
+"ipa": "ˈkrʌtʃ.ɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "Sticks that help you walk with a hurt leg.",
+"ex": "She walked on crutches for a month.",
+"m": {
+"tr": "koltuk değnekleri",
+"es": "muletas",
+"pt": "muletas",
+"de": "Krücken",
+"ru": "костыли",
+"uk": "милиці"
+},
+"d": {
+"tr": "Yaralı bacakla yürümeye yardım eden sopalar.",
+"es": "Palos para andar con una pierna herida.",
+"pt": "Paus para andar com uma perna ferida.",
+"de": "Stöcke zum Gehen.",
+"ru": "Опоры для ходьбы.",
+"uk": "Опори для ходьби."
+},
+"e": "🩼",
+"c": "medical"
+},
+{
+"id": "b1-kidney",
+"w": "kidney",
+"ipa": "ˈkɪd.ni",
+"pos": "n",
+"lvl": "B1",
+"def": "An organ that cleans your blood.",
+"ex": "We have two kidneys.",
+"m": {
+"tr": "böbrek",
+"es": "riñón",
+"pt": "rim",
+"de": "Niere",
+"ru": "почка",
+"uk": "нирка"
+},
+"d": {
+"tr": "Kanını temizleyen organ.",
+"es": "Órgano que limpia la sangre.",
+"pt": "Órgão que limpa o sangue.",
+"de": "Organ, das Blut reinigt.",
+"ru": "Орган, очищающий кровь.",
+"uk": "Орган, що очищає кров."
+},
+"e": "🫘",
+"c": "medical"
+},
+{
+"id": "b1-liver",
+"w": "liver",
+"ipa": "ˈlɪv.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A large organ that cleans the body.",
+"ex": "Alcohol can damage the liver.",
+"m": {
+"tr": "karaciğer",
+"es": "hígado",
+"pt": "fígado",
+"de": "Leber",
+"ru": "печень",
+"uk": "печінка"
+},
+"d": {
+"tr": "Vücudu temizleyen büyük organ.",
+"es": "Órgano grande que limpia el cuerpo.",
+"pt": "Órgão grande que limpa o corpo.",
+"de": "Großes Organ zur Entgiftung.",
+"ru": "Крупный орган очищения.",
+"uk": "Великий орган очищення."
+},
+"e": "🫀",
+"c": "medical"
+},
+{
+"id": "b1-vein",
+"w": "vein",
+"ipa": "veɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A tube that carries blood to the heart.",
+"ex": "The nurse found a vein in my arm.",
+"m": {
+"tr": "toplardamar",
+"es": "vena",
+"pt": "veia",
+"de": "Vene",
+"ru": "вена",
+"uk": "вена"
+},
+"d": {
+"tr": "Kanı kalbe taşıyan damar.",
+"es": "Tubo que lleva sangre al corazón.",
+"pt": "Tubo que leva sangue ao coração.",
+"de": "Gefäß zum Herzen.",
+"ru": "Сосуд, ведущий к сердцу.",
+"uk": "Судина, що веде до серця."
+},
+"e": "💉",
+"c": "medical"
+},
+{
+"id": "b1-stitches",
+"w": "stitches",
+"ipa": "ˈstɪtʃ.ɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "Threads used to close a cut.",
+"ex": "He needed five stitches.",
+"m": {
+"tr": "dikiş (yara)",
+"es": "puntos (de sutura)",
+"pt": "pontos (cirúrgicos)",
+"de": "Stiche (Naht)",
+"ru": "швы",
+"uk": "шви"
+},
+"d": {
+"tr": "Bir kesiği kapatmak için kullanılan iplikler.",
+"es": "Hilos para cerrar una herida.",
+"pt": "Linhas para fechar uma ferida.",
+"de": "Fäden für eine Wunde.",
+"ru": "Нитки для закрытия раны.",
+"uk": "Нитки для закриття рани."
+},
+"e": "🧵",
+"c": "medical"
+},
+{
+"id": "b1-ward",
+"w": "ward",
+"ipa": "wɔrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A room in a hospital with beds.",
+"ex": "She is on the children's ward.",
+"m": {
+"tr": "koğuş",
+"es": "planta (sala de hospital)",
+"pt": "enfermaria (ala)",
+"de": "Station (Krankenhaus)",
+"ru": "палата (отделение)",
+"uk": "палата (відділення)"
+},
+"d": {
+"tr": "Hastanede yataklı oda.",
+"es": "Sala de hospital con camas.",
+"pt": "Sala de hospital com camas.",
+"de": "Krankenzimmer.",
+"ru": "Комната с койками в больнице.",
+"uk": "Кімната з ліжками в лікарні."
+},
+"e": "🏥",
+"c": "medical"
+},
+{
+"id": "b1-vaccine",
+"w": "vaccine",
+"ipa": "vækˈsin",
+"pos": "n",
+"lvl": "B1",
+"def": "A substance that protects you from a disease.",
+"ex": "The flu vaccine is free.",
+"m": {
+"tr": "aşı (ilaç)",
+"es": "vacuna",
+"pt": "vacina",
+"de": "Impfstoff",
+"ru": "вакцина",
+"uk": "вакцина"
+},
+"d": {
+"tr": "Seni bir hastalıktan koruyan madde.",
+"es": "Sustancia que protege de una enfermedad.",
+"pt": "Substância que protege de uma doença.",
+"de": "Stoff gegen Krankheit.",
+"ru": "Средство защиты от болезни.",
+"uk": "Засіб захисту від хвороби."
+},
+"e": "💉",
+"c": "medical"
+},
+{
+"id": "b1-immune-system",
+"w": "immune system",
+"ipa": "ɪˈmjun ˌsɪs.təm",
+"pos": "n",
+"lvl": "B1",
+"def": "The body's system that fights illness.",
+"ex": "Sleep helps your immune system.",
+"m": {
+"tr": "bağışıklık sistemi",
+"es": "sistema inmunitario",
+"pt": "sistema imunitário",
+"de": "Immunsystem",
+"ru": "иммунная система",
+"uk": "імунна система"
+},
+"d": {
+"tr": "Vücudun hastalıkla savaşan sistemi.",
+"es": "Sistema que combate enfermedades.",
+"pt": "Sistema que combate doenças.",
+"de": "Abwehr des Körpers.",
+"ru": "Защитная система тела.",
+"uk": "Захисна система тіла."
+},
+"e": "🛡️",
+"c": "medical"
+},
+{
+"id": "b1-fracture",
+"w": "fracture",
+"ipa": "ˈfræk.tʃər",
+"pos": "n",
+"lvl": "B1",
+"def": "A crack or break in a bone.",
+"ex": "The X-ray showed a small fracture.",
+"m": {
+"tr": "kırık (kemik)",
+"es": "fractura",
+"pt": "fratura",
+"de": "Bruch (Fraktur)",
+"ru": "перелом",
+"uk": "перелом"
+},
+"d": {
+"tr": "Bir kemikte çatlak ya da kırık.",
+"es": "Rotura de un hueso.",
+"pt": "Quebra de um osso.",
+"de": "Riss im Knochen.",
+"ru": "Трещина в кости.",
+"uk": "Тріщина в кістці."
+},
+"e": "🦴",
+"c": "medical"
+},
+{
+"id": "b1-heartbeat",
+"w": "heartbeat",
+"ipa": "ˈhɑrt.bit",
+"pos": "n",
+"lvl": "B1",
+"def": "The sound or movement of your heart.",
+"ex": "The doctor checked the baby's heartbeat.",
+"m": {
+"tr": "kalp atışı",
+"es": "latido",
+"pt": "batimento cardíaco",
+"de": "Herzschlag",
+"ru": "сердцебиение",
+"uk": "серцебиття"
+},
+"d": {
+"tr": "Kalbinin sesi ya da hareketi.",
+"es": "Sonido o movimiento del corazón.",
+"pt": "Som ou movimento do coração.",
+"de": "Bewegung des Herzens.",
+"ru": "Удары сердца.",
+"uk": "Удари серця."
+},
+"e": "💓",
+"c": "medical"
+},
+{
+"id": "b1-blood-sugar",
+"w": "blood sugar",
+"ipa": "ˈblʌd ˌʃʊɡ.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "The amount of sugar in your blood.",
+"ex": "Check your blood sugar every morning.",
+"m": {
+"tr": "kan şekeri",
+"es": "azúcar en sangre",
+"pt": "açúcar no sangue",
+"de": "Blutzucker",
+"ru": "сахар в крови",
+"uk": "цукор у крові"
+},
+"d": {
+"tr": "Kanındaki şeker miktarı.",
+"es": "Cantidad de azúcar en la sangre.",
+"pt": "Quantidade de açúcar no sangue.",
+"de": "Zucker im Blut.",
+"ru": "Уровень сахара в крови.",
+"uk": "Рівень цукру в крові."
+},
+"e": "🍬",
+"c": "medical"
+},
+{
+"id": "b1-migraine",
+"w": "migraine",
+"ipa": "ˈmaɪ.ɡreɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A very bad headache.",
+"ex": "She gets migraines when she is stressed.",
+"m": {
+"tr": "migren",
+"es": "migraña",
+"pt": "enxaqueca",
+"de": "Migräne",
+"ru": "мигрень",
+"uk": "мігрень"
+},
+"d": {
+"tr": "Çok kötü baş ağrısı.",
+"es": "Dolor de cabeza muy fuerte.",
+"pt": "Dor de cabeça muito forte.",
+"de": "Sehr starker Kopfschmerz.",
+"ru": "Очень сильная головная боль.",
+"uk": "Дуже сильний головний біль."
+},
+"e": "🤕",
+"c": "medical"
+},
+{
+"id": "b1-tonsils",
+"w": "tonsils",
+"ipa": "ˈtɑn.səlz",
+"pos": "n",
+"lvl": "B1",
+"def": "Two small soft parts at the back of the throat.",
+"ex": "My tonsils are swollen.",
+"m": {
+"tr": "bademcikler",
+"es": "amígdalas",
+"pt": "amígdalas",
+"de": "Mandeln",
+"ru": "миндалины",
+"uk": "мигдалики"
+},
+"d": {
+"tr": "Boğazın arkasındaki iki küçük yumuşak kısım.",
+"es": "Dos partes blandas al fondo de la garganta.",
+"pt": "Duas partes moles no fundo da garganta.",
+"de": "Zwei Teile hinten im Hals.",
+"ru": "Две мягкие части в горле.",
+"uk": "Дві м'які частини в горлі."
+},
+"e": "👄",
+"c": "medical"
+},
+{
+"id": "b1-ultrasound",
+"w": "ultrasound",
+"ipa": "ˈʌl.trə.saʊnd",
+"pos": "n",
+"lvl": "B1",
+"def": "A scan that uses sound to see inside the body.",
+"ex": "The ultrasound showed the baby.",
+"m": {
+"tr": "ultrason",
+"es": "ecografía",
+"pt": "ecografia",
+"de": "Ultraschall",
+"ru": "УЗИ",
+"uk": "УЗД"
+},
+"d": {
+"tr": "İçini görmek için ses kullanan tarama.",
+"es": "Prueba que usa sonido para ver dentro.",
+"pt": "Exame que usa som para ver dentro.",
+"de": "Untersuchung mit Schallwellen.",
+"ru": "Обследование звуком.",
+"uk": "Обстеження звуком."
+},
+"e": "🖥️",
+"c": "medical"
+},
+{
+"id": "b1-donor",
+"w": "donor",
+"ipa": "ˈdoʊ.nər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who gives blood, organs or money.",
+"ex": "They need a kidney donor.",
+"m": {
+"tr": "donör (bağışçı)",
+"es": "donante",
+"pt": "dador",
+"de": "Spender",
+"ru": "донор",
+"uk": "донор"
+},
+"d": {
+"tr": "Kan, organ ya da para veren kişi.",
+"es": "Persona que da sangre u órganos.",
+"pt": "Pessoa que dá sangue ou órgãos.",
+"de": "Wer Blut oder Organe gibt.",
+"ru": "Тот, кто отдаёт кровь или органы.",
+"uk": "Той, хто віддає кров чи органи."
+},
+"e": "🫶",
+"c": "medical"
+},
+{
+"id": "b1-syringe",
+"w": "syringe",
+"ipa": "səˈrɪndʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "A tube with a needle for injections.",
+"ex": "The nurse filled the syringe.",
+"m": {
+"tr": "şırınga",
+"es": "jeringa",
+"pt": "seringa",
+"de": "Spritze (Gerät)",
+"ru": "шприц",
+"uk": "шприц"
+},
+"d": {
+"tr": "Enjeksiyon için iğneli tüp.",
+"es": "Tubo con aguja para inyectar.",
+"pt": "Tubo com agulha para injetar.",
+"de": "Röhre mit Nadel.",
+"ru": "Трубка с иглой.",
+"uk": "Трубка з голкою."
+},
+"e": "💉",
+"c": "medical"
+},
+{
+"id": "b1-disinfect",
+"w": "disinfect",
+"ipa": "ˌdɪs.ɪnˈfɛkt",
+"pos": "v",
+"lvl": "B1",
+"def": "To clean with a chemical that kills germs.",
+"ex": "Disinfect the wound first.",
+"m": {
+"tr": "dezenfekte etmek",
+"es": "desinfectar",
+"pt": "desinfetar",
+"de": "desinfizieren",
+"ru": "дезинфицировать",
+"uk": "дезінфікувати"
+},
+"d": {
+"tr": "Mikrop öldüren kimyasalla temizlemek.",
+"es": "Limpiar con algo que mata gérmenes.",
+"pt": "Limpar com algo que mata germes.",
+"de": "Keime abtöten.",
+"ru": "Уничтожать микробы.",
+"uk": "Знищувати мікроби."
+},
+"e": "🧴",
+"c": "medical"
+},
+{
+"id": "b1-quarantine",
+"w": "quarantine",
+"ipa": "ˈkwɔr.ən.tin",
+"pos": "n",
+"lvl": "B1",
+"def": "Keeping people or animals apart to stop a disease.",
+"ex": "He spent two weeks in quarantine.",
+"m": {
+"tr": "karantina",
+"es": "cuarentena",
+"pt": "quarentena",
+"de": "Quarantäne",
+"ru": "карантин",
+"uk": "карантин"
+},
+"d": {
+"tr": "Hastalığı durdurmak için ayrı tutma.",
+"es": "Aislamiento para frenar una enfermedad.",
+"pt": "Isolamento para travar uma doença.",
+"de": "Absonderung gegen Krankheit.",
+"ru": "Изоляция против болезни.",
+"uk": "Ізоляція проти хвороби."
+},
+"e": "🏠",
+"c": "medical"
+},
+{
+"id": "b1-eyesight",
+"w": "eyesight",
+"ipa": "ˈaɪ.saɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "How well you can see.",
+"ex": "My eyesight is getting worse.",
+"m": {
+"tr": "görme yeteneği",
+"es": "vista",
+"pt": "visão (vista)",
+"de": "Sehkraft",
+"ru": "зрение",
+"uk": "зір"
+},
+"d": {
+"tr": "Ne kadar iyi görebildiğin.",
+"es": "Lo bien que ves.",
+"pt": "O quão bem vês.",
+"de": "Wie gut man sieht.",
+"ru": "Насколько хорошо видишь.",
+"uk": "Наскільки добре бачиш."
+},
+"e": "👁️",
+"c": "medical"
+},
+{
+"id": "b1-hearing-aid",
+"w": "hearing aid",
+"ipa": "ˈhɪr.ɪŋ eɪd",
+"pos": "n",
+"lvl": "B1",
+"def": "A small device that helps you hear.",
+"ex": "My grandpa wears a hearing aid.",
+"m": {
+"tr": "işitme cihazı",
+"es": "audífono",
+"pt": "aparelho auditivo",
+"de": "Hörgerät",
+"ru": "слуховой аппарат",
+"uk": "слуховий апарат"
+},
+"d": {
+"tr": "Duymana yardım eden küçük cihaz.",
+"es": "Aparato que ayuda a oír.",
+"pt": "Aparelho que ajuda a ouvir.",
+"de": "Gerät zum Hören.",
+"ru": "Устройство для слуха.",
+"uk": "Пристрій для слуху."
+},
+"e": "🦻",
+"c": "medical"
+},
+{
+"id": "b1-braces",
+"w": "braces",
+"ipa": "ˈbreɪ.sɪz",
+"pos": "n",
+"lvl": "B1",
+"def": "Metal wires that make teeth straight.",
+"ex": "She wore braces for two years.",
+"m": {
+"tr": "diş teli",
+"es": "brackets (ortodoncia)",
+"pt": "aparelho dentário",
+"de": "Zahnspange",
+"ru": "брекеты",
+"uk": "брекети"
+},
+"d": {
+"tr": "Dişleri düzelten metal teller.",
+"es": "Alambres que enderezan los dientes.",
+"pt": "Fios que endireitam os dentes.",
+"de": "Drähte für gerade Zähne.",
+"ru": "Проволока для ровных зубов.",
+"uk": "Дріт для рівних зубів."
+},
+"e": "😬",
+"c": "medical"
+},
+{
+"id": "b1-wisdom-tooth",
+"w": "wisdom tooth",
+"ipa": "ˈwɪz.dəm tuθ",
+"pos": "n",
+"lvl": "B1",
+"def": "A tooth at the very back that grows late.",
+"ex": "I had a wisdom tooth taken out.",
+"m": {
+"tr": "yirmilik dişi",
+"es": "muela del juicio",
+"pt": "dente do siso",
+"de": "Weisheitszahn",
+"ru": "зуб мудрости",
+"uk": "зуб мудрості"
+},
+"d": {
+"tr": "En arkada geç çıkan diş.",
+"es": "Muela del fondo que sale tarde.",
+"pt": "Dente do fundo que nasce tarde.",
+"de": "Später Backenzahn hinten.",
+"ru": "Поздний задний зуб.",
+"uk": "Пізній задній зуб."
+},
+"e": "🦷",
+"c": "medical"
+},
+{
+"id": "b1-optician",
+"w": "optician",
+"ipa": "ɑpˈtɪʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who tests eyes and sells glasses.",
+"ex": "I need to see an optician.",
+"m": {
+"tr": "gözlükçü (optisyen)",
+"es": "óptico",
+"pt": "oculista (ótico)",
+"de": "Optiker",
+"ru": "оптик",
+"uk": "оптик"
+},
+"d": {
+"tr": "Göz test eden ve gözlük satan kişi.",
+"es": "Persona que vende gafas.",
+"pt": "Pessoa que vende óculos.",
+"de": "Wer Brillen verkauft.",
+"ru": "Тот, кто подбирает очки.",
+"uk": "Той, хто добирає окуляри."
+},
+"e": "👓",
+"c": "medical"
+},
+{
+"id": "b1-inhale",
+"w": "inhale",
+"ipa": "ɪnˈheɪl",
+"pos": "v",
+"lvl": "B1",
+"def": "To breathe air in.",
+"ex": "Inhale slowly through your nose.",
+"m": {
+"tr": "nefes almak (içine çekmek)",
+"es": "inhalar",
+"pt": "inalar",
+"de": "einatmen",
+"ru": "вдыхать",
+"uk": "вдихати"
+},
+"d": {
+"tr": "Havayı içine çekmek.",
+"es": "Meter aire en los pulmones.",
+"pt": "Pôr ar nos pulmões.",
+"de": "Luft hineinziehen.",
+"ru": "Втягивать воздух.",
+"uk": "Втягувати повітря."
+},
+"e": "😮‍💨",
+"c": "medical"
+},
+{
+"id": "b1-exhale",
+"w": "exhale",
+"ipa": "ɛksˈheɪl",
+"pos": "v",
+"lvl": "B1",
+"def": "To breathe air out.",
+"ex": "Now exhale through your mouth.",
+"m": {
+"tr": "nefes vermek",
+"es": "exhalar",
+"pt": "expirar",
+"de": "ausatmen",
+"ru": "выдыхать",
+"uk": "видихати"
+},
+"d": {
+"tr": "Havayı dışarı vermek.",
+"es": "Sacar aire de los pulmones.",
+"pt": "Tirar ar dos pulmões.",
+"de": "Luft hinauslassen.",
+"ru": "Выпускать воздух.",
+"uk": "Випускати повітря."
+},
+"e": "💨",
+"c": "medical"
+},
+{
+"id": "b1-physiotherapy",
+"w": "physiotherapy",
+"ipa": "ˌfɪz.i.oʊˈθɛr.ə.pi",
+"pos": "n",
+"lvl": "B1",
+"def": "Treatment with exercise and massage.",
+"ex": "I need physiotherapy for my knee.",
+"m": {
+"tr": "fizik tedavi",
+"es": "fisioterapia",
+"pt": "fisioterapia",
+"de": "Physiotherapie",
+"ru": "физиотерапия",
+"uk": "фізіотерапія"
+},
+"d": {
+"tr": "Egzersiz ve masajla tedavi.",
+"es": "Tratamiento con ejercicio y masaje.",
+"pt": "Tratamento com exercício e massagem.",
+"de": "Behandlung mit Übungen.",
+"ru": "Лечение упражнениями.",
+"uk": "Лікування вправами."
+},
+"e": "🏋️",
+"c": "medical"
+},
+{
+"id": "b1-discharge",
+"w": "discharge",
+"ipa": "dɪsˈtʃɑrdʒ",
+"pos": "v",
+"lvl": "B1",
+"def": "To let a patient leave the hospital.",
+"ex": "She was discharged yesterday.",
+"m": {
+"tr": "taburcu etmek",
+"es": "dar el alta",
+"pt": "dar alta",
+"de": "entlassen (Krankenhaus)",
+"ru": "выписывать (из больницы)",
+"uk": "виписувати (з лікарні)"
+},
+"d": {
+"tr": "Hastanın hastaneden çıkmasına izin vermek.",
+"es": "Dejar salir del hospital.",
+"pt": "Deixar sair do hospital.",
+"de": "Aus der Klinik entlassen.",
+"ru": "Отпускать из больницы.",
+"uk": "Відпускати з лікарні."
+},
+"e": "🚪",
+"c": "medical"
+},
+{
+"id": "b1-admit",
+"w": "admit",
+"ipa": "ədˈmɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "To take someone into a hospital.",
+"ex": "He was admitted to hospital.",
+"m": {
+"tr": "yatırmak (hastaneye)",
+"es": "ingresar",
+"pt": "internar",
+"de": "einweisen (aufnehmen)",
+"ru": "госпитализировать",
+"uk": "госпіталізувати"
+},
+"d": {
+"tr": "Birini hastaneye almak.",
+"es": "Meter a alguien en el hospital.",
+"pt": "Pôr alguém no hospital.",
+"de": "Ins Krankenhaus aufnehmen.",
+"ru": "Помещать в больницу.",
+"uk": "Поміщати до лікарні."
+},
+"e": "🛏️",
+"c": "medical"
+},
+{
+"id": "b1-medical-record",
+"w": "medical record",
+"ipa": "ˈmɛd.ɪ.kəl ˈrɛk.ərd",
+"pos": "n",
+"lvl": "B1",
+"def": "A file with your health history.",
+"ex": "The doctor checked my medical record.",
+"m": {
+"tr": "tıbbi kayıt",
+"es": "historial médico",
+"pt": "processo clínico",
+"de": "Krankenakte",
+"ru": "медицинская карта",
+"uk": "медична картка"
+},
+"d": {
+"tr": "Sağlık geçmişini içeren dosya.",
+"es": "Archivo con tu historia de salud.",
+"pt": "Ficheiro com a tua história de saúde.",
+"de": "Akte zur Gesundheit.",
+"ru": "Документ о здоровье.",
+"uk": "Документ про здоров'я."
+},
+"e": "📂",
+"c": "medical"
+},
+{
+"id": "b1-booster",
+"w": "booster",
+"ipa": "ˈbu.stər",
+"pos": "n",
+"lvl": "B1",
+"def": "An extra dose of a vaccine.",
+"ex": "You need a booster every ten years.",
+"m": {
+"tr": "rapel (hatırlatma dozu)",
+"es": "dosis de refuerzo",
+"pt": "reforço (vacina)",
+"de": "Auffrischung",
+"ru": "ревакцинация (бустер)",
+"uk": "ревакцинація (бустер)"
+},
+"d": {
+"tr": "Aşının ek dozu.",
+"es": "Dosis extra de una vacuna.",
+"pt": "Dose extra de uma vacina.",
+"de": "Zusatzimpfung.",
+"ru": "Дополнительная прививка.",
+"uk": "Додаткове щеплення."
+},
+"e": "💪",
+"c": "medical"
+},
+{
+"id": "b1-court",
+"w": "court",
+"ipa": "kɔrt",
+"pos": "n",
+"lvl": "B1",
+"def": "The place where legal cases are decided.",
+"ex": "The case went to court.",
+"m": {
+"tr": "mahkeme",
+"es": "tribunal",
+"pt": "tribunal",
+"de": "Gericht",
+"ru": "суд",
+"uk": "суд"
+},
+"d": {
+"tr": "Hukuki davaların karara bağlandığı yer.",
+"es": "Lugar donde se deciden los casos legales.",
+"pt": "Lugar onde se decidem os casos legais.",
+"de": "Ort für Rechtsfälle.",
+"ru": "Место решения правовых дел.",
+"uk": "Місце вирішення правових справ."
+},
+"e": "🏛️",
+"c": "legal"
+},
+{
+"id": "b1-judge",
+"w": "judge",
+"ipa": "dʒʌdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "The person who controls a court and makes decisions.",
+"ex": "The judge listened carefully.",
+"m": {
+"tr": "hâkim (yargıç)",
+"es": "juez",
+"pt": "juiz",
+"de": "Richter",
+"ru": "судья",
+"uk": "суддя"
+},
+"d": {
+"tr": "Mahkemeyi yöneten ve karar veren kişi.",
+"es": "Persona que dirige un juicio.",
+"pt": "Pessoa que dirige um julgamento.",
+"de": "Leitet das Gericht.",
+"ru": "Ведущий суд и решающий дело.",
+"uk": "Той, хто веде суд і вирішує."
+},
+"e": "👨‍⚖️",
+"c": "legal"
+},
+{
+"id": "b1-trial",
+"w": "trial",
+"ipa": "ˈtraɪ.əl",
+"pos": "n",
+"lvl": "B1",
+"def": "A process in court to decide if someone is guilty.",
+"ex": "The trial lasted two weeks.",
+"m": {
+"tr": "duruşma (yargılama)",
+"es": "juicio (proceso penal)",
+"pt": "julgamento",
+"de": "Prozess (Gerichtsverfahren)",
+"ru": "судебный процесс",
+"uk": "судовий процес"
+},
+"d": {
+"tr": "Birinin suçlu olup olmadığına mahkemede karar verme süreci.",
+"es": "Proceso en el tribunal sobre la culpa.",
+"pt": "Processo no tribunal sobre a culpa.",
+"de": "Gerichtsverfahren über Schuld.",
+"ru": "Рассмотрение дела в суде.",
+"uk": "Розгляд справи в суді."
+},
+"e": "⚖️",
+"c": "legal"
+},
+{
+"id": "b1-verdict",
+"w": "verdict",
+"ipa": "ˈvɜr.dɪkt",
+"pos": "n",
+"lvl": "B1",
+"def": "The decision made at the end of a trial.",
+"ex": "The jury gave its verdict.",
+"m": {
+"tr": "karar (hüküm)",
+"es": "veredicto",
+"pt": "veredicto",
+"de": "Urteil (Schuldspruch)",
+"ru": "вердикт",
+"uk": "вердикт"
+},
+"d": {
+"tr": "Duruşmanın sonunda verilen karar.",
+"es": "Decisión al final de un juicio.",
+"pt": "Decisão no fim de um julgamento.",
+"de": "Entscheidung am Prozessende.",
+"ru": "Решение в конце процесса.",
+"uk": "Рішення наприкінці процесу."
+},
+"e": "📜",
+"c": "legal"
+},
+{
+"id": "b1-lawful",
+"w": "lawful",
+"ipa": "ˈlɔ.fəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Allowed by law.",
+"ex": "It is a lawful protest.",
+"m": {
+"tr": "yasal (kanuna uygun)",
+"es": "lícito",
+"pt": "lícito",
+"de": "rechtmäßig",
+"ru": "законный (правомерный)",
+"uk": "правомірний"
+},
+"d": {
+"tr": "Kanunun izin verdiği.",
+"es": "Permitido por la ley.",
+"pt": "Permitido pela lei.",
+"de": "Vom Gesetz erlaubt.",
+"ru": "Разрешённый законом.",
+"uk": "Дозволений законом."
+},
+"e": "✅",
+"c": "legal"
+},
+{
+"id": "b1-defendant",
+"w": "defendant",
+"ipa": "dɪˈfɛn.dənt",
+"pos": "n",
+"lvl": "B1",
+"def": "The person accused in a court case.",
+"ex": "The defendant said he was innocent.",
+"m": {
+"tr": "sanık (davalı)",
+"es": "acusado (demandado)",
+"pt": "réu",
+"de": "Angeklagter",
+"ru": "подсудимый (ответчик)",
+"uk": "підсудний (відповідач)"
+},
+"d": {
+"tr": "Bir davada suçlanan kişi.",
+"es": "Persona acusada en un juicio.",
+"pt": "Pessoa acusada num processo.",
+"de": "Beschuldigter vor Gericht.",
+"ru": "Обвиняемый в суде.",
+"uk": "Обвинувачений у суді."
+},
+"e": "🧑‍💼",
+"c": "legal"
+},
+{
+"id": "b1-attorney",
+"w": "attorney",
+"ipa": "əˈtɜr.ni",
+"pos": "n",
+"lvl": "B1",
+"def": "A lawyer (US).",
+"ex": "My attorney will call you.",
+"m": {
+"tr": "avukat (ABD)",
+"es": "abogado (EE. UU.)",
+"pt": "advogado (EUA)",
+"de": "Anwalt (USA)",
+"ru": "адвокат (США)",
+"uk": "адвокат (США)"
+},
+"d": {
+"tr": "Avukat, Amerikan İngilizcesinde.",
+"es": "Abogado, en inglés de EE. UU.",
+"pt": "Advogado, em inglês dos EUA.",
+"de": "Rechtsanwalt in den USA.",
+"ru": "Юрист в США.",
+"uk": "Юрист у США."
+},
+"e": "💼",
+"c": "legal"
+},
+{
+"id": "b1-sue",
+"w": "sue",
+"ipa": "su",
+"pos": "v",
+"lvl": "B1",
+"def": "To take someone to court to get money.",
+"ex": "She sued the company.",
+"m": {
+"tr": "dava açmak",
+"es": "demandar",
+"pt": "processar",
+"de": "verklagen",
+"ru": "подавать в суд",
+"uk": "подавати до суду"
+},
+"d": {
+"tr": "Para almak için birini mahkemeye vermek.",
+"es": "Llevar a alguien a juicio.",
+"pt": "Levar alguém a tribunal.",
+"de": "Vor Gericht bringen.",
+"ru": "Обращаться в суд против кого-то.",
+"uk": "Звертатися до суду проти когось."
+},
+"e": "📨",
+"c": "legal"
+},
+{
+"id": "b1-courtroom",
+"w": "courtroom",
+"ipa": "ˈkɔrt.rum",
+"pos": "n",
+"lvl": "B1",
+"def": "The room where a trial happens.",
+"ex": "The courtroom was full.",
+"m": {
+"tr": "duruşma salonu",
+"es": "sala de audiencias",
+"pt": "sala de audiências",
+"de": "Gerichtssaal",
+"ru": "зал суда",
+"uk": "зала суду"
+},
+"d": {
+"tr": "Duruşmanın yapıldığı oda.",
+"es": "Sala donde se celebra un juicio.",
+"pt": "Sala onde decorre um julgamento.",
+"de": "Raum für Prozesse.",
+"ru": "Помещение для заседаний.",
+"uk": "Приміщення для засідань."
+},
+"e": "🏛️",
+"c": "legal"
+},
+{
+"id": "b1-accused",
+"w": "accused",
+"ipa": "əˈkjuzd",
+"pos": "n",
+"lvl": "B1",
+"def": "The person said to have done a crime.",
+"ex": "The accused stood up.",
+"m": {
+"tr": "sanık (suçlanan)",
+"es": "el acusado",
+"pt": "o arguido",
+"de": "der Beschuldigte",
+"ru": "обвиняемый",
+"uk": "обвинувачений"
+},
+"d": {
+"tr": "Suç işlediği söylenen kişi.",
+"es": "Persona a quien se acusa.",
+"pt": "Pessoa a quem se acusa.",
+"de": "Person unter Anklage.",
+"ru": "Тот, кого обвиняют.",
+"uk": "Той, кого обвинувачують."
+},
+"e": "☝️",
+"c": "legal"
+},
+{
+"id": "b1-criminal-record",
+"w": "criminal record",
+"ipa": "ˈkrɪm.ɪ.nəl ˈrɛk.ərd",
+"pos": "n",
+"lvl": "B1",
+"def": "An official list of crimes a person has done.",
+"ex": "He has no criminal record.",
+"m": {
+"tr": "sabıka kaydı",
+"es": "antecedentes penales",
+"pt": "registo criminal",
+"de": "Vorstrafenregister",
+"ru": "судимость",
+"uk": "судимість"
+},
+"d": {
+"tr": "Bir kişinin işlediği suçların resmî listesi.",
+"es": "Lista oficial de delitos de alguien.",
+"pt": "Lista oficial de crimes de alguém.",
+"de": "Liste der Straftaten.",
+"ru": "Официальный список преступлений.",
+"uk": "Офіційний список злочинів."
+},
+"e": "📁",
+"c": "legal"
+},
+{
+"id": "b1-warrant",
+"w": "warrant",
+"ipa": "ˈwɔr.ənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A paper from a judge that allows the police to act.",
+"ex": "Police had a warrant to search the house.",
+"m": {
+"tr": "izin belgesi (arama emri)",
+"es": "orden judicial",
+"pt": "mandado",
+"de": "Haftbefehl (Durchsuchungsbefehl)",
+"ru": "ордер",
+"uk": "ордер"
+},
+"d": {
+"tr": "Polisin harekete geçmesine izin veren hâkim belgesi.",
+"es": "Papel del juez que permite actuar.",
+"pt": "Papel do juiz que permite agir.",
+"de": "Richterliche Erlaubnis.",
+"ru": "Разрешение судьи для полиции.",
+"uk": "Дозвіл судді для поліції."
+},
+"e": "📄",
+"c": "legal"
+},
+{
+"id": "b1-burglary",
+"w": "burglary",
+"ipa": "ˈbɜr.ɡlə.ri",
+"pos": "n",
+"lvl": "B1",
+"def": "Going into a building to steal.",
+"ex": "There was a burglary next door.",
+"m": {
+"tr": "hırsızlık (ev soyma)",
+"es": "robo con allanamiento",
+"pt": "assalto (a casa)",
+"de": "Einbruch",
+"ru": "кража со взломом",
+"uk": "крадіжка зі зламом"
+},
+"d": {
+"tr": "Çalmak için bir binaya girme.",
+"es": "Entrar en un edificio para robar.",
+"pt": "Entrar num edifício para roubar.",
+"de": "In ein Haus einbrechen.",
+"ru": "Проникновение в дом для кражи.",
+"uk": "Проникнення в дім для крадіжки."
+},
+"e": "🏚️",
+"c": "legal"
+},
+{
+"id": "b1-robbery",
+"w": "robbery",
+"ipa": "ˈrɑb.ər.i",
+"pos": "n",
+"lvl": "B1",
+"def": "Stealing from a person or place, often with force.",
+"ex": "There was a bank robbery.",
+"m": {
+"tr": "soygun",
+"es": "atraco",
+"pt": "roubo (assalto)",
+"de": "Raub",
+"ru": "ограбление",
+"uk": "пограбування"
+},
+"d": {
+"tr": "Çoğu zaman zorla bir kişiden ya da yerden çalma.",
+"es": "Robar, a menudo con violencia.",
+"pt": "Roubar, muitas vezes com força.",
+"de": "Stehlen mit Gewalt.",
+"ru": "Кража с применением силы.",
+"uk": "Крадіжка із застосуванням сили."
+},
+"e": "💰",
+"c": "legal"
+},
+{
+"id": "b1-shoplifting",
+"w": "shoplifting",
+"ipa": "ˈʃɑpˌlɪf.tɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Stealing from a shop.",
+"ex": "Shoplifting is a crime.",
+"m": {
+"tr": "mağaza hırsızlığı",
+"es": "hurto en tiendas",
+"pt": "furto em lojas",
+"de": "Ladendiebstahl",
+"ru": "магазинная кража",
+"uk": "крадіжка в магазині"
+},
+"d": {
+"tr": "Dükkândan çalma.",
+"es": "Robar en una tienda.",
+"pt": "Roubar numa loja.",
+"de": "Aus dem Laden stehlen.",
+"ru": "Кража из магазина.",
+"uk": "Крадіжка з магазину."
+},
+"e": "🛒",
+"c": "legal"
+},
+{
+"id": "b1-copyright",
+"w": "copyright",
+"ipa": "ˈkɑp.i.raɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "The legal right to own a book, song or film.",
+"ex": "The song is protected by copyright.",
+"m": {
+"tr": "telif hakkı",
+"es": "derechos de autor",
+"pt": "direitos de autor",
+"de": "Urheberrecht",
+"ru": "авторское право",
+"uk": "авторське право"
+},
+"d": {
+"tr": "Bir kitap, şarkı ya da filme sahip olma hakkı.",
+"es": "Derecho legal sobre una obra.",
+"pt": "Direito legal sobre uma obra.",
+"de": "Recht an einem Werk.",
+"ru": "Право на произведение.",
+"uk": "Право на твір."
+},
+"e": "©️",
+"c": "legal"
+},
+{
+"id": "b1-will",
+"w": "will",
+"ipa": "wɪl",
+"pos": "n",
+"lvl": "B1",
+"def": "A paper saying who gets your things after you die.",
+"ex": "She left her house to him in her will.",
+"m": {
+"tr": "vasiyetname",
+"es": "testamento",
+"pt": "testamento",
+"de": "Testament",
+"ru": "завещание",
+"uk": "заповіт"
+},
+"d": {
+"tr": "Öldükten sonra eşyalarının kime kalacağını yazan belge.",
+"es": "Papel que dice quién hereda tus bienes.",
+"pt": "Papel que diz quem herda os teus bens.",
+"de": "Wer dein Erbe bekommt.",
+"ru": "Документ о наследниках.",
+"uk": "Документ про спадкоємців."
+},
+"e": "📜",
+"c": "legal"
+},
+{
+"id": "b1-rights",
+"w": "rights",
+"ipa": "raɪts",
+"pos": "n",
+"lvl": "B1",
+"def": "Things the law says you can have or do.",
+"ex": "Know your rights as a worker.",
+"m": {
+"tr": "haklar",
+"es": "derechos",
+"pt": "direitos",
+"de": "Rechte",
+"ru": "права",
+"uk": "права"
+},
+"d": {
+"tr": "Kanunun sahip olabileceğini söylediği şeyler.",
+"es": "Lo que la ley te permite.",
+"pt": "O que a lei te permite.",
+"de": "Was dir das Gesetz zusteht.",
+"ru": "То, что закон тебе даёт.",
+"uk": "Те, що закон тобі дає."
+},
+"e": "✊",
+"c": "legal"
+},
+{
+"id": "b1-alibi",
+"w": "alibi",
+"ipa": "ˈæl.ə.baɪ",
+"pos": "n",
+"lvl": "B1",
+"def": "Proof you were somewhere else when a crime happened.",
+"ex": "He had a strong alibi.",
+"m": {
+"tr": "mazeret (olay yerinde olmadığının kanıtı)",
+"es": "coartada",
+"pt": "álibi",
+"de": "Alibi",
+"ru": "алиби",
+"uk": "алібі"
+},
+"d": {
+"tr": "Suç olduğunda başka yerde olduğunun kanıtı.",
+"es": "Prueba de que estabas en otro lugar.",
+"pt": "Prova de que estavas noutro lugar.",
+"de": "Beweis, woanders gewesen zu sein.",
+"ru": "Доказ, что был в другом месте.",
+"uk": "Доказ, що був в іншому місці."
+},
+"e": "🕵️",
+"c": "legal"
+},
+{
+"id": "b1-offence",
+"w": "offence",
+"ipa": "əˈfɛns",
+"pos": "n",
+"lvl": "B1",
+"def": "A crime or broken law.",
+"ex": "Driving without a license is an offence.",
+"m": {
+"tr": "suç (kabahat)",
+"es": "delito (infracción)",
+"pt": "delito (infração)",
+"de": "Straftat (Vergehen)",
+"ru": "правонарушение",
+"uk": "правопорушення"
+},
+"d": {
+"tr": "Bir suç ya da çiğnenen kanun.",
+"es": "Acción contra la ley.",
+"pt": "Ação contra a lei.",
+"de": "Verstoß gegen das Gesetz.",
+"ru": "Нарушение закона.",
+"uk": "Порушення закону."
+},
+"e": "🚫",
+"c": "legal"
+},
+{
+"id": "b1-jury",
+"w": "jury",
+"ipa": "ˈdʒʊr.i",
+"pos": "n",
+"lvl": "B1",
+"def": "A group of people who decide a trial.",
+"ex": "The jury found him not guilty.",
+"m": {
+"tr": "jüri",
+"es": "jurado",
+"pt": "júri",
+"de": "Geschworene",
+"ru": "присяжные",
+"uk": "присяжні"
+},
+"d": {
+"tr": "Bir davaya karar veren kişiler grubu.",
+"es": "Grupo que decide en un juicio.",
+"pt": "Grupo que decide num julgamento.",
+"de": "Gruppe, die urteilt.",
+"ru": "Группа, решающая дело.",
+"uk": "Група, що вирішує справу."
+},
+"e": "👥",
+"c": "legal"
+},
+{
+"id": "b1-witness-statement",
+"w": "witness statement",
+"ipa": "ˈwɪt.nəs ˈsteɪt.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A written report of what a witness saw.",
+"ex": "She gave a witness statement to the police.",
+"m": {
+"tr": "tanık ifadesi",
+"es": "declaración de testigo",
+"pt": "depoimento de testemunha",
+"de": "Zeugenaussage",
+"ru": "показания свидетеля",
+"uk": "свідчення свідка"
+},
+"d": {
+"tr": "Bir tanığın gördüklerinin yazılı raporu.",
+"es": "Informe escrito de lo que vio un testigo.",
+"pt": "Relato escrito do que viu uma testemunha.",
+"de": "Schriftlicher Bericht eines Zeugen.",
+"ru": "Записанный рассказ очевидца.",
+"uk": "Записана розповідь очевидця."
+},
+"e": "🗒️",
+"c": "legal"
+},
+{
+"id": "b1-prosecutor",
+"w": "prosecutor",
+"ipa": "ˈprɑs.ɪ.kju.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "The lawyer who tries to prove someone is guilty.",
+"ex": "The prosecutor showed the evidence.",
+"m": {
+"tr": "savcı",
+"es": "fiscal",
+"pt": "procurador (acusação)",
+"de": "Staatsanwalt",
+"ru": "прокурор",
+"uk": "прокурор"
+},
+"d": {
+"tr": "Birinin suçlu olduğunu kanıtlamaya çalışan hukukçu.",
+"es": "Abogado que acusa en un juicio.",
+"pt": "Advogado que acusa num julgamento.",
+"de": "Ankläger vor Gericht.",
+"ru": "Обвинитель в суде.",
+"uk": "Обвинувач у суді."
+},
+"e": "📂",
+"c": "legal"
+},
+{
+"id": "b1-legal-advice",
+"w": "legal advice",
+"ipa": "ˈli.ɡəl ədˈvaɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "Help from a lawyer about the law.",
+"ex": "You should get legal advice.",
+"m": {
+"tr": "hukuki danışmanlık",
+"es": "asesoramiento legal",
+"pt": "aconselhamento jurídico",
+"de": "Rechtsberatung",
+"ru": "юридическая консультация",
+"uk": "юридична консультація"
+},
+"d": {
+"tr": "Kanun hakkında avukattan yardım.",
+"es": "Ayuda de un abogado.",
+"pt": "Ajuda de um advogado.",
+"de": "Hilfe vom Anwalt.",
+"ru": "Помощь юриста.",
+"uk": "Допомога юриста."
+},
+"e": "🗣️",
+"c": "legal"
+},
+{
+"id": "b1-legal-age",
+"w": "legal age",
+"ipa": "ˈli.ɡəl eɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "The age when the law lets you do something.",
+"ex": "The legal age to drive is 18.",
+"m": {
+"tr": "yasal yaş",
+"es": "edad legal",
+"pt": "idade legal",
+"de": "gesetzliches Alter",
+"ru": "совершеннолетие (законный возраст)",
+"uk": "повноліття (законний вік)"
+},
+"d": {
+"tr": "Kanunun bir şeye izin verdiği yaş.",
+"es": "Edad en que la ley permite algo.",
+"pt": "Idade em que a lei permite algo.",
+"de": "Alter mit Erlaubnis.",
+"ru": "Возраст по закону.",
+"uk": "Вік за законом."
+},
+"e": "🔞",
+"c": "legal"
+},
+{
+"id": "b1-underage",
+"w": "underage",
+"ipa": "ˌʌn.dərˈeɪdʒ",
+"pos": "adj",
+"lvl": "B1",
+"def": "Too young by law.",
+"ex": "Selling alcohol to underage people is illegal.",
+"m": {
+"tr": "reşit olmayan",
+"es": "menor de edad",
+"pt": "menor de idade",
+"de": "minderjährig",
+"ru": "несовершеннолетний",
+"uk": "неповнолітній"
+},
+"d": {
+"tr": "Kanuna göre çok genç.",
+"es": "Demasiado joven según la ley.",
+"pt": "Demasiado jovem segundo a lei.",
+"de": "Laut Gesetz zu jung.",
+"ru": "Слишком юный по закону.",
+"uk": "Надто юний за законом."
+},
+"e": "🧒",
+"c": "legal"
+},
+{
+"id": "b1-trespass",
+"w": "trespass",
+"ipa": "ˈtrɛs.pæs",
+"pos": "v",
+"lvl": "B1",
+"def": "To go onto land without permission.",
+"ex": "Don't trespass on private land.",
+"m": {
+"tr": "izinsiz girmek",
+"es": "entrar sin permiso",
+"pt": "invadir (propriedade)",
+"de": "unbefugt betreten",
+"ru": "вторгаться (на частную землю)",
+"uk": "вторгатися (на приватну землю)"
+},
+"d": {
+"tr": "İzinsiz bir araziye girmek.",
+"es": "Entrar en un terreno ajeno.",
+"pt": "Entrar num terreno alheio.",
+"de": "Fremdes Land betreten.",
+"ru": "Заходить на чужую землю.",
+"uk": "Заходити на чужу землю."
+},
+"e": "🚧",
+"c": "legal"
+},
+{
+"id": "b1-vandalism",
+"w": "vandalism",
+"ipa": "ˈvæn.də.lɪz.əm",
+"pos": "n",
+"lvl": "B1",
+"def": "Damaging things on purpose.",
+"ex": "The bus stop was damaged by vandalism.",
+"m": {
+"tr": "vandalizm",
+"es": "vandalismo",
+"pt": "vandalismo",
+"de": "Vandalismus",
+"ru": "вандализм",
+"uk": "вандалізм"
+},
+"d": {
+"tr": "Bir şeylere bilerek zarar verme.",
+"es": "Dañar cosas a propósito.",
+"pt": "Estragar coisas de propósito.",
+"de": "Absichtlich beschädigen.",
+"ru": "Умышленная порча.",
+"uk": "Навмисне псування."
+},
+"e": "🪧",
+"c": "legal"
+},
+{
+"id": "b1-ruling",
+"w": "ruling",
+"ipa": "ˈru.lɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "An official decision by a judge.",
+"ex": "The court made a ruling.",
+"m": {
+"tr": "hüküm (mahkeme kararı)",
+"es": "fallo",
+"pt": "decisão judicial",
+"de": "Entscheidung (Urteil)",
+"ru": "постановление суда",
+"uk": "ухвала суду"
+},
+"d": {
+"tr": "Hâkimin resmî kararı.",
+"es": "Decisión oficial de un juez.",
+"pt": "Decisão oficial de um juiz.",
+"de": "Amtliche Entscheidung.",
+"ru": "Официальное решение суда.",
+"uk": "Офіційне рішення суду."
+},
+"e": "🔨",
+"c": "legal"
+},
+{
+"id": "b1-lawmaker",
+"w": "lawmaker",
+"ipa": "ˈlɔˌmeɪ.kər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who makes laws.",
+"ex": "Lawmakers voted for the change.",
+"m": {
+"tr": "kanun yapıcı",
+"es": "legislador",
+"pt": "legislador",
+"de": "Gesetzgeber",
+"ru": "законодатель",
+"uk": "законодавець"
+},
+"d": {
+"tr": "Kanun yapan kişi.",
+"es": "Persona que hace leyes.",
+"pt": "Pessoa que faz leis.",
+"de": "Wer Gesetze macht.",
+"ru": "Тот, кто создаёт законы.",
+"uk": "Той, хто створює закони."
+},
+"e": "🏛️",
+"c": "legal"
+},
+{
+"id": "b1-inmate",
+"w": "inmate",
+"ipa": "ˈɪn.meɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person living in a prison.",
+"ex": "The inmates eat at noon.",
+"m": {
+"tr": "mahkûm",
+"es": "recluso",
+"pt": "recluso",
+"de": "Häftling",
+"ru": "арестант (узник)",
+"uk": "ув'язнений"
+},
+"d": {
+"tr": "Hapishanede yaşayan kişi.",
+"es": "Persona que vive en una cárcel.",
+"pt": "Pessoa que vive numa prisão.",
+"de": "Wer im Gefängnis lebt.",
+"ru": "Тот, кто сидит в тюрьме.",
+"uk": "Той, хто сидить у в'язниці."
+},
+"e": "🔐",
+"c": "legal"
+},
+{
+"id": "b1-community-service",
+"w": "community service",
+"ipa": "kəˈmju.nə.ti ˈsɜr.vɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "Unpaid work in the community as a punishment.",
+"ex": "He was given 100 hours of community service.",
+"m": {
+"tr": "kamu hizmeti cezası",
+"es": "servicios comunitarios",
+"pt": "serviço comunitário",
+"de": "gemeinnützige Arbeit",
+"ru": "общественные работы",
+"uk": "громадські роботи"
+},
+"d": {
+"tr": "Ceza olarak toplum için ücretsiz çalışma.",
+"es": "Trabajo sin paga como castigo.",
+"pt": "Trabalho sem pagamento como castigo.",
+"de": "Unbezahlte Strafarbeit.",
+"ru": "Бесплатный труд как наказание.",
+"uk": "Безоплатна праця як покарання."
+},
+"e": "🧹",
+"c": "legal"
+},
+{
+"id": "b1-legal-fees",
+"w": "legal fees",
+"ipa": "ˈli.ɡəl fiz",
+"pos": "n",
+"lvl": "B1",
+"def": "Money you pay a lawyer.",
+"ex": "The legal fees were very high.",
+"m": {
+"tr": "avukatlık ücreti",
+"es": "honorarios legales",
+"pt": "honorários advocatícios",
+"de": "Anwaltskosten",
+"ru": "расходы на адвоката",
+"uk": "витрати на адвоката"
+},
+"d": {
+"tr": "Avukata ödenen para.",
+"es": "Dinero que pagas a un abogado.",
+"pt": "Dinheiro que pagas a um advogado.",
+"de": "Geld für den Anwalt.",
+"ru": "Деньги юристу.",
+"uk": "Гроші юристу."
+},
+"e": "💵",
+"c": "legal"
+},
+{
+"id": "b1-settlement",
+"w": "settlement",
+"ipa": "ˈsɛt.əl.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "An agreement to end a legal disagreement.",
+"ex": "They reached a settlement.",
+"m": {
+"tr": "uzlaşma (anlaşma)",
+"es": "acuerdo (extrajudicial)",
+"pt": "acordo (extrajudicial)",
+"de": "Vergleich (Einigung)",
+"ru": "мировое соглашение",
+"uk": "мирова угода"
+},
+"d": {
+"tr": "Hukuki bir anlaşmazlığı bitiren anlaşma.",
+"es": "Acuerdo que termina un pleito.",
+"pt": "Acordo que acaba um litígio.",
+"de": "Einigung im Streit.",
+"ru": "Соглашение о прекращении спора.",
+"uk": "Угода про припинення спору."
+},
+"e": "🤝",
+"c": "legal"
+},
+{
+"id": "b1-scanner",
+"w": "scanner",
+"ipa": "ˈskæn.ər",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine that copies paper into a computer.",
+"ex": "Put the document in the scanner.",
+"m": {
+"tr": "tarayıcı (cihaz)",
+"es": "escáner",
+"pt": "digitalizador (scanner)",
+"de": "Scanner",
+"ru": "сканер",
+"uk": "сканер"
+},
+"d": {
+"tr": "Kâğıdı bilgisayara kopyalayan makine.",
+"es": "Aparato que pasa papel al ordenador.",
+"pt": "Aparelho que passa papel ao computador.",
+"de": "Gerät zum Einlesen von Papier.",
+"ru": "Устройство для копии бумаги.",
+"uk": "Пристрій для копії паперу."
+},
+"e": "🖨️",
+"c": "tech"
+},
+{
+"id": "b1-touchscreen",
+"w": "touchscreen",
+"ipa": "ˈtʌtʃ.skrin",
+"pos": "n",
+"lvl": "B1",
+"def": "A screen you control by touching it.",
+"ex": "The tablet has a touchscreen.",
+"m": {
+"tr": "dokunmatik ekran",
+"es": "pantalla táctil",
+"pt": "ecrã tátil",
+"de": "Touchscreen",
+"ru": "сенсорный экран",
+"uk": "сенсорний екран"
+},
+"d": {
+"tr": "Dokunarak kontrol edilen ekran.",
+"es": "Pantalla que se usa con el dedo.",
+"pt": "Ecrã que se usa com o dedo.",
+"de": "Bildschirm zum Berühren.",
+"ru": "Экран, управляемый касанием.",
+"uk": "Екран, керований дотиком."
+},
+"e": "📱",
+"c": "tech"
+},
+{
+"id": "b1-charger",
+"w": "charger",
+"ipa": "ˈtʃɑr.dʒər",
+"pos": "n",
+"lvl": "B1",
+"def": "A device that puts power into a battery.",
+"ex": "I forgot my phone charger.",
+"m": {
+"tr": "şarj aleti",
+"es": "cargador",
+"pt": "carregador",
+"de": "Ladegerät",
+"ru": "зарядное устройство",
+"uk": "зарядний пристрій"
+},
+"d": {
+"tr": "Bataryaya güç veren cihaz.",
+"es": "Aparato que carga una batería.",
+"pt": "Aparelho que carrega uma bateria.",
+"de": "Gerät zum Aufladen.",
+"ru": "Устройство для зарядки.",
+"uk": "Пристрій для заряджання."
+},
+"e": "🔌",
+"c": "tech"
+},
+{
+"id": "b1-battery-life",
+"w": "battery life",
+"ipa": "ˈbæt.ə.ri laɪf",
+"pos": "n",
+"lvl": "B1",
+"def": "How long a battery lasts.",
+"ex": "This phone has great battery life.",
+"m": {
+"tr": "pil ömrü",
+"es": "duración de la batería",
+"pt": "autonomia da bateria",
+"de": "Akkulaufzeit",
+"ru": "время работы батареи",
+"uk": "час роботи батареї"
+},
+"d": {
+"tr": "Bir pilin ne kadar dayandığı.",
+"es": "Cuánto dura la batería.",
+"pt": "Quanto dura a bateria.",
+"de": "Wie lange der Akku hält.",
+"ru": "Сколько держит батарея.",
+"uk": "Скільки тримає батарея."
+},
+"e": "🔋",
+"c": "tech"
+},
+{
+"id": "b1-usb",
+"w": "USB",
+"ipa": "ˌju.ɛsˈbi",
+"pos": "n",
+"lvl": "B1",
+"def": "A common type of plug for computers.",
+"ex": "Connect it with a USB cable.",
+"m": {
+"tr": "USB",
+"es": "USB",
+"pt": "USB",
+"de": "USB",
+"ru": "USB",
+"uk": "USB"
+},
+"d": {
+"tr": "Bilgisayarlar için yaygın bir fiş türü.",
+"es": "Tipo común de conector.",
+"pt": "Tipo comum de conector.",
+"de": "Üblicher Anschluss.",
+"ru": "Распространённый разъём.",
+"uk": "Поширений роз'єм."
+},
+"e": "🔌",
+"c": "tech"
+},
+{
+"id": "b1-bluetooth",
+"w": "Bluetooth",
+"ipa": "ˈblu.tuθ",
+"pos": "n",
+"lvl": "B1",
+"def": "A way to connect devices without wires.",
+"ex": "Turn on Bluetooth to use the headphones.",
+"m": {
+"tr": "Bluetooth",
+"es": "Bluetooth",
+"pt": "Bluetooth",
+"de": "Bluetooth",
+"ru": "Bluetooth",
+"uk": "Bluetooth"
+},
+"d": {
+"tr": "Cihazları kablosuz bağlama yolu.",
+"es": "Forma de conectar sin cables.",
+"pt": "Forma de ligar sem cabos.",
+"de": "Verbindung ohne Kabel.",
+"ru": "Связь без проводов.",
+"uk": "Зв'язок без дротів."
+},
+"e": "📶",
+"c": "tech"
+},
+{
+"id": "b1-router",
+"w": "router",
+"ipa": "ˈraʊ.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A box that sends internet around a building.",
+"ex": "Restart the router if wifi is slow.",
+"m": {
+"tr": "modem (yönlendirici)",
+"es": "router (enrutador)",
+"pt": "router",
+"de": "Router",
+"ru": "роутер (маршрутизатор)",
+"uk": "роутер (маршрутизатор)"
+},
+"d": {
+"tr": "İnterneti binaya dağıtan kutu.",
+"es": "Aparato que reparte internet.",
+"pt": "Aparelho que distribui a internet.",
+"de": "Gerät für Internet im Haus.",
+"ru": "Устройство, раздающее интернет.",
+"uk": "Пристрій, що роздає інтернет."
+},
+"e": "📡",
+"c": "tech"
+},
+{
+"id": "b1-cloud-storage",
+"w": "cloud storage",
+"ipa": "ˈklaʊd ˌstɔr.ɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "Saving files on the internet, not on your device.",
+"ex": "My photos are in cloud storage.",
+"m": {
+"tr": "bulut depolama",
+"es": "almacenamiento en la nube",
+"pt": "armazenamento na nuvem",
+"de": "Cloud-Speicher",
+"ru": "облачное хранилище",
+"uk": "хмарне сховище"
+},
+"d": {
+"tr": "Dosyaları cihaz yerine internette saklama.",
+"es": "Guardar archivos en internet.",
+"pt": "Guardar ficheiros na internet.",
+"de": "Dateien online speichern.",
+"ru": "Хранение файлов в интернете.",
+"uk": "Зберігання файлів в інтернеті."
+},
+"e": "☁️",
+"c": "tech"
+},
+{
+"id": "b1-shortcut",
+"w": "shortcut",
+"ipa": "ˈʃɔrt.kʌt",
+"pos": "n",
+"lvl": "B1",
+"def": "A quick way to do something on a computer.",
+"ex": "Use a keyboard shortcut to save.",
+"m": {
+"tr": "kısayol",
+"es": "atajo",
+"pt": "atalho",
+"de": "Tastenkürzel (Verknüpfung)",
+"ru": "ярлык (сочетание клавиш)",
+"uk": "ярлик (комбінація клавіш)"
+},
+"d": {
+"tr": "Bilgisayarda bir şeyi hızlı yapma yolu.",
+"es": "Forma rápida de hacer algo.",
+"pt": "Forma rápida de fazer algo.",
+"de": "Schneller Weg am PC.",
+"ru": "Быстрый способ на компьютере.",
+"uk": "Швидкий спосіб на комп'ютері."
+},
+"e": "⌨️",
+"c": "tech"
+},
+{
+"id": "b1-copy-and-paste",
+"w": "copy and paste",
+"ipa": "ˌkɑp.i ən ˈpeɪst",
+"pos": "v",
+"lvl": "B1",
+"def": "To copy text and put it somewhere else.",
+"ex": "Copy and paste the link here.",
+"m": {
+"tr": "kopyala-yapıştır",
+"es": "copiar y pegar",
+"pt": "copiar e colar",
+"de": "kopieren und einfügen",
+"ru": "копировать и вставлять",
+"uk": "копіювати й вставляти"
+},
+"d": {
+"tr": "Metni kopyalayıp başka yere koymak.",
+"es": "Copiar un texto y ponerlo en otro sitio.",
+"pt": "Copiar um texto e pô-lo noutro sítio.",
+"de": "Text kopieren und einsetzen.",
+"ru": "Переносить текст в другое место.",
+"uk": "Переносити текст в інше місце."
+},
+"e": "📋",
+"c": "tech"
+},
+{
+"id": "b1-restart",
+"w": "restart",
+"ipa": "riˈstɑrt",
+"pos": "v",
+"lvl": "B1",
+"def": "To turn a computer off and on again.",
+"ex": "Restart your phone to fix it.",
+"m": {
+"tr": "yeniden başlatmak",
+"es": "reiniciar",
+"pt": "reiniciar",
+"de": "neu starten",
+"ru": "перезапускать",
+"uk": "перезапускати"
+},
+"d": {
+"tr": "Bilgisayarı kapatıp tekrar açmak.",
+"es": "Apagar y volver a encender.",
+"pt": "Desligar e voltar a ligar.",
+"de": "Aus- und wieder einschalten.",
+"ru": "Выключать и снова включать.",
+"uk": "Вимикати й знову вмикати."
+},
+"e": "🔁",
+"c": "tech"
+},
+{
+"id": "b1-shut-down",
+"w": "shut down",
+"ipa": "ˌʃʌt ˈdaʊn",
+"pos": "pv",
+"lvl": "B1",
+"def": "To turn a computer off.",
+"ex": "Shut down the laptop before you leave.",
+"m": {
+"tr": "kapatmak (bilgisayarı)",
+"es": "apagar (el ordenador)",
+"pt": "desligar (o computador)",
+"de": "herunterfahren",
+"ru": "выключать (компьютер)",
+"uk": "вимикати (комп'ютер)"
+},
+"d": {
+"tr": "Bilgisayarı kapatmak.",
+"es": "Apagar un ordenador.",
+"pt": "Desligar um computador.",
+"de": "Computer ausschalten.",
+"ru": "Отключать компьютер.",
+"uk": "Відключати комп'ютер."
+},
+"e": "⏻",
+"c": "tech"
+},
+{
+"id": "b1-error-message",
+"w": "error message",
+"ipa": "ˈɛr.ər ˌmɛs.ɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "A message saying something went wrong.",
+"ex": "I keep getting an error message.",
+"m": {
+"tr": "hata mesajı",
+"es": "mensaje de error",
+"pt": "mensagem de erro",
+"de": "Fehlermeldung",
+"ru": "сообщение об ошибке",
+"uk": "повідомлення про помилку"
+},
+"d": {
+"tr": "Bir şeyin ters gittiğini söyleyen mesaj.",
+"es": "Aviso de que algo falló.",
+"pt": "Aviso de que algo falhou.",
+"de": "Hinweis auf einen Fehler.",
+"ru": "Уведомление о сбое.",
+"uk": "Повідомлення про збій."
+},
+"e": "⚠️",
+"c": "tech"
+},
+{
+"id": "b1-notification",
+"w": "notification",
+"ipa": "ˌnoʊ.tə.fəˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A message that appears on your phone.",
+"ex": "Turn off notifications at night.",
+"m": {
+"tr": "bildirim",
+"es": "notificación",
+"pt": "notificação",
+"de": "Benachrichtigung",
+"ru": "уведомление",
+"uk": "сповіщення"
+},
+"d": {
+"tr": "Telefonunda beliren mesaj.",
+"es": "Aviso que aparece en el móvil.",
+"pt": "Aviso que aparece no telemóvel.",
+"de": "Hinweis auf dem Handy.",
+"ru": "Сообщение на экране телефона.",
+"uk": "Повідомлення на екрані телефону."
+},
+"e": "🔔",
+"c": "tech"
+},
+{
+"id": "b1-coding",
+"w": "coding",
+"ipa": "ˈkoʊ.dɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Writing instructions for computers.",
+"ex": "Kids can learn coding at school.",
+"m": {
+"tr": "kodlama",
+"es": "programación (código)",
+"pt": "codificação",
+"de": "Programmieren (Coding)",
+"ru": "программирование (кодинг)",
+"uk": "кодування"
+},
+"d": {
+"tr": "Bilgisayarlar için talimat yazma.",
+"es": "Escribir órdenes para ordenadores.",
+"pt": "Escrever ordens para computadores.",
+"de": "Befehle für Computer schreiben.",
+"ru": "Написание кода.",
+"uk": "Написання коду."
+},
+"e": "👩‍💻",
+"c": "tech"
+},
+{
+"id": "b1-developer",
+"w": "developer",
+"ipa": "dɪˈvɛl.ə.pər",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who makes software.",
+"ex": "She works as an app developer.",
+"m": {
+"tr": "yazılım geliştirici",
+"es": "desarrollador",
+"pt": "programador (desenvolvedor)",
+"de": "Entwickler",
+"ru": "разработчик",
+"uk": "розробник"
+},
+"d": {
+"tr": "Yazılım yapan kişi.",
+"es": "Persona que crea programas.",
+"pt": "Pessoa que cria programas.",
+"de": "Wer Software macht.",
+"ru": "Тот, кто создаёт программы.",
+"uk": "Той, хто створює програми."
+},
+"e": "🧑‍💻",
+"c": "tech"
+},
+{
+"id": "b1-search-engine",
+"w": "search engine",
+"ipa": "ˈsɜrtʃ ˌɛn.dʒɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A website that finds information online.",
+"ex": "Type the question into a search engine.",
+"m": {
+"tr": "arama motoru",
+"es": "buscador",
+"pt": "motor de busca",
+"de": "Suchmaschine",
+"ru": "поисковая система",
+"uk": "пошукова система"
+},
+"d": {
+"tr": "İnternette bilgi bulan site.",
+"es": "Web que busca información.",
+"pt": "Site que procura informação.",
+"de": "Seite zum Suchen.",
+"ru": "Сайт для поиска.",
+"uk": "Сайт для пошуку."
+},
+"e": "🔍",
+"c": "tech"
+},
+{
+"id": "b1-homepage",
+"w": "homepage",
+"ipa": "ˈhoʊm.peɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "The main page of a website.",
+"ex": "Go back to the homepage.",
+"m": {
+"tr": "ana sayfa",
+"es": "página principal",
+"pt": "página inicial",
+"de": "Startseite",
+"ru": "главная страница",
+"uk": "головна сторінка"
+},
+"d": {
+"tr": "Bir web sitesinin ana sayfası.",
+"es": "Página principal de una web.",
+"pt": "Página principal de um site.",
+"de": "Erste Seite einer Website.",
+"ru": "Первая страница сайта.",
+"uk": "Перша сторінка сайту."
+},
+"e": "🏠",
+"c": "tech"
+},
+{
+"id": "b1-tab",
+"w": "tab",
+"ipa": "tæb",
+"pos": "n",
+"lvl": "B1",
+"def": "A page in a browser, or a key on the keyboard.",
+"ex": "I have too many tabs open.",
+"m": {
+"tr": "sekme",
+"es": "pestaña",
+"pt": "separador (aba)",
+"de": "Tab (Registerkarte)",
+"ru": "вкладка",
+"uk": "вкладка"
+},
+"d": {
+"tr": "Tarayıcıda bir sayfa ya da klavye tuşu.",
+"es": "Página del navegador.",
+"pt": "Página do navegador.",
+"de": "Seite im Browser.",
+"ru": "Страница в браузере.",
+"uk": "Сторінка в браузері."
+},
+"e": "🗂️",
+"c": "tech"
+},
+{
+"id": "b1-toolbar",
+"w": "toolbar",
+"ipa": "ˈtul.bɑr",
+"pos": "n",
+"lvl": "B1",
+"def": "A row of buttons at the top of a program.",
+"ex": "Click the icon in the toolbar.",
+"m": {
+"tr": "araç çubuğu",
+"es": "barra de herramientas",
+"pt": "barra de ferramentas",
+"de": "Symbolleiste",
+"ru": "панель инструментов",
+"uk": "панель інструментів"
+},
+"d": {
+"tr": "Programın üstündeki düğme sırası.",
+"es": "Fila de botones arriba.",
+"pt": "Fila de botões em cima.",
+"de": "Knopfleiste oben.",
+"ru": "Ряд кнопок сверху.",
+"uk": "Ряд кнопок угорі."
+},
+"e": "🧰",
+"c": "tech"
+},
+{
+"id": "b1-pixel",
+"w": "pixel",
+"ipa": "ˈpɪk.səl",
+"pos": "n",
+"lvl": "B1",
+"def": "One tiny dot on a screen.",
+"ex": "The photo is 1000 pixels wide.",
+"m": {
+"tr": "piksel",
+"es": "píxel",
+"pt": "píxel",
+"de": "Pixel",
+"ru": "пиксель",
+"uk": "піксель"
+},
+"d": {
+"tr": "Ekrandaki küçük bir nokta.",
+"es": "Punto diminuto de la pantalla.",
+"pt": "Ponto minúsculo do ecrã.",
+"de": "Winziger Bildpunkt.",
+"ru": "Крошечная точка экрана.",
+"uk": "Крихітна точка екрана."
+},
+"e": "🟦",
+"c": "tech"
+},
+{
+"id": "b1-flash-drive",
+"w": "flash drive",
+"ipa": "ˈflæʃ draɪv",
+"pos": "n",
+"lvl": "B1",
+"def": "A small stick that stores files.",
+"ex": "Save the file on a flash drive.",
+"m": {
+"tr": "USB bellek",
+"es": "memoria USB (pendrive)",
+"pt": "pen drive",
+"de": "USB-Stick",
+"ru": "флешка",
+"uk": "флешка"
+},
+"d": {
+"tr": "Dosya saklayan küçük çubuk.",
+"es": "Barra pequeña para guardar archivos.",
+"pt": "Pequena pen para guardar ficheiros.",
+"de": "Kleiner Datenstick.",
+"ru": "Маленький накопитель.",
+"uk": "Маленький накопичувач."
+},
+"e": "💾",
+"c": "tech"
+},
+{
+"id": "b1-memory-card",
+"w": "memory card",
+"ipa": "ˈmɛm.ə.ri kɑrd",
+"pos": "n",
+"lvl": "B1",
+"def": "A small card that stores photos and files.",
+"ex": "The camera's memory card is full.",
+"m": {
+"tr": "hafıza kartı",
+"es": "tarjeta de memoria",
+"pt": "cartão de memória",
+"de": "Speicherkarte",
+"ru": "карта памяти",
+"uk": "картка пам'яті"
+},
+"d": {
+"tr": "Fotoğraf ve dosya saklayan küçük kart.",
+"es": "Tarjeta para guardar fotos.",
+"pt": "Cartão para guardar fotos.",
+"de": "Karte für Fotos.",
+"ru": "Карта для фото.",
+"uk": "Картка для фото."
+},
+"e": "🎴",
+"c": "tech"
+},
+{
+"id": "b1-it-support",
+"w": "IT support",
+"ipa": "ˌaɪˈti səˈpɔrt",
+"pos": "n",
+"lvl": "B1",
+"def": "People who help with computer problems at work.",
+"ex": "Call IT support about the printer.",
+"m": {
+"tr": "bilgi işlem desteği",
+"es": "soporte informático",
+"pt": "apoio informático",
+"de": "IT-Support",
+"ru": "IT-поддержка",
+"uk": "IT-підтримка"
+},
+"d": {
+"tr": "İşte bilgisayar sorunlarına yardım edenler.",
+"es": "Equipo que ayuda con ordenadores.",
+"pt": "Equipa que ajuda com computadores.",
+"de": "Hilfe bei PC-Problemen.",
+"ru": "Помощь с компьютерами на работе.",
+"uk": "Допомога з комп'ютерами на роботі."
+},
+"e": "🛠️",
+"c": "tech"
+},
+{
+"id": "b1-user-account",
+"w": "user account",
+"ipa": "ˈju.zər əˌkaʊnt",
+"pos": "n",
+"lvl": "B1",
+"def": "Your personal space in a system or app.",
+"ex": "Create a user account to continue.",
+"m": {
+"tr": "kullanıcı hesabı",
+"es": "cuenta de usuario",
+"pt": "conta de utilizador",
+"de": "Benutzerkonto",
+"ru": "учётная запись",
+"uk": "обліковий запис"
+},
+"d": {
+"tr": "Bir sistemde ya da uygulamada kişisel alanın.",
+"es": "Tu espacio personal en un sistema.",
+"pt": "O teu espaço pessoal num sistema.",
+"de": "Persönlicher Bereich im System.",
+"ru": "Личное место в системе.",
+"uk": "Особисте місце в системі."
+},
+"e": "👤",
+"c": "tech"
+},
+{
+"id": "b1-login-details",
+"w": "login details",
+"ipa": "ˈlɔɡ.ɪn ˈdi.teɪlz",
+"pos": "n",
+"lvl": "B1",
+"def": "Your username and password.",
+"ex": "Don't share your login details.",
+"m": {
+"tr": "giriş bilgileri",
+"es": "datos de acceso",
+"pt": "dados de acesso",
+"de": "Zugangsdaten",
+"ru": "данные для входа",
+"uk": "дані для входу"
+},
+"d": {
+"tr": "Kullanıcı adın ve şifren.",
+"es": "Tu usuario y contraseña.",
+"pt": "O teu utilizador e senha.",
+"de": "Name und Passwort.",
+"ru": "Логин и пароль.",
+"uk": "Логін і пароль."
+},
+"e": "🔑",
+"c": "tech"
+},
+{
+"id": "b1-verification-code",
+"w": "verification code",
+"ipa": "ˌvɛr.ə.fəˈkeɪ.ʃən koʊd",
+"pos": "n",
+"lvl": "B1",
+"def": "A number sent to prove it is you.",
+"ex": "Enter the verification code from the text.",
+"m": {
+"tr": "doğrulama kodu",
+"es": "código de verificación",
+"pt": "código de verificação",
+"de": "Bestätigungscode",
+"ru": "код подтверждения",
+"uk": "код підтвердження"
+},
+"d": {
+"tr": "Sen olduğunu kanıtlamak için gönderilen sayı.",
+"es": "Número para comprobar que eres tú.",
+"pt": "Número para provar que és tu.",
+"de": "Zahl als Nachweis.",
+"ru": "Число для проверки личности.",
+"uk": "Число для перевірки особи."
+},
+"e": "🔢",
+"c": "tech"
+},
+{
+"id": "b1-qr-code",
+"w": "QR code",
+"ipa": "ˌkjuˈɑr koʊd",
+"pos": "n",
+"lvl": "B1",
+"def": "A square pattern your phone camera can read.",
+"ex": "Scan the QR code to see the menu.",
+"m": {
+"tr": "QR kod",
+"es": "código QR",
+"pt": "código QR",
+"de": "QR-Code",
+"ru": "QR-код",
+"uk": "QR-код"
+},
+"d": {
+"tr": "Telefon kamerasının okuyabildiği kare desen.",
+"es": "Cuadro que lee la cámara del móvil.",
+"pt": "Quadrado que a câmara lê.",
+"de": "Quadrat für die Kamera.",
+"ru": "Квадрат для камеры телефона.",
+"uk": "Квадрат для камери телефону."
+},
+"e": "🔳",
+"c": "tech"
+},
+{
+"id": "b1-barcode",
+"w": "barcode",
+"ipa": "ˈbɑr.koʊd",
+"pos": "n",
+"lvl": "B1",
+"def": "Black lines on products that a machine reads.",
+"ex": "The cashier scanned the barcode.",
+"m": {
+"tr": "barkod",
+"es": "código de barras",
+"pt": "código de barras",
+"de": "Strichcode",
+"ru": "штрихкод",
+"uk": "штрихкод"
+},
+"d": {
+"tr": "Ürünlerde makinenin okuduğu siyah çizgiler.",
+"es": "Líneas negras que lee una máquina.",
+"pt": "Linhas pretas que uma máquina lê.",
+"de": "Linien auf Waren.",
+"ru": "Чёрные линии на товаре.",
+"uk": "Чорні лінії на товарі."
+},
+"e": "🏷️",
+"c": "tech"
+},
+{
+"id": "b1-offline",
+"w": "offline",
+"ipa": "ˌɔfˈlaɪn",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not connected to the internet.",
+"ex": "You can watch it offline.",
+"m": {
+"tr": "çevrimdışı",
+"es": "sin conexión",
+"pt": "offline (sem ligação)",
+"de": "offline",
+"ru": "офлайн",
+"uk": "офлайн"
+},
+"d": {
+"tr": "İnternete bağlı olmayan.",
+"es": "Sin internet.",
+"pt": "Sem internet.",
+"de": "Ohne Internet.",
+"ru": "Без интернета.",
+"uk": "Без інтернету."
+},
+"e": "📴",
+"c": "tech"
+},
+{
+"id": "b1-wireless",
+"w": "wireless",
+"ipa": "ˈwaɪr.ləs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Working without wires.",
+"ex": "I bought wireless headphones.",
+"m": {
+"tr": "kablosuz",
+"es": "inalámbrico",
+"pt": "sem fios",
+"de": "kabellos",
+"ru": "беспроводной",
+"uk": "бездротовий"
+},
+"d": {
+"tr": "Kablo olmadan çalışan.",
+"es": "Que funciona sin cables.",
+"pt": "Que funciona sem fios.",
+"de": "Ohne Kabel.",
+"ru": "Без проводов.",
+"uk": "Без дротів."
+},
+"e": "📶",
+"c": "tech"
+},
+{
+"id": "b1-hotspot",
+"w": "hotspot",
+"ipa": "ˈhɑt.spɑt",
+"pos": "n",
+"lvl": "B1",
+"def": "A place or phone that shares internet.",
+"ex": "Use your phone as a hotspot.",
+"m": {
+"tr": "erişim noktası",
+"es": "punto de acceso (zona wifi)",
+"pt": "ponto de acesso",
+"de": "Hotspot",
+"ru": "точка доступа",
+"uk": "точка доступу"
+},
+"d": {
+"tr": "İnternet paylaşan yer ya da telefon.",
+"es": "Lugar o móvil que comparte internet.",
+"pt": "Sítio ou telemóvel que partilha internet.",
+"de": "Teilt Internet.",
+"ru": "Раздаёт интернет.",
+"uk": "Роздає інтернет."
+},
+"e": "📡",
+"c": "tech"
+},
+{
+"id": "b1-smartwatch",
+"w": "smartwatch",
+"ipa": "ˈsmɑrt.wɑtʃ",
+"pos": "n",
+"lvl": "B1",
+"def": "A watch that works like a small computer.",
+"ex": "My smartwatch counts my steps.",
+"m": {
+"tr": "akıllı saat",
+"es": "reloj inteligente",
+"pt": "relógio inteligente",
+"de": "Smartwatch",
+"ru": "умные часы",
+"uk": "розумний годинник"
+},
+"d": {
+"tr": "Küçük bilgisayar gibi çalışan saat.",
+"es": "Reloj que funciona como ordenador.",
+"pt": "Relógio que funciona como computador.",
+"de": "Uhr wie ein Computer.",
+"ru": "Часы-компьютер.",
+"uk": "Годинник-комп'ютер."
+},
+"e": "⌚",
+"c": "tech"
+},
+{
+"id": "b1-headset",
+"w": "headset",
+"ipa": "ˈhɛd.sɛt",
+"pos": "n",
+"lvl": "B1",
+"def": "Headphones with a microphone.",
+"ex": "Wear a headset for online calls.",
+"m": {
+"tr": "kulaklık (mikrofonlu)",
+"es": "auriculares con micrófono",
+"pt": "auscultadores com microfone",
+"de": "Headset",
+"ru": "гарнитура",
+"uk": "гарнітура"
+},
+"d": {
+"tr": "Mikrofonlu kulaklık.",
+"es": "Cascos con micrófono.",
+"pt": "Fones de ouvido para falar e ouvir.",
+"de": "Kopfhörer mit Mikrofon.",
+"ru": "Наушники с микрофоном.",
+"uk": "Навушники з мікрофоном."
+},
+"e": "🎧",
+"c": "tech"
+},
+{
+"id": "b1-screen-sharing",
+"w": "screen sharing",
+"ipa": "ˈskrin ˌʃɛr.ɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "Showing your screen to others online.",
+"ex": "Turn on screen sharing in the meeting.",
+"m": {
+"tr": "ekran paylaşımı",
+"es": "compartir pantalla",
+"pt": "partilha de ecrã",
+"de": "Bildschirmfreigabe",
+"ru": "демонстрация экрана",
+"uk": "демонстрація екрана"
+},
+"d": {
+"tr": "Ekranını internette başkalarına gösterme.",
+"es": "Mostrar tu pantalla en línea.",
+"pt": "Mostrar o teu ecrã online.",
+"de": "Bildschirm online zeigen.",
+"ru": "Показ экрана другим.",
+"uk": "Показ екрана іншим."
+},
+"e": "🖥️",
+"c": "tech"
 }
 ]

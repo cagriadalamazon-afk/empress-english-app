@@ -161,6 +161,8 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
          license, publicTransport, bank, townServices, atSchool, support, onlineSafety, college
     // Business English
     case bizMeetings, bizEmails, bizPresentations, bizMarketing, bizSales, bizManagement, bizFinance, bizNegotiation
+    // Professional English (specialist vocabulary)
+    case medical, legal, tech
 
     var section: WordSection {
         switch self {
@@ -170,6 +172,8 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .bizMeetings, .bizEmails, .bizPresentations, .bizMarketing, .bizSales, .bizManagement, .bizFinance,
              .bizNegotiation:
             return .business
+        case .medical, .legal, .tech:
+            return .professional
         default:
             return .topics
         }
@@ -236,6 +240,9 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
         case .bizManagement: "👔"
         case .bizFinance: "💹"
         case .bizNegotiation: "⚖️"
+        case .medical: "🩻"
+        case .legal: "⚖️"
+        case .tech: "💻"
         }
     }
 
@@ -245,7 +252,7 @@ enum WordCategory: String, CaseIterable, Identifiable, Sendable {
 
 /// The four main parts of the word list.
 enum WordSection: String, CaseIterable, Identifiable, Sendable {
-    case topics, everyday, business
+    case topics, everyday, business, professional
 
     var id: String { rawValue }
     var emoji: String {
@@ -253,6 +260,7 @@ enum WordSection: String, CaseIterable, Identifiable, Sendable {
         case .topics: "🗂️"
         case .everyday: "🏙️"
         case .business: "💼"
+        case .professional: "🧑‍⚕️"
         }
     }
     var key: String { "section.\(rawValue)" }
@@ -265,6 +273,7 @@ enum WordSection: String, CaseIterable, Identifiable, Sendable {
         case .topics: word.category.section == .topics
         case .everyday: word.category.section == .everyday
         case .business: word.category.section == .business
+        case .professional: word.category.section == .professional
         }
     }
 }

@@ -33,7 +33,9 @@
 "cat.home" = "Minha casa";
 "cat.ideas" = "Ideias e abstratos";
 "cat.jobs" = "Profissões";
+"cat.legal" = "Direito";
 "cat.license" = "Tirar a carteira de motorista";
+"cat.medical" = "Medicina";
 "cat.nature" = "Natureza";
 "cat.numbers" = "Números";
 "cat.onlineSafety" = "Segurança online";
@@ -48,6 +50,7 @@
 "cat.shopping" = "Compras e dinheiro";
 "cat.sports" = "Esportes";
 "cat.support" = "Apoio e serviços";
+"cat.tech" = "Informática";
 "cat.thinking" = "Pensamento e opinião";
 "cat.time" = "Tempo e frequência";
 "cat.townServices" = "Serviços da cidade";
@@ -168,6 +171,7 @@
 "section.emptyLevel" = "Ainda não há palavras neste nível. Tente outro nível.";
 "section.everyday" = "Inglês do dia a dia";
 "section.phrasal" = "Phrasal verbs";
+"section.professional" = "Profissional";
 "section.topics" = "Temas";
 "settings.about" = "Sobre";
 "settings.autoPlay" = "Ler as palavras em voz alta";

@@ -46978,5 +46978,2813 @@
 },
 "e": "🔍",
 "c": "support"
+},
+{
+"id": "b2-anesthetic",
+"w": "anesthetic",
+"ipa": "ˌæn.əsˈθɛt.ɪk",
+"pos": "n",
+"lvl": "B2",
+"def": "A drug that stops you feeling pain.",
+"ex": "The dentist gave me an anesthetic.",
+"m": {
+"tr": "anestezik (uyuşturucu ilaç)",
+"es": "anestésico",
+"pt": "anestésico",
+"de": "Betäubungsmittel",
+"ru": "обезболивающее (анестетик)",
+"uk": "знеболювальне (анестетик)"
+},
+"d": {
+"tr": "Acı hissetmeni engelleyen ilaç.",
+"es": "Medicamento que quita el dolor.",
+"pt": "Medicamento que tira a dor.",
+"de": "Mittel gegen Schmerzgefühl.",
+"ru": "Средство против боли.",
+"uk": "Засіб проти болю."
+},
+"e": "😴",
+"c": "medical"
+},
+{
+"id": "b2-artery",
+"w": "artery",
+"ipa": "ˈɑr.tə.ri",
+"pos": "n",
+"lvl": "B2",
+"def": "A tube that carries blood from the heart.",
+"ex": "The artery was blocked.",
+"m": {
+"tr": "atardamar",
+"es": "arteria",
+"pt": "artéria",
+"de": "Arterie",
+"ru": "артерия",
+"uk": "артерія"
+},
+"d": {
+"tr": "Kanı kalpten taşıyan damar.",
+"es": "Tubo que lleva sangre desde el corazón.",
+"pt": "Tubo que leva sangue desde o coração.",
+"de": "Gefäß vom Herzen.",
+"ru": "Сосуд от сердца.",
+"uk": "Судина від серця."
+},
+"e": "🫀",
+"c": "medical"
+},
+{
+"id": "b2-diabetes",
+"w": "diabetes",
+"ipa": "ˌdaɪ.əˈbi.tiz",
+"pos": "n",
+"lvl": "B2",
+"def": "An illness where the body cannot control sugar.",
+"ex": "He has type 2 diabetes.",
+"m": {
+"tr": "şeker hastalığı (diyabet)",
+"es": "diabetes",
+"pt": "diabetes",
+"de": "Diabetes",
+"ru": "диабет",
+"uk": "діабет"
+},
+"d": {
+"tr": "Vücudun şekeri kontrol edemediği hastalık.",
+"es": "Enfermedad del azúcar en la sangre.",
+"pt": "Doença do açúcar no sangue.",
+"de": "Zuckerkrankheit.",
+"ru": "Болезнь сахара в крови.",
+"uk": "Хвороба цукру в крові."
+},
+"e": "🩸",
+"c": "medical"
+},
+{
+"id": "b2-cholesterol",
+"w": "cholesterol",
+"ipa": "kəˈlɛs.tə.rɔl",
+"pos": "n",
+"lvl": "B2",
+"def": "A fat in your blood.",
+"ex": "High cholesterol is bad for the heart.",
+"m": {
+"tr": "kolesterol",
+"es": "colesterol",
+"pt": "colesterol",
+"de": "Cholesterin",
+"ru": "холестерин",
+"uk": "холестерин"
+},
+"d": {
+"tr": "Kanındaki bir yağ.",
+"es": "Grasa en la sangre.",
+"pt": "Gordura no sangue.",
+"de": "Fett im Blut.",
+"ru": "Жир в крови.",
+"uk": "Жир у крові."
+},
+"e": "🍳",
+"c": "medical"
+},
+{
+"id": "b2-insulin",
+"w": "insulin",
+"ipa": "ˈɪn.sə.lɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A hormone that controls blood sugar.",
+"ex": "She takes insulin every day.",
+"m": {
+"tr": "insülin",
+"es": "insulina",
+"pt": "insulina",
+"de": "Insulin",
+"ru": "инсулин",
+"uk": "інсулін"
+},
+"d": {
+"tr": "Kan şekerini kontrol eden hormon.",
+"es": "Hormona que controla el azúcar.",
+"pt": "Hormona que controla o açúcar.",
+"de": "Hormon für Blutzucker.",
+"ru": "Гормон, регулирующий сахар.",
+"uk": "Гормон, що регулює цукор."
+},
+"e": "💉",
+"c": "medical"
+},
+{
+"id": "b2-inflammation",
+"w": "inflammation",
+"ipa": "ˌɪn.fləˈmeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Red, hot swelling in a part of the body.",
+"ex": "Ice reduces inflammation.",
+"m": {
+"tr": "iltihap",
+"es": "inflamación",
+"pt": "inflamação",
+"de": "Entzündung",
+"ru": "воспаление",
+"uk": "запалення"
+},
+"d": {
+"tr": "Vücutta kırmızı, sıcak şişlik.",
+"es": "Hinchazón roja y caliente.",
+"pt": "Inchaço vermelho e quente.",
+"de": "Rote, heiße Schwellung.",
+"ru": "Красный горячий отёк.",
+"uk": "Червоний гарячий набряк."
+},
+"e": "🔥",
+"c": "medical"
+},
+{
+"id": "b2-concussion",
+"w": "concussion",
+"ipa": "kənˈkʌʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A brain injury from a hit on the head.",
+"ex": "He got a concussion playing football.",
+"m": {
+"tr": "beyin sarsıntısı",
+"es": "conmoción cerebral",
+"pt": "concussão",
+"de": "Gehirnerschütterung",
+"ru": "сотрясение мозга",
+"uk": "струс мозку"
+},
+"d": {
+"tr": "Başa darbeden gelen beyin yaralanması.",
+"es": "Lesión del cerebro por un golpe.",
+"pt": "Lesão do cérebro por uma pancada.",
+"de": "Hirnverletzung durch Schlag.",
+"ru": "Травма мозга от удара.",
+"uk": "Травма мозку від удару."
+},
+"e": "🤕",
+"c": "medical"
+},
+{
+"id": "b2-allergen",
+"w": "allergen",
+"ipa": "ˈæl.ər.dʒən",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that causes an allergy.",
+"ex": "Peanuts are a common allergen.",
+"m": {
+"tr": "alerjen",
+"es": "alérgeno",
+"pt": "alergénio",
+"de": "Allergen",
+"ru": "аллерген",
+"uk": "алерген"
+},
+"d": {
+"tr": "Alerjiye yol açan şey.",
+"es": "Algo que causa alergia.",
+"pt": "Algo que causa alergia.",
+"de": "Löst Allergie aus.",
+"ru": "Вызывает аллергию.",
+"uk": "Викликає алергію."
+},
+"e": "🌼",
+"c": "medical"
+},
+{
+"id": "b2-pneumonia",
+"w": "pneumonia",
+"ipa": "nuˈmoʊn.jə",
+"pos": "n",
+"lvl": "B2",
+"def": "A serious infection of the lungs.",
+"ex": "She was in hospital with pneumonia.",
+"m": {
+"tr": "zatürre",
+"es": "neumonía",
+"pt": "pneumonia",
+"de": "Lungenentzündung",
+"ru": "пневмония",
+"uk": "пневмонія"
+},
+"d": {
+"tr": "Akciğerlerin ciddi enfeksiyonu.",
+"es": "Infección grave de los pulmones.",
+"pt": "Infeção grave dos pulmões.",
+"de": "Schwere Lungeninfektion.",
+"ru": "Тяжёлое воспаление лёгких.",
+"uk": "Тяжке запалення легень."
+},
+"e": "🫁",
+"c": "medical"
+},
+{
+"id": "b2-bronchitis",
+"w": "bronchitis",
+"ipa": "brɑŋˈkaɪ.tɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "An illness of the tubes going to the lungs.",
+"ex": "Bronchitis makes you cough a lot.",
+"m": {
+"tr": "bronşit",
+"es": "bronquitis",
+"pt": "bronquite",
+"de": "Bronchitis",
+"ru": "бронхит",
+"uk": "бронхіт"
+},
+"d": {
+"tr": "Akciğere giden tüplerin hastalığı.",
+"es": "Enfermedad de los bronquios.",
+"pt": "Doença dos brônquios.",
+"de": "Krankheit der Bronchien.",
+"ru": "Болезнь бронхов.",
+"uk": "Хвороба бронхів."
+},
+"e": "😷",
+"c": "medical"
+},
+{
+"id": "b2-mri-scan",
+"w": "MRI scan",
+"ipa": "ˌɛm.ɑrˈaɪ skæn",
+"pos": "n",
+"lvl": "B2",
+"def": "A scan that uses magnets to see inside the body.",
+"ex": "The MRI scan showed no damage.",
+"m": {
+"tr": "MR (manyetik rezonans)",
+"es": "resonancia magnética",
+"pt": "ressonância magnética",
+"de": "MRT (Kernspin)",
+"ru": "МРТ",
+"uk": "МРТ"
+},
+"d": {
+"tr": "Vücudun içini mıknatısla gösteren tarama.",
+"es": "Prueba con imanes para ver dentro.",
+"pt": "Exame com ímanes para ver dentro.",
+"de": "Bild mit Magneten.",
+"ru": "Снимок с помощью магнитов.",
+"uk": "Знімок за допомогою магнітів."
+},
+"e": "🧲",
+"c": "medical"
+},
+{
+"id": "b2-biopsy",
+"w": "biopsy",
+"ipa": "ˈbaɪ.ɑp.si",
+"pos": "n",
+"lvl": "B2",
+"def": "Taking a small piece of tissue to test.",
+"ex": "The doctor ordered a biopsy.",
+"m": {
+"tr": "biyopsi",
+"es": "biopsia",
+"pt": "biópsia",
+"de": "Biopsie",
+"ru": "биопсия",
+"uk": "біопсія"
+},
+"d": {
+"tr": "Test için küçük doku parçası alma.",
+"es": "Tomar un trozo de tejido para analizar.",
+"pt": "Retirar um pedaço de tecido para analisar.",
+"de": "Gewebeprobe.",
+"ru": "Взятие ткани для анализа.",
+"uk": "Взяття тканини для аналізу."
+},
+"e": "🔬",
+"c": "medical"
+},
+{
+"id": "b2-tumor",
+"w": "tumor",
+"ipa": "ˈtu.mər",
+"pos": "n",
+"lvl": "B2",
+"def": "A lump of cells that grows in the body.",
+"ex": "The tumor was small.",
+"m": {
+"tr": "tümör",
+"es": "tumor",
+"pt": "tumor",
+"de": "Tumor",
+"ru": "опухоль",
+"uk": "пухлина"
+},
+"d": {
+"tr": "Vücutta büyüyen hücre kitlesi.",
+"es": "Bulto de células que crece.",
+"pt": "Massa de células que cresce.",
+"de": "Wucherung im Körper.",
+"ru": "Разрастание клеток.",
+"uk": "Розростання клітин."
+},
+"e": "🎗️",
+"c": "medical"
+},
+{
+"id": "b2-transplant",
+"w": "transplant",
+"ipa": "ˈtræns.plænt",
+"pos": "n",
+"lvl": "B2",
+"def": "Moving an organ from one person to another.",
+"ex": "She needs a heart transplant.",
+"m": {
+"tr": "nakil (organ)",
+"es": "trasplante",
+"pt": "transplante",
+"de": "Transplantation",
+"ru": "пересадка (трансплантация)",
+"uk": "пересадка (трансплантація)"
+},
+"d": {
+"tr": "Bir organı bir kişiden diğerine taşıma.",
+"es": "Pasar un órgano a otra persona.",
+"pt": "Passar um órgão a outra pessoa.",
+"de": "Organverpflanzung.",
+"ru": "Перенос органа.",
+"uk": "Перенесення органа."
+},
+"e": "🫀",
+"c": "medical"
+},
+{
+"id": "b2-organ-donor",
+"w": "organ donor",
+"ipa": "ˈɔr.ɡən ˌdoʊ.nər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who gives an organ after death or while alive.",
+"ex": "I'm registered as an organ donor.",
+"m": {
+"tr": "organ bağışçısı",
+"es": "donante de órganos",
+"pt": "dador de órgãos",
+"de": "Organspender",
+"ru": "донор органов",
+"uk": "донор органів"
+},
+"d": {
+"tr": "Organını bağışlayan kişi.",
+"es": "Persona que dona un órgano.",
+"pt": "Pessoa que doa um órgão.",
+"de": "Wer ein Organ spendet.",
+"ru": "Тот, кто отдаёт орган.",
+"uk": "Той, хто віддає орган."
+},
+"e": "💚",
+"c": "medical"
+},
+{
+"id": "b2-intensive-care",
+"w": "intensive care",
+"ipa": "ɪnˌtɛn.sɪv ˈkɛr",
+"pos": "n",
+"lvl": "B2",
+"def": "A hospital unit for very ill patients.",
+"ex": "He is in intensive care.",
+"m": {
+"tr": "yoğun bakım",
+"es": "cuidados intensivos",
+"pt": "cuidados intensivos",
+"de": "Intensivstation",
+"ru": "реанимация (интенсивная терапия)",
+"uk": "реанімація (інтенсивна терапія)"
+},
+"d": {
+"tr": "Çok hasta kişiler için hastane bölümü.",
+"es": "Unidad para pacientes muy graves.",
+"pt": "Unidade para doentes muito graves.",
+"de": "Station für Schwerkranke.",
+"ru": "Отделение для тяжёлых больных.",
+"uk": "Відділення для тяжкохворих."
+},
+"e": "🏥",
+"c": "medical"
+},
+{
+"id": "b2-scalpel",
+"w": "scalpel",
+"ipa": "ˈskæl.pəl",
+"pos": "n",
+"lvl": "B2",
+"def": "A small sharp knife used by surgeons.",
+"ex": "The surgeon picked up the scalpel.",
+"m": {
+"tr": "neşter",
+"es": "bisturí",
+"pt": "bisturi",
+"de": "Skalpell",
+"ru": "скальпель",
+"uk": "скальпель"
+},
+"d": {
+"tr": "Cerrahların kullandığı küçük keskin bıçak.",
+"es": "Cuchillo pequeño de cirujano.",
+"pt": "Faca pequena de cirurgião.",
+"de": "Kleines Chirurgenmesser.",
+"ru": "Хирургический нож.",
+"uk": "Хірургічний ніж."
+},
+"e": "🔪",
+"c": "medical"
+},
+{
+"id": "b2-iv-drip",
+"w": "IV drip",
+"ipa": "ˌaɪˈvi drɪp",
+"pos": "n",
+"lvl": "B2",
+"def": "A tube that puts liquid into a vein.",
+"ex": "She was put on an IV drip.",
+"m": {
+"tr": "serum (damar yolu)",
+"es": "suero (gotero)",
+"pt": "soro (gota a gota)",
+"de": "Infusion (Tropf)",
+"ru": "капельница",
+"uk": "крапельниця"
+},
+"d": {
+"tr": "Damara sıvı veren tüp.",
+"es": "Tubo que mete líquido en la vena.",
+"pt": "Tubo que põe líquido na veia.",
+"de": "Schlauch in die Vene.",
+"ru": "Трубка с жидкостью в вену.",
+"uk": "Трубка з рідиною у вену."
+},
+"e": "💧",
+"c": "medical"
+},
+{
+"id": "b2-sterile",
+"w": "sterile",
+"ipa": "ˈstɛr.əl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Completely clean, with no germs.",
+"ex": "Use a sterile bandage.",
+"m": {
+"tr": "steril",
+"es": "estéril",
+"pt": "estéril",
+"de": "steril",
+"ru": "стерильный",
+"uk": "стерильний"
+},
+"d": {
+"tr": "Tamamen temiz, mikropsuz.",
+"es": "Limpio y sin gérmenes.",
+"pt": "Limpo e sem germes.",
+"de": "Keimfrei.",
+"ru": "Без микробов.",
+"uk": "Без мікробів."
+},
+"e": "🧤",
+"c": "medical"
+},
+{
+"id": "b2-epidemic",
+"w": "epidemic",
+"ipa": "ˌɛp.ɪˈdɛm.ɪk",
+"pos": "n",
+"lvl": "B2",
+"def": "A disease that spreads to many people quickly.",
+"ex": "There was a flu epidemic.",
+"m": {
+"tr": "salgın",
+"es": "epidemia",
+"pt": "epidemia",
+"de": "Epidemie",
+"ru": "эпидемия",
+"uk": "епідемія"
+},
+"d": {
+"tr": "Çok kişiye hızla yayılan hastalık.",
+"es": "Enfermedad que se extiende rápido.",
+"pt": "Doença que se espalha rápido.",
+"de": "Schnell verbreitete Krankheit.",
+"ru": "Быстро распространяющаяся болезнь.",
+"uk": "Хвороба, що швидко поширюється."
+},
+"e": "📈",
+"c": "medical"
+},
+{
+"id": "b2-antibody",
+"w": "antibody",
+"ipa": "ˈæn.tɪˌbɑd.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A substance the body makes to fight germs.",
+"ex": "Each antibody fights one germ.",
+"m": {
+"tr": "antikor",
+"es": "anticuerpo",
+"pt": "anticorpo",
+"de": "Antikörper",
+"ru": "антитело",
+"uk": "антитіло"
+},
+"d": {
+"tr": "Vücudun mikroplarla savaşmak için ürettiği madde.",
+"es": "Sustancia del cuerpo contra gérmenes.",
+"pt": "Substância do corpo contra germes.",
+"de": "Abwehrstoff des Körpers.",
+"ru": "Защитное вещество тела.",
+"uk": "Захисна речовина тіла."
+},
+"e": "🛡️",
+"c": "medical"
+},
+{
+"id": "b2-genetic",
+"w": "genetic",
+"ipa": "dʒəˈnɛt.ɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "About genes passed from parents.",
+"ex": "It's a genetic condition.",
+"m": {
+"tr": "genetik",
+"es": "genético",
+"pt": "genético",
+"de": "genetisch",
+"ru": "генетический",
+"uk": "генетичний"
+},
+"d": {
+"tr": "Ebeveynlerden geçen genlerle ilgili.",
+"es": "Relacionado con los genes.",
+"pt": "Relacionado com os genes.",
+"de": "Die Gene betreffend.",
+"ru": "Связанный с генами.",
+"uk": "Пов'язаний з генами."
+},
+"e": "🧬",
+"c": "medical"
+},
+{
+"id": "b2-hereditary",
+"w": "hereditary",
+"ipa": "həˈrɛd.ə.tɛr.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Passed from parents to children.",
+"ex": "Is the disease hereditary?",
+"m": {
+"tr": "kalıtsal",
+"es": "hereditario",
+"pt": "hereditário",
+"de": "erblich",
+"ru": "наследственный",
+"uk": "спадковий"
+},
+"d": {
+"tr": "Ebeveynden çocuğa geçen.",
+"es": "Que pasa de padres a hijos.",
+"pt": "Que passa de pais para filhos.",
+"de": "Von Eltern vererbt.",
+"ru": "Передающийся от родителей.",
+"uk": "Що передається від батьків."
+},
+"e": "👪",
+"c": "medical"
+},
+{
+"id": "b2-chronic-illness",
+"w": "chronic illness",
+"ipa": "ˌkrɑn.ɪk ˈɪl.nəs",
+"pos": "n",
+"lvl": "B2",
+"def": "An illness that lasts a long time.",
+"ex": "She lives with a chronic illness.",
+"m": {
+"tr": "kronik hastalık",
+"es": "enfermedad crónica",
+"pt": "doença crónica",
+"de": "chronische Krankheit",
+"ru": "хроническое заболевание",
+"uk": "хронічна хвороба"
+},
+"d": {
+"tr": "Uzun süren hastalık.",
+"es": "Enfermedad que dura mucho.",
+"pt": "Doença que dura muito.",
+"de": "Lange Krankheit.",
+"ru": "Долгая болезнь.",
+"uk": "Тривала хвороба."
+},
+"e": "⏳",
+"c": "medical"
+},
+{
+"id": "b2-prognosis",
+"w": "prognosis",
+"ipa": "prɑɡˈnoʊ.sɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "A doctor's opinion about how an illness will develop.",
+"ex": "The prognosis is good.",
+"m": {
+"tr": "prognoz (seyir tahmini)",
+"es": "pronóstico",
+"pt": "prognóstico",
+"de": "Prognose",
+"ru": "прогноз (болезни)",
+"uk": "прогноз (хвороби)"
+},
+"d": {
+"tr": "Hastalığın nasıl gelişeceğine dair doktor görüşü.",
+"es": "Opinión médica sobre la evolución.",
+"pt": "Opinião médica sobre a evolução.",
+"de": "Ärztliche Vorhersage.",
+"ru": "Мнение врача о течении.",
+"uk": "Думка лікаря про перебіг."
+},
+"e": "🔮",
+"c": "medical"
+},
+{
+"id": "b2-diagnose",
+"w": "diagnose",
+"ipa": "ˌdaɪ.əɡˈnoʊs",
+"pos": "v",
+"lvl": "B2",
+"def": "To find out what illness someone has.",
+"ex": "The doctor diagnosed flu.",
+"m": {
+"tr": "teşhis koymak",
+"es": "diagnosticar",
+"pt": "diagnosticar",
+"de": "diagnostizieren",
+"ru": "ставить диагноз",
+"uk": "ставити діагноз"
+},
+"d": {
+"tr": "Birinin hangi hastalığı olduğunu bulmak.",
+"es": "Saber qué enfermedad tiene alguien.",
+"pt": "Saber que doença alguém tem.",
+"de": "Krankheit feststellen.",
+"ru": "Определять болезнь.",
+"uk": "Визначати хворобу."
+},
+"e": "🩺",
+"c": "medical"
+},
+{
+"id": "b2-remission",
+"w": "remission",
+"ipa": "rɪˈmɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A time when an illness gets better.",
+"ex": "Her illness is in remission.",
+"m": {
+"tr": "remisyon (hafifleme)",
+"es": "remisión",
+"pt": "remissão",
+"de": "Remission (Rückgang)",
+"ru": "ремиссия",
+"uk": "ремісія"
+},
+"d": {
+"tr": "Hastalığın iyileştiği dönem.",
+"es": "Periodo en que mejora una enfermedad.",
+"pt": "Período em que melhora uma doença.",
+"de": "Zeit der Besserung.",
+"ru": "Период улучшения.",
+"uk": "Період покращення."
+},
+"e": "🌤️",
+"c": "medical"
+},
+{
+"id": "b2-clinical-trial",
+"w": "clinical trial",
+"ipa": "ˈklɪn.ɪ.kəl ˈtraɪ.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "A test of a new medicine on people.",
+"ex": "He joined a clinical trial.",
+"m": {
+"tr": "klinik deney",
+"es": "ensayo clínico",
+"pt": "ensaio clínico",
+"de": "klinische Studie",
+"ru": "клиническое испытание",
+"uk": "клінічне випробування"
+},
+"d": {
+"tr": "Yeni bir ilacın insanlarda denenmesi.",
+"es": "Prueba de un fármaco en personas.",
+"pt": "Teste de um fármaco em pessoas.",
+"de": "Test neuer Medizin.",
+"ru": "Проверка нового лекарства.",
+"uk": "Перевірка нових ліків."
+},
+"e": "🧪",
+"c": "medical"
+},
+{
+"id": "b2-placebo",
+"w": "placebo",
+"ipa": "pləˈsi.boʊ",
+"pos": "n",
+"lvl": "B2",
+"def": "A fake pill used in tests.",
+"ex": "Half the group got a placebo.",
+"m": {
+"tr": "plasebo",
+"es": "placebo",
+"pt": "placebo",
+"de": "Placebo",
+"ru": "плацебо",
+"uk": "плацебо"
+},
+"d": {
+"tr": "Testlerde kullanılan sahte hap.",
+"es": "Pastilla falsa para pruebas.",
+"pt": "Comprimido falso para testes.",
+"de": "Scheinmedikament.",
+"ru": "Ложная таблетка.",
+"uk": "Несправжня пігулка."
+},
+"e": "💊",
+"c": "medical"
+},
+{
+"id": "b2-generic-drug",
+"w": "generic drug",
+"ipa": "dʒəˌnɛr.ɪk ˈdrʌɡ",
+"pos": "n",
+"lvl": "B2",
+"def": "A cheaper copy of a brand medicine.",
+"ex": "Ask for the generic drug.",
+"m": {
+"tr": "eşdeğer ilaç (jenerik)",
+"es": "medicamento genérico",
+"pt": "medicamento genérico",
+"de": "Generikum",
+"ru": "дженерик",
+"uk": "дженерик"
+},
+"d": {
+"tr": "Markalı ilacın daha ucuz kopyası.",
+"es": "Copia barata de un fármaco.",
+"pt": "Cópia barata de um fármaco.",
+"de": "Billigere Medikamentenkopie.",
+"ru": "Дешёвая копия лекарства.",
+"uk": "Дешева копія ліків."
+},
+"e": "💊",
+"c": "medical"
+},
+{
+"id": "b2-vaccinate",
+"w": "vaccinate",
+"ipa": "ˈvæk.sə.neɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To give someone a vaccine.",
+"ex": "Have your children been vaccinated?",
+"m": {
+"tr": "aşılamak",
+"es": "vacunar",
+"pt": "vacinar",
+"de": "impfen",
+"ru": "прививать",
+"uk": "щепити"
+},
+"d": {
+"tr": "Birine aşı yapmak.",
+"es": "Poner una vacuna.",
+"pt": "Dar uma vacina.",
+"de": "Eine Impfung geben.",
+"ru": "Делать прививку.",
+"uk": "Робити щеплення."
+},
+"e": "💉",
+"c": "medical"
+},
+{
+"id": "b2-hormone",
+"w": "hormone",
+"ipa": "ˈhɔr.moʊn",
+"pos": "n",
+"lvl": "B2",
+"def": "A chemical in the body that controls growth or mood.",
+"ex": "Stress hormones affect sleep.",
+"m": {
+"tr": "hormon",
+"es": "hormona",
+"pt": "hormona",
+"de": "Hormon",
+"ru": "гормон",
+"uk": "гормон"
+},
+"d": {
+"tr": "Büyümeyi ya da ruh hâlini kontrol eden kimyasal.",
+"es": "Sustancia que controla el cuerpo.",
+"pt": "Substância que controla o corpo.",
+"de": "Botenstoff im Körper.",
+"ru": "Вещество-регулятор в теле.",
+"uk": "Речовина-регулятор у тілі."
+},
+"e": "⚗️",
+"c": "medical"
+},
+{
+"id": "b2-metabolism",
+"w": "metabolism",
+"ipa": "məˈtæb.ə.lɪz.əm",
+"pos": "n",
+"lvl": "B2",
+"def": "How your body uses food for energy.",
+"ex": "Exercise speeds up your metabolism.",
+"m": {
+"tr": "metabolizma",
+"es": "metabolismo",
+"pt": "metabolismo",
+"de": "Stoffwechsel",
+"ru": "обмен веществ",
+"uk": "обмін речовин"
+},
+"d": {
+"tr": "Vücudunun yiyeceği enerjiye çevirme şekli.",
+"es": "Cómo el cuerpo usa la comida.",
+"pt": "Como o corpo usa a comida.",
+"de": "Wie der Körper Energie gewinnt.",
+"ru": "Как тело получает энергию.",
+"uk": "Як тіло отримує енергію."
+},
+"e": "🔥",
+"c": "medical"
+},
+{
+"id": "b2-pediatrician",
+"w": "pediatrician",
+"ipa": "ˌpi.di.əˈtrɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A doctor for children.",
+"ex": "Take the baby to the pediatrician.",
+"m": {
+"tr": "çocuk doktoru",
+"es": "pediatra",
+"pt": "pediatra",
+"de": "Kinderarzt",
+"ru": "педиатр",
+"uk": "педіатр"
+},
+"d": {
+"tr": "Çocukların sağlığıyla ilgilenen hekim.",
+"es": "Médico de niños.",
+"pt": "Médico de crianças.",
+"de": "Arzt für Kinder.",
+"ru": "Детский врач.",
+"uk": "Дитячий лікар."
+},
+"e": "👶",
+"c": "medical"
+},
+{
+"id": "b2-dermatologist",
+"w": "dermatologist",
+"ipa": "ˌdɜr.məˈtɑl.ə.dʒɪst",
+"pos": "n",
+"lvl": "B2",
+"def": "A doctor for skin problems.",
+"ex": "See a dermatologist about the rash.",
+"m": {
+"tr": "cildiye uzmanı (dermatolog)",
+"es": "dermatólogo",
+"pt": "dermatologista",
+"de": "Hautarzt",
+"ru": "дерматолог",
+"uk": "дерматолог"
+},
+"d": {
+"tr": "Cilt sorunları doktoru.",
+"es": "Médico de la piel.",
+"pt": "Médico da pele.",
+"de": "Arzt für die Haut.",
+"ru": "Врач по коже.",
+"uk": "Лікар зі шкіри."
+},
+"e": "🧴",
+"c": "medical"
+},
+{
+"id": "b2-plaintiff",
+"w": "plaintiff",
+"ipa": "ˈpleɪn.tɪf",
+"pos": "n",
+"lvl": "B2",
+"def": "The person who starts a case in court.",
+"ex": "The plaintiff asked for money.",
+"m": {
+"tr": "davacı",
+"es": "demandante",
+"pt": "queixoso (autor)",
+"de": "Kläger",
+"ru": "истец",
+"uk": "позивач"
+},
+"d": {
+"tr": "Mahkemede dava açan kişi.",
+"es": "Persona que inicia un pleito.",
+"pt": "Pessoa que inicia um processo.",
+"de": "Wer eine Klage einreicht.",
+"ru": "Тот, кто подаёт иск.",
+"uk": "Той, хто подає позов."
+},
+"e": "🙋",
+"c": "legal"
+},
+{
+"id": "b2-prosecute",
+"w": "prosecute",
+"ipa": "ˈprɑs.ɪ.kjut",
+"pos": "v",
+"lvl": "B2",
+"def": "To officially accuse someone of a crime in court.",
+"ex": "Shoplifters will be prosecuted.",
+"m": {
+"tr": "kovuşturmak (yargılamak)",
+"es": "procesar",
+"pt": "processar (criminalmente)",
+"de": "strafrechtlich verfolgen",
+"ru": "преследовать в суде",
+"uk": "переслідувати в суді"
+},
+"d": {
+"tr": "Birini mahkemede resmen suçlamak.",
+"es": "Acusar formalmente en un juicio.",
+"pt": "Acusar formalmente em tribunal.",
+"de": "Vor Gericht anklagen.",
+"ru": "Официально обвинять в суде.",
+"uk": "Офіційно обвинувачувати в суді."
+},
+"e": "📂",
+"c": "legal"
+},
+{
+"id": "b2-defense",
+"w": "defense",
+"ipa": "dɪˈfɛns",
+"pos": "n",
+"lvl": "B2",
+"def": "The side in a trial that speaks for the accused.",
+"ex": "The defense called a witness.",
+"m": {
+"tr": "savunma",
+"es": "defensa",
+"pt": "defesa",
+"de": "Verteidigung",
+"ru": "защита",
+"uk": "захист"
+},
+"d": {
+"tr": "Duruşmada sanık adına konuşan taraf.",
+"es": "Parte que habla por el acusado.",
+"pt": "Parte que fala pelo acusado.",
+"de": "Seite des Angeklagten.",
+"ru": "Сторона обвиняемого.",
+"uk": "Сторона обвинуваченого."
+},
+"e": "🛡️",
+"c": "legal"
+},
+{
+"id": "b2-solicitor",
+"w": "solicitor",
+"ipa": "səˈlɪs.ɪ.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A lawyer who gives advice and prepares papers (UK).",
+"ex": "My solicitor checked the contract.",
+"m": {
+"tr": "avukat (İngiltere)",
+"es": "abogado (Reino Unido)",
+"pt": "solicitador",
+"de": "Rechtsanwalt (UK)",
+"ru": "солиситор (адвокат)",
+"uk": "соліситор (адвокат)"
+},
+"d": {
+"tr": "Tavsiye veren ve belge hazırlayan avukat.",
+"es": "Abogado que asesora y prepara papeles.",
+"pt": "Advogado que aconselha e prepara papéis.",
+"de": "Anwalt für Beratung.",
+"ru": "Юрист-консультант в Британии.",
+"uk": "Юрист-консультант у Британії."
+},
+"e": "📋",
+"c": "legal"
+},
+{
+"id": "b2-lawsuit",
+"w": "lawsuit",
+"ipa": "ˈlɔ.sut",
+"pos": "n",
+"lvl": "B2",
+"def": "A case taken to court by a person or company.",
+"ex": "They filed a lawsuit.",
+"m": {
+"tr": "dava",
+"es": "demanda (pleito)",
+"pt": "ação judicial",
+"de": "Klage",
+"ru": "судебный иск",
+"uk": "судовий позов"
+},
+"d": {
+"tr": "Bir kişi ya da şirketin mahkemeye götürdüğü dava.",
+"es": "Caso llevado a juicio.",
+"pt": "Caso levado a tribunal.",
+"de": "Fall vor Gericht.",
+"ru": "Дело в суде.",
+"uk": "Справа в суді."
+},
+"e": "📑",
+"c": "legal"
+},
+{
+"id": "b2-testify",
+"w": "testify",
+"ipa": "ˈtɛs.tə.faɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To tell what you know in court.",
+"ex": "She agreed to testify.",
+"m": {
+"tr": "tanıklık etmek",
+"es": "testificar",
+"pt": "testemunhar",
+"de": "aussagen",
+"ru": "давать показания",
+"uk": "свідчити"
+},
+"d": {
+"tr": "Mahkemede bildiklerini anlatmak.",
+"es": "Contar lo que sabes en un juicio.",
+"pt": "Contar o que sabes em tribunal.",
+"de": "Vor Gericht aussagen.",
+"ru": "Рассказывать в суде.",
+"uk": "Розповідати в суді."
+},
+"e": "🗣️",
+"c": "legal"
+},
+{
+"id": "b2-testimony",
+"w": "testimony",
+"ipa": "ˈtɛs.tə.moʊ.ni",
+"pos": "n",
+"lvl": "B2",
+"def": "What a witness says in court.",
+"ex": "His testimony helped the case.",
+"m": {
+"tr": "ifade (tanıklık)",
+"es": "testimonio",
+"pt": "testemunho",
+"de": "Zeugenaussage (vor Gericht)",
+"ru": "свидетельские показания",
+"uk": "свідчення"
+},
+"d": {
+"tr": "Tanığın mahkemede söyledikleri.",
+"es": "Lo que dice un testigo.",
+"pt": "O que diz uma testemunha.",
+"de": "Was ein Zeuge sagt.",
+"ru": "Слова свидетеля в суде.",
+"uk": "Слова свідка в суді."
+},
+"e": "📢",
+"c": "legal"
+},
+{
+"id": "b2-convict",
+"w": "convict",
+"ipa": "kənˈvɪkt",
+"pos": "v",
+"lvl": "B2",
+"def": "To decide officially that someone is guilty.",
+"ex": "He was convicted of theft.",
+"m": {
+"tr": "mahkûm etmek",
+"es": "declarar culpable",
+"pt": "declarar culpado",
+"de": "schuldig sprechen",
+"ru": "осуждать (признавать виновным)",
+"uk": "визнавати винним"
+},
+"d": {
+"tr": "Birinin suçlu olduğuna resmen karar vermek.",
+"es": "Decidir en un juicio que alguien hizo el delito.",
+"pt": "Decidir em tribunal que alguém cometeu o crime.",
+"de": "Vor Gericht die Schuld feststellen.",
+"ru": "Признавать виновным.",
+"uk": "Встановлювати в суді, що людина винна."
+},
+"e": "🔨",
+"c": "legal"
+},
+{
+"id": "b2-conviction",
+"w": "conviction",
+"ipa": "kənˈvɪk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A decision that someone is guilty.",
+"ex": "He has two convictions for speeding.",
+"m": {
+"tr": "mahkûmiyet",
+"es": "condena",
+"pt": "condenação",
+"de": "Verurteilung",
+"ru": "судимость (обвинительный приговор)",
+"uk": "вирок (засудження)"
+},
+"d": {
+"tr": "Birinin suçlu olduğu kararı.",
+"es": "Decisión de que alguien es culpable.",
+"pt": "Decisão de que alguém é culpado.",
+"de": "Schuldspruch.",
+"ru": "Признание вины.",
+"uk": "Визнання вини."
+},
+"e": "📛",
+"c": "legal"
+},
+{
+"id": "b2-acquit",
+"w": "acquit",
+"ipa": "əˈkwɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To decide officially that someone is not guilty.",
+"ex": "The jury acquitted her.",
+"m": {
+"tr": "beraat ettirmek",
+"es": "absolver",
+"pt": "absolver",
+"de": "freisprechen",
+"ru": "оправдывать (в суде)",
+"uk": "виправдовувати (в суді)"
+},
+"d": {
+"tr": "Birinin suçsuz olduğuna resmen karar vermek.",
+"es": "Declarar inocente.",
+"pt": "Declarar inocente.",
+"de": "Nicht schuldig sprechen.",
+"ru": "Признавать невиновным.",
+"uk": "Визнавати невинним."
+},
+"e": "🕊️",
+"c": "legal"
+},
+{
+"id": "b2-bail",
+"w": "bail",
+"ipa": "beɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "Money paid so an accused person can leave jail before trial.",
+"ex": "He was released on bail.",
+"m": {
+"tr": "kefalet",
+"es": "fianza",
+"pt": "fiança",
+"de": "Kaution",
+"ru": "залог",
+"uk": "застава"
+},
+"d": {
+"tr": "Sanığın duruşmadan önce çıkması için ödenen para.",
+"es": "Dinero para salir antes del juicio.",
+"pt": "Dinheiro para sair antes do julgamento.",
+"de": "Geld für Freilassung.",
+"ru": "Деньги за освобождение до суда.",
+"uk": "Гроші за звільнення до суду."
+},
+"e": "💵",
+"c": "legal"
+},
+{
+"id": "b2-parole",
+"w": "parole",
+"ipa": "pəˈroʊl",
+"pos": "n",
+"lvl": "B2",
+"def": "Leaving prison early with rules to follow.",
+"ex": "He was released on parole.",
+"m": {
+"tr": "şartlı tahliye",
+"es": "libertad condicional",
+"pt": "liberdade condicional",
+"de": "Bewährung (vorzeitige Entlassung)",
+"ru": "условно-досрочное освобождение",
+"uk": "умовно-дострокове звільнення"
+},
+"d": {
+"tr": "Kurallara uyarak cezaevinden erken çıkma.",
+"es": "Salir antes de la cárcel con reglas.",
+"pt": "Sair mais cedo da prisão com regras.",
+"de": "Frühere Entlassung mit Auflagen.",
+"ru": "Ранний выход с условиями.",
+"uk": "Ранній вихід з умовами."
+},
+"e": "🚪",
+"c": "legal"
+},
+{
+"id": "b2-custody",
+"w": "custody",
+"ipa": "ˈkʌs.tə.di",
+"pos": "n",
+"lvl": "B2",
+"def": "The right to look after a child, or being kept by police.",
+"ex": "She got custody of the children.",
+"m": {
+"tr": "velayet, gözaltı",
+"es": "custodia",
+"pt": "guarda (custódia)",
+"de": "Sorgerecht (Haft)",
+"ru": "опека, содержание под стражей",
+"uk": "опіка, утримання під вартою"
+},
+"d": {
+"tr": "Çocuğa bakma hakkı ya da polis gözetimi.",
+"es": "Derecho a cuidar a un hijo o detención.",
+"pt": "Direito a cuidar de um filho ou detenção.",
+"de": "Sorgerecht oder Haft.",
+"ru": "Право опеки или арест.",
+"uk": "Право опіки або арешт."
+},
+"e": "👨‍👧",
+"c": "legal"
+},
+{
+"id": "b2-forgery",
+"w": "forgery",
+"ipa": "ˈfɔr.dʒə.ri",
+"pos": "n",
+"lvl": "B2",
+"def": "Making a false copy to trick people.",
+"ex": "The painting was a forgery.",
+"m": {
+"tr": "sahtecilik",
+"es": "falsificación",
+"pt": "falsificação",
+"de": "Fälschung",
+"ru": "подделка",
+"uk": "підробка"
+},
+"d": {
+"tr": "İnsanları kandırmak için sahte kopya yapma.",
+"es": "Hacer una copia falsa.",
+"pt": "Fazer uma cópia falsa.",
+"de": "Gefälschte Kopie.",
+"ru": "Ложная копия.",
+"uk": "Фальшива копія."
+},
+"e": "🖋️",
+"c": "legal"
+},
+{
+"id": "b2-bribery",
+"w": "bribery",
+"ipa": "ˈbraɪ.bər.i",
+"pos": "n",
+"lvl": "B2",
+"def": "Giving money to someone so they do something dishonest.",
+"ex": "He was charged with bribery.",
+"m": {
+"tr": "rüşvet",
+"es": "soborno",
+"pt": "suborno",
+"de": "Bestechung",
+"ru": "взяточничество",
+"uk": "хабарництво"
+},
+"d": {
+"tr": "Biri dürüst olmayan bir şey yapsın diye para verme.",
+"es": "Dar dinero para algo deshonesto.",
+"pt": "Dar dinheiro para algo desonesto.",
+"de": "Geld für Unredliches.",
+"ru": "Деньги за нечестное дело.",
+"uk": "Гроші за нечесну справу."
+},
+"e": "💸",
+"c": "legal"
+},
+{
+"id": "b2-assault",
+"w": "assault",
+"ipa": "əˈsɔlt",
+"pos": "n",
+"lvl": "B2",
+"def": "A crime of attacking someone.",
+"ex": "He was arrested for assault.",
+"m": {
+"tr": "darp (saldırı)",
+"es": "agresión",
+"pt": "agressão",
+"de": "Körperverletzung",
+"ru": "нападение",
+"uk": "напад"
+},
+"d": {
+"tr": "Birine saldırma suçu.",
+"es": "Delito de atacar a alguien.",
+"pt": "Crime de atacar alguém.",
+"de": "Angriff auf jemanden.",
+"ru": "Преступление нападения.",
+"uk": "Злочин нападу."
+},
+"e": "🥊",
+"c": "legal"
+},
+{
+"id": "b2-perjury",
+"w": "perjury",
+"ipa": "ˈpɜr.dʒər.i",
+"pos": "n",
+"lvl": "B2",
+"def": "Lying in court after promising to tell the truth.",
+"ex": "She was accused of perjury.",
+"m": {
+"tr": "yalan tanıklık",
+"es": "perjurio",
+"pt": "perjúrio",
+"de": "Meineid",
+"ru": "лжесвидетельство",
+"uk": "лжесвідчення"
+},
+"d": {
+"tr": "Doğruyu söyleme sözü verdikten sonra mahkemede yalan söyleme.",
+"es": "Mentir en un juicio bajo juramento.",
+"pt": "Mentir em tribunal sob juramento.",
+"de": "Lügen unter Eid.",
+"ru": "Ложь в суде под присягой.",
+"uk": "Брехня в суді під присягою."
+},
+"e": "🤥",
+"c": "legal"
+},
+{
+"id": "b2-defamation",
+"w": "defamation",
+"ipa": "ˌdɛf.əˈmeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Saying false things that hurt someone's reputation.",
+"ex": "He sued for defamation.",
+"m": {
+"tr": "iftira (karalama)",
+"es": "difamación",
+"pt": "difamação",
+"de": "Verleumdung",
+"ru": "клевета",
+"uk": "наклеп"
+},
+"d": {
+"tr": "Birinin itibarını zedeleyen yalanlar söyleme.",
+"es": "Decir mentiras que dañan la fama.",
+"pt": "Dizer mentiras que danificam a reputação.",
+"de": "Ruf schädigende Lügen.",
+"ru": "Ложь, вредящая репутации.",
+"uk": "Брехня, що шкодить репутації."
+},
+"e": "🗯️",
+"c": "legal"
+},
+{
+"id": "b2-patent",
+"w": "patent",
+"ipa": "ˈpæt.ənt",
+"pos": "n",
+"lvl": "B2",
+"def": "The legal right to be the only one to make an invention.",
+"ex": "They have a patent on the design.",
+"m": {
+"tr": "patent",
+"es": "patente",
+"pt": "patente",
+"de": "Patent",
+"ru": "патент",
+"uk": "патент"
+},
+"d": {
+"tr": "Bir icadı tek başına yapma hakkı.",
+"es": "Derecho exclusivo sobre un invento.",
+"pt": "Direito exclusivo sobre uma invenção.",
+"de": "Recht auf eine Erfindung.",
+"ru": "Исключительное право на изобретение.",
+"uk": "Виключне право на винахід."
+},
+"e": "💡",
+"c": "legal"
+},
+{
+"id": "b2-trademark",
+"w": "trademark",
+"ipa": "ˈtreɪd.mɑrk",
+"pos": "n",
+"lvl": "B2",
+"def": "A name or symbol that belongs to a company.",
+"ex": "The logo is a registered trademark.",
+"m": {
+"tr": "ticari marka",
+"es": "marca registrada",
+"pt": "marca registada",
+"de": "Markenzeichen",
+"ru": "товарный знак",
+"uk": "торговельна марка"
+},
+"d": {
+"tr": "Bir şirkete ait isim ya da sembol.",
+"es": "Nombre o símbolo de una empresa.",
+"pt": "Nome ou símbolo de uma empresa.",
+"de": "Name oder Zeichen einer Firma.",
+"ru": "Название или знак компании.",
+"uk": "Назва або знак компанії."
+},
+"e": "™️",
+"c": "legal"
+},
+{
+"id": "b2-intellectual-property",
+"w": "intellectual property",
+"ipa": "ˌɪn.təˈlɛk.tʃu.əl ˈprɑp.ər.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Ideas and designs that belong to someone by law.",
+"ex": "Protect your intellectual property.",
+"m": {
+"tr": "fikrî mülkiyet",
+"es": "propiedad intelectual",
+"pt": "propriedade intelectual",
+"de": "geistiges Eigentum",
+"ru": "интеллектуальная собственность",
+"uk": "інтелектуальна власність"
+},
+"d": {
+"tr": "Kanunen birine ait fikir ve tasarımlar.",
+"es": "Ideas que te pertenecen por ley.",
+"pt": "Ideias que te pertencem por lei.",
+"de": "Geschützte Ideen.",
+"ru": "Идеи, охраняемые законом.",
+"uk": "Ідеї, що охороняються законом."
+},
+"e": "🧠",
+"c": "legal"
+},
+{
+"id": "b2-executor",
+"w": "executor",
+"ipa": "ɪɡˈzɛk.jə.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "The person who carries out what a will says.",
+"ex": "Her brother is the executor of her will.",
+"m": {
+"tr": "vasiyet yürütücüsü",
+"es": "albacea",
+"pt": "testamenteiro",
+"de": "Testamentsvollstrecker",
+"ru": "душеприказчик",
+"uk": "виконавець заповіту"
+},
+"d": {
+"tr": "Vasiyetnamenin söylediklerini yerine getiren kişi.",
+"es": "Quien cumple un testamento.",
+"pt": "Quem cumpre um testamento.",
+"de": "Wer das Testament umsetzt.",
+"ru": "Исполнитель воли в завещании.",
+"uk": "Виконавець волі в заповіті."
+},
+"e": "📜",
+"c": "legal"
+},
+{
+"id": "b2-liable",
+"w": "liable",
+"ipa": "ˈlaɪ.ə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Legally responsible.",
+"ex": "The company is liable for the damage.",
+"m": {
+"tr": "sorumlu (yasal olarak)",
+"es": "responsable (legalmente)",
+"pt": "responsável (legalmente)",
+"de": "haftbar",
+"ru": "несущий ответственность",
+"uk": "відповідальний (за законом)"
+},
+"d": {
+"tr": "Kanunen sorumlu.",
+"es": "Responsable ante la ley.",
+"pt": "Responsável perante a lei.",
+"de": "Rechtlich verantwortlich.",
+"ru": "Ответственный по закону.",
+"uk": "Відповідальний за законом."
+},
+"e": "⚠️",
+"c": "legal"
+},
+{
+"id": "b2-negligence",
+"w": "negligence",
+"ipa": "ˈnɛɡ.lɪ.dʒəns",
+"pos": "n",
+"lvl": "B2",
+"def": "Not taking enough care, causing harm.",
+"ex": "The accident was caused by negligence.",
+"m": {
+"tr": "ihmal",
+"es": "negligencia",
+"pt": "negligência",
+"de": "Fahrlässigkeit",
+"ru": "халатность",
+"uk": "недбалість"
+},
+"d": {
+"tr": "Yeterli özen göstermeyip zarara yol açma.",
+"es": "Falta de cuidado que causa daño.",
+"pt": "Falta de cuidado que causa dano.",
+"de": "Fehlende Sorgfalt.",
+"ru": "Небрежность, причинившая вред.",
+"uk": "Недбалість, що завдала шкоди."
+},
+"e": "🙈",
+"c": "legal"
+},
+{
+"id": "b2-out-of-court",
+"w": "out of court",
+"ipa": "ˌaʊt əv ˈkɔrt",
+"pos": "adv",
+"lvl": "B2",
+"def": "Without going to a trial.",
+"ex": "They settled out of court.",
+"m": {
+"tr": "mahkeme dışında",
+"es": "extrajudicialmente",
+"pt": "fora do tribunal",
+"de": "außergerichtlich",
+"ru": "во внесудебном порядке",
+"uk": "у позасудовому порядку"
+},
+"d": {
+"tr": "Duruşmaya gitmeden.",
+"es": "Sin ir a juicio.",
+"pt": "Sem ir a tribunal.",
+"de": "Ohne Gerichtsverfahren.",
+"ru": "Без суда.",
+"uk": "Без суду."
+},
+"e": "🤝",
+"c": "legal"
+},
+{
+"id": "b2-mediator",
+"w": "mediator",
+"ipa": "ˈmi.di.eɪ.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who helps two sides agree.",
+"ex": "A mediator helped them reach a deal.",
+"m": {
+"tr": "arabulucu",
+"es": "mediador",
+"pt": "mediador",
+"de": "Mediator (Schlichter)",
+"ru": "медиатор (посредник)",
+"uk": "медіатор (посередник)"
+},
+"d": {
+"tr": "İki tarafın anlaşmasına yardım eden kişi.",
+"es": "Persona que ayuda a llegar a un acuerdo.",
+"pt": "Pessoa que ajuda a chegar a um acordo.",
+"de": "Wer bei Einigung hilft.",
+"ru": "Тот, кто помогает договориться.",
+"uk": "Той, хто допомагає домовитися."
+},
+"e": "🕊️",
+"c": "legal"
+},
+{
+"id": "b2-felony",
+"w": "felony",
+"ipa": "ˈfɛl.ə.ni",
+"pos": "n",
+"lvl": "B2",
+"def": "A serious crime (US).",
+"ex": "Robbery is a felony.",
+"m": {
+"tr": "ağır suç",
+"es": "delito grave",
+"pt": "crime grave",
+"de": "Verbrechen (schwer)",
+"ru": "тяжкое преступление",
+"uk": "тяжкий злочин"
+},
+"d": {
+"tr": "Ciddi bir suç.",
+"es": "Delito muy serio.",
+"pt": "Crime muito sério.",
+"de": "Schwere Straftat.",
+"ru": "Серьёзное преступление.",
+"uk": "Серйозний злочин."
+},
+"e": "🚔",
+"c": "legal"
+},
+{
+"id": "b2-statute",
+"w": "statute",
+"ipa": "ˈstætʃ.ut",
+"pos": "n",
+"lvl": "B2",
+"def": "A written law.",
+"ex": "The statute was passed in 1990.",
+"m": {
+"tr": "kanun (yazılı yasa)",
+"es": "estatuto (ley)",
+"pt": "estatuto (lei)",
+"de": "Gesetz (Satzung)",
+"ru": "закон (статут)",
+"uk": "закон (статут)"
+},
+"d": {
+"tr": "Yazılı bir kanun.",
+"es": "Ley escrita.",
+"pt": "Lei escrita.",
+"de": "Geschriebenes Gesetz.",
+"ru": "Письменный закон.",
+"uk": "Писаний закон."
+},
+"e": "📕",
+"c": "legal"
+},
+{
+"id": "b2-constitution",
+"w": "constitution",
+"ipa": "ˌkɑn.stəˈtu.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "The basic laws of a country.",
+"ex": "The constitution protects free speech.",
+"m": {
+"tr": "anayasa",
+"es": "constitución",
+"pt": "constituição",
+"de": "Verfassung",
+"ru": "конституция",
+"uk": "конституція"
+},
+"d": {
+"tr": "Bir ülkenin temel kanunları.",
+"es": "Leyes básicas de un país.",
+"pt": "Leis básicas de um país.",
+"de": "Grundgesetz eines Landes.",
+"ru": "Основной закон страны.",
+"uk": "Основний закон країни."
+},
+"e": "📜",
+"c": "legal"
+},
+{
+"id": "b2-amendment",
+"w": "amendment",
+"ipa": "əˈmɛnd.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A change to a law or document.",
+"ex": "They voted on the amendment.",
+"m": {
+"tr": "değişiklik (yasada)",
+"es": "enmienda",
+"pt": "emenda",
+"de": "Änderung (Zusatzartikel)",
+"ru": "поправка",
+"uk": "поправка"
+},
+"d": {
+"tr": "Bir kanun ya da belgede değişiklik.",
+"es": "Cambio en una ley.",
+"pt": "Mudança numa lei.",
+"de": "Änderung eines Gesetzes.",
+"ru": "Изменение в законе.",
+"uk": "Зміна в законі."
+},
+"e": "✏️",
+"c": "legal"
+},
+{
+"id": "b2-jurisdiction",
+"w": "jurisdiction",
+"ipa": "ˌdʒʊr.ɪsˈdɪk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "The power or area where a court can decide.",
+"ex": "This case is outside our jurisdiction.",
+"m": {
+"tr": "yargı yetkisi",
+"es": "jurisdicción",
+"pt": "jurisdição",
+"de": "Zuständigkeit (Gerichtsbarkeit)",
+"ru": "юрисдикция",
+"uk": "юрисдикція"
+},
+"d": {
+"tr": "Bir mahkemenin karar verebildiği alan.",
+"es": "Zona donde un tribunal decide.",
+"pt": "Zona onde um tribunal decide.",
+"de": "Bereich eines Gerichts.",
+"ru": "Область власти суда.",
+"uk": "Сфера повноважень суду."
+},
+"e": "🗺️",
+"c": "legal"
+},
+{
+"id": "b2-prosecution",
+"w": "prosecution",
+"ipa": "ˌprɑs.ɪˈkju.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "The side in a trial that says someone is guilty.",
+"ex": "The prosecution has strong evidence.",
+"m": {
+"tr": "iddia makamı (savcılık)",
+"es": "acusación (fiscalía)",
+"pt": "acusação (Ministério Público)",
+"de": "Anklage (Staatsanwaltschaft)",
+"ru": "обвинение (сторона)",
+"uk": "обвинувачення (сторона)"
+},
+"d": {
+"tr": "Duruşmada birinin suçlu olduğunu söyleyen taraf.",
+"es": "Parte que acusa en un juicio.",
+"pt": "Parte que acusa num julgamento.",
+"de": "Seite der Anklage.",
+"ru": "Сторона, обвиняющая в суде.",
+"uk": "Сторона, що обвинувачує в суді."
+},
+"e": "⚖️",
+"c": "legal"
+},
+{
+"id": "b2-cross-examine",
+"w": "cross-examine",
+"ipa": "ˌkrɔs.ɪɡˈzæm.ɪn",
+"pos": "v",
+"lvl": "B2",
+"def": "To ask a witness hard questions in court.",
+"ex": "The lawyer will cross-examine the witness.",
+"m": {
+"tr": "çapraz sorgulamak",
+"es": "interrogar (repreguntar)",
+"pt": "contra-interrogar",
+"de": "ins Kreuzverhör nehmen",
+"ru": "проводить перекрёстный допрос",
+"uk": "проводити перехресний допит"
+},
+"d": {
+"tr": "Mahkemede tanığa zor sorular sormak.",
+"es": "Hacer preguntas duras a un testigo.",
+"pt": "Fazer perguntas duras a uma testemunha.",
+"de": "Zeugen scharf befragen.",
+"ru": "Задавать свидетелю трудные вопросы.",
+"uk": "Ставити свідку важкі питання."
+},
+"e": "❓",
+"c": "legal"
+},
+{
+"id": "b2-court-order",
+"w": "court order",
+"ipa": "ˈkɔrt ˌɔr.dər",
+"pos": "n",
+"lvl": "B2",
+"def": "An official instruction from a court.",
+"ex": "They got a court order to stop the work.",
+"m": {
+"tr": "mahkeme kararı (emri)",
+"es": "orden judicial (mandato)",
+"pt": "ordem judicial",
+"de": "Gerichtsbeschluss",
+"ru": "судебное предписание",
+"uk": "судовий наказ"
+},
+"d": {
+"tr": "Mahkemeden resmî talimat.",
+"es": "Instrucción oficial de un tribunal.",
+"pt": "Instrução oficial de um tribunal.",
+"de": "Anweisung eines Gerichts.",
+"ru": "Официальное указание суда.",
+"uk": "Офіційна вказівка суду."
+},
+"e": "📄",
+"c": "legal"
+},
+{
+"id": "b2-plea",
+"w": "plea",
+"ipa": "pli",
+"pos": "n",
+"lvl": "B2",
+"def": "What the accused says in court: guilty or not guilty.",
+"ex": "He entered a plea of not guilty.",
+"m": {
+"tr": "savunma beyanı (cevap)",
+"es": "declaración (de culpabilidad)",
+"pt": "declaração (de culpa)",
+"de": "Schuldbekenntnis (Plädoyer)",
+"ru": "заявление (о виновности)",
+"uk": "заява (про вину)"
+},
+"d": {
+"tr": "Sanığın mahkemede suçlu ya da suçsuz demesi.",
+"es": "Respuesta del acusado sobre su culpa.",
+"pt": "Resposta do acusado sobre a culpa.",
+"de": "Antwort des Angeklagten.",
+"ru": "Ответ обвиняемого о вине.",
+"uk": "Відповідь обвинуваченого щодо вини."
+},
+"e": "🙏",
+"c": "legal"
+},
+{
+"id": "b2-operating-system",
+"w": "operating system",
+"ipa": "ˈɑp.ə.reɪ.tɪŋ ˌsɪs.təm",
+"pos": "n",
+"lvl": "B2",
+"def": "The main software that runs a computer.",
+"ex": "Update your operating system.",
+"m": {
+"tr": "işletim sistemi",
+"es": "sistema operativo",
+"pt": "sistema operativo",
+"de": "Betriebssystem",
+"ru": "операционная система",
+"uk": "операційна система"
+},
+"d": {
+"tr": "Bilgisayarı çalıştıran ana yazılım.",
+"es": "Programa principal del ordenador.",
+"pt": "Programa principal do computador.",
+"de": "Hauptsoftware des PCs.",
+"ru": "Главная программа компьютера.",
+"uk": "Головна програма комп'ютера."
+},
+"e": "🪟",
+"c": "tech"
+},
+{
+"id": "b2-user-interface",
+"w": "user interface",
+"ipa": "ˈju.zər ˈɪn.tər.feɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "The screens and buttons a person uses.",
+"ex": "The app has a clean user interface.",
+"m": {
+"tr": "kullanıcı arayüzü",
+"es": "interfaz de usuario",
+"pt": "interface do utilizador",
+"de": "Benutzeroberfläche",
+"ru": "пользовательский интерфейс",
+"uk": "інтерфейс користувача"
+},
+"d": {
+"tr": "Kişinin kullandığı ekran ve düğmeler.",
+"es": "Pantallas y botones que usa alguien.",
+"pt": "Ecrãs e botões que alguém usa.",
+"de": "Bildschirme und Knöpfe.",
+"ru": "Экраны и кнопки для людей.",
+"uk": "Екрани й кнопки для людей."
+},
+"e": "🖱️",
+"c": "tech"
+},
+{
+"id": "b2-processor",
+"w": "processor",
+"ipa": "ˈprɑs.ɛs.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "The part of a computer that does the work.",
+"ex": "This laptop has a fast processor.",
+"m": {
+"tr": "işlemci",
+"es": "procesador",
+"pt": "processador",
+"de": "Prozessor",
+"ru": "процессор",
+"uk": "процесор"
+},
+"d": {
+"tr": "Bilgisayarda işi yapan parça.",
+"es": "Pieza que hace los cálculos.",
+"pt": "Peça que faz os cálculos.",
+"de": "Rechenteil des PCs.",
+"ru": "Деталь, выполняющая расчёты.",
+"uk": "Деталь, що виконує обчислення."
+},
+"e": "🧮",
+"c": "tech"
+},
+{
+"id": "b2-ram",
+"w": "RAM",
+"ipa": "ræm",
+"pos": "n",
+"lvl": "B2",
+"def": "Short-term memory in a computer.",
+"ex": "More RAM makes it faster.",
+"m": {
+"tr": "RAM (bellek)",
+"es": "RAM (memoria)",
+"pt": "RAM (memória)",
+"de": "Arbeitsspeicher",
+"ru": "оперативная память",
+"uk": "оперативна пам'ять"
+},
+"d": {
+"tr": "Bilgisayardaki kısa süreli bellek.",
+"es": "Memoria rápida del ordenador.",
+"pt": "Memória rápida do computador.",
+"de": "Kurzzeitspeicher.",
+"ru": "Быстрая память компьютера.",
+"uk": "Швидка пам'ять комп'ютера."
+},
+"e": "🧠",
+"c": "tech"
+},
+{
+"id": "b2-password-manager",
+"w": "password manager",
+"ipa": "ˈpæs.wɜrd ˌmæn.ɪ.dʒər",
+"pos": "n",
+"lvl": "B2",
+"def": "An app that keeps all your passwords safe.",
+"ex": "Use a password manager.",
+"m": {
+"tr": "şifre yöneticisi",
+"es": "gestor de contraseñas",
+"pt": "gestor de senhas",
+"de": "Passwortmanager",
+"ru": "менеджер паролей",
+"uk": "менеджер паролів"
+},
+"d": {
+"tr": "Tüm şifrelerini güvende tutan uygulama.",
+"es": "App que guarda contraseñas.",
+"pt": "App que guarda senhas.",
+"de": "App für Passwörter.",
+"ru": "Приложение для паролей.",
+"uk": "Застосунок для паролів."
+},
+"e": "🔐",
+"c": "tech"
+},
+{
+"id": "b2-encryption",
+"w": "encryption",
+"ipa": "ɪnˈkrɪp.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Changing data into a secret code.",
+"ex": "The app uses strong encryption.",
+"m": {
+"tr": "şifreleme",
+"es": "cifrado",
+"pt": "encriptação",
+"de": "Verschlüsselung",
+"ru": "шифрование",
+"uk": "шифрування"
+},
+"d": {
+"tr": "Veriyi gizli koda çevirme.",
+"es": "Convertir datos en código secreto.",
+"pt": "Converter dados em código secreto.",
+"de": "Daten in Geheimcode.",
+"ru": "Превращение данных в код.",
+"uk": "Перетворення даних на код."
+},
+"e": "🔒",
+"c": "tech"
+},
+{
+"id": "b2-cybersecurity",
+"w": "cybersecurity",
+"ipa": "ˌsaɪ.bər.sɪˈkjʊr.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Protecting computers from attacks.",
+"ex": "She works in cybersecurity.",
+"m": {
+"tr": "siber güvenlik",
+"es": "ciberseguridad",
+"pt": "cibersegurança",
+"de": "Cybersicherheit",
+"ru": "кибербезопасность",
+"uk": "кібербезпека"
+},
+"d": {
+"tr": "Bilgisayarları saldırılardan koruma.",
+"es": "Proteger ordenadores de ataques.",
+"pt": "Proteger computadores de ataques.",
+"de": "Schutz vor Angriffen.",
+"ru": "Защита компьютеров от атак.",
+"uk": "Захист комп'ютерів від атак."
+},
+"e": "🛡️",
+"c": "tech"
+},
+{
+"id": "b2-artificial-intelligence",
+"w": "artificial intelligence",
+"ipa": "ˌɑr.tə.fɪʃ.əl ɪnˈtɛl.ə.dʒəns",
+"pos": "n",
+"lvl": "B2",
+"def": "Computers that can think and learn like people.",
+"ex": "Artificial intelligence can write text.",
+"m": {
+"tr": "yapay zekâ",
+"es": "inteligencia artificial",
+"pt": "inteligência artificial",
+"de": "künstliche Intelligenz",
+"ru": "искусственный интеллект",
+"uk": "штучний інтелект"
+},
+"d": {
+"tr": "İnsanlar gibi düşünüp öğrenebilen bilgisayarlar.",
+"es": "Ordenadores que piensan y aprenden.",
+"pt": "Computadores que pensam e aprendem.",
+"de": "Denkende Computer.",
+"ru": "Думающие компьютеры.",
+"uk": "Мислячі комп'ютери."
+},
+"e": "🤖",
+"c": "tech"
+},
+{
+"id": "b2-open-source",
+"w": "open source",
+"ipa": "ˌoʊ.pən ˈsɔrs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Software anyone can see and change.",
+"ex": "Linux is open source.",
+"m": {
+"tr": "açık kaynak",
+"es": "código abierto",
+"pt": "código aberto",
+"de": "quelloffen (Open Source)",
+"ru": "с открытым кодом",
+"uk": "з відкритим кодом"
+},
+"d": {
+"tr": "Herkesin görüp değiştirebildiği yazılım.",
+"es": "Programa que todos pueden modificar.",
+"pt": "Programa que todos podem modificar.",
+"de": "Software für alle offen.",
+"ru": "Программа, открытая всем.",
+"uk": "Програма, відкрита всім."
+},
+"e": "🔓",
+"c": "tech"
+},
+{
+"id": "b2-source-code",
+"w": "source code",
+"ipa": "ˈsɔrs koʊd",
+"pos": "n",
+"lvl": "B2",
+"def": "The instructions a program is written in.",
+"ex": "They shared the source code online.",
+"m": {
+"tr": "kaynak kod",
+"es": "código fuente",
+"pt": "código-fonte",
+"de": "Quellcode",
+"ru": "исходный код",
+"uk": "вихідний код"
+},
+"d": {
+"tr": "Bir programın yazıldığı talimatlar.",
+"es": "Instrucciones de un programa.",
+"pt": "Instruções de um programa.",
+"de": "Text eines Programms.",
+"ru": "Текст программы.",
+"uk": "Текст програми."
+},
+"e": "📜",
+"c": "tech"
+},
+{
+"id": "b2-debug",
+"w": "debug",
+"ipa": "diˈbʌɡ",
+"pos": "v",
+"lvl": "B2",
+"def": "To find and fix mistakes in software.",
+"ex": "It took hours to debug the app.",
+"m": {
+"tr": "hata ayıklamak",
+"es": "depurar",
+"pt": "depurar",
+"de": "debuggen",
+"ru": "отлаживать",
+"uk": "налагоджувати"
+},
+"d": {
+"tr": "Yazılımdaki hataları bulup düzeltmek.",
+"es": "Buscar y corregir fallos del código.",
+"pt": "Procurar e corrigir falhas do código.",
+"de": "Fehler im Code beheben.",
+"ru": "Искать ошибки в коде.",
+"uk": "Шукати помилки в коді."
+},
+"e": "🐞",
+"c": "tech"
+},
+{
+"id": "b2-beta",
+"w": "beta",
+"ipa": "ˈbeɪ.tə",
+"pos": "n",
+"lvl": "B2",
+"def": "An early version of software for testing.",
+"ex": "Join the beta and give feedback.",
+"m": {
+"tr": "beta (deneme sürümü)",
+"es": "beta (versión de prueba)",
+"pt": "beta (versão de teste)",
+"de": "Beta (Testversion)",
+"ru": "бета-версия",
+"uk": "бета-версія"
+},
+"d": {
+"tr": "Test için yazılımın erken sürümü.",
+"es": "Versión temprana para probar.",
+"pt": "Versão inicial para testar.",
+"de": "Frühe Testversion.",
+"ru": "Ранняя версия для проверки.",
+"uk": "Рання версія для перевірки."
+},
+"e": "🧪",
+"c": "tech"
+},
+{
+"id": "b2-bandwidth",
+"w": "bandwidth",
+"ipa": "ˈbænd.wɪdθ",
+"pos": "n",
+"lvl": "B2",
+"def": "How much data a connection can carry.",
+"ex": "Video calls need a lot of bandwidth.",
+"m": {
+"tr": "bant genişliği",
+"es": "ancho de banda",
+"pt": "largura de banda",
+"de": "Bandbreite",
+"ru": "пропускная способность",
+"uk": "пропускна здатність"
+},
+"d": {
+"tr": "Bir bağlantının ne kadar veri taşıyabildiği.",
+"es": "Cuántos datos pasan por la conexión.",
+"pt": "Quantos dados passam pela ligação.",
+"de": "Datenmenge einer Leitung.",
+"ru": "Объём данных канала.",
+"uk": "Обсяг даних каналу."
+},
+"e": "📶",
+"c": "tech"
+},
+{
+"id": "b2-ip-address",
+"w": "IP address",
+"ipa": "ˌaɪˈpi əˌdrɛs",
+"pos": "n",
+"lvl": "B2",
+"def": "A number that identifies a device online.",
+"ex": "Each device has an IP address.",
+"m": {
+"tr": "IP adresi",
+"es": "dirección IP",
+"pt": "endereço IP",
+"de": "IP-Adresse",
+"ru": "IP-адрес",
+"uk": "IP-адреса"
+},
+"d": {
+"tr": "Bir cihazı internette tanıtan sayı.",
+"es": "Número que identifica un aparato.",
+"pt": "Número que identifica um aparelho.",
+"de": "Nummer eines Geräts im Netz.",
+"ru": "Номер устройства в сети.",
+"uk": "Номер пристрою в мережі."
+},
+"e": "🌐",
+"c": "tech"
+},
+{
+"id": "b2-domain-name",
+"w": "domain name",
+"ipa": "doʊˈmeɪn neɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "The name of a website, like example.com.",
+"ex": "We bought a new domain name.",
+"m": {
+"tr": "alan adı",
+"es": "nombre de dominio",
+"pt": "nome de domínio",
+"de": "Domainname",
+"ru": "доменное имя",
+"uk": "доменне ім'я"
+},
+"d": {
+"tr": "Bir web sitesinin adı.",
+"es": "Nombre de una web.",
+"pt": "Nome de um site.",
+"de": "Name einer Website.",
+"ru": "Имя сайта.",
+"uk": "Ім'я сайту."
+},
+"e": "🔤",
+"c": "tech"
+},
+{
+"id": "b2-url",
+"w": "URL",
+"ipa": "ˌju.ɑrˈɛl",
+"pos": "n",
+"lvl": "B2",
+"def": "The address of a web page.",
+"ex": "Copy the URL and send it to me.",
+"m": {
+"tr": "URL (web adresi)",
+"es": "URL (dirección web)",
+"pt": "URL (endereço web)",
+"de": "URL (Webadresse)",
+"ru": "URL (адрес страницы)",
+"uk": "URL (адреса сторінки)"
+},
+"d": {
+"tr": "Bir web sayfasının adresi.",
+"es": "Dirección de una página web.",
+"pt": "Endereço de uma página web.",
+"de": "Adresse einer Webseite.",
+"ru": "Адрес веб-страницы.",
+"uk": "Адреса веб-сторінки."
+},
+"e": "🔗",
+"c": "tech"
+},
+{
+"id": "b2-drop-down-menu",
+"w": "drop-down menu",
+"ipa": "ˌdrɑp.daʊn ˈmɛn.ju",
+"pos": "n",
+"lvl": "B2",
+"def": "A list that opens when you click.",
+"ex": "Choose your country from the drop-down menu.",
+"m": {
+"tr": "açılır menü",
+"es": "menú desplegable",
+"pt": "menu suspenso",
+"de": "Dropdown-Menü",
+"ru": "выпадающее меню",
+"uk": "випадне меню"
+},
+"d": {
+"tr": "Tıklayınca açılan liste.",
+"es": "Lista que se abre al hacer clic.",
+"pt": "Lista que abre ao clicar.",
+"de": "Liste zum Aufklappen.",
+"ru": "Список, открывающийся по клику.",
+"uk": "Список, що відкривається по кліку."
+},
+"e": "🔽",
+"c": "tech"
+},
+{
+"id": "b2-graphics-card",
+"w": "graphics card",
+"ipa": "ˈɡræf.ɪks kɑrd",
+"pos": "n",
+"lvl": "B2",
+"def": "The part that makes images on a computer.",
+"ex": "Games need a good graphics card.",
+"m": {
+"tr": "ekran kartı",
+"es": "tarjeta gráfica",
+"pt": "placa gráfica",
+"de": "Grafikkarte",
+"ru": "видеокарта",
+"uk": "відеокарта"
+},
+"d": {
+"tr": "Bilgisayarda görüntü yapan parça.",
+"es": "Pieza que crea las imágenes.",
+"pt": "Peça que cria as imagens.",
+"de": "Teil für Bilder.",
+"ru": "Деталь для изображения.",
+"uk": "Деталь для зображення."
+},
+"e": "🎮",
+"c": "tech"
+},
+{
+"id": "b2-plug-in",
+"w": "plug-in",
+"ipa": "ˈplʌɡ.ɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A small program that adds a feature.",
+"ex": "Install the plug-in for your browser.",
+"m": {
+"tr": "eklenti",
+"es": "complemento (plugin)",
+"pt": "plugin (extensão)",
+"de": "Plug-in (Erweiterung)",
+"ru": "плагин",
+"uk": "плагін"
+},
+"d": {
+"tr": "Bir özellik ekleyen küçük program.",
+"es": "Pequeño programa que añade una función.",
+"pt": "Pequeno programa que acrescenta uma função.",
+"de": "Kleine Zusatzsoftware.",
+"ru": "Маленькое дополнение.",
+"uk": "Маленьке доповнення."
+},
+"e": "🧩",
+"c": "tech"
+},
+{
+"id": "b2-firmware",
+"w": "firmware",
+"ipa": "ˈfɜrm.wɛr",
+"pos": "n",
+"lvl": "B2",
+"def": "Software inside a device that controls it.",
+"ex": "Update the router's firmware.",
+"m": {
+"tr": "donanım yazılımı",
+"es": "firmware",
+"pt": "firmware",
+"de": "Firmware",
+"ru": "прошивка",
+"uk": "прошивка"
+},
+"d": {
+"tr": "Cihazın içinde onu kontrol eden yazılım.",
+"es": "Programa interno de un aparato.",
+"pt": "Programa interno de um aparelho.",
+"de": "Interne Gerätesoftware.",
+"ru": "Встроенная программа устройства.",
+"uk": "Вбудована програма пристрою."
+},
+"e": "🔧",
+"c": "tech"
+},
+{
+"id": "b2-bug-fix",
+"w": "bug fix",
+"ipa": "ˈbʌɡ fɪks",
+"pos": "n",
+"lvl": "B2",
+"def": "A change that removes a mistake in software.",
+"ex": "The update includes a bug fix.",
+"m": {
+"tr": "hata düzeltmesi",
+"es": "corrección de errores",
+"pt": "correção de erros",
+"de": "Fehlerbehebung",
+"ru": "исправление ошибки",
+"uk": "виправлення помилки"
+},
+"d": {
+"tr": "Yazılımdaki hatayı gideren değişiklik.",
+"es": "Cambio que quita un fallo.",
+"pt": "Alteração que tira uma falha.",
+"de": "Änderung gegen Fehler.",
+"ru": "Изменение, убирающее ошибку.",
+"uk": "Зміна, що усуває помилку."
+},
+"e": "🩹",
+"c": "tech"
+},
+{
+"id": "b2-help-desk",
+"w": "help desk",
+"ipa": "ˈhɛlp dɛsk",
+"pos": "n",
+"lvl": "B2",
+"def": "A service that answers users' questions.",
+"ex": "Contact the help desk.",
+"m": {
+"tr": "yardım masası",
+"es": "servicio de ayuda",
+"pt": "serviço de apoio",
+"de": "Helpdesk",
+"ru": "служба поддержки",
+"uk": "служба підтримки"
+},
+"d": {
+"tr": "Kullanıcı sorularını yanıtlayan servis.",
+"es": "Servicio que atiende dudas.",
+"pt": "Serviço que responde dúvidas.",
+"de": "Dienst für Fragen.",
+"ru": "Служба для вопросов.",
+"uk": "Служба для запитань."
+},
+"e": "☎️",
+"c": "tech"
+},
+{
+"id": "b2-authentication",
+"w": "authentication",
+"ipa": "ɔˌθɛn.tɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Checking that a user is who they say they are.",
+"ex": "The bank uses face authentication.",
+"m": {
+"tr": "kimlik doğrulama (sistemde)",
+"es": "autenticación",
+"pt": "autenticação",
+"de": "Authentifizierung",
+"ru": "аутентификация",
+"uk": "автентифікація"
+},
+"d": {
+"tr": "Kullanıcının söylediği kişi olduğunu kontrol etme.",
+"es": "Comprobar quién es el usuario.",
+"pt": "Verificar quem é o utilizador.",
+"de": "Prüfen, wer jemand ist.",
+"ru": "Проверка личности пользователя.",
+"uk": "Перевірка особи користувача."
+},
+"e": "🪪",
+"c": "tech"
+},
+{
+"id": "b2-biometric",
+"w": "biometric",
+"ipa": "ˌbaɪ.oʊˈmɛt.rɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "Using body features like fingerprints.",
+"ex": "The phone has biometric security.",
+"m": {
+"tr": "biyometrik",
+"es": "biométrico",
+"pt": "biométrico",
+"de": "biometrisch",
+"ru": "биометрический",
+"uk": "біометричний"
+},
+"d": {
+"tr": "Parmak izi gibi vücut özelliklerini kullanan.",
+"es": "Que usa rasgos del cuerpo.",
+"pt": "Que usa traços do corpo.",
+"de": "Mit Körpermerkmalen.",
+"ru": "Использующий черты тела.",
+"uk": "Що використовує риси тіла."
+},
+"e": "🖐️",
+"c": "tech"
+},
+{
+"id": "b2-face-recognition",
+"w": "face recognition",
+"ipa": "ˈfeɪs ˌrɛk.əɡˌnɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Technology that knows who you are from your face.",
+"ex": "Unlock your phone with face recognition.",
+"m": {
+"tr": "yüz tanıma",
+"es": "reconocimiento facial",
+"pt": "reconhecimento facial",
+"de": "Gesichtserkennung",
+"ru": "распознавание лиц",
+"uk": "розпізнавання облич"
+},
+"d": {
+"tr": "Seni yüzünden tanıyan teknoloji.",
+"es": "Tecnología que te reconoce por la cara.",
+"pt": "Tecnologia que te reconhece pela cara.",
+"de": "Erkennt Gesichter.",
+"ru": "Узнаёт по лицу.",
+"uk": "Впізнає за обличчям."
+},
+"e": "🙂",
+"c": "tech"
+},
+{
+"id": "b2-streaming",
+"w": "streaming",
+"ipa": "ˈstri.mɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Watching or listening online without downloading.",
+"ex": "Streaming services are popular.",
+"m": {
+"tr": "canlı yayın (çevrimiçi izleme)",
+"es": "streaming (transmisión)",
+"pt": "streaming (transmissão)",
+"de": "Streaming",
+"ru": "стриминг",
+"uk": "стрімінг"
+},
+"d": {
+"tr": "İndirmeden çevrimiçi izleme ya da dinleme.",
+"es": "Ver o escuchar en línea sin descargar.",
+"pt": "Ver ou ouvir online sem descarregar.",
+"de": "Online schauen ohne Download.",
+"ru": "Просмотр онлайн без загрузки.",
+"uk": "Перегляд онлайн без завантаження."
+},
+"e": "📺",
+"c": "tech"
+},
+{
+"id": "b2-download-speed",
+"w": "download speed",
+"ipa": "ˈdaʊn.loʊd spid",
+"pos": "n",
+"lvl": "B2",
+"def": "How fast data comes to your device.",
+"ex": "Check your download speed.",
+"m": {
+"tr": "indirme hızı",
+"es": "velocidad de descarga",
+"pt": "velocidade de download",
+"de": "Download-Geschwindigkeit",
+"ru": "скорость загрузки",
+"uk": "швидкість завантаження"
+},
+"d": {
+"tr": "Verinin cihazına ne kadar hızlı geldiği.",
+"es": "Rapidez con que bajan los datos.",
+"pt": "Rapidez com que descem os dados.",
+"de": "Wie schnell Daten kommen.",
+"ru": "Как быстро приходят данные.",
+"uk": "Як швидко надходять дані."
+},
+"e": "⬇️",
+"c": "tech"
+},
+{
+"id": "b2-lag",
+"w": "lag",
+"ipa": "læɡ",
+"pos": "n",
+"lvl": "B2",
+"def": "A delay in a game or video.",
+"ex": "There is a lot of lag in the game.",
+"m": {
+"tr": "gecikme (takılma)",
+"es": "retraso (lag)",
+"pt": "atraso (lag)",
+"de": "Verzögerung (Lag)",
+"ru": "лаг (задержка)",
+"uk": "лаг (затримка)"
+},
+"d": {
+"tr": "Oyun ya da videoda gecikme.",
+"es": "Retraso en un juego o vídeo.",
+"pt": "Atraso num jogo ou vídeo.",
+"de": "Verzögerung im Spiel.",
+"ru": "Задержка в игре.",
+"uk": "Затримка у грі."
+},
+"e": "🐢",
+"c": "tech"
+},
+{
+"id": "b2-cache",
+"w": "cache",
+"ipa": "kæʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "Stored data that helps apps load faster.",
+"ex": "Clear the cache if the page won't load.",
+"m": {
+"tr": "önbellek",
+"es": "caché",
+"pt": "cache (memória temporária)",
+"de": "Cache (Zwischenspeicher)",
+"ru": "кэш",
+"uk": "кеш"
+},
+"d": {
+"tr": "Uygulamaların hızlı açılmasını sağlayan saklı veri.",
+"es": "Datos guardados para cargar rápido.",
+"pt": "Dados guardados para carregar rápido.",
+"de": "Gespeicherte Daten für Tempo.",
+"ru": "Сохранённые данные для скорости.",
+"uk": "Збережені дані для швидкості."
+},
+"e": "🗃️",
+"c": "tech"
+},
+{
+"id": "b2-spyware",
+"w": "spyware",
+"ipa": "ˈspaɪ.wɛr",
+"pos": "n",
+"lvl": "B2",
+"def": "Software that secretly watches what you do.",
+"ex": "The antivirus found spyware.",
+"m": {
+"tr": "casus yazılım",
+"es": "software espía",
+"pt": "spyware (software espião)",
+"de": "Spionagesoftware",
+"ru": "шпионская программа",
+"uk": "шпигунська програма"
+},
+"d": {
+"tr": "Ne yaptığını gizlice izleyen yazılım.",
+"es": "Programa que te espía.",
+"pt": "Programa que te espia.",
+"de": "Software, die heimlich spioniert.",
+"ru": "Программа тайной слежки.",
+"uk": "Програма таємного стеження."
+},
+"e": "🕵️",
+"c": "tech"
+},
+{
+"id": "b2-vpn",
+"w": "VPN",
+"ipa": "ˌvi.piˈɛn",
+"pos": "n",
+"lvl": "B2",
+"def": "A service that makes your internet private.",
+"ex": "Use a VPN on public wifi.",
+"m": {
+"tr": "VPN (sanal özel ağ)",
+"es": "VPN (red privada virtual)",
+"pt": "VPN (rede privada virtual)",
+"de": "VPN",
+"ru": "VPN",
+"uk": "VPN"
+},
+"d": {
+"tr": "İnternetini gizli yapan servis.",
+"es": "Servicio que protege tu conexión.",
+"pt": "Serviço que protege a tua ligação.",
+"de": "Dienst für private Verbindung.",
+"ru": "Сервис защиты соединения.",
+"uk": "Сервіс захисту з'єднання."
+},
+"e": "🧭",
+"c": "tech"
+},
+{
+"id": "b2-smart-home",
+"w": "smart home",
+"ipa": "ˌsmɑrt ˈhoʊm",
+"pos": "n",
+"lvl": "B2",
+"def": "A house where devices are controlled by phone.",
+"ex": "Our smart home turns on the lights.",
+"m": {
+"tr": "akıllı ev",
+"es": "casa inteligente",
+"pt": "casa inteligente",
+"de": "Smart Home",
+"ru": "умный дом",
+"uk": "розумний дім"
+},
+"d": {
+"tr": "Cihazların telefonla kontrol edildiği ev.",
+"es": "Casa con aparatos manejados por móvil.",
+"pt": "Casa com aparelhos controlados por telemóvel.",
+"de": "Haus mit Handysteuerung.",
+"ru": "Дом с управлением по телефону.",
+"uk": "Дім з керуванням телефоном."
+},
+"e": "🏠",
+"c": "tech"
+},
+{
+"id": "b2-chatbot",
+"w": "chatbot",
+"ipa": "ˈtʃæt.bɑt",
+"pos": "n",
+"lvl": "B2",
+"def": "A program that chats with people.",
+"ex": "The chatbot answered my question.",
+"m": {
+"tr": "sohbet botu",
+"es": "chatbot (asistente virtual de chat)",
+"pt": "chatbot",
+"de": "Chatbot",
+"ru": "чат-бот",
+"uk": "чат-бот"
+},
+"d": {
+"tr": "İnsanlarla sohbet eden program.",
+"es": "Programa que conversa con personas.",
+"pt": "Programa que conversa com pessoas.",
+"de": "Programm zum Chatten.",
+"ru": "Программа для переписки.",
+"uk": "Програма для листування."
+},
+"e": "💬",
+"c": "tech"
+},
+{
+"id": "b2-data-breach",
+"w": "data breach",
+"ipa": "ˈdeɪ.tə britʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "When private data is stolen or leaked.",
+"ex": "The company had a data breach.",
+"m": {
+"tr": "veri ihlali",
+"es": "filtración de datos",
+"pt": "violação de dados",
+"de": "Datenleck",
+"ru": "утечка данных",
+"uk": "витік даних"
+},
+"d": {
+"tr": "Özel verinin çalınması ya da sızması.",
+"es": "Robo o fuga de datos privados.",
+"pt": "Roubo ou fuga de dados privados.",
+"de": "Diebstahl privater Daten.",
+"ru": "Кража личных данных.",
+"uk": "Крадіжка особистих даних."
+},
+"e": "🚨",
+"c": "tech"
 }
 ]

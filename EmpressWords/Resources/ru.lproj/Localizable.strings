@@ -33,7 +33,9 @@
 "cat.home" = "Мой дом";
 "cat.ideas" = "Идеи и абстракции";
 "cat.jobs" = "Профессии";
+"cat.legal" = "Право";
 "cat.license" = "Получение прав";
+"cat.medical" = "Медицина";
 "cat.nature" = "Природа";
 "cat.numbers" = "Числа";
 "cat.onlineSafety" = "Безопасность в интернете";
@@ -48,6 +50,7 @@
 "cat.shopping" = "Покупки и деньги";
 "cat.sports" = "Спорт";
 "cat.support" = "Помощь и услуги";
+"cat.tech" = "Компьютеры и IT";
 "cat.thinking" = "Мысли и мнения";
 "cat.time" = "Время и частота";
 "cat.townServices" = "Городские службы";
@@ -168,6 +171,7 @@
 "section.emptyLevel" = "На этом уровне пока нет слов. Выбери другой уровень.";
 "section.everyday" = "Английский на каждый день";
 "section.phrasal" = "Фразовые глаголы";
+"section.professional" = "Профессии";
 "section.topics" = "Темы";
 "settings.about" = "О приложении";
 "settings.autoPlay" = "Автоматически озвучивать слова";

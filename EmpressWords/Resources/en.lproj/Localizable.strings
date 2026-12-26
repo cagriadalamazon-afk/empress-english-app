@@ -33,7 +33,9 @@
 "cat.home" = "My home";
 "cat.ideas" = "Ideas & abstract";
 "cat.jobs" = "Jobs";
+"cat.legal" = "Law";
 "cat.license" = "Getting a driver's license";
+"cat.medical" = "Medicine";
 "cat.nature" = "Nature";
 "cat.numbers" = "Numbers";
 "cat.onlineSafety" = "Online safety";
@@ -48,6 +50,7 @@
 "cat.shopping" = "Shopping & money";
 "cat.sports" = "Sports";
 "cat.support" = "Support and services";
+"cat.tech" = "Computers & IT";
 "cat.thinking" = "Thinking & opinions";
 "cat.time" = "Time & frequency";
 "cat.townServices" = "Using town services";
@@ -168,6 +171,7 @@
 "section.emptyLevel" = "No words at this level yet. Try another level.";
 "section.everyday" = "Everyday English";
 "section.phrasal" = "Phrasal verbs";
+"section.professional" = "Professional";
 "section.topics" = "Topics";
 "settings.about" = "About";
 "settings.autoPlay" = "Read words aloud automatically";

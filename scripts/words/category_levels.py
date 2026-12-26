@@ -15,4 +15,5 @@ CATEGORY_LEVELS = {
     "people": "B1 B2 C1 C2", "problems": "B1 B2 C1 C2", "thinking": "B1 B2 C1 C2", "work": "B1 B2 C1 C2",
     "bizMeetings": "B1", "bizEmails": "B1", "bizPresentations": "B2", "bizMarketing": "B2", "bizSales": "B2",
     "bizManagement": "B2", "bizFinance": "C1", "bizNegotiation": "C1",
+    "medical": "B1 B2 C1", "legal": "B1 B2 C1", "tech": "B1 B2 C1",
 }

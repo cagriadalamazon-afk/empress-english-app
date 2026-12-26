@@ -60,6 +60,9 @@ extension WordCategory {
         case .bizManagement: [.b2]
         case .bizFinance: [.c1]
         case .bizNegotiation: [.c1]
+        case .medical: [.b1, .b2, .c1]
+        case .legal: [.b1, .b2, .c1]
+        case .tech: [.b1, .b2, .c1]
         default: Set(WordLevel.allCases)
         }
     }
