@@ -31210,5 +31210,1517 @@
 },
 "e": "🏅",
 "c": "shopping"
+},
+{
+"id": "a2-bench",
+"w": "bench",
+"ipa": "bɛntʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "A long seat for several people, often outside.",
+"ex": "Let's sit on that bench.",
+"m": {
+"tr": "bank (oturak)",
+"es": "banco (asiento)",
+"pt": "banco (assento)",
+"de": "Bank (Sitz)",
+"ru": "скамейка",
+"uk": "лавка"
+},
+"d": {
+"tr": "Çoğu zaman dışarıda, birkaç kişilik uzun oturak.",
+"es": "Asiento largo para varias personas.",
+"pt": "Assento comprido para várias pessoas.",
+"de": "Lange Sitzfläche für mehrere.",
+"ru": "Длинное сиденье на нескольких.",
+"uk": "Довге сидіння на кількох."
+},
+"e": "🪑",
+"c": "city"
+},
+{
+"id": "a2-bulb",
+"w": "bulb",
+"ipa": "bʌlb",
+"pos": "n",
+"lvl": "A2",
+"def": "The glass part of a lamp that gives light.",
+"ex": "The bulb is broken.",
+"m": {
+"tr": "ampul",
+"es": "bombilla",
+"pt": "lâmpada",
+"de": "Glühbirne",
+"ru": "лампочка",
+"uk": "лампочка"
+},
+"d": {
+"tr": "Lambanın ışık veren cam kısmı.",
+"es": "Parte de cristal de la lámpara que da luz.",
+"pt": "Parte de vidro do candeeiro que dá luz.",
+"de": "Glasteil der Lampe, das leuchtet.",
+"ru": "Стеклянная часть лампы, дающая свет.",
+"uk": "Скляна частина лампи, що дає світло."
+},
+"e": "💡",
+"c": "home"
+},
+{
+"id": "a2-cereal",
+"w": "cereal",
+"ipa": "ˈsɪr.i.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "Food made from grain, often eaten with milk for breakfast.",
+"ex": "I eat cereal for breakfast.",
+"m": {
+"tr": "kahvaltılık gevrek",
+"es": "cereales",
+"pt": "cereal",
+"de": "Müsli, Frühstücksflocken",
+"ru": "хлопья, мюсли",
+"uk": "пластівці"
+},
+"d": {
+"tr": "Çoğu zaman sütle yenen tahıl yiyeceği.",
+"es": "Granos que se comen con leche.",
+"pt": "Grãos que se comem com leite.",
+"de": "Getreideflocken mit Milch.",
+"ru": "Злаки, которые едят с молоком.",
+"uk": "Злаки, які їдять із молоком."
+},
+"e": "🥣",
+"c": "food"
+},
+{
+"id": "a2-chain",
+"w": "chain",
+"ipa": "tʃeɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "Metal rings joined together.",
+"ex": "Lock your bike with a chain.",
+"m": {
+"tr": "zincir",
+"es": "cadena",
+"pt": "corrente",
+"de": "Kette",
+"ru": "цепь",
+"uk": "ланцюг"
+},
+"d": {
+"tr": "Birbirine bağlı metal halkalar.",
+"es": "Anillos de metal unidos.",
+"pt": "Anéis de metal unidos.",
+"de": "Verbundene Metallringe.",
+"ru": "Соединённые металлические кольца.",
+"uk": "З'єднані металеві кільця."
+},
+"e": "⛓️",
+"c": "home"
+},
+{
+"id": "a2-container",
+"w": "container",
+"ipa": "kənˈteɪ.nər",
+"pos": "n",
+"lvl": "A2",
+"def": "A box, bottle or other thing for keeping things in.",
+"ex": "Put the soup in a container.",
+"m": {
+"tr": "kap",
+"es": "recipiente",
+"pt": "recipiente",
+"de": "Behälter",
+"ru": "контейнер",
+"uk": "контейнер"
+},
+"d": {
+"tr": "İçine bir şey konan kutu ya da şişe.",
+"es": "Caja o bote para guardar cosas.",
+"pt": "Caixa ou frasco para guardar coisas.",
+"de": "Dose oder Gefäß zum Aufbewahren.",
+"ru": "Ёмкость для хранения.",
+"uk": "Ємність для зберігання."
+},
+"e": "🫙",
+"c": "home"
+},
+{
+"id": "a2-curry",
+"w": "curry",
+"ipa": "ˈkɜr.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A spicy dish from South Asia.",
+"ex": "We had chicken curry for dinner.",
+"m": {
+"tr": "köri",
+"es": "curry",
+"pt": "caril",
+"de": "Curry",
+"ru": "карри",
+"uk": "карі"
+},
+"d": {
+"tr": "Güney Asya'dan gelen baharatlı yemek.",
+"es": "Plato picante del sur de Asia.",
+"pt": "Prato picante do sul da Ásia.",
+"de": "Scharfes Gericht aus Südasien.",
+"ru": "Острое блюдо из Южной Азии.",
+"uk": "Гостра страва з Південної Азії."
+},
+"e": "🍛",
+"c": "food"
+},
+{
+"id": "a2-diamond",
+"w": "diamond",
+"ipa": "ˈdaɪ.mənd",
+"pos": "n",
+"lvl": "A2",
+"def": "A very hard, clear stone that costs a lot.",
+"ex": "She has a diamond ring.",
+"m": {
+"tr": "elmas",
+"es": "diamante",
+"pt": "diamante",
+"de": "Diamant",
+"ru": "бриллиант, алмаз",
+"uk": "діамант"
+},
+"d": {
+"tr": "Çok sert, şeffaf, pahalı taş.",
+"es": "Piedra dura, clara y muy cara.",
+"pt": "Pedra dura, transparente e muito cara.",
+"de": "Sehr harter, teurer Stein.",
+"ru": "Очень твёрдый дорогой камень.",
+"uk": "Дуже твердий дорогий камінь."
+},
+"e": "💎",
+"c": "shopping"
+},
+{
+"id": "a2-diary",
+"w": "diary",
+"ipa": "ˈdaɪ.ə.ri",
+"pos": "n",
+"lvl": "A2",
+"def": "A book where you write about your day.",
+"ex": "I write in my diary every night.",
+"m": {
+"tr": "günlük (defter)",
+"es": "diario (cuaderno)",
+"pt": "diário (caderno)",
+"de": "Tagebuch",
+"ru": "дневник",
+"uk": "щоденник"
+},
+"d": {
+"tr": "Günün hakkında yazdığın defter.",
+"es": "Libro donde escribes sobre tu día.",
+"pt": "Livro onde escreves sobre o teu dia.",
+"de": "Buch, in das man über den Tag schreibt.",
+"ru": "Тетрадь для записей о дне.",
+"uk": "Зошит для записів про день."
+},
+"e": "📔",
+"c": "personal"
+},
+{
+"id": "a2-dust",
+"w": "dust",
+"ipa": "dʌst",
+"pos": "n",
+"lvl": "A2",
+"def": "Very small pieces of dirt.",
+"ex": "There's dust on the shelf.",
+"m": {
+"tr": "toz",
+"es": "polvo",
+"pt": "poeira, pó",
+"de": "Staub",
+"ru": "пыль",
+"uk": "пил"
+},
+"d": {
+"tr": "Çok küçük kir parçaları.",
+"es": "Partículas muy pequeñas de suciedad.",
+"pt": "Partículas muito pequenas de sujidade.",
+"de": "Sehr kleine Schmutzteilchen.",
+"ru": "Мельчайшие частицы грязи.",
+"uk": "Найдрібніші частинки бруду."
+},
+"e": "🌫️",
+"c": "home"
+},
+{
+"id": "a2-envelope",
+"w": "envelope",
+"ipa": "ˈɛn.və.loʊp",
+"pos": "n",
+"lvl": "A2",
+"def": "A paper cover for a letter.",
+"ex": "Put the letter in the envelope.",
+"m": {
+"tr": "zarf",
+"es": "sobre (de carta)",
+"pt": "envelope",
+"de": "Umschlag",
+"ru": "конверт",
+"uk": "конверт"
+},
+"d": {
+"tr": "Mektup için kâğıt kılıf.",
+"es": "Funda de papel para una carta.",
+"pt": "Capa de papel para uma carta.",
+"de": "Papierhülle für einen Brief.",
+"ru": "Бумажная оболочка для письма.",
+"uk": "Паперова оболонка для листа."
+},
+"e": "✉️",
+"c": "home"
+},
+{
+"id": "a2-escalator",
+"w": "escalator",
+"ipa": "ˈɛs.kə.leɪ.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "Moving stairs.",
+"ex": "Take the escalator to the second floor.",
+"m": {
+"tr": "yürüyen merdiven",
+"es": "escalera mecánica",
+"pt": "escada rolante",
+"de": "Rolltreppe",
+"ru": "эскалатор",
+"uk": "ескалатор"
+},
+"d": {
+"tr": "Hareket eden merdiven.",
+"es": "Escalera que se mueve.",
+"pt": "Escada que se move.",
+"de": "Treppe, die sich bewegt.",
+"ru": "Движущаяся лестница.",
+"uk": "Рухома драбина-сходи."
+},
+"e": "🛗",
+"c": "shopping"
+},
+{
+"id": "a2-folder",
+"w": "folder",
+"ipa": "ˈfoʊl.dər",
+"pos": "n",
+"lvl": "A2",
+"def": "A cover for papers, or a place for files on a computer.",
+"ex": "Put the photos in a new folder.",
+"m": {
+"tr": "klasör",
+"es": "carpeta",
+"pt": "pasta",
+"de": "Ordner",
+"ru": "папка",
+"uk": "папка"
+},
+"d": {
+"tr": "Kâğıtlar için kapak ya da bilgisayarda dosya yeri.",
+"es": "Funda para papeles o lugar de archivos.",
+"pt": "Capa para papéis ou lugar de ficheiros.",
+"de": "Mappe oder Ort für Dateien.",
+"ru": "Обложка для бумаг или место для файлов.",
+"uk": "Обкладинка для паперів чи місце для файлів."
+},
+"e": "📂",
+"c": "school"
+},
+{
+"id": "a2-fork",
+"w": "fork",
+"ipa": "fɔrk",
+"pos": "n",
+"lvl": "A2",
+"def": "A tool with points that you eat with.",
+"ex": "Eat your salad with a fork.",
+"m": {
+"tr": "çatal",
+"es": "tenedor",
+"pt": "garfo",
+"de": "Gabel",
+"ru": "вилка",
+"uk": "виделка"
+},
+"d": {
+"tr": "Yemek yerken kullanılan sivri uçlu alet.",
+"es": "Utensilio con puntas para comer.",
+"pt": "Utensílio com dentes para comer.",
+"de": "Esswerkzeug mit Zinken.",
+"ru": "Прибор с зубцами для еды.",
+"uk": "Прибор із зубцями для їжі."
+},
+"e": "🍴",
+"c": "food"
+},
+{
+"id": "a2-gas",
+"w": "gas",
+"ipa": "ɡæs",
+"pos": "n",
+"lvl": "A2",
+"def": "Fuel for cars (US), or air-like matter.",
+"ex": "We need to buy gas for the car.",
+"m": {
+"tr": "benzin, gaz",
+"es": "gasolina, gas",
+"pt": "gasolina, gás",
+"de": "Benzin, Gas",
+"ru": "бензин, газ",
+"uk": "бензин, газ"
+},
+"d": {
+"tr": "Arabalar için yakıt ya da hava gibi madde.",
+"es": "Combustible para coches o sustancia como el aire.",
+"pt": "Combustível para carros ou substância como o ar.",
+"de": "Kraftstoff fürs Auto oder Luftartiges.",
+"ru": "Топливо для машин или газообразное вещество.",
+"uk": "Пальне для машин або газоподібна речовина."
+},
+"e": "⛽",
+"c": "transport"
+},
+{
+"id": "a2-globe",
+"w": "globe",
+"ipa": "ɡloʊb",
+"pos": "n",
+"lvl": "A2",
+"def": "A round model of the Earth.",
+"ex": "Find Turkey on the globe.",
+"m": {
+"tr": "küre",
+"es": "globo terráqueo",
+"pt": "globo",
+"de": "Globus",
+"ru": "глобус",
+"uk": "глобус"
+},
+"d": {
+"tr": "Dünya'nın yuvarlak modeli.",
+"es": "Modelo redondo de la Tierra.",
+"pt": "Modelo redondo da Terra.",
+"de": "Rundes Modell der Erde.",
+"ru": "Круглая модель Земли.",
+"uk": "Кругла модель Землі."
+},
+"e": "🌍",
+"c": "school"
+},
+{
+"id": "a2-ham",
+"w": "ham",
+"ipa": "hæm",
+"pos": "n",
+"lvl": "A2",
+"def": "Meat from a pig, often sliced.",
+"ex": "I'd like a ham sandwich.",
+"m": {
+"tr": "jambon",
+"es": "jamón",
+"pt": "presunto",
+"de": "Schinken",
+"ru": "ветчина",
+"uk": "шинка"
+},
+"d": {
+"tr": "Domuz eti, çoğu zaman dilimlenmiş.",
+"es": "Carne de cerdo, a menudo en lonchas.",
+"pt": "Carne de porco, muitas vezes fatiada.",
+"de": "Schweinefleisch in Scheiben.",
+"ru": "Свиное мясо, часто нарезанное.",
+"uk": "Свиняче м'ясо, часто нарізане."
+},
+"e": "🍖",
+"c": "food"
+},
+{
+"id": "a2-handle",
+"w": "handle",
+"ipa": "ˈhæn.dəl",
+"pos": "n",
+"lvl": "A2",
+"def": "The part of something you hold.",
+"ex": "The door handle is broken.",
+"m": {
+"tr": "kulp, kol",
+"es": "mango, manilla",
+"pt": "maçaneta, cabo",
+"de": "Griff",
+"ru": "ручка (двери)",
+"uk": "ручка (дверей)"
+},
+"d": {
+"tr": "Bir şeyin tutulan kısmı.",
+"es": "Parte de algo que se agarra.",
+"pt": "Parte de algo que se segura.",
+"de": "Teil, an dem man etwas hält.",
+"ru": "Часть, за которую держат.",
+"uk": "Частина, за яку тримають."
+},
+"e": "🚪",
+"c": "home"
+},
+{
+"id": "a2-jam",
+"w": "jam",
+"ipa": "dʒæm",
+"pos": "n",
+"lvl": "A2",
+"def": "A sweet food made from fruit and sugar.",
+"ex": "I put jam on my toast.",
+"m": {
+"tr": "reçel",
+"es": "mermelada",
+"pt": "geleia",
+"de": "Marmelade",
+"ru": "варенье, джем",
+"uk": "варення, джем"
+},
+"d": {
+"tr": "Meyve ve şekerle yapılan tatlı yiyecek.",
+"es": "Dulce de fruta con azúcar.",
+"pt": "Doce de fruta com açúcar.",
+"de": "Süßer Aufstrich aus Obst.",
+"ru": "Сладость из фруктов и сахара.",
+"uk": "Ласощі з фруктів і цукру."
+},
+"e": "🍓",
+"c": "food"
+},
+{
+"id": "a2-kit",
+"w": "kit",
+"ipa": "kɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A set of things you need for something.",
+"ex": "We have a first aid kit.",
+"m": {
+"tr": "takım, set",
+"es": "kit, equipo",
+"pt": "kit",
+"de": "Set, Ausrüstung",
+"ru": "набор",
+"uk": "набір"
+},
+"d": {
+"tr": "Bir iş için gereken şeylerin seti.",
+"es": "Conjunto de cosas para algo.",
+"pt": "Conjunto de coisas para algo.",
+"de": "Sammlung von Dingen für etwas.",
+"ru": "Комплект вещей для дела.",
+"uk": "Комплект речей для справи."
+},
+"e": "🧰",
+"c": "home"
+},
+{
+"id": "a2-leather",
+"w": "leather",
+"ipa": "ˈlɛð.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "Animal skin used to make shoes and bags.",
+"ex": "This jacket is made of leather.",
+"m": {
+"tr": "deri",
+"es": "cuero",
+"pt": "couro",
+"de": "Leder",
+"ru": "кожа (материал)",
+"uk": "шкіра (матеріал)"
+},
+"d": {
+"tr": "Ayakkabı ve çanta yapılan hayvan derisi.",
+"es": "Piel de animal para zapatos y bolsos.",
+"pt": "Pele de animal para sapatos e malas.",
+"de": "Tierhaut für Schuhe und Taschen.",
+"ru": "Шкура для обуви и сумок.",
+"uk": "Шкура для взуття й сумок."
+},
+"e": "👞",
+"c": "clothes"
+},
+{
+"id": "a2-lemonade",
+"w": "lemonade",
+"ipa": "ˌlɛm.əˈneɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "A sweet drink made with lemons.",
+"ex": "I'd like a glass of lemonade.",
+"m": {
+"tr": "limonata",
+"es": "limonada",
+"pt": "limonada",
+"de": "Limonade",
+"ru": "лимонад",
+"uk": "лимонад"
+},
+"d": {
+"tr": "Limonla yapılan tatlı içecek.",
+"es": "Bebida dulce hecha con limón.",
+"pt": "Bebida doce feita com limão.",
+"de": "Süßes Getränk aus Zitronen.",
+"ru": "Сладкий напиток из лимонов.",
+"uk": "Солодкий напій із лимонів."
+},
+"e": "🍋",
+"c": "food"
+},
+{
+"id": "a2-melon",
+"w": "melon",
+"ipa": "ˈmɛl.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A large, round, sweet fruit.",
+"ex": "Melon is great in summer.",
+"m": {
+"tr": "kavun",
+"es": "melón",
+"pt": "melão",
+"de": "Melone",
+"ru": "дыня",
+"uk": "диня"
+},
+"d": {
+"tr": "Büyük, yuvarlak, tatlı meyve.",
+"es": "Fruta grande, redonda y dulce.",
+"pt": "Fruta grande, redonda e doce.",
+"de": "Große, runde, süße Frucht.",
+"ru": "Крупный круглый сладкий плод.",
+"uk": "Великий круглий солодкий плід."
+},
+"e": "🍈",
+"c": "food"
+},
+{
+"id": "a2-menu",
+"w": "menu",
+"ipa": "ˈmɛn.ju",
+"pos": "n",
+"lvl": "A2",
+"def": "A list of food in a restaurant.",
+"ex": "Can I see the menu, please?",
+"m": {
+"tr": "menü",
+"es": "menú, carta",
+"pt": "cardápio",
+"de": "Speisekarte",
+"ru": "меню",
+"uk": "меню"
+},
+"d": {
+"tr": "Restorandaki yemeklerin listesi.",
+"es": "Lista de platos de un restaurante.",
+"pt": "Lista de pratos de um restaurante.",
+"de": "Liste der Gerichte.",
+"ru": "Список блюд в ресторане.",
+"uk": "Список страв у ресторані."
+},
+"e": "📋",
+"c": "food"
+},
+{
+"id": "a2-metal",
+"w": "metal",
+"ipa": "ˈmɛt.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A hard material like iron or gold.",
+"ex": "The chair is made of metal.",
+"m": {
+"tr": "metal",
+"es": "metal",
+"pt": "metal",
+"de": "Metall",
+"ru": "металл",
+"uk": "метал"
+},
+"d": {
+"tr": "Demir ya da altın gibi sert madde.",
+"es": "Material duro como el hierro.",
+"pt": "Material duro como o ferro.",
+"de": "Harter Stoff wie Eisen.",
+"ru": "Твёрдый материал вроде железа.",
+"uk": "Твердий матеріал на кшталт заліза."
+},
+"e": "🔩",
+"c": "home"
+},
+{
+"id": "a2-mineral-water",
+"w": "mineral water",
+"ipa": "ˈmɪn.ər.əl ˌwɔ.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "Water from the ground, sold in bottles.",
+"ex": "A bottle of mineral water, please.",
+"m": {
+"tr": "maden suyu",
+"es": "agua mineral",
+"pt": "água mineral",
+"de": "Mineralwasser",
+"ru": "минеральная вода",
+"uk": "мінеральна вода"
+},
+"d": {
+"tr": "Yerden çıkan, şişede satılan su.",
+"es": "Agua del suelo que se vende en botellas.",
+"pt": "Água do solo vendida em garrafas.",
+"de": "Wasser aus der Erde in Flaschen.",
+"ru": "Вода из недр в бутылках.",
+"uk": "Вода з надр у пляшках."
+},
+"e": "💧",
+"c": "food"
+},
+{
+"id": "a2-mug",
+"w": "mug",
+"ipa": "mʌɡ",
+"pos": "n",
+"lvl": "A2",
+"def": "A big cup with a handle.",
+"ex": "I drink tea from a big mug.",
+"m": {
+"tr": "kupa",
+"es": "taza grande",
+"pt": "caneca",
+"de": "Becher",
+"ru": "кружка",
+"uk": "кухоль"
+},
+"d": {
+"tr": "Kulplu büyük fincan.",
+"es": "Taza grande con asa.",
+"pt": "Copo grande com asa.",
+"de": "Große Tasse mit Henkel.",
+"ru": "Большая чашка с ручкой.",
+"uk": "Велика чашка з ручкою."
+},
+"e": "☕",
+"c": "home"
+},
+{
+"id": "a2-mushroom",
+"w": "mushroom",
+"ipa": "ˈmʌʃ.rum",
+"pos": "n",
+"lvl": "A2",
+"def": "A plant with a round top that you can eat.",
+"ex": "I like mushroom soup.",
+"m": {
+"tr": "mantar",
+"es": "champiñón, seta",
+"pt": "cogumelo",
+"de": "Pilz",
+"ru": "гриб",
+"uk": "гриб"
+},
+"d": {
+"tr": "Yuvarlak başlı, yenebilen bitki.",
+"es": "Hongo de sombrero redondo que se come.",
+"pt": "Fungo de chapéu redondo que se come.",
+"de": "Essbarer Pilz mit rundem Hut.",
+"ru": "Съедобный гриб с круглой шляпкой.",
+"uk": "Їстівний гриб із круглим капелюшком."
+},
+"e": "🍄",
+"c": "food"
+},
+{
+"id": "a2-napkin",
+"w": "napkin",
+"ipa": "ˈnæp.kɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A piece of paper or cloth to clean your mouth.",
+"ex": "Can I have a napkin?",
+"m": {
+"tr": "peçete",
+"es": "servilleta",
+"pt": "guardanapo",
+"de": "Serviette",
+"ru": "салфетка",
+"uk": "серветка"
+},
+"d": {
+"tr": "Ağzını silmek için kâğıt ya da bez.",
+"es": "Papel o tela para limpiarte la boca.",
+"pt": "Papel ou pano para limpar a boca.",
+"de": "Tuch zum Mundabwischen.",
+"ru": "Бумажка для губ.",
+"uk": "Папірець для губ."
+},
+"e": "🧻",
+"c": "food"
+},
+{
+"id": "a2-olive-oil",
+"w": "olive oil",
+"ipa": "ˈɑl.ɪv ɔɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "Oil made from olives.",
+"ex": "Cook with olive oil.",
+"m": {
+"tr": "zeytinyağı",
+"es": "aceite de oliva",
+"pt": "azeite",
+"de": "Olivenöl",
+"ru": "оливковое масло",
+"uk": "оливкова олія"
+},
+"d": {
+"tr": "Zeytinden yapılan yağ.",
+"es": "Aceite hecho de aceitunas.",
+"pt": "Óleo feito de azeitonas.",
+"de": "Öl aus Oliven.",
+"ru": "Масло из оливок.",
+"uk": "Олія з оливок."
+},
+"e": "🫒",
+"c": "food"
+},
+{
+"id": "a2-omelet",
+"w": "omelet",
+"ipa": "ˈɑm.lət",
+"pos": "n",
+"lvl": "A2",
+"def": "Eggs mixed and cooked flat in a pan.",
+"ex": "I made a cheese omelet.",
+"m": {
+"tr": "omlet",
+"es": "tortilla francesa",
+"pt": "omelete",
+"de": "Omelett",
+"ru": "омлет",
+"uk": "омлет"
+},
+"d": {
+"tr": "Çırpılıp tavada pişirilen yumurta.",
+"es": "Huevos batidos y cocinados en sartén.",
+"pt": "Ovos batidos e cozinhados na frigideira.",
+"de": "Verquirlte Eier aus der Pfanne.",
+"ru": "Взбитые яйца, жаренные на сковороде.",
+"uk": "Збиті яйця, смажені на сковороді."
+},
+"e": "🍳",
+"c": "food"
+},
+{
+"id": "a2-oven",
+"w": "oven",
+"ipa": "ˈʌv.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A box in the kitchen that you bake food in.",
+"ex": "Put the pizza in the oven.",
+"m": {
+"tr": "fırın",
+"es": "horno",
+"pt": "forno",
+"de": "Backofen",
+"ru": "духовка",
+"uk": "духовка"
+},
+"d": {
+"tr": "Mutfakta yemek pişirilen kutu.",
+"es": "Aparato de cocina para hornear.",
+"pt": "Aparelho de cozinha para assar.",
+"de": "Küchengerät zum Backen.",
+"ru": "Шкаф на кухне для выпечки.",
+"uk": "Шафа на кухні для випікання."
+},
+"e": "♨️",
+"c": "home"
+},
+{
+"id": "a2-pan",
+"w": "pan",
+"ipa": "pæn",
+"pos": "n",
+"lvl": "A2",
+"def": "A metal pot for cooking.",
+"ex": "Heat oil in a pan.",
+"m": {
+"tr": "tava",
+"es": "sartén",
+"pt": "frigideira",
+"de": "Pfanne",
+"ru": "сковорода",
+"uk": "сковорідка"
+},
+"d": {
+"tr": "Yemek pişirmek için metal kap.",
+"es": "Recipiente de metal para cocinar.",
+"pt": "Recipiente de metal para cozinhar.",
+"de": "Metallgefäß zum Braten.",
+"ru": "Металлическая посуда для жарки.",
+"uk": "Металевий посуд для смаження."
+},
+"e": "🍳",
+"c": "home"
+},
+{
+"id": "a2-pea",
+"w": "pea",
+"ipa": "pi",
+"pos": "n",
+"lvl": "A2",
+"def": "A small, round, green vegetable.",
+"ex": "I don't like peas.",
+"m": {
+"tr": "bezelye",
+"es": "guisante",
+"pt": "ervilha",
+"de": "Erbse",
+"ru": "горох, горошек",
+"uk": "горох, горошок"
+},
+"d": {
+"tr": "Küçük, yuvarlak, yeşil sebze.",
+"es": "Verdura pequeña, redonda y verde.",
+"pt": "Legume pequeno, redondo e verde.",
+"de": "Kleines, rundes, grünes Gemüse.",
+"ru": "Мелкий круглый зелёный овощ.",
+"uk": "Дрібний круглий зелений овоч."
+},
+"e": "🫛",
+"c": "food"
+},
+{
+"id": "a2-pear",
+"w": "pear",
+"ipa": "pɛr",
+"pos": "n",
+"lvl": "A2",
+"def": "A sweet fruit, wide at the bottom.",
+"ex": "This pear is very sweet.",
+"m": {
+"tr": "armut",
+"es": "pera",
+"pt": "pera",
+"de": "Birne",
+"ru": "груша",
+"uk": "груша"
+},
+"d": {
+"tr": "Altı geniş, tatlı meyve.",
+"es": "Fruta dulce, ancha por abajo.",
+"pt": "Fruta doce, larga em baixo.",
+"de": "Süße Frucht, unten breit.",
+"ru": "Сладкий плод, широкий снизу.",
+"uk": "Солодкий плід, широкий знизу."
+},
+"e": "🍐",
+"c": "food"
+},
+{
+"id": "a2-perfume",
+"w": "perfume",
+"ipa": "pərˈfjum",
+"pos": "n",
+"lvl": "A2",
+"def": "A liquid with a nice smell that you put on your skin.",
+"ex": "She wears expensive perfume.",
+"m": {
+"tr": "parfüm",
+"es": "perfume",
+"pt": "perfume",
+"de": "Parfüm",
+"ru": "духи",
+"uk": "парфуми"
+},
+"d": {
+"tr": "Cilde sürülen güzel kokulu sıvı.",
+"es": "Líquido de olor agradable para la piel.",
+"pt": "Líquido de cheiro agradável para a pele.",
+"de": "Duftende Flüssigkeit für die Haut.",
+"ru": "Ароматная жидкость для кожи.",
+"uk": "Ароматна рідина для шкіри."
+},
+"e": "🌸",
+"c": "shopping"
+},
+{
+"id": "a2-plate",
+"w": "plate",
+"ipa": "pleɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A flat dish you eat food from.",
+"ex": "Put the food on the plate.",
+"m": {
+"tr": "tabak (yassı)",
+"es": "plato llano",
+"pt": "prato raso",
+"de": "Teller",
+"ru": "тарелка",
+"uk": "тарілка"
+},
+"d": {
+"tr": "Yemek yenen düz kap.",
+"es": "Recipiente plano para comer.",
+"pt": "Recipiente plano para comer.",
+"de": "Flaches Geschirr zum Essen.",
+"ru": "Плоская посуда для еды.",
+"uk": "Пласкій посуд для їжі."
+},
+"e": "🍽️",
+"c": "food"
+},
+{
+"id": "a2-printer",
+"w": "printer",
+"ipa": "ˈprɪn.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A machine that prints on paper.",
+"ex": "The printer is out of paper.",
+"m": {
+"tr": "yazıcı",
+"es": "impresora",
+"pt": "impressora",
+"de": "Drucker",
+"ru": "принтер",
+"uk": "принтер"
+},
+"d": {
+"tr": "Kâğıda baskı yapan makine.",
+"es": "Máquina que imprime en papel.",
+"pt": "Máquina que imprime em papel.",
+"de": "Gerät, das auf Papier druckt.",
+"ru": "Аппарат для печати на бумаге.",
+"uk": "Апарат для друку на папері."
+},
+"e": "🖨️",
+"c": "school"
+},
+{
+"id": "a2-rope",
+"w": "rope",
+"ipa": "roʊp",
+"pos": "n",
+"lvl": "A2",
+"def": "A thick, strong string.",
+"ex": "Tie the boat with a rope.",
+"m": {
+"tr": "halat, ip",
+"es": "cuerda",
+"pt": "corda",
+"de": "Seil",
+"ru": "верёвка",
+"uk": "мотузка"
+},
+"d": {
+"tr": "Kalın ve sağlam ip.",
+"es": "Hilo grueso y fuerte.",
+"pt": "Fio grosso e forte.",
+"de": "Dicke, starke Schnur.",
+"ru": "Толстый прочный шнур.",
+"uk": "Товстий міцний шнур."
+},
+"e": "🪢",
+"c": "home"
+},
+{
+"id": "a2-sauce",
+"w": "sauce",
+"ipa": "sɔs",
+"pos": "n",
+"lvl": "A2",
+"def": "A thick liquid you put on food.",
+"ex": "Pasta with tomato sauce.",
+"m": {
+"tr": "sos",
+"es": "salsa",
+"pt": "molho",
+"de": "Soße",
+"ru": "соус",
+"uk": "соус"
+},
+"d": {
+"tr": "Yemeğin üstüne konan koyu sıvı.",
+"es": "Líquido espeso que se pone a la comida.",
+"pt": "Líquido espesso que se põe na comida.",
+"de": "Dicke Flüssigkeit zum Essen.",
+"ru": "Густая жидкость к блюду.",
+"uk": "Густа рідина до страви."
+},
+"e": "🥫",
+"c": "food"
+},
+{
+"id": "a2-sausage",
+"w": "sausage",
+"ipa": "ˈsɔ.sɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "Meat in a long, thin skin.",
+"ex": "We grilled sausages in the garden.",
+"m": {
+"tr": "sosis",
+"es": "salchicha",
+"pt": "salsicha",
+"de": "Wurst",
+"ru": "колбаса, сосиска",
+"uk": "ковбаса, сосиска"
+},
+"d": {
+"tr": "Uzun ince kılıf içinde et.",
+"es": "Carne dentro de una piel larga y fina.",
+"pt": "Carne dentro de uma pele comprida e fina.",
+"de": "Fleisch in einer langen Hülle.",
+"ru": "Мясо в длинной тонкой оболочке.",
+"uk": "М'ясо в довгій тонкій оболонці."
+},
+"e": "🌭",
+"c": "food"
+},
+{
+"id": "a2-screen",
+"w": "screen",
+"ipa": "skrin",
+"pos": "n",
+"lvl": "A2",
+"def": "The flat part of a TV, phone or computer where you see pictures.",
+"ex": "My phone screen is broken.",
+"m": {
+"tr": "ekran",
+"es": "pantalla",
+"pt": "tela, ecrã",
+"de": "Bildschirm",
+"ru": "экран",
+"uk": "екран"
+},
+"d": {
+"tr": "Televizyon ya da telefonda görüntünün çıktığı düz kısım.",
+"es": "Parte plana donde se ven imágenes.",
+"pt": "Parte plana onde se veem imagens.",
+"de": "Flache Fläche mit Bildern.",
+"ru": "Плоская часть с изображением.",
+"uk": "Плоска частина із зображенням."
+},
+"e": "🖥️",
+"c": "online"
+},
+{
+"id": "a2-seafood",
+"w": "seafood",
+"ipa": "ˈsi.fud",
+"pos": "n",
+"lvl": "A2",
+"def": "Fish and other food from the sea.",
+"ex": "I love seafood.",
+"m": {
+"tr": "deniz ürünleri",
+"es": "marisco",
+"pt": "frutos do mar",
+"de": "Meeresfrüchte",
+"ru": "морепродукты",
+"uk": "морепродукти"
+},
+"d": {
+"tr": "Balık ve denizden gelen diğer yiyecekler.",
+"es": "Pescado y comida del mar.",
+"pt": "Peixe e comida do mar.",
+"de": "Fisch und Essen aus dem Meer.",
+"ru": "Рыба и другая еда из моря.",
+"uk": "Риба та інша їжа з моря."
+},
+"e": "🦐",
+"c": "food"
+},
+{
+"id": "a2-slice",
+"w": "slice",
+"ipa": "slaɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A thin, flat piece cut from something.",
+"ex": "Can I have a slice of pizza?",
+"m": {
+"tr": "dilim",
+"es": "rebanada",
+"pt": "fatia",
+"de": "Scheibe",
+"ru": "ломтик",
+"uk": "скибка"
+},
+"d": {
+"tr": "Bir şeyden kesilmiş ince parça.",
+"es": "Trozo fino y plano cortado de algo.",
+"pt": "Pedaço fino e plano cortado de algo.",
+"de": "Dünnes abgeschnittenes Stück.",
+"ru": "Тонкий отрезанный кусок.",
+"uk": "Тонкий відрізаний шматок."
+},
+"e": "🍕",
+"c": "food"
+},
+{
+"id": "a2-soft-drink",
+"w": "soft drink",
+"ipa": "ˈsɔft drɪŋk",
+"pos": "n",
+"lvl": "A2",
+"def": "A cold, sweet drink with no alcohol.",
+"ex": "Would you like a soft drink?",
+"m": {
+"tr": "alkolsüz içecek",
+"es": "refresco",
+"pt": "refrigerante",
+"de": "Erfrischungsgetränk",
+"ru": "безалкогольный напиток",
+"uk": "безалкогольний напій"
+},
+"d": {
+"tr": "Alkol içermeyen soğuk, tatlı içecek.",
+"es": "Bebida fría y dulce sin alcohol.",
+"pt": "Bebida fria e doce sem álcool.",
+"de": "Kaltes, süßes Getränk ohne Alkohol.",
+"ru": "Холодный сладкий напиток без спирта.",
+"uk": "Холодний солодкий напій без спирту."
+},
+"e": "🥤",
+"c": "food"
+},
+{
+"id": "a2-spaghetti",
+"w": "spaghetti",
+"ipa": "spəˈɡɛt.i",
+"pos": "n",
+"lvl": "A2",
+"def": "Long, thin pasta.",
+"ex": "We had spaghetti for dinner.",
+"m": {
+"tr": "spagetti",
+"es": "espaguetis",
+"pt": "espaguete",
+"de": "Spaghetti",
+"ru": "спагетти",
+"uk": "спагеті"
+},
+"d": {
+"tr": "Uzun ve ince makarna.",
+"es": "Pasta larga y fina.",
+"pt": "Massa comprida e fina.",
+"de": "Lange, dünne Nudeln.",
+"ru": "Длинные тонкие макароны.",
+"uk": "Довгі тонкі макарони."
+},
+"e": "🍝",
+"c": "food"
+},
+{
+"id": "a2-spoon",
+"w": "spoon",
+"ipa": "spun",
+"pos": "n",
+"lvl": "A2",
+"def": "A tool with a round end for eating soup.",
+"ex": "Eat your soup with a spoon.",
+"m": {
+"tr": "kaşık",
+"es": "cuchara",
+"pt": "colher",
+"de": "Löffel",
+"ru": "ложка",
+"uk": "ложка"
+},
+"d": {
+"tr": "Çorba içmek için yuvarlak uçlu alet.",
+"es": "Utensilio redondo para comer sopa.",
+"pt": "Utensílio redondo para comer sopa.",
+"de": "Rundes Esswerkzeug für Suppe.",
+"ru": "Прибор с углублением для супа.",
+"uk": "Прибор із заглибленням для супу."
+},
+"e": "🥄",
+"c": "food"
+},
+{
+"id": "a2-stamp",
+"w": "stamp",
+"ipa": "stæmp",
+"pos": "n",
+"lvl": "A2",
+"def": "A small paper you put on a letter to send it.",
+"ex": "I need a stamp for this letter.",
+"m": {
+"tr": "pul",
+"es": "sello (de correo)",
+"pt": "selo",
+"de": "Briefmarke",
+"ru": "марка",
+"uk": "марка"
+},
+"d": {
+"tr": "Mektuba yapıştırılan küçük kâğıt.",
+"es": "Papelito que se pega en una carta.",
+"pt": "Papelinho que se cola numa carta.",
+"de": "Kleines Papier für Briefe.",
+"ru": "Наклейка для отправки письма.",
+"uk": "Наліпка для відправлення листа."
+},
+"e": "📮",
+"c": "city"
+},
+{
+"id": "a2-steak",
+"w": "steak",
+"ipa": "steɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A thick, flat piece of beef.",
+"ex": "I'll have the steak, please.",
+"m": {
+"tr": "biftek",
+"es": "filete, bistec",
+"pt": "bife",
+"de": "Steak",
+"ru": "стейк",
+"uk": "стейк"
+},
+"d": {
+"tr": "Kalın, yassı sığır eti.",
+"es": "Trozo grueso de carne de vaca.",
+"pt": "Pedaço grosso de carne de vaca.",
+"de": "Dickes Stück Rindfleisch.",
+"ru": "Толстый кусок говядины.",
+"uk": "Товстий шматок яловичини."
+},
+"e": "🥩",
+"c": "food"
+},
+{
+"id": "a2-stove",
+"w": "stove",
+"ipa": "stoʊv",
+"pos": "n",
+"lvl": "A2",
+"def": "A thing in the kitchen for cooking on.",
+"ex": "The pot is on the stove.",
+"m": {
+"tr": "ocak",
+"es": "estufa, cocina",
+"pt": "fogão",
+"de": "Herd",
+"ru": "плита",
+"uk": "плита"
+},
+"d": {
+"tr": "Mutfakta üstünde yemek yapılan şey.",
+"es": "Aparato de cocina para calentar ollas.",
+"pt": "Aparelho de cozinha para aquecer panelas.",
+"de": "Küchengerät mit Kochplatten.",
+"ru": "Устройство для варки на кухне.",
+"uk": "Пристрій для варіння на кухні."
+},
+"e": "🔥",
+"c": "home"
+},
+{
+"id": "a2-string",
+"w": "string",
+"ipa": "strɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "A thin rope.",
+"ex": "Tie the box with string.",
+"m": {
+"tr": "sicim, ip (ince)",
+"es": "cordel",
+"pt": "barbante",
+"de": "Schnur",
+"ru": "бечёвка",
+"uk": "шпагат"
+},
+"d": {
+"tr": "İnce ip.",
+"es": "Cuerda fina.",
+"pt": "Corda fina.",
+"de": "Dünnes Seil.",
+"ru": "Тонкая верёвка.",
+"uk": "Тонка мотузка."
+},
+"e": "🧵",
+"c": "home"
+},
+{
+"id": "a2-tape",
+"w": "tape",
+"ipa": "teɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "A thin strip that is sticky on one side.",
+"ex": "Fix the paper with tape.",
+"m": {
+"tr": "bant",
+"es": "cinta adhesiva",
+"pt": "fita adesiva",
+"de": "Klebeband",
+"ru": "скотч",
+"uk": "скотч"
+},
+"d": {
+"tr": "Bir yüzü yapışkan ince şerit.",
+"es": "Tira fina que pega por un lado.",
+"pt": "Tira fina que cola de um lado.",
+"de": "Dünner, klebender Streifen.",
+"ru": "Тонкая клейкая лента.",
+"uk": "Тонка клейка стрічка."
+},
+"e": "📼",
+"c": "school"
+},
+{
+"id": "a2-toast",
+"w": "toast",
+"ipa": "toʊst",
+"pos": "n",
+"lvl": "A2",
+"def": "Bread made brown and hot.",
+"ex": "I have toast for breakfast.",
+"m": {
+"tr": "kızarmış ekmek",
+"es": "tostada",
+"pt": "torrada",
+"de": "Toast",
+"ru": "тост, поджаренный хлеб",
+"uk": "тост, підсмажений хліб"
+},
+"d": {
+"tr": "Kızartılıp ısıtılmış ekmek.",
+"es": "Pan dorado y caliente.",
+"pt": "Pão dourado e quente.",
+"de": "Braun geröstetes Brot.",
+"ru": "Подрумяненный хлеб.",
+"uk": "Підрум'янений хліб."
+},
+"e": "🍞",
+"c": "food"
+},
+{
+"id": "a2-tablespoon",
+"w": "tablespoon",
+"ipa": "ˈteɪ.bəl.spun",
+"pos": "n",
+"lvl": "A2",
+"def": "A big spoon, used to measure in cooking.",
+"ex": "Add two tablespoons of sugar.",
+"m": {
+"tr": "yemek kaşığı",
+"es": "cuchara sopera",
+"pt": "colher de sopa",
+"de": "Esslöffel",
+"ru": "столовая ложка",
+"uk": "столова ложка"
+},
+"d": {
+"tr": "Yemekte ölçü için kullanılan büyük kaşık.",
+"es": "Cuchara grande para medir.",
+"pt": "Colher grande para medir.",
+"de": "Großer Löffel zum Abmessen.",
+"ru": "Большая ложка для отмеривания.",
+"uk": "Велика ложка для відмірювання."
+},
+"e": "🥄",
+"c": "food"
+},
+{
+"id": "a2-main-course",
+"w": "main course",
+"ipa": "ˌmeɪn ˈkɔrs",
+"pos": "n",
+"lvl": "A2",
+"def": "The biggest part of a meal.",
+"ex": "For the main course, I'll have fish.",
+"m": {
+"tr": "ana yemek",
+"es": "plato principal",
+"pt": "prato principal",
+"de": "Hauptgericht",
+"ru": "основное блюдо",
+"uk": "основна страва"
+},
+"d": {
+"tr": "Bir öğünün en büyük kısmı.",
+"es": "La parte más grande de una comida.",
+"pt": "A parte maior de uma refeição.",
+"de": "Größter Teil des Essens.",
+"ru": "Главная часть обеда.",
+"uk": "Головна частина обіду."
+},
+"e": "🍲",
+"c": "food"
+},
+{
+"id": "a2-fast-food",
+"w": "fast food",
+"ipa": "ˌfæst ˈfud",
+"pos": "n",
+"lvl": "A2",
+"def": "Hot food that is made and served quickly.",
+"ex": "Don't eat too much fast food.",
+"m": {
+"tr": "fast food, hazır yemek",
+"es": "comida rápida",
+"pt": "fast food",
+"de": "Fast Food",
+"ru": "фастфуд",
+"uk": "фастфуд"
+},
+"d": {
+"tr": "Hızlı hazırlanıp servis edilen sıcak yemek.",
+"es": "Comida caliente que se sirve rápido.",
+"pt": "Comida quente servida rapidamente.",
+"de": "Schnell zubereitetes Essen.",
+"ru": "Еда, которую быстро подают.",
+"uk": "Їжа, яку швидко подають."
+},
+"e": "🍟",
+"c": "food"
+},
+{
+"id": "a2-supper",
+"w": "supper",
+"ipa": "ˈsʌp.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A light meal in the evening.",
+"ex": "We have supper at eight.",
+"m": {
+"tr": "akşam yemeği (hafif)",
+"es": "cena (ligera)",
+"pt": "ceia",
+"de": "Abendbrot",
+"ru": "ужин (лёгкий)",
+"uk": "вечеря (легка)"
+},
+"d": {
+"tr": "Akşam yenen hafif yemek.",
+"es": "Comida ligera de la noche.",
+"pt": "Refeição leve da noite.",
+"de": "Leichtes Essen am Abend.",
+"ru": "Лёгкая еда вечером.",
+"uk": "Легка їжа ввечері."
+},
+"e": "🌙",
+"c": "food"
 }
 ]
