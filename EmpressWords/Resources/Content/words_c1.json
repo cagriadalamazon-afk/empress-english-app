@@ -3724,5 +3724,1517 @@
 },
 "e": "✔️",
 "c": "college"
+},
+{
+"id": "c1-thesis",
+"w": "thesis",
+"ipa": "ˈθi.sɪs",
+"pos": "n",
+"lvl": "C1",
+"def": "A long piece of research writing for a university degree.",
+"ex": "She is writing her thesis on climate policy.",
+"m": {
+"tr": "bitirme tezi",
+"es": "tesis",
+"pt": "tese",
+"de": "These, Thesis",
+"ru": "диссертация, дипломная работа",
+"uk": "дисертація, дипломна робота"
+},
+"d": {
+"tr": "Üniversite derecesi için yazılan uzun araştırma metni.",
+"es": "Trabajo largo de investigación para un título universitario.",
+"pt": "Trabalho longo de pesquisa para um diploma.",
+"de": "Lange Forschungsarbeit für einen Abschluss.",
+"ru": "Большая исследовательская работа для степени.",
+"uk": "Велика дослідницька робота для ступеня."
+},
+"e": "📘",
+"c": "college"
+},
+{
+"id": "c1-doctorate",
+"w": "doctorate",
+"ipa": "ˈdɑk.tər.ət",
+"pos": "n",
+"lvl": "C1",
+"def": "The highest university degree.",
+"ex": "He has a doctorate in physics.",
+"m": {
+"tr": "doktora",
+"es": "doctorado",
+"pt": "doutorado",
+"de": "Doktortitel",
+"ru": "докторская степень",
+"uk": "докторський ступінь"
+},
+"d": {
+"tr": "En yüksek üniversite derecesi.",
+"es": "El título universitario más alto.",
+"pt": "O diploma universitário mais alto.",
+"de": "Der höchste akademische Grad.",
+"ru": "Высшая учёная степень.",
+"uk": "Найвищий науковий ступінь."
+},
+"e": "👨‍🎓",
+"c": "college"
+},
+{
+"id": "c1-viva",
+"w": "viva",
+"ipa": "ˈvaɪ.və",
+"pos": "n",
+"lvl": "C1",
+"def": "An exam where you answer questions about your thesis out loud.",
+"ex": "My viva is next month.",
+"m": {
+"tr": "tez savunması",
+"es": "defensa oral",
+"pt": "defesa oral",
+"de": "mündliche Prüfung",
+"ru": "устная защита",
+"uk": "усний захист"
+},
+"d": {
+"tr": "Tezinle ilgili soruları sesli yanıtladığın sınav.",
+"es": "Examen en el que contestas en voz alta sobre tu tesis.",
+"pt": "Prova em que se responde em voz alta sobre a tese.",
+"de": "Prüfung, bei der man Fragen zur Arbeit beantwortet.",
+"ru": "Экзамен с устными ответами о работе.",
+"uk": "Іспит з усними відповідями про роботу."
+},
+"e": "🎤",
+"c": "college"
+},
+{
+"id": "c1-peer-review",
+"w": "peer review",
+"ipa": "ˌpɪr rɪˈvju",
+"pos": "n",
+"lvl": "C1",
+"def": "When experts check research before it is published.",
+"ex": "The article passed peer review.",
+"m": {
+"tr": "hakem değerlendirmesi",
+"es": "revisión por pares",
+"pt": "revisão por pares",
+"de": "Peer-Review",
+"ru": "рецензирование",
+"uk": "рецензування"
+},
+"d": {
+"tr": "Araştırmanın yayından önce uzmanlarca kontrol edilmesi.",
+"es": "Cuando expertos revisan una investigación antes de publicarla.",
+"pt": "Quando especialistas revisam uma pesquisa antes de publicar.",
+"de": "Prüfung durch Fachleute vor der Veröffentlichung.",
+"ru": "Проверка исследования экспертами до публикации.",
+"uk": "Перевірка дослідження експертами до публікації."
+},
+"e": "🔍",
+"c": "college"
+},
+{
+"id": "c1-academic-integrity",
+"w": "academic integrity",
+"ipa": "ˌæk.əˌdem.ɪk ɪnˈteɡ.rə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "Being honest in your studies and not copying.",
+"ex": "Using AI to write essays breaks academic integrity.",
+"m": {
+"tr": "akademik dürüstlük",
+"es": "integridad académica",
+"pt": "integridade acadêmica",
+"de": "wissenschaftliche Redlichkeit",
+"ru": "академическая честность",
+"uk": "академічна доброчесність"
+},
+"d": {
+"tr": "Çalışmalarında dürüst olmak ve kopya çekmemek.",
+"es": "Ser honesto en los estudios y no copiar.",
+"pt": "Ser honesto nos estudos e não copiar.",
+"de": "Ehrlich im Studium sein und nicht abschreiben.",
+"ru": "Честность в учёбе, без списывания.",
+"uk": "Чесність у навчанні, без списування."
+},
+"e": "⚖️",
+"c": "college"
+},
+{
+"id": "c1-citation",
+"w": "citation",
+"ipa": "saɪˈteɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A reference to a book or article you used.",
+"ex": "Every quote needs a citation.",
+"m": {
+"tr": "alıntı kaynağı",
+"es": "cita (bibliográfica)",
+"pt": "citação",
+"de": "Quellenangabe",
+"ru": "ссылка на источник",
+"uk": "посилання на джерело"
+},
+"d": {
+"tr": "Kullandığın kitaba ya da makaleye gönderme.",
+"es": "Referencia a un libro o artículo que usaste.",
+"pt": "Referência a um livro ou artigo usado.",
+"de": "Hinweis auf eine verwendete Quelle.",
+"ru": "Указание на использованную книгу или статью.",
+"uk": "Вказівка на використану книжку чи статтю."
+},
+"e": "❝",
+"c": "college"
+},
+{
+"id": "c1-bibliography",
+"w": "bibliography",
+"ipa": "ˌbɪb.liˈɑɡ.rə.fi",
+"pos": "n",
+"lvl": "C1",
+"def": "A list of all the sources used in a piece of work.",
+"ex": "Put the bibliography at the end of your essay.",
+"m": {
+"tr": "kaynakça",
+"es": "bibliografía",
+"pt": "bibliografia",
+"de": "Literaturverzeichnis",
+"ru": "список литературы (источников)",
+"uk": "бібліографія"
+},
+"d": {
+"tr": "Bir çalışmada kullanılan tüm kaynakların listesi.",
+"es": "Lista de todas las fuentes usadas en un trabajo.",
+"pt": "Lista de todas as fontes usadas num trabalho.",
+"de": "Liste aller verwendeten Quellen.",
+"ru": "Перечень всех источников работы.",
+"uk": "Перелік усіх джерел роботи."
+},
+"e": "📚",
+"c": "college"
+},
+{
+"id": "c1-research-proposal",
+"w": "research proposal",
+"ipa": "rɪˈsɜrtʃ prəˌpoʊ.zəl",
+"pos": "n",
+"lvl": "C1",
+"def": "A plan explaining what research you want to do.",
+"ex": "Submit your research proposal by March.",
+"m": {
+"tr": "araştırma önerisi",
+"es": "propuesta de investigación",
+"pt": "proposta de pesquisa",
+"de": "Forschungsvorhaben",
+"ru": "исследовательская заявка",
+"uk": "дослідницька заявка"
+},
+"d": {
+"tr": "Yapmak istediğin araştırmayı açıklayan plan.",
+"es": "Plan que explica qué investigación quieres hacer.",
+"pt": "Plano que explica que pesquisa você quer fazer.",
+"de": "Plan, der die geplante Forschung erklärt.",
+"ru": "План, описывающий будущее исследование.",
+"uk": "План, що описує майбутнє дослідження."
+},
+"e": "📝",
+"c": "college"
+},
+{
+"id": "c1-supervisor",
+"w": "supervisor",
+"ipa": "ˈsu.pər.vaɪ.zər",
+"pos": "n",
+"lvl": "C1",
+"def": "A teacher who guides your research.",
+"ex": "My supervisor read my first chapter.",
+"m": {
+"tr": "tez danışmanı",
+"es": "director de tesis",
+"pt": "orientador",
+"de": "Betreuer",
+"ru": "научный руководитель",
+"uk": "науковий керівник"
+},
+"d": {
+"tr": "Araştırmana rehberlik eden öğretmen.",
+"es": "Profesor que guía tu investigación.",
+"pt": "Professor que orienta sua pesquisa.",
+"de": "Lehrkraft, die die Forschung begleitet.",
+"ru": "Преподаватель, руководящий исследованием.",
+"uk": "Викладач, що керує дослідженням."
+},
+"e": "🧑‍🏫",
+"c": "college"
+},
+{
+"id": "c1-fellowship",
+"w": "fellowship",
+"ipa": "ˈfel.oʊ.ʃɪp",
+"pos": "n",
+"lvl": "C1",
+"def": "Money given to support research at a university.",
+"ex": "She won a research fellowship at Oxford.",
+"m": {
+"tr": "araştırma bursu",
+"es": "beca de investigación",
+"pt": "bolsa de pesquisa",
+"de": "Forschungsstipendium",
+"ru": "исследовательская стипендия",
+"uk": "дослідницька стипендія"
+},
+"d": {
+"tr": "Üniversitede araştırmayı desteklemek için verilen para.",
+"es": "Dinero para apoyar la investigación en la universidad.",
+"pt": "Dinheiro para apoiar pesquisa na universidade.",
+"de": "Geld zur Förderung von Forschung.",
+"ru": "Средства на исследования в университете.",
+"uk": "Кошти на дослідження в університеті."
+},
+"e": "🏛️",
+"c": "college"
+},
+{
+"id": "c1-sabbatical",
+"w": "sabbatical",
+"ipa": "səˈbæt.ɪ.kəl",
+"pos": "n",
+"lvl": "C1",
+"def": "A period away from work to study or rest.",
+"ex": "The professor is on sabbatical this year.",
+"m": {
+"tr": "akademik izin",
+"es": "año sabático (académico)",
+"pt": "licença sabática",
+"de": "Forschungsurlaub",
+"ru": "творческий отпуск",
+"uk": "творча відпустка"
+},
+"d": {
+"tr": "Çalışmak ya da dinlenmek için işten uzak geçirilen dönem.",
+"es": "Periodo fuera del trabajo para estudiar o descansar.",
+"pt": "Período fora do trabalho para estudar ou descansar.",
+"de": "Auszeit von der Arbeit zum Forschen.",
+"ru": "Период вне работы для учёбы или отдыха.",
+"uk": "Період поза роботою для навчання чи відпочинку."
+},
+"e": "🌴",
+"c": "college"
+},
+{
+"id": "c1-conditional-offer",
+"w": "conditional offer",
+"ipa": "kənˌdɪʃ.ən.əl ˈɔ.fər",
+"pos": "n",
+"lvl": "C1",
+"def": "A university place you get only if you achieve certain grades.",
+"ex": "I have a conditional offer if I get an A.",
+"m": {
+"tr": "şartlı kabul",
+"es": "oferta condicional",
+"pt": "oferta condicional",
+"de": "bedingte Zulassung",
+"ru": "условное зачисление",
+"uk": "умовне зарахування"
+},
+"d": {
+"tr": "Sadece belirli notları alırsan elde edeceğin üniversite yeri.",
+"es": "Plaza universitaria si consigues ciertas notas.",
+"pt": "Vaga na universidade se tirar certas notas.",
+"de": "Studienplatz nur bei bestimmten Noten.",
+"ru": "Место в вузе при условии нужных оценок.",
+"uk": "Місце у виші за умови потрібних оцінок."
+},
+"e": "📨",
+"c": "college"
+},
+{
+"id": "c1-deferral",
+"w": "deferral",
+"ipa": "dɪˈfɜr.əl",
+"pos": "n",
+"lvl": "C1",
+"def": "Moving the start of a course to a later date.",
+"ex": "She asked for a deferral to next year.",
+"m": {
+"tr": "erteleme",
+"es": "aplazamiento",
+"pt": "adiamento",
+"de": "Aufschub",
+"ru": "отсрочка",
+"uk": "відстрочення"
+},
+"d": {
+"tr": "Bir programın başlangıcını sonraki bir tarihe almak.",
+"es": "Retrasar el inicio de un curso.",
+"pt": "Adiar o início de um curso.",
+"de": "Verschiebung des Studienbeginns.",
+"ru": "Перенос начала обучения на потом.",
+"uk": "Перенесення початку навчання на потім."
+},
+"e": "⏸️",
+"c": "college"
+},
+{
+"id": "c1-distinction",
+"w": "distinction",
+"ipa": "dɪˈstɪŋk.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "The highest grade in some exams or degrees.",
+"ex": "He passed his master's with distinction.",
+"m": {
+"tr": "üstün başarı derecesi",
+"es": "matrícula de honor",
+"pt": "com distinção",
+"de": "Auszeichnung (Note)",
+"ru": "диплом с отличием",
+"uk": "диплом з відзнакою"
+},
+"d": {
+"tr": "Bazı sınav ya da derecelerdeki en yüksek not.",
+"es": "La nota más alta en algunos exámenes o títulos.",
+"pt": "A nota mais alta em alguns exames ou diplomas.",
+"de": "Höchste Note mancher Prüfungen.",
+"ru": "Высшая отметка в некоторых экзаменах.",
+"uk": "Найвища оцінка в деяких іспитах."
+},
+"e": "🏅",
+"c": "college"
+},
+{
+"id": "c1-honours-degree",
+"w": "honours degree",
+"ipa": "ˈɑn.ərz dɪˌɡri",
+"pos": "n",
+"lvl": "C1",
+"def": "A bachelor's degree of a higher level.",
+"ex": "She graduated with a first-class honours degree.",
+"m": {
+"tr": "onur derecesi lisans",
+"es": "grado con honores",
+"pt": "bacharelado com honras",
+"de": "Bachelor mit Auszeichnung",
+"ru": "диплом бакалавра с отличием",
+"uk": "диплом бакалавра з відзнакою"
+},
+"d": {
+"tr": "Daha yüksek düzeyde lisans derecesi.",
+"es": "Grado universitario de nivel superior.",
+"pt": "Bacharelado de nível superior.",
+"de": "Bachelor auf höherem Niveau.",
+"ru": "Бакалавриат повышенного уровня.",
+"uk": "Бакалаврат підвищеного рівня."
+},
+"e": "🎖️",
+"c": "college"
+},
+{
+"id": "c1-symposium",
+"w": "symposium",
+"ipa": "sɪmˈpoʊ.zi.əm",
+"pos": "n",
+"lvl": "C1",
+"def": "A meeting where experts discuss a subject.",
+"ex": "She spoke at a symposium on medicine.",
+"m": {
+"tr": "sempozyum",
+"es": "simposio",
+"pt": "simpósio",
+"de": "Symposium",
+"ru": "симпозиум",
+"uk": "симпозіум"
+},
+"d": {
+"tr": "Uzmanların bir konuyu tartıştığı toplantı.",
+"es": "Reunión donde expertos debaten un tema.",
+"pt": "Reunião em que especialistas debatem um tema.",
+"de": "Treffen, bei dem Experten diskutieren.",
+"ru": "Встреча специалистов для обсуждения темы.",
+"uk": "Зустріч фахівців для обговорення теми."
+},
+"e": "🎙️",
+"c": "college"
+},
+{
+"id": "c1-interdisciplinary",
+"w": "interdisciplinary",
+"ipa": "ˌɪn.tərˈdɪs.ə.plə.ner.i",
+"pos": "adj",
+"lvl": "C1",
+"def": "Using knowledge from several subjects.",
+"ex": "It's an interdisciplinary course in science and art.",
+"m": {
+"tr": "disiplinlerarası",
+"es": "interdisciplinario",
+"pt": "interdisciplinar",
+"de": "interdisziplinär",
+"ru": "междисциплинарный",
+"uk": "міждисциплінарний"
+},
+"d": {
+"tr": "Birkaç alandan bilgi kullanan.",
+"es": "Que usa conocimientos de varias materias.",
+"pt": "Que usa conhecimentos de várias áreas.",
+"de": "Wissen aus mehreren Fächern nutzend.",
+"ru": "Использующий знания нескольких наук.",
+"uk": "Що використовує знання кількох наук."
+},
+"e": "🔗",
+"c": "college"
+},
+{
+"id": "c1-extension",
+"w": "extension",
+"ipa": "ɪkˈsten.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "Extra time to finish a piece of work.",
+"ex": "I asked my tutor for an extension.",
+"m": {
+"tr": "süre uzatımı",
+"es": "prórroga (de plazo)",
+"pt": "prorrogação de prazo",
+"de": "Fristverlängerung",
+"ru": "продление срока",
+"uk": "продовження строку"
+},
+"d": {
+"tr": "Bir çalışmayı bitirmek için ek süre.",
+"es": "Tiempo extra para terminar un trabajo.",
+"pt": "Tempo extra para terminar um trabalho.",
+"de": "Mehr Zeit, eine Arbeit abzugeben.",
+"ru": "Дополнительное время на работу.",
+"uk": "Додатковий час на роботу."
+},
+"e": "⏳",
+"c": "college"
+},
+{
+"id": "c1-literature-review",
+"w": "literature review",
+"ipa": "ˈlɪt.ər.ə.tʃər rɪˌvju",
+"pos": "n",
+"lvl": "C1",
+"def": "A summary of what others have written on a topic.",
+"ex": "Chapter two is the literature review.",
+"m": {
+"tr": "literatür taraması",
+"es": "revisión bibliográfica",
+"pt": "revisão de literatura",
+"de": "Literaturüberblick",
+"ru": "обзор литературы",
+"uk": "огляд літератури"
+},
+"d": {
+"tr": "Bir konuda başkalarının yazdıklarının özeti.",
+"es": "Resumen de lo que otros han escrito sobre un tema.",
+"pt": "Resumo do que outros escreveram sobre um tema.",
+"de": "Überblick über das, was andere geschrieben haben.",
+"ru": "Обзор того, что написали о теме другие.",
+"uk": "Огляд того, що написали про тему інші."
+},
+"e": "📖",
+"c": "college"
+},
+{
+"id": "c1-allude",
+"w": "allude",
+"ipa": "əˈlud",
+"pos": "v",
+"lvl": "C1",
+"def": "To mention something in an indirect way.",
+"ex": "He alluded to problems at home.",
+"m": {
+"tr": "üstü kapalı değinmek",
+"es": "aludir",
+"pt": "aludir",
+"de": "anspielen",
+"ru": "намекать (упоминать)",
+"uk": "згадувати натяком"
+},
+"d": {
+"tr": "Bir şeyden dolaylı bir şekilde söz etmek.",
+"es": "Mencionar algo de forma indirecta.",
+"pt": "Mencionar algo de forma indireta.",
+"de": "Indirekt auf etwas hinweisen.",
+"ru": "Косвенно упоминать что-то.",
+"uk": "Непрямо згадувати щось."
+},
+"e": "👉",
+"c": "communication"
+},
+{
+"id": "c1-reiterate",
+"w": "reiterate",
+"ipa": "riˈɪt.ə.reɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To say something again to make it clear.",
+"ex": "Let me reiterate: safety comes first.",
+"m": {
+"tr": "yinelemek",
+"es": "reiterar",
+"pt": "reiterar",
+"de": "wiederholen (betonen)",
+"ru": "повторять (подчёркивая)",
+"uk": "повторювати (наголошуючи)"
+},
+"d": {
+"tr": "Açık olsun diye bir şeyi tekrar söylemek.",
+"es": "Decir algo otra vez para dejarlo claro.",
+"pt": "Dizer algo de novo para deixar claro.",
+"de": "Etwas zur Klarheit noch einmal sagen.",
+"ru": "Повторять для ясности.",
+"uk": "Повторювати для ясності."
+},
+"e": "🔁",
+"c": "communication"
+},
+{
+"id": "c1-paraphrase",
+"w": "paraphrase",
+"ipa": "ˈper.ə.freɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To say the same thing in different words.",
+"ex": "Paraphrase the text in your own words.",
+"m": {
+"tr": "başka sözcüklerle anlatmak",
+"es": "parafrasear",
+"pt": "parafrasear",
+"de": "umschreiben",
+"ru": "перефразировать",
+"uk": "перефразовувати"
+},
+"d": {
+"tr": "Aynı şeyi farklı kelimelerle söylemek.",
+"es": "Decir lo mismo con otras palabras.",
+"pt": "Dizer o mesmo com outras palavras.",
+"de": "Dasselbe mit anderen Worten sagen.",
+"ru": "Говорить то же другими словами.",
+"uk": "Казати те саме іншими словами."
+},
+"e": "🔄",
+"c": "communication"
+},
+{
+"id": "c1-rhetoric",
+"w": "rhetoric",
+"ipa": "ˈret.ər.ɪk",
+"pos": "n",
+"lvl": "C1",
+"def": "Language used to persuade, often without real meaning.",
+"ex": "The speech was full of empty rhetoric.",
+"m": {
+"tr": "söz sanatı, retorik",
+"es": "retórica",
+"pt": "retórica",
+"de": "Rhetorik",
+"ru": "риторика",
+"uk": "риторика"
+},
+"d": {
+"tr": "Genelde gerçek anlamı olmadan ikna için kullanılan dil.",
+"es": "Lenguaje para persuadir, a menudo vacío.",
+"pt": "Linguagem para persuadir, muitas vezes vazia.",
+"de": "Sprache zum Überzeugen, oft ohne Inhalt.",
+"ru": "Язык убеждения, часто пустой.",
+"uk": "Мова переконання, часто порожня."
+},
+"e": "🎭",
+"c": "communication"
+},
+{
+"id": "c1-discourse",
+"w": "discourse",
+"ipa": "ˈdɪs.kɔrs",
+"pos": "n",
+"lvl": "C1",
+"def": "Serious discussion or communication about a topic.",
+"ex": "Public discourse about AI is growing.",
+"m": {
+"tr": "söylem",
+"es": "discurso",
+"pt": "discurso",
+"de": "Diskurs",
+"ru": "дискурс",
+"uk": "дискурс"
+},
+"d": {
+"tr": "Bir konu hakkında ciddi tartışma ya da iletişim.",
+"es": "Debate o comunicación seria sobre un tema.",
+"pt": "Debate ou comunicação séria sobre um tema.",
+"de": "Ernsthafte Diskussion über ein Thema.",
+"ru": "Серьёзное обсуждение темы.",
+"uk": "Серйозне обговорення теми."
+},
+"e": "📜",
+"c": "communication"
+},
+{
+"id": "c1-euphemism",
+"w": "euphemism",
+"ipa": "ˈju.fə.mɪz.əm",
+"pos": "n",
+"lvl": "C1",
+"def": "A softer word used instead of an unpleasant one.",
+"ex": "\"Let go\" is a euphemism for \"fired\".",
+"m": {
+"tr": "örtmece",
+"es": "eufemismo",
+"pt": "eufemismo",
+"de": "Euphemismus",
+"ru": "эвфемизм",
+"uk": "евфемізм"
+},
+"d": {
+"tr": "Hoş olmayan bir kelime yerine kullanılan daha yumuşak kelime.",
+"es": "Palabra más suave que sustituye a una desagradable.",
+"pt": "Palavra mais suave usada no lugar de uma desagradável.",
+"de": "Sanfteres Wort statt eines unangenehmen.",
+"ru": "Мягкое слово вместо неприятного.",
+"uk": "М'яке слово замість неприємного."
+},
+"e": "🌸",
+"c": "communication"
+},
+{
+"id": "c1-tactful",
+"w": "tactful",
+"ipa": "ˈtækt.fəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Careful not to upset people with what you say.",
+"ex": "She gave a tactful answer.",
+"m": {
+"tr": "nazik, ince düşünceli",
+"es": "discreto, con tacto",
+"pt": "diplomático, com tato",
+"de": "taktvoll",
+"ru": "тактичный (в речи)",
+"uk": "тактовний"
+},
+"d": {
+"tr": "Söyledikleriyle insanları üzmemeye dikkat eden.",
+"es": "Que cuida de no molestar con lo que dice.",
+"pt": "Que cuida para não magoar com o que diz.",
+"de": "Achtet darauf, mit Worten nicht zu verletzen.",
+"ru": "Осторожный в словах, чтобы не обидеть.",
+"uk": "Обережний у словах, щоб не образити."
+},
+"e": "🕊️",
+"c": "communication"
+},
+{
+"id": "c1-blunt",
+"w": "blunt",
+"ipa": "blʌnt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Saying what you think directly, even if it's rude.",
+"ex": "To be blunt, your work isn't good enough.",
+"m": {
+"tr": "dobra",
+"es": "directo, franco",
+"pt": "direto, sem rodeios",
+"de": "unverblümt",
+"ru": "резкий, прямолинейный",
+"uk": "різкий, прямолінійний"
+},
+"d": {
+"tr": "Kaba olsa bile düşündüğünü doğrudan söyleyen.",
+"es": "Que dice lo que piensa sin rodeos, aunque sea brusco.",
+"pt": "Que diz o que pensa direto, mesmo sendo grosseiro.",
+"de": "Sagt direkt, was man denkt, auch wenn es hart ist.",
+"ru": "Говорящий прямо, даже грубо.",
+"uk": "Що каже прямо, навіть грубо."
+},
+"e": "🔨",
+"c": "communication"
+},
+{
+"id": "c1-diplomatic",
+"w": "diplomatic",
+"ipa": "ˌdɪp.ləˈmæt.ɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Good at dealing with people politely in difficult situations.",
+"ex": "Try to be diplomatic in the meeting.",
+"m": {
+"tr": "diplomatik, ölçülü",
+"es": "diplomático",
+"pt": "diplomático",
+"de": "diplomatisch",
+"ru": "дипломатичный",
+"uk": "дипломатичний"
+},
+"d": {
+"tr": "Zor durumlarda insanlarla kibarca ilgilenmekte iyi.",
+"es": "Que sabe tratar a la gente con educación en situaciones difíciles.",
+"pt": "Bom em lidar educadamente com pessoas em situações difíceis.",
+"de": "Kann in schwierigen Lagen höflich mit Menschen umgehen.",
+"ru": "Умеющий вежливо вести трудные разговоры.",
+"uk": "Що вміє ввічливо вести важкі розмови."
+},
+"e": "🤝",
+"c": "communication"
+},
+{
+"id": "c1-verbose",
+"w": "verbose",
+"ipa": "vərˈboʊs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Using more words than needed.",
+"ex": "The report is too verbose.",
+"m": {
+"tr": "laf kalabalığı yapan",
+"es": "prolijo",
+"pt": "prolixo",
+"de": "weitschweifig",
+"ru": "многословный",
+"uk": "багатослівний"
+},
+"d": {
+"tr": "Gerekenden fazla kelime kullanan.",
+"es": "Que usa más palabras de las necesarias.",
+"pt": "Que usa mais palavras que o necessário.",
+"de": "Benutzt mehr Wörter als nötig.",
+"ru": "Использующий слишком много слов.",
+"uk": "Що вживає забагато слів."
+},
+"e": "📃",
+"c": "communication"
+},
+{
+"id": "c1-succinct",
+"w": "succinct",
+"ipa": "səkˈsɪŋkt",
+"pos": "adj",
+"lvl": "C1",
+"def": "Clear and using few words.",
+"ex": "Give a succinct summary of the article.",
+"m": {
+"tr": "özlü",
+"es": "sucinto",
+"pt": "sucinto",
+"de": "prägnant",
+"ru": "сжатый, лаконичный",
+"uk": "короткий і чіткий"
+},
+"d": {
+"tr": "Az kelimeyle açık.",
+"es": "Claro y con pocas palabras.",
+"pt": "Claro e com poucas palavras.",
+"de": "Klar und mit wenigen Worten.",
+"ru": "Ясный и немногословный.",
+"uk": "Ясний і небагатослівний."
+},
+"e": "✂️",
+"c": "communication"
+},
+{
+"id": "c1-colloquial",
+"w": "colloquial",
+"ipa": "kəˈloʊ.kwi.əl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Informal, used in everyday conversation.",
+"ex": "\"Gonna\" is a colloquial form of \"going to\".",
+"m": {
+"tr": "konuşma diline ait",
+"es": "coloquial",
+"pt": "coloquial",
+"de": "umgangssprachlich",
+"ru": "разговорный",
+"uk": "розмовний"
+},
+"d": {
+"tr": "Günlük konuşmada kullanılan, resmî olmayan.",
+"es": "Informal, propio de la conversación diaria.",
+"pt": "Informal, da conversa do dia a dia.",
+"de": "Informell, im Alltagsgespräch genutzt.",
+"ru": "Неформальный, из повседневной речи.",
+"uk": "Неформальний, із повсякденного мовлення."
+},
+"e": "🗨️",
+"c": "communication"
+},
+{
+"id": "c1-insinuate",
+"w": "insinuate",
+"ipa": "ɪnˈsɪn.ju.eɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To suggest something bad indirectly.",
+"ex": "Are you insinuating that I cheated?",
+"m": {
+"tr": "dolaylı ima etmek (olumsuz)",
+"es": "insinuar (algo malo)",
+"pt": "insinuar (algo ruim)",
+"de": "unterstellen",
+"ru": "инсинуировать",
+"uk": "інсинуювати"
+},
+"d": {
+"tr": "Kötü bir şeyi dolaylı olarak belirtmek.",
+"es": "Sugerir indirectamente algo malo.",
+"pt": "Sugerir indiretamente algo ruim.",
+"de": "Etwas Schlechtes indirekt andeuten.",
+"ru": "Косвенно намекать на плохое.",
+"uk": "Непрямо натякати на погане."
+},
+"e": "🐍",
+"c": "communication"
+},
+{
+"id": "c1-retort",
+"w": "retort",
+"ipa": "rɪˈtɔrt",
+"pos": "v",
+"lvl": "C1",
+"def": "To reply quickly and angrily or cleverly.",
+"ex": "\"That's not my fault!\" she retorted.",
+"m": {
+"tr": "karşılık vermek (sertçe)",
+"es": "replicar",
+"pt": "retrucar",
+"de": "entgegnen",
+"ru": "парировать",
+"uk": "відрізати (у відповідь)"
+},
+"d": {
+"tr": "Hızlı ve kızgınca ya da zekice cevap vermek.",
+"es": "Responder rápido, con enfado o ingenio.",
+"pt": "Responder rápido, com raiva ou esperteza.",
+"de": "Schnell und scharf antworten.",
+"ru": "Быстро и резко ответить.",
+"uk": "Швидко й різко відповісти."
+},
+"e": "↩️",
+"c": "communication"
+},
+{
+"id": "c1-refute",
+"w": "refute",
+"ipa": "rɪˈfjut",
+"pos": "v",
+"lvl": "C1",
+"def": "To prove that something is wrong.",
+"ex": "The data refutes his claim.",
+"m": {
+"tr": "çürütmek",
+"es": "refutar",
+"pt": "refutar",
+"de": "widerlegen",
+"ru": "опровергать",
+"uk": "спростовувати"
+},
+"d": {
+"tr": "Bir şeyin yanlış olduğunu kanıtlamak.",
+"es": "Demostrar que algo es falso.",
+"pt": "Provar que algo está errado.",
+"de": "Beweisen, dass etwas falsch ist.",
+"ru": "Доказывать ложность чего-то.",
+"uk": "Доводити хибність чогось."
+},
+"e": "❌",
+"c": "communication"
+},
+{
+"id": "c1-concede",
+"w": "concede",
+"ipa": "kənˈsid",
+"pos": "v",
+"lvl": "C1",
+"def": "To admit that something is true, often unwillingly.",
+"ex": "He conceded that he had made a mistake.",
+"m": {
+"tr": "kabul etmek (istemeyerek)",
+"es": "admitir",
+"pt": "admitir",
+"de": "einräumen",
+"ru": "признавать (неохотно)",
+"uk": "визнавати (неохоче)"
+},
+"d": {
+"tr": "Genelde istemeyerek bir şeyin doğru olduğunu kabul etmek.",
+"es": "Admitir que algo es cierto, a menudo a regañadientes.",
+"pt": "Admitir que algo é verdade, muitas vezes a contragosto.",
+"de": "Widerwillig zugeben.",
+"ru": "Неохотно признать правоту.",
+"uk": "Неохоче визнати правоту."
+},
+"e": "🏳️",
+"c": "communication"
+},
+{
+"id": "c1-mediate",
+"w": "mediate",
+"ipa": "ˈmi.di.eɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To help two sides in a disagreement reach an agreement.",
+"ex": "A lawyer mediated between the two families.",
+"m": {
+"tr": "arabuluculuk yapmak",
+"es": "mediar",
+"pt": "mediar",
+"de": "vermitteln (Streit)",
+"ru": "посредничать",
+"uk": "бути посередником"
+},
+"d": {
+"tr": "Anlaşmazlık içindeki iki tarafın uzlaşmasına yardım etmek.",
+"es": "Ayudar a dos partes enfrentadas a llegar a un acuerdo.",
+"pt": "Ajudar dois lados em conflito a chegar a um acordo.",
+"de": "Zwei Seiten im Streit zu einer Einigung helfen.",
+"ru": "Помогать сторонам договориться.",
+"uk": "Допомагати сторонам домовитися."
+},
+"e": "⚖️",
+"c": "communication"
+},
+{
+"id": "c1-gist",
+"w": "gist",
+"ipa": "dʒɪst",
+"pos": "n",
+"lvl": "C1",
+"def": "The main idea of something.",
+"ex": "I didn't understand every word, but I got the gist.",
+"m": {
+"tr": "ana fikir, özü",
+"es": "lo esencial",
+"pt": "a ideia principal",
+"de": "das Wesentliche",
+"ru": "суть",
+"uk": "суть"
+},
+"d": {
+"tr": "Bir şeyin ana fikri.",
+"es": "La idea principal de algo.",
+"pt": "A ideia principal de algo.",
+"de": "Der Hauptinhalt von etwas.",
+"ru": "Основная мысль чего-то.",
+"uk": "Основна думка чогось."
+},
+"e": "📌",
+"c": "communication"
+},
+{
+"id": "c1-beat-around-the-bush",
+"w": "beat around the bush",
+"ipa": "ˌbit əˌraʊnd ðə ˈbʊʃ",
+"pos": "phr",
+"lvl": "C1",
+"def": "To avoid saying something directly.",
+"ex": "Stop beating around the bush and tell me.",
+"m": {
+"tr": "lafı dolandırmak",
+"es": "andarse con rodeos",
+"pt": "enrolar",
+"de": "um den heißen Brei herumreden",
+"ru": "ходить вокруг да около",
+"uk": "ходити манівцями"
+},
+"d": {
+"tr": "Bir şeyi doğrudan söylemekten kaçınmak.",
+"es": "Evitar decir algo directamente.",
+"pt": "Evitar dizer algo diretamente.",
+"de": "Etwas nicht direkt sagen.",
+"ru": "Избегать прямых слов.",
+"uk": "Уникати прямих слів."
+},
+"e": "🌳",
+"c": "communication"
+},
+{
+"id": "c1-jargon",
+"w": "jargon",
+"ipa": "ˈdʒɑr.ɡən",
+"pos": "n",
+"lvl": "C1",
+"def": "Special words used by a group that others find hard to understand.",
+"ex": "The report is full of legal jargon.",
+"m": {
+"tr": "meslek jargonu",
+"es": "jerga técnica",
+"pt": "jargão",
+"de": "Fachjargon",
+"ru": "жаргон (профессиональный)",
+"uk": "жаргон (професійний)"
+},
+"d": {
+"tr": "Bir grubun kullandığı, başkalarının zor anladığı özel kelimeler.",
+"es": "Palabras especiales de un grupo, difíciles para otros.",
+"pt": "Palavras especiais de um grupo, difíceis para outros.",
+"de": "Fachsprache, die andere schwer verstehen.",
+"ru": "Особые слова группы, непонятные другим.",
+"uk": "Особливі слова групи, незрозумілі іншим."
+},
+"e": "🧑‍🔬",
+"c": "communication"
+},
+{
+"id": "c1-aspiration",
+"w": "aspiration",
+"ipa": "ˌæs.pəˈreɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A strong hope to achieve something important.",
+"ex": "Her aspiration is to run her own company.",
+"m": {
+"tr": "özlem, hedef",
+"es": "aspiración",
+"pt": "aspiração",
+"de": "Bestrebung",
+"ru": "стремление",
+"uk": "прагнення"
+},
+"d": {
+"tr": "Önemli bir şeyi başarmaya dair güçlü umut.",
+"es": "Fuerte deseo de lograr algo importante.",
+"pt": "Forte desejo de conseguir algo importante.",
+"de": "Starke Hoffnung, etwas Wichtiges zu erreichen.",
+"ru": "Сильная надежда достичь важного.",
+"uk": "Сильна надія досягти важливого."
+},
+"e": "🌠",
+"c": "goals"
+},
+{
+"id": "c1-envisage",
+"w": "envisage",
+"ipa": "ɪnˈvɪz.ɪdʒ",
+"pos": "v",
+"lvl": "C1",
+"def": "To imagine something that could happen in the future.",
+"ex": "I envisage moving abroad in five years.",
+"m": {
+"tr": "öngörmek, tasavvur etmek",
+"es": "prever, imaginar",
+"pt": "vislumbrar",
+"de": "ins Auge fassen",
+"ru": "предвидеть, представлять",
+"uk": "передбачати, уявляти"
+},
+"d": {
+"tr": "Gelecekte olabilecek bir şeyi hayal etmek.",
+"es": "Imaginar algo que podría pasar en el futuro.",
+"pt": "Imaginar algo que pode acontecer no futuro.",
+"de": "Sich etwas Zukünftiges vorstellen.",
+"ru": "Представлять возможное будущее.",
+"uk": "Уявляти можливе майбутнє."
+},
+"e": "🔭",
+"c": "goals"
+},
+{
+"id": "c1-attain",
+"w": "attain",
+"ipa": "əˈteɪn",
+"pos": "v",
+"lvl": "C1",
+"def": "To succeed in getting something after effort.",
+"ex": "Few students attain the top grade.",
+"m": {
+"tr": "ulaşmak, elde etmek",
+"es": "alcanzar",
+"pt": "atingir",
+"de": "erlangen",
+"ru": "достигать",
+"uk": "досягати"
+},
+"d": {
+"tr": "Çabadan sonra bir şeyi elde etmeyi başarmak.",
+"es": "Conseguir algo tras esforzarse.",
+"pt": "Conseguir algo depois de esforço.",
+"de": "Nach Mühe etwas erreichen.",
+"ru": "Добиваться чего-то усилием.",
+"uk": "Домагатися чогось зусиллям."
+},
+"e": "🏔️",
+"c": "goals"
+},
+{
+"id": "c1-perseverance",
+"w": "perseverance",
+"ipa": "ˌpɜr.səˈvɪr.əns",
+"pos": "n",
+"lvl": "C1",
+"def": "Continuing to try in spite of difficulties.",
+"ex": "Learning a language takes perseverance.",
+"m": {
+"tr": "sebat",
+"es": "perseverancia",
+"pt": "perseverança",
+"de": "Beharrlichkeit",
+"ru": "настойчивость",
+"uk": "наполегливість"
+},
+"d": {
+"tr": "Zorluklara rağmen denemeye devam etmek.",
+"es": "Seguir intentándolo pese a las dificultades.",
+"pt": "Continuar tentando apesar das dificuldades.",
+"de": "Trotz Schwierigkeiten weitermachen.",
+"ru": "Упорство несмотря на трудности.",
+"uk": "Упертість попри труднощі."
+},
+"e": "🐌",
+"c": "goals"
+},
+{
+"id": "c1-prioritise",
+"w": "prioritise",
+"ipa": "praɪˈɔr.ə.taɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To decide what is most important and do it first.",
+"ex": "You need to prioritise your tasks.",
+"m": {
+"tr": "öncelik vermek",
+"es": "priorizar",
+"pt": "priorizar",
+"de": "priorisieren",
+"ru": "расставлять приоритеты",
+"uk": "визначати пріоритети"
+},
+"d": {
+"tr": "En önemli olana karar verip önce onu yapmak.",
+"es": "Decidir qué es lo más importante y hacerlo antes.",
+"pt": "Decidir o mais importante e fazer primeiro.",
+"de": "Das Wichtigste zuerst erledigen.",
+"ru": "Решать, что важнее, и делать это первым.",
+"uk": "Вирішувати, що важливіше, і робити це першим."
+},
+"e": "📋",
+"c": "goals"
+},
+{
+"id": "c1-benchmark",
+"w": "benchmark",
+"ipa": "ˈbentʃ.mɑrk",
+"pos": "n",
+"lvl": "C1",
+"def": "A standard used to measure or compare things.",
+"ex": "Use last year's sales as a benchmark.",
+"m": {
+"tr": "ölçüt",
+"es": "referencia",
+"pt": "referência",
+"de": "Maßstab",
+"ru": "ориентир, эталон",
+"uk": "орієнтир, еталон"
+},
+"d": {
+"tr": "Bir şeyleri ölçmek ya da karşılaştırmak için kullanılan standart.",
+"es": "Estándar para medir o comparar cosas.",
+"pt": "Padrão para medir ou comparar coisas.",
+"de": "Standard zum Messen oder Vergleichen.",
+"ru": "Стандарт для сравнения.",
+"uk": "Стандарт для порівняння."
+},
+"e": "📐",
+"c": "goals"
+},
+{
+"id": "c1-incentive",
+"w": "incentive",
+"ipa": "ɪnˈsen.tɪv",
+"pos": "n",
+"lvl": "C1",
+"def": "Something that encourages you to do something.",
+"ex": "The bonus is an incentive to work harder.",
+"m": {
+"tr": "teşvik",
+"es": "incentivo",
+"pt": "incentivo",
+"de": "Anreiz",
+"ru": "стимул",
+"uk": "стимул"
+},
+"d": {
+"tr": "Seni bir şeyi yapmaya teşvik eden şey.",
+"es": "Algo que te anima a hacer algo.",
+"pt": "Algo que estimula você a fazer algo.",
+"de": "Etwas, das zu etwas anregt.",
+"ru": "То, что побуждает к действию.",
+"uk": "Те, що спонукає до дії."
+},
+"e": "🥕",
+"c": "goals"
+},
+{
+"id": "c1-culminate",
+"w": "culminate",
+"ipa": "ˈkʌl.mə.neɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To end with an important result.",
+"ex": "Years of training culminated in an Olympic medal.",
+"m": {
+"tr": "doruğa ulaşmak",
+"es": "culminar",
+"pt": "culminar",
+"de": "gipfeln",
+"ru": "завершиться (кульминацией)",
+"uk": "увінчатися"
+},
+"d": {
+"tr": "Önemli bir sonuçla bitmek.",
+"es": "Terminar con un resultado importante.",
+"pt": "Terminar com um resultado importante.",
+"de": "Mit einem wichtigen Ergebnis enden.",
+"ru": "Завершиться важным результатом.",
+"uk": "Завершитися важливим результатом."
+},
+"e": "🏔️",
+"c": "goals"
+},
+{
+"id": "c1-foster",
+"w": "foster",
+"ipa": "ˈfɔs.tər",
+"pos": "v",
+"lvl": "C1",
+"def": "To help something grow or develop.",
+"ex": "Good teachers foster curiosity.",
+"m": {
+"tr": "geliştirmek, beslemek",
+"es": "fomentar",
+"pt": "fomentar",
+"de": "fördern",
+"ru": "способствовать развитию",
+"uk": "сприяти розвитку"
+},
+"d": {
+"tr": "Bir şeyin büyümesine ya da gelişmesine yardım etmek.",
+"es": "Ayudar a que algo crezca o se desarrolle.",
+"pt": "Ajudar algo a crescer ou se desenvolver.",
+"de": "Helfen, dass etwas wächst.",
+"ru": "Помогать чему-то развиваться.",
+"uk": "Допомагати чомусь розвиватися."
+},
+"e": "🌱",
+"c": "goals"
+},
+{
+"id": "c1-momentum",
+"w": "momentum",
+"ipa": "moʊˈmen.təm",
+"pos": "n",
+"lvl": "C1",
+"def": "The force that keeps something moving or growing.",
+"ex": "The project is gaining momentum.",
+"m": {
+"tr": "ivme",
+"es": "impulso",
+"pt": "impulso",
+"de": "Schwung",
+"ru": "импульс, динамика",
+"uk": "імпульс, динаміка"
+},
+"d": {
+"tr": "Bir şeyin hareket etmeye ya da büyümeye devam etmesini sağlayan güç.",
+"es": "La fuerza que hace que algo siga avanzando.",
+"pt": "A força que mantém algo em movimento.",
+"de": "Kraft, die etwas in Bewegung hält.",
+"ru": "Сила, поддерживающая движение.",
+"uk": "Сила, що підтримує рух."
+},
+"e": "🎢",
+"c": "goals"
+},
+{
+"id": "c1-trajectory",
+"w": "trajectory",
+"ipa": "trəˈdʒek.tər.i",
+"pos": "n",
+"lvl": "C1",
+"def": "The direction in which something develops over time.",
+"ex": "Her career is on an upward trajectory.",
+"m": {
+"tr": "gidişat, yörünge",
+"es": "trayectoria",
+"pt": "trajetória",
+"de": "Verlauf",
+"ru": "траектория",
+"uk": "траєкторія"
+},
+"d": {
+"tr": "Bir şeyin zamanla geliştiği yön.",
+"es": "La dirección en la que algo se desarrolla.",
+"pt": "A direção em que algo se desenvolve.",
+"de": "Die Richtung einer Entwicklung.",
+"ru": "Направление развития со временем.",
+"uk": "Напрям розвитку з часом."
+},
+"e": "📈",
+"c": "goals"
+},
+{
+"id": "c1-aspire",
+"w": "aspire",
+"ipa": "əˈspaɪr",
+"pos": "v",
+"lvl": "C1",
+"def": "To have a strong wish to achieve something.",
+"ex": "He aspires to be a pilot.",
+"m": {
+"tr": "arzulamak, hedeflemek",
+"es": "aspirar",
+"pt": "aspirar",
+"de": "anstreben",
+"ru": "стремиться (стать)",
+"uk": "прагнути (стати)"
+},
+"d": {
+"tr": "Bir şeyi başarmak için güçlü bir istek duymak.",
+"es": "Tener un fuerte deseo de lograr algo.",
+"pt": "Ter um forte desejo de conseguir algo.",
+"de": "Den starken Wunsch haben, etwas zu erreichen.",
+"ru": "Сильно хотеть чего-то достичь.",
+"uk": "Сильно прагнути чогось досягти."
+},
+"e": "🌟",
+"c": "goals"
+},
+{
+"id": "c1-long-term",
+"w": "long-term",
+"ipa": "ˌlɔŋˈtɜrm",
+"pos": "adj",
+"lvl": "C1",
+"def": "Lasting or planned for a long time in the future.",
+"ex": "What are your long-term plans?",
+"m": {
+"tr": "uzun vadeli",
+"es": "a largo plazo",
+"pt": "de longo prazo",
+"de": "langfristig",
+"ru": "долгосрочный",
+"uk": "довгостроковий"
+},
+"d": {
+"tr": "Gelecekte uzun süre devam eden ya da planlanan.",
+"es": "Que dura o se planea para mucho tiempo.",
+"pt": "Que dura ou é planejado para muito tempo.",
+"de": "Lange dauernd oder geplant.",
+"ru": "Рассчитанный на долгий срок.",
+"uk": "Розрахований на довгий строк."
+},
+"e": "🗓️",
+"c": "goals"
+},
+{
+"id": "c1-tenacity",
+"w": "tenacity",
+"ipa": "təˈnæs.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "The quality of not giving up easily.",
+"ex": "Her tenacity helped her win.",
+"m": {
+"tr": "azim",
+"es": "tenacidad",
+"pt": "tenacidade",
+"de": "Hartnäckigkeit",
+"ru": "упорство",
+"uk": "завзятість"
+},
+"d": {
+"tr": "Kolay vazgeçmeme niteliği.",
+"es": "La cualidad de no rendirse fácilmente.",
+"pt": "A qualidade de não desistir fácil.",
+"de": "Die Eigenschaft, nicht leicht aufzugeben.",
+"ru": "Качество не сдаваться легко.",
+"uk": "Якість не здаватися легко."
+},
+"e": "🦀",
+"c": "goals"
+},
+{
+"id": "c1-accountability",
+"w": "accountability",
+"ipa": "əˌkaʊn.təˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "Being responsible for your actions and results.",
+"ex": "A study partner gives you accountability.",
+"m": {
+"tr": "hesap verebilirlik",
+"es": "rendición de cuentas",
+"pt": "responsabilização",
+"de": "Verantwortlichkeit",
+"ru": "подотчётность",
+"uk": "підзвітність"
+},
+"d": {
+"tr": "Eylemlerinden ve sonuçlarından sorumlu olmak.",
+"es": "Ser responsable de tus actos y resultados.",
+"pt": "Ser responsável por seus atos e resultados.",
+"de": "Für Handlungen und Ergebnisse geradestehen.",
+"ru": "Ответственность за свои действия.",
+"uk": "Відповідальність за свої дії."
+},
+"e": "🧾",
+"c": "goals"
+},
+{
+"id": "c1-self-motivated",
+"w": "self-motivated",
+"ipa": "ˌself ˈmoʊ.tə.veɪ.tɪd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Able to work hard without others pushing you.",
+"ex": "Remote workers need to be self-motivated.",
+"m": {
+"tr": "kendi kendini motive eden",
+"es": "automotivado",
+"pt": "automotivado",
+"de": "selbstmotiviert",
+"ru": "самомотивированный",
+"uk": "самомотивований"
+},
+"d": {
+"tr": "Başkaları zorlamadan sıkı çalışabilen.",
+"es": "Capaz de esforzarse sin que nadie le empuje.",
+"pt": "Capaz de se esforçar sem ninguém empurrar.",
+"de": "Kann ohne Druck von außen hart arbeiten.",
+"ru": "Работающий усердно без внешнего давления.",
+"uk": "Що працює старанно без зовнішнього тиску."
+},
+"e": "⚡",
+"c": "goals"
+},
+{
+"id": "c1-follow-through",
+"w": "follow through",
+"ipa": "ˌfɑl.oʊ ˈθru",
+"pos": "pv",
+"lvl": "C1",
+"def": "To finish something you have started or promised.",
+"ex": "It's easy to make plans; the hard part is following through.",
+"m": {
+"tr": "sonuna kadar götürmek",
+"es": "cumplir hasta el final",
+"pt": "levar adiante",
+"de": "durchziehen",
+"ru": "доводить до конца",
+"uk": "доводити до кінця"
+},
+"d": {
+"tr": "Başladığın ya da söz verdiğin şeyi bitirmek.",
+"es": "Terminar algo que empezaste o prometiste.",
+"pt": "Terminar algo que começou ou prometeu.",
+"de": "Etwas Begonnenes zu Ende bringen.",
+"ru": "Доводить начатое до конца.",
+"uk": "Доводити розпочате до кінця."
+},
+"e": "➡️",
+"c": "goals"
 }
 ]
