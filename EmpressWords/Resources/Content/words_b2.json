@@ -23677,5 +23677,2084 @@
 },
 "e": "🌍",
 "c": "people"
+},
+{
+"id": "b2-evaluation",
+"w": "evaluation",
+"ipa": "ɪˌvæl.juˈeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A judgment of how good something is.",
+"ex": "We had a job evaluation.",
+"m": {
+"tr": "değerlendirme (süreç)",
+"es": "evaluación (valoración)",
+"pt": "avaliação (apreciação)",
+"de": "Bewertung (Beurteilung)",
+"ru": "оценка (результатов)",
+"uk": "оцінка (результатів)"
+},
+"d": {
+"tr": "Bir şeyin ne kadar iyi olduğunun yargısı.",
+"es": "Juicio sobre la calidad de algo.",
+"pt": "Juízo sobre a qualidade de algo.",
+"de": "Urteil über Qualität.",
+"ru": "Суждение о качестве.",
+"uk": "Судження про якість."
+},
+"e": "📋",
+"c": "work"
+},
+{
+"id": "b2-everlasting",
+"w": "everlasting",
+"ipa": "ˌɛv.ərˈlæs.tɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Lasting forever.",
+"ex": "They promised everlasting love.",
+"m": {
+"tr": "sonsuz",
+"es": "eterno (perdurable)",
+"pt": "eterno (duradouro)",
+"de": "ewig",
+"ru": "вечный",
+"uk": "вічний"
+},
+"d": {
+"tr": "Sonsuza dek süren.",
+"es": "Que dura para siempre.",
+"pt": "Que dura para sempre.",
+"de": "Für immer dauernd.",
+"ru": "Длящийся вечно.",
+"uk": "Що триває вічно."
+},
+"e": "♾️",
+"c": "describing"
+},
+{
+"id": "b2-evidently",
+"w": "evidently",
+"ipa": "ˈɛv.ə.dənt.li",
+"pos": "adv",
+"lvl": "B2",
+"def": "Clearly; it seems.",
+"ex": "Evidently, he forgot.",
+"m": {
+"tr": "belli ki (açıkça)",
+"es": "evidentemente",
+"pt": "evidentemente",
+"de": "offenbar",
+"ru": "очевидно (по-видимому)",
+"uk": "вочевидь"
+},
+"d": {
+"tr": "Açıkça görüldüğü gibi.",
+"es": "Según parece claro.",
+"pt": "Conforme parece claro.",
+"de": "Wie es scheint.",
+"ru": "Судя по всему.",
+"uk": "Судячи з усього."
+},
+"e": "👁️",
+"c": "thinking"
+},
+{
+"id": "b2-evolution",
+"w": "evolution",
+"ipa": "ˌɛv.əˈlu.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Slow change and development over time.",
+"ex": "We studied human evolution.",
+"m": {
+"tr": "evrim",
+"es": "evolución",
+"pt": "evolução",
+"de": "Evolution",
+"ru": "эволюция",
+"uk": "еволюція"
+},
+"d": {
+"tr": "Zaman içinde yavaş değişim ve gelişme.",
+"es": "Cambio lento con el tiempo.",
+"pt": "Mudança lenta com o tempo.",
+"de": "Langsame Entwicklung.",
+"ru": "Медленное изменение во времени.",
+"uk": "Повільна зміна з часом."
+},
+"e": "🦍",
+"c": "college"
+},
+{
+"id": "b2-evolve",
+"w": "evolve",
+"ipa": "ɪˈvɑlv",
+"pos": "v",
+"lvl": "B2",
+"def": "To develop slowly.",
+"ex": "The company has evolved a lot.",
+"m": {
+"tr": "evrilmek, gelişmek",
+"es": "evolucionar",
+"pt": "evoluir",
+"de": "sich entwickeln",
+"ru": "развиваться (эволюционировать)",
+"uk": "еволюціонувати"
+},
+"d": {
+"tr": "Yavaşça gelişmek.",
+"es": "Desarrollarse poco a poco.",
+"pt": "Desenvolver-se pouco a pouco.",
+"de": "Sich langsam entwickeln.",
+"ru": "Постепенно развиваться.",
+"uk": "Поступово розвиватися."
+},
+"e": "🌱",
+"c": "goals"
+},
+{
+"id": "b2-exaggeration",
+"w": "exaggeration",
+"ipa": "ɪɡˌzædʒ.əˈreɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Saying something is bigger or worse than it is.",
+"ex": "That's an exaggeration!",
+"m": {
+"tr": "abartı",
+"es": "exageración",
+"pt": "exagero",
+"de": "Übertreibung",
+"ru": "преувеличение",
+"uk": "перебільшення"
+},
+"d": {
+"tr": "Bir şeyi olduğundan büyük gösterme.",
+"es": "Decir que algo es más de lo que es.",
+"pt": "Dizer que algo é mais do que é.",
+"de": "Etwas größer darstellen.",
+"ru": "Приукрашивание фактов.",
+"uk": "Прикрашання фактів."
+},
+"e": "🎈",
+"c": "communication"
+},
+{
+"id": "b2-exceed",
+"w": "exceed",
+"ipa": "ɪkˈsid",
+"pos": "v",
+"lvl": "B2",
+"def": "To be more than a limit.",
+"ex": "Don't exceed the speed limit.",
+"m": {
+"tr": "aşmak (sınırı)",
+"es": "exceder",
+"pt": "exceder",
+"de": "überschreiten",
+"ru": "превышать",
+"uk": "перевищувати"
+},
+"d": {
+"tr": "Bir sınırdan fazla olmak.",
+"es": "Pasar de un límite.",
+"pt": "Passar de um limite.",
+"de": "Über eine Grenze gehen.",
+"ru": "Выходить за предел.",
+"uk": "Виходити за межу."
+},
+"e": "⬆️",
+"c": "trafficSafety"
+},
+{
+"id": "b2-excel",
+"w": "excel",
+"ipa": "ɪkˈsɛl",
+"pos": "v",
+"lvl": "B2",
+"def": "To be very good at something.",
+"ex": "She excels at math.",
+"m": {
+"tr": "çok başarılı olmak",
+"es": "sobresalir",
+"pt": "ser excelente",
+"de": "sich auszeichnen",
+"ru": "преуспевать",
+"uk": "відзначатися"
+},
+"d": {
+"tr": "Bir şeyde çok iyi olmak.",
+"es": "Ser muy bueno en algo.",
+"pt": "Ser muito bom em algo.",
+"de": "Sehr gut in etwas sein.",
+"ru": "Быть отличным в чём-то.",
+"uk": "Бути відмінним у чомусь."
+},
+"e": "🌟",
+"c": "goals"
+},
+{
+"id": "b2-exception",
+"w": "exception",
+"ipa": "ɪkˈsɛp.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that does not follow the rule.",
+"ex": "There are no exceptions.",
+"m": {
+"tr": "istisna",
+"es": "excepción",
+"pt": "exceção",
+"de": "Ausnahme",
+"ru": "исключение",
+"uk": "виняток"
+},
+"d": {
+"tr": "Kurala uymayan şey.",
+"es": "Algo que no sigue la regla.",
+"pt": "Algo que não segue a regra.",
+"de": "Was nicht der Regel folgt.",
+"ru": "То, что выпадает из правила.",
+"uk": "Те, що випадає з правила."
+},
+"e": "☝️",
+"c": "thinking"
+},
+{
+"id": "b2-exceptional",
+"w": "exceptional",
+"ipa": "ɪkˈsɛp.ʃə.nəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Unusually good.",
+"ex": "She is an exceptional student.",
+"m": {
+"tr": "olağanüstü (istisnai)",
+"es": "fuera de serie",
+"pt": "excecional",
+"de": "außergewöhnlich (herausragend)",
+"ru": "исключительный",
+"uk": "винятковий"
+},
+"d": {
+"tr": "Alışılmadık derecede iyi.",
+"es": "Fuera de lo común en calidad.",
+"pt": "Fora do comum em qualidade.",
+"de": "Ungewöhnlich gut.",
+"ru": "Необычайно хороший.",
+"uk": "Незвичайно добрий."
+},
+"e": "🏆",
+"c": "describing"
+},
+{
+"id": "b2-excessive",
+"w": "excessive",
+"ipa": "ɪkˈsɛs.ɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Too much.",
+"ex": "Avoid excessive sugar.",
+"m": {
+"tr": "aşırı (fazla)",
+"es": "excesivo",
+"pt": "excessivo",
+"de": "übermäßig",
+"ru": "чрезмерный",
+"uk": "надмірний"
+},
+"d": {
+"tr": "Çok fazla.",
+"es": "En exceso.",
+"pt": "Em excesso.",
+"de": "Zu viel.",
+"ru": "Слишком большой.",
+"uk": "Занадто великий."
+},
+"e": "📈",
+"c": "describing"
+},
+{
+"id": "b2-exclaim",
+"w": "exclaim",
+"ipa": "ɪkˈskleɪm",
+"pos": "v",
+"lvl": "B2",
+"def": "To say suddenly with strong feeling.",
+"ex": "\"Wow!\" she exclaimed.",
+"m": {
+"tr": "haykırmak (aniden)",
+"es": "exclamar",
+"pt": "exclamar",
+"de": "ausrufen",
+"ru": "воскликнуть",
+"uk": "вигукнути"
+},
+"d": {
+"tr": "Güçlü duyguyla aniden söylemek.",
+"es": "Decir de golpe con emoción.",
+"pt": "Dizer de súbito com emoção.",
+"de": "Plötzlich gefühlvoll sagen.",
+"ru": "Внезапно сказать с чувством.",
+"uk": "Раптово сказати з почуттям."
+},
+"e": "❗",
+"c": "communication"
+},
+{
+"id": "b2-exclamation-mark",
+"w": "exclamation mark",
+"ipa": "ˌɛk.skləˈmeɪ.ʃən ˌmɑrk",
+"pos": "n",
+"lvl": "B2",
+"def": "The mark ! in writing.",
+"ex": "End the sentence with an exclamation mark.",
+"m": {
+"tr": "ünlem işareti",
+"es": "signo de exclamación",
+"pt": "ponto de exclamação",
+"de": "Ausrufezeichen",
+"ru": "восклицательный знак",
+"uk": "знак оклику"
+},
+"d": {
+"tr": "Yazıdaki ! işareti.",
+"es": "El signo ! de la escritura.",
+"pt": "O sinal ! da escrita.",
+"de": "Das Zeichen !.",
+"ru": "Знак ! на письме.",
+"uk": "Знак ! на письмі."
+},
+"e": "❗",
+"c": "college"
+},
+{
+"id": "b2-exclude",
+"w": "exclude",
+"ipa": "ɪkˈsklud",
+"pos": "v",
+"lvl": "B2",
+"def": "To not include.",
+"ex": "The price excludes tax.",
+"m": {
+"tr": "hariç tutmak",
+"es": "excluir",
+"pt": "excluir",
+"de": "ausschließen",
+"ru": "исключать",
+"uk": "виключати"
+},
+"d": {
+"tr": "Dahil etmemek.",
+"es": "No incluir.",
+"pt": "Não incluir.",
+"de": "Nicht einschließen.",
+"ru": "Не включать.",
+"uk": "Не включати."
+},
+"e": "🚫",
+"c": "people"
+},
+{
+"id": "b2-exclusively",
+"w": "exclusively",
+"ipa": "ɪkˈsklu.sɪv.li",
+"pos": "adv",
+"lvl": "B2",
+"def": "Only.",
+"ex": "This offer is exclusively for members.",
+"m": {
+"tr": "yalnızca",
+"es": "exclusivamente",
+"pt": "exclusivamente",
+"de": "ausschließlich",
+"ru": "исключительно",
+"uk": "виключно"
+},
+"d": {
+"tr": "Sadece.",
+"es": "Solo y únicamente.",
+"pt": "Só e unicamente.",
+"de": "Nur und allein.",
+"ru": "Только лишь.",
+"uk": "Тільки лише."
+},
+"e": "🔒",
+"c": "describing"
+},
+{
+"id": "b2-executive",
+"w": "executive",
+"ipa": "ɪɡˈzɛk.jə.tɪv",
+"pos": "n",
+"lvl": "B2",
+"def": "A senior manager in a company.",
+"ex": "She is a sales executive.",
+"m": {
+"tr": "yönetici",
+"es": "ejecutivo",
+"pt": "executivo",
+"de": "Führungskraft",
+"ru": "руководитель (топ-менеджер)",
+"uk": "керівник (топменеджер)"
+},
+"d": {
+"tr": "Şirkette üst düzey yönetici.",
+"es": "Directivo de una empresa.",
+"pt": "Dirigente de uma empresa.",
+"de": "Leitende Person in einer Firma.",
+"ru": "Старший руководитель фирмы.",
+"uk": "Старший керівник фірми."
+},
+"e": "👔",
+"c": "work"
+},
+{
+"id": "b2-exhaust",
+"w": "exhaust",
+"ipa": "ɪɡˈzɔst",
+"pos": "v",
+"lvl": "B2",
+"def": "To make very tired.",
+"ex": "The trip exhausted us.",
+"m": {
+"tr": "bitkin düşürmek",
+"es": "agotar",
+"pt": "esgotar",
+"de": "erschöpfen",
+"ru": "изматывать",
+"uk": "виснажувати"
+},
+"d": {
+"tr": "Çok yormak.",
+"es": "Cansar muchísimo.",
+"pt": "Cansar muitíssimo.",
+"de": "Völlig ermüden.",
+"ru": "Сильно утомлять.",
+"uk": "Сильно втомлювати."
+},
+"e": "😮‍💨",
+"c": "feelings"
+},
+{
+"id": "b2-exhausting",
+"w": "exhausting",
+"ipa": "ɪɡˈzɔ.stɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Making you very tired.",
+"ex": "It was an exhausting day.",
+"m": {
+"tr": "yorucu (bitkin düşüren)",
+"es": "agotador (extenuante)",
+"pt": "esgotante",
+"de": "erschöpfend",
+"ru": "изнурительный",
+"uk": "виснажливий"
+},
+"d": {
+"tr": "Çok yoran.",
+"es": "Que cansa muchísimo.",
+"pt": "Que cansa muitíssimo.",
+"de": "Macht völlig müde.",
+"ru": "Отнимающий все силы.",
+"uk": "Що забирає всі сили."
+},
+"e": "🥵",
+"c": "feelings"
+},
+{
+"id": "b2-exhaustion",
+"w": "exhaustion",
+"ipa": "ɪɡˈzɔs.tʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Extreme tiredness.",
+"ex": "He collapsed from exhaustion.",
+"m": {
+"tr": "bitkinlik",
+"es": "agotamiento",
+"pt": "exaustão",
+"de": "Erschöpfung",
+"ru": "истощение",
+"uk": "виснаження"
+},
+"d": {
+"tr": "Aşırı yorgunluk.",
+"es": "Cansancio extremo.",
+"pt": "Cansaço extremo.",
+"de": "Extreme Müdigkeit.",
+"ru": "Крайняя усталость.",
+"uk": "Крайня втома."
+},
+"e": "😴",
+"c": "feelings"
+},
+{
+"id": "b2-exhibit",
+"w": "exhibit",
+"ipa": "ɪɡˈzɪb.ɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To show in public.",
+"ex": "The museum exhibits old coins.",
+"m": {
+"tr": "sergilemek",
+"es": "exhibir",
+"pt": "expor",
+"de": "ausstellen",
+"ru": "выставлять",
+"uk": "виставляти"
+},
+"d": {
+"tr": "Halka göstermek.",
+"es": "Mostrar al público.",
+"pt": "Mostrar ao público.",
+"de": "Öffentlich zeigen.",
+"ru": "Показывать публике.",
+"uk": "Показувати публіці."
+},
+"e": "🖼️",
+"c": "people"
+},
+{
+"id": "b2-existing",
+"w": "existing",
+"ipa": "ɪɡˈzɪs.tɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Already there.",
+"ex": "We will improve the existing system.",
+"m": {
+"tr": "mevcut",
+"es": "existente",
+"pt": "existente",
+"de": "bestehend",
+"ru": "существующий",
+"uk": "наявний"
+},
+"d": {
+"tr": "Zaten var olan.",
+"es": "Que ya existe.",
+"pt": "Que já existe.",
+"de": "Schon vorhanden.",
+"ru": "Уже имеющийся.",
+"uk": "Уже наявний."
+},
+"e": "📌",
+"c": "describing"
+},
+{
+"id": "b2-exotic",
+"w": "exotic",
+"ipa": "ɪɡˈzɑt.ɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "From a far, unusual place.",
+"ex": "I love exotic fruit.",
+"m": {
+"tr": "egzotik",
+"es": "exótico",
+"pt": "exótico",
+"de": "exotisch",
+"ru": "экзотический",
+"uk": "екзотичний"
+},
+"d": {
+"tr": "Uzak ve sıra dışı bir yerden.",
+"es": "De un lugar lejano y raro.",
+"pt": "De um lugar distante e raro.",
+"de": "Aus fernen Ländern.",
+"ru": "Из далёких необычных мест.",
+"uk": "З далеких незвичних місць."
+},
+"e": "🦜",
+"c": "describing"
+},
+{
+"id": "b2-expansion",
+"w": "expansion",
+"ipa": "ɪkˈspæn.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Getting bigger.",
+"ex": "The company plans an expansion.",
+"m": {
+"tr": "genişleme",
+"es": "expansión",
+"pt": "expansão",
+"de": "Expansion",
+"ru": "расширение",
+"uk": "розширення"
+},
+"d": {
+"tr": "Daha büyük olma.",
+"es": "Hacerse más grande.",
+"pt": "Tornar-se maior.",
+"de": "Wachstum.",
+"ru": "Увеличение в размерах.",
+"uk": "Збільшення в розмірах."
+},
+"e": "📈",
+"c": "work"
+},
+{
+"id": "b2-expectation",
+"w": "expectation",
+"ipa": "ˌɛk.spɛkˈteɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A belief about what will happen.",
+"ex": "The film didn't meet my expectations.",
+"m": {
+"tr": "beklenti",
+"es": "expectativa",
+"pt": "expectativa (o que se espera)",
+"de": "Erwartung",
+"ru": "ожидание",
+"uk": "очікування"
+},
+"d": {
+"tr": "Ne olacağına dair inanç.",
+"es": "Lo que crees que pasará.",
+"pt": "O que crês que vai acontecer.",
+"de": "Was man erwartet.",
+"ru": "Представление о будущем.",
+"uk": "Уявлення про майбутнє."
+},
+"e": "💭",
+"c": "thinking"
+},
+{
+"id": "b2-expedition",
+"w": "expedition",
+"ipa": "ˌɛk.spəˈdɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A long organized trip to explore.",
+"ex": "They went on an expedition to the Arctic.",
+"m": {
+"tr": "keşif gezisi",
+"es": "expedición",
+"pt": "expedição",
+"de": "Expedition",
+"ru": "экспедиция",
+"uk": "експедиція"
+},
+"d": {
+"tr": "Keşfetmek için uzun düzenli yolculuk.",
+"es": "Viaje largo para explorar.",
+"pt": "Viagem longa para explorar.",
+"de": "Lange Forschungsreise.",
+"ru": "Долгое путешествие для исследования.",
+"uk": "Довга подорож для дослідження."
+},
+"e": "🧭",
+"c": "people"
+},
+{
+"id": "b2-explode",
+"w": "explode",
+"ipa": "ɪkˈsploʊd",
+"pos": "v",
+"lvl": "B2",
+"def": "To burst with a loud noise.",
+"ex": "The balloon exploded.",
+"m": {
+"tr": "patlamak (infilak)",
+"es": "explotar",
+"pt": "explodir",
+"de": "explodieren",
+"ru": "взрываться",
+"uk": "вибухати"
+},
+"d": {
+"tr": "Yüksek sesle patlamak.",
+"es": "Reventar con gran ruido.",
+"pt": "Rebentar com grande ruído.",
+"de": "Mit lautem Knall zerplatzen.",
+"ru": "Разрываться с грохотом.",
+"uk": "Розриватися з гуркотом."
+},
+"e": "💥",
+"c": "problems"
+},
+{
+"id": "b2-exploit",
+"w": "exploit",
+"ipa": "ɪkˈsplɔɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To use unfairly, or to make good use of.",
+"ex": "They exploit their workers.",
+"m": {
+"tr": "sömürmek",
+"es": "explotar (abusar)",
+"pt": "explorar (abusar)",
+"de": "ausbeuten",
+"ru": "эксплуатировать",
+"uk": "експлуатувати"
+},
+"d": {
+"tr": "Haksızca kullanmak.",
+"es": "Aprovecharse injustamente.",
+"pt": "Aproveitar-se injustamente.",
+"de": "Unfair ausnutzen.",
+"ru": "Использовать в своих целях.",
+"uk": "Використовувати у своїх цілях."
+},
+"e": "🤑",
+"c": "work"
+},
+{
+"id": "b2-explorer",
+"w": "explorer",
+"ipa": "ɪkˈsplɔr.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who travels to unknown places.",
+"ex": "He was a famous explorer.",
+"m": {
+"tr": "kâşif",
+"es": "explorador",
+"pt": "explorador",
+"de": "Entdecker",
+"ru": "исследователь (путешественник)",
+"uk": "мандрівник-дослідник"
+},
+"d": {
+"tr": "Bilinmeyen yerlere giden kişi.",
+"es": "Persona que viaja a sitios desconocidos.",
+"pt": "Pessoa que viaja a sítios desconhecidos.",
+"de": "Wer Unbekanntes bereist.",
+"ru": "Тот, кто ездит в неведомые края.",
+"uk": "Той, хто їздить у незвідані краї."
+},
+"e": "🗺️",
+"c": "people"
+},
+{
+"id": "b2-expressive",
+"w": "expressive",
+"ipa": "ɪkˈsprɛs.ɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Showing feelings clearly.",
+"ex": "She has very expressive eyes.",
+"m": {
+"tr": "ifadeli",
+"es": "expresivo",
+"pt": "expressivo",
+"de": "ausdrucksstark",
+"ru": "выразительный",
+"uk": "виразний"
+},
+"d": {
+"tr": "Duyguları açıkça gösteren.",
+"es": "Que muestra los sentimientos.",
+"pt": "Que mostra os sentimentos.",
+"de": "Zeigt Gefühle deutlich.",
+"ru": "Ярко передающий чувства.",
+"uk": "Яскраво передає почуття."
+},
+"e": "🎭",
+"c": "communication"
+},
+{
+"id": "b2-exquisite",
+"w": "exquisite",
+"ipa": "ɪkˈskwɪz.ɪt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very beautiful and delicate.",
+"ex": "The food was exquisite.",
+"m": {
+"tr": "nefis, zarif",
+"es": "exquisito",
+"pt": "requintado",
+"de": "exquisit",
+"ru": "изысканный",
+"uk": "вишуканий"
+},
+"d": {
+"tr": "Çok güzel ve narin.",
+"es": "Bellísimo y delicado.",
+"pt": "Belíssimo e delicado.",
+"de": "Sehr fein und schön.",
+"ru": "Тонко прекрасный.",
+"uk": "Тонко прекрасний."
+},
+"e": "💎",
+"c": "describing"
+},
+{
+"id": "b2-extensive",
+"w": "extensive",
+"ipa": "ɪkˈstɛn.sɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Large in amount or area.",
+"ex": "He has extensive experience.",
+"m": {
+"tr": "kapsamlı, geniş",
+"es": "extenso",
+"pt": "extenso",
+"de": "umfangreich",
+"ru": "обширный",
+"uk": "широкий (великий)"
+},
+"d": {
+"tr": "Miktar ya da alan olarak büyük.",
+"es": "Grande en cantidad o área.",
+"pt": "Grande em quantidade ou área.",
+"de": "Groß an Umfang.",
+"ru": "Большой по объёму.",
+"uk": "Великий за обсягом."
+},
+"e": "🌐",
+"c": "describing"
+},
+{
+"id": "b2-external",
+"w": "external",
+"ipa": "ɪkˈstɜr.nəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "On the outside.",
+"ex": "Use an external hard drive.",
+"m": {
+"tr": "harici",
+"es": "externo",
+"pt": "externo",
+"de": "extern",
+"ru": "внешний (наружный)",
+"uk": "зовнішній (сторонній)"
+},
+"d": {
+"tr": "Dışarıda olan.",
+"es": "Que está fuera.",
+"pt": "Que está fora.",
+"de": "Außerhalb.",
+"ru": "Наружный.",
+"uk": "Сторонній."
+},
+"e": "🔲",
+"c": "describing"
+},
+{
+"id": "b2-extract",
+"w": "extract",
+"ipa": "ɪkˈstrækt",
+"pos": "v",
+"lvl": "B2",
+"def": "To take something out.",
+"ex": "They extract oil from the ground.",
+"m": {
+"tr": "çıkarmak (özünü)",
+"es": "extraer",
+"pt": "extrair",
+"de": "gewinnen (herausholen)",
+"ru": "извлекать",
+"uk": "видобувати"
+},
+"d": {
+"tr": "Bir şeyi dışarı çıkarmak.",
+"es": "Sacar algo de dentro.",
+"pt": "Tirar algo de dentro.",
+"de": "Herausholen.",
+"ru": "Доставать изнутри.",
+"uk": "Діставати зсередини."
+},
+"e": "⛏️",
+"c": "work"
+},
+{
+"id": "b2-fabric",
+"w": "fabric",
+"ipa": "ˈfæb.rɪk",
+"pos": "n",
+"lvl": "B2",
+"def": "Cloth.",
+"ex": "This fabric is soft.",
+"m": {
+"tr": "kumaş",
+"es": "tela",
+"pt": "tecido",
+"de": "Stoff",
+"ru": "ткань",
+"uk": "тканина"
+},
+"d": {
+"tr": "Bez.",
+"es": "Material para hacer ropa.",
+"pt": "Material para fazer roupa.",
+"de": "Material für Kleidung.",
+"ru": "Материал для одежды.",
+"uk": "Матеріал для одягу."
+},
+"e": "🧵",
+"c": "describing"
+},
+{
+"id": "b2-fabulous",
+"w": "fabulous",
+"ipa": "ˈfæb.jə.ləs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Extremely good.",
+"ex": "You look fabulous!",
+"m": {
+"tr": "muhteşem (harika)",
+"es": "fabuloso",
+"pt": "fabuloso",
+"de": "fabelhaft",
+"ru": "сказочный (потрясающий)",
+"uk": "казковий (чудовий)"
+},
+"d": {
+"tr": "Son derece iyi.",
+"es": "Estupendo.",
+"pt": "Estupendo.",
+"de": "Großartig.",
+"ru": "Восхитительный.",
+"uk": "Розкішний (чудовий)."
+},
+"e": "✨",
+"c": "describing"
+},
+{
+"id": "b2-facilitate",
+"w": "facilitate",
+"ipa": "fəˈsɪl.ə.teɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To make easier.",
+"ex": "The app facilitates learning.",
+"m": {
+"tr": "kolaylaştırmak",
+"es": "facilitar",
+"pt": "facilitar",
+"de": "erleichtern",
+"ru": "облегчать",
+"uk": "полегшувати"
+},
+"d": {
+"tr": "Daha kolay yapmak.",
+"es": "Hacer más fácil.",
+"pt": "Tornar mais fácil.",
+"de": "Einfacher machen.",
+"ru": "Делать легче.",
+"uk": "Робити легшим."
+},
+"e": "🛠️",
+"c": "work"
+},
+{
+"id": "b2-facilities",
+"w": "facilities",
+"ipa": "fəˈsɪl.ə.tiz",
+"pos": "n",
+"lvl": "B2",
+"def": "Buildings or equipment for a purpose.",
+"ex": "The hotel has great facilities.",
+"m": {
+"tr": "tesisler",
+"es": "instalaciones",
+"pt": "instalações",
+"de": "Einrichtungen",
+"ru": "удобства, объекты",
+"uk": "зручності, об'єкти"
+},
+"d": {
+"tr": "Belli bir amaç için bina ya da donanım.",
+"es": "Edificios o equipos para algo.",
+"pt": "Edifícios ou equipamentos para algo.",
+"de": "Gebäude oder Anlagen.",
+"ru": "Помещения и оборудование.",
+"uk": "Приміщення та обладнання."
+},
+"e": "🏊",
+"c": "townServices"
+},
+{
+"id": "b2-factor",
+"w": "factor",
+"ipa": "ˈfæk.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "One thing that causes a result.",
+"ex": "Price is an important factor.",
+"m": {
+"tr": "etken",
+"es": "factor",
+"pt": "fator",
+"de": "Faktor",
+"ru": "фактор",
+"uk": "чинник"
+},
+"d": {
+"tr": "Bir sonuca yol açan şey.",
+"es": "Algo que influye en un resultado.",
+"pt": "Algo que influencia um resultado.",
+"de": "Etwas, das ein Ergebnis beeinflusst.",
+"ru": "То, что влияет на итог.",
+"uk": "Те, що впливає на підсумок."
+},
+"e": "🔢",
+"c": "thinking"
+},
+{
+"id": "b2-faith",
+"w": "faith",
+"ipa": "feɪθ",
+"pos": "n",
+"lvl": "B2",
+"def": "Strong trust, or religious belief.",
+"ex": "I have faith in you.",
+"m": {
+"tr": "inanç, güven",
+"es": "fe",
+"pt": "fé",
+"de": "Glaube, Vertrauen",
+"ru": "вера",
+"uk": "віра"
+},
+"d": {
+"tr": "Güçlü güven ya da dini inanç.",
+"es": "Confianza fuerte o creencia.",
+"pt": "Confiança forte ou crença.",
+"de": "Starkes Vertrauen.",
+"ru": "Сильное доверие.",
+"uk": "Сильна довіра."
+},
+"e": "🙏",
+"c": "feelings"
+},
+{
+"id": "b2-fame",
+"w": "fame",
+"ipa": "feɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "Being famous.",
+"ex": "She found fame on TikTok.",
+"m": {
+"tr": "şöhret",
+"es": "fama",
+"pt": "fama",
+"de": "Ruhm",
+"ru": "слава",
+"uk": "слава"
+},
+"d": {
+"tr": "Ünlü olma.",
+"es": "Ser conocido por mucha gente.",
+"pt": "Ser conhecido por muita gente.",
+"de": "Das Berühmtsein.",
+"ru": "Известность.",
+"uk": "Відомість."
+},
+"e": "🌟",
+"c": "people"
+},
+{
+"id": "b2-fascinated",
+"w": "fascinated",
+"ipa": "ˈfæs.ə.neɪ.tɪd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very interested.",
+"ex": "The kids were fascinated by the animals.",
+"m": {
+"tr": "büyülenmiş",
+"es": "fascinado",
+"pt": "fascinado",
+"de": "fasziniert",
+"ru": "очарованный",
+"uk": "зачарований"
+},
+"d": {
+"tr": "Çok ilgili.",
+"es": "Muy interesado.",
+"pt": "Muito interessado.",
+"de": "Sehr interessiert.",
+"ru": "Сильно увлечённый.",
+"uk": "Сильно захоплений."
+},
+"e": "🤩",
+"c": "feelings"
+},
+{
+"id": "b2-fascination",
+"w": "fascination",
+"ipa": "ˌfæs.əˈneɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Great interest.",
+"ex": "He has a fascination with space.",
+"m": {
+"tr": "hayranlık",
+"es": "fascinación",
+"pt": "fascínio",
+"de": "Faszination",
+"ru": "увлечённость",
+"uk": "захоплення"
+},
+"d": {
+"tr": "Büyük ilgi.",
+"es": "Gran interés.",
+"pt": "Grande interesse.",
+"de": "Großes Interesse.",
+"ru": "Большой интерес.",
+"uk": "Великий інтерес."
+},
+"e": "🔭",
+"c": "feelings"
+},
+{
+"id": "b2-fatal",
+"w": "fatal",
+"ipa": "ˈfeɪ.təl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Causing death, or very serious.",
+"ex": "It was a fatal accident.",
+"m": {
+"tr": "ölümcül (kaza)",
+"es": "fatal",
+"pt": "fatal",
+"de": "tödlich (Unfall)",
+"ru": "роковой, смертельный",
+"uk": "фатальний"
+},
+"d": {
+"tr": "Ölüme yol açan ya da çok ciddi.",
+"es": "Que causa la muerte.",
+"pt": "Que causa a morte.",
+"de": "Mit Todesfolge.",
+"ru": "Ведущий к гибели.",
+"uk": "Що веде до загибелі."
+},
+"e": "☠️",
+"c": "problems"
+},
+{
+"id": "b2-fate",
+"w": "fate",
+"ipa": "feɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A power that decides what happens.",
+"ex": "It was fate that we met.",
+"m": {
+"tr": "kısmet",
+"es": "destino (azar)",
+"pt": "sina",
+"de": "Schicksal (Fügung)",
+"ru": "рок",
+"uk": "фатум"
+},
+"d": {
+"tr": "Ne olacağına karar veren güç.",
+"es": "Fuerza que decide lo que pasa.",
+"pt": "Força que decide o que acontece.",
+"de": "Macht, die alles bestimmt.",
+"ru": "Сила, решающая всё.",
+"uk": "Сила, що вирішує все."
+},
+"e": "🎲",
+"c": "thinking"
+},
+{
+"id": "b2-father-in-law",
+"w": "father-in-law",
+"ipa": "ˈfɑ.ðər.ɪn.lɔ",
+"pos": "n",
+"lvl": "B2",
+"def": "Your husband's or wife's father.",
+"ex": "My father-in-law is a farmer.",
+"m": {
+"tr": "kayınpeder",
+"es": "suegro",
+"pt": "sogro",
+"de": "Schwiegervater",
+"ru": "свёкор, тесть",
+"uk": "свекор, тесть"
+},
+"d": {
+"tr": "Eşinin babası.",
+"es": "Padre de tu esposo o esposa.",
+"pt": "Pai do teu cônjuge.",
+"de": "Vater des Ehepartners.",
+"ru": "Отец супруга.",
+"uk": "Батько чоловіка чи дружини."
+},
+"e": "👴",
+"c": "people"
+},
+{
+"id": "b2-feat",
+"w": "feat",
+"ipa": "fit",
+"pos": "n",
+"lvl": "B2",
+"def": "Something difficult that you achieve.",
+"ex": "Climbing Everest is an amazing feat.",
+"m": {
+"tr": "başarı (zor iş)",
+"es": "hazaña",
+"pt": "proeza",
+"de": "Leistung (Großtat)",
+"ru": "подвиг",
+"uk": "звершення"
+},
+"d": {
+"tr": "Başardığın zor bir şey.",
+"es": "Logro difícil.",
+"pt": "Feito difícil.",
+"de": "Schwer Erreichtes.",
+"ru": "Трудное достижение.",
+"uk": "Важке досягнення."
+},
+"e": "🏅",
+"c": "goals"
+},
+{
+"id": "b2-federal",
+"w": "federal",
+"ipa": "ˈfɛd.ər.əl",
+"pos": "adj",
+"lvl": "B2",
+"def": "About the central government.",
+"ex": "It's a federal law.",
+"m": {
+"tr": "federal",
+"es": "federal",
+"pt": "federal",
+"de": "Bundes-",
+"ru": "федеральный",
+"uk": "федеральний"
+},
+"d": {
+"tr": "Merkezi hükümetle ilgili.",
+"es": "Del gobierno central.",
+"pt": "Do governo central.",
+"de": "Die Zentralregierung betreffend.",
+"ru": "Относящийся к центральной власти.",
+"uk": "Що стосується центральної влади."
+},
+"e": "🏛️",
+"c": "townServices"
+},
+{
+"id": "b2-fictional",
+"w": "fictional",
+"ipa": "ˈfɪk.ʃə.nəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not real; from a story.",
+"ex": "Sherlock Holmes is a fictional detective.",
+"m": {
+"tr": "kurgusal",
+"es": "ficticio",
+"pt": "fictício",
+"de": "fiktiv",
+"ru": "вымышленный",
+"uk": "вигаданий"
+},
+"d": {
+"tr": "Gerçek değil, hikâyeden.",
+"es": "No real, de una historia.",
+"pt": "Não real, de uma história.",
+"de": "Ausgedacht.",
+"ru": "Придуманный.",
+"uk": "Видуманий."
+},
+"e": "📖",
+"c": "describing"
+},
+{
+"id": "b2-fierce",
+"w": "fierce",
+"ipa": "fɪrs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Violent, or very strong.",
+"ex": "There was fierce competition.",
+"m": {
+"tr": "şiddetli, vahşi",
+"es": "feroz",
+"pt": "feroz",
+"de": "heftig, wild",
+"ru": "свирепый, ожесточённый",
+"uk": "лютий, запеклий"
+},
+"d": {
+"tr": "Şiddetli ya da çok güçlü.",
+"es": "Violento o muy intenso.",
+"pt": "Violento ou muito intenso.",
+"de": "Wild oder sehr stark.",
+"ru": "Неистовый.",
+"uk": "Шалений."
+},
+"e": "🐯",
+"c": "describing"
+},
+{
+"id": "b2-figurative",
+"w": "figurative",
+"ipa": "ˈfɪɡ.jər.ə.tɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not meaning exactly what the words say.",
+"ex": "It's a figurative expression.",
+"m": {
+"tr": "mecazi",
+"es": "figurado",
+"pt": "figurado",
+"de": "bildlich",
+"ru": "переносный (смысл)",
+"uk": "переносний (зміст)"
+},
+"d": {
+"tr": "Kelimelerin tam anlamı olmayan.",
+"es": "Con un sentido no literal.",
+"pt": "Com um sentido não literal.",
+"de": "Nicht wörtlich gemeint.",
+"ru": "Не в прямом смысле.",
+"uk": "Не в прямому значенні."
+},
+"e": "🎨",
+"c": "communication"
+},
+{
+"id": "b2-fingernail",
+"w": "fingernail",
+"ipa": "ˈfɪŋ.ɡər.neɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "The hard part at the end of your finger.",
+"ex": "She painted her fingernails.",
+"m": {
+"tr": "tırnak",
+"es": "uña",
+"pt": "unha",
+"de": "Fingernagel",
+"ru": "ноготь",
+"uk": "ніготь"
+},
+"d": {
+"tr": "Parmağın ucundaki sert kısım.",
+"es": "Parte dura al final del dedo.",
+"pt": "Parte dura na ponta do dedo.",
+"de": "Harter Teil am Finger.",
+"ru": "Твёрдая часть на кончике пальца.",
+"uk": "Тверда частина на кінчику пальця."
+},
+"e": "💅",
+"c": "people"
+},
+{
+"id": "b2-fireplace",
+"w": "fireplace",
+"ipa": "ˈfaɪr.pleɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "A place in a room for a fire.",
+"ex": "We sat by the fireplace.",
+"m": {
+"tr": "şömine",
+"es": "chimenea",
+"pt": "lareira",
+"de": "Kamin",
+"ru": "камин",
+"uk": "камін"
+},
+"d": {
+"tr": "Odada ateş yakılan yer.",
+"es": "Lugar de una sala para hacer fuego.",
+"pt": "Lugar de uma sala para fazer fogo.",
+"de": "Feuerstelle im Zimmer.",
+"ru": "Место для огня в комнате.",
+"uk": "Місце для вогню в кімнаті."
+},
+"e": "🔥",
+"c": "apartment"
+},
+{
+"id": "b2-first-language",
+"w": "first language",
+"ipa": "ˌfɜrst ˈlæŋ.ɡwɪdʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "The language you learn first as a child.",
+"ex": "Her first language is Russian.",
+"m": {
+"tr": "ana dil",
+"es": "lengua materna",
+"pt": "língua materna",
+"de": "Muttersprache",
+"ru": "родной язык",
+"uk": "рідна мова"
+},
+"d": {
+"tr": "Çocukken ilk öğrendiğin dil.",
+"es": "Idioma que aprendes de niño.",
+"pt": "Língua que aprendes em criança.",
+"de": "Erste Sprache als Kind.",
+"ru": "Первый язык с детства.",
+"uk": "Перша мова з дитинства."
+},
+"e": "🗣️",
+"c": "communication"
+},
+{
+"id": "b2-flawless",
+"w": "flawless",
+"ipa": "ˈflɔ.ləs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Perfect.",
+"ex": "Her English is flawless.",
+"m": {
+"tr": "kusursuz",
+"es": "impecable",
+"pt": "impecável",
+"de": "makellos",
+"ru": "безупречный",
+"uk": "бездоганний"
+},
+"d": {
+"tr": "Mükemmel.",
+"es": "Sin ningún defecto.",
+"pt": "Sem nenhum defeito.",
+"de": "Ohne Fehler.",
+"ru": "Без единого изъяна.",
+"uk": "Без жодної вади."
+},
+"e": "💯",
+"c": "describing"
+},
+{
+"id": "b2-flee",
+"w": "flee",
+"ipa": "fli",
+"pos": "v",
+"lvl": "B2",
+"def": "To run away from danger.",
+"ex": "People fled the fire.",
+"m": {
+"tr": "kaçmak (tehlikeden)",
+"es": "huir",
+"pt": "fugir",
+"de": "fliehen",
+"ru": "бежать (спасаться)",
+"uk": "тікати (рятуватися)"
+},
+"d": {
+"tr": "Tehlikeden kaçmak.",
+"es": "Escapar de un peligro.",
+"pt": "Escapar de um perigo.",
+"de": "Vor Gefahr weglaufen.",
+"ru": "Спасаться от опасности.",
+"uk": "Рятуватися від небезпеки."
+},
+"e": "🏃",
+"c": "problems"
+},
+{
+"id": "b2-fleet",
+"w": "fleet",
+"ipa": "flit",
+"pos": "n",
+"lvl": "B2",
+"def": "A group of ships or vehicles.",
+"ex": "The company has a fleet of trucks.",
+"m": {
+"tr": "filo",
+"es": "flota",
+"pt": "frota",
+"de": "Flotte",
+"ru": "флот, парк машин",
+"uk": "флот, парк машин"
+},
+"d": {
+"tr": "Gemi ya da araç grubu.",
+"es": "Grupo de barcos o vehículos.",
+"pt": "Grupo de navios ou veículos.",
+"de": "Gruppe von Schiffen.",
+"ru": "Группа судов или машин.",
+"uk": "Група суден чи машин."
+},
+"e": "🚢",
+"c": "work"
+},
+{
+"id": "b2-flexibility",
+"w": "flexibility",
+"ipa": "ˌflɛk.səˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Being able to change easily.",
+"ex": "The job offers flexibility.",
+"m": {
+"tr": "esneklik",
+"es": "flexibilidad",
+"pt": "flexibilidade",
+"de": "Flexibilität",
+"ru": "гибкость",
+"uk": "гнучкість"
+},
+"d": {
+"tr": "Kolayca değişebilme.",
+"es": "Capacidad de adaptarse.",
+"pt": "Capacidade de se adaptar.",
+"de": "Fähigkeit, sich anzupassen.",
+"ru": "Способность меняться.",
+"uk": "Здатність змінюватися."
+},
+"e": "🧘",
+"c": "work"
+},
+{
+"id": "b2-flip",
+"w": "flip",
+"ipa": "flɪp",
+"pos": "v",
+"lvl": "B2",
+"def": "To turn over quickly.",
+"ex": "Flip the pancake.",
+"m": {
+"tr": "çevirmek (ters)",
+"es": "voltear",
+"pt": "virar (ao contrário)",
+"de": "wenden (umdrehen)",
+"ru": "переворачивать",
+"uk": "перевертати"
+},
+"d": {
+"tr": "Hızlıca ters çevirmek.",
+"es": "Dar la vuelta rápido.",
+"pt": "Virar depressa.",
+"de": "Schnell umdrehen.",
+"ru": "Быстро переворачивать.",
+"uk": "Швидко перевертати."
+},
+"e": "🔄",
+"c": "describing"
+},
+{
+"id": "b2-fluency",
+"w": "fluency",
+"ipa": "ˈflu.ən.si",
+"pos": "n",
+"lvl": "B2",
+"def": "Speaking a language easily.",
+"ex": "Practice improves fluency.",
+"m": {
+"tr": "akıcılık",
+"es": "fluidez",
+"pt": "fluência",
+"de": "Sprachgewandtheit",
+"ru": "беглость (речи)",
+"uk": "вільність (мовлення)"
+},
+"d": {
+"tr": "Bir dili kolayca konuşma.",
+"es": "Hablar un idioma con soltura.",
+"pt": "Falar uma língua com facilidade.",
+"de": "Leichtes Sprechen.",
+"ru": "Лёгкость речи на языке.",
+"uk": "Легкість мовлення."
+},
+"e": "💬",
+"c": "communication"
+},
+{
+"id": "b2-fluid",
+"w": "fluid",
+"ipa": "ˈflu.ɪd",
+"pos": "n",
+"lvl": "B2",
+"def": "A liquid.",
+"ex": "Drink plenty of fluids.",
+"m": {
+"tr": "sıvı (içecek)",
+"es": "líquido (fluido)",
+"pt": "fluido",
+"de": "Flüssigkeit (Getränk)",
+"ru": "жидкость (питьё)",
+"uk": "рідина (пиття)"
+},
+"d": {
+"tr": "Bir sıvı.",
+"es": "Sustancia que fluye.",
+"pt": "Substância que flui.",
+"de": "Fließender Stoff.",
+"ru": "Текучая субстанция.",
+"uk": "Текуча субстанція."
+},
+"e": "💧",
+"c": "support"
+},
+{
+"id": "b2-follower",
+"w": "follower",
+"ipa": "ˈfɑl.oʊ.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who follows someone, often online.",
+"ex": "She has a million followers.",
+"m": {
+"tr": "takipçi",
+"es": "seguidor",
+"pt": "seguidor",
+"de": "Follower",
+"ru": "подписчик",
+"uk": "підписник"
+},
+"d": {
+"tr": "Birini takip eden kişi.",
+"es": "Persona que sigue a alguien.",
+"pt": "Pessoa que segue alguém.",
+"de": "Wer jemandem folgt.",
+"ru": "Тот, кто следит за кем-то.",
+"uk": "Той, хто стежить за кимось."
+},
+"e": "👥",
+"c": "communication"
+},
+{
+"id": "b2-following",
+"w": "following",
+"ipa": "ˈfɑl.oʊ.ɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Next.",
+"ex": "We met the following day.",
+"m": {
+"tr": "ertesi, sonraki",
+"es": "siguiente",
+"pt": "seguinte",
+"de": "folgend",
+"ru": "следующий",
+"uk": "наступний"
+},
+"d": {
+"tr": "Sıradaki.",
+"es": "Que va después.",
+"pt": "Que vem depois.",
+"de": "Danach kommend.",
+"ru": "Идущий после.",
+"uk": "Що йде після."
+},
+"e": "➡️",
+"c": "time"
+},
+{
+"id": "b2-footnote",
+"w": "footnote",
+"ipa": "ˈfʊt.noʊt",
+"pos": "n",
+"lvl": "B2",
+"def": "A note at the bottom of a page.",
+"ex": "See the footnote for details.",
+"m": {
+"tr": "dipnot",
+"es": "nota a pie de página",
+"pt": "nota de rodapé",
+"de": "Fußnote",
+"ru": "сноска",
+"uk": "виноска"
+},
+"d": {
+"tr": "Sayfanın altındaki not.",
+"es": "Nota al final de la página.",
+"pt": "Nota no fundo da página.",
+"de": "Anmerkung unten auf der Seite.",
+"ru": "Примечание внизу страницы.",
+"uk": "Примітка внизу сторінки."
+},
+"e": "📝",
+"c": "college"
+},
+{
+"id": "b2-formation",
+"w": "formation",
+"ipa": "fɔrˈmeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "How something is formed, or a shape.",
+"ex": "Look at the rock formations.",
+"m": {
+"tr": "oluşum",
+"es": "formación",
+"pt": "formação",
+"de": "Formation",
+"ru": "образование, формирование",
+"uk": "утворення"
+},
+"d": {
+"tr": "Bir şeyin oluşması ya da şekli.",
+"es": "Cómo se forma algo.",
+"pt": "Como algo se forma.",
+"de": "Wie etwas entsteht.",
+"ru": "Процесс возникновения.",
+"uk": "Процес виникнення."
+},
+"e": "🪨",
+"c": "college"
+},
+{
+"id": "b2-forthcoming",
+"w": "forthcoming",
+"ipa": "ˌfɔrθˈkʌm.ɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Happening soon.",
+"ex": "Check the forthcoming events.",
+"m": {
+"tr": "yaklaşan, gelecek",
+"es": "próximo",
+"pt": "próximo",
+"de": "bevorstehend",
+"ru": "предстоящий",
+"uk": "майбутній (найближчий)"
+},
+"d": {
+"tr": "Yakında olacak.",
+"es": "Que pasará pronto.",
+"pt": "Que vai acontecer em breve.",
+"de": "Bald stattfindend.",
+"ru": "Скоро наступающий.",
+"uk": "Що незабаром настане."
+},
+"e": "📅",
+"c": "time"
+},
+{
+"id": "b2-fragrance",
+"w": "fragrance",
+"ipa": "ˈfreɪ.ɡrəns",
+"pos": "n",
+"lvl": "B2",
+"def": "A nice smell.",
+"ex": "I love the fragrance of roses.",
+"m": {
+"tr": "güzel koku",
+"es": "fragancia",
+"pt": "fragrância",
+"de": "Duft",
+"ru": "аромат",
+"uk": "аромат"
+},
+"d": {
+"tr": "Hoş koku.",
+"es": "Olor agradable.",
+"pt": "Cheiro agradável.",
+"de": "Angenehmer Geruch.",
+"ru": "Приятный запах.",
+"uk": "Приємний запах."
+},
+"e": "🌹",
+"c": "describing"
+},
+{
+"id": "b2-frame",
+"w": "frame",
+"ipa": "freɪm",
+"pos": "n",
+"lvl": "B2",
+"def": "A border around a picture or window.",
+"ex": "Put the photo in a frame.",
+"m": {
+"tr": "çerçeve",
+"es": "marco",
+"pt": "moldura",
+"de": "Rahmen",
+"ru": "рамка",
+"uk": "рамка"
+},
+"d": {
+"tr": "Resim ya da pencere etrafındaki kenar.",
+"es": "Borde alrededor de un cuadro.",
+"pt": "Borda à volta de um quadro.",
+"de": "Rand um ein Bild.",
+"ru": "Обрамление картины.",
+"uk": "Обрамлення картини."
+},
+"e": "🖼️",
+"c": "apartment"
+},
+{
+"id": "b2-frantically",
+"w": "frantically",
+"ipa": "ˈfræn.tɪ.kli",
+"pos": "adv",
+"lvl": "B2",
+"def": "In a fast, worried way.",
+"ex": "She searched frantically for her keys.",
+"m": {
+"tr": "telaşla",
+"es": "frenéticamente",
+"pt": "freneticamente",
+"de": "panisch",
+"ru": "лихорадочно",
+"uk": "гарячково"
+},
+"d": {
+"tr": "Hızlı ve endişeli şekilde.",
+"es": "Con prisa y nervios.",
+"pt": "Com pressa e nervos.",
+"de": "Hastig und panisch.",
+"ru": "В спешке и тревоге.",
+"uk": "У поспіху й тривозі."
+},
+"e": "😰",
+"c": "feelings"
+},
+{
+"id": "b2-frontier",
+"w": "frontier",
+"ipa": "frʌnˈtɪr",
+"pos": "n",
+"lvl": "B2",
+"def": "A border between countries.",
+"ex": "They crossed the frontier at night.",
+"m": {
+"tr": "sınır (ülke)",
+"es": "frontera",
+"pt": "fronteira",
+"de": "Grenze (Land)",
+"ru": "граница (рубеж)",
+"uk": "кордон (рубіж)"
+},
+"d": {
+"tr": "Ülkeler arasındaki sınır.",
+"es": "Límite entre países.",
+"pt": "Limite entre países.",
+"de": "Grenze zwischen Ländern.",
+"ru": "Рубеж между странами.",
+"uk": "Рубіж між країнами."
+},
+"e": "🗺️",
+"c": "townServices"
+},
+{
+"id": "b2-frugal",
+"w": "frugal",
+"ipa": "ˈfru.ɡəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Careful with money.",
+"ex": "He lives a frugal life.",
+"m": {
+"tr": "tutumlu",
+"es": "frugal, ahorrador",
+"pt": "frugal, poupado",
+"de": "sparsam (genügsam)",
+"ru": "бережливый",
+"uk": "ощадливий"
+},
+"d": {
+"tr": "Parayla dikkatli.",
+"es": "Que gasta muy poco.",
+"pt": "Que gasta muito pouco.",
+"de": "Gibt wenig aus.",
+"ru": "Тратящий мало.",
+"uk": "Що витрачає мало."
+},
+"e": "🪙",
+"c": "bank"
+},
+{
+"id": "b2-functional",
+"w": "functional",
+"ipa": "ˈfʌŋk.ʃə.nəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Useful and working.",
+"ex": "The kitchen is simple but functional.",
+"m": {
+"tr": "işlevsel",
+"es": "funcional",
+"pt": "funcional",
+"de": "funktional",
+"ru": "функциональный",
+"uk": "функціональний"
+},
+"d": {
+"tr": "Faydalı ve çalışan.",
+"es": "Práctico y que funciona.",
+"pt": "Prático e que funciona.",
+"de": "Praktisch und funktionierend.",
+"ru": "Практичный и рабочий.",
+"uk": "Практичний і робочий."
+},
+"e": "⚙️",
+"c": "describing"
+},
+{
+"id": "b2-gasp",
+"w": "gasp",
+"ipa": "ɡæsp",
+"pos": "v",
+"lvl": "B2",
+"def": "To breathe in suddenly because of surprise.",
+"ex": "The audience gasped.",
+"m": {
+"tr": "nefesi kesilmek",
+"es": "quedarse sin aliento",
+"pt": "ofegar (de surpresa)",
+"de": "nach Luft schnappen",
+"ru": "ахнуть",
+"uk": "охнути"
+},
+"d": {
+"tr": "Şaşkınlıkla aniden nefes almak.",
+"es": "Tomar aire de golpe por sorpresa.",
+"pt": "Puxar o ar de súbito por surpresa.",
+"de": "Vor Schreck einatmen.",
+"ru": "Резко вдохнуть от удивления.",
+"uk": "Різко вдихнути від подиву."
+},
+"e": "😮",
+"c": "feelings"
+},
+{
+"id": "b2-gateway",
+"w": "gateway",
+"ipa": "ˈɡeɪt.weɪ",
+"pos": "n",
+"lvl": "B2",
+"def": "An entrance, or a way to reach something.",
+"ex": "The city is the gateway to the south.",
+"m": {
+"tr": "kapı (giriş)",
+"es": "puerta de entrada",
+"pt": "porta de entrada",
+"de": "Tor (Zugang)",
+"ru": "ворота (путь к)",
+"uk": "брама (шлях до)"
+},
+"d": {
+"tr": "Bir giriş ya da bir yere ulaşma yolu.",
+"es": "Entrada o paso hacia algo.",
+"pt": "Entrada ou passagem para algo.",
+"de": "Eingang oder Zugang.",
+"ru": "Вход или путь к чему-то.",
+"uk": "Вхід або шлях до чогось."
+},
+"e": "🚪",
+"c": "townServices"
+},
+{
+"id": "b2-gaze",
+"w": "gaze",
+"ipa": "ɡeɪz",
+"pos": "v",
+"lvl": "B2",
+"def": "To look at something for a long time.",
+"ex": "She gazed at the sea.",
+"m": {
+"tr": "dalıp bakmak",
+"es": "contemplar",
+"pt": "contemplar",
+"de": "blicken (lange)",
+"ru": "пристально смотреть",
+"uk": "задивлятися"
+},
+"d": {
+"tr": "Bir şeye uzun süre bakmak.",
+"es": "Mirar algo largo rato.",
+"pt": "Olhar algo muito tempo.",
+"de": "Lange auf etwas schauen.",
+"ru": "Долго смотреть.",
+"uk": "Довго дивитися."
+},
+"e": "👀",
+"c": "people"
+},
+{
+"id": "b2-generosity",
+"w": "generosity",
+"ipa": "ˌdʒɛn.əˈrɑs.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Being generous.",
+"ex": "Thank you for your generosity.",
+"m": {
+"tr": "cömertlik",
+"es": "generosidad",
+"pt": "generosidade",
+"de": "Großzügigkeit",
+"ru": "щедрость",
+"uk": "щедрість"
+},
+"d": {
+"tr": "Cömert olma.",
+"es": "Cualidad de dar con gusto.",
+"pt": "Qualidade de dar com gosto.",
+"de": "Das Großzügigsein.",
+"ru": "Готовность делиться.",
+"uk": "Готовність ділитися."
+},
+"e": "🎁",
+"c": "people"
+},
+{
+"id": "b2-genius",
+"w": "genius",
+"ipa": "ˈdʒin.jəs",
+"pos": "n",
+"lvl": "B2",
+"def": "A very clever person.",
+"ex": "Einstein was a genius.",
+"m": {
+"tr": "dâhi",
+"es": "genio",
+"pt": "génio",
+"de": "Genie",
+"ru": "гений",
+"uk": "геній"
+},
+"d": {
+"tr": "Çok zeki kişi.",
+"es": "Persona muy inteligente.",
+"pt": "Pessoa muito inteligente.",
+"de": "Sehr kluger Mensch.",
+"ru": "Необычайно умный человек.",
+"uk": "Надзвичайно розумна людина."
+},
+"e": "🧠",
+"c": "people"
+},
+{
+"id": "b2-genre",
+"w": "genre",
+"ipa": "ˈʒɑn.rə",
+"pos": "n",
+"lvl": "B2",
+"def": "A type of film, music or book.",
+"ex": "What's your favorite movie genre?",
+"m": {
+"tr": "tür (film, müzik)",
+"es": "género",
+"pt": "género",
+"de": "Genre",
+"ru": "жанр",
+"uk": "жанр"
+},
+"d": {
+"tr": "Film, müzik ya da kitap türü.",
+"es": "Tipo de película o música.",
+"pt": "Tipo de filme ou música.",
+"de": "Art von Film oder Musik.",
+"ru": "Вид фильма или музыки.",
+"uk": "Вид фільму чи музики."
+},
+"e": "🎬",
+"c": "describing"
 }
 ]
