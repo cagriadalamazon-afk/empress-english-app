@@ -16090,5 +16090,1976 @@
 },
 "e": "🪓",
 "c": "apartment"
+},
+{
+"id": "b2-backup",
+"w": "backup",
+"ipa": "ˈbæk.ʌp",
+"pos": "n",
+"lvl": "B2",
+"def": "A copy of files, or extra help.",
+"ex": "Always make a backup of your photos.",
+"m": {
+"tr": "yedek",
+"es": "copia de seguridad",
+"pt": "cópia de segurança",
+"de": "Sicherungskopie",
+"ru": "резервная копия",
+"uk": "резервна копія"
+},
+"d": {
+"tr": "Dosyaların kopyası ya da ek yardım.",
+"es": "Copia de archivos o ayuda extra.",
+"pt": "Cópia de ficheiros ou ajuda extra.",
+"de": "Kopie von Dateien.",
+"ru": "Копия файлов.",
+"uk": "Копія файлів."
+},
+"e": "💾",
+"c": "support"
+},
+{
+"id": "b2-backwards",
+"w": "backwards",
+"ipa": "ˈbæk.wərdz",
+"pos": "adv",
+"lvl": "B2",
+"def": "Toward the back.",
+"ex": "Count backwards from ten.",
+"m": {
+"tr": "geriye doğru",
+"es": "hacia atrás",
+"pt": "para trás",
+"de": "rückwärts",
+"ru": "назад",
+"uk": "назад (у зворотному напрямку)"
+},
+"d": {
+"tr": "Arkaya doğru.",
+"es": "En dirección a la espalda.",
+"pt": "Em direção às costas.",
+"de": "Nach hinten.",
+"ru": "В обратном направлении.",
+"uk": "У зворотному напрямку."
+},
+"e": "⏪",
+"c": "describing"
+},
+{
+"id": "b2-backyard",
+"w": "backyard",
+"ipa": "ˌbækˈjɑrd",
+"pos": "n",
+"lvl": "B2",
+"def": "The garden behind a house.",
+"ex": "The kids play in the backyard.",
+"m": {
+"tr": "arka bahçe",
+"es": "patio trasero",
+"pt": "quintal (dos fundos)",
+"de": "Garten hinterm Haus",
+"ru": "задний двор",
+"uk": "задній двір"
+},
+"d": {
+"tr": "Evin arkasındaki bahçe.",
+"es": "Jardín detrás de la casa.",
+"pt": "Jardim atrás da casa.",
+"de": "Garten hinter dem Haus.",
+"ru": "Двор за домом.",
+"uk": "Двір за будинком."
+},
+"e": "🌳",
+"c": "apartment"
+},
+{
+"id": "b2-badge",
+"w": "badge",
+"ipa": "bædʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "A small sign you wear with your name or a symbol.",
+"ex": "Wear your name badge.",
+"m": {
+"tr": "rozet, yaka kartı",
+"es": "insignia, chapa",
+"pt": "crachá",
+"de": "Abzeichen",
+"ru": "значок, бейдж",
+"uk": "значок, бейдж"
+},
+"d": {
+"tr": "İsminin ya da bir sembolün olduğu küçük işaret.",
+"es": "Señal pequeña con tu nombre.",
+"pt": "Sinal pequeno com o teu nome.",
+"de": "Kleines Schild mit Namen.",
+"ru": "Табличка с именем.",
+"uk": "Табличка з ім'ям."
+},
+"e": "📛",
+"c": "work"
+},
+{
+"id": "b2-bad-tempered",
+"w": "bad-tempered",
+"ipa": "ˌbædˈtɛm.pərd",
+"pos": "adj",
+"lvl": "B2",
+"def": "Often angry.",
+"ex": "My neighbor is bad-tempered.",
+"m": {
+"tr": "huysuz",
+"es": "malhumorado",
+"pt": "mal-humorado",
+"de": "schlecht gelaunt",
+"ru": "вспыльчивый",
+"uk": "дратівливий"
+},
+"d": {
+"tr": "Sık sık sinirlenen.",
+"es": "Que se enfada a menudo.",
+"pt": "Que se zanga muitas vezes.",
+"de": "Oft schlecht gelaunt.",
+"ru": "Часто сердитый.",
+"uk": "Часто сердитий."
+},
+"e": "😠",
+"c": "people"
+},
+{
+"id": "b2-balanced",
+"w": "balanced",
+"ipa": "ˈbæl.ənst",
+"pos": "adj",
+"lvl": "B2",
+"def": "With the right amount of each part.",
+"ex": "Eat a balanced diet.",
+"m": {
+"tr": "dengeli",
+"es": "equilibrado",
+"pt": "equilibrado",
+"de": "ausgewogen",
+"ru": "сбалансированный",
+"uk": "збалансований"
+},
+"d": {
+"tr": "Her kısmı doğru miktarda.",
+"es": "Con la proporción justa.",
+"pt": "Com a proporção certa.",
+"de": "Im richtigen Verhältnis.",
+"ru": "В нужной пропорции.",
+"uk": "У потрібній пропорції."
+},
+"e": "⚖️",
+"c": "describing"
+},
+{
+"id": "b2-ballet",
+"w": "ballet",
+"ipa": "bæˈleɪ",
+"pos": "n",
+"lvl": "B2",
+"def": "A kind of dance with music telling a story.",
+"ex": "She does ballet every week.",
+"m": {
+"tr": "bale",
+"es": "ballet",
+"pt": "balé",
+"de": "Ballett",
+"ru": "балет",
+"uk": "балет"
+},
+"d": {
+"tr": "Müzikle hikâye anlatan dans türü.",
+"es": "Danza que cuenta una historia.",
+"pt": "Dança que conta uma história.",
+"de": "Erzählender Tanz.",
+"ru": "Танец, рассказывающий историю.",
+"uk": "Танець, що розповідає історію."
+},
+"e": "🩰",
+"c": "people"
+},
+{
+"id": "b2-ballot",
+"w": "ballot",
+"ipa": "ˈbæl.ət",
+"pos": "n",
+"lvl": "B2",
+"def": "A paper or system for voting secretly.",
+"ex": "Put your ballot in the box.",
+"m": {
+"tr": "oy pusulası",
+"es": "papeleta",
+"pt": "cédula de voto",
+"de": "Stimmzettel",
+"ru": "избирательный бюллетень",
+"uk": "виборчий бюлетень"
+},
+"d": {
+"tr": "Gizli oy için kâğıt ya da sistem.",
+"es": "Papel para votar en secreto.",
+"pt": "Papel para votar em segredo.",
+"de": "Zettel für geheime Wahl.",
+"ru": "Лист для тайного голосования.",
+"uk": "Аркуш для таємного голосування."
+},
+"e": "🗳️",
+"c": "townServices"
+},
+{
+"id": "b2-ban",
+"w": "ban",
+"ipa": "bæn",
+"pos": "v",
+"lvl": "B2",
+"def": "To officially say something is not allowed.",
+"ex": "They banned smoking in bars.",
+"m": {
+"tr": "yasaklamak (resmen)",
+"es": "prohibir (oficialmente)",
+"pt": "banir",
+"de": "verbieten (amtlich)",
+"ru": "запрещать (официально)",
+"uk": "забороняти (офіційно)"
+},
+"d": {
+"tr": "Bir şeye resmen izin vermemek.",
+"es": "Decir oficialmente que no se permite.",
+"pt": "Dizer oficialmente que não se permite.",
+"de": "Amtlich untersagen.",
+"ru": "Официально не позволять.",
+"uk": "Офіційно не дозволяти."
+},
+"e": "🚫",
+"c": "townServices"
+},
+{
+"id": "b2-bankrupt",
+"w": "bankrupt",
+"ipa": "ˈbæŋk.rʌpt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Not able to pay debts.",
+"ex": "The company went bankrupt.",
+"m": {
+"tr": "iflas etmiş",
+"es": "en bancarrota",
+"pt": "falido",
+"de": "bankrott",
+"ru": "обанкротившийся",
+"uk": "збанкрутілий"
+},
+"d": {
+"tr": "Borçlarını ödeyemeyen.",
+"es": "Que no puede pagar deudas.",
+"pt": "Que não pode pagar dívidas.",
+"de": "Kann Schulden nicht zahlen.",
+"ru": "Не способный платить долги.",
+"uk": "Нездатний платити борги."
+},
+"e": "📉",
+"c": "bank"
+},
+{
+"id": "b2-barn",
+"w": "barn",
+"ipa": "bɑrn",
+"pos": "n",
+"lvl": "B2",
+"def": "A big farm building for animals or crops.",
+"ex": "The horses are in the barn.",
+"m": {
+"tr": "ahır, ambar",
+"es": "granero",
+"pt": "celeiro",
+"de": "Scheune",
+"ru": "амбар, сарай",
+"uk": "клуня, сарай"
+},
+"d": {
+"tr": "Hayvan ya da ürün için büyük çiftlik binası.",
+"es": "Edificio grande de granja.",
+"pt": "Edifício grande de quinta.",
+"de": "Großes Gebäude auf dem Hof.",
+"ru": "Большая постройка на ферме.",
+"uk": "Велика будівля на фермі."
+},
+"e": "🏠",
+"c": "college"
+},
+{
+"id": "b2-barren",
+"w": "barren",
+"ipa": "ˈbær.ən",
+"pos": "adj",
+"lvl": "B2",
+"def": "Land where plants can't grow.",
+"ex": "The land is barren.",
+"m": {
+"tr": "çorak",
+"es": "árido, yermo",
+"pt": "árido",
+"de": "karg",
+"ru": "бесплодный (о земле)",
+"uk": "неродючий"
+},
+"d": {
+"tr": "Bitkinin yetişemediği toprak.",
+"es": "Tierra donde no crece nada.",
+"pt": "Terra onde nada cresce.",
+"de": "Boden, auf dem nichts wächst.",
+"ru": "Земля, где ничего не растёт.",
+"uk": "Земля, де нічого не росте."
+},
+"e": "🏜️",
+"c": "describing"
+},
+{
+"id": "b2-barrier",
+"w": "barrier",
+"ipa": "ˈbær.i.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that stops people going somewhere or doing something.",
+"ex": "Language can be a barrier.",
+"m": {
+"tr": "engel, bariyer",
+"es": "barrera",
+"pt": "barreira",
+"de": "Barriere",
+"ru": "барьер",
+"uk": "бар'єр"
+},
+"d": {
+"tr": "İnsanları durduran şey.",
+"es": "Algo que impide pasar o hacer algo.",
+"pt": "Algo que impede passar ou fazer algo.",
+"de": "Etwas, das aufhält.",
+"ru": "Препятствие на пути.",
+"uk": "Перешкода на шляху."
+},
+"e": "🚧",
+"c": "problems"
+},
+{
+"id": "b2-bartender",
+"w": "bartender",
+"ipa": "ˈbɑrˌtɛn.dər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who serves drinks at a bar.",
+"ex": "The bartender made us cocktails.",
+"m": {
+"tr": "barmen",
+"es": "camarero de barra",
+"pt": "barman",
+"de": "Barkeeper",
+"ru": "бармен",
+"uk": "бармен"
+},
+"d": {
+"tr": "Barda içki servis eden kişi.",
+"es": "Persona que sirve bebidas en un bar.",
+"pt": "Pessoa que serve bebidas num bar.",
+"de": "Wer an der Bar ausschenkt.",
+"ru": "Тот, кто наливает в баре.",
+"uk": "Той, хто наливає в барі."
+},
+"e": "🍹",
+"c": "work"
+},
+{
+"id": "b2-beak",
+"w": "beak",
+"ipa": "bik",
+"pos": "n",
+"lvl": "B2",
+"def": "The hard mouth of a bird.",
+"ex": "The bird has a yellow beak.",
+"m": {
+"tr": "gaga",
+"es": "pico",
+"pt": "bico",
+"de": "Schnabel",
+"ru": "клюв",
+"uk": "дзьоб"
+},
+"d": {
+"tr": "Kuşun sert ağzı.",
+"es": "Boca dura de un pájaro.",
+"pt": "Boca dura de uma ave.",
+"de": "Harter Mund eines Vogels.",
+"ru": "Твёрдый рот птицы.",
+"uk": "Твердий рот птаха."
+},
+"e": "🐦",
+"c": "college"
+},
+{
+"id": "b2-beam",
+"w": "beam",
+"ipa": "bim",
+"pos": "n",
+"lvl": "B2",
+"def": "A line of light, or a long piece of wood or metal.",
+"ex": "A beam of light came through the window.",
+"m": {
+"tr": "ışın, kiriş",
+"es": "rayo, viga",
+"pt": "feixe, viga",
+"de": "Strahl, Balken",
+"ru": "луч, балка",
+"uk": "промінь, балка"
+},
+"d": {
+"tr": "Işık çizgisi ya da uzun tahta.",
+"es": "Línea de luz o pieza larga de madera.",
+"pt": "Linha de luz ou peça longa de madeira.",
+"de": "Lichtstrahl oder Balken.",
+"ru": "Полоса света или брус.",
+"uk": "Смуга світла або брус."
+},
+"e": "🔦",
+"c": "college"
+},
+{
+"id": "b2-belongings",
+"w": "belongings",
+"ipa": "bɪˈlɔŋ.ɪŋz",
+"pos": "n",
+"lvl": "B2",
+"def": "The things you own.",
+"ex": "Don't leave your belongings here.",
+"m": {
+"tr": "eşyalar (kişisel)",
+"es": "pertenencias",
+"pt": "pertences",
+"de": "Habseligkeiten",
+"ru": "вещи, пожитки",
+"uk": "речі, пожитки"
+},
+"d": {
+"tr": "Sahip olduğun şeyler.",
+"es": "Cosas que son tuyas.",
+"pt": "Coisas que são tuas.",
+"de": "Eigene Sachen.",
+"ru": "Личные вещи.",
+"uk": "Особисті речі."
+},
+"e": "🎒",
+"c": "apartment"
+},
+{
+"id": "b2-beneficial",
+"w": "beneficial",
+"ipa": "ˌbɛn.əˈfɪʃ.əl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Good for you.",
+"ex": "Exercise is beneficial.",
+"m": {
+"tr": "faydalı (yararlı)",
+"es": "beneficioso",
+"pt": "benéfico",
+"de": "nützlich, vorteilhaft",
+"ru": "полезный (благотворный)",
+"uk": "корисний (благотворний)"
+},
+"d": {
+"tr": "Senin için iyi olan.",
+"es": "Bueno para ti.",
+"pt": "Bom para ti.",
+"de": "Gut für einen.",
+"ru": "Приносящий пользу.",
+"uk": "Що приносить користь."
+},
+"e": "✅",
+"c": "goals"
+},
+{
+"id": "b2-bestseller",
+"w": "bestseller",
+"ipa": "ˌbɛstˈsɛl.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A book that sells very well.",
+"ex": "Her novel is a bestseller.",
+"m": {
+"tr": "çok satan",
+"es": "superventas",
+"pt": "best-seller",
+"de": "Bestseller",
+"ru": "бестселлер",
+"uk": "бестселер"
+},
+"d": {
+"tr": "Çok iyi satan kitap.",
+"es": "Libro que se vende muchísimo.",
+"pt": "Livro que se vende muitíssimo.",
+"de": "Sehr gut verkauftes Buch.",
+"ru": "Очень продаваемая книга.",
+"uk": "Дуже продавана книжка."
+},
+"e": "📚",
+"c": "work"
+},
+{
+"id": "b2-betray",
+"w": "betray",
+"ipa": "bɪˈtreɪ",
+"pos": "v",
+"lvl": "B2",
+"def": "To hurt someone who trusts you.",
+"ex": "He betrayed his best friend.",
+"m": {
+"tr": "ihanet etmek",
+"es": "traicionar",
+"pt": "trair",
+"de": "verraten",
+"ru": "предавать",
+"uk": "зраджувати"
+},
+"d": {
+"tr": "Sana güvenen birine zarar vermek.",
+"es": "Fallar a quien confía en ti.",
+"pt": "Falhar a quem confia em ti.",
+"de": "Jemandes Vertrauen brechen.",
+"ru": "Обманывать доверие.",
+"uk": "Обманювати довіру."
+},
+"e": "🗡️",
+"c": "people"
+},
+{
+"id": "b2-bid",
+"w": "bid",
+"ipa": "bɪd",
+"pos": "n",
+"lvl": "B2",
+"def": "An offer of money, or an attempt.",
+"ex": "They made a bid for the house.",
+"m": {
+"tr": "teklif (fiyat)",
+"es": "oferta (puja)",
+"pt": "lance",
+"de": "Gebot",
+"ru": "ставка, заявка",
+"uk": "ставка, заявка"
+},
+"d": {
+"tr": "Para teklifi ya da deneme.",
+"es": "Oferta de dinero o intento.",
+"pt": "Oferta de dinheiro ou tentativa.",
+"de": "Geldangebot.",
+"ru": "Предложение цены.",
+"uk": "Пропозиція ціни."
+},
+"e": "💰",
+"c": "work"
+},
+{
+"id": "b2-billion",
+"w": "billion",
+"ipa": "ˈbɪl.jən",
+"pos": "n",
+"lvl": "B2",
+"def": "1,000,000,000.",
+"ex": "The company is worth a billion dollars.",
+"m": {
+"tr": "milyar",
+"es": "mil millones",
+"pt": "bilhão",
+"de": "Milliarde",
+"ru": "миллиард",
+"uk": "мільярд"
+},
+"d": {
+"tr": "Bin milyon.",
+"es": "Un uno con nueve ceros.",
+"pt": "Mil milhões.",
+"de": "Tausend Millionen.",
+"ru": "Тысяча миллионов.",
+"uk": "Тисяча мільйонів."
+},
+"e": "🔢",
+"c": "bank"
+},
+{
+"id": "b2-bind",
+"w": "bind",
+"ipa": "baɪnd",
+"pos": "v",
+"lvl": "B2",
+"def": "To tie together.",
+"ex": "Bind the papers with string.",
+"m": {
+"tr": "bağlamak (sarmak)",
+"es": "atar, encuadernar",
+"pt": "amarrar",
+"de": "binden",
+"ru": "связывать",
+"uk": "зв'язувати"
+},
+"d": {
+"tr": "Bir araya bağlamak.",
+"es": "Atar juntas varias cosas.",
+"pt": "Amarrar várias coisas juntas.",
+"de": "Zusammenbinden.",
+"ru": "Скреплять вместе.",
+"uk": "Скріплювати разом."
+},
+"e": "🪢",
+"c": "describing"
+},
+{
+"id": "b2-biological",
+"w": "biological",
+"ipa": "ˌbaɪ.əˈlɑdʒ.ɪ.kəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "About living things.",
+"ex": "He is my biological father.",
+"m": {
+"tr": "biyolojik",
+"es": "biológico",
+"pt": "biológico",
+"de": "biologisch",
+"ru": "биологический",
+"uk": "біологічний"
+},
+"d": {
+"tr": "Canlılarla ilgili.",
+"es": "Relacionado con los seres vivos.",
+"pt": "Relacionado com os seres vivos.",
+"de": "Lebewesen betreffend.",
+"ru": "Относящийся к живому.",
+"uk": "Що стосується живого."
+},
+"e": "🧬",
+"c": "college"
+},
+{
+"id": "b2-birthplace",
+"w": "birthplace",
+"ipa": "ˈbɜrθ.pleɪs",
+"pos": "n",
+"lvl": "B2",
+"def": "The place where someone was born.",
+"ex": "Izmir is my birthplace.",
+"m": {
+"tr": "doğum yeri",
+"es": "lugar de nacimiento",
+"pt": "local de nascimento",
+"de": "Geburtsort",
+"ru": "место рождения",
+"uk": "місце народження"
+},
+"d": {
+"tr": "Birinin doğduğu yer.",
+"es": "Sitio donde nació alguien.",
+"pt": "Sítio onde alguém nasceu.",
+"de": "Ort der Geburt.",
+"ru": "Где родился человек.",
+"uk": "Де народилася людина."
+},
+"e": "🏡",
+"c": "people"
+},
+{
+"id": "b2-bizarre",
+"w": "bizarre",
+"ipa": "bɪˈzɑr",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very strange.",
+"ex": "It was a bizarre dream.",
+"m": {
+"tr": "tuhaf (garip)",
+"es": "extravagante",
+"pt": "bizarro",
+"de": "bizarr",
+"ru": "причудливый",
+"uk": "химерний"
+},
+"d": {
+"tr": "Çok garip.",
+"es": "Rarísimo.",
+"pt": "Estranhíssimo.",
+"de": "Sehr merkwürdig.",
+"ru": "Чрезвычайно странный.",
+"uk": "Надзвичайно дивний."
+},
+"e": "👽",
+"c": "describing"
+},
+{
+"id": "b2-blade",
+"w": "blade",
+"ipa": "bleɪd",
+"pos": "n",
+"lvl": "B2",
+"def": "The sharp flat part of a knife.",
+"ex": "The blade is very sharp.",
+"m": {
+"tr": "bıçak ağzı",
+"es": "hoja (cuchilla)",
+"pt": "lâmina",
+"de": "Klinge",
+"ru": "лезвие",
+"uk": "лезо"
+},
+"d": {
+"tr": "Bıçağın keskin düz kısmı.",
+"es": "Parte afilada de un cuchillo.",
+"pt": "Parte afiada de uma faca.",
+"de": "Scharfer Teil eines Messers.",
+"ru": "Острая часть ножа.",
+"uk": "Гостра частина ножа."
+},
+"e": "🔪",
+"c": "apartment"
+},
+{
+"id": "b2-blast",
+"w": "blast",
+"ipa": "blæst",
+"pos": "n",
+"lvl": "B2",
+"def": "An explosion, or a strong rush of air.",
+"ex": "A blast of cold air came in.",
+"m": {
+"tr": "patlama, şiddetli esinti",
+"es": "explosión, ráfaga",
+"pt": "explosão, rajada",
+"de": "Explosion, Stoß",
+"ru": "взрыв, порыв",
+"uk": "вибух, порив"
+},
+"d": {
+"tr": "Patlama ya da güçlü hava akımı.",
+"es": "Explosión o fuerte golpe de aire.",
+"pt": "Explosão ou forte rajada de ar.",
+"de": "Knall oder Windstoß.",
+"ru": "Взрыв или сильный порыв.",
+"uk": "Вибух або сильний порив."
+},
+"e": "💥",
+"c": "problems"
+},
+{
+"id": "b2-blaze",
+"w": "blaze",
+"ipa": "bleɪz",
+"pos": "n",
+"lvl": "B2",
+"def": "A large fire.",
+"ex": "Firefighters put out the blaze.",
+"m": {
+"tr": "yangın (büyük)",
+"es": "incendio (llamas)",
+"pt": "incêndio (chamas)",
+"de": "Brand",
+"ru": "пожар, пламя",
+"uk": "пожежа, полум'я"
+},
+"d": {
+"tr": "Büyük ateş.",
+"es": "Fuego grande.",
+"pt": "Fogo grande.",
+"de": "Großes Feuer.",
+"ru": "Сильный огонь.",
+"uk": "Сильний вогонь."
+},
+"e": "🔥",
+"c": "problems"
+},
+{
+"id": "b2-blindness",
+"w": "blindness",
+"ipa": "ˈblaɪnd.nəs",
+"pos": "n",
+"lvl": "B2",
+"def": "Being unable to see.",
+"ex": "The disease can cause blindness.",
+"m": {
+"tr": "körlük",
+"es": "ceguera",
+"pt": "cegueira",
+"de": "Blindheit",
+"ru": "слепота",
+"uk": "сліпота"
+},
+"d": {
+"tr": "Görememe.",
+"es": "No poder ver.",
+"pt": "Não poder ver.",
+"de": "Nicht sehen können.",
+"ru": "Отсутствие зрения.",
+"uk": "Відсутність зору."
+},
+"e": "🦯",
+"c": "people"
+},
+{
+"id": "b2-blink",
+"w": "blink",
+"ipa": "blɪŋk",
+"pos": "v",
+"lvl": "B2",
+"def": "To close and open your eyes quickly.",
+"ex": "Don't blink in the photo!",
+"m": {
+"tr": "göz kırpmak",
+"es": "parpadear",
+"pt": "piscar",
+"de": "blinzeln",
+"ru": "моргать",
+"uk": "кліпати"
+},
+"d": {
+"tr": "Gözleri hızlıca kapayıp açmak.",
+"es": "Cerrar y abrir los ojos rápido.",
+"pt": "Fechar e abrir os olhos depressa.",
+"de": "Augen kurz schließen.",
+"ru": "Быстро смыкать веки.",
+"uk": "Швидко стуляти повіки."
+},
+"e": "😉",
+"c": "people"
+},
+{
+"id": "b2-blur",
+"w": "blur",
+"ipa": "blɜr",
+"pos": "v",
+"lvl": "B2",
+"def": "To become unclear.",
+"ex": "Tears blurred her eyes.",
+"m": {
+"tr": "bulanıklaşmak",
+"es": "nublar, desenfocar",
+"pt": "desfocar, turvar",
+"de": "verschwimmen",
+"ru": "расплываться",
+"uk": "розпливатися"
+},
+"d": {
+"tr": "Belirsiz hale gelmek.",
+"es": "Volverse poco claro.",
+"pt": "Ficar pouco nítido.",
+"de": "Unscharf werden.",
+"ru": "Делаться нечётким.",
+"uk": "Ставати нечітким."
+},
+"e": "🌫️",
+"c": "describing"
+},
+{
+"id": "b2-blush",
+"w": "blush",
+"ipa": "blʌʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "When your face goes red because you're shy.",
+"ex": "She blushed when he smiled.",
+"m": {
+"tr": "kızarmak (utanç)",
+"es": "sonrojarse",
+"pt": "corar",
+"de": "erröten",
+"ru": "краснеть",
+"uk": "червоніти"
+},
+"d": {
+"tr": "Utandığın için yüzün kızarması.",
+"es": "Ponerse rojo de vergüenza.",
+"pt": "Ficar vermelho de vergonha.",
+"de": "Vor Scham rot werden.",
+"ru": "Заливаться краской.",
+"uk": "Заливатися рум'янцем."
+},
+"e": "😊",
+"c": "feelings"
+},
+{
+"id": "b2-blossom",
+"w": "blossom",
+"ipa": "ˈblɑs.əm",
+"pos": "n",
+"lvl": "B2",
+"def": "Flowers on a tree.",
+"ex": "The cherry blossom is beautiful.",
+"m": {
+"tr": "çiçek (ağaç)",
+"es": "flor (de árbol)",
+"pt": "flor (de árvore)",
+"de": "Blüte",
+"ru": "цветение, цветы",
+"uk": "цвіт"
+},
+"d": {
+"tr": "Ağaçtaki çiçekler.",
+"es": "Flores de un árbol.",
+"pt": "Flores de uma árvore.",
+"de": "Blüten am Baum.",
+"ru": "Цветы на дереве.",
+"uk": "Квіти на дереві."
+},
+"e": "🌸",
+"c": "college"
+},
+{
+"id": "b2-bolt",
+"w": "bolt",
+"ipa": "boʊlt",
+"pos": "n",
+"lvl": "B2",
+"def": "A metal pin to lock a door or join things.",
+"ex": "Lock the door with the bolt.",
+"m": {
+"tr": "sürgü, cıvata",
+"es": "cerrojo, perno",
+"pt": "ferrolho, parafuso",
+"de": "Riegel, Bolzen",
+"ru": "засов, болт",
+"uk": "засув, болт"
+},
+"d": {
+"tr": "Kapıyı kilitleyen ya da şeyleri birleştiren metal.",
+"es": "Pieza de metal para cerrar o unir.",
+"pt": "Peça de metal para fechar ou unir.",
+"de": "Metallstift zum Verriegeln.",
+"ru": "Металлический стержень для запора.",
+"uk": "Металевий стрижень для замикання."
+},
+"e": "🔩",
+"c": "apartment"
+},
+{
+"id": "b2-booklet",
+"w": "booklet",
+"ipa": "ˈbʊk.lət",
+"pos": "n",
+"lvl": "B2",
+"def": "A small thin book.",
+"ex": "Read the information booklet.",
+"m": {
+"tr": "kitapçık",
+"es": "folleto, librito",
+"pt": "livreto",
+"de": "Broschüre (Heft)",
+"ru": "брошюра",
+"uk": "брошура"
+},
+"d": {
+"tr": "Küçük ince kitap.",
+"es": "Libro pequeño y fino.",
+"pt": "Livro pequeno e fino.",
+"de": "Dünnes kleines Buch.",
+"ru": "Тонкая книжечка.",
+"uk": "Тонка книжечка."
+},
+"e": "📒",
+"c": "college"
+},
+{
+"id": "b2-bookmark",
+"w": "bookmark",
+"ipa": "ˈbʊk.mɑrk",
+"pos": "n",
+"lvl": "B2",
+"def": "Something that marks your place in a book or website.",
+"ex": "Add this page to your bookmarks.",
+"m": {
+"tr": "yer imi",
+"es": "marcador",
+"pt": "marcador",
+"de": "Lesezeichen",
+"ru": "закладка",
+"uk": "закладка"
+},
+"d": {
+"tr": "Kitapta ya da sitede yerini gösteren şey.",
+"es": "Algo que marca dónde te quedaste.",
+"pt": "Algo que marca onde ficaste.",
+"de": "Markiert die Stelle.",
+"ru": "Отметка места в книге.",
+"uk": "Позначка місця в книжці."
+},
+"e": "🔖",
+"c": "college"
+},
+{
+"id": "b2-booth",
+"w": "booth",
+"ipa": "buθ",
+"pos": "n",
+"lvl": "B2",
+"def": "A small closed area, like at a fair.",
+"ex": "Visit our booth at the fair.",
+"m": {
+"tr": "stant, kabin",
+"es": "puesto, cabina",
+"pt": "estande, cabine",
+"de": "Stand, Kabine",
+"ru": "стенд, будка",
+"uk": "стенд, будка"
+},
+"d": {
+"tr": "Fuar gibi yerlerdeki küçük kapalı alan.",
+"es": "Espacio pequeño en una feria.",
+"pt": "Espaço pequeno numa feira.",
+"de": "Kleiner Messestand.",
+"ru": "Небольшой отсек на выставке.",
+"uk": "Невеликий відсік на виставці."
+},
+"e": "🏪",
+"c": "work"
+},
+{
+"id": "b2-boost",
+"w": "boost",
+"ipa": "bust",
+"pos": "v",
+"lvl": "B2",
+"def": "To increase or make better.",
+"ex": "Music boosts my mood.",
+"m": {
+"tr": "artırmak, güçlendirmek",
+"es": "impulsar",
+"pt": "impulsionar",
+"de": "ankurbeln",
+"ru": "повышать, усиливать",
+"uk": "підвищувати, посилювати"
+},
+"d": {
+"tr": "Artırmak ya da iyileştirmek.",
+"es": "Aumentar o mejorar.",
+"pt": "Aumentar ou melhorar.",
+"de": "Steigern.",
+"ru": "Поднимать уровень.",
+"uk": "Піднімати рівень."
+},
+"e": "🚀",
+"c": "goals"
+},
+{
+"id": "b2-boxer",
+"w": "boxer",
+"ipa": "ˈbɑk.sər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who boxes as a sport.",
+"ex": "He was a famous boxer.",
+"m": {
+"tr": "boksör",
+"es": "boxeador",
+"pt": "boxeador",
+"de": "Boxer",
+"ru": "боксёр",
+"uk": "боксер"
+},
+"d": {
+"tr": "Boks yapan kişi.",
+"es": "Persona que practica boxeo.",
+"pt": "Pessoa que pratica boxe.",
+"de": "Wer boxt.",
+"ru": "Спортсмен-боксёр.",
+"uk": "Спортсмен-боксер."
+},
+"e": "🥊",
+"c": "people"
+},
+{
+"id": "b2-brag",
+"w": "brag",
+"ipa": "bræɡ",
+"pos": "v",
+"lvl": "B2",
+"def": "To talk too proudly.",
+"ex": "He always brags about his money.",
+"m": {
+"tr": "böbürlenmek",
+"es": "fanfarronear",
+"pt": "gabar-se (vangloriar)",
+"de": "angeben",
+"ru": "бахвалиться (хвастать)",
+"uk": "вихвалятися"
+},
+"d": {
+"tr": "Fazla gururla konuşmak.",
+"es": "Hablar con demasiado orgullo.",
+"pt": "Falar com demasiado orgulho.",
+"de": "Zu stolz reden.",
+"ru": "Хвалиться без меры.",
+"uk": "Хвалитися без міри."
+},
+"e": "🦚",
+"c": "people"
+},
+{
+"id": "b2-bravery",
+"w": "bravery",
+"ipa": "ˈbreɪ.vər.i",
+"pos": "n",
+"lvl": "B2",
+"def": "Courage.",
+"ex": "She got an award for bravery.",
+"m": {
+"tr": "yiğitlik",
+"es": "valentía",
+"pt": "bravura",
+"de": "Tapferkeit",
+"ru": "храбрость",
+"uk": "хоробрість"
+},
+"d": {
+"tr": "Cesaret.",
+"es": "Cualidad de ser valiente.",
+"pt": "Qualidade de ser valente.",
+"de": "Mut.",
+"ru": "Отвага.",
+"uk": "Відвага."
+},
+"e": "🦸",
+"c": "feelings"
+},
+{
+"id": "b2-breakable",
+"w": "breakable",
+"ipa": "ˈbreɪ.kə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Easy to break.",
+"ex": "Careful, the box has breakable items.",
+"m": {
+"tr": "kırılabilir",
+"es": "frágil",
+"pt": "frágil",
+"de": "zerbrechlich",
+"ru": "бьющийся",
+"uk": "крихкий (що б'ється)"
+},
+"d": {
+"tr": "Kolayca kırılan.",
+"es": "Que se rompe con facilidad.",
+"pt": "Que se parte com facilidade.",
+"de": "Geht leicht kaputt.",
+"ru": "Легко разбиваемый.",
+"uk": "Що легко розбивається."
+},
+"e": "🍷",
+"c": "describing"
+},
+{
+"id": "b2-breakup",
+"w": "breakup",
+"ipa": "ˈbreɪk.ʌp",
+"pos": "n",
+"lvl": "B2",
+"def": "The end of a relationship.",
+"ex": "She is sad after the breakup.",
+"m": {
+"tr": "ayrılık (ilişki)",
+"es": "ruptura",
+"pt": "término (relação)",
+"de": "Trennung (Beziehung)",
+"ru": "разрыв (отношений)",
+"uk": "розрив (стосунків)"
+},
+"d": {
+"tr": "Bir ilişkinin sonu.",
+"es": "Fin de una relación.",
+"pt": "Fim de uma relação.",
+"de": "Ende einer Beziehung.",
+"ru": "Конец отношений.",
+"uk": "Кінець стосунків."
+},
+"e": "💔",
+"c": "people"
+},
+{
+"id": "b2-breathtaking",
+"w": "breathtaking",
+"ipa": "ˈbrɛθˌteɪ.kɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very beautiful or exciting.",
+"ex": "The view is breathtaking.",
+"m": {
+"tr": "nefes kesici",
+"es": "impresionante (vista)",
+"pt": "de cortar a respiração",
+"de": "atemberaubend (Aussicht)",
+"ru": "захватывающий дух",
+"uk": "що захоплює дух"
+},
+"d": {
+"tr": "Çok güzel ya da heyecanlı.",
+"es": "Bellísimo.",
+"pt": "Belíssimo.",
+"de": "Wunderschön.",
+"ru": "Поразительно красивый.",
+"uk": "Вражаюче гарний."
+},
+"e": "😮",
+"c": "describing"
+},
+{
+"id": "b2-breed",
+"w": "breed",
+"ipa": "brid",
+"pos": "n",
+"lvl": "B2",
+"def": "A type of animal.",
+"ex": "What breed is your dog?",
+"m": {
+"tr": "cins, ırk (hayvan)",
+"es": "raza",
+"pt": "raça",
+"de": "Rasse",
+"ru": "порода",
+"uk": "порода"
+},
+"d": {
+"tr": "Hayvan türü.",
+"es": "Tipo de animal.",
+"pt": "Tipo de animal.",
+"de": "Tierart.",
+"ru": "Вид животного.",
+"uk": "Вид тварини."
+},
+"e": "🐕",
+"c": "college"
+},
+{
+"id": "b2-broadcaster",
+"w": "broadcaster",
+"ipa": "ˈbrɔd.kæs.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person or company that broadcasts.",
+"ex": "She is a radio broadcaster.",
+"m": {
+"tr": "yayıncı (radyo/TV)",
+"es": "locutor, emisora",
+"pt": "locutor, emissora",
+"de": "Sender, Moderator",
+"ru": "телерадиоведущий, вещатель",
+"uk": "телерадіоведучий, мовник"
+},
+"d": {
+"tr": "Radyo ya da TV yayını yapan kişi veya şirket.",
+"es": "Persona o empresa de radio o TV.",
+"pt": "Pessoa ou empresa de rádio ou TV.",
+"de": "Person oder Firma im Rundfunk.",
+"ru": "Человек или компания эфира.",
+"uk": "Людина чи компанія ефіру."
+},
+"e": "📻",
+"c": "work"
+},
+{
+"id": "b2-broaden",
+"w": "broaden",
+"ipa": "ˈbrɔ.dən",
+"pos": "v",
+"lvl": "B2",
+"def": "To make wider.",
+"ex": "Travel broadens the mind.",
+"m": {
+"tr": "genişletmek",
+"es": "ampliar",
+"pt": "alargar",
+"de": "erweitern",
+"ru": "расширять",
+"uk": "розширювати"
+},
+"d": {
+"tr": "Daha geniş yapmak.",
+"es": "Hacer más amplio.",
+"pt": "Tornar mais amplo.",
+"de": "Breiter machen.",
+"ru": "Делать шире.",
+"uk": "Робити ширшим."
+},
+"e": "↔️",
+"c": "goals"
+},
+{
+"id": "b2-broccoli",
+"w": "broccoli",
+"ipa": "ˈbrɑk.ə.li",
+"pos": "n",
+"lvl": "B2",
+"def": "A green vegetable like a small tree.",
+"ex": "Eat your broccoli!",
+"m": {
+"tr": "brokoli",
+"es": "brócoli",
+"pt": "brócolis",
+"de": "Brokkoli",
+"ru": "брокколи",
+"uk": "броколі"
+},
+"d": {
+"tr": "Küçük ağaca benzeyen yeşil sebze.",
+"es": "Verdura verde como un arbolito.",
+"pt": "Legume verde como uma arvorezinha.",
+"de": "Grünes Gemüse wie ein Bäumchen.",
+"ru": "Зелёный овощ как деревце.",
+"uk": "Зелений овоч як деревце."
+},
+"e": "🥦",
+"c": "college"
+},
+{
+"id": "b2-brochure",
+"w": "brochure",
+"ipa": "broʊˈʃʊr",
+"pos": "n",
+"lvl": "B2",
+"def": "A small magazine with information about a product or place.",
+"ex": "Take a hotel brochure.",
+"m": {
+"tr": "broşür",
+"es": "folleto",
+"pt": "folheto",
+"de": "Prospekt",
+"ru": "буклет",
+"uk": "буклет"
+},
+"d": {
+"tr": "Bir ürün ya da yer hakkında bilgi veren küçük dergi.",
+"es": "Folleto con información.",
+"pt": "Folheto com informação.",
+"de": "Heft mit Infos.",
+"ru": "Листовка с информацией.",
+"uk": "Листівка з інформацією."
+},
+"e": "📄",
+"c": "work"
+},
+{
+"id": "b2-browse",
+"w": "browse",
+"ipa": "braʊz",
+"pos": "v",
+"lvl": "B2",
+"def": "To look at things without a plan.",
+"ex": "I'm just browsing, thanks.",
+"m": {
+"tr": "göz gezdirmek",
+"es": "echar un vistazo, navegar",
+"pt": "dar uma olhada, navegar",
+"de": "stöbern",
+"ru": "просматривать",
+"uk": "переглядати"
+},
+"d": {
+"tr": "Plansızca şeylere bakmak.",
+"es": "Mirar cosas sin plan fijo.",
+"pt": "Ver coisas sem plano fixo.",
+"de": "Ohne Ziel schauen.",
+"ru": "Рассматривать без цели.",
+"uk": "Роздивлятися без мети."
+},
+"e": "🛍️",
+"c": "onlineSafety"
+},
+{
+"id": "b2-browser",
+"w": "browser",
+"ipa": "ˈbraʊ.zər",
+"pos": "n",
+"lvl": "B2",
+"def": "A program for looking at websites.",
+"ex": "Open your browser.",
+"m": {
+"tr": "tarayıcı",
+"es": "navegador",
+"pt": "navegador",
+"de": "Browser",
+"ru": "браузер",
+"uk": "браузер"
+},
+"d": {
+"tr": "Siteleri görmek için program.",
+"es": "Programa para ver webs.",
+"pt": "Programa para ver sites.",
+"de": "Programm für Websites.",
+"ru": "Программа для сайтов.",
+"uk": "Програма для сайтів."
+},
+"e": "🌐",
+"c": "onlineSafety"
+},
+{
+"id": "b2-bud",
+"w": "bud",
+"ipa": "bʌd",
+"pos": "n",
+"lvl": "B2",
+"def": "A young flower or leaf before it opens.",
+"ex": "The tree has new buds.",
+"m": {
+"tr": "tomurcuk",
+"es": "brote, capullo",
+"pt": "botão (flor)",
+"de": "Knospe",
+"ru": "почка, бутон",
+"uk": "брунька, бутон"
+},
+"d": {
+"tr": "Açılmadan önceki genç çiçek ya da yaprak.",
+"es": "Flor o hoja joven antes de abrirse.",
+"pt": "Flor ou folha jovem antes de abrir.",
+"de": "Junge Blüte vor dem Öffnen.",
+"ru": "Молодой цветок до раскрытия.",
+"uk": "Молода квітка до розкриття."
+},
+"e": "🌱",
+"c": "college"
+},
+{
+"id": "b2-bug",
+"w": "bug",
+"ipa": "bʌɡ",
+"pos": "n",
+"lvl": "B2",
+"def": "A small insect, or a mistake in a program.",
+"ex": "The app has a bug.",
+"m": {
+"tr": "böcek, yazılım hatası",
+"es": "bicho, fallo",
+"pt": "inseto, falha",
+"de": "Käfer, Programmfehler",
+"ru": "жук, ошибка в программе",
+"uk": "жук, помилка в програмі"
+},
+"d": {
+"tr": "Küçük böcek ya da programdaki hata.",
+"es": "Insecto o error de programa.",
+"pt": "Inseto ou erro de programa.",
+"de": "Insekt oder Fehler.",
+"ru": "Насекомое или сбой.",
+"uk": "Комаха або збій."
+},
+"e": "🐛",
+"c": "onlineSafety"
+},
+{
+"id": "b2-bully",
+"w": "bully",
+"ipa": "ˈbʊl.i",
+"pos": "v",
+"lvl": "B2",
+"def": "To hurt or scare someone weaker again and again.",
+"ex": "Don't bully other children.",
+"m": {
+"tr": "zorbalık yapmak",
+"es": "acosar (bullying)",
+"pt": "intimidar (bullying)",
+"de": "mobben",
+"ru": "травить, издеваться",
+"uk": "цькувати"
+},
+"d": {
+"tr": "Daha zayıf birini sürekli incitmek.",
+"es": "Hacer daño a otro más débil.",
+"pt": "Fazer mal a outro mais fraco.",
+"de": "Schwächere quälen.",
+"ru": "Обижать слабого.",
+"uk": "Ображати слабшого."
+},
+"e": "😡",
+"c": "onlineSafety"
+},
+{
+"id": "b2-bunch",
+"w": "bunch",
+"ipa": "bʌntʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "A group of things together.",
+"ex": "He gave her a bunch of flowers.",
+"m": {
+"tr": "demet, salkım",
+"es": "ramo, racimo",
+"pt": "ramo, cacho",
+"de": "Strauß, Bund",
+"ru": "букет, гроздь",
+"uk": "букет, гроно"
+},
+"d": {
+"tr": "Bir arada olan şeyler grubu.",
+"es": "Grupo de cosas juntas.",
+"pt": "Grupo de coisas juntas.",
+"de": "Gruppe zusammengebundener Dinge.",
+"ru": "Связка вещей.",
+"uk": "В'язка речей."
+},
+"e": "💐",
+"c": "describing"
+},
+{
+"id": "b2-bureaucracy",
+"w": "bureaucracy",
+"ipa": "bjʊˈrɑk.rə.si",
+"pos": "n",
+"lvl": "B2",
+"def": "A system with too many rules and papers.",
+"ex": "There's a lot of bureaucracy.",
+"m": {
+"tr": "bürokrasi",
+"es": "burocracia",
+"pt": "burocracia",
+"de": "Bürokratie",
+"ru": "бюрократия",
+"uk": "бюрократія"
+},
+"d": {
+"tr": "Çok fazla kural ve evraklı sistem.",
+"es": "Sistema con muchas normas y papeles.",
+"pt": "Sistema com muitas regras e papéis.",
+"de": "System mit viel Papierkram.",
+"ru": "Система с массой бумаг.",
+"uk": "Система з купою паперів."
+},
+"e": "📑",
+"c": "townServices"
+},
+{
+"id": "b2-burial",
+"w": "burial",
+"ipa": "ˈbɛr.i.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "Putting a dead body in the ground.",
+"ex": "The burial was on Sunday.",
+"m": {
+"tr": "gömme, defin",
+"es": "entierro",
+"pt": "enterro",
+"de": "Beerdigung (Begräbnis)",
+"ru": "погребение",
+"uk": "поховання"
+},
+"d": {
+"tr": "Ölü bedeni toprağa koyma.",
+"es": "Meter un muerto bajo tierra.",
+"pt": "Pôr um morto debaixo da terra.",
+"de": "Bestattung.",
+"ru": "Предание тела земле.",
+"uk": "Віддання тіла землі."
+},
+"e": "⚱️",
+"c": "people"
+},
+{
+"id": "b2-bustling",
+"w": "bustling",
+"ipa": "ˈbʌs.lɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Busy and full of people.",
+"ex": "It's a bustling market.",
+"m": {
+"tr": "hareketli (kalabalık)",
+"es": "bullicioso",
+"pt": "movimentado (agitado)",
+"de": "belebt",
+"ru": "оживлённый (шумный)",
+"uk": "гамірний"
+},
+"d": {
+"tr": "Meşgul ve insanlarla dolu.",
+"es": "Lleno de gente y movimiento.",
+"pt": "Cheio de gente e movimento.",
+"de": "Voller Leben.",
+"ru": "Полный людей и движения.",
+"uk": "Повний людей і руху."
+},
+"e": "🏙️",
+"c": "describing"
+},
+{
+"id": "b2-buzz",
+"w": "buzz",
+"ipa": "bʌz",
+"pos": "v",
+"lvl": "B2",
+"def": "To make a low, humming sound.",
+"ex": "A bee buzzed past me.",
+"m": {
+"tr": "vızıldamak",
+"es": "zumbar",
+"pt": "zumbir",
+"de": "summen",
+"ru": "жужжать",
+"uk": "дзижчати"
+},
+"d": {
+"tr": "Alçak, vızıltılı ses çıkarmak.",
+"es": "Hacer un sonido bajo y continuo.",
+"pt": "Fazer um som baixo e contínuo.",
+"de": "Leise brummen.",
+"ru": "Издавать низкий гул.",
+"uk": "Видавати низький гул."
+},
+"e": "🐝",
+"c": "describing"
+},
+{
+"id": "b2-cabinet",
+"w": "cabinet",
+"ipa": "ˈkæb.ɪ.nət",
+"pos": "n",
+"lvl": "B2",
+"def": "A cupboard with shelves.",
+"ex": "The cups are in the cabinet.",
+"m": {
+"tr": "dolap (raflı)",
+"es": "armario, vitrina",
+"pt": "armário",
+"de": "Schrank",
+"ru": "шкафчик",
+"uk": "шафка"
+},
+"d": {
+"tr": "Raflı dolap.",
+"es": "Mueble con estantes.",
+"pt": "Móvel com prateleiras.",
+"de": "Schrank mit Fächern.",
+"ru": "Шкаф с полками.",
+"uk": "Шафа з полицями."
+},
+"e": "🗄️",
+"c": "apartment"
+},
+{
+"id": "b2-cable",
+"w": "cable",
+"ipa": "ˈkeɪ.bəl",
+"pos": "n",
+"lvl": "B2",
+"def": "A thick wire for electricity or internet.",
+"ex": "The cable is too short.",
+"m": {
+"tr": "kablo",
+"es": "cable",
+"pt": "cabo",
+"de": "Kabel",
+"ru": "кабель",
+"uk": "кабель"
+},
+"d": {
+"tr": "Elektrik ya da internet için kalın tel.",
+"es": "Hilo grueso para electricidad.",
+"pt": "Fio grosso para eletricidade.",
+"de": "Dicker Draht für Strom.",
+"ru": "Толстый провод для тока.",
+"uk": "Товстий провід для струму."
+},
+"e": "🔌",
+"c": "support"
+},
+{
+"id": "b2-campaign",
+"w": "campaign",
+"ipa": "kæmˈpeɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A planned series of actions to get a result.",
+"ex": "They started an ad campaign.",
+"m": {
+"tr": "kampanya",
+"es": "campaña",
+"pt": "campanha",
+"de": "Kampagne",
+"ru": "кампания",
+"uk": "кампанія"
+},
+"d": {
+"tr": "Bir sonuç almak için planlı eylemler.",
+"es": "Serie planeada de acciones.",
+"pt": "Série planeada de ações.",
+"de": "Geplante Reihe von Aktionen.",
+"ru": "Ряд запланированных действий.",
+"uk": "Низка запланованих дій."
+},
+"e": "📣",
+"c": "work"
+},
+{
+"id": "b2-candidate",
+"w": "candidate",
+"ipa": "ˈkæn.dɪ.deɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who wants a job or position.",
+"ex": "There are three candidates for the job.",
+"m": {
+"tr": "aday",
+"es": "candidato",
+"pt": "candidato (eleição, cargo)",
+"de": "Kandidat",
+"ru": "кандидат",
+"uk": "кандидат"
+},
+"d": {
+"tr": "Bir iş ya da konum isteyen kişi.",
+"es": "Persona que aspira a un puesto.",
+"pt": "Pessoa que se candidata a um cargo.",
+"de": "Bewerber um eine Stelle.",
+"ru": "Претендент на должность.",
+"uk": "Претендент на посаду."
+},
+"e": "🧑‍💼",
+"c": "work"
+},
+{
+"id": "b2-capability",
+"w": "capability",
+"ipa": "ˌkeɪ.pəˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "The ability to do something.",
+"ex": "The phone has video capability.",
+"m": {
+"tr": "kabiliyet",
+"es": "capacidad (habilidad)",
+"pt": "capacidade (habilidade)",
+"de": "Fähigkeit (technisch)",
+"ru": "возможность (техническая)",
+"uk": "можливість (технічна)"
+},
+"d": {
+"tr": "Bir şeyi yapabilme gücü.",
+"es": "Habilidad para hacer algo.",
+"pt": "Habilidade para fazer algo.",
+"de": "Fähigkeit, etwas zu tun.",
+"ru": "Умение что-то делать.",
+"uk": "Уміння щось робити."
+},
+"e": "💪",
+"c": "work"
+},
+{
+"id": "b2-caption",
+"w": "caption",
+"ipa": "ˈkæp.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Words under a photo or on a video.",
+"ex": "Write a funny caption.",
+"m": {
+"tr": "altyazı, açıklama",
+"es": "pie de foto",
+"pt": "legenda",
+"de": "Bildunterschrift",
+"ru": "подпись (к фото)",
+"uk": "підпис (до фото)"
+},
+"d": {
+"tr": "Fotoğrafın altındaki ya da videodaki sözler.",
+"es": "Texto bajo una foto.",
+"pt": "Texto sob uma foto.",
+"de": "Text unter einem Foto.",
+"ru": "Текст под фото.",
+"uk": "Текст під фото."
+},
+"e": "💬",
+"c": "onlineSafety"
+},
+{
+"id": "b2-caravan",
+"w": "caravan",
+"ipa": "ˈkær.ə.væn",
+"pos": "n",
+"lvl": "B2",
+"def": "A vehicle you can live in on holiday.",
+"ex": "We spent the summer in a caravan.",
+"m": {
+"tr": "karavan",
+"es": "caravana",
+"pt": "caravana",
+"de": "Wohnwagen",
+"ru": "дом на колёсах",
+"uk": "будинок на колесах"
+},
+"d": {
+"tr": "Tatilde içinde yaşanabilen araç.",
+"es": "Vehículo para vivir en vacaciones.",
+"pt": "Veículo para viver nas férias.",
+"de": "Fahrzeug zum Wohnen.",
+"ru": "Транспорт для жизни в поездке.",
+"uk": "Транспорт для життя в подорожі."
+},
+"e": "🚐",
+"c": "college"
+},
+{
+"id": "b2-carbon-footprint",
+"w": "carbon footprint",
+"ipa": "ˌkɑr.bən ˈfʊt.prɪnt",
+"pos": "n",
+"lvl": "B2",
+"def": "The amount of CO2 your activities make.",
+"ex": "Cycling reduces your carbon footprint.",
+"m": {
+"tr": "karbon ayak izi",
+"es": "huella de carbono",
+"pt": "pegada de carbono",
+"de": "CO2-Fußabdruck",
+"ru": "углеродный след",
+"uk": "вуглецевий слід"
+},
+"d": {
+"tr": "Faaliyetlerinin ürettiği CO2 miktarı.",
+"es": "CO2 que producen tus actividades.",
+"pt": "CO2 que as tuas atividades produzem.",
+"de": "CO2 durch eigene Tätigkeiten.",
+"ru": "Выброс CO2 от твоих дел.",
+"uk": "Викид CO2 від твоїх справ."
+},
+"e": "👣",
+"c": "problems"
+},
+{
+"id": "b2-cardboard",
+"w": "cardboard",
+"ipa": "ˈkɑrd.bɔrd",
+"pos": "n",
+"lvl": "B2",
+"def": "Thick stiff paper.",
+"ex": "Put it in a cardboard box.",
+"m": {
+"tr": "karton",
+"es": "cartón",
+"pt": "papelão",
+"de": "Pappe",
+"ru": "картон",
+"uk": "картон"
+},
+"d": {
+"tr": "Kalın sert kâğıt.",
+"es": "Papel grueso y duro.",
+"pt": "Papel grosso e duro.",
+"de": "Dickes, festes Papier.",
+"ru": "Плотная жёсткая бумага.",
+"uk": "Щільний жорсткий папір."
+},
+"e": "📦",
+"c": "apartment"
+},
+{
+"id": "b2-caring",
+"w": "caring",
+"ipa": "ˈkɛr.ɪŋ",
+"pos": "adj",
+"lvl": "B2",
+"def": "Kind and helpful.",
+"ex": "She is a very caring nurse.",
+"m": {
+"tr": "şefkatli (ilgili)",
+"es": "atento, cariñoso",
+"pt": "carinhoso (que cuida)",
+"de": "fürsorglich",
+"ru": "заботливый",
+"uk": "турботливий"
+},
+"d": {
+"tr": "Nazik ve yardımsever.",
+"es": "Amable y que se preocupa.",
+"pt": "Amável e que se preocupa.",
+"de": "Kümmert sich um andere.",
+"ru": "Проявляющий заботу.",
+"uk": "Що виявляє турботу."
+},
+"e": "💗",
+"c": "people"
+},
+{
+"id": "b2-carnival",
+"w": "carnival",
+"ipa": "ˈkɑr.nə.vəl",
+"pos": "n",
+"lvl": "B2",
+"def": "A public party with music and dancing in the street.",
+"ex": "We went to the carnival in Rio.",
+"m": {
+"tr": "karnaval",
+"es": "carnaval",
+"pt": "carnaval",
+"de": "Karneval",
+"ru": "карнавал",
+"uk": "карнавал"
+},
+"d": {
+"tr": "Sokakta müzik ve danslı halk eğlencesi.",
+"es": "Fiesta pública con música en la calle.",
+"pt": "Festa pública com música na rua.",
+"de": "Straßenfest mit Musik.",
+"ru": "Праздник с музыкой на улицах.",
+"uk": "Свято з музикою на вулицях."
+},
+"e": "🎭",
+"c": "people"
+},
+{
+"id": "b2-carve",
+"w": "carve",
+"ipa": "kɑrv",
+"pos": "v",
+"lvl": "B2",
+"def": "To cut wood or stone into a shape.",
+"ex": "He carved a bird from wood.",
+"m": {
+"tr": "oymak",
+"es": "tallar",
+"pt": "esculpir (talhar)",
+"de": "schnitzen",
+"ru": "вырезать (из дерева)",
+"uk": "вирізьблювати"
+},
+"d": {
+"tr": "Ahşap ya da taşı şekle sokmak.",
+"es": "Cortar madera o piedra dando forma.",
+"pt": "Cortar madeira ou pedra dando forma.",
+"de": "Holz in Form schneiden.",
+"ru": "Придавать форму дереву.",
+"uk": "Надавати форму дереву."
+},
+"e": "🪵",
+"c": "work"
+},
+{
+"id": "b2-catalogue",
+"w": "catalogue",
+"ipa": "ˈkæt.əl.ɔɡ",
+"pos": "n",
+"lvl": "B2",
+"def": "A list or book of things to buy.",
+"ex": "Look in the catalogue.",
+"m": {
+"tr": "katalog",
+"es": "catálogo",
+"pt": "catálogo",
+"de": "Katalog",
+"ru": "каталог",
+"uk": "каталог"
+},
+"d": {
+"tr": "Satın alınacak şeylerin listesi.",
+"es": "Lista de productos a la venta.",
+"pt": "Lista de produtos à venda.",
+"de": "Verzeichnis von Waren.",
+"ru": "Перечень товаров.",
+"uk": "Перелік товарів."
+},
+"e": "📕",
+"c": "work"
 }
 ]
