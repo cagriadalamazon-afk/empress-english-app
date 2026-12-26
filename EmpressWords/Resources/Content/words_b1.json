@@ -18466,5 +18466,1598 @@
 },
 "e": "📝",
 "c": "bizEmails"
+},
+{
+"id": "b1-accent",
+"w": "accent",
+"ipa": "ˈæk.sɛnt",
+"pos": "n",
+"lvl": "B1",
+"def": "The way people from one place say words.",
+"ex": "She has a strong Scottish accent.",
+"m": {
+"tr": "aksan",
+"es": "acento",
+"pt": "sotaque",
+"de": "Akzent",
+"ru": "акцент",
+"uk": "акцент"
+},
+"d": {
+"tr": "Bir yerden insanların kelimeleri söyleme biçimi.",
+"es": "Forma de pronunciar de una región.",
+"pt": "Forma de pronunciar de uma região.",
+"de": "Aussprache einer Gegend.",
+"ru": "Особенности произношения региона.",
+"uk": "Особливості вимови регіону."
+},
+"e": "🗣️",
+"c": "communication"
+},
+{
+"id": "b1-academic",
+"w": "academic",
+"ipa": "ˌæk.əˈdɛm.ɪk",
+"pos": "adj",
+"lvl": "B1",
+"def": "About school, college or studying.",
+"ex": "The academic year starts in September.",
+"m": {
+"tr": "akademik",
+"es": "académico",
+"pt": "acadêmico",
+"de": "akademisch",
+"ru": "академический, учебный",
+"uk": "академічний, навчальний"
+},
+"d": {
+"tr": "Okul, üniversite ya da çalışmayla ilgili.",
+"es": "Relacionado con los estudios.",
+"pt": "Relacionado com os estudos.",
+"de": "Das Studium betreffend.",
+"ru": "Связанный с учёбой.",
+"uk": "Пов'язаний із навчанням."
+},
+"e": "🎓",
+"c": "school"
+},
+{
+"id": "b1-access",
+"w": "access",
+"ipa": "ˈæk.sɛs",
+"pos": "n",
+"lvl": "B1",
+"def": "The right or way to enter or use something.",
+"ex": "Do you have internet access?",
+"m": {
+"tr": "erişim",
+"es": "acceso",
+"pt": "acesso",
+"de": "Zugang",
+"ru": "доступ",
+"uk": "доступ"
+},
+"d": {
+"tr": "Bir şeye girme ya da kullanma hakkı.",
+"es": "Derecho o modo de entrar o usar algo.",
+"pt": "Direito ou modo de entrar ou usar algo.",
+"de": "Recht, etwas zu betreten oder zu nutzen.",
+"ru": "Возможность войти или пользоваться.",
+"uk": "Можливість увійти чи користуватися."
+},
+"e": "🔑",
+"c": "onlineSafety"
+},
+{
+"id": "b1-accessible",
+"w": "accessible",
+"ipa": "əkˈsɛs.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Easy to reach or use, also for disabled people.",
+"ex": "The building is accessible by wheelchair.",
+"m": {
+"tr": "erişilebilir",
+"es": "accesible",
+"pt": "acessível",
+"de": "zugänglich, barrierefrei",
+"ru": "доступный",
+"uk": "доступний"
+},
+"d": {
+"tr": "Ulaşması ya da kullanması kolay olan.",
+"es": "Fácil de alcanzar o usar.",
+"pt": "Fácil de alcançar ou usar.",
+"de": "Leicht zu erreichen oder zu nutzen.",
+"ru": "Лёгкий для входа или использования.",
+"uk": "Легкий для входу чи використання."
+},
+"e": "♿",
+"c": "townServices"
+},
+{
+"id": "b1-accessory",
+"w": "accessory",
+"ipa": "əkˈsɛs.ə.ri",
+"pos": "n",
+"lvl": "B1",
+"def": "An extra thing like a bag, belt or phone case.",
+"ex": "She sells phone accessories.",
+"m": {
+"tr": "aksesuar",
+"es": "accesorio",
+"pt": "acessório",
+"de": "Zubehör, Accessoire",
+"ru": "аксессуар",
+"uk": "аксесуар"
+},
+"d": {
+"tr": "Çanta, kemer gibi ek eşya.",
+"es": "Objeto extra como un bolso o una funda.",
+"pt": "Objeto extra como uma mala ou capa.",
+"de": "Extra wie Tasche oder Hülle.",
+"ru": "Дополнительная вещица вроде сумки.",
+"uk": "Додаткова річ на кшталт сумки."
+},
+"e": "👜",
+"c": "shopping"
+},
+{
+"id": "b1-accidentally",
+"w": "accidentally",
+"ipa": "ˌæk.sɪˈdɛn.təl.i",
+"pos": "adv",
+"lvl": "B1",
+"def": "By mistake, not on purpose.",
+"ex": "I accidentally deleted the photo.",
+"m": {
+"tr": "yanlışlıkla",
+"es": "sin querer",
+"pt": "sem querer",
+"de": "versehentlich",
+"ru": "случайно (нечаянно)",
+"uk": "випадково (ненароком)"
+},
+"d": {
+"tr": "Kasıt olmadan, hata ile.",
+"es": "Por error, sin intención.",
+"pt": "Por erro, sem intenção.",
+"de": "Aus Versehen.",
+"ru": "По ошибке, без умысла.",
+"uk": "Помилково, без наміру."
+},
+"e": "🙊",
+"c": "problems"
+},
+{
+"id": "b1-accompany",
+"w": "accompany",
+"ipa": "əˈkʌm.pə.ni",
+"pos": "v",
+"lvl": "B1",
+"def": "To go somewhere with someone.",
+"ex": "I'll accompany you to the doctor.",
+"m": {
+"tr": "eşlik etmek",
+"es": "acompañar",
+"pt": "acompanhar",
+"de": "begleiten",
+"ru": "сопровождать",
+"uk": "супроводжувати"
+},
+"d": {
+"tr": "Biriyle bir yere gitmek.",
+"es": "Ir a algún sitio con alguien.",
+"pt": "Ir a algum lado com alguém.",
+"de": "Mit jemandem mitgehen.",
+"ru": "Идти куда-то вместе с кем-то.",
+"uk": "Іти кудись разом із кимось."
+},
+"e": "🚶‍♂️",
+"c": "people"
+},
+{
+"id": "b1-according-to",
+"w": "according to",
+"ipa": "əˈkɔr.dɪŋ tu",
+"pos": "prep",
+"lvl": "B1",
+"def": "As said by someone or something.",
+"ex": "According to the news, it will snow.",
+"m": {
+"tr": "-e göre",
+"es": "según",
+"pt": "segundo",
+"de": "laut, gemäß",
+"ru": "согласно, по словам",
+"uk": "згідно з, за словами"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin söylediğine göre.",
+"es": "Como dice alguien o algo.",
+"pt": "Como diz alguém ou algo.",
+"de": "Wie jemand sagt.",
+"ru": "Как сообщает кто-то.",
+"uk": "Як повідомляє хтось."
+},
+"e": "📰",
+"c": "communication"
+},
+{
+"id": "b1-accuse",
+"w": "accuse",
+"ipa": "əˈkjuz",
+"pos": "v",
+"lvl": "B1",
+"def": "To say someone did something wrong.",
+"ex": "They accused him of lying.",
+"m": {
+"tr": "suçlamak",
+"es": "acusar",
+"pt": "acusar",
+"de": "beschuldigen",
+"ru": "обвинять",
+"uk": "звинувачувати"
+},
+"d": {
+"tr": "Birinin yanlış bir şey yaptığını söylemek.",
+"es": "Decir que alguien hizo algo malo.",
+"pt": "Dizer que alguém fez algo de mal.",
+"de": "Sagen, jemand habe etwas Falsches getan.",
+"ru": "Заявлять, что кто-то виноват.",
+"uk": "Заявляти, що хтось винен."
+},
+"e": "👉",
+"c": "problems"
+},
+{
+"id": "b1-acquaintance",
+"w": "acquaintance",
+"ipa": "əˈkweɪn.təns",
+"pos": "n",
+"lvl": "B1",
+"def": "A person you know a little, not a close friend.",
+"ex": "He's an acquaintance from work.",
+"m": {
+"tr": "tanıdık (kişi)",
+"es": "un conocido",
+"pt": "um conhecido",
+"de": "Bekannter",
+"ru": "знакомый (человек)",
+"uk": "знайома людина"
+},
+"d": {
+"tr": "Az tanıdığın, yakın olmayan kişi.",
+"es": "Persona que conoces un poco.",
+"pt": "Pessoa que conheces um pouco.",
+"de": "Jemand, den man etwas kennt.",
+"ru": "Человек, которого знаешь немного.",
+"uk": "Людина, яку знаєш трохи."
+},
+"e": "🙂",
+"c": "people"
+},
+{
+"id": "b1-actress",
+"w": "actress",
+"ipa": "ˈæk.trəs",
+"pos": "n",
+"lvl": "B1",
+"def": "A woman who acts in films or plays.",
+"ex": "She is a famous actress.",
+"m": {
+"tr": "kadın oyuncu",
+"es": "actriz",
+"pt": "atriz",
+"de": "Schauspielerin",
+"ru": "актриса",
+"uk": "акторка"
+},
+"d": {
+"tr": "Filmlerde ya da oyunlarda rol yapan kadın.",
+"es": "Mujer que actúa en películas.",
+"pt": "Mulher que representa em filmes.",
+"de": "Frau, die in Filmen spielt.",
+"ru": "Женщина, играющая в кино.",
+"uk": "Жінка, що грає в кіно."
+},
+"e": "🎭",
+"c": "jobs"
+},
+{
+"id": "b1-adapt",
+"w": "adapt",
+"ipa": "əˈdæpt",
+"pos": "v",
+"lvl": "B1",
+"def": "To change to fit a new situation.",
+"ex": "Kids adapt quickly to new schools.",
+"m": {
+"tr": "uyum sağlamak",
+"es": "adaptarse",
+"pt": "adaptar-se",
+"de": "sich anpassen",
+"ru": "приспосабливаться",
+"uk": "пристосовуватися"
+},
+"d": {
+"tr": "Yeni bir duruma uymak için değişmek.",
+"es": "Cambiar para encajar en algo nuevo.",
+"pt": "Mudar para se ajustar a algo novo.",
+"de": "Sich an Neues gewöhnen.",
+"ru": "Меняться под новые условия.",
+"uk": "Змінюватися під нові умови."
+},
+"e": "🦎",
+"c": "goals"
+},
+{
+"id": "b1-adopt",
+"w": "adopt",
+"ipa": "əˈdɑpt",
+"pos": "v",
+"lvl": "B1",
+"def": "To take a child or pet into your family.",
+"ex": "We adopted a dog from the shelter.",
+"m": {
+"tr": "evlat edinmek, sahiplenmek",
+"es": "adoptar",
+"pt": "adotar",
+"de": "adoptieren",
+"ru": "усыновлять, брать (питомца)",
+"uk": "усиновлювати, брати (тварину)"
+},
+"d": {
+"tr": "Bir çocuğu ya da hayvanı ailene almak.",
+"es": "Llevar a un niño o mascota a tu familia.",
+"pt": "Levar uma criança ou animal para a família.",
+"de": "Ein Kind oder Tier aufnehmen.",
+"ru": "Принимать в семью ребёнка или питомца.",
+"uk": "Приймати в сім'ю дитину чи тварину."
+},
+"e": "🐕",
+"c": "people"
+},
+{
+"id": "b1-adorable",
+"w": "adorable",
+"ipa": "əˈdɔr.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very cute.",
+"ex": "What an adorable kitten!",
+"m": {
+"tr": "çok tatlı",
+"es": "adorable",
+"pt": "adorável",
+"de": "bezaubernd",
+"ru": "очаровательный",
+"uk": "чарівний"
+},
+"d": {
+"tr": "Son derece sevimli.",
+"es": "Monísimo.",
+"pt": "Muito fofo.",
+"de": "Total süß.",
+"ru": "Очень милый.",
+"uk": "Дуже милий."
+},
+"e": "🥰",
+"c": "describing"
+},
+{
+"id": "b1-advance",
+"w": "advance",
+"ipa": "ədˈvæns",
+"pos": "n",
+"lvl": "B1",
+"def": "Progress, or a step forward.",
+"ex": "There have been big advances in medicine.",
+"m": {
+"tr": "gelişme, atılım",
+"es": "avance",
+"pt": "avanço",
+"de": "Durchbruch, Neuerung",
+"ru": "прогресс, продвижение",
+"uk": "поступ, просування"
+},
+"d": {
+"tr": "İleri doğru gelişme.",
+"es": "Progreso o paso adelante.",
+"pt": "Progresso ou passo em frente.",
+"de": "Schritt nach vorn.",
+"ru": "Шаг вперёд.",
+"uk": "Крок уперед."
+},
+"e": "⏩",
+"c": "goals"
+},
+{
+"id": "b1-advertise",
+"w": "advertise",
+"ipa": "ˈæd.vər.taɪz",
+"pos": "v",
+"lvl": "B1",
+"def": "To tell people about a product so they buy it.",
+"ex": "They advertise on TikTok.",
+"m": {
+"tr": "reklam yapmak",
+"es": "anunciar, publicitar",
+"pt": "anunciar",
+"de": "werben",
+"ru": "рекламировать",
+"uk": "рекламувати"
+},
+"d": {
+"tr": "Bir ürünü satmak için tanıtmak.",
+"es": "Dar a conocer un producto para venderlo.",
+"pt": "Divulgar um produto para o vender.",
+"de": "Ein Produkt bekannt machen.",
+"ru": "Продвигать товар, чтобы продать.",
+"uk": "Просувати товар, щоб продати."
+},
+"e": "📣",
+"c": "work"
+},
+{
+"id": "b1-affect",
+"w": "affect",
+"ipa": "əˈfɛkt",
+"pos": "v",
+"lvl": "B1",
+"def": "To cause a change in someone or something.",
+"ex": "The weather affects my mood.",
+"m": {
+"tr": "etkilemek",
+"es": "afectar",
+"pt": "afetar",
+"de": "beeinflussen",
+"ru": "влиять",
+"uk": "впливати"
+},
+"d": {
+"tr": "Birinde ya da bir şeyde değişikliğe neden olmak.",
+"es": "Causar un cambio en algo.",
+"pt": "Causar uma mudança em algo.",
+"de": "Eine Veränderung bewirken.",
+"ru": "Вызывать изменение.",
+"uk": "Спричиняти зміну."
+},
+"e": "🔀",
+"c": "thinking"
+},
+{
+"id": "b1-affection",
+"w": "affection",
+"ipa": "əˈfɛk.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A feeling of liking and caring.",
+"ex": "She shows a lot of affection for her dog.",
+"m": {
+"tr": "sevgi, şefkat",
+"es": "cariño",
+"pt": "carinho",
+"de": "Zuneigung",
+"ru": "привязанность, нежность",
+"uk": "прихильність, ніжність"
+},
+"d": {
+"tr": "Sevme ve önemseme duygusu.",
+"es": "Sentimiento de querer y cuidar.",
+"pt": "Sentimento de gostar e cuidar.",
+"de": "Gefühl der Zuneigung.",
+"ru": "Чувство тепла к кому-то.",
+"uk": "Почуття тепла до когось."
+},
+"e": "💞",
+"c": "feelings"
+},
+{
+"id": "b1-afterwards",
+"w": "afterwards",
+"ipa": "ˈæf.tər.wərdz",
+"pos": "adv",
+"lvl": "B1",
+"def": "Later, after something.",
+"ex": "We had dinner and went for a walk afterwards.",
+"m": {
+"tr": "sonrasında",
+"es": "después",
+"pt": "depois",
+"de": "danach",
+"ru": "после этого",
+"uk": "згодом"
+},
+"d": {
+"tr": "Bir şeyden sonra.",
+"es": "Más tarde, después de algo.",
+"pt": "Mais tarde, depois de algo.",
+"de": "Später, nach etwas.",
+"ru": "Позже, после чего-то.",
+"uk": "Пізніше, після чогось."
+},
+"e": "⏭️",
+"c": "time"
+},
+{
+"id": "b1-agreement",
+"w": "agreement",
+"ipa": "əˈɡri.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "When people have the same opinion, or a deal.",
+"ex": "We reached an agreement.",
+"m": {
+"tr": "anlaşma",
+"es": "acuerdo",
+"pt": "acordo",
+"de": "Vereinbarung",
+"ru": "соглашение",
+"uk": "угода"
+},
+"d": {
+"tr": "İnsanların aynı fikirde olması ya da bir uzlaşma.",
+"es": "Cuando se piensa igual o un trato.",
+"pt": "Quando se pensa igual ou um trato.",
+"de": "Gleiche Meinung oder Abmachung.",
+"ru": "Единое мнение или договор.",
+"uk": "Спільна думка або домовленість."
+},
+"e": "🤝",
+"c": "work"
+},
+{
+"id": "b1-agriculture",
+"w": "agriculture",
+"ipa": "ˈæɡ.rɪˌkʌl.tʃər",
+"pos": "n",
+"lvl": "B1",
+"def": "Farming.",
+"ex": "Many people here work in agriculture.",
+"m": {
+"tr": "tarım",
+"es": "agricultura",
+"pt": "agricultura",
+"de": "Landwirtschaft",
+"ru": "сельское хозяйство",
+"uk": "сільське господарство"
+},
+"d": {
+"tr": "Çiftçilik.",
+"es": "Trabajo del campo.",
+"pt": "Trabalho do campo.",
+"de": "Ackerbau und Viehzucht.",
+"ru": "Земледелие и животноводство.",
+"uk": "Землеробство й тваринництво."
+},
+"e": "🚜",
+"c": "nature"
+},
+{
+"id": "b1-aid",
+"w": "aid",
+"ipa": "eɪd",
+"pos": "n",
+"lvl": "B1",
+"def": "Help, often money or food.",
+"ex": "They sent aid to the earthquake area.",
+"m": {
+"tr": "yardım (malzeme)",
+"es": "ayuda (humanitaria)",
+"pt": "ajuda (humanitária)",
+"de": "Hilfe (Hilfsgüter)",
+"ru": "помощь (гуманитарная)",
+"uk": "допомога (гуманітарна)"
+},
+"d": {
+"tr": "Çoğu zaman para ya da yiyecek yardımı.",
+"es": "Ayuda, a menudo dinero o comida.",
+"pt": "Ajuda, muitas vezes dinheiro ou comida.",
+"de": "Hilfe, oft Geld oder Essen.",
+"ru": "Поддержка деньгами или едой.",
+"uk": "Підтримка грошима чи їжею."
+},
+"e": "🆘",
+"c": "emergency"
+},
+{
+"id": "b1-air-conditioning",
+"w": "air conditioning",
+"ipa": "ˈɛr kənˌdɪʃ.ə.nɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine that keeps air cool inside.",
+"ex": "Turn on the air conditioning, it's hot.",
+"m": {
+"tr": "klima",
+"es": "aire acondicionado",
+"pt": "ar-condicionado",
+"de": "Klimaanlage",
+"ru": "кондиционер",
+"uk": "кондиціонер"
+},
+"d": {
+"tr": "İçerideki havayı serin tutan makine.",
+"es": "Aparato que enfría el aire.",
+"pt": "Aparelho que arrefece o ar.",
+"de": "Gerät, das die Luft kühlt.",
+"ru": "Прибор, охлаждающий воздух.",
+"uk": "Прилад, що охолоджує повітря."
+},
+"e": "❄️",
+"c": "home"
+},
+{
+"id": "b1-airline",
+"w": "airline",
+"ipa": "ˈɛr.laɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "A company that flies planes.",
+"ex": "Which airline are you flying with?",
+"m": {
+"tr": "havayolu",
+"es": "aerolínea",
+"pt": "companhia aérea",
+"de": "Fluggesellschaft",
+"ru": "авиакомпания",
+"uk": "авіакомпанія"
+},
+"d": {
+"tr": "Uçak işleten şirket.",
+"es": "Empresa que tiene aviones.",
+"pt": "Empresa que tem aviões.",
+"de": "Firma mit Flugzeugen.",
+"ru": "Фирма, у которой самолёты.",
+"uk": "Фірма, що має літаки."
+},
+"e": "✈️",
+"c": "travel"
+},
+{
+"id": "b1-alike",
+"w": "alike",
+"ipa": "əˈlaɪk",
+"pos": "adj",
+"lvl": "B1",
+"def": "Similar.",
+"ex": "The two sisters look alike.",
+"m": {
+"tr": "benzer, birbirine benzeyen",
+"es": "parecidos",
+"pt": "parecidos",
+"de": "gleich, ähnlich",
+"ru": "похожие (друг на друга)",
+"uk": "схожі (одне на одного)"
+},
+"d": {
+"tr": "Birbirine benzeyen.",
+"es": "Que se parecen entre sí.",
+"pt": "Que se parecem entre si.",
+"de": "Einander ähnlich.",
+"ru": "Похожие друг на друга.",
+"uk": "Схожі одне на одного."
+},
+"e": "👯",
+"c": "describing"
+},
+{
+"id": "b1-allergic",
+"w": "allergic",
+"ipa": "əˈlɜr.dʒɪk",
+"pos": "adj",
+"lvl": "B1",
+"def": "Having a bad reaction to something.",
+"ex": "I'm allergic to cats.",
+"m": {
+"tr": "alerjik",
+"es": "alérgico",
+"pt": "alérgico",
+"de": "allergisch",
+"ru": "аллергический",
+"uk": "алергічний"
+},
+"d": {
+"tr": "Bir şeye karşı kötü tepki veren.",
+"es": "Que reacciona mal a algo.",
+"pt": "Que reage mal a algo.",
+"de": "Reagiert schlecht auf etwas.",
+"ru": "Плохо реагирующий на что-то.",
+"uk": "Що погано реагує на щось."
+},
+"e": "🤧",
+"c": "health"
+},
+{
+"id": "b1-aloud",
+"w": "aloud",
+"ipa": "əˈlaʊd",
+"pos": "adv",
+"lvl": "B1",
+"def": "In a voice others can hear.",
+"ex": "Read the text aloud.",
+"m": {
+"tr": "sesli olarak",
+"es": "en voz alta (leer)",
+"pt": "em voz alta (ler)",
+"de": "laut (vorlesen)",
+"ru": "вслух",
+"uk": "вголос"
+},
+"d": {
+"tr": "Başkalarının duyabileceği sesle.",
+"es": "Con voz que otros oyen.",
+"pt": "Com voz que outros ouvem.",
+"de": "Hörbar für andere.",
+"ru": "Так, чтобы другие слышали.",
+"uk": "Так, щоб інші чули."
+},
+"e": "📢",
+"c": "school"
+},
+{
+"id": "b1-alternative",
+"w": "alternative",
+"ipa": "ɔlˈtɜr.nə.tɪv",
+"pos": "n",
+"lvl": "B1",
+"def": "Another choice.",
+"ex": "Is there an alternative to driving?",
+"m": {
+"tr": "alternatif",
+"es": "alternativa",
+"pt": "alternativa",
+"de": "Alternative",
+"ru": "альтернатива",
+"uk": "альтернатива"
+},
+"d": {
+"tr": "Başka bir seçenek.",
+"es": "Otra opción.",
+"pt": "Outra opção.",
+"de": "Andere Möglichkeit.",
+"ru": "Другой вариант.",
+"uk": "Інший варіант."
+},
+"e": "🔀",
+"c": "thinking"
+},
+{
+"id": "b1-altogether",
+"w": "altogether",
+"ipa": "ˌɔl.təˈɡɛð.ər",
+"pos": "adv",
+"lvl": "B1",
+"def": "In total, or completely.",
+"ex": "That's $20 altogether.",
+"m": {
+"tr": "toplamda, tamamen",
+"es": "en total",
+"pt": "no total",
+"de": "insgesamt",
+"ru": "всего, в целом",
+"uk": "загалом, усього"
+},
+"d": {
+"tr": "Hepsi bir arada ya da tamamen.",
+"es": "Sumando todo.",
+"pt": "Somando tudo.",
+"de": "Alles zusammen.",
+"ru": "Если сложить всё.",
+"uk": "Якщо скласти все."
+},
+"e": "🧮",
+"c": "describing"
+},
+{
+"id": "b1-amazing",
+"w": "amazing",
+"ipa": "əˈmeɪ.zɪŋ",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very surprising and good.",
+"ex": "The view is amazing.",
+"m": {
+"tr": "inanılmaz, harika",
+"es": "increíble, asombroso",
+"pt": "incrível",
+"de": "erstaunlich",
+"ru": "удивительный",
+"uk": "дивовижний"
+},
+"d": {
+"tr": "Çok şaşırtıcı ve güzel.",
+"es": "Muy sorprendente y bueno.",
+"pt": "Muito surpreendente e bom.",
+"de": "Sehr überraschend und gut.",
+"ru": "Поразительно хороший.",
+"uk": "Вражаюче гарний."
+},
+"e": "🤩",
+"c": "describing"
+},
+{
+"id": "b1-amount",
+"w": "amount",
+"ipa": "əˈmaʊnt",
+"pos": "n",
+"lvl": "B1",
+"def": "How much of something there is.",
+"ex": "Pay the full amount by Friday.",
+"m": {
+"tr": "miktar",
+"es": "cantidad",
+"pt": "quantia, quantidade",
+"de": "Betrag, Menge",
+"ru": "сумма, количество",
+"uk": "сума, кількість"
+},
+"d": {
+"tr": "Bir şeyden ne kadar olduğu.",
+"es": "Cuánto hay de algo.",
+"pt": "Quanto há de algo.",
+"de": "Wie viel von etwas da ist.",
+"ru": "Сколько чего-то есть.",
+"uk": "Скільки чогось є."
+},
+"e": "💲",
+"c": "bills"
+},
+{
+"id": "b1-amusing",
+"w": "amusing",
+"ipa": "əˈmju.zɪŋ",
+"pos": "adj",
+"lvl": "B1",
+"def": "Funny.",
+"ex": "He told an amusing story.",
+"m": {
+"tr": "eğlendirici, komik",
+"es": "divertido (gracioso)",
+"pt": "engraçado",
+"de": "amüsant",
+"ru": "забавный",
+"uk": "кумедний"
+},
+"d": {
+"tr": "Güldüren.",
+"es": "Que hace gracia.",
+"pt": "Que tem piada.",
+"de": "Bringt zum Lachen.",
+"ru": "Вызывающий улыбку.",
+"uk": "Що викликає усмішку."
+},
+"e": "😄",
+"c": "describing"
+},
+{
+"id": "b1-analyze",
+"w": "analyze",
+"ipa": "ˈæn.ə.laɪz",
+"pos": "v",
+"lvl": "B1",
+"def": "To study something carefully.",
+"ex": "We need to analyze the data.",
+"m": {
+"tr": "analiz etmek",
+"es": "analizar",
+"pt": "analisar",
+"de": "analysieren",
+"ru": "анализировать",
+"uk": "аналізувати"
+},
+"d": {
+"tr": "Bir şeyi dikkatle incelemek.",
+"es": "Estudiar algo con detalle.",
+"pt": "Estudar algo com detalhe.",
+"de": "Etwas genau untersuchen.",
+"ru": "Тщательно изучать.",
+"uk": "Ретельно вивчати."
+},
+"e": "🔬",
+"c": "thinking"
+},
+{
+"id": "b1-analysis",
+"w": "analysis",
+"ipa": "əˈnæl.ə.sɪs",
+"pos": "n",
+"lvl": "B1",
+"def": "A careful study of something.",
+"ex": "The analysis shows sales went up.",
+"m": {
+"tr": "analiz",
+"es": "análisis",
+"pt": "análise",
+"de": "Analyse",
+"ru": "анализ",
+"uk": "аналіз"
+},
+"d": {
+"tr": "Bir şeyin dikkatli incelenmesi.",
+"es": "Estudio detallado de algo.",
+"pt": "Estudo detalhado de algo.",
+"de": "Genaue Untersuchung.",
+"ru": "Тщательное изучение.",
+"uk": "Ретельне вивчення."
+},
+"e": "📊",
+"c": "thinking"
+},
+{
+"id": "b1-animation",
+"w": "animation",
+"ipa": "ˌæn.əˈmeɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Films made from drawings or computer pictures that move.",
+"ex": "She studies animation.",
+"m": {
+"tr": "animasyon",
+"es": "animación",
+"pt": "animação",
+"de": "Animation",
+"ru": "анимация",
+"uk": "анімація"
+},
+"d": {
+"tr": "Hareket eden çizimlerle yapılan film.",
+"es": "Películas hechas con dibujos que se mueven.",
+"pt": "Filmes feitos com desenhos que se movem.",
+"de": "Filme aus bewegten Bildern.",
+"ru": "Фильмы из движущихся рисунков.",
+"uk": "Фільми з рухомих малюнків."
+},
+"e": "🎞️",
+"c": "hobbies"
+},
+{
+"id": "b1-anger",
+"w": "anger",
+"ipa": "ˈæŋ.ɡər",
+"pos": "n",
+"lvl": "B1",
+"def": "A strong feeling of being angry.",
+"ex": "He couldn't hide his anger.",
+"m": {
+"tr": "öfke",
+"es": "ira",
+"pt": "raiva",
+"de": "Wut",
+"ru": "гнев",
+"uk": "гнів"
+},
+"d": {
+"tr": "Güçlü kızgınlık duygusu.",
+"es": "Fuerte sentimiento de enfado.",
+"pt": "Forte sentimento de zanga.",
+"de": "Starkes Gefühl des Zorns.",
+"ru": "Сильное чувство злости.",
+"uk": "Сильне почуття злості."
+},
+"e": "😡",
+"c": "feelings"
+},
+{
+"id": "b1-angle",
+"w": "angle",
+"ipa": "ˈæŋ.ɡəl",
+"pos": "n",
+"lvl": "B1",
+"def": "The space between two lines that meet.",
+"ex": "A square has four right angles.",
+"m": {
+"tr": "açı",
+"es": "ángulo",
+"pt": "ângulo",
+"de": "Winkel",
+"ru": "угол (геометрия)",
+"uk": "кут"
+},
+"d": {
+"tr": "Birleşen iki çizgi arasındaki açıklık.",
+"es": "Espacio entre dos líneas que se unen.",
+"pt": "Espaço entre duas linhas que se juntam.",
+"de": "Raum zwischen zwei Linien.",
+"ru": "Пространство между двумя линиями.",
+"uk": "Простір між двома лініями."
+},
+"e": "📐",
+"c": "school"
+},
+{
+"id": "b1-announce",
+"w": "announce",
+"ipa": "əˈnaʊns",
+"pos": "v",
+"lvl": "B1",
+"def": "To tell people something officially.",
+"ex": "They announced the winner.",
+"m": {
+"tr": "duyurmak",
+"es": "anunciar (comunicar)",
+"pt": "anunciar (comunicar)",
+"de": "ankündigen",
+"ru": "объявлять",
+"uk": "оголошувати"
+},
+"d": {
+"tr": "Bir şeyi resmen insanlara söylemek.",
+"es": "Comunicar algo oficialmente.",
+"pt": "Comunicar algo oficialmente.",
+"de": "Etwas offiziell mitteilen.",
+"ru": "Официально сообщать.",
+"uk": "Офіційно повідомляти."
+},
+"e": "📣",
+"c": "communication"
+},
+{
+"id": "b1-appetite",
+"w": "appetite",
+"ipa": "ˈæp.ɪ.taɪt",
+"pos": "n",
+"lvl": "B1",
+"def": "The feeling of wanting to eat.",
+"ex": "I have no appetite today.",
+"m": {
+"tr": "iştah",
+"es": "apetito",
+"pt": "apetite",
+"de": "Appetit",
+"ru": "аппетит",
+"uk": "апетит"
+},
+"d": {
+"tr": "Yemek yeme isteği.",
+"es": "Ganas de comer.",
+"pt": "Vontade de comer.",
+"de": "Lust zu essen.",
+"ru": "Желание есть.",
+"uk": "Бажання їсти."
+},
+"e": "🍽️",
+"c": "health"
+},
+{
+"id": "b1-applause",
+"w": "applause",
+"ipa": "əˈplɔz",
+"pos": "n",
+"lvl": "B1",
+"def": "People clapping their hands to show they liked something.",
+"ex": "The singer got loud applause.",
+"m": {
+"tr": "alkış",
+"es": "aplausos",
+"pt": "aplausos",
+"de": "Applaus",
+"ru": "аплодисменты",
+"uk": "оплески"
+},
+"d": {
+"tr": "Beğeniyi göstermek için el çırpma.",
+"es": "Palmas para mostrar que algo gustó.",
+"pt": "Palmas para mostrar que algo agradou.",
+"de": "Klatschen aus Begeisterung.",
+"ru": "Хлопки в ладоши в знак одобрения.",
+"uk": "Плескання в долоні на знак схвалення."
+},
+"e": "👏",
+"c": "hobbies"
+},
+{
+"id": "b1-application",
+"w": "application",
+"ipa": "ˌæp.lɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "A formal request for a job or place, or a computer program.",
+"ex": "I sent my job application.",
+"m": {
+"tr": "başvuru, uygulama",
+"es": "solicitud, aplicación",
+"pt": "candidatura, aplicativo",
+"de": "Bewerbung, Anwendung",
+"ru": "заявление, приложение",
+"uk": "заява, застосунок"
+},
+"d": {
+"tr": "İş ya da yer için resmi istek ya da program.",
+"es": "Petición formal o programa informático.",
+"pt": "Pedido formal ou programa informático.",
+"de": "Formale Anfrage oder Programm.",
+"ru": "Официальная просьба или программа.",
+"uk": "Офіційне прохання або програма."
+},
+"e": "📄",
+"c": "jobs"
+},
+{
+"id": "b1-approve",
+"w": "approve",
+"ipa": "əˈpruv",
+"pos": "v",
+"lvl": "B1",
+"def": "To say officially that something is OK.",
+"ex": "The manager approved my holiday.",
+"m": {
+"tr": "onaylamak",
+"es": "aprobar",
+"pt": "aprovar",
+"de": "genehmigen",
+"ru": "одобрять",
+"uk": "схвалювати"
+},
+"d": {
+"tr": "Bir şeyin uygun olduğunu resmen söylemek.",
+"es": "Decir oficialmente que algo está bien.",
+"pt": "Dizer oficialmente que algo está bem.",
+"de": "Offiziell erlauben.",
+"ru": "Официально разрешать.",
+"uk": "Офіційно дозволяти."
+},
+"e": "✅",
+"c": "work"
+},
+{
+"id": "b1-approximately",
+"w": "approximately",
+"ipa": "əˈprɑk.sə.mət.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "About, not exactly.",
+"ex": "It takes approximately two hours.",
+"m": {
+"tr": "yaklaşık olarak",
+"es": "aproximadamente",
+"pt": "aproximadamente",
+"de": "ungefähr",
+"ru": "приблизительно",
+"uk": "приблизно"
+},
+"d": {
+"tr": "Tam olarak değil, aşağı yukarı.",
+"es": "Más o menos.",
+"pt": "Mais ou menos.",
+"de": "Etwa, nicht genau.",
+"ru": "Не точно, около.",
+"uk": "Не точно, близько."
+},
+"e": "≈",
+"c": "describing"
+},
+{
+"id": "b1-apology",
+"w": "apology",
+"ipa": "əˈpɑl.ə.dʒi",
+"pos": "n",
+"lvl": "B1",
+"def": "Words saying you are sorry.",
+"ex": "Please accept my apology.",
+"m": {
+"tr": "özür",
+"es": "disculpa",
+"pt": "desculpa",
+"de": "Entschuldigung (Bitte um Verzeihung)",
+"ru": "извинение",
+"uk": "вибачення"
+},
+"d": {
+"tr": "Üzgün olduğunu söyleyen sözler.",
+"es": "Palabras para decir que lo sientes.",
+"pt": "Palavras para dizer que lamentas.",
+"de": "Worte des Bedauerns.",
+"ru": "Слова сожаления.",
+"uk": "Слова жалю."
+},
+"e": "🙇‍♀️",
+"c": "communication"
+},
+{
+"id": "b1-arrest",
+"w": "arrest",
+"ipa": "əˈrɛst",
+"pos": "v",
+"lvl": "B1",
+"def": "When police take someone away because of a crime.",
+"ex": "The police arrested the thief.",
+"m": {
+"tr": "tutuklamak",
+"es": "arrestar",
+"pt": "prender",
+"de": "festnehmen",
+"ru": "арестовывать",
+"uk": "заарештовувати"
+},
+"d": {
+"tr": "Polisin bir suç yüzünden birini götürmesi.",
+"es": "Cuando la policía detiene a alguien.",
+"pt": "Quando a polícia detém alguém.",
+"de": "Wenn die Polizei jemanden mitnimmt.",
+"ru": "Задерживать полицией.",
+"uk": "Затримувати поліцією."
+},
+"e": "🚓",
+"c": "emergency"
+},
+{
+"id": "b1-arrival",
+"w": "arrival",
+"ipa": "əˈraɪ.vəl",
+"pos": "n",
+"lvl": "B1",
+"def": "When someone or something arrives.",
+"ex": "Check the arrival time of the flight.",
+"m": {
+"tr": "varış",
+"es": "llegada",
+"pt": "chegada",
+"de": "Ankunft",
+"ru": "прибытие",
+"uk": "прибуття"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin gelmesi.",
+"es": "Cuando alguien o algo llega.",
+"pt": "Quando alguém ou algo chega.",
+"de": "Wenn jemand ankommt.",
+"ru": "Момент, когда кто-то приезжает.",
+"uk": "Момент, коли хтось приїжджає."
+},
+"e": "🛬",
+"c": "travel"
+},
+{
+"id": "b1-arrange",
+"w": "arrange",
+"ipa": "əˈreɪndʒ",
+"pos": "v",
+"lvl": "B1",
+"def": "To plan something, or put things in order.",
+"ex": "Can you arrange a meeting for Monday?",
+"m": {
+"tr": "ayarlamak, düzenlemek",
+"es": "organizar, arreglar",
+"pt": "combinar, arranjar",
+"de": "vereinbaren, ordnen",
+"ru": "договариваться, расставлять",
+"uk": "домовлятися, розставляти"
+},
+"d": {
+"tr": "Bir şeyi planlamak ya da sıraya koymak.",
+"es": "Planear algo o poner cosas en orden.",
+"pt": "Planear algo ou pôr coisas em ordem.",
+"de": "Etwas planen oder ordnen.",
+"ru": "Планировать или упорядочивать.",
+"uk": "Планувати або впорядковувати."
+},
+"e": "🗓️",
+"c": "goals"
+},
+{
+"id": "b1-artist",
+"w": "artist",
+"ipa": "ˈɑr.tɪst",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who paints, draws or makes art.",
+"ex": "She is a talented artist.",
+"m": {
+"tr": "sanatçı",
+"es": "artista",
+"pt": "artista",
+"de": "Künstler",
+"ru": "художник, артист",
+"uk": "митець"
+},
+"d": {
+"tr": "Resim yapan ya da sanat üreten kişi.",
+"es": "Persona que crea arte.",
+"pt": "Pessoa que cria arte.",
+"de": "Wer Kunst macht.",
+"ru": "Тот, кто создаёт искусство.",
+"uk": "Той, хто створює мистецтво."
+},
+"e": "👩‍🎨",
+"c": "jobs"
+},
+{
+"id": "b1-artistic",
+"w": "artistic",
+"ipa": "ɑrˈtɪs.tɪk",
+"pos": "adj",
+"lvl": "B1",
+"def": "Good at art, or about art.",
+"ex": "My son is very artistic.",
+"m": {
+"tr": "sanatsal",
+"es": "artístico",
+"pt": "artístico",
+"de": "künstlerisch",
+"ru": "художественный, творческий",
+"uk": "мистецький, творчий"
+},
+"d": {
+"tr": "Sanatta iyi ya da sanatla ilgili.",
+"es": "Con talento para el arte.",
+"pt": "Com talento para a arte.",
+"de": "Begabt für Kunst.",
+"ru": "Одарённый в искусстве.",
+"uk": "Обдарований у мистецтві."
+},
+"e": "🎨",
+"c": "describing"
+},
+{
+"id": "b1-aspect",
+"w": "aspect",
+"ipa": "ˈæs.pɛkt",
+"pos": "n",
+"lvl": "B1",
+"def": "One part or side of something.",
+"ex": "Money is one aspect of the problem.",
+"m": {
+"tr": "yön, açı",
+"es": "aspecto",
+"pt": "aspecto",
+"de": "Aspekt",
+"ru": "аспект",
+"uk": "аспект"
+},
+"d": {
+"tr": "Bir şeyin bir yanı.",
+"es": "Una parte o lado de algo.",
+"pt": "Uma parte ou lado de algo.",
+"de": "Eine Seite einer Sache.",
+"ru": "Одна из сторон чего-то.",
+"uk": "Одна зі сторін чогось."
+},
+"e": "🔷",
+"c": "thinking"
+},
+{
+"id": "b1-assist",
+"w": "assist",
+"ipa": "əˈsɪst",
+"pos": "v",
+"lvl": "B1",
+"def": "To help.",
+"ex": "Can I assist you with your bags?",
+"m": {
+"tr": "yardımcı olmak",
+"es": "ayudar (a alguien)",
+"pt": "auxiliar",
+"de": "behilflich sein",
+"ru": "помогать (содействовать)",
+"uk": "сприяти"
+},
+"d": {
+"tr": "Yardım etmek.",
+"es": "Prestar ayuda.",
+"pt": "Prestar ajuda.",
+"de": "Jemandem bei etwas helfen.",
+"ru": "Оказывать содействие.",
+"uk": "Надавати сприяння."
+},
+"e": "🤝",
+"c": "work"
+},
+{
+"id": "b1-assistant",
+"w": "assistant",
+"ipa": "əˈsɪs.tənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who helps someone in their work.",
+"ex": "Ask my assistant to book the room.",
+"m": {
+"tr": "asistan",
+"es": "ayudante",
+"pt": "assistente",
+"de": "Assistent",
+"ru": "ассистент",
+"uk": "асистент"
+},
+"d": {
+"tr": "Birine işinde yardım eden kişi.",
+"es": "Persona que ayuda a otro en su trabajo.",
+"pt": "Pessoa que ajuda outro no trabalho.",
+"de": "Wer bei der Arbeit hilft.",
+"ru": "Помощник в работе.",
+"uk": "Помічник у роботі."
+},
+"e": "🧑‍💼",
+"c": "jobs"
+},
+{
+"id": "b1-attraction",
+"w": "attraction",
+"ipa": "əˈtræk.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "An interesting place to visit.",
+"ex": "The castle is a big tourist attraction.",
+"m": {
+"tr": "cazibe merkezi, ilgi çekici yer",
+"es": "atracción",
+"pt": "atração",
+"de": "Sehenswürdigkeit",
+"ru": "аттракцион, интересное место",
+"uk": "атракція, цікаве місце"
+},
+"d": {
+"tr": "Ziyaret edilecek ilginç yer.",
+"es": "Lugar interesante para visitar.",
+"pt": "Lugar interessante para visitar.",
+"de": "Interessanter Ort zum Besuchen.",
+"ru": "Интересное место для посещения.",
+"uk": "Цікаве місце для відвідин."
+},
+"e": "🎡",
+"c": "travel"
+},
+{
+"id": "b1-aware",
+"w": "aware",
+"ipa": "əˈwɛr",
+"pos": "adj",
+"lvl": "B1",
+"def": "Knowing about something.",
+"ex": "Are you aware of the problem?",
+"m": {
+"tr": "farkında",
+"es": "consciente",
+"pt": "ciente",
+"de": "bewusst",
+"ru": "осведомлённый",
+"uk": "обізнаний"
+},
+"d": {
+"tr": "Bir şeyi bilen.",
+"es": "Que sabe de algo.",
+"pt": "Que sabe de algo.",
+"de": "Weiß von etwas.",
+"ru": "Знающий о чём-то.",
+"uk": "Що знає про щось."
+},
+"e": "💡",
+"c": "thinking"
+},
+{
+"id": "b1-awesome",
+"w": "awesome",
+"ipa": "ˈɔ.səm",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very good (informal).",
+"ex": "That concert was awesome!",
+"m": {
+"tr": "müthiş",
+"es": "genial (informal)",
+"pt": "incrível (informal)",
+"de": "geil, super",
+"ru": "офигенный",
+"uk": "крутий"
+},
+"d": {
+"tr": "Çok iyi (samimi).",
+"es": "Muy bueno, de forma informal.",
+"pt": "Muito bom, de forma informal.",
+"de": "Sehr gut, umgangssprachlich.",
+"ru": "Очень классный, разговорно.",
+"uk": "Дуже класний, розмовно."
+},
+"e": "🤘",
+"c": "describing"
+},
+{
+"id": "b1-awkward",
+"w": "awkward",
+"ipa": "ˈɔ.kwərd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Making you feel uncomfortable.",
+"ex": "There was an awkward silence.",
+"m": {
+"tr": "garip, tuhaf (rahatsız)",
+"es": "incómodo (situación)",
+"pt": "constrangedor (situação)",
+"de": "unangenehm, peinlich",
+"ru": "неловкий (неудобный)",
+"uk": "незграбний, ніяковий"
+},
+"d": {
+"tr": "İnsanı rahatsız hissettiren.",
+"es": "Que te hace sentir incómodo.",
+"pt": "Que te faz sentir desconfortável.",
+"de": "Macht ein unangenehmes Gefühl.",
+"ru": "Вызывающий неудобство.",
+"uk": "Що викликає незручність."
+},
+"e": "😬",
+"c": "feelings"
+},
+{
+"id": "b1-baggage",
+"w": "baggage",
+"ipa": "ˈbæɡ.ɪdʒ",
+"pos": "n",
+"lvl": "B1",
+"def": "Bags you take on a trip.",
+"ex": "Where can I collect my baggage?",
+"m": {
+"tr": "bagaj (eşya)",
+"es": "equipaje",
+"pt": "bagagem",
+"de": "Gepäck",
+"ru": "багаж",
+"uk": "багаж"
+},
+"d": {
+"tr": "Yolculukta yanına aldığın çantalar.",
+"es": "Bolsos que llevas en un viaje.",
+"pt": "Malas que levas numa viagem.",
+"de": "Taschen für die Reise.",
+"ru": "Вещи, которые берёшь в поездку.",
+"uk": "Речі, які береш у поїздку."
+},
+"e": "🧳",
+"c": "travel"
+},
+{
+"id": "b1-bald",
+"w": "bald",
+"ipa": "bɔld",
+"pos": "adj",
+"lvl": "B1",
+"def": "Having no hair on your head.",
+"ex": "My uncle is bald.",
+"m": {
+"tr": "kel",
+"es": "calvo",
+"pt": "careca",
+"de": "glatzköpfig",
+"ru": "лысый",
+"uk": "лисий"
+},
+"d": {
+"tr": "Kafasında saç olmayan.",
+"es": "Sin pelo en la cabeza.",
+"pt": "Sem cabelo na cabeça.",
+"de": "Ohne Haare auf dem Kopf.",
+"ru": "Без волос на голове.",
+"uk": "Без волосся на голові."
+},
+"e": "👨‍🦲",
+"c": "describing"
+},
+{
+"id": "b1-barely",
+"w": "barely",
+"ipa": "ˈbɛr.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "Only just; almost not.",
+"ex": "I could barely see in the dark.",
+"m": {
+"tr": "güçbela",
+"es": "apenas (con esfuerzo)",
+"pt": "mal (por pouco)",
+"de": "kaum (gerade so)",
+"ru": "еле-еле",
+"uk": "заледве"
+},
+"d": {
+"tr": "Ancak, neredeyse hiç.",
+"es": "Casi no, con esfuerzo.",
+"pt": "Quase não, com esforço.",
+"de": "Gerade noch.",
+"ru": "С трудом, почти не.",
+"uk": "Насилу, майже не."
+},
+"e": "🤏",
+"c": "describing"
 }
 ]
