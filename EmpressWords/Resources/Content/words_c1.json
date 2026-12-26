@@ -606,7 +606,7 @@
 "es": "inherente",
 "pt": "inerente",
 "de": "innewohnend",
-"ru": "присущий",
+"ru": "присущий; неотъемлемый",
 "uk": "притаманний"
 },
 "d": {
@@ -614,7 +614,7 @@
 "es": "Que forma parte básica de algo.",
 "pt": "Que faz parte básica de algo.",
 "de": "Ein grundlegender Teil von etwas.",
-"ru": "Являющийся основной частью чего-то.",
+"ru": "Являющийся естественной или необходимой частью чего-либо.",
 "uk": "Що є основною частиною чогось."
 },
 "e": "🧬",
@@ -1497,7 +1497,7 @@
 "es": "empeño",
 "pt": "empreendimento",
 "de": "Vorhaben",
-"ru": "начинание",
+"ru": "попытка; начинание; деятельность",
 "uk": "починання"
 },
 "d": {
@@ -1505,7 +1505,7 @@
 "es": "Un intento serio de hacer algo.",
 "pt": "Uma tentativa séria de fazer algo.",
 "de": "Ein ernsthafter Versuch, etwas zu tun.",
-"ru": "Серьёзная попытка что-то сделать.",
+"ru": "Серьёзная попытка или усилие сделать что-либо.",
 "uk": "Серйозна спроба щось зробити."
 },
 "e": "🧗",
@@ -2631,7 +2631,7 @@
 "es": "autónomo",
 "pt": "freelancer",
 "de": "freiberuflich",
-"ru": "внештатный, фрилансер",
+"ru": "внештатный; работающий как фрилансер",
 "uk": "позаштатний, фрилансер"
 },
 "d": {
@@ -2639,7 +2639,7 @@
 "es": "Que trabaja para varias empresas sin ser empleado fijo.",
 "pt": "Que trabalha para várias empresas sem vínculo fixo.",
 "de": "Für verschiedene Firmen arbeitend, nicht fest angestellt.",
-"ru": "Работающий на разные компании без постоянного найма.",
+"ru": "Работающий на разных заказчиков или компании без постоянного трудоустройства.",
 "uk": "Який працює на різні компанії без постійного найму."
 },
 "e": "💻",
@@ -3657,7 +3657,7 @@
 "es": "ayuda al estudio",
 "pt": "auxílio estudantil",
 "de": "Studienbeihilfe",
-"ru": "материальная помощь студенту",
+"ru": "стипендия; грант на обучение",
 "uk": "матеріальна допомога студенту"
 },
 "d": {
@@ -3665,7 +3665,7 @@
 "es": "Dinero para un estudiante que necesita ayuda con sus estudios.",
 "pt": "Dinheiro dado a um aluno que precisa de ajuda com os estudos.",
 "de": "Geld für Studenten, die Hilfe brauchen.",
-"ru": "Деньги студенту, которому трудно оплатить учёбу.",
+"ru": "Денежная помощь студенту для оплаты обучения, обычно с учётом его финансовых обстоятельств.",
 "uk": "Гроші студенту, якому важко оплатити навчання."
 },
 "e": "💰",
@@ -3927,7 +3927,7 @@
 "es": "propuesta de investigación",
 "pt": "proposta de pesquisa",
 "de": "Forschungsvorhaben",
-"ru": "исследовательская заявка",
+"ru": "заявка на исследование; план исследования",
 "uk": "дослідницька заявка"
 },
 "d": {
@@ -3935,7 +3935,7 @@
 "es": "Plan que explica qué investigación quieres hacer.",
 "pt": "Plano que explica que pesquisa você quer fazer.",
 "de": "Plan, der die geplante Forschung erklärt.",
-"ru": "План, описывающий будущее исследование.",
+"ru": "План, в котором описывается предполагаемое исследование.",
 "uk": "План, що описує майбутнє дослідження."
 },
 "e": "📝",
@@ -4035,7 +4035,7 @@
 "es": "oferta condicional",
 "pt": "oferta condicional",
 "de": "bedingte Zulassung",
-"ru": "условное зачисление",
+"ru": "условное предложение о зачислении",
 "uk": "умовне зарахування"
 },
 "d": {
@@ -4043,7 +4043,7 @@
 "es": "Plaza universitaria si consigues ciertas notas.",
 "pt": "Vaga na universidade se tirar certas notas.",
 "de": "Studienplatz nur bei bestimmten Noten.",
-"ru": "Место в вузе при условии нужных оценок.",
+"ru": "Предложение о зачислении в вуз при условии выполнения определённых требований, например получения нужных оценок.",
 "uk": "Місце у виші за умови потрібних оцінок."
 },
 "e": "📨",
@@ -4089,7 +4089,7 @@
 "es": "matrícula de honor",
 "pt": "com distinção",
 "de": "Auszeichnung (Note)",
-"ru": "диплом с отличием",
+"ru": "отличие; высшая оценка; диплом с отличием",
 "uk": "диплом з відзнакою"
 },
 "d": {
@@ -4097,7 +4097,7 @@
 "es": "La nota más alta en algunos exámenes o títulos.",
 "pt": "A nota mais alta em alguns exames ou diplomas.",
 "de": "Höchste Note mancher Prüfungen.",
-"ru": "Высшая отметка в некоторых экзаменах.",
+"ru": "Высшая оценка или уровень результата в некоторых экзаменах и учебных программах.",
 "uk": "Найвища оцінка в деяких іспитах."
 },
 "e": "🏅",
@@ -4656,7 +4656,7 @@
 "es": "admitir",
 "pt": "admitir",
 "de": "einräumen",
-"ru": "признавать (неохотно)",
+"ru": "признавать; уступать (неохотно)",
 "uk": "визнавати (неохоче)"
 },
 "d": {
@@ -4664,7 +4664,7 @@
 "es": "Admitir que algo es cierto, a menudo a regañadientes.",
 "pt": "Admitir que algo é verdade, muitas vezes a contragosto.",
 "de": "Widerwillig zugeben.",
-"ru": "Неохотно признать правоту.",
+"ru": "Признавать, что что-либо верно, часто неохотно.",
 "uk": "Неохоче визнати правоту."
 },
 "e": "🏳️",
@@ -7059,7 +7059,7 @@
 "es": "pasar por alto",
 "pt": "passar por cima",
 "de": "beschönigen",
-"ru": "замалчивать",
+"ru": "поверхностно затрагивать; сглаживать; обходить молчанием",
 "uk": "замовчувати"
 },
 "d": {
@@ -7067,7 +7067,7 @@
 "es": "Mencionar un problema de pasada para ocultarlo.",
 "pt": "Falar rápido de um problema para escondê-lo.",
 "de": "Ein Problem schnell übergehen.",
-"ru": "Вскользь упоминать проблему, скрывая её.",
+"ru": "Упоминать проблему или рассматривать её так, будто она несущественна, не вдаваясь в подробности.",
 "uk": "Мимохідь згадувати проблему, приховуючи її."
 },
 "e": "🫥",
@@ -7626,7 +7626,7 @@
 "es": "fundamentar",
 "pt": "comprovar",
 "de": "belegen",
-"ru": "подтверждать (доказами)",
+"ru": "подтверждать; подкреплять доказательствами",
 "uk": "підтверджувати (доказами)"
 },
 "d": {
@@ -7634,7 +7634,7 @@
 "es": "Demostrar con pruebas que algo es cierto.",
 "pt": "Mostrar com provas que algo é verdade.",
 "de": "Mit Beweisen zeigen, dass etwas stimmt.",
-"ru": "Доказывать правоту фактами.",
+"ru": "Показывать с помощью доказательств, что утверждение верно.",
 "uk": "Доводити правоту фактами."
 },
 "e": "📑",
@@ -7977,7 +7977,7 @@
 "es": "perpetuar",
 "pt": "perpetuar",
 "de": "aufrechterhalten",
-"ru": "увековечивать",
+"ru": "увековечивать; закреплять; поддерживать (явление)",
 "uk": "увічнювати"
 },
 "d": {
@@ -7985,7 +7985,7 @@
 "es": "Hacer que continúe algo malo.",
 "pt": "Fazer algo ruim continuar.",
 "de": "Etwas Schlechtes weiterbestehen lassen.",
-"ru": "Продлевать плохое положение.",
+"ru": "Делать так, чтобы ситуация, идея или стереотип продолжали существовать.",
 "uk": "Подовжувати погане становище."
 },
 "e": "♾️",
@@ -8247,7 +8247,7 @@
 "es": "rebatir",
 "pt": "rebater",
 "de": "zurückweisen",
-"ru": "давать отпор (доводом)",
+"ru": "опровергать; парировать",
 "uk": "давати відсіч (доводом)"
 },
 "d": {
@@ -8255,7 +8255,7 @@
 "es": "Argumentar que una acusación es falsa.",
 "pt": "Argumentar que uma acusação é falsa.",
 "de": "Argumentieren, dass ein Vorwurf falsch ist.",
-"ru": "Доказывать ложность обвинения.",
+"ru": "Доказывать, что сказанное против вас неверно.",
 "uk": "Доводити хибність звинувачення."
 },
 "e": "🛡️",
@@ -8382,7 +8382,7 @@
 "es": "aprovechar",
 "pt": "aproveitar",
 "de": "nutzbar machen",
-"ru": "использовать (силу)",
+"ru": "использовать; задействовать (ресурсы, энергию)",
 "uk": "використовувати (силу)"
 },
 "d": {
@@ -8390,7 +8390,7 @@
 "es": "Controlar y usar algo para un fin.",
 "pt": "Controlar e usar algo para um fim.",
 "de": "Etwas kontrollieren und nutzen.",
-"ru": "Подчинять и использовать.",
+"ru": "Контролировать и использовать что-либо для достижения цели.",
 "uk": "Підкоряти й використовувати."
 },
 "e": "☀️",
@@ -8625,7 +8625,7 @@
 "es": "margen de beneficio",
 "pt": "margem de lucro",
 "de": "Gewinnspanne",
-"ru": "норма прибыли",
+"ru": "маржа прибыли; рентабельность продаж",
 "uk": "норма прибутку"
 },
 "d": {
@@ -8633,7 +8633,7 @@
 "es": "El porcentaje de las ventas que es beneficio.",
 "pt": "A porcentagem das vendas que é lucro.",
 "de": "Anteil des Umsatzes, der Gewinn ist.",
-"ru": "Доля продаж, составляющая прибыль.",
+"ru": "Доля выручки, которая остаётся в виде прибыли.",
 "uk": "Частка продажів, що становить прибуток."
 },
 "e": "📐",
@@ -9146,7 +9146,7 @@
 "es": "Beneficio antes de restar impuestos y otros gastos.",
 "pt": "Lucro antes de impostos e outros custos.",
 "de": "Gewinn vor Steuern und Kosten.",
-"ru": "Прибыль до вычета налогов и расходов.",
+"ru": "Выручка за вычетом себестоимости проданных товаров или услуг, до вычета операционных расходов и налогов.",
 "uk": "Прибуток до вирахування податків і витрат."
 },
 "e": "➕",
@@ -9489,7 +9489,7 @@
 "es": "lo esencial, mínimo aceptable",
 "pt": "o essencial, limite mínimo",
 "de": "das Wesentliche, Schmerzgrenze",
-"ru": "суть дела, крайняя цена",
+"ru": "суть; итоговый результат; минимально приемлемая цена",
 "uk": "суть справи, крайня ціна"
 },
 "d": {
@@ -9497,7 +9497,7 @@
 "es": "El hecho principal o el precio mínimo que aceptas.",
 "pt": "O fato principal ou o preço mínimo aceito.",
 "de": "Das Wichtigste oder der niedrigste akzeptierte Preis.",
-"ru": "Главное или минимальная приемлемая цена.",
+"ru": "Самое важное обстоятельство или минимальная цена, на которую вы готовы согласиться.",
 "uk": "Головне чи мінімальна прийнятна ціна."
 },
 "e": "📍",
@@ -10056,7 +10056,7 @@
 "es": "acústico",
 "pt": "acústico",
 "de": "akustisch",
-"ru": "акустический",
+"ru": "акустический; связанный со звуком; (об инструменте) неэлектронный",
 "uk": "акустичний"
 },
 "d": {
@@ -10064,7 +10064,7 @@
 "es": "Sin electricidad o sobre el sonido.",
 "pt": "Sem eletricidade ou sobre o som.",
 "de": "Ohne Strom oder zum Klang.",
-"ru": "Без электричества или о звуке.",
+"ru": "Связанный со звуком; об инструменте или музыке — не использующий электронное усиление.",
 "uk": "Без електрики або про звук."
 },
 "e": "🎸",
@@ -10461,7 +10461,7 @@
 "es": "en medio de",
 "pt": "no meio de",
 "de": "inmitten",
-"ru": "среди",
+"ru": "среди; посреди; в окружении",
 "uk": "серед"
 },
 "d": {
@@ -10469,7 +10469,7 @@
 "es": "Rodeado de algo.",
 "pt": "Rodeado de algo.",
 "de": "Umgeben von.",
-"ru": "Окружённый чем-то.",
+"ru": "В середине чего-либо или на фоне окружающих обстоятельств.",
 "uk": "Оточений чимось."
 },
 "e": "🌪️",
@@ -10947,7 +10947,7 @@
 "es": "benigno (amable)",
 "pt": "benigno (amável)",
 "de": "gütig (harmlos)",
-"ru": "доброжелательный",
+"ru": "безвредный; доброкачественный; доброжелательный",
 "uk": "доброзичливий"
 },
 "d": {
@@ -10955,7 +10955,7 @@
 "es": "Amable y sin daño.",
 "pt": "Amável e sem dano.",
 "de": "Freundlich und harmlos.",
-"ru": "Добрый и безвредный.",
+"ru": "Не причиняющий вреда; также — мягкий или доброжелательный по характеру.",
 "uk": "Добрий і нешкідливий."
 },
 "e": "🙂",
@@ -11379,7 +11379,7 @@
 "es": "transportista (aerolínea)",
 "pt": "transportadora",
 "de": "Fluggesellschaft (Transportunternehmen)",
-"ru": "перевозчик",
+"ru": "перевозчик; транспортная компания",
 "uk": "перевізник"
 },
 "d": {
@@ -11387,7 +11387,7 @@
 "es": "Empresa que lleva personas o bienes.",
 "pt": "Empresa que leva pessoas ou bens.",
 "de": "Firma für Transporte.",
-"ru": "Компания, перевозящая людей.",
+"ru": "Компания или организация, которая перевозит людей или грузы.",
 "uk": "Компанія, що перевозить людей."
 },
 "e": "✈️",
@@ -11622,7 +11622,7 @@
 "es": "revolverse",
 "pt": "revolver-se",
 "de": "aufwühlen",
-"ru": "бурлить",
+"ru": "взбалтывать; перемешивать; бурлить",
 "uk": "вирувати"
 },
 "d": {
@@ -11630,7 +11630,7 @@
 "es": "Moverse con fuerza.",
 "pt": "Mexer-se com força.",
 "de": "Stark bewegen.",
-"ru": "Сильно перемешиваться.",
+"ru": "Сильно перемещаться или перемешиваться; также может означать терять клиентов.",
 "uk": "Сильно перемішуватися."
 },
 "e": "🌀",
@@ -12081,7 +12081,7 @@
 "es": "gratuito (de cortesía)",
 "pt": "gratuito (de cortesia)",
 "de": "kostenlos (inklusive)",
-"ru": "бесплатный (за счёт заведения)",
+"ru": "бесплатный; любезно предоставленный; хвалебный",
 "uk": "безкоштовний (за рахунок закладу)"
 },
 "d": {
@@ -12089,7 +12089,7 @@
 "es": "Gratis o que elogia.",
 "pt": "Grátis ou que elogia.",
 "de": "Gratis oder lobend.",
-"ru": "Предоставляемый даром или выражающий похвалу.",
+"ru": "Предоставляемый бесплатно или выражающий похвалу.",
 "uk": "Що надається задарма або висловлює похвалу."
 },
 "e": "🎁",
@@ -12729,7 +12729,7 @@
 "es": "continuidad",
 "pt": "continuidade",
 "de": "Kontinuität",
-"ru": "преемственность",
+"ru": "непрерывность; преемственность",
 "uk": "наступність"
 },
 "d": {
@@ -12737,7 +12737,7 @@
 "es": "Que algo siga sin cambios.",
 "pt": "Que algo siga sem mudanças.",
 "de": "Gleichmäßiges Weitergehen.",
-"ru": "Сохранение без перемен.",
+"ru": "Продолжение или сохранение чего-либо без существенного перерыва.",
 "uk": "Збереження без змін."
 },
 "e": "➰",
@@ -12945,7 +12945,7 @@
 "es": "cremoso",
 "pt": "cremoso",
 "de": "cremig",
-"ru": "сливочный (кремовый)",
+"ru": "сливочный; кремообразный; нежный и гладкий (по текстуре)",
 "uk": "вершковий (кремовий)"
 },
 "d": {
@@ -12953,7 +12953,7 @@
 "es": "Suave como la crema.",
 "pt": "Suave como creme de leite.",
 "de": "Weich wie Sahne.",
-"ru": "Мягкий, как сливки.",
+"ru": "По консистенции или вкусу напоминающий сливки; мягкий и гладкий.",
 "uk": "М'який, як вершки."
 },
 "e": "🥛",
@@ -12999,7 +12999,7 @@
 "es": "credibilidad",
 "pt": "credibilidade",
 "de": "Glaubwürdigkeit",
-"ru": "авторитет (доверие)",
+"ru": "достоверность; убедительность; доверие",
 "uk": "авторитет (довіра)"
 },
 "d": {
@@ -13007,7 +13007,7 @@
 "es": "Que te crean y confíen.",
 "pt": "Que acreditem e confiem.",
 "de": "Geglaubt werden.",
-"ru": "Доверие людей.",
+"ru": "Качество информации или человека, которому можно верить.",
 "uk": "Довіра людей."
 },
 "e": "🛡️",
@@ -13620,7 +13620,7 @@
 "es": "descenso, ascendencia",
 "pt": "descida, ascendência",
 "de": "Abstieg (Sinkflug)",
-"ru": "снижение, происхождение",
+"ru": "спуск; снижение; происхождение",
 "uk": "спуск, походження"
 },
 "d": {
@@ -13628,7 +13628,7 @@
 "es": "Bajada u origen familiar.",
 "pt": "Descida ou origem familiar.",
 "de": "Abwärtsbewegung.",
-"ru": "Спуск вниз.",
+"ru": "Движение вниз или происхождение из определённой семьи/группы.",
 "uk": "Рух униз."
 },
 "e": "🛬",
@@ -14997,7 +14997,7 @@
 "es": "instalación fija",
 "pt": "instalação fixa",
 "de": "Einbau (fest)",
-"ru": "встроенное оборудование",
+"ru": "стационарный предмет или оборудование; встроенный элемент",
 "uk": "вбудоване обладнання"
 },
 "d": {
@@ -15005,7 +15005,7 @@
 "es": "Algo fijo en una casa, como un lavabo.",
 "pt": "Algo fixo numa casa, como um lavatório.",
 "de": "Fest eingebautes Teil.",
-"ru": "Встроенная деталь дома.",
+"ru": "Предмет или оборудование, закреплённые на постоянном месте в здании, например раковина или ванна.",
 "uk": "Вбудована деталь дому."
 },
 "e": "🛁",
@@ -15051,7 +15051,7 @@
 "es": "termo",
 "pt": "termo",
 "de": "Thermosflasche",
-"ru": "термос",
+"ru": "фляга; бутылка; колба",
 "uk": "термос"
 },
 "d": {
@@ -15059,7 +15059,7 @@
 "es": "Botella que mantiene la temperatura.",
 "pt": "Garrafa que mantém a temperatura.",
 "de": "Hält Getränke warm.",
-"ru": "Сосуд, держащий тепло.",
+"ru": "Ёмкость для хранения или переноски жидкости; в зависимости от контекста — фляга или лабораторная колба.",
 "uk": "Посудина, що тримає тепло."
 },
 "e": "🧉",
@@ -15132,7 +15132,7 @@
 "es": "pasar rápido (dar un toque)",
 "pt": "passar rápido (dar um toque)",
 "de": "schnipsen (wischen)",
-"ru": "щёлкать (листать)",
+"ru": "щёлкнуть; резко взмахнуть или дёрнуть пальцем",
 "uk": "клацати (гортати)"
 },
 "d": {
@@ -15140,7 +15140,7 @@
 "es": "Mover algo rápido con el dedo.",
 "pt": "Mover algo depressa com o dedo.",
 "de": "Schnell mit dem Finger bewegen.",
-"ru": "Быстро двигать пальцем.",
+"ru": "Быстро и резко привести что-либо в движение пальцем.",
 "uk": "Швидко рухати пальцем."
 },
 "e": "👆",
@@ -16212,7 +16212,7 @@
 "es": "impersonal",
 "pt": "impessoal",
 "de": "unpersönlich",
-"ru": "безличный",
+"ru": "безличный; отстранённый; формальный",
 "uk": "безособовий"
 },
 "d": {
@@ -16220,7 +16220,7 @@
 "es": "Sin calidez.",
 "pt": "Sem calor humano.",
 "de": "Ohne Wärme.",
-"ru": "Без теплоты.",
+"ru": "Не проявляющий личного отношения, теплоты или индивидуальности.",
 "uk": "Без теплоти."
 },
 "e": "🤖",
@@ -16347,7 +16347,7 @@
 "es": "incluido (inclusivo)",
 "pt": "incluído (inclusivo)",
 "de": "inklusive",
-"ru": "включительно (инклюзивный)",
+"ru": "всеохватывающий; инклюзивный; включающий",
 "uk": "включно (інклюзивний)"
 },
 "d": {
@@ -16355,7 +16355,7 @@
 "es": "Que incluye todo o a todos.",
 "pt": "Que inclui tudo ou todos.",
 "de": "Alles einschließend.",
-"ru": "Включающий всё.",
+"ru": "Включающий всех или всё; не исключающий какую-либо группу.",
 "uk": "Що включає все."
 },
 "e": "➕",
@@ -16860,7 +16860,7 @@
 "es": "camiseta (deportiva)",
 "pt": "camisa (esportiva)",
 "de": "Trikot",
-"ru": "майка (спортивная)",
+"ru": "джерси; трикотажная спортивная рубашка; спортивная майка",
 "uk": "футболка (спортивна)"
 },
 "d": {
@@ -16868,7 +16868,7 @@
 "es": "Camiseta de deporte.",
 "pt": "Camisa esportiva.",
 "de": "Sporthemd.",
-"ru": "Спортивная рубашка.",
+"ru": "Трикотажная верхняя одежда или спортивная рубашка/майка.",
 "uk": "Спортивна сорочка."
 },
 "e": "👕",
@@ -17508,7 +17508,7 @@
 "es": "extraviar",
 "pt": "perder (pôr fora do lugar)",
 "de": "verlegen",
-"ru": "засунуть куда-то",
+"ru": "положить не туда; затерять (временно)",
 "uk": "загубити (кудись покласти)"
 },
 "d": {
@@ -17516,7 +17516,7 @@
 "es": "Perder algo por un rato.",
 "pt": "Perder algo por um tempo.",
 "de": "Kurz nicht finden.",
-"ru": "Временно потерять.",
+"ru": "Положить вещь не на её место и поэтому временно не находить её.",
 "uk": "Тимчасово загубити."
 },
 "e": "🔍",
@@ -17967,7 +17967,7 @@
 "es": "poco conocido (oscuro)",
 "pt": "pouco conhecido (obscuro)",
 "de": "unbekannt (obskur)",
-"ru": "малоизвестный (неясный)",
+"ru": "неясный; малоизвестный; скрытый",
 "uk": "маловідомий (неясний)"
 },
 "d": {
@@ -17975,7 +17975,7 @@
 "es": "Poco conocido o poco claro.",
 "pt": "Pouco conhecido ou pouco claro.",
 "de": "Kaum bekannt.",
-"ru": "Почти неизвестный.",
+"ru": "Неизвестный или непонятный; трудно различимый или обнаруживаемый.",
 "uk": "Майже невідомий."
 },
 "e": "🌫️",
@@ -19101,7 +19101,7 @@
 "es": "interpretar (retratar)",
 "pt": "interpretar (retratar)",
 "de": "verkörpern (darstellen)",
-"ru": "изображать (играть роль)",
+"ru": "изображать; представлять; играть роль",
 "uk": "втілювати (грати роль)"
 },
 "d": {
@@ -19109,7 +19109,7 @@
 "es": "Representar a alguien en una obra.",
 "pt": "Representar alguém numa obra.",
 "de": "Eine Figur spielen.",
-"ru": "Играть кого-то в фильме.",
+"ru": "Показывать или изображать человека/персонажа в книге, фильме или другом произведении.",
 "uk": "Грати когось у фільмі."
 },
 "e": "🎭",
@@ -19128,7 +19128,7 @@
 "es": "interpretación (retrato)",
 "pt": "interpretação (retrato)",
 "de": "Darstellung (Verkörperung)",
-"ru": "воплощение (образ)",
+"ru": "изображение; трактовка; воплощение образа",
 "uk": "втілення (образ)"
 },
 "d": {
@@ -19136,7 +19136,7 @@
 "es": "Cómo se muestra a alguien en una obra.",
 "pt": "Como se mostra alguém numa obra.",
 "de": "Wie jemand dargestellt wird.",
-"ru": "Как показан персонаж.",
+"ru": "То, как человек или персонаж представлен в произведении.",
 "uk": "Як показано персонажа."
 },
 "e": "🎞️",
@@ -19533,7 +19533,7 @@
 "es": "víveres",
 "pt": "mantimentos",
 "de": "Proviant",
-"ru": "провизия",
+"ru": "припасы; провизия; запасы",
 "uk": "провізія"
 },
 "d": {
@@ -19541,7 +19541,7 @@
 "es": "Comida y cosas para un viaje.",
 "pt": "Comida e coisas para uma viagem.",
 "de": "Essen für eine Reise.",
-"ru": "Еда в дорогу.",
+"ru": "Еда и другие необходимые запасы, особенно для поездки или на случай необходимости.",
 "uk": "Їжа в дорогу."
 },
 "e": "🥫",
@@ -20154,7 +20154,7 @@
 "es": "rememorar",
 "pt": "relembrar",
 "de": "in Erinnerungen schwelgen",
-"ru": "предаваться воспоминаниям",
+"ru": "вспоминать; предаваться воспоминаниям",
 "uk": "згадувати минуле"
 },
 "d": {
@@ -20162,7 +20162,7 @@
 "es": "Hablar de tiempos felices pasados.",
 "pt": "Falar de tempos felizes passados.",
 "de": "Über schöne alte Zeiten reden.",
-"ru": "Говорить о счастливом прошлом.",
+"ru": "Вспоминать и рассказывать о событиях прошлого.",
 "uk": "Говорити про щасливе минуле."
 },
 "e": "🕰️",
@@ -20478,7 +20478,7 @@
 "es": "retención (fidelización)",
 "pt": "retenção",
 "de": "Bindung (Erhalt)",
-"ru": "удержание",
+"ru": "удержание; сохранение",
 "uk": "утримання"
 },
 "d": {
@@ -20486,7 +20486,7 @@
 "es": "Mantener algo o a alguien.",
 "pt": "Manter algo ou alguém.",
 "de": "Etwas behalten.",
-"ru": "Сохранение кого-то.",
+"ru": "Сохранение или удержание чего-либо/кого-либо, например клиентов, сотрудников или информации.",
 "uk": "Збереження когось."
 },
 "e": "🧲",
@@ -20937,7 +20937,7 @@
 "es": "mordaz",
 "pt": "mordaz",
 "de": "vernichtend (scharf)",
-"ru": "уничтожающий (резкий)",
+"ru": "язвительный; едкий; разгромный (о критике)",
 "uk": "нищівний (різкий)"
 },
 "d": {
@@ -20945,7 +20945,7 @@
 "es": "Muy crítico y duro.",
 "pt": "Muito crítico e duro.",
 "de": "Sehr scharf kritisch.",
-"ru": "Очень резкий в критике.",
+"ru": "Очень резкий и беспощадный в критике.",
 "uk": "Дуже різкий у критиці."
 },
 "e": "🗡️",
@@ -21450,7 +21450,7 @@
 "es": "flojo (poca actividad)",
 "pt": "frouxo (pouco movimento)",
 "de": "schlaff (flau)",
-"ru": "вялый (слабый)",
+"ru": "свободный; ослабленный; вялый; неторопливый",
 "uk": "в'ялий (слабкий)"
 },
 "d": {
@@ -21458,7 +21458,7 @@
 "es": "Flojo o con poco trabajo.",
 "pt": "Frouxo ou com pouco trabalho.",
 "de": "Locker oder ruhig.",
-"ru": "Ослабленный или спокойный.",
+"ru": "Неплотный или ослабленный; также — малозагруженный или недостаточно энергичный.",
 "uk": "Ослаблений або спокійний."
 },
 "e": "🪢",
@@ -29199,7 +29199,7 @@
 "es": "zona de embarque (lado aire)",
 "pt": "zona restrita (lado ar)",
 "de": "Luftseite",
-"ru": "чистая зона",
+"ru": "зона аэропорта после досмотра; стерильная зона",
 "uk": "чиста зона"
 },
 "d": {
@@ -29207,7 +29207,7 @@
 "es": "Parte del aeropuerto tras el control.",
 "pt": "Parte do aeroporto após o controle.",
 "de": "Bereich nach der Kontrolle.",
-"ru": "Зона после досмотра.",
+"ru": "Часть аэропорта за пунктом досмотра безопасности, доступная пассажирам и уполномоченному персоналу.",
 "uk": "Зона після огляду."
 },
 "e": "🛂",
@@ -29469,7 +29469,7 @@
 "es": "registrador electrónico (ELD)",
 "pt": "registrador eletrônico (ELD)",
 "de": "elektronischer Fahrtenschreiber",
-"ru": "электронный тахограф (ELD)",
+"ru": "электронное устройство регистрации рабочего времени водителя (ELD)",
 "uk": "електронний тахограф (ELD)"
 },
 "d": {
@@ -29477,7 +29477,7 @@
 "es": "Aparato que registra las horas.",
 "pt": "Aparelho que regista as horas.",
 "de": "Gerät für Fahrzeiten.",
-"ru": "Прибор учёта часов.",
+"ru": "Электронное устройство, фиксирующее время управления транспортным средством и другие рабочие периоды водителя.",
 "uk": "Прилад обліку годин."
 },
 "e": "📟",
