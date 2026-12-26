@@ -5236,5 +5236,1760 @@
 },
 "e": "➡️",
 "c": "goals"
+},
+{
+"id": "c1-altruistic",
+"w": "altruistic",
+"ipa": "ˌæl.truˈɪs.tɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Caring about others more than yourself.",
+"ex": "Volunteering is an altruistic act.",
+"m": {
+"tr": "özgecil",
+"es": "altruista",
+"pt": "altruísta",
+"de": "selbstlos",
+"ru": "альтруистичный",
+"uk": "альтруїстичний"
+},
+"d": {
+"tr": "Başkalarını kendinden çok önemseyen.",
+"es": "Que se preocupa más por los demás que por sí mismo.",
+"pt": "Que se importa mais com os outros que consigo.",
+"de": "Kümmert sich mehr um andere als um sich.",
+"ru": "Заботящийся о других больше, чем о себе.",
+"uk": "Що дбає про інших більше, ніж про себе."
+},
+"e": "💗",
+"c": "people"
+},
+{
+"id": "c1-assertive",
+"w": "assertive",
+"ipa": "əˈsɜr.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Confident in saying what you want or think.",
+"ex": "You need to be more assertive at work.",
+"m": {
+"tr": "kendinden emin, iddialı",
+"es": "asertivo",
+"pt": "assertivo",
+"de": "durchsetzungsfähig",
+"ru": "напористый, уверенный",
+"uk": "наполегливий, упевнений"
+},
+"d": {
+"tr": "İstediğini ya da düşündüğünü söylemekte özgüvenli.",
+"es": "Seguro al decir lo que quieres o piensas.",
+"pt": "Confiante para dizer o que quer ou pensa.",
+"de": "Selbstsicher beim Äußern der eigenen Meinung.",
+"ru": "Уверенно говорящий о своих желаниях.",
+"uk": "Що впевнено говорить про свої бажання."
+},
+"e": "🗣️",
+"c": "people"
+},
+{
+"id": "c1-compassionate",
+"w": "compassionate",
+"ipa": "kəmˈpæʃ.ən.ət",
+"pos": "adj",
+"lvl": "C1",
+"def": "Showing that you care about people who suffer.",
+"ex": "She's a compassionate nurse.",
+"m": {
+"tr": "merhametli",
+"es": "compasivo",
+"pt": "compassivo",
+"de": "mitfühlend",
+"ru": "сострадательный",
+"uk": "співчутливий (милосердний)"
+},
+"d": {
+"tr": "Acı çeken insanları önemsediğini gösteren.",
+"es": "Que muestra que le importa quien sufre.",
+"pt": "Que mostra que se importa com quem sofre.",
+"de": "Zeigt Mitgefühl für Leidende.",
+"ru": "Проявляющий сострадание к страдающим.",
+"uk": "Що виявляє милосердя до тих, хто страждає."
+},
+"e": "🫶",
+"c": "people"
+},
+{
+"id": "c1-cynical",
+"w": "cynical",
+"ipa": "ˈsɪn.ɪ.kəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Believing people only care about themselves.",
+"ex": "He's cynical about politicians.",
+"m": {
+"tr": "kinik, şüpheci",
+"es": "cínico",
+"pt": "cínico",
+"de": "zynisch",
+"ru": "циничный",
+"uk": "цинічний"
+},
+"d": {
+"tr": "İnsanların sadece kendini düşündüğüne inanan.",
+"es": "Que cree que la gente solo piensa en sí misma.",
+"pt": "Que acredita que as pessoas só pensam em si.",
+"de": "Glaubt, alle denken nur an sich.",
+"ru": "Считающий, что все думают о себе.",
+"uk": "Що вважає, ніби всі думають про себе."
+},
+"e": "🙄",
+"c": "people"
+},
+{
+"id": "c1-empathetic",
+"w": "empathetic",
+"ipa": "ˌem.pəˈθet.ɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Able to understand and share other people's feelings.",
+"ex": "A good teacher is empathetic.",
+"m": {
+"tr": "empatik",
+"es": "empático",
+"pt": "empático",
+"de": "einfühlsam",
+"ru": "эмпатичный",
+"uk": "емпатичний"
+},
+"d": {
+"tr": "Başkalarının duygularını anlayıp paylaşabilen.",
+"es": "Capaz de entender y compartir los sentimientos ajenos.",
+"pt": "Capaz de entender e compartilhar sentimentos alheios.",
+"de": "Kann Gefühle anderer verstehen und teilen.",
+"ru": "Способный понимать чувства других.",
+"uk": "Здатний розуміти почуття інших."
+},
+"e": "🤝",
+"c": "people"
+},
+{
+"id": "c1-gregarious",
+"w": "gregarious",
+"ipa": "ɡrɪˈɡer.i.əs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Liking to be with other people very much.",
+"ex": "She's gregarious and loves big groups.",
+"m": {
+"tr": "toplumcul, sosyal",
+"es": "sociable (muy)",
+"pt": "gregário",
+"de": "sehr gesellig",
+"ru": "общительный (очень)",
+"uk": "дуже товариський"
+},
+"d": {
+"tr": "Başka insanlarla olmayı çok seven.",
+"es": "Al que le encanta estar con gente.",
+"pt": "Que adora estar com pessoas.",
+"de": "Ist sehr gern mit anderen zusammen.",
+"ru": "Очень любящий компанию.",
+"uk": "Що дуже любить компанію."
+},
+"e": "🎊",
+"c": "people"
+},
+{
+"id": "c1-impulsive",
+"w": "impulsive",
+"ipa": "ɪmˈpʌl.sɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Doing things suddenly without thinking first.",
+"ex": "Don't be impulsive with big decisions.",
+"m": {
+"tr": "düşünmeden hareket eden",
+"es": "impulsivo",
+"pt": "impulsivo",
+"de": "impulsiv",
+"ru": "импульсивный",
+"uk": "імпульсивний"
+},
+"d": {
+"tr": "Önce düşünmeden aniden bir şeyler yapan.",
+"es": "Que hace cosas de repente sin pensar.",
+"pt": "Que faz coisas de repente sem pensar.",
+"de": "Handelt plötzlich ohne nachzudenken.",
+"ru": "Действующий сгоряча, не подумав.",
+"uk": "Що діє зопалу, не подумавши."
+},
+"e": "⚡",
+"c": "people"
+},
+{
+"id": "c1-indecisive",
+"w": "indecisive",
+"ipa": "ˌɪn.dɪˈsaɪ.sɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Finding it hard to make decisions.",
+"ex": "I'm so indecisive when I shop.",
+"m": {
+"tr": "kararsız",
+"es": "indeciso",
+"pt": "indeciso",
+"de": "unentschlossen",
+"ru": "нерешительный",
+"uk": "нерішучий"
+},
+"d": {
+"tr": "Karar vermekte zorlanan.",
+"es": "Al que le cuesta decidir.",
+"pt": "Que tem dificuldade em decidir.",
+"de": "Tut sich schwer mit Entscheidungen.",
+"ru": "С трудом принимающий решения.",
+"uk": "Що важко ухвалює рішення."
+},
+"e": "🤷",
+"c": "people"
+},
+{
+"id": "c1-introverted",
+"w": "introverted",
+"ipa": "ˈɪn.trə.vɜr.tɪd",
+"pos": "adj",
+"lvl": "C1",
+"def": "Quiet and preferring to be alone or with few people.",
+"ex": "He's introverted but very funny with friends.",
+"m": {
+"tr": "içedönük",
+"es": "introvertido",
+"pt": "introvertido",
+"de": "introvertiert",
+"ru": "интровертный",
+"uk": "інтровертний"
+},
+"d": {
+"tr": "Sessiz ve yalnız ya da az kişiyle olmayı tercih eden.",
+"es": "Callado y que prefiere estar solo o con poca gente.",
+"pt": "Quieto e que prefere ficar sozinho ou com poucos.",
+"de": "Ruhig, lieber allein oder mit wenigen.",
+"ru": "Тихий, предпочитающий одиночество.",
+"uk": "Тихий, що віддає перевагу самоті."
+},
+"e": "📚",
+"c": "people"
+},
+{
+"id": "c1-naive",
+"w": "naive",
+"ipa": "naɪˈiv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Believing things too easily because of little experience.",
+"ex": "It was naive to trust him.",
+"m": {
+"tr": "saf",
+"es": "ingenuo",
+"pt": "inocente (inexperiente)",
+"de": "naiv",
+"ru": "наивный",
+"uk": "наївний"
+},
+"d": {
+"tr": "Az deneyim yüzünden her şeye kolayca inanan.",
+"es": "Que cree todo con facilidad por falta de experiencia.",
+"pt": "Que acredita em tudo fácil por pouca experiência.",
+"de": "Glaubt zu leicht wegen wenig Erfahrung.",
+"ru": "Слишком легко верящий от неопытности.",
+"uk": "Що надто легко вірить через недосвідченість."
+},
+"e": "🐣",
+"c": "people"
+},
+{
+"id": "c1-obstinate",
+"w": "obstinate",
+"ipa": "ˈɑb.stə.nət",
+"pos": "adj",
+"lvl": "C1",
+"def": "Refusing to change your mind, even when wrong.",
+"ex": "The obstinate child refused to eat.",
+"m": {
+"tr": "dik kafalı",
+"es": "obstinado",
+"pt": "obstinado",
+"de": "starrköpfig",
+"ru": "упрямый (до упора)",
+"uk": "затятий"
+},
+"d": {
+"tr": "Yanılsa bile fikrini değiştirmeyi reddeden.",
+"es": "Que se niega a cambiar de idea aunque se equivoque.",
+"pt": "Que se recusa a mudar de ideia mesmo errado.",
+"de": "Ändert seine Meinung nicht, auch wenn er irrt.",
+"ru": "Отказывающийся менять мнение даже при ошибке.",
+"uk": "Що відмовляється змінювати думку навіть помиляючись."
+},
+"e": "🧱",
+"c": "people"
+},
+{
+"id": "c1-resourceful",
+"w": "resourceful",
+"ipa": "rɪˈsɔrs.fəl",
+"pos": "adj",
+"lvl": "C1",
+"def": "Good at finding ways to solve problems.",
+"ex": "She's resourceful and always finds a solution.",
+"m": {
+"tr": "becerikli",
+"es": "ingenioso",
+"pt": "engenhoso",
+"de": "einfallsreich",
+"ru": "находчивый",
+"uk": "винахідливий"
+},
+"d": {
+"tr": "Sorunları çözmek için yol bulmakta iyi.",
+"es": "Hábil para encontrar formas de resolver problemas.",
+"pt": "Bom em achar jeitos de resolver problemas.",
+"de": "Findet gut Wege, Probleme zu lösen.",
+"ru": "Умеющий находить решения.",
+"uk": "Що вміє знаходити рішення."
+},
+"e": "🧰",
+"c": "people"
+},
+{
+"id": "c1-perceptive",
+"w": "perceptive",
+"ipa": "pərˈsep.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Quick to notice and understand things.",
+"ex": "That's a very perceptive comment.",
+"m": {
+"tr": "anlayışı keskin",
+"es": "perspicaz",
+"pt": "perspicaz",
+"de": "scharfsinnig",
+"ru": "проницательный",
+"uk": "проникливий"
+},
+"d": {
+"tr": "Şeyleri çabuk fark edip anlayan.",
+"es": "Que nota y entiende las cosas rápido.",
+"pt": "Que percebe e entende as coisas rápido.",
+"de": "Bemerkt und versteht schnell.",
+"ru": "Быстро замечающий и понимающий.",
+"uk": "Що швидко помічає й розуміє."
+},
+"e": "🦉",
+"c": "people"
+},
+{
+"id": "c1-pretentious",
+"w": "pretentious",
+"ipa": "prɪˈten.ʃəs",
+"pos": "adj",
+"lvl": "C1",
+"def": "Trying to seem more important or clever than you are.",
+"ex": "The restaurant is a bit pretentious.",
+"m": {
+"tr": "gösterişçi",
+"es": "pretencioso",
+"pt": "pretensioso",
+"de": "hochtrabend",
+"ru": "претенциозный",
+"uk": "претензійний"
+},
+"d": {
+"tr": "Olduğundan önemli ya da akıllı görünmeye çalışan.",
+"es": "Que intenta parecer más importante o listo de lo que es.",
+"pt": "Que tenta parecer mais importante ou esperto do que é.",
+"de": "Will wichtiger oder klüger wirken, als er ist.",
+"ru": "Старающийся казаться значительнее.",
+"uk": "Що намагається здаватися значнішим."
+},
+"e": "🎩",
+"c": "people"
+},
+{
+"id": "c1-charismatic",
+"w": "charismatic",
+"ipa": "ˌker.ɪzˈmæt.ɪk",
+"pos": "adj",
+"lvl": "C1",
+"def": "Having a strong personal charm that attracts people.",
+"ex": "He's a charismatic leader.",
+"m": {
+"tr": "karizmatik",
+"es": "carismático",
+"pt": "carismático",
+"de": "charismatisch",
+"ru": "харизматичный",
+"uk": "харизматичний"
+},
+"d": {
+"tr": "İnsanları çeken güçlü kişisel çekiciliği olan.",
+"es": "Con un fuerte encanto personal que atrae a la gente.",
+"pt": "Com forte charme pessoal que atrai as pessoas.",
+"de": "Mit starker Ausstrahlung.",
+"ru": "Обладающий притягательной силой.",
+"uk": "Що має притягальну силу."
+},
+"e": "✨",
+"c": "people"
+},
+{
+"id": "c1-self-effacing",
+"w": "self-effacing",
+"ipa": "ˌself.ɪˈfeɪ.sɪŋ",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not wanting attention for yourself.",
+"ex": "Despite her fame, she's very self-effacing.",
+"m": {
+"tr": "kendini öne çıkarmayan",
+"es": "discreto, humilde",
+"pt": "discreto, humilde",
+"de": "zurückhaltend (bescheiden)",
+"ru": "скромный, держащийся в тени",
+"uk": "скромний, що тримається в тіні"
+},
+"d": {
+"tr": "Kendine dikkat çekmek istemeyen.",
+"es": "Que no quiere llamar la atención.",
+"pt": "Que não quer chamar atenção para si.",
+"de": "Will keine Aufmerksamkeit für sich.",
+"ru": "Не стремящийся привлекать внимание.",
+"uk": "Що не прагне привертати увагу."
+},
+"e": "🙇‍♀️",
+"c": "people"
+},
+{
+"id": "c1-predicament",
+"w": "predicament",
+"ipa": "prɪˈdɪk.ə.mənt",
+"pos": "n",
+"lvl": "C1",
+"def": "A difficult situation that is hard to get out of.",
+"ex": "We were in a predicament with no money and no phone.",
+"m": {
+"tr": "çıkmaz, zor durum",
+"es": "aprieto",
+"pt": "apuro",
+"de": "Zwangslage",
+"ru": "затруднительное положение",
+"uk": "скрутне становище"
+},
+"d": {
+"tr": "İçinden çıkması zor bir durum.",
+"es": "Situación difícil de la que cuesta salir.",
+"pt": "Situação difícil da qual é duro sair.",
+"de": "Schwierige Lage, aus der man schwer herauskommt.",
+"ru": "Трудное положение, из которого сложно выйти.",
+"uk": "Важке становище, з якого складно вийти."
+},
+"e": "🕳️",
+"c": "problems"
+},
+{
+"id": "c1-impasse",
+"w": "impasse",
+"ipa": "ˈɪm.pæs",
+"pos": "n",
+"lvl": "C1",
+"def": "A situation where no progress is possible.",
+"ex": "The talks reached an impasse.",
+"m": {
+"tr": "tıkanma, çıkmaz",
+"es": "punto muerto",
+"pt": "impasse",
+"de": "Sackgasse",
+"ru": "тупик",
+"uk": "глухий кут"
+},
+"d": {
+"tr": "Hiç ilerleme olamayan durum.",
+"es": "Situación en la que no hay avance posible.",
+"pt": "Situação sem avanço possível.",
+"de": "Lage ohne möglichen Fortschritt.",
+"ru": "Ситуация, где прогресс невозможен.",
+"uk": "Ситуація, де прогрес неможливий."
+},
+"e": "🧱",
+"c": "problems"
+},
+{
+"id": "c1-contingency",
+"w": "contingency",
+"ipa": "kənˈtɪn.dʒən.si",
+"pos": "n",
+"lvl": "C1",
+"def": "Something that might happen and must be planned for.",
+"ex": "We have a contingency plan if it rains.",
+"m": {
+"tr": "olası durum",
+"es": "contingencia",
+"pt": "contingência",
+"de": "Eventualität",
+"ru": "непредвиденный случай",
+"uk": "непередбачений випадок"
+},
+"d": {
+"tr": "Olabilecek ve hazırlıklı olunması gereken şey.",
+"es": "Algo que podría pasar y hay que prever.",
+"pt": "Algo que pode acontecer e deve ser previsto.",
+"de": "Etwas, das passieren könnte und geplant werden muss.",
+"ru": "Возможное событие, к которому готовятся.",
+"uk": "Можлива подія, до якої готуються."
+},
+"e": "🧯",
+"c": "problems"
+},
+{
+"id": "c1-ramification",
+"w": "ramification",
+"ipa": "ˌræm.ə.fəˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A possible later result of an action.",
+"ex": "Have you thought about the ramifications?",
+"m": {
+"tr": "olası sonuç",
+"es": "repercusión",
+"pt": "ramificação",
+"de": "Auswirkung",
+"ru": "последствие",
+"uk": "наслідок"
+},
+"d": {
+"tr": "Bir eylemin ileride olası sonucu.",
+"es": "Posible resultado posterior de una acción.",
+"pt": "Possível resultado posterior de uma ação.",
+"de": "Mögliche spätere Folge einer Handlung.",
+"ru": "Возможное последствие действия.",
+"uk": "Можливий наслідок дії."
+},
+"e": "🌿",
+"c": "problems"
+},
+{
+"id": "c1-adversity",
+"w": "adversity",
+"ipa": "ədˈvɜr.sə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "A very difficult situation in life.",
+"ex": "She showed courage in adversity.",
+"m": {
+"tr": "zorluk, sıkıntı (hayatta)",
+"es": "adversidad",
+"pt": "adversidade",
+"de": "Widrigkeit",
+"ru": "невзгоды",
+"uk": "негаразди"
+},
+"d": {
+"tr": "Hayatta çok zor bir durum.",
+"es": "Situación muy difícil en la vida.",
+"pt": "Situação muito difícil na vida.",
+"de": "Sehr schwierige Lebenslage.",
+"ru": "Очень трудная жизненная ситуация.",
+"uk": "Дуже важка життєва ситуація."
+},
+"e": "⛈️",
+"c": "problems"
+},
+{
+"id": "c1-bottleneck",
+"w": "bottleneck",
+"ipa": "ˈbɑt.əl.nek",
+"pos": "n",
+"lvl": "C1",
+"def": "A point where things slow down because of a problem.",
+"ex": "The new system removed a bottleneck in production.",
+"m": {
+"tr": "darboğaz",
+"es": "cuello de botella",
+"pt": "gargalo",
+"de": "Engpass",
+"ru": "узкое место",
+"uk": "вузьке місце"
+},
+"d": {
+"tr": "Bir sorun yüzünden işlerin yavaşladığı nokta.",
+"es": "Punto donde todo se ralentiza por un problema.",
+"pt": "Ponto onde as coisas ficam lentas por um problema.",
+"de": "Stelle, an der es wegen eines Problems stockt.",
+"ru": "Место, где всё замедляется из-за проблемы.",
+"uk": "Місце, де все сповільнюється через проблему."
+},
+"e": "🍾",
+"c": "problems"
+},
+{
+"id": "c1-liability",
+"w": "liability",
+"ipa": "ˌlaɪ.əˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "C1",
+"def": "A person or thing that causes problems.",
+"ex": "His bad temper is a liability.",
+"m": {
+"tr": "sorun kaynağı, yük",
+"es": "lastre",
+"pt": "fardo, problema",
+"de": "Belastung",
+"ru": "обуза",
+"uk": "тягар"
+},
+"d": {
+"tr": "Sorunlara neden olan kişi ya da şey.",
+"es": "Persona o cosa que causa problemas.",
+"pt": "Pessoa ou coisa que causa problemas.",
+"de": "Person oder Sache, die Probleme macht.",
+"ru": "Человек или вещь, создающие проблемы.",
+"uk": "Людина чи річ, що створює проблеми."
+},
+"e": "🧨",
+"c": "problems"
+},
+{
+"id": "c1-circumvent",
+"w": "circumvent",
+"ipa": "ˌsɜr.kəmˈvent",
+"pos": "v",
+"lvl": "C1",
+"def": "To find a way around a rule or problem.",
+"ex": "They found a way to circumvent the problem.",
+"m": {
+"tr": "atlatmak, etrafından dolanmak",
+"es": "sortear",
+"pt": "contornar",
+"de": "umgehen",
+"ru": "обходить (правило)",
+"uk": "обходити (правило)"
+},
+"d": {
+"tr": "Bir kuralın ya da sorunun etrafından dolaşmanın yolunu bulmak.",
+"es": "Encontrar la manera de esquivar una norma o problema.",
+"pt": "Achar um jeito de contornar uma regra ou problema.",
+"de": "Einen Weg um eine Regel herum finden.",
+"ru": "Находить способ обойти правило или проблему.",
+"uk": "Знаходити спосіб обійти правило чи проблему."
+},
+"e": "↪️",
+"c": "problems"
+},
+{
+"id": "c1-rectify",
+"w": "rectify",
+"ipa": "ˈrek.tə.faɪ",
+"pos": "v",
+"lvl": "C1",
+"def": "To correct something that is wrong.",
+"ex": "We will rectify the mistake immediately.",
+"m": {
+"tr": "düzeltmek",
+"es": "rectificar",
+"pt": "retificar",
+"de": "berichtigen",
+"ru": "исправлять",
+"uk": "виправляти"
+},
+"d": {
+"tr": "Yanlış olan bir şeyi düzeltmek.",
+"es": "Corregir algo que está mal.",
+"pt": "Corrigir algo errado.",
+"de": "Etwas Falsches korrigieren.",
+"ru": "Исправлять неверное.",
+"uk": "Виправляти неправильне."
+},
+"e": "🔧",
+"c": "problems"
+},
+{
+"id": "c1-workaround",
+"w": "workaround",
+"ipa": "ˈwɜrk.ə.raʊnd",
+"pos": "n",
+"lvl": "C1",
+"def": "A way of avoiding a problem without really fixing it.",
+"ex": "Until the update comes, here's a workaround.",
+"m": {
+"tr": "geçici çözüm",
+"es": "solución provisional",
+"pt": "solução alternativa",
+"de": "Behelfslösung",
+"ru": "обходной путь",
+"uk": "обхідний шлях"
+},
+"d": {
+"tr": "Bir sorunu gerçekten çözmeden ondan kaçınma yolu.",
+"es": "Forma de evitar un problema sin arreglarlo de verdad.",
+"pt": "Jeito de evitar um problema sem resolvê-lo de fato.",
+"de": "Weg, ein Problem zu umgehen, ohne es zu lösen.",
+"ru": "Способ обойти проблему, не решая её.",
+"uk": "Спосіб обійти проблему, не розв'язуючи її."
+},
+"e": "🔀",
+"c": "problems"
+},
+{
+"id": "c1-unforeseen",
+"w": "unforeseen",
+"ipa": "ˌʌn.fɔrˈsin",
+"pos": "adj",
+"lvl": "C1",
+"def": "Not expected.",
+"ex": "The trip was cancelled due to unforeseen problems.",
+"m": {
+"tr": "beklenmedik",
+"es": "imprevisto",
+"pt": "imprevisto",
+"de": "unvorhergesehen",
+"ru": "непредвиденный",
+"uk": "непередбачений"
+},
+"d": {
+"tr": "Beklenmeyen.",
+"es": "Que no se esperaba.",
+"pt": "Que não era esperado.",
+"de": "Nicht erwartet.",
+"ru": "Неожиданный.",
+"uk": "Неочікуваний."
+},
+"e": "🌩️",
+"c": "problems"
+},
+{
+"id": "c1-troubleshoot",
+"w": "troubleshoot",
+"ipa": "ˈtrʌb.əl.ʃut",
+"pos": "v",
+"lvl": "C1",
+"def": "To find and fix the cause of a problem.",
+"ex": "IT helped me troubleshoot my laptop.",
+"m": {
+"tr": "arıza tespit etmek",
+"es": "diagnosticar y resolver fallos",
+"pt": "solucionar problemas técnicos",
+"de": "Fehler beheben",
+"ru": "устранять неполадки",
+"uk": "усувати несправності"
+},
+"d": {
+"tr": "Bir sorunun nedenini bulup düzeltmek.",
+"es": "Encontrar y arreglar la causa de un problema.",
+"pt": "Encontrar e consertar a causa de um problema.",
+"de": "Ursache eines Problems finden und beheben.",
+"ru": "Находить и устранять причину проблемы.",
+"uk": "Знаходити й усувати причину проблеми."
+},
+"e": "🧑‍🔧",
+"c": "problems"
+},
+{
+"id": "c1-damage-control",
+"w": "damage control",
+"ipa": "ˈdæm.ɪdʒ kənˌtroʊl",
+"pos": "n",
+"lvl": "C1",
+"def": "Actions to make a bad situation less harmful.",
+"ex": "The company is doing damage control after the scandal.",
+"m": {
+"tr": "hasar kontrolü",
+"es": "control de daños",
+"pt": "controle de danos",
+"de": "Schadensbegrenzung",
+"ru": "минимизация ущерба",
+"uk": "мінімізація шкоди"
+},
+"d": {
+"tr": "Kötü bir durumu daha az zararlı yapma eylemleri.",
+"es": "Acciones para que una mala situación haga menos daño.",
+"pt": "Ações para que uma situação ruim cause menos dano.",
+"de": "Maßnahmen, um Schaden zu begrenzen.",
+"ru": "Действия для уменьшения ущерба.",
+"uk": "Дії для зменшення шкоди."
+},
+"e": "🩹",
+"c": "problems"
+},
+{
+"id": "c1-speculate",
+"w": "speculate",
+"ipa": "ˈspek.jə.leɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To guess about something without knowing all the facts.",
+"ex": "We can only speculate about why he left.",
+"m": {
+"tr": "tahminde bulunmak, spekülasyon yapmak",
+"es": "especular",
+"pt": "especular",
+"de": "spekulieren",
+"ru": "строить догадки",
+"uk": "робити припущення"
+},
+"d": {
+"tr": "Tüm gerçekleri bilmeden bir şey hakkında tahmin yürütmek.",
+"es": "Hacer suposiciones sin conocer todos los hechos.",
+"pt": "Fazer suposições sem saber todos os fatos.",
+"de": "Vermutungen ohne alle Fakten anstellen.",
+"ru": "Гадать, не зная всех фактов.",
+"uk": "Гадати, не знаючи всіх фактів."
+},
+"e": "💭",
+"c": "thinking"
+},
+{
+"id": "c1-deduce",
+"w": "deduce",
+"ipa": "dɪˈdus",
+"pos": "v",
+"lvl": "C1",
+"def": "To reach a conclusion from the facts you have.",
+"ex": "From the mud on his shoes, I deduced he'd been outside.",
+"m": {
+"tr": "sonuç çıkarmak",
+"es": "deducir",
+"pt": "deduzir",
+"de": "ableiten",
+"ru": "делать вывод (из фактов)",
+"uk": "виводити (з фактів)"
+},
+"d": {
+"tr": "Elindeki gerçeklerden bir sonuca varmak.",
+"es": "Llegar a una conclusión con los datos que tienes.",
+"pt": "Chegar a uma conclusão com os fatos que tem.",
+"de": "Aus Fakten einen Schluss ziehen.",
+"ru": "Приходить к выводу из фактов.",
+"uk": "Доходити висновку з фактів."
+},
+"e": "🕵️",
+"c": "thinking"
+},
+{
+"id": "c1-infer",
+"w": "infer",
+"ipa": "ɪnˈfɜr",
+"pos": "v",
+"lvl": "C1",
+"def": "To understand something that is not said directly.",
+"ex": "What can you infer from the writer's tone?",
+"m": {
+"tr": "çıkarımda bulunmak",
+"es": "inferir",
+"pt": "inferir",
+"de": "folgern",
+"ru": "заключать (из намёков)",
+"uk": "робити висновок (з натяків)"
+},
+"d": {
+"tr": "Doğrudan söylenmeyen bir şeyi anlamak.",
+"es": "Entender algo que no se dice directamente.",
+"pt": "Entender algo que não é dito diretamente.",
+"de": "Etwas nicht direkt Gesagtes verstehen.",
+"ru": "Понимать несказанное прямо.",
+"uk": "Розуміти несказане прямо."
+},
+"e": "🔗",
+"c": "thinking"
+},
+{
+"id": "c1-hypothesis",
+"w": "hypothesis",
+"ipa": "haɪˈpɑθ.ə.sɪs",
+"pos": "n",
+"lvl": "C1",
+"def": "An idea that has not yet been proved.",
+"ex": "The experiment tested our hypothesis.",
+"m": {
+"tr": "hipotez",
+"es": "hipótesis",
+"pt": "hipótese",
+"de": "Hypothese",
+"ru": "гипотеза",
+"uk": "гіпотеза"
+},
+"d": {
+"tr": "Henüz kanıtlanmamış bir fikir.",
+"es": "Idea que aún no se ha demostrado.",
+"pt": "Ideia que ainda não foi provada.",
+"de": "Noch nicht bewiesene Idee.",
+"ru": "Ещё не доказанная идея.",
+"uk": "Ще не доведена ідея."
+},
+"e": "🧪",
+"c": "thinking"
+},
+{
+"id": "c1-conjecture",
+"w": "conjecture",
+"ipa": "kənˈdʒek.tʃər",
+"pos": "n",
+"lvl": "C1",
+"def": "An opinion based on incomplete information.",
+"ex": "That's just conjecture, there's no proof.",
+"m": {
+"tr": "varsayım, zan",
+"es": "conjetura",
+"pt": "conjectura",
+"de": "Vermutung",
+"ru": "предположение",
+"uk": "здогад"
+},
+"d": {
+"tr": "Eksik bilgiye dayanan görüş.",
+"es": "Opinión basada en información incompleta.",
+"pt": "Opinião baseada em informação incompleta.",
+"de": "Meinung aufgrund unvollständiger Infos.",
+"ru": "Мнение на основе неполных данных.",
+"uk": "Думка на основі неповних даних."
+},
+"e": "❔",
+"c": "thinking"
+},
+{
+"id": "c1-presume",
+"w": "presume",
+"ipa": "prɪˈzum",
+"pos": "v",
+"lvl": "C1",
+"def": "To think something is true without being sure.",
+"ex": "I presume you've already eaten.",
+"m": {
+"tr": "var saymak",
+"es": "presumir, dar por hecho",
+"pt": "presumir",
+"de": "vermuten, annehmen",
+"ru": "полагать (без уверенности)",
+"uk": "вважати (без певності)"
+},
+"d": {
+"tr": "Emin olmadan bir şeyin doğru olduğunu düşünmek.",
+"es": "Pensar que algo es cierto sin estar seguro.",
+"pt": "Achar que algo é verdade sem ter certeza.",
+"de": "Etwas ohne Gewissheit für wahr halten.",
+"ru": "Считать верным без уверенности.",
+"uk": "Вважати правдою без певності."
+},
+"e": "🤔",
+"c": "thinking"
+},
+{
+"id": "c1-cognitive",
+"w": "cognitive",
+"ipa": "ˈkɑɡ.nə.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Connected with thinking and understanding.",
+"ex": "Puzzles improve cognitive skills.",
+"m": {
+"tr": "bilişsel",
+"es": "cognitivo",
+"pt": "cognitivo",
+"de": "kognitiv",
+"ru": "когнитивный",
+"uk": "когнітивний"
+},
+"d": {
+"tr": "Düşünme ve anlamayla ilgili.",
+"es": "Relacionado con pensar y entender.",
+"pt": "Relacionado com pensar e entender.",
+"de": "Mit Denken und Verstehen verbunden.",
+"ru": "Связанный с мышлением и пониманием.",
+"uk": "Пов'язаний із мисленням і розумінням."
+},
+"e": "🧠",
+"c": "thinking"
+},
+{
+"id": "c1-rationale",
+"w": "rationale",
+"ipa": "ˌræʃ.əˈnæl",
+"pos": "n",
+"lvl": "C1",
+"def": "The reasons behind a decision.",
+"ex": "Can you explain the rationale for this change?",
+"m": {
+"tr": "gerekçe",
+"es": "fundamento",
+"pt": "lógica, fundamento",
+"de": "Begründung",
+"ru": "обоснование",
+"uk": "обґрунтування"
+},
+"d": {
+"tr": "Bir kararın arkasındaki nedenler.",
+"es": "Las razones de una decisión.",
+"pt": "Os motivos de uma decisão.",
+"de": "Die Gründe für eine Entscheidung.",
+"ru": "Причины решения.",
+"uk": "Причини рішення."
+},
+"e": "📐",
+"c": "thinking"
+},
+{
+"id": "c1-objective",
+"w": "objective",
+"ipa": "əbˈdʒek.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Based on facts, not feelings.",
+"ex": "Try to give an objective opinion.",
+"m": {
+"tr": "nesnel",
+"es": "objetivo (imparcial)",
+"pt": "objetivo (imparcial)",
+"de": "objektiv",
+"ru": "объективный",
+"uk": "об'єктивний"
+},
+"d": {
+"tr": "Duygulara değil gerçeklere dayanan.",
+"es": "Basado en hechos, no en sentimientos.",
+"pt": "Baseado em fatos, não sentimentos.",
+"de": "Auf Fakten, nicht Gefühlen beruhend.",
+"ru": "Основанный на фактах, а не чувствах.",
+"uk": "Заснований на фактах, а не почуттях."
+},
+"e": "⚖️",
+"c": "thinking"
+},
+{
+"id": "c1-subjective",
+"w": "subjective",
+"ipa": "səbˈdʒek.tɪv",
+"pos": "adj",
+"lvl": "C1",
+"def": "Based on personal feelings and opinions.",
+"ex": "Taste in music is very subjective.",
+"m": {
+"tr": "öznel",
+"es": "subjetivo",
+"pt": "subjetivo",
+"de": "subjektiv",
+"ru": "субъективный",
+"uk": "суб'єктивний"
+},
+"d": {
+"tr": "Kişisel duygu ve görüşlere dayanan.",
+"es": "Basado en sentimientos y opiniones personales.",
+"pt": "Baseado em sentimentos e opiniões pessoais.",
+"de": "Auf persönlichen Gefühlen beruhend.",
+"ru": "Основанный на личных чувствах.",
+"uk": "Заснований на особистих почуттях."
+},
+"e": "💗",
+"c": "thinking"
+},
+{
+"id": "c1-bias",
+"w": "bias",
+"ipa": "ˈbaɪ.əs",
+"pos": "n",
+"lvl": "C1",
+"def": "Unfairly favouring one side.",
+"ex": "The report shows a clear bias.",
+"m": {
+"tr": "önyargı, taraflılık",
+"es": "sesgo",
+"pt": "viés",
+"de": "Voreingenommenheit",
+"ru": "предвзятость",
+"uk": "упередженість"
+},
+"d": {
+"tr": "Haksız şekilde bir tarafı kayırmak.",
+"es": "Favorecer injustamente a una parte.",
+"pt": "Favorecer injustamente um lado.",
+"de": "Unfaire Bevorzugung einer Seite.",
+"ru": "Несправедливое предпочтение одной стороны.",
+"uk": "Несправедлива перевага однієї сторони."
+},
+"e": "↗️",
+"c": "thinking"
+},
+{
+"id": "c1-paradox",
+"w": "paradox",
+"ipa": "ˈper.ə.dɑks",
+"pos": "n",
+"lvl": "C1",
+"def": "Something that seems impossible because it has two opposite facts.",
+"ex": "It's a paradox: the more choices we have, the less happy we are.",
+"m": {
+"tr": "paradoks",
+"es": "paradoja",
+"pt": "paradoxo",
+"de": "Paradox",
+"ru": "парадокс",
+"uk": "парадокс"
+},
+"d": {
+"tr": "İki zıt gerçeği olduğu için imkânsız görünen şey.",
+"es": "Algo que parece imposible por tener dos hechos opuestos.",
+"pt": "Algo que parece impossível por ter dois fatos opostos.",
+"de": "Etwas scheinbar Unmögliches mit Gegensätzen.",
+"ru": "Кажущееся невозможным противоречие.",
+"uk": "Позірно неможлива суперечність."
+},
+"e": "♾️",
+"c": "thinking"
+},
+{
+"id": "c1-preconception",
+"w": "preconception",
+"ipa": "ˌpri.kənˈsep.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "An opinion formed before you have real knowledge.",
+"ex": "Forget your preconceptions about the city.",
+"m": {
+"tr": "ön kabul",
+"es": "idea preconcebida",
+"pt": "preconceito (ideia prévia)",
+"de": "vorgefasste Meinung",
+"ru": "предвзятое представление",
+"uk": "упереджене уявлення"
+},
+"d": {
+"tr": "Gerçek bilgi edinmeden önce oluşan görüş.",
+"es": "Opinión formada antes de conocer de verdad algo.",
+"pt": "Opinião formada antes de conhecer de verdade.",
+"de": "Meinung, bevor man etwas kennt.",
+"ru": "Мнение, сложившееся до знакомства с фактами.",
+"uk": "Думка, що склалася до знайомства з фактами."
+},
+"e": "🧊",
+"c": "thinking"
+},
+{
+"id": "c1-intuition",
+"w": "intuition",
+"ipa": "ˌɪn.tuˈɪʃ.ən",
+"pos": "n",
+"lvl": "C1",
+"def": "Knowing something from feelings, not facts.",
+"ex": "My intuition told me something was wrong.",
+"m": {
+"tr": "sezgi",
+"es": "intuición",
+"pt": "intuição",
+"de": "Intuition",
+"ru": "интуиция",
+"uk": "інтуїція"
+},
+"d": {
+"tr": "Bir şeyi gerçeklerden değil hislerden bilmek.",
+"es": "Saber algo por sensación, no por hechos.",
+"pt": "Saber algo pelo sentimento, não por fatos.",
+"de": "Etwas aus dem Gefühl heraus wissen.",
+"ru": "Знание на основе чувств, а не фактов.",
+"uk": "Знання на основі відчуттів, а не фактів."
+},
+"e": "✨",
+"c": "thinking"
+},
+{
+"id": "c1-critical-thinking",
+"w": "critical thinking",
+"ipa": "ˌkrɪt.ɪ.kəl ˈθɪŋ.kɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Judging information carefully before believing it.",
+"ex": "Critical thinking helps you spot fake news.",
+"m": {
+"tr": "eleştirel düşünme",
+"es": "pensamiento crítico",
+"pt": "pensamento crítico",
+"de": "kritisches Denken",
+"ru": "критическое мышление",
+"uk": "критичне мислення"
+},
+"d": {
+"tr": "İnanmadan önce bilgiyi dikkatle değerlendirmek.",
+"es": "Juzgar la información con cuidado antes de creerla.",
+"pt": "Avaliar a informação com cuidado antes de acreditar.",
+"de": "Informationen sorgfältig prüfen, bevor man glaubt.",
+"ru": "Тщательная оценка информации перед верой.",
+"uk": "Ретельна оцінка інформації перед тим, як повірити."
+},
+"e": "🔬",
+"c": "thinking"
+},
+{
+"id": "c1-delegate",
+"w": "delegate",
+"ipa": "ˈdel.ɪ.ɡeɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To give part of your work to someone else.",
+"ex": "A good manager knows how to delegate.",
+"m": {
+"tr": "yetki devretmek",
+"es": "delegar",
+"pt": "delegar",
+"de": "delegieren",
+"ru": "делегировать",
+"uk": "делегувати"
+},
+"d": {
+"tr": "İşinin bir kısmını başkasına vermek.",
+"es": "Dar parte de tu trabajo a otra persona.",
+"pt": "Passar parte do trabalho para outra pessoa.",
+"de": "Arbeit an jemand anderen abgeben.",
+"ru": "Передавать часть работы другим.",
+"uk": "Передавати частину роботи іншим."
+},
+"e": "📤",
+"c": "work"
+},
+{
+"id": "c1-entrepreneur",
+"w": "entrepreneur",
+"ipa": "ˌɑn.trə.prəˈnɜr",
+"pos": "n",
+"lvl": "C1",
+"def": "A person who starts their own business.",
+"ex": "She's a young entrepreneur with three shops.",
+"m": {
+"tr": "girişimci",
+"es": "emprendedor",
+"pt": "empreendedor",
+"de": "Unternehmer",
+"ru": "предприниматель",
+"uk": "підприємець"
+},
+"d": {
+"tr": "Kendi işini kuran kişi.",
+"es": "Persona que monta su propio negocio.",
+"pt": "Pessoa que abre o próprio negócio.",
+"de": "Person, die eine eigene Firma gründet.",
+"ru": "Человек, открывший своё дело.",
+"uk": "Людина, що відкрила власну справу."
+},
+"e": "🚀",
+"c": "work"
+},
+{
+"id": "c1-stakeholder",
+"w": "stakeholder",
+"ipa": "ˈsteɪk.hoʊl.dər",
+"pos": "n",
+"lvl": "C1",
+"def": "A person with an interest in a project or company.",
+"ex": "We need to inform all stakeholders.",
+"m": {
+"tr": "paydaş",
+"es": "parte interesada",
+"pt": "parte interessada",
+"de": "Interessengruppe",
+"ru": "заинтересованная сторона",
+"uk": "зацікавлена сторона"
+},
+"d": {
+"tr": "Bir projede ya da şirkette çıkarı olan kişi.",
+"es": "Persona con interés en un proyecto o empresa.",
+"pt": "Pessoa com interesse num projeto ou empresa.",
+"de": "Person mit Interesse an einem Projekt.",
+"ru": "Лицо, заинтересованное в проекте.",
+"uk": "Особа, зацікавлена в проєкті."
+},
+"e": "🧩",
+"c": "work"
+},
+{
+"id": "c1-remuneration",
+"w": "remuneration",
+"ipa": "rɪˌmju.nəˈreɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "Payment for work.",
+"ex": "The remuneration package includes a car.",
+"m": {
+"tr": "ücret, maaş paketi",
+"es": "remuneración",
+"pt": "remuneração",
+"de": "Vergütung",
+"ru": "вознаграждение",
+"uk": "винагорода"
+},
+"d": {
+"tr": "Çalışma karşılığı ödeme.",
+"es": "Pago por un trabajo.",
+"pt": "Pagamento pelo trabalho.",
+"de": "Bezahlung für Arbeit.",
+"ru": "Оплата за работу.",
+"uk": "Оплата за роботу."
+},
+"e": "💶",
+"c": "work"
+},
+{
+"id": "c1-probation",
+"w": "probation",
+"ipa": "proʊˈbeɪ.ʃən",
+"pos": "n",
+"lvl": "C1",
+"def": "A first period at a new job when your work is tested.",
+"ex": "New staff have a three-month probation.",
+"m": {
+"tr": "deneme süresi",
+"es": "periodo de prueba",
+"pt": "período de experiência",
+"de": "Probezeit",
+"ru": "испытательный срок",
+"uk": "випробувальний термін"
+},
+"d": {
+"tr": "Yeni işte çalışmanın test edildiği ilk dönem.",
+"es": "Primer periodo en un trabajo nuevo en el que te evalúan.",
+"pt": "Primeiro período no novo emprego em que você é avaliado.",
+"de": "Erste Zeit im Job, in der man geprüft wird.",
+"ru": "Первый период на новой работе с проверкой.",
+"uk": "Перший період на новій роботі з перевіркою."
+},
+"e": "🧪",
+"c": "work"
+},
+{
+"id": "c1-outsource",
+"w": "outsource",
+"ipa": "ˈaʊt.sɔrs",
+"pos": "v",
+"lvl": "C1",
+"def": "To pay another company to do work for you.",
+"ex": "They outsource customer service to another country.",
+"m": {
+"tr": "dış kaynak kullanmak",
+"es": "externalizar",
+"pt": "terceirizar",
+"de": "auslagern",
+"ru": "передавать на аутсорсинг",
+"uk": "передавати на аутсорсинг"
+},
+"d": {
+"tr": "İşi yapması için başka bir şirkete ödeme yapmak.",
+"es": "Pagar a otra empresa para que haga un trabajo.",
+"pt": "Pagar outra empresa para fazer um trabalho.",
+"de": "Eine andere Firma für Arbeit bezahlen.",
+"ru": "Нанимать стороннюю компанию для работы.",
+"uk": "Наймати сторонню компанію для роботи."
+},
+"e": "🌍",
+"c": "work"
+},
+{
+"id": "c1-headhunt",
+"w": "headhunt",
+"ipa": "ˈhed.hʌnt",
+"pos": "v",
+"lvl": "C1",
+"def": "To find and offer a job to someone working elsewhere.",
+"ex": "She was headhunted by a rival company.",
+"m": {
+"tr": "kafa avcılığıyla transfer etmek",
+"es": "cazar talentos",
+"pt": "recrutar talentos",
+"de": "abwerben",
+"ru": "переманивать (специалиста)",
+"uk": "переманювати (фахівця)"
+},
+"d": {
+"tr": "Başka yerde çalışan birini bulup iş teklif etmek.",
+"es": "Buscar y ofrecer trabajo a alguien de otra empresa.",
+"pt": "Procurar e oferecer emprego a alguém de outra empresa.",
+"de": "Jemanden von einer anderen Firma abwerben.",
+"ru": "Переманивать работника из другой компании.",
+"uk": "Переманювати працівника з іншої компанії."
+},
+"e": "🎯",
+"c": "work"
+},
+{
+"id": "c1-burnout",
+"w": "burnout",
+"ipa": "ˈbɜrn.aʊt",
+"pos": "n",
+"lvl": "C1",
+"def": "Being extremely tired because of too much work.",
+"ex": "Long hours led to burnout.",
+"m": {
+"tr": "tükenmişlik",
+"es": "agotamiento laboral",
+"pt": "esgotamento",
+"de": "Burnout",
+"ru": "выгорание",
+"uk": "вигорання"
+},
+"d": {
+"tr": "Çok fazla iş yüzünden aşırı yorgunluk.",
+"es": "Cansancio extremo por exceso de trabajo.",
+"pt": "Cansaço extremo por excesso de trabalho.",
+"de": "Extreme Erschöpfung durch zu viel Arbeit.",
+"ru": "Сильное истощение от переработки.",
+"uk": "Сильне виснаження від перевтоми."
+},
+"e": "🔥",
+"c": "work"
+},
+{
+"id": "c1-appraisal",
+"w": "appraisal",
+"ipa": "əˈpreɪ.zəl",
+"pos": "n",
+"lvl": "C1",
+"def": "A meeting where a manager judges your work.",
+"ex": "I have my annual appraisal next week.",
+"m": {
+"tr": "performans değerlendirmesi",
+"es": "evaluación del desempeño",
+"pt": "avaliação de desempenho",
+"de": "Mitarbeitergespräch",
+"ru": "аттестация",
+"uk": "атестація"
+},
+"d": {
+"tr": "Bir yöneticinin çalışmanı değerlendirdiği toplantı.",
+"es": "Reunión en la que tu jefe valora tu trabajo.",
+"pt": "Reunião em que o chefe avalia seu trabalho.",
+"de": "Gespräch, in dem der Chef die Arbeit bewertet.",
+"ru": "Встреча, где руководитель оценивает работу.",
+"uk": "Зустріч, де керівник оцінює роботу."
+},
+"e": "📝",
+"c": "work"
+},
+{
+"id": "c1-staff-turnover",
+"w": "staff turnover",
+"ipa": "ˌstæf ˈtɜrn.oʊ.vər",
+"pos": "n",
+"lvl": "C1",
+"def": "How often workers leave and are replaced.",
+"ex": "The hotel has a high staff turnover.",
+"m": {
+"tr": "personel devir hızı",
+"es": "rotación de personal",
+"pt": "rotatividade de pessoal",
+"de": "Personalfluktuation",
+"ru": "текучесть кадров",
+"uk": "плинність кадрів"
+},
+"d": {
+"tr": "Çalışanların ne sıklıkla ayrılıp yerlerine başkasının geldiği.",
+"es": "Con qué frecuencia se van y se sustituyen trabajadores.",
+"pt": "Com que frequência funcionários saem e são substituídos.",
+"de": "Wie oft Mitarbeiter gehen und ersetzt werden.",
+"ru": "Как часто работники уходят и заменяются.",
+"uk": "Як часто працівники йдуть і замінюються."
+},
+"e": "🔄",
+"c": "work"
+},
+{
+"id": "c1-dismissal",
+"w": "dismissal",
+"ipa": "dɪsˈmɪs.əl",
+"pos": "n",
+"lvl": "C1",
+"def": "Being officially removed from your job.",
+"ex": "He claimed his dismissal was unfair.",
+"m": {
+"tr": "işten çıkarılma",
+"es": "despido",
+"pt": "demissão",
+"de": "Entlassung",
+"ru": "увольнение",
+"uk": "звільнення"
+},
+"d": {
+"tr": "Resmî olarak işinden uzaklaştırılmak.",
+"es": "Ser apartado oficialmente de tu trabajo.",
+"pt": "Ser oficialmente afastado do emprego.",
+"de": "Offizielle Entfernung aus dem Job.",
+"ru": "Официальное отстранение от работы.",
+"uk": "Офіційне усунення з роботи."
+},
+"e": "🚪",
+"c": "work"
+},
+{
+"id": "c1-severance-pay",
+"w": "severance pay",
+"ipa": "ˈsev.ər.əns ˌpeɪ",
+"pos": "n",
+"lvl": "C1",
+"def": "Money paid to a worker who loses their job.",
+"ex": "She received three months' severance pay.",
+"m": {
+"tr": "kıdem tazminatı",
+"es": "indemnización por despido",
+"pt": "indenização rescisória",
+"de": "Abfindung",
+"ru": "выходное пособие",
+"uk": "вихідна допомога"
+},
+"d": {
+"tr": "İşini kaybeden çalışana ödenen para.",
+"es": "Dinero que se paga a quien pierde su trabajo.",
+"pt": "Dinheiro pago a quem perde o emprego.",
+"de": "Geld für jemanden, der seine Stelle verliert.",
+"ru": "Деньги работнику при увольнении.",
+"uk": "Гроші працівнику при звільненні."
+},
+"e": "💵",
+"c": "work"
+},
+{
+"id": "c1-agenda",
+"w": "agenda",
+"ipa": "əˈdʒen.də",
+"pos": "n",
+"lvl": "C1",
+"def": "A list of things to discuss at a meeting.",
+"ex": "What's on the agenda today?",
+"m": {
+"tr": "gündem",
+"es": "orden del día",
+"pt": "pauta",
+"de": "Tagesordnung",
+"ru": "повестка дня",
+"uk": "порядок денний"
+},
+"d": {
+"tr": "Bir toplantıda konuşulacak konuların listesi.",
+"es": "Lista de temas para tratar en una reunión.",
+"pt": "Lista de assuntos para discutir numa reunião.",
+"de": "Liste der Punkte für ein Treffen.",
+"ru": "Список вопросов для встречи.",
+"uk": "Список питань для зустрічі."
+},
+"e": "📋",
+"c": "work"
+},
+{
+"id": "c1-minutes",
+"w": "minutes",
+"ipa": "ˈmɪn.ɪts",
+"pos": "n",
+"lvl": "C1",
+"def": "The written record of what was said in a meeting.",
+"ex": "Who's taking the minutes today?",
+"m": {
+"tr": "toplantı tutanağı",
+"es": "acta (de reunión)",
+"pt": "ata (de reunião)",
+"de": "Protokoll",
+"ru": "протокол (собрания)",
+"uk": "протокол (зборів)"
+},
+"d": {
+"tr": "Bir toplantıda söylenenlerin yazılı kaydı.",
+"es": "Registro escrito de lo dicho en una reunión.",
+"pt": "Registro escrito do que foi dito numa reunião.",
+"de": "Schriftliche Aufzeichnung eines Treffens.",
+"ru": "Письменная запись сказанного на встрече.",
+"uk": "Письмовий запис сказаного на зустрічі."
+},
+"e": "🗒️",
+"c": "work"
+},
+{
+"id": "c1-networking",
+"w": "networking",
+"ipa": "ˈnet.wɜr.kɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "Meeting people who might help your career.",
+"ex": "Conferences are great for networking.",
+"m": {
+"tr": "ağ kurma, bağlantı geliştirme",
+"es": "hacer contactos",
+"pt": "networking",
+"de": "Netzwerken",
+"ru": "налаживание связей",
+"uk": "налагодження зв'язків"
+},
+"d": {
+"tr": "Kariyerine yardımcı olabilecek insanlarla tanışmak.",
+"es": "Conocer gente que puede ayudarte en tu carrera.",
+"pt": "Conhecer pessoas que podem ajudar na carreira.",
+"de": "Leute treffen, die der Karriere helfen.",
+"ru": "Знакомства, полезные для карьеры.",
+"uk": "Знайомства, корисні для кар'єри."
+},
+"e": "🕸️",
+"c": "work"
+},
+{
+"id": "c1-liaise",
+"w": "liaise",
+"ipa": "liˈeɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To work with others and share information.",
+"ex": "I liaise with the design team every week.",
+"m": {
+"tr": "koordinasyon sağlamak",
+"es": "coordinarse con",
+"pt": "fazer a ligação com",
+"de": "sich abstimmen",
+"ru": "взаимодействовать",
+"uk": "взаємодіяти"
+},
+"d": {
+"tr": "Başkalarıyla çalışıp bilgi paylaşmak.",
+"es": "Trabajar con otros y compartir información.",
+"pt": "Trabalhar com outros e trocar informações.",
+"de": "Mit anderen zusammenarbeiten und Infos austauschen.",
+"ru": "Работать с другими, обмениваясь информацией.",
+"uk": "Працювати з іншими, обмінюючись інформацією."
+},
+"e": "🔗",
+"c": "work"
+},
+{
+"id": "c1-workforce",
+"w": "workforce",
+"ipa": "ˈwɜrk.fɔrs",
+"pos": "n",
+"lvl": "C1",
+"def": "All the people who work in a company or country.",
+"ex": "Half the workforce works from home.",
+"m": {
+"tr": "iş gücü",
+"es": "plantilla, mano de obra",
+"pt": "força de trabalho",
+"de": "Belegschaft",
+"ru": "рабочая сила",
+"uk": "робоча сила"
+},
+"d": {
+"tr": "Bir şirkette ya da ülkede çalışan tüm insanlar.",
+"es": "Todas las personas que trabajan en una empresa o país.",
+"pt": "Todas as pessoas que trabalham numa empresa ou país.",
+"de": "Alle Arbeitenden in einer Firma oder einem Land.",
+"ru": "Все работники компании или страны.",
+"uk": "Усі працівники компанії чи країни."
+},
+"e": "👷‍♀️",
+"c": "work"
+},
+{
+"id": "c1-upskill",
+"w": "upskill",
+"ipa": "ˈʌp.skɪl",
+"pos": "v",
+"lvl": "C1",
+"def": "To learn new skills for your job.",
+"ex": "The company pays for staff to upskill.",
+"m": {
+"tr": "beceri geliştirmek",
+"es": "mejorar la cualificación",
+"pt": "requalificar-se",
+"de": "sich weiterbilden",
+"ru": "повышать квалификацию",
+"uk": "підвищувати кваліфікацію"
+},
+"d": {
+"tr": "İşin için yeni beceriler öğrenmek.",
+"es": "Aprender nuevas habilidades para tu trabajo.",
+"pt": "Aprender novas habilidades para o trabalho.",
+"de": "Neue Fähigkeiten für den Job lernen.",
+"ru": "Осваивать новые навыки для работы.",
+"uk": "Опановувати нові навички для роботи."
+},
+"e": "📚",
+"c": "work"
+},
+{
+"id": "c1-non-disclosure-agreement",
+"w": "non-disclosure agreement",
+"ipa": "ˌnɑn.dɪsˈkloʊ.ʒər əˌɡri.mənt",
+"pos": "n",
+"lvl": "C1",
+"def": "A contract promising to keep information secret.",
+"ex": "I had to sign a non-disclosure agreement.",
+"m": {
+"tr": "gizlilik sözleşmesi",
+"es": "acuerdo de confidencialidad",
+"pt": "acordo de confidencialidade",
+"de": "Geheimhaltungsvereinbarung",
+"ru": "соглашение о неразглашении",
+"uk": "угода про нерозголошення"
+},
+"d": {
+"tr": "Bilgiyi gizli tutma sözü veren sözleşme.",
+"es": "Contrato que promete mantener información en secreto.",
+"pt": "Contrato que promete manter informações em segredo.",
+"de": "Vertrag, Informationen geheim zu halten.",
+"ru": "Договор о сохранении тайны.",
+"uk": "Договір про збереження таємниці."
+},
+"e": "🤐",
+"c": "work"
+},
+{
+"id": "c1-flexitime",
+"w": "flexitime",
+"ipa": "ˈflek.si.taɪm",
+"pos": "n",
+"lvl": "C1",
+"def": "A system where you choose your working hours.",
+"ex": "With flexitime, I start at ten.",
+"m": {
+"tr": "esnek mesai",
+"es": "horario flexible",
+"pt": "horário flexível",
+"de": "Gleitzeit",
+"ru": "гибкий график",
+"uk": "гнучкий графік"
+},
+"d": {
+"tr": "Çalışma saatlerini seçtiğin sistem.",
+"es": "Sistema en el que eliges tu horario.",
+"pt": "Sistema em que você escolhe seu horário.",
+"de": "System, bei dem man die Arbeitszeit wählt.",
+"ru": "Система, где сам выбираешь часы работы.",
+"uk": "Система, де сам обираєш години роботи."
+},
+"e": "⏱️",
+"c": "work"
+},
+{
+"id": "c1-glass-ceiling",
+"w": "glass ceiling",
+"ipa": "ˌɡlæs ˈsi.lɪŋ",
+"pos": "n",
+"lvl": "C1",
+"def": "An unseen barrier stopping some people from top jobs.",
+"ex": "She broke the glass ceiling to become CEO.",
+"m": {
+"tr": "cam tavan",
+"es": "techo de cristal",
+"pt": "teto de vidro",
+"de": "gläserne Decke",
+"ru": "стеклянный потолок",
+"uk": "скляна стеля"
+},
+"d": {
+"tr": "Bazı insanların üst düzey işlere çıkmasını engelleyen görünmez engel.",
+"es": "Barrera invisible que impide a algunos llegar arriba.",
+"pt": "Barreira invisível que impede alguns de chegar ao topo.",
+"de": "Unsichtbare Grenze für den Aufstieg.",
+"ru": "Невидимый барьер на пути к высоким постам.",
+"uk": "Невидимий бар'єр на шляху до високих посад."
+},
+"e": "🪟",
+"c": "work"
 }
 ]
