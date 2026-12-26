@@ -29509,5 +29509,1706 @@
 },
 "e": "✈️",
 "c": "travel"
+},
+{
+"id": "a2-ability",
+"w": "ability",
+"ipa": "əˈbɪl.ə.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "The power or skill to do something.",
+"ex": "She has the ability to learn fast.",
+"m": {
+"tr": "yetenek",
+"es": "capacidad",
+"pt": "capacidade",
+"de": "Fähigkeit",
+"ru": "способность",
+"uk": "здатність"
+},
+"d": {
+"tr": "Bir şeyi yapabilme gücü ya da becerisi.",
+"es": "Poder o habilidad para hacer algo.",
+"pt": "Poder ou habilidade para fazer algo.",
+"de": "Kraft oder Können, etwas zu tun.",
+"ru": "Умение что-то делать.",
+"uk": "Уміння щось робити."
+},
+"e": "💪",
+"c": "personal"
+},
+{
+"id": "a2-adventure",
+"w": "adventure",
+"ipa": "ədˈvɛn.tʃər",
+"pos": "n",
+"lvl": "A2",
+"def": "An exciting or unusual experience.",
+"ex": "Our trip was a real adventure.",
+"m": {
+"tr": "macera",
+"es": "aventura",
+"pt": "aventura",
+"de": "Abenteuer",
+"ru": "приключение",
+"uk": "пригода"
+},
+"d": {
+"tr": "Heyecanlı ya da sıra dışı bir deneyim.",
+"es": "Experiencia emocionante o inusual.",
+"pt": "Experiência emocionante ou invulgar.",
+"de": "Aufregendes Erlebnis.",
+"ru": "Захватывающее событие.",
+"uk": "Захоплива подія."
+},
+"e": "🗺️",
+"c": "travel"
+},
+{
+"id": "a2-advertisement",
+"w": "advertisement",
+"ipa": "ˌæd.vərˈtaɪz.mənt",
+"pos": "n",
+"lvl": "A2",
+"def": "A picture, video or text that tells people to buy something.",
+"ex": "I saw an advertisement for a new phone.",
+"m": {
+"tr": "reklam",
+"es": "anuncio",
+"pt": "anúncio",
+"de": "Werbung",
+"ru": "реклама",
+"uk": "реклама"
+},
+"d": {
+"tr": "İnsanlara bir şey satın aldırmak için yapılan duyuru.",
+"es": "Mensaje para que la gente compre algo.",
+"pt": "Mensagem para as pessoas comprarem algo.",
+"de": "Botschaft, damit man etwas kauft.",
+"ru": "Сообщение, призывающее купить.",
+"uk": "Повідомлення, що закликає купити."
+},
+"e": "📢",
+"c": "shopping"
+},
+{
+"id": "a2-anniversary",
+"w": "anniversary",
+"ipa": "ˌæn.əˈvɜr.sə.ri",
+"pos": "n",
+"lvl": "A2",
+"def": "The same date as an important event in an earlier year.",
+"ex": "Today is our wedding anniversary.",
+"m": {
+"tr": "yıl dönümü",
+"es": "aniversario",
+"pt": "aniversário (de casamento)",
+"de": "Jahrestag",
+"ru": "годовщина",
+"uk": "річниця"
+},
+"d": {
+"tr": "Önemli bir olayın her yıl aynı günü.",
+"es": "Misma fecha de un hecho importante, años después.",
+"pt": "Mesma data de um evento importante, anos depois.",
+"de": "Datum eines wichtigen Ereignisses, Jahre später.",
+"ru": "Дата важного события в другой год.",
+"uk": "Дата важливої події в інший рік."
+},
+"e": "💍",
+"c": "calendar"
+},
+{
+"id": "a2-appearance",
+"w": "appearance",
+"ipa": "əˈpɪr.əns",
+"pos": "n",
+"lvl": "A2",
+"def": "The way someone or something looks.",
+"ex": "He cares a lot about his appearance.",
+"m": {
+"tr": "görünüş",
+"es": "apariencia",
+"pt": "aparência",
+"de": "Aussehen",
+"ru": "внешность",
+"uk": "зовнішність"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin görünme şekli.",
+"es": "Cómo se ve alguien o algo.",
+"pt": "Como alguém ou algo parece.",
+"de": "Wie jemand aussieht.",
+"ru": "То, как выглядит кто-то.",
+"uk": "Те, як виглядає хтось."
+},
+"e": "🪞",
+"c": "personal"
+},
+{
+"id": "a2-area",
+"w": "area",
+"ipa": "ˈɛr.i.ə",
+"pos": "n",
+"lvl": "A2",
+"def": "A part of a place.",
+"ex": "We live in a quiet area.",
+"m": {
+"tr": "bölge, alan",
+"es": "zona",
+"pt": "área, zona",
+"de": "Gegend",
+"ru": "район",
+"uk": "район"
+},
+"d": {
+"tr": "Bir yerin bir kısmı.",
+"es": "Parte de un lugar.",
+"pt": "Parte de um lugar.",
+"de": "Teil eines Ortes.",
+"ru": "Часть местности.",
+"uk": "Частина місцевості."
+},
+"e": "🗺️",
+"c": "city"
+},
+{
+"id": "a2-argument",
+"w": "argument",
+"ipa": "ˈɑr.ɡjə.mənt",
+"pos": "n",
+"lvl": "A2",
+"def": "An angry talk between people who disagree.",
+"ex": "They had an argument about money.",
+"m": {
+"tr": "tartışma",
+"es": "discusión (pelea)",
+"pt": "discussão (briga)",
+"de": "Streit",
+"ru": "спор, ссора",
+"uk": "суперечка, сварка"
+},
+"d": {
+"tr": "Anlaşamayan insanlar arasında öfkeli konuşma.",
+"es": "Charla enfadada entre personas que no están de acuerdo.",
+"pt": "Conversa zangada entre pessoas em desacordo.",
+"de": "Wütendes Gespräch bei Uneinigkeit.",
+"ru": "Сердитый разговор при несогласии.",
+"uk": "Сердита розмова при незгоді."
+},
+"e": "🗯️",
+"c": "feelings"
+},
+{
+"id": "a2-attention",
+"w": "attention",
+"ipa": "əˈtɛn.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "The act of watching, listening or thinking carefully.",
+"ex": "Please pay attention.",
+"m": {
+"tr": "dikkat",
+"es": "atención",
+"pt": "atenção",
+"de": "Aufmerksamkeit",
+"ru": "внимание",
+"uk": "увага"
+},
+"d": {
+"tr": "Dikkatle izleme, dinleme ya da düşünme.",
+"es": "Acción de mirar o escuchar con cuidado.",
+"pt": "Ato de olhar ou ouvir com cuidado.",
+"de": "Genaues Zuhören oder Hinsehen.",
+"ru": "Сосредоточенность на чём-то.",
+"uk": "Зосередженість на чомусь."
+},
+"e": "👀",
+"c": "school"
+},
+{
+"id": "a2-author",
+"w": "author",
+"ipa": "ˈɔ.θər",
+"pos": "n",
+"lvl": "A2",
+"def": "The person who wrote a book.",
+"ex": "Who is the author of this book?",
+"m": {
+"tr": "yazar (kitabın)",
+"es": "autor",
+"pt": "autor",
+"de": "Autor",
+"ru": "автор",
+"uk": "автор"
+},
+"d": {
+"tr": "Bir kitabı yazmış kişi.",
+"es": "Persona que escribió un libro.",
+"pt": "Pessoa que escreveu um livro.",
+"de": "Wer ein Buch geschrieben hat.",
+"ru": "Тот, кто написал книгу.",
+"uk": "Той, хто написав книжку."
+},
+"e": "🖋️",
+"c": "school"
+},
+{
+"id": "a2-award",
+"w": "award",
+"ipa": "əˈwɔrd",
+"pos": "n",
+"lvl": "A2",
+"def": "A prize for doing something well.",
+"ex": "She won an award for her film.",
+"m": {
+"tr": "ödül",
+"es": "premio",
+"pt": "prêmio",
+"de": "Auszeichnung",
+"ru": "награда",
+"uk": "нагорода"
+},
+"d": {
+"tr": "İyi bir iş için verilen ödül.",
+"es": "Lo que se da por hacer algo bien.",
+"pt": "O que se dá por fazer algo bem.",
+"de": "Preis für gute Leistung.",
+"ru": "Приз за хорошее дело.",
+"uk": "Приз за добру справу."
+},
+"e": "🏆",
+"c": "hobbies"
+},
+{
+"id": "a2-beauty",
+"w": "beauty",
+"ipa": "ˈbju.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "The quality of being beautiful.",
+"ex": "I love the beauty of the sea.",
+"m": {
+"tr": "güzellik",
+"es": "belleza",
+"pt": "beleza",
+"de": "Schönheit",
+"ru": "красота",
+"uk": "краса"
+},
+"d": {
+"tr": "Güzel olma özelliği.",
+"es": "Cualidad de ser bonito.",
+"pt": "Qualidade de ser bonito.",
+"de": "Das Schönsein.",
+"ru": "Свойство быть красивым.",
+"uk": "Властивість бути гарним."
+},
+"e": "🌺",
+"c": "personal"
+},
+{
+"id": "a2-beginner",
+"w": "beginner",
+"ipa": "bɪˈɡɪn.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who is starting to learn something.",
+"ex": "This class is for beginners.",
+"m": {
+"tr": "yeni başlayan",
+"es": "principiante",
+"pt": "iniciante",
+"de": "Anfänger",
+"ru": "новичок",
+"uk": "початківець"
+},
+"d": {
+"tr": "Bir şeyi öğrenmeye yeni başlayan kişi.",
+"es": "Persona que empieza a aprender algo.",
+"pt": "Pessoa que começa a aprender algo.",
+"de": "Wer gerade etwas lernt.",
+"ru": "Тот, кто только начал учиться.",
+"uk": "Той, хто щойно почав навчатися."
+},
+"e": "🐣",
+"c": "school"
+},
+{
+"id": "a2-beginning",
+"w": "beginning",
+"ipa": "bɪˈɡɪn.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "The first part of something.",
+"ex": "Read it from the beginning.",
+"m": {
+"tr": "başlangıç",
+"es": "principio",
+"pt": "começo",
+"de": "Anfang",
+"ru": "начало",
+"uk": "початок"
+},
+"d": {
+"tr": "Bir şeyin ilk kısmı.",
+"es": "La primera parte de algo.",
+"pt": "A primeira parte de algo.",
+"de": "Der erste Teil.",
+"ru": "Первая часть.",
+"uk": "Перша частина."
+},
+"e": "🌅",
+"c": "time"
+},
+{
+"id": "a2-chance",
+"w": "chance",
+"ipa": "tʃæns",
+"pos": "n",
+"lvl": "A2",
+"def": "A time when something can happen, or luck.",
+"ex": "Give me a chance to explain.",
+"m": {
+"tr": "şans, fırsat",
+"es": "oportunidad",
+"pt": "chance, oportunidade",
+"de": "Chance",
+"ru": "шанс",
+"uk": "шанс"
+},
+"d": {
+"tr": "Bir şeyin olabileceği an ya da şans.",
+"es": "Momento en que algo puede pasar.",
+"pt": "Momento em que algo pode acontecer.",
+"de": "Möglichkeit, dass etwas geschieht.",
+"ru": "Возможность чему-то случиться.",
+"uk": "Можливість чомусь статися."
+},
+"e": "🎲",
+"c": "everyday"
+},
+{
+"id": "a2-choice",
+"w": "choice",
+"ipa": "tʃɔɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "The act of choosing, or things you can choose from.",
+"ex": "You have a choice of three colors.",
+"m": {
+"tr": "seçim, seçenek",
+"es": "elección",
+"pt": "escolha",
+"de": "Wahl",
+"ru": "выбор",
+"uk": "вибір"
+},
+"d": {
+"tr": "Seçme ya da aralarından seçilecek şeyler.",
+"es": "Acción de elegir u opciones posibles.",
+"pt": "Ato de escolher ou opções possíveis.",
+"de": "Das Wählen oder die Auswahl.",
+"ru": "Действие выбора или варианты.",
+"uk": "Дія вибору або варіанти."
+},
+"e": "🔘",
+"c": "shopping"
+},
+{
+"id": "a2-communication",
+"w": "communication",
+"ipa": "kəˌmju.nɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "The sharing of information between people.",
+"ex": "Good communication is important at work.",
+"m": {
+"tr": "iletişim",
+"es": "comunicación",
+"pt": "comunicação",
+"de": "Kommunikation",
+"ru": "общение, связь",
+"uk": "спілкування, зв'язок"
+},
+"d": {
+"tr": "İnsanlar arasında bilgi paylaşımı.",
+"es": "Intercambio de información entre personas.",
+"pt": "Troca de informação entre pessoas.",
+"de": "Austausch von Informationen.",
+"ru": "Обмен сведениями между людьми.",
+"uk": "Обмін відомостями між людьми."
+},
+"e": "📡",
+"c": "jobs"
+},
+{
+"id": "a2-competition",
+"w": "competition",
+"ipa": "ˌkɑm.pəˈtɪʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "An event where people try to win.",
+"ex": "He won a cooking competition.",
+"m": {
+"tr": "yarışma, rekabet",
+"es": "competición",
+"pt": "competição",
+"de": "Wettkampf",
+"ru": "соревнование",
+"uk": "змагання"
+},
+"d": {
+"tr": "İnsanların kazanmaya çalıştığı etkinlik.",
+"es": "Evento en que se intenta ganar.",
+"pt": "Evento em que se tenta ganhar.",
+"de": "Ereignis, bei dem man siegen will.",
+"ru": "Состязание за победу.",
+"uk": "Боротьба за перемогу."
+},
+"e": "🥇",
+"c": "sports"
+},
+{
+"id": "a2-complaint",
+"w": "complaint",
+"ipa": "kəmˈpleɪnt",
+"pos": "n",
+"lvl": "A2",
+"def": "Words saying you are not happy with something.",
+"ex": "I want to make a complaint.",
+"m": {
+"tr": "şikâyet",
+"es": "queja",
+"pt": "reclamação",
+"de": "Beschwerde",
+"ru": "жалоба",
+"uk": "скарга"
+},
+"d": {
+"tr": "Bir şeyden memnun olmadığını söyleyen sözler.",
+"es": "Palabras para decir que no estás contento.",
+"pt": "Palavras para dizer que não estás satisfeito.",
+"de": "Aussage, dass man unzufrieden ist.",
+"ru": "Слова о недовольстве.",
+"uk": "Слова про невдоволення."
+},
+"e": "😠",
+"c": "shopping"
+},
+{
+"id": "a2-condition",
+"w": "condition",
+"ipa": "kənˈdɪʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "The state something is in.",
+"ex": "The car is in good condition.",
+"m": {
+"tr": "durum, koşul",
+"es": "estado, condición",
+"pt": "estado, condição",
+"de": "Zustand",
+"ru": "состояние",
+"uk": "стан"
+},
+"d": {
+"tr": "Bir şeyin içinde bulunduğu hal.",
+"es": "Cómo está algo.",
+"pt": "Como algo está.",
+"de": "Wie etwas beschaffen ist.",
+"ru": "То, каково что-то сейчас.",
+"uk": "Те, яким щось є зараз."
+},
+"e": "🔧",
+"c": "everyday"
+},
+{
+"id": "a2-couple",
+"w": "couple",
+"ipa": "ˈkʌp.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "Two people in a relationship, or two things.",
+"ex": "They are a lovely couple.",
+"m": {
+"tr": "çift (sevgili)",
+"es": "pareja (de novios)",
+"pt": "casal",
+"de": "Paar (Liebes-)",
+"ru": "пара (влюблённые)",
+"uk": "пара (закохані)"
+},
+"d": {
+"tr": "İlişkisi olan iki kişi.",
+"es": "Dos personas que están juntas.",
+"pt": "Duas pessoas que estão juntas.",
+"de": "Zwei Menschen in einer Beziehung.",
+"ru": "Двое людей в отношениях.",
+"uk": "Двоє людей у стосунках."
+},
+"e": "💑",
+"c": "family"
+},
+{
+"id": "a2-crime",
+"w": "crime",
+"ipa": "kraɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "Something that is against the law.",
+"ex": "Stealing is a crime.",
+"m": {
+"tr": "suç",
+"es": "delito",
+"pt": "crime",
+"de": "Verbrechen",
+"ru": "преступление",
+"uk": "злочин"
+},
+"d": {
+"tr": "Yasaya aykırı bir şey.",
+"es": "Algo que va contra la ley.",
+"pt": "Algo que vai contra a lei.",
+"de": "Etwas Gesetzwidriges.",
+"ru": "Нарушение закона.",
+"uk": "Порушення закону."
+},
+"e": "🚨",
+"c": "emergency"
+},
+{
+"id": "a2-crowd",
+"w": "crowd",
+"ipa": "kraʊd",
+"pos": "n",
+"lvl": "A2",
+"def": "A large group of people together.",
+"ex": "A crowd waited outside the stadium.",
+"m": {
+"tr": "kalabalık (insan topluluğu)",
+"es": "multitud",
+"pt": "multidão",
+"de": "Menschenmenge",
+"ru": "толпа",
+"uk": "натовп"
+},
+"d": {
+"tr": "Bir arada olan büyük insan grubu.",
+"es": "Gran grupo de personas juntas.",
+"pt": "Grande grupo de pessoas juntas.",
+"de": "Große Gruppe von Menschen.",
+"ru": "Большая масса людей.",
+"uk": "Велика маса людей."
+},
+"e": "👥",
+"c": "city"
+},
+{
+"id": "a2-death",
+"w": "death",
+"ipa": "dɛθ",
+"pos": "n",
+"lvl": "A2",
+"def": "The end of life.",
+"ex": "His death was a shock.",
+"m": {
+"tr": "ölüm",
+"es": "muerte",
+"pt": "morte",
+"de": "Tod",
+"ru": "смерть",
+"uk": "смерть"
+},
+"d": {
+"tr": "Hayatın sonu.",
+"es": "El fin de la vida.",
+"pt": "O fim da vida.",
+"de": "Das Ende des Lebens.",
+"ru": "Конец жизни.",
+"uk": "Кінець життя."
+},
+"e": "🕯️",
+"c": "health"
+},
+{
+"id": "a2-detail",
+"w": "detail",
+"ipa": "ˈdi.teɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "A small part or fact.",
+"ex": "Tell me every detail.",
+"m": {
+"tr": "ayrıntı",
+"es": "detalle",
+"pt": "detalhe",
+"de": "Detail",
+"ru": "деталь",
+"uk": "деталь"
+},
+"d": {
+"tr": "Küçük bir parça ya da bilgi.",
+"es": "Parte o dato pequeño.",
+"pt": "Parte ou dado pequeno.",
+"de": "Kleiner Teil oder Fakt.",
+"ru": "Мелкая часть или факт.",
+"uk": "Дрібна частина або факт."
+},
+"e": "🔍",
+"c": "everyday"
+},
+{
+"id": "a2-difficulty",
+"w": "difficulty",
+"ipa": "ˈdɪf.ɪ.kəl.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "A problem, or being hard to do.",
+"ex": "I have difficulty sleeping.",
+"m": {
+"tr": "zorluk",
+"es": "dificultad",
+"pt": "dificuldade",
+"de": "Schwierigkeit",
+"ru": "трудность",
+"uk": "труднощі"
+},
+"d": {
+"tr": "Bir sorun ya da yapması zor olma.",
+"es": "Problema o algo que cuesta.",
+"pt": "Problema ou algo que custa.",
+"de": "Problem oder Mühe.",
+"ru": "Проблема или сложность.",
+"uk": "Проблема або складність."
+},
+"e": "🧗",
+"c": "everyday"
+},
+{
+"id": "a2-direction",
+"w": "direction",
+"ipa": "dəˈrɛk.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "The way something is moving or pointing.",
+"ex": "Which direction is the beach?",
+"m": {
+"tr": "yön",
+"es": "dirección (rumbo)",
+"pt": "direção",
+"de": "Richtung",
+"ru": "направление",
+"uk": "напрямок"
+},
+"d": {
+"tr": "Bir şeyin gittiği ya da gösterdiği taraf.",
+"es": "Hacia dónde va o apunta algo.",
+"pt": "Para onde algo vai ou aponta.",
+"de": "Wohin etwas geht.",
+"ru": "Куда что-то движется.",
+"uk": "Куди щось рухається."
+},
+"e": "🧭",
+"c": "travel"
+},
+{
+"id": "a2-discussion",
+"w": "discussion",
+"ipa": "dɪˈskʌʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A talk where people share ideas.",
+"ex": "We had a discussion about the book.",
+"m": {
+"tr": "tartışma (fikir alışverişi)",
+"es": "debate, conversación",
+"pt": "discussão (debate)",
+"de": "Diskussion",
+"ru": "обсуждение",
+"uk": "обговорення"
+},
+"d": {
+"tr": "İnsanların fikir paylaştığı konuşma.",
+"es": "Charla para compartir ideas.",
+"pt": "Conversa para partilhar ideias.",
+"de": "Gespräch über Ideen.",
+"ru": "Разговор с обменом мнениями.",
+"uk": "Розмова з обміном думками."
+},
+"e": "🗣️",
+"c": "school"
+},
+{
+"id": "a2-effect",
+"w": "effect",
+"ipa": "ɪˈfɛkt",
+"pos": "n",
+"lvl": "A2",
+"def": "A change that happens because of something.",
+"ex": "The medicine had a good effect.",
+"m": {
+"tr": "etki",
+"es": "efecto",
+"pt": "efeito",
+"de": "Wirkung",
+"ru": "эффект, влияние",
+"uk": "ефект, вплив"
+},
+"d": {
+"tr": "Bir şey yüzünden olan değişiklik.",
+"es": "Cambio que produce algo.",
+"pt": "Mudança que algo produz.",
+"de": "Veränderung durch etwas.",
+"ru": "Изменение, вызванное чем-то.",
+"uk": "Зміна, спричинена чимось."
+},
+"e": "💫",
+"c": "everyday"
+},
+{
+"id": "a2-entrance",
+"w": "entrance",
+"ipa": "ˈɛn.trəns",
+"pos": "n",
+"lvl": "A2",
+"def": "The door or place where you go in.",
+"ex": "Meet me at the main entrance.",
+"m": {
+"tr": "giriş",
+"es": "entrada",
+"pt": "entrada",
+"de": "Eingang",
+"ru": "вход",
+"uk": "вхід"
+},
+"d": {
+"tr": "İçeri girdiğin kapı ya da yer.",
+"es": "Puerta o lugar por donde se entra.",
+"pt": "Porta ou lugar por onde se entra.",
+"de": "Tür, durch die man reingeht.",
+"ru": "Дверь, через которую входят.",
+"uk": "Двері, через які входять."
+},
+"e": "🚪",
+"c": "city"
+},
+{
+"id": "a2-error",
+"w": "error",
+"ipa": "ˈɛr.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A mistake.",
+"ex": "There's an error on the screen.",
+"m": {
+"tr": "hata (sistem)",
+"es": "error (técnico)",
+"pt": "erro (técnico)",
+"de": "Fehler (Computer)",
+"ru": "ошибка (сбой)",
+"uk": "помилка (збій)"
+},
+"d": {
+"tr": "Yanlışlık.",
+"es": "Algo hecho mal.",
+"pt": "Algo feito mal.",
+"de": "Etwas Falsches.",
+"ru": "Сбой, неточность.",
+"uk": "Збій, неточність."
+},
+"e": "⚠️",
+"c": "online"
+},
+{
+"id": "a2-explanation",
+"w": "explanation",
+"ipa": "ˌɛk.spləˈneɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "Words that make something clear.",
+"ex": "Thanks for the explanation.",
+"m": {
+"tr": "açıklama",
+"es": "explicación",
+"pt": "explicação",
+"de": "Erklärung",
+"ru": "объяснение",
+"uk": "пояснення"
+},
+"d": {
+"tr": "Bir şeyi anlaşılır kılan sözler.",
+"es": "Palabras que aclaran algo.",
+"pt": "Palavras que esclarecem algo.",
+"de": "Worte, die etwas klar machen.",
+"ru": "Слова, делающие что-то ясным.",
+"uk": "Слова, що роблять щось ясним."
+},
+"e": "📖",
+"c": "school"
+},
+{
+"id": "a2-expression",
+"w": "expression",
+"ipa": "ɪkˈsprɛʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A phrase, or a look on your face.",
+"ex": "\"Break a leg\" is a funny expression.",
+"m": {
+"tr": "ifade, deyim",
+"es": "expresión",
+"pt": "expressão",
+"de": "Ausdruck",
+"ru": "выражение",
+"uk": "вираз"
+},
+"d": {
+"tr": "Bir söz öbeği ya da yüz ifadesi.",
+"es": "Frase o gesto de la cara.",
+"pt": "Frase ou gesto do rosto.",
+"de": "Redewendung oder Gesichtsausdruck.",
+"ru": "Оборот речи или мимика.",
+"uk": "Мовний зворот або міміка."
+},
+"e": "😯",
+"c": "school"
+},
+{
+"id": "a2-fact",
+"w": "fact",
+"ipa": "fækt",
+"pos": "n",
+"lvl": "A2",
+"def": "Something that is true.",
+"ex": "It's a fact that the Earth is round.",
+"m": {
+"tr": "gerçek, olgu",
+"es": "hecho",
+"pt": "fato",
+"de": "Tatsache",
+"ru": "факт",
+"uk": "факт"
+},
+"d": {
+"tr": "Doğru olan bir şey.",
+"es": "Algo que es verdad.",
+"pt": "Algo que é verdade.",
+"de": "Etwas Wahres.",
+"ru": "То, что истинно.",
+"uk": "Те, що є істиною."
+},
+"e": "📌",
+"c": "school"
+},
+{
+"id": "a2-fashion",
+"w": "fashion",
+"ipa": "ˈfæʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "Popular styles of clothes.",
+"ex": "She loves fashion.",
+"m": {
+"tr": "moda",
+"es": "moda",
+"pt": "moda",
+"de": "Mode",
+"ru": "мода",
+"uk": "мода"
+},
+"d": {
+"tr": "Popüler giyim tarzları.",
+"es": "Estilos de ropa populares.",
+"pt": "Estilos de roupa populares.",
+"de": "Beliebte Kleidungsstile.",
+"ru": "Популярные стили одежды.",
+"uk": "Популярні стилі одягу."
+},
+"e": "👗",
+"c": "clothes"
+},
+{
+"id": "a2-fear",
+"w": "fear",
+"ipa": "fɪr",
+"pos": "n",
+"lvl": "A2",
+"def": "The feeling of being afraid.",
+"ex": "He has a fear of dogs.",
+"m": {
+"tr": "korku",
+"es": "miedo",
+"pt": "medo",
+"de": "Angst",
+"ru": "страх",
+"uk": "страх"
+},
+"d": {
+"tr": "Korkma duygusu.",
+"es": "Sensación de tener miedo.",
+"pt": "Sensação de ter medo.",
+"de": "Gefühl der Angst.",
+"ru": "Чувство боязни.",
+"uk": "Почуття боязні."
+},
+"e": "😨",
+"c": "feelings"
+},
+{
+"id": "a2-freedom",
+"w": "freedom",
+"ipa": "ˈfri.dəm",
+"pos": "n",
+"lvl": "A2",
+"def": "Being free to do what you want.",
+"ex": "Kids need some freedom.",
+"m": {
+"tr": "özgürlük",
+"es": "libertad",
+"pt": "liberdade",
+"de": "Freiheit",
+"ru": "свобода",
+"uk": "свобода"
+},
+"d": {
+"tr": "İstediğini yapmakta serbest olma.",
+"es": "Poder hacer lo que quieres.",
+"pt": "Poder fazer o que queres.",
+"de": "Tun dürfen, was man will.",
+"ru": "Возможность делать, что хочешь.",
+"uk": "Можливість робити, що хочеш."
+},
+"e": "🕊️",
+"c": "personal"
+},
+{
+"id": "a2-friendship",
+"w": "friendship",
+"ipa": "ˈfrɛnd.ʃɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "A relationship between friends.",
+"ex": "Our friendship is very important to me.",
+"m": {
+"tr": "arkadaşlık",
+"es": "amistad",
+"pt": "amizade",
+"de": "Freundschaft",
+"ru": "дружба",
+"uk": "дружба"
+},
+"d": {
+"tr": "Arkadaşlar arasındaki bağ.",
+"es": "Relación entre amigos.",
+"pt": "Relação entre amigos.",
+"de": "Beziehung zwischen Freunden.",
+"ru": "Отношения между друзьями.",
+"uk": "Стосунки між друзями."
+},
+"e": "🤝",
+"c": "personal"
+},
+{
+"id": "a2-generation",
+"w": "generation",
+"ipa": "ˌdʒɛn.əˈreɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "All the people born at about the same time.",
+"ex": "My generation grew up with phones.",
+"m": {
+"tr": "nesil",
+"es": "generación",
+"pt": "geração",
+"de": "Generation",
+"ru": "поколение",
+"uk": "покоління"
+},
+"d": {
+"tr": "Yaklaşık aynı zamanda doğan insanlar.",
+"es": "Personas nacidas en la misma época.",
+"pt": "Pessoas nascidas na mesma época.",
+"de": "Menschen gleichen Alters.",
+"ru": "Люди, родившиеся в одно время.",
+"uk": "Люди, народжені в один час."
+},
+"e": "👨‍👩‍👧",
+"c": "family"
+},
+{
+"id": "a2-happiness",
+"w": "happiness",
+"ipa": "ˈhæp.i.nəs",
+"pos": "n",
+"lvl": "A2",
+"def": "The feeling of being happy.",
+"ex": "Money doesn't buy happiness.",
+"m": {
+"tr": "mutluluk",
+"es": "felicidad",
+"pt": "felicidade",
+"de": "Glück (Gefühl)",
+"ru": "счастье",
+"uk": "щастя"
+},
+"d": {
+"tr": "Mutlu olma duygusu.",
+"es": "Sensación de estar contento.",
+"pt": "Sensação de estar contente.",
+"de": "Gefühl, froh zu sein.",
+"ru": "Чувство радости и довольства.",
+"uk": "Почуття радості й задоволення."
+},
+"e": "😊",
+"c": "feelings"
+},
+{
+"id": "a2-hero",
+"w": "hero",
+"ipa": "ˈhɪr.oʊ",
+"pos": "n",
+"lvl": "A2",
+"def": "A brave person people admire.",
+"ex": "The firefighter is a hero.",
+"m": {
+"tr": "kahraman",
+"es": "héroe",
+"pt": "herói",
+"de": "Held",
+"ru": "герой",
+"uk": "герой"
+},
+"d": {
+"tr": "İnsanların hayran olduğu cesur kişi.",
+"es": "Persona valiente a la que se admira.",
+"pt": "Pessoa corajosa que se admira.",
+"de": "Mutiger Mensch, den man bewundert.",
+"ru": "Смелый человек, которым восхищаются.",
+"uk": "Смілива людина, якою захоплюються."
+},
+"e": "🦸",
+"c": "personal"
+},
+{
+"id": "a2-human",
+"w": "human",
+"ipa": "ˈhju.mən",
+"pos": "n",
+"lvl": "A2",
+"def": "A person.",
+"ex": "Humans need water to live.",
+"m": {
+"tr": "insan",
+"es": "ser humano",
+"pt": "ser humano",
+"de": "Mensch",
+"ru": "человек (вид)",
+"uk": "людина (вид)"
+},
+"d": {
+"tr": "Bir kişi, insanoğlu.",
+"es": "Una persona, un ser de nuestra especie.",
+"pt": "Uma pessoa, um ser da nossa espécie.",
+"de": "Ein Wesen unserer Art.",
+"ru": "Существо нашего вида.",
+"uk": "Істота нашого виду."
+},
+"e": "🧑",
+"c": "everyday"
+},
+{
+"id": "a2-imagination",
+"w": "imagination",
+"ipa": "ɪˌmædʒ.əˈneɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "The ability to make pictures and ideas in your mind.",
+"ex": "Children have a great imagination.",
+"m": {
+"tr": "hayal gücü",
+"es": "imaginación",
+"pt": "imaginação",
+"de": "Fantasie",
+"ru": "воображение",
+"uk": "уява"
+},
+"d": {
+"tr": "Zihinde resim ve fikir oluşturma yeteneği.",
+"es": "Capacidad de crear imágenes en la mente.",
+"pt": "Capacidade de criar imagens na mente.",
+"de": "Fähigkeit, sich Dinge vorzustellen.",
+"ru": "Способность представлять в уме.",
+"uk": "Здатність уявляти в розумі."
+},
+"e": "🌈",
+"c": "school"
+},
+{
+"id": "a2-information",
+"w": "information",
+"ipa": "ˌɪn.fərˈmeɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "Facts about something.",
+"ex": "I need more information about the trip.",
+"m": {
+"tr": "bilgi",
+"es": "información",
+"pt": "informação",
+"de": "Information",
+"ru": "информация",
+"uk": "інформація"
+},
+"d": {
+"tr": "Bir şey hakkındaki bilgiler.",
+"es": "Datos sobre algo.",
+"pt": "Dados sobre algo.",
+"de": "Angaben über etwas.",
+"ru": "Сведения о чём-то.",
+"uk": "Відомості про щось."
+},
+"e": "ℹ️",
+"c": "everyday"
+},
+{
+"id": "a2-invention",
+"w": "invention",
+"ipa": "ɪnˈvɛn.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "Something new that someone made.",
+"ex": "The phone is a great invention.",
+"m": {
+"tr": "icat",
+"es": "invento",
+"pt": "invenção",
+"de": "Erfindung",
+"ru": "изобретение",
+"uk": "винахід"
+},
+"d": {
+"tr": "Birinin yaptığı yeni bir şey.",
+"es": "Algo nuevo que alguien creó.",
+"pt": "Algo novo que alguém criou.",
+"de": "Etwas Neues, das jemand erschuf.",
+"ru": "Новая вещь, созданная кем-то.",
+"uk": "Нова річ, створена кимось."
+},
+"e": "💡",
+"c": "school"
+},
+{
+"id": "a2-joke",
+"w": "joke",
+"ipa": "dʒoʊk",
+"pos": "n",
+"lvl": "A2",
+"def": "A funny story that makes people laugh.",
+"ex": "He told a funny joke.",
+"m": {
+"tr": "şaka, fıkra",
+"es": "chiste",
+"pt": "piada",
+"de": "Witz",
+"ru": "шутка",
+"uk": "жарт"
+},
+"d": {
+"tr": "İnsanları güldüren komik hikâye.",
+"es": "Historia graciosa que hace reír.",
+"pt": "História engraçada que faz rir.",
+"de": "Lustige Geschichte.",
+"ru": "Смешная история.",
+"uk": "Смішна історія."
+},
+"e": "😂",
+"c": "hobbies"
+},
+{
+"id": "a2-joy",
+"w": "joy",
+"ipa": "dʒɔɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "A feeling of great happiness.",
+"ex": "Her face was full of joy.",
+"m": {
+"tr": "sevinç",
+"es": "alegría",
+"pt": "alegria",
+"de": "Freude",
+"ru": "радость",
+"uk": "радість"
+},
+"d": {
+"tr": "Büyük mutluluk duygusu.",
+"es": "Sentimiento de gran felicidad.",
+"pt": "Sentimento de grande felicidade.",
+"de": "Gefühl großer Freude.",
+"ru": "Чувство большого счастья.",
+"uk": "Почуття великого щастя."
+},
+"e": "🎉",
+"c": "feelings"
+},
+{
+"id": "a2-law",
+"w": "law",
+"ipa": "lɔ",
+"pos": "n",
+"lvl": "A2",
+"def": "The rules of a country.",
+"ex": "You must follow the law.",
+"m": {
+"tr": "yasa, kanun",
+"es": "ley",
+"pt": "lei",
+"de": "Gesetz",
+"ru": "закон",
+"uk": "закон"
+},
+"d": {
+"tr": "Bir ülkenin kuralları.",
+"es": "Reglas de un país.",
+"pt": "Regras de um país.",
+"de": "Regeln eines Landes.",
+"ru": "Правила страны.",
+"uk": "Правила країни."
+},
+"e": "⚖️",
+"c": "everyday"
+},
+{
+"id": "a2-level",
+"w": "level",
+"ipa": "ˈlɛv.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "How high or good something is.",
+"ex": "What is your English level?",
+"m": {
+"tr": "seviye",
+"es": "nivel",
+"pt": "nível",
+"de": "Niveau",
+"ru": "уровень",
+"uk": "рівень"
+},
+"d": {
+"tr": "Bir şeyin ne kadar yüksek ya da iyi olduğu.",
+"es": "Qué tan alto o bueno es algo.",
+"pt": "Quão alto ou bom algo é.",
+"de": "Wie hoch oder gut etwas ist.",
+"ru": "Насколько высоко или хорошо что-то.",
+"uk": "Наскільки високо чи добре щось."
+},
+"e": "📶",
+"c": "school"
+},
+{
+"id": "a2-meaning",
+"w": "meaning",
+"ipa": "ˈmi.nɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "What a word or thing means.",
+"ex": "What is the meaning of this word?",
+"m": {
+"tr": "anlam",
+"es": "significado",
+"pt": "significado",
+"de": "Bedeutung",
+"ru": "значение",
+"uk": "значення"
+},
+"d": {
+"tr": "Bir kelimenin ya da şeyin ifade ettiği.",
+"es": "Lo que quiere decir algo.",
+"pt": "O que algo quer dizer.",
+"de": "Was etwas bedeutet.",
+"ru": "Смысл слова или вещи.",
+"uk": "Сенс слова чи речі."
+},
+"e": "📖",
+"c": "school"
+},
+{
+"id": "a2-member",
+"w": "member",
+"ipa": "ˈmɛm.bər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person in a group or club.",
+"ex": "I'm a member of the gym.",
+"m": {
+"tr": "üye",
+"es": "miembro",
+"pt": "membro",
+"de": "Mitglied",
+"ru": "член, участник",
+"uk": "член, учасник"
+},
+"d": {
+"tr": "Bir grubun ya da kulübün içindeki kişi.",
+"es": "Persona que forma parte de un grupo.",
+"pt": "Pessoa que faz parte de um grupo.",
+"de": "Person in einer Gruppe.",
+"ru": "Человек в группе.",
+"uk": "Людина в групі."
+},
+"e": "🪪",
+"c": "hobbies"
+},
+{
+"id": "a2-method",
+"w": "method",
+"ipa": "ˈmɛθ.əd",
+"pos": "n",
+"lvl": "A2",
+"def": "A way of doing something.",
+"ex": "This is a good method for learning words.",
+"m": {
+"tr": "yöntem",
+"es": "método",
+"pt": "método",
+"de": "Methode",
+"ru": "метод",
+"uk": "метод"
+},
+"d": {
+"tr": "Bir şeyi yapma yolu.",
+"es": "Forma de hacer algo.",
+"pt": "Forma de fazer algo.",
+"de": "Art, etwas zu tun.",
+"ru": "Способ выполнения.",
+"uk": "Спосіб виконання."
+},
+"e": "🧪",
+"c": "school"
+},
+{
+"id": "a2-mood",
+"w": "mood",
+"ipa": "mud",
+"pos": "n",
+"lvl": "A2",
+"def": "How you feel at a time.",
+"ex": "I'm in a good mood today.",
+"m": {
+"tr": "ruh hali",
+"es": "humor (estado)",
+"pt": "humor (estado)",
+"de": "Laune",
+"ru": "настроение",
+"uk": "настрій"
+},
+"d": {
+"tr": "Belli bir anda nasıl hissettiğin.",
+"es": "Cómo te sientes en un momento.",
+"pt": "Como te sentes num momento.",
+"de": "Wie man sich gerade fühlt.",
+"ru": "Как ты себя чувствуешь.",
+"uk": "Як ти почуваєшся."
+},
+"e": "🌦️",
+"c": "feelings"
+},
+{
+"id": "a2-mystery",
+"w": "mystery",
+"ipa": "ˈmɪs.tə.ri",
+"pos": "n",
+"lvl": "A2",
+"def": "Something strange that no one can explain.",
+"ex": "It's a mystery where my keys went.",
+"m": {
+"tr": "gizem",
+"es": "misterio",
+"pt": "mistério",
+"de": "Rätsel",
+"ru": "загадка, тайна",
+"uk": "загадка, таємниця"
+},
+"d": {
+"tr": "Kimsenin açıklayamadığı garip bir şey.",
+"es": "Algo extraño que nadie explica.",
+"pt": "Algo estranho que ninguém explica.",
+"de": "Etwas Unerklärliches.",
+"ru": "Необъяснимое явление.",
+"uk": "Незбагненне явище."
+},
+"e": "🕵️",
+"c": "hobbies"
+},
+{
+"id": "a2-nature",
+"w": "nature",
+"ipa": "ˈneɪ.tʃər",
+"pos": "n",
+"lvl": "A2",
+"def": "Plants, animals and the world not made by people.",
+"ex": "I love walking in nature.",
+"m": {
+"tr": "doğa",
+"es": "naturaleza",
+"pt": "natureza",
+"de": "Natur",
+"ru": "природа",
+"uk": "природа"
+},
+"d": {
+"tr": "İnsanların yapmadığı bitkiler, hayvanlar ve dünya.",
+"es": "Plantas, animales y el mundo natural.",
+"pt": "Plantas, animais e o mundo natural.",
+"de": "Pflanzen, Tiere und die Umwelt.",
+"ru": "Растения, животные и мир вокруг.",
+"uk": "Рослини, тварини та світ довкола."
+},
+"e": "🌳",
+"c": "nature"
+},
+{
+"id": "a2-part",
+"w": "part",
+"ipa": "pɑrt",
+"pos": "n",
+"lvl": "A2",
+"def": "One piece of something bigger.",
+"ex": "This is the best part of the movie.",
+"m": {
+"tr": "kısım, parça",
+"es": "parte",
+"pt": "parte",
+"de": "Teil",
+"ru": "часть",
+"uk": "частина"
+},
+"d": {
+"tr": "Daha büyük bir şeyin bir parçası.",
+"es": "Un trozo de algo más grande.",
+"pt": "Um bocado de algo maior.",
+"de": "Stück von etwas Größerem.",
+"ru": "Кусок чего-то большего.",
+"uk": "Шматок чогось більшого."
+},
+"e": "🧩",
+"c": "everyday"
+},
+{
+"id": "a2-permission",
+"w": "permission",
+"ipa": "pərˈmɪʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "When someone says you can do something.",
+"ex": "You need permission to leave.",
+"m": {
+"tr": "izin",
+"es": "permiso",
+"pt": "permissão",
+"de": "Erlaubnis",
+"ru": "разрешение",
+"uk": "дозвіл"
+},
+"d": {
+"tr": "Birinin bir şeyi yapabileceğini söylemesi.",
+"es": "Cuando te dejan hacer algo.",
+"pt": "Quando te deixam fazer algo.",
+"de": "Wenn man etwas tun darf.",
+"ru": "Согласие на действие.",
+"uk": "Згода на дію."
+},
+"e": "✋",
+"c": "school"
+},
+{
+"id": "a2-personality",
+"w": "personality",
+"ipa": "ˌpɜr.səˈnæl.ə.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "The kind of person you are.",
+"ex": "She has a great personality.",
+"m": {
+"tr": "kişilik",
+"es": "personalidad",
+"pt": "personalidade",
+"de": "Persönlichkeit",
+"ru": "характер, личность",
+"uk": "характер, особистість"
+},
+"d": {
+"tr": "Nasıl bir insan olduğun.",
+"es": "Cómo eres como persona.",
+"pt": "Como és como pessoa.",
+"de": "Was für ein Mensch man ist.",
+"ru": "То, какой ты человек.",
+"uk": "Те, яка ти людина."
+},
+"e": "🎭",
+"c": "personal"
+},
+{
+"id": "a2-position",
+"w": "position",
+"ipa": "pəˈzɪʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "The place where something is, or a job.",
+"ex": "Put the chair back in its position.",
+"m": {
+"tr": "konum, pozisyon",
+"es": "posición",
+"pt": "posição",
+"de": "Position",
+"ru": "положение, позиция",
+"uk": "положення, позиція"
+},
+"d": {
+"tr": "Bir şeyin bulunduğu yer ya da görev.",
+"es": "Lugar donde está algo o un puesto.",
+"pt": "Lugar onde algo está ou um cargo.",
+"de": "Ort, wo etwas ist, oder Stelle.",
+"ru": "Место, где что-то стоит, или пост.",
+"uk": "Місце, де щось стоїть, або посада."
+},
+"e": "📍",
+"c": "everyday"
+},
+{
+"id": "a2-power",
+"w": "power",
+"ipa": "ˈpaʊ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "Strength, control, or electricity.",
+"ex": "There's no power in the house.",
+"m": {
+"tr": "güç, elektrik",
+"es": "poder, energía",
+"pt": "poder, energia",
+"de": "Macht, Strom",
+"ru": "сила, власть, электричество",
+"uk": "сила, влада, електрика"
+},
+"d": {
+"tr": "Kuvvet, kontrol ya da elektrik.",
+"es": "Fuerza, control o electricidad.",
+"pt": "Força, controlo ou eletricidade.",
+"de": "Kraft, Kontrolle oder Strom.",
+"ru": "Сила, контроль или ток.",
+"uk": "Сила, контроль чи струм."
+},
+"e": "⚡",
+"c": "everyday"
+},
+{
+"id": "a2-pressure",
+"w": "pressure",
+"ipa": "ˈprɛʃ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A feeling of stress, or force pressing on something.",
+"ex": "I work well under pressure.",
+"m": {
+"tr": "baskı",
+"es": "presión",
+"pt": "pressão",
+"de": "Druck",
+"ru": "давление",
+"uk": "тиск"
+},
+"d": {
+"tr": "Stres hissi ya da bir şeye uygulanan kuvvet.",
+"es": "Sensación de estrés o fuerza que aprieta.",
+"pt": "Sensação de stress ou força que aperta.",
+"de": "Stressgefühl oder drückende Kraft.",
+"ru": "Ощущение стресса или сила нажима.",
+"uk": "Відчуття стресу або сила натиску."
+},
+"e": "🗜️",
+"c": "jobs"
+},
+{
+"id": "a2-pride",
+"w": "pride",
+"ipa": "praɪd",
+"pos": "n",
+"lvl": "A2",
+"def": "A happy feeling about what you or others did.",
+"ex": "She looked at her son with pride.",
+"m": {
+"tr": "gurur",
+"es": "orgullo",
+"pt": "orgulho",
+"de": "der Stolz (Gefühl)",
+"ru": "гордость",
+"uk": "гордість"
+},
+"d": {
+"tr": "Yaptığın şeyden duyulan mutluluk.",
+"es": "Alegría por lo que tú u otros lograron.",
+"pt": "Alegria pelo que tu ou outros conseguiram.",
+"de": "Freude über eine Leistung.",
+"ru": "Радость от достигнутого.",
+"uk": "Радість від досягнутого."
+},
+"e": "🦁",
+"c": "feelings"
+},
+{
+"id": "a2-purpose",
+"w": "purpose",
+"ipa": "ˈpɜr.pəs",
+"pos": "n",
+"lvl": "A2",
+"def": "The reason for doing something.",
+"ex": "What is the purpose of your visit?",
+"m": {
+"tr": "amaç",
+"es": "propósito",
+"pt": "propósito",
+"de": "Zweck",
+"ru": "цель",
+"uk": "мета"
+},
+"d": {
+"tr": "Bir şeyi yapma sebebi.",
+"es": "La razón para hacer algo.",
+"pt": "A razão para fazer algo.",
+"de": "Grund, etwas zu tun.",
+"ru": "Причина что-то делать.",
+"uk": "Причина щось робити."
+},
+"e": "🎯",
+"c": "everyday"
+},
+{
+"id": "a2-quality",
+"w": "quality",
+"ipa": "ˈkwɑl.ə.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "How good or bad something is.",
+"ex": "These shoes are good quality.",
+"m": {
+"tr": "kalite",
+"es": "calidad",
+"pt": "qualidade",
+"de": "Qualität",
+"ru": "качество",
+"uk": "якість"
+},
+"d": {
+"tr": "Bir şeyin ne kadar iyi ya da kötü olduğu.",
+"es": "Lo bueno o malo que es algo.",
+"pt": "Quão bom ou mau algo é.",
+"de": "Wie gut etwas ist.",
+"ru": "Насколько хороша вещь.",
+"uk": "Наскільки добра річ."
+},
+"e": "🏅",
+"c": "shopping"
 }
 ]
