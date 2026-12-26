@@ -62,6 +62,18 @@ final class QuizTests: XCTestCase {
         }
     }
 
+    func testTopicLevelButtonsAlwaysHaveWords() {
+        for category in WordCategory.allCases {
+            for level in WordBank.levels(with: category.section, category: category) {
+                let count = WordBank.words(level: level, section: category.section, category: category).count
+                XCTAssertGreaterThanOrEqual(count, category.isMoreWords ? 1 : WordBank.minimumPerLevel, "\(category) \(level)")
+            }
+        }
+        XCTAssertEqual(WordBank.nearest(to: .b2, in: [.a1, .a2]), .a2)
+        XCTAssertEqual(WordBank.nearest(to: .a1, in: [.b1, .b2]), .b1)
+        XCTAssertNil(WordBank.nearest(to: .b1, in: []))
+    }
+
     func testPlacementTestAndLevels() {
         // Always right: climbs from B1 to C2 and places at C2.
         var top = PlacementEngine(language: .tr)

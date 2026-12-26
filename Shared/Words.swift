@@ -298,6 +298,17 @@ extension WordBank {
         WordLevel.allCases.filter { words(level: $0, section: section, category: nil).count >= minimumPerLevel }
     }
 
+    /// Levels to offer for a topic: the levels it has words for, or the section's levels when no topic is chosen.
+    static func levels(with section: WordSection, category: WordCategory?) -> [WordLevel] {
+        guard let category else { return levels(with: section) }
+        return WordLevel.allCases.filter { category.offeredLevels.contains($0) }
+    }
+
+    /// The offered level nearest to `level` (the lower one on a tie), or nil if none.
+    static func nearest(to level: WordLevel, in offered: [WordLevel]) -> WordLevel? {
+        offered.min { abs($0.rank - level.rank) < abs($1.rank - level.rank) }
+    }
+
     /// Words of one level in a section, optionally narrowed to one subsection.
     static func words(level: WordLevel, section: WordSection, category: WordCategory?) -> [Word] {
         words(levels: level...level, section: section, category: category)

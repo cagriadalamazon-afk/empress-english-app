@@ -432,9 +432,10 @@ struct TopicSelector: View {
                 }
                 Spacer(minLength: 4)
                 HStack(spacing: 4) {
-                    Text(language.t("topic.change")).font(.subheadline.weight(.bold))
+                    Text(language.t("topic.change")).font(.subheadline.weight(.bold)).lineLimit(1)
                     Image(systemName: "chevron.down").font(.caption.weight(.heavy))
                 }
+                .fixedSize()
                 .padding(.horizontal, 12).padding(.vertical, 8)
                 .foregroundStyle(Theme.background)
                 .background(Theme.amber, in: Capsule())

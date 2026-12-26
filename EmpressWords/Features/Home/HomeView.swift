@@ -33,7 +33,14 @@ struct HomeView: View {
                         if !offered.contains(level), let first = offered.first { level = first }
                         index = hourIndex ?? 0
                     }
-                    .onChange(of: category) { _, _ in index = hourIndex ?? 0 }
+                    .onChange(of: category) { _, _ in
+                        // Keep the topic: move to the nearest level it has words for.
+                        let offered = WordBank.levels(with: section, category: category)
+                        if !allLevels, !offered.contains(level) {
+                            if let near = WordBank.nearest(to: level, in: offered) { level = near } else { allLevels = true }
+                        }
+                        index = hourIndex ?? 0
+                    }
                 levelPicker
                 if let word = deck[safe: index] {
                     HStack {
@@ -91,7 +98,7 @@ struct HomeView: View {
                     .foregroundStyle(allLevels ? Theme.background : Theme.cream)
                     .background(allLevels ? Theme.amber : Theme.surfaceHigh, in: Capsule())
             }
-            ForEach(WordBank.levels(with: section)) { item in
+            ForEach(WordBank.levels(with: section, category: category)) { item in
                 Button {
                     allLevels = false
                     level = item
