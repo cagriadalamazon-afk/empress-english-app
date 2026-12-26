@@ -34450,5 +34450,1706 @@
 },
 "e": "🧘",
 "c": "hobbies"
+},
+{
+"id": "a2-adjective",
+"w": "adjective",
+"ipa": "ˈædʒ.ɪk.tɪv",
+"pos": "n",
+"lvl": "A2",
+"def": "A word that describes a noun, like \"big\" or \"red\".",
+"ex": "\"Happy\" is an adjective.",
+"m": {
+"tr": "sıfat",
+"es": "adjetivo",
+"pt": "adjetivo",
+"de": "Adjektiv",
+"ru": "прилагательное",
+"uk": "прикметник"
+},
+"d": {
+"tr": "\"Büyük\" gibi bir ismi niteleyen kelime.",
+"es": "Palabra que describe un nombre.",
+"pt": "Palavra que descreve um nome.",
+"de": "Wort, das ein Nomen beschreibt.",
+"ru": "Слово, описывающее предмет.",
+"uk": "Слово, що описує предмет."
+},
+"e": "🔤",
+"c": "school"
+},
+{
+"id": "a2-noun",
+"w": "noun",
+"ipa": "naʊn",
+"pos": "n",
+"lvl": "A2",
+"def": "A word for a person, place or thing.",
+"ex": "\"Table\" is a noun.",
+"m": {
+"tr": "isim (dilbilgisi)",
+"es": "sustantivo",
+"pt": "substantivo",
+"de": "Nomen",
+"ru": "существительное",
+"uk": "іменник"
+},
+"d": {
+"tr": "Kişi, yer ya da nesne bildiren kelime.",
+"es": "Palabra para persona, lugar o cosa.",
+"pt": "Palavra para pessoa, lugar ou coisa.",
+"de": "Wort für Person, Ort oder Ding.",
+"ru": "Слово, называющее предмет.",
+"uk": "Слово, що називає предмет."
+},
+"e": "🔠",
+"c": "school"
+},
+{
+"id": "a2-plural",
+"w": "plural",
+"ipa": "ˈplʊr.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "The form of a word for more than one.",
+"ex": "The plural of \"child\" is \"children\".",
+"m": {
+"tr": "çoğul",
+"es": "plural",
+"pt": "plural",
+"de": "Plural",
+"ru": "множественное число",
+"uk": "множина"
+},
+"d": {
+"tr": "Birden fazlasını gösteren kelime biçimi.",
+"es": "Forma de una palabra para varios.",
+"pt": "Forma de uma palavra para vários.",
+"de": "Wortform für mehrere.",
+"ru": "Форма слова для многих.",
+"uk": "Форма слова для багатьох."
+},
+"e": "👯",
+"c": "school"
+},
+{
+"id": "a2-singular",
+"w": "singular",
+"ipa": "ˈsɪŋ.ɡjə.lər",
+"pos": "n",
+"lvl": "A2",
+"def": "The form of a word for only one.",
+"ex": "\"Mouse\" is the singular of \"mice\".",
+"m": {
+"tr": "tekil",
+"es": "singular",
+"pt": "singular",
+"de": "Singular",
+"ru": "единственное число",
+"uk": "однина"
+},
+"d": {
+"tr": "Tek bir şeyi gösteren kelime biçimi.",
+"es": "Forma de una palabra para uno solo.",
+"pt": "Forma de uma palavra para um só.",
+"de": "Wortform für eins.",
+"ru": "Форма слова для одного.",
+"uk": "Форма слова для одного."
+},
+"e": "☝️",
+"c": "school"
+},
+{
+"id": "a2-comparative",
+"w": "comparative",
+"ipa": "kəmˈpær.ə.tɪv",
+"pos": "n",
+"lvl": "A2",
+"def": "The form of an adjective like \"bigger\" or \"better\".",
+"ex": "\"Taller\" is the comparative of \"tall\".",
+"m": {
+"tr": "karşılaştırma derecesi",
+"es": "comparativo",
+"pt": "comparativo",
+"de": "Komparativ",
+"ru": "сравнительная степень",
+"uk": "вищий ступінь"
+},
+"d": {
+"tr": "\"Daha büyük\" gibi sıfat biçimi.",
+"es": "Forma como \"más grande\".",
+"pt": "Forma como \"maior\".",
+"de": "Form wie „größer\".",
+"ru": "Форма вроде «больше».",
+"uk": "Форма на кшталт «більший»."
+},
+"e": "⚖️",
+"c": "school"
+},
+{
+"id": "a2-superlative",
+"w": "superlative",
+"ipa": "səˈpɜr.lə.tɪv",
+"pos": "n",
+"lvl": "A2",
+"def": "The form of an adjective like \"biggest\" or \"best\".",
+"ex": "\"Best\" is the superlative of \"good\".",
+"m": {
+"tr": "üstünlük derecesi",
+"es": "superlativo",
+"pt": "superlativo",
+"de": "Superlativ",
+"ru": "превосходная степень",
+"uk": "найвищий ступінь"
+},
+"d": {
+"tr": "\"En büyük\" gibi sıfat biçimi.",
+"es": "Forma como \"el más grande\".",
+"pt": "Forma como \"o maior\".",
+"de": "Form wie „am größten\".",
+"ru": "Форма вроде «самый большой».",
+"uk": "Форма на кшталт «найбільший»."
+},
+"e": "🏆",
+"c": "school"
+},
+{
+"id": "a2-punctuation",
+"w": "punctuation",
+"ipa": "ˌpʌŋk.tʃuˈeɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "Marks like . , ? and ! in writing.",
+"ex": "Check your punctuation.",
+"m": {
+"tr": "noktalama",
+"es": "puntuación",
+"pt": "pontuação",
+"de": "Zeichensetzung",
+"ru": "пунктуация",
+"uk": "пунктуація"
+},
+"d": {
+"tr": "Yazıdaki nokta, virgül gibi işaretler.",
+"es": "Signos como el punto y la coma.",
+"pt": "Sinais como o ponto e a vírgula.",
+"de": "Zeichen wie Punkt und Komma.",
+"ru": "Знаки вроде точки и запятой.",
+"uk": "Знаки на кшталт крапки й коми."
+},
+"e": "❗",
+"c": "school"
+},
+{
+"id": "a2-pronunciation",
+"w": "pronunciation",
+"ipa": "prəˌnʌn.siˈeɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "The way you say a word.",
+"ex": "Her pronunciation is very good.",
+"m": {
+"tr": "telaffuz",
+"es": "pronunciación",
+"pt": "pronúncia",
+"de": "Aussprache",
+"ru": "произношение",
+"uk": "вимова"
+},
+"d": {
+"tr": "Bir kelimeyi söyleme biçimi.",
+"es": "Forma de decir una palabra.",
+"pt": "Forma de dizer uma palavra.",
+"de": "Wie man ein Wort sagt.",
+"ru": "То, как говорят слово.",
+"uk": "Те, як кажуть слово."
+},
+"e": "👄",
+"c": "school"
+},
+{
+"id": "a2-vocabulary",
+"w": "vocabulary",
+"ipa": "voʊˈkæb.jəˌlɛr.i",
+"pos": "n",
+"lvl": "A2",
+"def": "All the words you know.",
+"ex": "Reading helps your vocabulary.",
+"m": {
+"tr": "kelime dağarcığı",
+"es": "vocabulario",
+"pt": "vocabulário",
+"de": "Wortschatz",
+"ru": "словарный запас",
+"uk": "словниковий запас"
+},
+"d": {
+"tr": "Bildiğin bütün kelimeler.",
+"es": "Todas las palabras que conoces.",
+"pt": "Todas as palavras que conheces.",
+"de": "Alle Wörter, die man kennt.",
+"ru": "Все слова, которые знаешь.",
+"uk": "Усі слова, які знаєш."
+},
+"e": "📚",
+"c": "school"
+},
+{
+"id": "a2-text-message",
+"w": "text message",
+"ipa": "ˈtɛkst ˌmɛs.ɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "A short written message sent by phone.",
+"ex": "I sent you a text message.",
+"m": {
+"tr": "kısa mesaj",
+"es": "mensaje de texto",
+"pt": "mensagem de texto",
+"de": "SMS",
+"ru": "смс-сообщение",
+"uk": "смс-повідомлення"
+},
+"d": {
+"tr": "Telefonla gönderilen kısa yazılı mesaj.",
+"es": "Mensaje escrito corto por teléfono.",
+"pt": "Mensagem escrita curta por telefone.",
+"de": "Kurze Nachricht per Handy.",
+"ru": "Короткое письмо по телефону.",
+"uk": "Короткий лист телефоном."
+},
+"e": "📱",
+"c": "online"
+},
+{
+"id": "a2-web-page",
+"w": "web page",
+"ipa": "ˈwɛb ˌpeɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "One page on a website.",
+"ex": "Open the web page and click \"buy\".",
+"m": {
+"tr": "web sayfası",
+"es": "página web",
+"pt": "página da web",
+"de": "Webseite",
+"ru": "веб-страница",
+"uk": "вебсторінка"
+},
+"d": {
+"tr": "Bir web sitesindeki tek sayfa.",
+"es": "Una página de un sitio web.",
+"pt": "Uma página de um site.",
+"de": "Eine Seite einer Website.",
+"ru": "Одна страница сайта.",
+"uk": "Одна сторінка сайту."
+},
+"e": "🌐",
+"c": "online"
+},
+{
+"id": "a2-software",
+"w": "software",
+"ipa": "ˈsɔft.wɛr",
+"pos": "n",
+"lvl": "A2",
+"def": "Programs that a computer uses.",
+"ex": "You need new software for this.",
+"m": {
+"tr": "yazılım",
+"es": "software",
+"pt": "software",
+"de": "Software",
+"ru": "программное обеспечение",
+"uk": "програмне забезпечення"
+},
+"d": {
+"tr": "Bilgisayarın kullandığı programlar.",
+"es": "Programas que usa un ordenador.",
+"pt": "Programas que um computador usa.",
+"de": "Programme eines Computers.",
+"ru": "Программы для компьютера.",
+"uk": "Програми для комп'ютера."
+},
+"e": "💾",
+"c": "online"
+},
+{
+"id": "a2-title",
+"w": "title",
+"ipa": "ˈtaɪ.təl",
+"pos": "n",
+"lvl": "A2",
+"def": "The name of a book, film or song.",
+"ex": "What's the title of the book?",
+"m": {
+"tr": "başlık, ad",
+"es": "título",
+"pt": "título",
+"de": "Titel",
+"ru": "название",
+"uk": "назва"
+},
+"d": {
+"tr": "Bir kitabın, filmin ya da şarkının adı.",
+"es": "Nombre de un libro o película.",
+"pt": "Nome de um livro ou filme.",
+"de": "Name eines Buches oder Films.",
+"ru": "Имя книги или фильма.",
+"uk": "Ім'я книжки чи фільму."
+},
+"e": "🏷️",
+"c": "school"
+},
+{
+"id": "a2-summary",
+"w": "summary",
+"ipa": "ˈsʌm.ə.ri",
+"pos": "n",
+"lvl": "A2",
+"def": "A short version with only the main points.",
+"ex": "Write a summary of the story.",
+"m": {
+"tr": "özet",
+"es": "resumen",
+"pt": "resumo",
+"de": "Zusammenfassung",
+"ru": "краткое изложение",
+"uk": "стислий виклад"
+},
+"d": {
+"tr": "Sadece ana noktaları içeren kısa hâl.",
+"es": "Versión corta con lo principal.",
+"pt": "Versão curta com o principal.",
+"de": "Kurze Fassung mit dem Wichtigsten.",
+"ru": "Короткий вариант с главным.",
+"uk": "Короткий варіант із головним."
+},
+"e": "📝",
+"c": "school"
+},
+{
+"id": "a2-research",
+"w": "research",
+"ipa": "rɪˈsɜrtʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "Careful study to find new facts.",
+"ex": "She does research on bees.",
+"m": {
+"tr": "araştırma",
+"es": "investigación",
+"pt": "pesquisa",
+"de": "Forschung",
+"ru": "исследование",
+"uk": "дослідження"
+},
+"d": {
+"tr": "Yeni bilgiler bulmak için dikkatli çalışma.",
+"es": "Estudio para hallar datos nuevos.",
+"pt": "Estudo para encontrar dados novos.",
+"de": "Genaues Studium für neue Fakten.",
+"ru": "Изучение ради новых фактов.",
+"uk": "Вивчення заради нових фактів."
+},
+"e": "🔬",
+"c": "school"
+},
+{
+"id": "a2-writing",
+"w": "writing",
+"ipa": "ˈraɪ.tɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Putting words on paper or a screen.",
+"ex": "Practice your writing every day.",
+"m": {
+"tr": "yazma, yazı",
+"es": "escritura",
+"pt": "escrita",
+"de": "Schreiben",
+"ru": "письмо (навык)",
+"uk": "письмо (навичка)"
+},
+"d": {
+"tr": "Kelimeleri kâğıda ya da ekrana dökme.",
+"es": "Poner palabras en papel o pantalla.",
+"pt": "Pôr palavras em papel ou ecrã.",
+"de": "Wörter aufs Papier bringen.",
+"ru": "Изложение слов на бумаге.",
+"uk": "Викладення слів на папері."
+},
+"e": "✍️",
+"c": "school"
+},
+{
+"id": "a2-column",
+"w": "column",
+"ipa": "ˈkɑl.əm",
+"pos": "n",
+"lvl": "A2",
+"def": "A tall post, or a line of words going down.",
+"ex": "Write the answers in the second column.",
+"m": {
+"tr": "sütun",
+"es": "columna",
+"pt": "coluna",
+"de": "Spalte, Säule",
+"ru": "колонка, столб",
+"uk": "колонка, стовп"
+},
+"d": {
+"tr": "Uzun direk ya da aşağı inen yazı dizisi.",
+"es": "Pilar alto o fila vertical de texto.",
+"pt": "Pilar alto ou fila vertical de texto.",
+"de": "Säule oder senkrechte Reihe.",
+"ru": "Столб или вертикальный ряд.",
+"uk": "Стовп або вертикальний ряд."
+},
+"e": "🏛️",
+"c": "school"
+},
+{
+"id": "a2-chart",
+"w": "chart",
+"ipa": "tʃɑrt",
+"pos": "n",
+"lvl": "A2",
+"def": "A picture that shows information with lines or bars.",
+"ex": "Look at the chart on page 10.",
+"m": {
+"tr": "grafik, çizelge",
+"es": "gráfico",
+"pt": "gráfico",
+"de": "Diagramm",
+"ru": "диаграмма",
+"uk": "діаграма"
+},
+"d": {
+"tr": "Bilgiyi çizgi ya da çubuklarla gösteren resim.",
+"es": "Dibujo que muestra datos con líneas.",
+"pt": "Desenho que mostra dados com linhas.",
+"de": "Bild mit Daten in Linien.",
+"ru": "Рисунок с данными в линиях.",
+"uk": "Малюнок із даними в лініях."
+},
+"e": "📈",
+"c": "school"
+},
+{
+"id": "a2-task",
+"w": "task",
+"ipa": "tæsk",
+"pos": "n",
+"lvl": "A2",
+"def": "A piece of work you must do.",
+"ex": "My first task is to answer emails.",
+"m": {
+"tr": "görev",
+"es": "tarea",
+"pt": "tarefa",
+"de": "Aufgabe",
+"ru": "задача",
+"uk": "завдання"
+},
+"d": {
+"tr": "Yapman gereken bir iş.",
+"es": "Trabajo que tienes que hacer.",
+"pt": "Trabalho que tens de fazer.",
+"de": "Arbeit, die man tun muss.",
+"ru": "Работа, которую надо сделать.",
+"uk": "Робота, яку треба зробити."
+},
+"e": "📋",
+"c": "jobs"
+},
+{
+"id": "a2-unit",
+"w": "unit",
+"ipa": "ˈju.nɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "One part of a book or course.",
+"ex": "Open your books to Unit 5.",
+"m": {
+"tr": "ünite, birim",
+"es": "unidad",
+"pt": "unidade",
+"de": "Einheit, Lektion",
+"ru": "раздел, единица",
+"uk": "розділ, одиниця"
+},
+"d": {
+"tr": "Bir kitabın ya da kursun bir bölümü.",
+"es": "Una parte de un libro o curso.",
+"pt": "Uma parte de um livro ou curso.",
+"de": "Teil eines Buches oder Kurses.",
+"ru": "Часть учебника или курса.",
+"uk": "Частина підручника чи курсу."
+},
+"e": "📘",
+"c": "school"
+},
+{
+"id": "a2-speaker",
+"w": "speaker",
+"ipa": "ˈspi.kər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who speaks, or a machine that plays sound.",
+"ex": "Turn up the speaker.",
+"m": {
+"tr": "konuşmacı, hoparlör",
+"es": "altavoz, orador",
+"pt": "alto-falante, orador",
+"de": "Lautsprecher, Redner",
+"ru": "колонка, оратор",
+"uk": "колонка, промовець"
+},
+"d": {
+"tr": "Konuşan kişi ya da ses çıkaran alet.",
+"es": "Persona que habla o aparato de sonido.",
+"pt": "Pessoa que fala ou aparelho de som.",
+"de": "Wer spricht oder Tongerät.",
+"ru": "Говорящий человек или аудиоустройство.",
+"uk": "Мовець або аудіопристрій."
+},
+"e": "🔊",
+"c": "online"
+},
+{
+"id": "a2-voice",
+"w": "voice",
+"ipa": "vɔɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "The sound you make when you speak or sing.",
+"ex": "She has a beautiful voice.",
+"m": {
+"tr": "ses (insan)",
+"es": "voz",
+"pt": "voz",
+"de": "Stimme",
+"ru": "голос",
+"uk": "голос"
+},
+"d": {
+"tr": "Konuşurken ya da şarkı söylerken çıkan ses.",
+"es": "Sonido que haces al hablar o cantar.",
+"pt": "Som que fazes ao falar ou cantar.",
+"de": "Klang beim Sprechen oder Singen.",
+"ru": "Звук при речи или пении.",
+"uk": "Звук під час мовлення чи співу."
+},
+"e": "🗣️",
+"c": "school"
+},
+{
+"id": "a2-sound",
+"w": "sound",
+"ipa": "saʊnd",
+"pos": "n",
+"lvl": "A2",
+"def": "Something you hear.",
+"ex": "I heard a strange sound.",
+"m": {
+"tr": "ses, gürültü",
+"es": "sonido",
+"pt": "som",
+"de": "Geräusch, Klang",
+"ru": "звук",
+"uk": "звук"
+},
+"d": {
+"tr": "Duyduğun bir şey.",
+"es": "Algo que se oye.",
+"pt": "Algo que se ouve.",
+"de": "Etwas, das man hört.",
+"ru": "То, что слышно.",
+"uk": "Те, що чути."
+},
+"e": "🔉",
+"c": "everyday"
+},
+{
+"id": "a2-silence",
+"w": "silence",
+"ipa": "ˈsaɪ.ləns",
+"pos": "n",
+"lvl": "A2",
+"def": "When there is no sound.",
+"ex": "There was silence in the room.",
+"m": {
+"tr": "sessizlik",
+"es": "silencio",
+"pt": "silêncio",
+"de": "Stille",
+"ru": "тишина",
+"uk": "тиша"
+},
+"d": {
+"tr": "Hiç ses olmaması.",
+"es": "Cuando no hay ningún sonido.",
+"pt": "Quando não há nenhum som.",
+"de": "Wenn es keinen Ton gibt.",
+"ru": "Отсутствие звуков.",
+"uk": "Відсутність звуків."
+},
+"e": "🤫",
+"c": "everyday"
+},
+{
+"id": "a2-rhythm",
+"w": "rhythm",
+"ipa": "ˈrɪð.əm",
+"pos": "n",
+"lvl": "A2",
+"def": "A strong, regular pattern of sounds in music.",
+"ex": "Dance to the rhythm.",
+"m": {
+"tr": "ritim",
+"es": "ritmo",
+"pt": "ritmo",
+"de": "Rhythmus",
+"ru": "ритм",
+"uk": "ритм"
+},
+"d": {
+"tr": "Müzikteki düzenli ses kalıbı.",
+"es": "Patrón regular de sonidos en la música.",
+"pt": "Padrão regular de sons na música.",
+"de": "Regelmäßiges Muster in der Musik.",
+"ru": "Повторяющийся рисунок звуков.",
+"uk": "Повторюваний малюнок звуків."
+},
+"e": "🥁",
+"c": "hobbies"
+},
+{
+"id": "a2-tune",
+"w": "tune",
+"ipa": "tun",
+"pos": "n",
+"lvl": "A2",
+"def": "A series of musical notes; a melody.",
+"ex": "I can't get this tune out of my head.",
+"m": {
+"tr": "melodi, ezgi",
+"es": "melodía",
+"pt": "melodia",
+"de": "Melodie",
+"ru": "мелодия",
+"uk": "мелодія"
+},
+"d": {
+"tr": "Müzik notalarının dizisi.",
+"es": "Serie de notas musicales.",
+"pt": "Série de notas musicais.",
+"de": "Folge von Tönen.",
+"ru": "Последовательность нот.",
+"uk": "Послідовність нот."
+},
+"e": "🎶",
+"c": "hobbies"
+},
+{
+"id": "a2-model",
+"w": "model",
+"ipa": "ˈmɑd.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A small copy of something, or a person who shows clothes.",
+"ex": "He builds model planes.",
+"m": {
+"tr": "maket, manken",
+"es": "maqueta, modelo",
+"pt": "maquete, modelo",
+"de": "Modell",
+"ru": "модель",
+"uk": "модель"
+},
+"d": {
+"tr": "Bir şeyin küçük kopyası ya da kıyafet tanıtan kişi.",
+"es": "Copia pequeña de algo o persona que muestra ropa.",
+"pt": "Cópia pequena de algo ou pessoa que mostra roupa.",
+"de": "Kleine Kopie oder Mannequin.",
+"ru": "Уменьшенная копия или манекенщица.",
+"uk": "Зменшена копія або манекенниця."
+},
+"e": "🛩️",
+"c": "jobs"
+},
+{
+"id": "a2-image",
+"w": "image",
+"ipa": "ˈɪm.ɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "A picture.",
+"ex": "Click on the image to see it bigger.",
+"m": {
+"tr": "görüntü, resim",
+"es": "imagen",
+"pt": "imagem",
+"de": "Bild",
+"ru": "изображение",
+"uk": "зображення"
+},
+"d": {
+"tr": "Bir resim.",
+"es": "Una representación visual.",
+"pt": "Uma representação visual.",
+"de": "Eine bildliche Darstellung.",
+"ru": "Картинка.",
+"uk": "Картинка."
+},
+"e": "🖼️",
+"c": "online"
+},
+{
+"id": "a2-portrait",
+"w": "portrait",
+"ipa": "ˈpɔr.trɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A painting or photo of a person.",
+"ex": "There is a portrait of the king.",
+"m": {
+"tr": "portre",
+"es": "retrato",
+"pt": "retrato",
+"de": "Porträt",
+"ru": "портрет",
+"uk": "портрет"
+},
+"d": {
+"tr": "Bir kişinin resmi ya da fotoğrafı.",
+"es": "Pintura o foto de una persona.",
+"pt": "Pintura ou foto de uma pessoa.",
+"de": "Bild einer Person.",
+"ru": "Изображение человека.",
+"uk": "Зображення людини."
+},
+"e": "🖼️",
+"c": "hobbies"
+},
+{
+"id": "a2-centimeter",
+"w": "centimeter",
+"ipa": "ˈsɛn.tɪˌmi.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A unit of length; 100 centimeters make a meter.",
+"ex": "The line is ten centimeters long.",
+"m": {
+"tr": "santimetre",
+"es": "centímetro",
+"pt": "centímetro",
+"de": "Zentimeter",
+"ru": "сантиметр",
+"uk": "сантиметр"
+},
+"d": {
+"tr": "Uzunluk birimi; 100'ü bir metre eder.",
+"es": "Unidad de longitud; 100 forman un metro.",
+"pt": "Unidade de comprimento; 100 fazem um metro.",
+"de": "Längeneinheit; 100 sind ein Meter.",
+"ru": "Единица длины; 100 — это метр.",
+"uk": "Одиниця довжини; 100 — це метр."
+},
+"e": "📏",
+"c": "school"
+},
+{
+"id": "a2-kilometer",
+"w": "kilometer",
+"ipa": "kɪˈlɑm.ə.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A unit of distance; 1,000 meters.",
+"ex": "The school is two kilometers away.",
+"m": {
+"tr": "kilometre",
+"es": "kilómetro",
+"pt": "quilômetro",
+"de": "Kilometer",
+"ru": "километр",
+"uk": "кілометр"
+},
+"d": {
+"tr": "Mesafe birimi; 1.000 metre.",
+"es": "Unidad de distancia; mil metros.",
+"pt": "Unidade de distância; mil metros.",
+"de": "Entfernungseinheit; 1.000 Meter.",
+"ru": "Единица расстояния; 1000 метров.",
+"uk": "Одиниця відстані; 1000 метрів."
+},
+"e": "🛣️",
+"c": "transport"
+},
+{
+"id": "a2-kilogram",
+"w": "kilogram",
+"ipa": "ˈkɪl.ə.ɡræm",
+"pos": "n",
+"lvl": "A2",
+"def": "A unit of weight; 1,000 grams.",
+"ex": "I bought a kilogram of apples.",
+"m": {
+"tr": "kilogram",
+"es": "kilogramo",
+"pt": "quilograma",
+"de": "Kilogramm",
+"ru": "килограмм",
+"uk": "кілограм"
+},
+"d": {
+"tr": "Ağırlık birimi; 1.000 gram.",
+"es": "Unidad de peso; mil gramos.",
+"pt": "Unidade de peso; mil gramas.",
+"de": "Gewichtseinheit; 1.000 Gramm.",
+"ru": "Единица веса; 1000 граммов.",
+"uk": "Одиниця ваги; 1000 грамів."
+},
+"e": "⚖️",
+"c": "shopping"
+},
+{
+"id": "a2-gram",
+"w": "gram",
+"ipa": "ɡræm",
+"pos": "n",
+"lvl": "A2",
+"def": "A small unit of weight.",
+"ex": "Add 200 grams of flour.",
+"m": {
+"tr": "gram",
+"es": "gramo",
+"pt": "grama",
+"de": "Gramm",
+"ru": "грамм",
+"uk": "грам"
+},
+"d": {
+"tr": "Küçük ağırlık birimi.",
+"es": "Unidad pequeña de peso.",
+"pt": "Unidade pequena de peso.",
+"de": "Kleine Gewichtseinheit.",
+"ru": "Малая единица веса.",
+"uk": "Мала одиниця ваги."
+},
+"e": "🧂",
+"c": "shopping"
+},
+{
+"id": "a2-inch",
+"w": "inch",
+"ipa": "ɪntʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "A unit of length, about 2.5 centimeters.",
+"ex": "The phone screen is six inches.",
+"m": {
+"tr": "inç",
+"es": "pulgada",
+"pt": "polegada",
+"de": "Zoll",
+"ru": "дюйм",
+"uk": "дюйм"
+},
+"d": {
+"tr": "Yaklaşık 2,5 santimetrelik uzunluk birimi.",
+"es": "Medida de unos 2,5 centímetros.",
+"pt": "Medida de cerca de 2,5 centímetros.",
+"de": "Maß von etwa 2,5 Zentimetern.",
+"ru": "Мера около 2,5 см.",
+"uk": "Міра близько 2,5 см."
+},
+"e": "📐",
+"c": "shopping"
+},
+{
+"id": "a2-liter",
+"w": "liter",
+"ipa": "ˈli.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A unit for measuring liquid.",
+"ex": "Buy two liters of milk.",
+"m": {
+"tr": "litre",
+"es": "litro",
+"pt": "litro",
+"de": "Liter",
+"ru": "литр",
+"uk": "літр"
+},
+"d": {
+"tr": "Sıvı ölçme birimi.",
+"es": "Unidad para medir líquidos.",
+"pt": "Unidade para medir líquidos.",
+"de": "Maß für Flüssigkeiten.",
+"ru": "Мера жидкости.",
+"uk": "Міра рідини."
+},
+"e": "🧃",
+"c": "shopping"
+},
+{
+"id": "a2-midday",
+"w": "midday",
+"ipa": "ˌmɪdˈdeɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "Twelve o'clock in the day.",
+"ex": "We eat at midday.",
+"m": {
+"tr": "öğle vakti",
+"es": "mediodía",
+"pt": "meio-dia",
+"de": "Mittag",
+"ru": "полдень",
+"uk": "полудень"
+},
+"d": {
+"tr": "Günün saat on ikisi.",
+"es": "Las doce del día.",
+"pt": "As doze do dia.",
+"de": "Zwölf Uhr am Tag.",
+"ru": "Двенадцать часов дня.",
+"uk": "Дванадцята година дня."
+},
+"e": "🕛",
+"c": "time"
+},
+{
+"id": "a2-lunchtime",
+"w": "lunchtime",
+"ipa": "ˈlʌntʃ.taɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "The time when people eat lunch.",
+"ex": "I'll call you at lunchtime.",
+"m": {
+"tr": "öğle yemeği saati",
+"es": "hora de comer",
+"pt": "hora do almoço",
+"de": "Mittagszeit",
+"ru": "обеденное время",
+"uk": "обідня пора"
+},
+"d": {
+"tr": "İnsanların öğle yemeği yediği zaman.",
+"es": "Momento en que se almuerza.",
+"pt": "Momento em que se almoça.",
+"de": "Zeit für das Mittagessen.",
+"ru": "Время, когда обедают.",
+"uk": "Час, коли обідають."
+},
+"e": "🥪",
+"c": "time"
+},
+{
+"id": "a2-situation",
+"w": "situation",
+"ipa": "ˌsɪtʃ.uˈeɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "The things happening at a time and place.",
+"ex": "This is a difficult situation.",
+"m": {
+"tr": "durum (olaylar)",
+"es": "situación",
+"pt": "situação",
+"de": "Situation",
+"ru": "ситуация",
+"uk": "ситуація"
+},
+"d": {
+"tr": "Belli bir yer ve zamanda olan şeyler.",
+"es": "Lo que pasa en un momento y lugar.",
+"pt": "O que acontece num momento e lugar.",
+"de": "Was an einem Ort gerade los ist.",
+"ru": "То, что происходит сейчас.",
+"uk": "Те, що відбувається зараз."
+},
+"e": "🧩",
+"c": "everyday"
+},
+{
+"id": "a2-system",
+"w": "system",
+"ipa": "ˈsɪs.təm",
+"pos": "n",
+"lvl": "A2",
+"def": "A group of things working together, or a way of doing things.",
+"ex": "The computer system is down.",
+"m": {
+"tr": "sistem",
+"es": "sistema",
+"pt": "sistema",
+"de": "System",
+"ru": "система",
+"uk": "система"
+},
+"d": {
+"tr": "Birlikte çalışan şeyler ya da bir yöntem.",
+"es": "Conjunto de cosas que funcionan juntas.",
+"pt": "Conjunto de coisas que funcionam juntas.",
+"de": "Dinge, die zusammen funktionieren.",
+"ru": "Взаимосвязанные части.",
+"uk": "Взаємопов'язані частини."
+},
+"e": "⚙️",
+"c": "online"
+},
+{
+"id": "a2-trouble",
+"w": "trouble",
+"ipa": "ˈtrʌb.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "Problems or difficulty.",
+"ex": "I'm in trouble!",
+"m": {
+"tr": "dert, sıkıntı",
+"es": "problemas, lío",
+"pt": "problemas, apuros",
+"de": "Ärger, Schwierigkeiten",
+"ru": "неприятности",
+"uk": "неприємності"
+},
+"d": {
+"tr": "Sorunlar ya da zorluk.",
+"es": "Problemas o dificultades.",
+"pt": "Problemas ou dificuldades.",
+"de": "Probleme.",
+"ru": "Проблемы, хлопоты.",
+"uk": "Проблеми, клопоти."
+},
+"e": "😬",
+"c": "emergency"
+},
+{
+"id": "a2-truth",
+"w": "truth",
+"ipa": "truθ",
+"pos": "n",
+"lvl": "A2",
+"def": "What is true.",
+"ex": "Please tell me the truth.",
+"m": {
+"tr": "gerçek, doğru",
+"es": "verdad",
+"pt": "verdade",
+"de": "Wahrheit",
+"ru": "правда",
+"uk": "правда"
+},
+"d": {
+"tr": "Doğru olan şey.",
+"es": "Lo que es cierto.",
+"pt": "O que é certo.",
+"de": "Was stimmt.",
+"ru": "То, что верно.",
+"uk": "Те, що вірно."
+},
+"e": "💯",
+"c": "everyday"
+},
+{
+"id": "a2-trick",
+"w": "trick",
+"ipa": "trɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A clever act to fool people, or a skill.",
+"ex": "He showed us a card trick.",
+"m": {
+"tr": "numara, hile",
+"es": "truco",
+"pt": "truque",
+"de": "Trick",
+"ru": "фокус, трюк",
+"uk": "фокус, трюк"
+},
+"d": {
+"tr": "İnsanları kandırmak için akıllıca hareket.",
+"es": "Acto astuto para engañar.",
+"pt": "Ato astuto para enganar.",
+"de": "Kluge Täuschung.",
+"ru": "Ловкий обман.",
+"uk": "Спритний обман."
+},
+"e": "🃏",
+"c": "hobbies"
+},
+{
+"id": "a2-tradition",
+"w": "tradition",
+"ipa": "trəˈdɪʃ.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "Something people have done for a long time.",
+"ex": "It's a family tradition.",
+"m": {
+"tr": "gelenek",
+"es": "tradición",
+"pt": "tradição",
+"de": "Tradition",
+"ru": "традиция",
+"uk": "традиція"
+},
+"d": {
+"tr": "İnsanların uzun zamandır yaptığı şey.",
+"es": "Algo que se hace desde hace mucho.",
+"pt": "Algo que se faz há muito tempo.",
+"de": "Was man schon lange macht.",
+"ru": "То, что делают издавна.",
+"uk": "Те, що роблять здавна."
+},
+"e": "🎎",
+"c": "travel"
+},
+{
+"id": "a2-value",
+"w": "value",
+"ipa": "ˈvæl.ju",
+"pos": "n",
+"lvl": "A2",
+"def": "How much something is worth.",
+"ex": "The value of the house went up.",
+"m": {
+"tr": "değer",
+"es": "valor",
+"pt": "valor",
+"de": "Wert",
+"ru": "ценность, стоимость",
+"uk": "цінність, вартість"
+},
+"d": {
+"tr": "Bir şeyin ne kadar ettiği.",
+"es": "Lo que vale algo.",
+"pt": "O que algo vale.",
+"de": "Was etwas wert ist.",
+"ru": "То, сколько стоит вещь.",
+"uk": "Те, скільки варта річ."
+},
+"e": "💰",
+"c": "shopping"
+},
+{
+"id": "a2-youth",
+"w": "youth",
+"ipa": "juθ",
+"pos": "n",
+"lvl": "A2",
+"def": "The time when you are young.",
+"ex": "In his youth, he played football.",
+"m": {
+"tr": "gençlik",
+"es": "juventud",
+"pt": "juventude",
+"de": "Jugend",
+"ru": "юность",
+"uk": "юність"
+},
+"d": {
+"tr": "Genç olduğun zaman.",
+"es": "Época en que eres joven.",
+"pt": "Época em que és jovem.",
+"de": "Zeit, in der man jung ist.",
+"ru": "Время молодости.",
+"uk": "Час молодості."
+},
+"e": "🧑‍🎤",
+"c": "personal"
+},
+{
+"id": "a2-wealth",
+"w": "wealth",
+"ipa": "wɛlθ",
+"pos": "n",
+"lvl": "A2",
+"def": "A lot of money or property.",
+"ex": "Health is more important than wealth.",
+"m": {
+"tr": "zenginlik",
+"es": "riqueza",
+"pt": "riqueza",
+"de": "Reichtum",
+"ru": "богатство",
+"uk": "багатство"
+},
+"d": {
+"tr": "Çok para ya da mal.",
+"es": "Mucho dinero o bienes.",
+"pt": "Muito dinheiro ou bens.",
+"de": "Viel Geld oder Besitz.",
+"ru": "Много денег или имущества.",
+"uk": "Багато грошей чи майна."
+},
+"e": "💎",
+"c": "personal"
+},
+{
+"id": "a2-wisdom",
+"w": "wisdom",
+"ipa": "ˈwɪz.dəm",
+"pos": "n",
+"lvl": "A2",
+"def": "Knowledge and good judgment from experience.",
+"ex": "My grandmother is full of wisdom.",
+"m": {
+"tr": "bilgelik",
+"es": "sabiduría",
+"pt": "sabedoria",
+"de": "Weisheit",
+"ru": "мудрость",
+"uk": "мудрість"
+},
+"d": {
+"tr": "Deneyimden gelen bilgi ve sağduyu.",
+"es": "Saber y buen juicio por experiencia.",
+"pt": "Saber e bom juízo por experiência.",
+"de": "Wissen und Urteilskraft.",
+"ru": "Знание и здравый смысл.",
+"uk": "Знання й здоровий глузд."
+},
+"e": "🦉",
+"c": "personal"
+},
+{
+"id": "a2-strength",
+"w": "strength",
+"ipa": "strɛŋθ",
+"pos": "n",
+"lvl": "A2",
+"def": "Being strong.",
+"ex": "You need strength to lift this.",
+"m": {
+"tr": "güç (kuvvet)",
+"es": "fuerza",
+"pt": "força",
+"de": "Kraft, Stärke",
+"ru": "сила (мышечная)",
+"uk": "сила (м'язова)"
+},
+"d": {
+"tr": "Güçlü olma hâli.",
+"es": "Cualidad de ser fuerte.",
+"pt": "Qualidade de ser forte.",
+"de": "Das Starksein.",
+"ru": "Свойство быть сильным.",
+"uk": "Властивість бути сильним."
+},
+"e": "🏋️",
+"c": "health"
+},
+{
+"id": "a2-style",
+"w": "style",
+"ipa": "staɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "A way of doing or wearing things.",
+"ex": "I like your style.",
+"m": {
+"tr": "tarz",
+"es": "estilo",
+"pt": "estilo",
+"de": "Stil",
+"ru": "стиль",
+"uk": "стиль"
+},
+"d": {
+"tr": "Bir şeyi yapma ya da giyinme biçimi.",
+"es": "Forma de hacer o vestir.",
+"pt": "Forma de fazer ou vestir.",
+"de": "Art, Dinge zu tun oder zu tragen.",
+"ru": "Манера делать или одеваться.",
+"uk": "Манера робити чи вдягатися."
+},
+"e": "🕶️",
+"c": "clothes"
+},
+{
+"id": "a2-shape",
+"w": "shape",
+"ipa": "ʃeɪp",
+"pos": "n",
+"lvl": "A2",
+"def": "The form of something, like a circle or square.",
+"ex": "What shape is the table?",
+"m": {
+"tr": "şekil",
+"es": "forma",
+"pt": "forma",
+"de": "Form",
+"ru": "форма",
+"uk": "форма"
+},
+"d": {
+"tr": "Daire ya da kare gibi bir şeyin biçimi.",
+"es": "Figura de algo, como un círculo.",
+"pt": "Figura de algo, como um círculo.",
+"de": "Gestalt wie Kreis oder Quadrat.",
+"ru": "Очертания вроде круга.",
+"uk": "Обриси на кшталт кола."
+},
+"e": "🔺",
+"c": "school"
+},
+{
+"id": "a2-material",
+"w": "material",
+"ipa": "məˈtɪr.i.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "What something is made of, like cloth or wood.",
+"ex": "What material is this shirt?",
+"m": {
+"tr": "malzeme, kumaş",
+"es": "material, tejido",
+"pt": "material, tecido",
+"de": "Material, Stoff",
+"ru": "материал",
+"uk": "матеріал"
+},
+"d": {
+"tr": "Bir şeyin yapıldığı madde.",
+"es": "De lo que está hecho algo.",
+"pt": "Aquilo de que algo é feito.",
+"de": "Woraus etwas gemacht ist.",
+"ru": "То, из чего сделано.",
+"uk": "Те, з чого зроблено."
+},
+"e": "🧵",
+"c": "home"
+},
+{
+"id": "a2-product",
+"w": "product",
+"ipa": "ˈprɑd.ʌkt",
+"pos": "n",
+"lvl": "A2",
+"def": "Something made to be sold.",
+"ex": "This shop sells natural products.",
+"m": {
+"tr": "ürün",
+"es": "producto",
+"pt": "produto",
+"de": "Produkt",
+"ru": "продукт, товар",
+"uk": "продукт, товар"
+},
+"d": {
+"tr": "Satılmak için yapılmış şey.",
+"es": "Algo hecho para venderse.",
+"pt": "Algo feito para ser vendido.",
+"de": "Etwas zum Verkaufen.",
+"ru": "Изделие на продажу.",
+"uk": "Виріб на продаж."
+},
+"e": "📦",
+"c": "shopping"
+},
+{
+"id": "a2-society",
+"w": "society",
+"ipa": "səˈsaɪ.ə.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "People living together in a country.",
+"ex": "Technology changes society.",
+"m": {
+"tr": "toplum",
+"es": "sociedad",
+"pt": "sociedade",
+"de": "Gesellschaft",
+"ru": "общество",
+"uk": "суспільство"
+},
+"d": {
+"tr": "Bir ülkede birlikte yaşayan insanlar.",
+"es": "Personas que viven juntas en un país.",
+"pt": "Pessoas que vivem juntas num país.",
+"de": "Menschen, die zusammenleben.",
+"ru": "Люди, живущие вместе в стране.",
+"uk": "Люди, що живуть разом у країні."
+},
+"e": "🏙️",
+"c": "everyday"
+},
+{
+"id": "a2-government",
+"w": "government",
+"ipa": "ˈɡʌv.ərn.mənt",
+"pos": "n",
+"lvl": "A2",
+"def": "The people who rule a country.",
+"ex": "The government made a new law.",
+"m": {
+"tr": "hükümet",
+"es": "gobierno",
+"pt": "governo",
+"de": "Regierung",
+"ru": "правительство",
+"uk": "уряд"
+},
+"d": {
+"tr": "Bir ülkeyi yöneten insanlar.",
+"es": "Personas que dirigen un país.",
+"pt": "Pessoas que governam um país.",
+"de": "Wer ein Land regiert.",
+"ru": "Те, кто управляет страной.",
+"uk": "Ті, хто керує країною."
+},
+"e": "🏛️",
+"c": "everyday"
+},
+{
+"id": "a2-nation",
+"w": "nation",
+"ipa": "ˈneɪ.ʃən",
+"pos": "n",
+"lvl": "A2",
+"def": "A country and its people.",
+"ex": "The whole nation watched the game.",
+"m": {
+"tr": "millet, ulus",
+"es": "nación",
+"pt": "nação",
+"de": "Nation",
+"ru": "нация, страна",
+"uk": "нація, країна"
+},
+"d": {
+"tr": "Bir ülke ve halkı.",
+"es": "Un país y su gente.",
+"pt": "Um país e o seu povo.",
+"de": "Ein Land und sein Volk.",
+"ru": "Страна и её народ.",
+"uk": "Країна та її народ."
+},
+"e": "🗺️",
+"c": "everyday"
+},
+{
+"id": "a2-unfortunately",
+"w": "unfortunately",
+"ipa": "ʌnˈfɔr.tʃə.nət.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Sadly; used when something is bad.",
+"ex": "Unfortunately, I can't come.",
+"m": {
+"tr": "maalesef",
+"es": "desafortunadamente",
+"pt": "infelizmente",
+"de": "leider",
+"ru": "к сожалению (увы)",
+"uk": "на жаль (шкода)"
+},
+"d": {
+"tr": "Kötü bir şey söylenirken kullanılır.",
+"es": "Se usa al decir algo malo.",
+"pt": "Usa-se ao dizer algo mau.",
+"de": "Wenn man etwas Schlechtes sagt.",
+"ru": "Употребляется при плохой новости.",
+"uk": "Вживається при поганій новині."
+},
+"e": "😞",
+"c": "everyday"
+},
+{
+"id": "a2-loudly",
+"w": "loudly",
+"ipa": "ˈlaʊd.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a loud way.",
+"ex": "Don't talk so loudly.",
+"m": {
+"tr": "yüksek sesle",
+"es": "en voz alta",
+"pt": "alto (em voz alta)",
+"de": "laut (Adverb)",
+"ru": "громко",
+"uk": "голосно"
+},
+"d": {
+"tr": "Yüksek bir sesle.",
+"es": "Con mucho volumen.",
+"pt": "Com muito volume.",
+"de": "Mit großer Lautstärke.",
+"ru": "С большой громкостью.",
+"uk": "З великою гучністю."
+},
+"e": "📢",
+"c": "everyday"
+},
+{
+"id": "a2-softly",
+"w": "softly",
+"ipa": "ˈsɔft.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a quiet or gentle way.",
+"ex": "She spoke softly to the baby.",
+"m": {
+"tr": "yumuşak bir şekilde",
+"es": "suavemente",
+"pt": "suavemente",
+"de": "sanft (Adverb)",
+"ru": "мягко",
+"uk": "м'яко"
+},
+"d": {
+"tr": "Sessizce ya da nazikçe.",
+"es": "De forma suave o baja.",
+"pt": "De forma suave ou baixa.",
+"de": "Auf leise, sanfte Art.",
+"ru": "Негромко и нежно.",
+"uk": "Неголосно й ніжно."
+},
+"e": "🕊️",
+"c": "everyday"
+},
+{
+"id": "a2-angrily",
+"w": "angrily",
+"ipa": "ˈæŋ.ɡrə.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In an angry way.",
+"ex": "He shouted angrily.",
+"m": {
+"tr": "öfkeyle",
+"es": "con enfado",
+"pt": "com raiva",
+"de": "wütend (Adverb)",
+"ru": "сердито",
+"uk": "сердито"
+},
+"d": {
+"tr": "Kızgın bir biçimde.",
+"es": "Mostrando que estás muy molesto.",
+"pt": "Mostrando que estás muito zangado.",
+"de": "Auf wütende Art.",
+"ru": "Со злостью.",
+"uk": "Зі злістю."
+},
+"e": "😡",
+"c": "feelings"
+},
+{
+"id": "a2-strongly",
+"w": "strongly",
+"ipa": "ˈstrɔŋ.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a strong way.",
+"ex": "I strongly agree.",
+"m": {
+"tr": "kuvvetle",
+"es": "firmemente",
+"pt": "fortemente",
+"de": "stark (Adverb)",
+"ru": "решительно",
+"uk": "рішуче"
+},
+"d": {
+"tr": "Güçlü bir biçimde.",
+"es": "Con firmeza.",
+"pt": "Com firmeza.",
+"de": "Mit Nachdruck.",
+"ru": "С большой силой.",
+"uk": "З великою силою."
+},
+"e": "💪",
+"c": "everyday"
+},
+{
+"id": "a2-successfully",
+"w": "successfully",
+"ipa": "səkˈsɛs.fə.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In a way that gets a good result.",
+"ex": "She successfully passed the test.",
+"m": {
+"tr": "başarıyla",
+"es": "con éxito",
+"pt": "com sucesso",
+"de": "erfolgreich (Adverb)",
+"ru": "успешно",
+"uk": "успішно"
+},
+"d": {
+"tr": "İyi bir sonuç elde ederek.",
+"es": "Logrando un buen resultado.",
+"pt": "Conseguindo um bom resultado.",
+"de": "Mit gutem Ergebnis.",
+"ru": "С хорошим результатом.",
+"uk": "З добрим результатом."
+},
+"e": "🎯",
+"c": "everyday"
+},
+{
+"id": "a2-possibly",
+"w": "possibly",
+"ipa": "ˈpɑs.ə.bli",
+"pos": "adv",
+"lvl": "A2",
+"def": "Perhaps.",
+"ex": "It will possibly snow tomorrow.",
+"m": {
+"tr": "muhtemelen, belki",
+"es": "posiblemente",
+"pt": "possivelmente",
+"de": "möglicherweise",
+"ru": "возможно",
+"uk": "можливо (ймовірно)"
+},
+"d": {
+"tr": "Belki de.",
+"es": "Quizá.",
+"pt": "Quiçá.",
+"de": "Eventuell.",
+"ru": "Не исключено.",
+"uk": "Не виключено."
+},
+"e": "🤷",
+"c": "everyday"
+},
+{
+"id": "a2-widely",
+"w": "widely",
+"ipa": "ˈwaɪd.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "In many places or by many people.",
+"ex": "English is widely spoken.",
+"m": {
+"tr": "yaygın olarak",
+"es": "ampliamente",
+"pt": "amplamente",
+"de": "weit verbreitet",
+"ru": "широко",
+"uk": "широко"
+},
+"d": {
+"tr": "Birçok yerde ya da birçok kişi tarafından.",
+"es": "En muchos lugares o por mucha gente.",
+"pt": "Em muitos lugares ou por muitas pessoas.",
+"de": "An vielen Orten.",
+"ru": "Во многих местах.",
+"uk": "У багатьох місцях."
+},
+"e": "🌐",
+"c": "everyday"
 }
 ]
