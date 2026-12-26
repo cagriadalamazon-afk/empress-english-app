@@ -18061,5 +18061,1787 @@
 },
 "e": "📕",
 "c": "work"
+},
+{
+"id": "b2-catastrophe",
+"w": "catastrophe",
+"ipa": "kəˈtæs.trə.fi",
+"pos": "n",
+"lvl": "B2",
+"def": "A sudden terrible event.",
+"ex": "The flood was a catastrophe.",
+"m": {
+"tr": "felaket (büyük)",
+"es": "catástrofe",
+"pt": "catástrofe",
+"de": "Katastrophe (Unglück)",
+"ru": "бедствие",
+"uk": "лихо"
+},
+"d": {
+"tr": "Ani ve korkunç olay.",
+"es": "Suceso terrible y repentino.",
+"pt": "Acontecimento terrível e repentino.",
+"de": "Plötzliches schlimmes Unglück.",
+"ru": "Внезапное страшное событие.",
+"uk": "Раптова страшна подія."
+},
+"e": "🌋",
+"c": "problems"
+},
+{
+"id": "b2-catchy",
+"w": "catchy",
+"ipa": "ˈkætʃ.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Easy to remember.",
+"ex": "The song has a catchy tune.",
+"m": {
+"tr": "akılda kalıcı",
+"es": "pegadizo",
+"pt": "chiclete (fácil de lembrar)",
+"de": "eingängig",
+"ru": "запоминающийся (мотив)",
+"uk": "прилипливий"
+},
+"d": {
+"tr": "Kolayca hatırlanan.",
+"es": "Fácil de recordar.",
+"pt": "Fácil de lembrar.",
+"de": "Leicht zu merken.",
+"ru": "Легко запоминается.",
+"uk": "Легко запам'ятовується."
+},
+"e": "🎶",
+"c": "describing"
+},
+{
+"id": "b2-catering",
+"w": "catering",
+"ipa": "ˈkeɪ.tər.ɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Providing food for events.",
+"ex": "Who is doing the catering for the wedding?",
+"m": {
+"tr": "yemek hizmeti (catering)",
+"es": "catering",
+"pt": "catering",
+"de": "Catering",
+"ru": "кейтеринг",
+"uk": "кейтеринг"
+},
+"d": {
+"tr": "Etkinlikler için yemek sağlama.",
+"es": "Servicio de comida para eventos.",
+"pt": "Serviço de comida para eventos.",
+"de": "Essen für Veranstaltungen.",
+"ru": "Обслуживание едой событий.",
+"uk": "Обслуговування їжею подій."
+},
+"e": "🍱",
+"c": "work"
+},
+{
+"id": "b2-cease",
+"w": "cease",
+"ipa": "sis",
+"pos": "v",
+"lvl": "B2",
+"def": "To stop.",
+"ex": "The company ceased trading.",
+"m": {
+"tr": "sona ermek, durdurmak",
+"es": "cesar",
+"pt": "cessar",
+"de": "aufhören (beenden)",
+"ru": "прекращать",
+"uk": "припиняти"
+},
+"d": {
+"tr": "Durmak.",
+"es": "Dejar de hacer.",
+"pt": "Deixar de fazer.",
+"de": "Zum Ende kommen.",
+"ru": "Переставать.",
+"uk": "Переставати."
+},
+"e": "⏹️",
+"c": "work"
+},
+{
+"id": "b2-cemetery",
+"w": "cemetery",
+"ipa": "ˈsɛm.ə.tɛr.i",
+"pos": "n",
+"lvl": "B2",
+"def": "A place where dead people are buried.",
+"ex": "The cemetery is outside town.",
+"m": {
+"tr": "mezarlık",
+"es": "cementerio",
+"pt": "cemitério",
+"de": "Friedhof",
+"ru": "кладбище",
+"uk": "кладовище"
+},
+"d": {
+"tr": "Ölülerin gömüldüğü yer.",
+"es": "Lugar donde se entierra a los muertos.",
+"pt": "Lugar onde se enterram os mortos.",
+"de": "Ort der Gräber.",
+"ru": "Место захоронений.",
+"uk": "Місце поховань."
+},
+"e": "🪦",
+"c": "townServices"
+},
+{
+"id": "b2-chaotic",
+"w": "chaotic",
+"ipa": "keɪˈɑt.ɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "In complete disorder.",
+"ex": "The traffic was chaotic.",
+"m": {
+"tr": "kaotik",
+"es": "caótico",
+"pt": "caótico",
+"de": "chaotisch",
+"ru": "хаотичный",
+"uk": "хаотичний"
+},
+"d": {
+"tr": "Tamamen düzensiz.",
+"es": "Sin ningún orden.",
+"pt": "Sem nenhuma ordem.",
+"de": "Völlig ungeordnet.",
+"ru": "Полностью беспорядочный.",
+"uk": "Повністю безладний."
+},
+"e": "🌪️",
+"c": "problems"
+},
+{
+"id": "b2-chip",
+"w": "chip",
+"ipa": "tʃɪp",
+"pos": "n",
+"lvl": "B2",
+"def": "A small piece, or a computer part.",
+"ex": "The phone has a new chip.",
+"m": {
+"tr": "çip, parça",
+"es": "chip, trozo",
+"pt": "chip, lasca",
+"de": "Chip, Splitter",
+"ru": "чип, осколок",
+"uk": "чип, уламок"
+},
+"d": {
+"tr": "Küçük parça ya da bilgisayar parçası.",
+"es": "Trozo pequeño o pieza electrónica.",
+"pt": "Bocado pequeno ou peça eletrónica.",
+"de": "Kleines Stück oder Computerteil.",
+"ru": "Кусочек или микросхема.",
+"uk": "Шматочок або мікросхема."
+},
+"e": "💾",
+"c": "work"
+},
+{
+"id": "b2-chop",
+"w": "chop",
+"ipa": "tʃɑp",
+"pos": "v",
+"lvl": "B2",
+"def": "To cut into pieces.",
+"ex": "Chop the onions.",
+"m": {
+"tr": "doğramak",
+"es": "picar",
+"pt": "picar (cortar)",
+"de": "hacken, kleinschneiden",
+"ru": "рубить, нарезать",
+"uk": "рубати, нарізати"
+},
+"d": {
+"tr": "Parçalara kesmek.",
+"es": "Cortar en trozos.",
+"pt": "Cortar em bocados.",
+"de": "In Stücke schneiden.",
+"ru": "Резать на куски.",
+"uk": "Різати на шматки."
+},
+"e": "🔪",
+"c": "work"
+},
+{
+"id": "b2-chunk",
+"w": "chunk",
+"ipa": "tʃʌŋk",
+"pos": "n",
+"lvl": "B2",
+"def": "A thick piece.",
+"ex": "Cut the meat into chunks.",
+"m": {
+"tr": "iri parça",
+"es": "trozo grande",
+"pt": "pedaço grosso",
+"de": "Brocken",
+"ru": "кусок (крупный)",
+"uk": "шматок (великий)"
+},
+"d": {
+"tr": "Kalın parça.",
+"es": "Trozo grueso.",
+"pt": "Bocado grosso.",
+"de": "Dickes Stück.",
+"ru": "Толстый ломоть.",
+"uk": "Товстий шмат."
+},
+"e": "🧀",
+"c": "describing"
+},
+{
+"id": "b2-circuit",
+"w": "circuit",
+"ipa": "ˈsɜr.kɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "A path for electricity, or a race track.",
+"ex": "The circuit is broken.",
+"m": {
+"tr": "devre, pist",
+"es": "circuito",
+"pt": "circuito",
+"de": "Stromkreis, Rennstrecke",
+"ru": "цепь, трасса",
+"uk": "коло (електричне), траса"
+},
+"d": {
+"tr": "Elektrik yolu ya da yarış pisti.",
+"es": "Camino de la corriente o pista.",
+"pt": "Caminho da corrente ou pista.",
+"de": "Stromweg oder Rennbahn.",
+"ru": "Путь тока или гоночный трек.",
+"uk": "Шлях струму або гоночний трек."
+},
+"e": "⚡",
+"c": "college"
+},
+{
+"id": "b2-circumstance",
+"w": "circumstance",
+"ipa": "ˈsɜr.kəm.stæns",
+"pos": "n",
+"lvl": "B2",
+"def": "A fact or situation.",
+"ex": "Under the circumstances, it's fine.",
+"m": {
+"tr": "koşul, durum",
+"es": "circunstancia",
+"pt": "circunstância",
+"de": "Umstand",
+"ru": "обстоятельство",
+"uk": "обставина"
+},
+"d": {
+"tr": "Bir gerçek ya da durum.",
+"es": "Hecho o situación.",
+"pt": "Facto ou situação.",
+"de": "Tatsache oder Lage.",
+"ru": "Условие, ситуация.",
+"uk": "Умова, ситуація."
+},
+"e": "🧩",
+"c": "thinking"
+},
+{
+"id": "b2-clap",
+"w": "clap",
+"ipa": "klæp",
+"pos": "v",
+"lvl": "B2",
+"def": "To hit your hands together.",
+"ex": "Everyone clapped at the end.",
+"m": {
+"tr": "alkışlamak",
+"es": "aplaudir",
+"pt": "bater palmas",
+"de": "klatschen",
+"ru": "хлопать (в ладоши)",
+"uk": "плескати"
+},
+"d": {
+"tr": "Ellerini birbirine vurmak.",
+"es": "Juntar las manos con fuerza.",
+"pt": "Bater as mãos uma na outra.",
+"de": "Hände zusammenschlagen.",
+"ru": "Ударять ладонями.",
+"uk": "Ударяти долонями."
+},
+"e": "👏",
+"c": "people"
+},
+{
+"id": "b2-classic",
+"w": "classic",
+"ipa": "ˈklæs.ɪk",
+"pos": "adj",
+"lvl": "B2",
+"def": "Very good and popular for a long time.",
+"ex": "It's a classic film.",
+"m": {
+"tr": "klasik (değerli)",
+"es": "clásico (de culto)",
+"pt": "clássico (de referência)",
+"de": "zeitlos (Klassiker)",
+"ru": "классика (культовый)",
+"uk": "культовий"
+},
+"d": {
+"tr": "Uzun süredir çok iyi ve popüler.",
+"es": "Bueno y popular desde hace mucho.",
+"pt": "Bom e popular há muito tempo.",
+"de": "Seit Langem gut und beliebt.",
+"ru": "Давно любимый и хороший.",
+"uk": "Здавна улюблений і добрий."
+},
+"e": "🎞️",
+"c": "describing"
+},
+{
+"id": "b2-classification",
+"w": "classification",
+"ipa": "ˌklæs.ə.fɪˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Putting things into groups.",
+"ex": "The classification of animals is complex.",
+"m": {
+"tr": "sınıflandırma",
+"es": "clasificación",
+"pt": "classificação",
+"de": "Einteilung",
+"ru": "классификация",
+"uk": "класифікація"
+},
+"d": {
+"tr": "Şeyleri gruplara ayırma.",
+"es": "Ordenar cosas en grupos.",
+"pt": "Ordenar coisas em grupos.",
+"de": "Einordnen in Gruppen.",
+"ru": "Распределение по группам.",
+"uk": "Розподіл за групами."
+},
+"e": "🗂️",
+"c": "college"
+},
+{
+"id": "b2-climate-change",
+"w": "climate change",
+"ipa": "ˈklaɪ.mət ˌtʃeɪndʒ",
+"pos": "n",
+"lvl": "B2",
+"def": "Changes in the Earth's weather because of humans.",
+"ex": "Climate change is a global problem.",
+"m": {
+"tr": "iklim değişikliği",
+"es": "cambio climático",
+"pt": "mudança climática",
+"de": "Klimawandel",
+"ru": "изменение климата",
+"uk": "зміна клімату"
+},
+"d": {
+"tr": "İnsanlar yüzünden Dünya'nın iklimindeki değişim.",
+"es": "Cambio del clima por la acción humana.",
+"pt": "Mudança do clima pela ação humana.",
+"de": "Wetterwandel durch Menschen.",
+"ru": "Сдвиги климата из-за людей.",
+"uk": "Зсуви клімату через людей."
+},
+"e": "🌡️",
+"c": "problems"
+},
+{
+"id": "b2-closure",
+"w": "closure",
+"ipa": "ˈkloʊ.ʒər",
+"pos": "n",
+"lvl": "B2",
+"def": "When a place closes.",
+"ex": "The road closure caused traffic.",
+"m": {
+"tr": "kapanma",
+"es": "cierre",
+"pt": "encerramento",
+"de": "Schließung",
+"ru": "закрытие",
+"uk": "закриття"
+},
+"d": {
+"tr": "Bir yerin kapanması.",
+"es": "Cuando un sitio cierra.",
+"pt": "Quando um sítio fecha.",
+"de": "Wenn etwas schließt.",
+"ru": "Прекращение работы места.",
+"uk": "Припинення роботи місця."
+},
+"e": "🚧",
+"c": "townServices"
+},
+{
+"id": "b2-clothing",
+"w": "clothing",
+"ipa": "ˈkloʊ.ðɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "Clothes.",
+"ex": "Wear warm clothing.",
+"m": {
+"tr": "giyim",
+"es": "ropa (prendas)",
+"pt": "vestuário",
+"de": "Kleidung (Bekleidung)",
+"ru": "одежда (облачение)",
+"uk": "убрання"
+},
+"d": {
+"tr": "Kıyafetler.",
+"es": "Prendas de vestir.",
+"pt": "Peças de roupa.",
+"de": "Kleidungsstücke.",
+"ru": "Предметы одежды.",
+"uk": "Предмети одягу."
+},
+"e": "👕",
+"c": "describing"
+},
+{
+"id": "b2-clumsy",
+"w": "clumsy",
+"ipa": "ˈklʌm.zi",
+"pos": "adj",
+"lvl": "B2",
+"def": "Often dropping or breaking things.",
+"ex": "I'm so clumsy today!",
+"m": {
+"tr": "sakar",
+"es": "torpe",
+"pt": "desajeitado",
+"de": "ungeschickt",
+"ru": "неуклюжий",
+"uk": "незграбний (невправний)"
+},
+"d": {
+"tr": "Sık sık bir şeyler düşüren.",
+"es": "Que tira y rompe cosas.",
+"pt": "Que deixa cair e parte coisas.",
+"de": "Lässt oft Dinge fallen.",
+"ru": "Часто роняющий вещи.",
+"uk": "Що часто впускає речі."
+},
+"e": "🙃",
+"c": "people"
+},
+{
+"id": "b2-coalition",
+"w": "coalition",
+"ipa": "ˌkoʊ.əˈlɪʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "A group of parties or countries working together.",
+"ex": "The coalition won the vote.",
+"m": {
+"tr": "koalisyon",
+"es": "coalición",
+"pt": "coligação",
+"de": "Koalition",
+"ru": "коалиция",
+"uk": "коаліція"
+},
+"d": {
+"tr": "Birlikte çalışan partiler ya da ülkeler.",
+"es": "Unión de partidos o países.",
+"pt": "União de partidos ou países.",
+"de": "Bündnis von Parteien.",
+"ru": "Союз партий или стран.",
+"uk": "Союз партій чи країн."
+},
+"e": "🤝",
+"c": "townServices"
+},
+{
+"id": "b2-coarse",
+"w": "coarse",
+"ipa": "kɔrs",
+"pos": "adj",
+"lvl": "B2",
+"def": "Rough, not smooth.",
+"ex": "This cloth is coarse.",
+"m": {
+"tr": "kaba, pürüzlü",
+"es": "áspero, grueso",
+"pt": "áspero, grosseiro",
+"de": "grob",
+"ru": "грубый (на ощупь)",
+"uk": "грубий (на дотик)"
+},
+"d": {
+"tr": "Pürüzlü, düzgün olmayan.",
+"es": "Áspero al tocar.",
+"pt": "Áspero ao tocar.",
+"de": "Rau beim Anfassen.",
+"ru": "Шершавый на ощупь.",
+"uk": "Шорсткий на дотик."
+},
+"e": "🪨",
+"c": "describing"
+},
+{
+"id": "b2-coastline",
+"w": "coastline",
+"ipa": "ˈkoʊst.laɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "The edge of the land next to the sea.",
+"ex": "Türkiye has a long coastline.",
+"m": {
+"tr": "kıyı şeridi",
+"es": "litoral",
+"pt": "litoral",
+"de": "Küstenlinie",
+"ru": "береговая линия",
+"uk": "берегова лінія"
+},
+"d": {
+"tr": "Denizin yanındaki karanın kenarı.",
+"es": "Borde de tierra junto al mar.",
+"pt": "Borda de terra junto ao mar.",
+"de": "Rand des Landes am Meer.",
+"ru": "Край суши у моря.",
+"uk": "Край суходолу біля моря."
+},
+"e": "🏖️",
+"c": "townServices"
+},
+{
+"id": "b2-cocktail",
+"w": "cocktail",
+"ipa": "ˈkɑk.teɪl",
+"pos": "n",
+"lvl": "B2",
+"def": "A mixed drink.",
+"ex": "We had cocktails on the beach.",
+"m": {
+"tr": "kokteyl",
+"es": "cóctel",
+"pt": "coquetel",
+"de": "Cocktail",
+"ru": "коктейль",
+"uk": "коктейль"
+},
+"d": {
+"tr": "Karışık içecek.",
+"es": "Bebida mezclada.",
+"pt": "Bebida misturada.",
+"de": "Gemischtes Getränk.",
+"ru": "Смешанный напиток.",
+"uk": "Змішаний напій."
+},
+"e": "🍹",
+"c": "people"
+},
+{
+"id": "b2-coconut",
+"w": "coconut",
+"ipa": "ˈkoʊ.kə.nʌt",
+"pos": "n",
+"lvl": "B2",
+"def": "A large nut with white food and juice inside.",
+"ex": "I love coconut water.",
+"m": {
+"tr": "hindistancevizi",
+"es": "coco",
+"pt": "coco",
+"de": "Kokosnuss",
+"ru": "кокос",
+"uk": "кокос"
+},
+"d": {
+"tr": "İçinde beyaz yiyecek ve su olan büyük ceviz.",
+"es": "Fruto grande con pulpa blanca.",
+"pt": "Fruto grande com polpa branca.",
+"de": "Große Nuss mit weißem Fleisch.",
+"ru": "Крупный орех с белой мякотью.",
+"uk": "Великий горіх із білою м'якоттю."
+},
+"e": "🥥",
+"c": "college"
+},
+{
+"id": "b2-coincide",
+"w": "coincide",
+"ipa": "ˌkoʊ.ɪnˈsaɪd",
+"pos": "v",
+"lvl": "B2",
+"def": "To happen at the same time.",
+"ex": "My birthday coincides with a holiday.",
+"m": {
+"tr": "denk gelmek",
+"es": "coincidir",
+"pt": "coincidir",
+"de": "zusammenfallen",
+"ru": "совпадать",
+"uk": "збігатися"
+},
+"d": {
+"tr": "Aynı zamanda olmak.",
+"es": "Pasar al mismo tiempo.",
+"pt": "Acontecer ao mesmo tempo.",
+"de": "Gleichzeitig passieren.",
+"ru": "Происходить одновременно.",
+"uk": "Відбуватися одночасно."
+},
+"e": "📅",
+"c": "time"
+},
+{
+"id": "b2-coincidence",
+"w": "coincidence",
+"ipa": "koʊˈɪn.sɪ.dəns",
+"pos": "n",
+"lvl": "B2",
+"def": "When two things happen together by chance.",
+"ex": "What a coincidence!",
+"m": {
+"tr": "tesadüf",
+"es": "coincidencia",
+"pt": "coincidência",
+"de": "Zufall",
+"ru": "совпадение",
+"uk": "збіг"
+},
+"d": {
+"tr": "İki şeyin tesadüfen birlikte olması.",
+"es": "Cuando dos cosas pasan juntas por azar.",
+"pt": "Quando duas coisas acontecem por acaso.",
+"de": "Wenn zwei Dinge zufällig passieren.",
+"ru": "Случайное совпадение.",
+"uk": "Випадковий збіг."
+},
+"e": "🎲",
+"c": "thinking"
+},
+{
+"id": "b2-collector",
+"w": "collector",
+"ipa": "kəˈlɛk.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who collects things.",
+"ex": "He is a stamp collector.",
+"m": {
+"tr": "koleksiyoncu",
+"es": "coleccionista",
+"pt": "colecionador",
+"de": "Sammler",
+"ru": "коллекционер",
+"uk": "колекціонер"
+},
+"d": {
+"tr": "Bir şeyler biriktiren kişi.",
+"es": "Persona que colecciona cosas.",
+"pt": "Pessoa que coleciona coisas.",
+"de": "Wer Dinge sammelt.",
+"ru": "Тот, кто собирает вещи.",
+"uk": "Той, хто збирає речі."
+},
+"e": "🗃️",
+"c": "people"
+},
+{
+"id": "b2-collocation",
+"w": "collocation",
+"ipa": "ˌkɑl.əˈkeɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Words that are often used together, like \"make a decision\".",
+"ex": "\"Heavy rain\" is a collocation.",
+"m": {
+"tr": "eşdizim",
+"es": "colocación",
+"pt": "colocação",
+"de": "Kollokation",
+"ru": "сочетание слов",
+"uk": "колокація"
+},
+"d": {
+"tr": "\"Make a decision\" gibi sık birlikte kullanılan kelimeler.",
+"es": "Palabras que suelen ir juntas.",
+"pt": "Palavras que costumam andar juntas.",
+"de": "Wörter, die oft zusammen stehen.",
+"ru": "Слова, часто идущие вместе.",
+"uk": "Слова, що часто йдуть разом."
+},
+"e": "🔗",
+"c": "college"
+},
+{
+"id": "b2-colon",
+"w": "colon",
+"ipa": "ˈkoʊ.lən",
+"pos": "n",
+"lvl": "B2",
+"def": "The mark : in writing.",
+"ex": "Use a colon before a list.",
+"m": {
+"tr": "iki nokta üst üste",
+"es": "dos puntos",
+"pt": "dois-pontos",
+"de": "Doppelpunkt",
+"ru": "двоеточие",
+"uk": "двокрапка"
+},
+"d": {
+"tr": "Yazıdaki : işareti.",
+"es": "El signo : de la escritura.",
+"pt": "O sinal : da escrita.",
+"de": "Das Zeichen :.",
+"ru": "Знак : на письме.",
+"uk": "Знак : на письмі."
+},
+"e": "✏️",
+"c": "college"
+},
+{
+"id": "b2-colorful",
+"w": "colorful",
+"ipa": "ˈkʌl.ər.fəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "With many bright colors.",
+"ex": "She wears colorful clothes.",
+"m": {
+"tr": "renkli",
+"es": "colorido",
+"pt": "colorido",
+"de": "bunt",
+"ru": "красочный",
+"uk": "барвистий"
+},
+"d": {
+"tr": "Birçok parlak rengi olan.",
+"es": "Con muchos colores vivos.",
+"pt": "Com muitas cores vivas.",
+"de": "Mit vielen Farben.",
+"ru": "Яркий, многоцветный.",
+"uk": "Яскравий, різнобарвний."
+},
+"e": "🌈",
+"c": "describing"
+},
+{
+"id": "b2-commerce",
+"w": "commerce",
+"ipa": "ˈkɑm.ɜrs",
+"pos": "n",
+"lvl": "B2",
+"def": "Buying and selling.",
+"ex": "E-commerce is growing fast.",
+"m": {
+"tr": "ticaret",
+"es": "comercio",
+"pt": "comércio",
+"de": "Handel",
+"ru": "торговля",
+"uk": "торгівля"
+},
+"d": {
+"tr": "Alım satım.",
+"es": "Compra y venta.",
+"pt": "Compra e venda.",
+"de": "Kaufen und Verkaufen.",
+"ru": "Купля и продажа.",
+"uk": "Купівля й продаж."
+},
+"e": "🛒",
+"c": "work"
+},
+{
+"id": "b2-commemorate",
+"w": "commemorate",
+"ipa": "kəˈmɛm.ə.reɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To remember an important event in a special way.",
+"ex": "We commemorate the day every year.",
+"m": {
+"tr": "anmak",
+"es": "conmemorar",
+"pt": "comemorar (homenagear)",
+"de": "gedenken",
+"ru": "чтить память",
+"uk": "вшановувати"
+},
+"d": {
+"tr": "Önemli bir olayı özel şekilde hatırlamak.",
+"es": "Recordar un hecho de forma especial.",
+"pt": "Lembrar um facto de forma especial.",
+"de": "An ein Ereignis feierlich erinnern.",
+"ru": "Отмечать память события.",
+"uk": "Відзначати пам'ять події."
+},
+"e": "🕯️",
+"c": "people"
+},
+{
+"id": "b2-communicative",
+"w": "communicative",
+"ipa": "kəˈmju.nɪ.keɪ.tɪv",
+"pos": "adj",
+"lvl": "B2",
+"def": "Willing to talk and share.",
+"ex": "She is very communicative.",
+"m": {
+"tr": "iletişime açık",
+"es": "comunicativo",
+"pt": "comunicativo",
+"de": "kommunikativ",
+"ru": "контактный (разговорчивый)",
+"uk": "комунікабельний"
+},
+"d": {
+"tr": "Konuşmaya ve paylaşmaya istekli.",
+"es": "Que habla y comparte con gusto.",
+"pt": "Que fala e partilha com gosto.",
+"de": "Redet und teilt gern.",
+"ru": "Охотно общающийся.",
+"uk": "Що охоче спілкується."
+},
+"e": "🗣️",
+"c": "communication"
+},
+{
+"id": "b2-compassion",
+"w": "compassion",
+"ipa": "kəmˈpæʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Caring about others who suffer.",
+"ex": "She showed great compassion.",
+"m": {
+"tr": "merhamet",
+"es": "compasión (empatía)",
+"pt": "compaixão (empatia)",
+"de": "Mitgefühl (Erbarmen)",
+"ru": "сострадание",
+"uk": "співчуття (милосердя)"
+},
+"d": {
+"tr": "Acı çekenleri önemseme.",
+"es": "Preocuparse por quien sufre.",
+"pt": "Importar-se com quem sofre.",
+"de": "Anteilnahme am Leid.",
+"ru": "Участие к страдающим.",
+"uk": "Участь до страждущих."
+},
+"e": "💞",
+"c": "feelings"
+},
+{
+"id": "b2-compatible",
+"w": "compatible",
+"ipa": "kəmˈpæt.ə.bəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Able to work together.",
+"ex": "Is this app compatible with my phone?",
+"m": {
+"tr": "uyumlu",
+"es": "compatible",
+"pt": "compatível",
+"de": "kompatibel",
+"ru": "совместимый",
+"uk": "сумісний"
+},
+"d": {
+"tr": "Birlikte çalışabilen.",
+"es": "Que funcionan juntos.",
+"pt": "Que funcionam juntos.",
+"de": "Funktioniert zusammen.",
+"ru": "Работающий вместе.",
+"uk": "Що працює разом."
+},
+"e": "🔌",
+"c": "support"
+},
+{
+"id": "b2-compensate",
+"w": "compensate",
+"ipa": "ˈkɑm.pən.seɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To pay someone for loss or damage.",
+"ex": "They will compensate you for the delay.",
+"m": {
+"tr": "tazmin etmek",
+"es": "compensar",
+"pt": "compensar",
+"de": "entschädigen",
+"ru": "компенсировать",
+"uk": "компенсувати"
+},
+"d": {
+"tr": "Kayıp ya da hasar için birine ödemek.",
+"es": "Pagar por una pérdida o daño.",
+"pt": "Pagar por uma perda ou dano.",
+"de": "Für Schaden bezahlen.",
+"ru": "Возмещать ущерб.",
+"uk": "Відшкодовувати збиток."
+},
+"e": "💰",
+"c": "bills"
+},
+{
+"id": "b2-compensation",
+"w": "compensation",
+"ipa": "ˌkɑm.pənˈseɪ.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Money paid for loss or damage.",
+"ex": "He got compensation for the accident.",
+"m": {
+"tr": "tazminat",
+"es": "indemnización",
+"pt": "indenização",
+"de": "Entschädigung",
+"ru": "компенсация",
+"uk": "компенсація"
+},
+"d": {
+"tr": "Kayıp ya da hasar için ödenen para.",
+"es": "Dinero por una pérdida o daño.",
+"pt": "Dinheiro por uma perda ou dano.",
+"de": "Geld für Schaden.",
+"ru": "Деньги за ущерб.",
+"uk": "Гроші за збиток."
+},
+"e": "💵",
+"c": "bills"
+},
+{
+"id": "b2-competent",
+"w": "competent",
+"ipa": "ˈkɑm.pə.tənt",
+"pos": "adj",
+"lvl": "B2",
+"def": "Able to do something well enough.",
+"ex": "He is a competent driver.",
+"m": {
+"tr": "yetkin",
+"es": "competente",
+"pt": "competente",
+"de": "kompetent",
+"ru": "компетентный",
+"uk": "компетентний"
+},
+"d": {
+"tr": "Bir şeyi yeterince iyi yapabilen.",
+"es": "Que sabe hacer algo bien.",
+"pt": "Que sabe fazer algo bem.",
+"de": "Kann etwas gut genug.",
+"ru": "Умеющий делать дело.",
+"uk": "Що вміє робити справу."
+},
+"e": "👍",
+"c": "work"
+},
+{
+"id": "b2-compile",
+"w": "compile",
+"ipa": "kəmˈpaɪl",
+"pos": "v",
+"lvl": "B2",
+"def": "To collect information into a list or book.",
+"ex": "We compiled a list of names.",
+"m": {
+"tr": "derlemek",
+"es": "recopilar",
+"pt": "compilar",
+"de": "zusammenstellen",
+"ru": "составлять (сборник)",
+"uk": "укладати (збірку)"
+},
+"d": {
+"tr": "Bilgileri bir listeye toplamak.",
+"es": "Reunir información en una lista.",
+"pt": "Reunir informação numa lista.",
+"de": "Infos sammeln und ordnen.",
+"ru": "Собирать данные в перечень.",
+"uk": "Збирати дані в перелік."
+},
+"e": "📋",
+"c": "work"
+},
+{
+"id": "b2-completion",
+"w": "completion",
+"ipa": "kəmˈpli.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Finishing something.",
+"ex": "The building is near completion.",
+"m": {
+"tr": "tamamlanma",
+"es": "finalización",
+"pt": "término (de obra)",
+"de": "Fertigstellung",
+"ru": "завершение",
+"uk": "завершення"
+},
+"d": {
+"tr": "Bir şeyi bitirme.",
+"es": "Hecho de terminar algo.",
+"pt": "Facto de terminar algo.",
+"de": "Das Fertigstellen.",
+"ru": "Окончание работы.",
+"uk": "Закінчення роботи."
+},
+"e": "🏁",
+"c": "work"
+},
+{
+"id": "b2-complexity",
+"w": "complexity",
+"ipa": "kəmˈplɛk.sə.ti",
+"pos": "n",
+"lvl": "B2",
+"def": "Being complicated.",
+"ex": "The complexity of the problem surprised us.",
+"m": {
+"tr": "karmaşıklık",
+"es": "complejidad",
+"pt": "complexidade",
+"de": "Komplexität",
+"ru": "сложность",
+"uk": "складність"
+},
+"d": {
+"tr": "Karmaşık olma.",
+"es": "Cualidad de ser complicado.",
+"pt": "Qualidade de ser complicado.",
+"de": "Das Kompliziertsein.",
+"ru": "Запутанность.",
+"uk": "Заплутаність."
+},
+"e": "🧩",
+"c": "thinking"
+},
+{
+"id": "b2-component",
+"w": "component",
+"ipa": "kəmˈpoʊ.nənt",
+"pos": "n",
+"lvl": "B2",
+"def": "One of the parts of something.",
+"ex": "The machine has many components.",
+"m": {
+"tr": "bileşen",
+"es": "componente",
+"pt": "componente",
+"de": "Bestandteil",
+"ru": "компонент",
+"uk": "компонент"
+},
+"d": {
+"tr": "Bir şeyin parçalarından biri.",
+"es": "Una de las partes de algo.",
+"pt": "Uma das partes de algo.",
+"de": "Einzelteil.",
+"ru": "Составная часть.",
+"uk": "Складник."
+},
+"e": "⚙️",
+"c": "work"
+},
+{
+"id": "b2-comprehension",
+"w": "comprehension",
+"ipa": "ˌkɑm.prɪˈhɛn.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Understanding.",
+"ex": "We did a reading comprehension test.",
+"m": {
+"tr": "anlama",
+"es": "comprensión (lectora)",
+"pt": "compreensão",
+"de": "Verständnis",
+"ru": "понимание (текста)",
+"uk": "розуміння (тексту)"
+},
+"d": {
+"tr": "Okunan ya da duyulanı kavrama.",
+"es": "Entendimiento.",
+"pt": "Entendimento.",
+"de": "Das Verstehen.",
+"ru": "Постижение смысла.",
+"uk": "Осягнення змісту."
+},
+"e": "📖",
+"c": "college"
+},
+{
+"id": "b2-compulsory",
+"w": "compulsory",
+"ipa": "kəmˈpʌl.sə.ri",
+"pos": "adj",
+"lvl": "B2",
+"def": "Something you must do.",
+"ex": "English is compulsory at school.",
+"m": {
+"tr": "zorunlu",
+"es": "obligatorio",
+"pt": "obrigatório",
+"de": "Pflicht-",
+"ru": "обязательный",
+"uk": "обов'язковий"
+},
+"d": {
+"tr": "Yapmak zorunda olduğun.",
+"es": "Que hay que hacer sí o sí.",
+"pt": "Que se tem de fazer.",
+"de": "Muss man machen.",
+"ru": "Требуемый в обязательном порядке.",
+"uk": "Що вимагається обов'язково."
+},
+"e": "📌",
+"c": "college"
+},
+{
+"id": "b2-conceal",
+"w": "conceal",
+"ipa": "kənˈsil",
+"pos": "v",
+"lvl": "B2",
+"def": "To hide.",
+"ex": "He concealed the truth.",
+"m": {
+"tr": "gizlemek",
+"es": "ocultar",
+"pt": "ocultar",
+"de": "verbergen",
+"ru": "скрывать",
+"uk": "приховувати"
+},
+"d": {
+"tr": "Saklamak.",
+"es": "Mantener oculto.",
+"pt": "Manter escondido.",
+"de": "Verheimlichen.",
+"ru": "Утаивать.",
+"uk": "Утаювати."
+},
+"e": "🙈",
+"c": "problems"
+},
+{
+"id": "b2-concerning",
+"w": "concerning",
+"ipa": "kənˈsɜr.nɪŋ",
+"pos": "prep",
+"lvl": "B2",
+"def": "About.",
+"ex": "I have a question concerning my order.",
+"m": {
+"tr": "hakkında (resmi)",
+"es": "en cuanto a",
+"pt": "quanto a",
+"de": "betreffend",
+"ru": "по поводу",
+"uk": "з приводу"
+},
+"d": {
+"tr": "Bir konuda.",
+"es": "Acerca de un tema.",
+"pt": "Acerca de um tema.",
+"de": "Zu einem Thema.",
+"ru": "Касаемо темы.",
+"uk": "Що торкається теми."
+},
+"e": "📧",
+"c": "communication"
+},
+{
+"id": "b2-concrete",
+"w": "concrete",
+"ipa": "ˈkɑn.krit",
+"pos": "n",
+"lvl": "B2",
+"def": "A hard building material, or real and certain.",
+"ex": "The wall is made of concrete.",
+"m": {
+"tr": "beton, somut",
+"es": "hormigón, concreto",
+"pt": "betão, concreto",
+"de": "Beton, konkret",
+"ru": "бетон, конкретный",
+"uk": "бетон, конкретний"
+},
+"d": {
+"tr": "Sert yapı malzemesi ya da somut.",
+"es": "Material de construcción duro.",
+"pt": "Material de construção duro.",
+"de": "Harter Baustoff.",
+"ru": "Твёрдый стройматериал.",
+"uk": "Твердий будматеріал."
+},
+"e": "🏗️",
+"c": "work"
+},
+{
+"id": "b2-condemn",
+"w": "condemn",
+"ipa": "kənˈdɛm",
+"pos": "v",
+"lvl": "B2",
+"def": "To say strongly that something is wrong.",
+"ex": "Everyone condemned the attack.",
+"m": {
+"tr": "kınamak",
+"es": "condenar",
+"pt": "condenar",
+"de": "verurteilen",
+"ru": "осуждать",
+"uk": "засуджувати"
+},
+"d": {
+"tr": "Bir şeyin yanlış olduğunu güçlüce söylemek.",
+"es": "Decir con fuerza que algo está mal.",
+"pt": "Dizer com força que algo está mal.",
+"de": "Etwas scharf missbilligen.",
+"ru": "Резко не одобрять.",
+"uk": "Різко не схвалювати."
+},
+"e": "👎",
+"c": "problems"
+},
+{
+"id": "b2-conference",
+"w": "conference",
+"ipa": "ˈkɑn.fər.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "A large formal meeting.",
+"ex": "She spoke at a conference.",
+"m": {
+"tr": "konferans",
+"es": "conferencia",
+"pt": "conferência",
+"de": "Konferenz",
+"ru": "конференция",
+"uk": "конференція"
+},
+"d": {
+"tr": "Büyük resmi toplantı.",
+"es": "Reunión formal grande.",
+"pt": "Reunião formal grande.",
+"de": "Große Tagung.",
+"ru": "Большое официальное собрание.",
+"uk": "Великі офіційні збори."
+},
+"e": "🎤",
+"c": "work"
+},
+{
+"id": "b2-confess",
+"w": "confess",
+"ipa": "kənˈfɛs",
+"pos": "v",
+"lvl": "B2",
+"def": "To admit you did something wrong.",
+"ex": "He confessed to breaking the window.",
+"m": {
+"tr": "itiraf etmek",
+"es": "confesar",
+"pt": "confessar",
+"de": "gestehen",
+"ru": "признаваться",
+"uk": "зізнаватися"
+},
+"d": {
+"tr": "Yanlış yaptığını kabul etmek.",
+"es": "Admitir que hiciste algo mal.",
+"pt": "Admitir que fizeste algo mal.",
+"de": "Schuld zugeben.",
+"ru": "Признавать вину.",
+"uk": "Визнавати провину."
+},
+"e": "🙊",
+"c": "communication"
+},
+{
+"id": "b2-confession",
+"w": "confession",
+"ipa": "kənˈfɛʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Saying you did something wrong.",
+"ex": "I have a confession to make.",
+"m": {
+"tr": "itiraf",
+"es": "confesión",
+"pt": "confissão",
+"de": "Geständnis",
+"ru": "признание",
+"uk": "зізнання"
+},
+"d": {
+"tr": "Yanlış yaptığını söyleme.",
+"es": "Decir que hiciste algo mal.",
+"pt": "Dizer que fizeste algo mal.",
+"de": "Zugeben einer Schuld.",
+"ru": "Признание вины.",
+"uk": "Визнання провини."
+},
+"e": "🗣️",
+"c": "communication"
+},
+{
+"id": "b2-confront",
+"w": "confront",
+"ipa": "kənˈfrʌnt",
+"pos": "v",
+"lvl": "B2",
+"def": "To face a problem or person directly.",
+"ex": "She confronted him about the lie.",
+"m": {
+"tr": "yüzleşmek",
+"es": "enfrentar",
+"pt": "confrontar",
+"de": "konfrontieren",
+"ru": "противостоять, выяснять",
+"uk": "протистояти, з'ясовувати"
+},
+"d": {
+"tr": "Bir sorunla ya da kişiyle doğrudan yüz yüze gelmek.",
+"es": "Hacer frente a algo o alguien.",
+"pt": "Fazer frente a algo ou alguém.",
+"de": "Direkt gegenübertreten.",
+"ru": "Открыто выяснять отношения.",
+"uk": "Відкрито з'ясовувати стосунки."
+},
+"e": "🥊",
+"c": "problems"
+},
+{
+"id": "b2-conjunction",
+"w": "conjunction",
+"ipa": "kənˈdʒʌŋk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "A word like \"and\", \"but\" or \"because\".",
+"ex": "\"But\" is a conjunction.",
+"m": {
+"tr": "bağlaç",
+"es": "conjunción",
+"pt": "conjunção",
+"de": "Konjunktion",
+"ru": "союз (грамм.)",
+"uk": "сполучник"
+},
+"d": {
+"tr": "\"And\", \"but\" gibi kelime.",
+"es": "Palabra como \"and\" o \"but\".",
+"pt": "Palavra como \"and\" ou \"but\".",
+"de": "Wort wie „und\".",
+"ru": "Слово вроде «и», «но».",
+"uk": "Слово на кшталт «і», «але»."
+},
+"e": "🔗",
+"c": "college"
+},
+{
+"id": "b2-conscience",
+"w": "conscience",
+"ipa": "ˈkɑn.ʃəns",
+"pos": "n",
+"lvl": "B2",
+"def": "The feeling inside that tells you what is right.",
+"ex": "I have a clear conscience.",
+"m": {
+"tr": "vicdan",
+"es": "conciencia (moral)",
+"pt": "consciência (moral)",
+"de": "Gewissen",
+"ru": "совесть",
+"uk": "сумління"
+},
+"d": {
+"tr": "Neyin doğru olduğunu söyleyen iç his.",
+"es": "Voz interior que dice qué está bien.",
+"pt": "Voz interior que diz o que está bem.",
+"de": "Innere Stimme für Richtig und Falsch.",
+"ru": "Внутренний судья поступков.",
+"uk": "Внутрішній суддя вчинків."
+},
+"e": "😇",
+"c": "feelings"
+},
+{
+"id": "b2-consent",
+"w": "consent",
+"ipa": "kənˈsɛnt",
+"pos": "n",
+"lvl": "B2",
+"def": "Permission.",
+"ex": "You need your parents' consent.",
+"m": {
+"tr": "rıza, onay",
+"es": "consentimiento",
+"pt": "consentimento",
+"de": "Zustimmung",
+"ru": "согласие (разрешение)",
+"uk": "згода (дозвіл)"
+},
+"d": {
+"tr": "İzin.",
+"es": "Permiso para algo.",
+"pt": "Permissão para algo.",
+"de": "Erlaubnis.",
+"ru": "Позволение.",
+"uk": "Дозвіл."
+},
+"e": "✍️",
+"c": "bank"
+},
+{
+"id": "b2-consult",
+"w": "consult",
+"ipa": "kənˈsʌlt",
+"pos": "v",
+"lvl": "B2",
+"def": "To ask an expert for advice.",
+"ex": "Consult your doctor first.",
+"m": {
+"tr": "danışmak",
+"es": "consultar",
+"pt": "consultar (um especialista)",
+"de": "konsultieren",
+"ru": "консультироваться",
+"uk": "консультуватися"
+},
+"d": {
+"tr": "Bir uzmana tavsiye sormak.",
+"es": "Pedir consejo a un experto.",
+"pt": "Pedir conselho a um especialista.",
+"de": "Einen Experten fragen.",
+"ru": "Спрашивать совета у специалиста.",
+"uk": "Питати поради у фахівця."
+},
+"e": "🩺",
+"c": "support"
+},
+{
+"id": "b2-consultant",
+"w": "consultant",
+"ipa": "kənˈsʌl.tənt",
+"pos": "n",
+"lvl": "B2",
+"def": "A person paid to give expert advice.",
+"ex": "She works as a business consultant.",
+"m": {
+"tr": "danışman",
+"es": "consultor",
+"pt": "consultor",
+"de": "Berater",
+"ru": "консультант",
+"uk": "консультант"
+},
+"d": {
+"tr": "Uzman tavsiyesi için para alan kişi.",
+"es": "Persona pagada por dar consejos.",
+"pt": "Pessoa paga para dar conselhos.",
+"de": "Bezahlter Berater.",
+"ru": "Специалист, дающий советы за плату.",
+"uk": "Фахівець, що радить за плату."
+},
+"e": "💼",
+"c": "work"
+},
+{
+"id": "b2-contemporary",
+"w": "contemporary",
+"ipa": "kənˈtɛm.pəˌrɛr.i",
+"pos": "adj",
+"lvl": "B2",
+"def": "Modern; of today.",
+"ex": "I like contemporary art.",
+"m": {
+"tr": "çağdaş",
+"es": "contemporáneo",
+"pt": "contemporâneo",
+"de": "zeitgenössisch",
+"ru": "современный (искусство)",
+"uk": "сучасний (мистецтво)"
+},
+"d": {
+"tr": "Modern, bugüne ait.",
+"es": "De la época actual.",
+"pt": "Da época atual.",
+"de": "Aus der Gegenwart.",
+"ru": "Относящийся к нашему времени.",
+"uk": "Що належить до нашого часу."
+},
+"e": "🖼️",
+"c": "describing"
+},
+{
+"id": "b2-contempt",
+"w": "contempt",
+"ipa": "kənˈtɛmpt",
+"pos": "n",
+"lvl": "B2",
+"def": "A feeling that someone is worthless.",
+"ex": "She looked at him with contempt.",
+"m": {
+"tr": "küçümseme, hor görme",
+"es": "desprecio",
+"pt": "desprezo",
+"de": "Verachtung",
+"ru": "презрение",
+"uk": "зневага"
+},
+"d": {
+"tr": "Birinin değersiz olduğu hissi.",
+"es": "Sentir que alguien no vale nada.",
+"pt": "Sentir que alguém não vale nada.",
+"de": "Gefühl, dass jemand wertlos ist.",
+"ru": "Отношение как к ничтожеству.",
+"uk": "Ставлення як до нікчеми."
+},
+"e": "😒",
+"c": "feelings"
+},
+{
+"id": "b2-contradict",
+"w": "contradict",
+"ipa": "ˌkɑn.trəˈdɪkt",
+"pos": "v",
+"lvl": "B2",
+"def": "To say the opposite.",
+"ex": "Don't contradict your boss.",
+"m": {
+"tr": "çelişmek, karşı çıkmak",
+"es": "contradecir",
+"pt": "contradizer",
+"de": "widersprechen",
+"ru": "противоречить",
+"uk": "суперечити"
+},
+"d": {
+"tr": "Tersini söylemek.",
+"es": "Decir lo contrario.",
+"pt": "Dizer o contrário.",
+"de": "Das Gegenteil sagen.",
+"ru": "Говорить обратное.",
+"uk": "Казати протилежне."
+},
+"e": "↔️",
+"c": "communication"
+},
+{
+"id": "b2-contradiction",
+"w": "contradiction",
+"ipa": "ˌkɑn.trəˈdɪk.ʃən",
+"pos": "n",
+"lvl": "B2",
+"def": "Two things that cannot both be true.",
+"ex": "There's a contradiction in his story.",
+"m": {
+"tr": "çelişki",
+"es": "contradicción",
+"pt": "contradição",
+"de": "Widerspruch",
+"ru": "противоречие",
+"uk": "суперечність"
+},
+"d": {
+"tr": "Aynı anda doğru olamayan iki şey.",
+"es": "Dos cosas que no pueden ser ciertas a la vez.",
+"pt": "Duas coisas que não podem ser verdade juntas.",
+"de": "Zwei unvereinbare Aussagen.",
+"ru": "Несовместимые утверждения.",
+"uk": "Несумісні твердження."
+},
+"e": "⚔️",
+"c": "thinking"
+},
+{
+"id": "b2-conventional",
+"w": "conventional",
+"ipa": "kənˈvɛn.ʃə.nəl",
+"pos": "adj",
+"lvl": "B2",
+"def": "Usual and traditional.",
+"ex": "He has very conventional ideas.",
+"m": {
+"tr": "geleneksel (alışılmış)",
+"es": "convencional",
+"pt": "convencional",
+"de": "herkömmlich",
+"ru": "традиционный (общепринятый)",
+"uk": "звичайний (загальноприйнятий)"
+},
+"d": {
+"tr": "Alışılmış ve geleneksel.",
+"es": "Normal y tradicional.",
+"pt": "Normal e tradicional.",
+"de": "Üblich und traditionell.",
+"ru": "Привычный и общепринятый.",
+"uk": "Звичний і загальноприйнятий."
+},
+"e": "📏",
+"c": "describing"
+},
+{
+"id": "b2-convert",
+"w": "convert",
+"ipa": "kənˈvɜrt",
+"pos": "v",
+"lvl": "B2",
+"def": "To change from one form to another.",
+"ex": "Convert dollars to euros.",
+"m": {
+"tr": "dönüştürmek (çevirmek)",
+"es": "convertir",
+"pt": "converter",
+"de": "umrechnen, umwandeln",
+"ru": "переводить, конвертировать",
+"uk": "переводити, конвертувати"
+},
+"d": {
+"tr": "Bir şekilden diğerine çevirmek.",
+"es": "Cambiar de una forma a otra.",
+"pt": "Mudar de uma forma para outra.",
+"de": "Von einer Form in eine andere ändern.",
+"ru": "Переводить из одного вида в другой.",
+"uk": "Переводити з одного виду в інший."
+},
+"e": "🔄",
+"c": "bank"
+},
+{
+"id": "b2-convinced",
+"w": "convinced",
+"ipa": "kənˈvɪnst",
+"pos": "adj",
+"lvl": "B2",
+"def": "Completely sure.",
+"ex": "I'm convinced he's right.",
+"m": {
+"tr": "ikna olmuş",
+"es": "convencido",
+"pt": "convencido",
+"de": "überzeugt",
+"ru": "убеждённый",
+"uk": "переконаний"
+},
+"d": {
+"tr": "Tamamen emin.",
+"es": "Totalmente seguro.",
+"pt": "Totalmente seguro.",
+"de": "Völlig sicher.",
+"ru": "Полностью уверенный.",
+"uk": "Цілком упевнений."
+},
+"e": "💯",
+"c": "thinking"
+},
+{
+"id": "b2-copper",
+"w": "copper",
+"ipa": "ˈkɑp.ər",
+"pos": "n",
+"lvl": "B2",
+"def": "A red-brown metal.",
+"ex": "The pipes are made of copper.",
+"m": {
+"tr": "bakır",
+"es": "cobre",
+"pt": "cobre",
+"de": "Kupfer",
+"ru": "медь",
+"uk": "мідь"
+},
+"d": {
+"tr": "Kırmızı kahve renkli metal.",
+"es": "Metal rojizo.",
+"pt": "Metal avermelhado.",
+"de": "Rötliches Metall.",
+"ru": "Красноватый металл.",
+"uk": "Червонуватий метал."
+},
+"e": "🟠",
+"c": "work"
+},
+{
+"id": "b2-coral",
+"w": "coral",
+"ipa": "ˈkɔr.əl",
+"pos": "n",
+"lvl": "B2",
+"def": "A hard pink or white thing in the sea, made by tiny animals.",
+"ex": "We saw beautiful coral.",
+"m": {
+"tr": "mercan",
+"es": "coral",
+"pt": "coral",
+"de": "Koralle",
+"ru": "коралл",
+"uk": "корал"
+},
+"d": {
+"tr": "Deniz canlılarının yaptığı sert pembe şey.",
+"es": "Formación dura del mar hecha por animales.",
+"pt": "Formação dura do mar feita por animais.",
+"de": "Harte Gebilde aus Meerestieren.",
+"ru": "Твёрдые морские образования.",
+"uk": "Тверді морські утворення."
+},
+"e": "🪸",
+"c": "college"
+},
+{
+"id": "b2-core",
+"w": "core",
+"ipa": "kɔr",
+"pos": "n",
+"lvl": "B2",
+"def": "The center or most important part.",
+"ex": "This is the core of the problem.",
+"m": {
+"tr": "öz, çekirdek",
+"es": "núcleo, centro",
+"pt": "núcleo, cerne",
+"de": "Kern",
+"ru": "ядро, суть",
+"uk": "ядро, суть"
+},
+"d": {
+"tr": "Merkez ya da en önemli kısım.",
+"es": "Centro o parte más importante.",
+"pt": "Centro ou parte mais importante.",
+"de": "Mitte oder wichtigster Teil.",
+"ru": "Центр или главная часть.",
+"uk": "Центр або головна частина."
+},
+"e": "🍎",
+"c": "thinking"
 }
 ]
