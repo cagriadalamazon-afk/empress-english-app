@@ -63,13 +63,32 @@ final class QuizTests: XCTestCase {
     }
 
     func testPlacementTestAndLevels() {
-        let test = QuizQuestion.placementTest(language: .tr)
-        XCTAssertEqual(test.map(\.word.lvl), [.a2, .b1, .b2, .c1, .c1])
-        XCTAssertEqual(Set(test.map(\.word.id)).count, 5)
-        XCTAssertEqual(OnboardingFlow.placement(correct: 0), .a1)
-        XCTAssertEqual(OnboardingFlow.placement(correct: 2), .a2)
-        XCTAssertEqual(OnboardingFlow.placement(correct: 3), .b1)
-        XCTAssertEqual(OnboardingFlow.placement(correct: 5), .c1)
+        // Always right: climbs from B1 to C2 and places at C2.
+        var top = PlacementEngine(language: .tr)
+        var seen = Set<String>()
+        while !top.isFinished, let q = top.nextQuestion() {
+            XCTAssertFalse(seen.contains(q.word.id)); seen.insert(q.word.id)
+            XCTAssertEqual(q.options.count, 4)
+            top.record(correct: true)
+        }
+        XCTAssertEqual(top.answers.first?.level, .b1)
+        XCTAssertEqual(top.result, .c2)
+        XCTAssertEqual(top.answers.count, PlacementEngine.maxQuestions)
+
+        // Always wrong: goes down to A1.
+        var bottom = PlacementEngine(language: .es)
+        while !bottom.isFinished, bottom.nextQuestion() != nil { bottom.record(correct: false) }
+        XCTAssertEqual(bottom.result, .a1)
+
+        // Knows B1 but not B2: settles at B1 and stops early.
+        var mid = PlacementEngine(language: .de)
+        while !mid.isFinished, let q = mid.nextQuestion() { mid.record(correct: q.word.lvl <= .b1) }
+        XCTAssertEqual(mid.result, .b1)
+        XCTAssertLessThan(mid.answers.count, PlacementEngine.maxQuestions)
+
+        let counts = PlacementEngine.levelCounts
+        XCTAssertGreaterThan(top.estimatedWords(counts: counts), mid.estimatedWords(counts: counts))
+        XCTAssertGreaterThan(mid.estimatedWords(counts: counts), bottom.estimatedWords(counts: counts))
     }
 }
 

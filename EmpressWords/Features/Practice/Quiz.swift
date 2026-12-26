@@ -44,19 +44,6 @@ struct QuizQuestion: Identifiable, Hashable {
             make(for: word, kind: kinds[index % kinds.count], language: language, using: &rng)
         }
     }
-
-    /// Placement test: one A2, one B1, one B2 and two C1 words, asked as "what does it mean?".
-    static func placementTest(language: NativeLanguage) -> [QuizQuestion] {
-        var rng = SystemRandomNumberGenerator()
-        let plan: [WordLevel] = [.a2, .b1, .b2, .c1, .c1]
-        var used = Set<String>()
-        return plan.compactMap { level in
-            guard let word = WordBank.all.filter({ $0.lvl == level && !used.contains($0.id) })
-                .randomElement(using: &rng) else { return nil }
-            used.insert(word.id)
-            return make(for: word, kind: .meaning, language: language, using: &rng)
-        }
-    }
 }
 
 /// Shows a question and its options; colours the answer once one is picked.

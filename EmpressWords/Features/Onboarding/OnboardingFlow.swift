@@ -1,15 +1,14 @@
 import SwiftUI
 
-/// First run: language, a 5-word placement test, the result, then the trial offer.
+/// First run: language, welcome, an adaptive placement test (or picking a level), the result, then the trial offer.
 struct OnboardingFlow: View {
-    enum Step { case language, welcome, test, result, counter, trial, paywall }
+    enum Step { case language, welcome, test, choose, result, counter, trial, paywall }
 
     @EnvironmentObject private var language: LanguageStore
     @EnvironmentObject private var progress: ProgressStore
     @EnvironmentObject private var store: SubscriptionStore
     @State private var step: Step = .language
-    @State private var questions: [QuizQuestion] = []
-    @State private var answers: [Bool] = []
+    @State private var finished: PlacementEngine?
     @State private var trialDays: Int?
 
     var body: some View {
@@ -22,15 +21,22 @@ struct OnboardingFlow: View {
                     step = progress.hasOnboarded ? .language : .welcome
                 }
             case .welcome:
-                WelcomeStep { startTest() }
+                WelcomeStep(onTest: { step = .test }, onChoose: { step = .choose })
             case .test:
-                PlacementTestView(questions: questions) { results in
-                    answers = results
-                    progress.level = Self.placement(correct: results.filter { $0 }.count)
+                PlacementTestView(language: language.current) { engine in
+                    finished = engine
+                    progress.level = engine.result
                     step = .result
                 }
+            case .choose:
+                ChooseLevelView { level in
+                    progress.level = level
+                    step = .counter
+                }
             case .result:
-                PlacementResultView(questions: questions, answers: answers) { step = .counter }
+                if let finished {
+                    PlacementResultView(engine: finished) { step = .counter }
+                }
             case .counter:
                 WordCounterView {
                     Task {
@@ -47,23 +53,7 @@ struct OnboardingFlow: View {
         .animation(.easeInOut, value: step)
     }
 
-    private func startTest() {
-        questions = QuizQuestion.placementTest(language: language.current)
-        step = .test
-    }
-
     private func finish() { progress.hasOnboarded = true }
-
-    /// 0–1 right → A1, 2 → A2, 3 → B1, 4 → B2, 5 → C1.
-    static func placement(correct: Int) -> WordLevel {
-        switch correct {
-        case ...1: return .a1
-        case 2: return .a2
-        case 3: return .b1
-        case 4: return .b2
-        default: return .c1
-        }
-    }
 }
 
 struct LanguagePickView: View {
@@ -101,43 +91,96 @@ struct LanguagePickView: View {
     }
 }
 
+/// Welcome to Empress English, with a friendly encouragement banner.
 struct WelcomeStep: View {
     @EnvironmentObject private var language: LanguageStore
-    let onNext: () -> Void
+    let onTest: () -> Void
+    let onChoose: () -> Void
 
     var body: some View {
-        VStack(spacing: 22) {
+        VStack(spacing: 20) {
             Spacer()
             CrownMark(size: 64)
+            Text("EMPRESS ENGLISH")
+                .font(.system(size: 15, weight: .heavy)).tracking(4).foregroundStyle(Theme.amber)
             Text(language.t("onb.welcome.title"))
                 .font(.system(size: 34, weight: .bold, design: .serif))
                 .foregroundStyle(Theme.cream).multilineTextAlignment(.center)
             Text(language.t("onb.welcome.body")).font(.title3).foregroundStyle(Theme.muted).multilineTextAlignment(.center)
+            HStack(alignment: .top, spacing: 12) {
+                Text("💛").font(.title2)
+                Text(language.t("onb.welcome.banner"))
+                    .font(.headline).foregroundStyle(Theme.cream).multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+            }
+            .padding(18)
+            .background(LinearGradient(colors: [Theme.magenta.opacity(0.45), Theme.surfaceHigh],
+                                       startPoint: .topLeading, endPoint: .bottomTrailing),
+                        in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+            .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Theme.amber.opacity(0.35)))
             Spacer()
-            Button(language.t("onb.welcome.start"), action: onNext).buttonStyle(PrimaryButtonStyle())
+            Button(language.t("onb.welcome.start"), action: onTest).buttonStyle(PrimaryButtonStyle())
+            Button(language.t("onb.welcome.choose"), action: onChoose)
+                .font(.headline).foregroundStyle(Theme.muted).padding(.top, 2)
         }
         .padding(28)
     }
 }
 
-/// Five questions from A2 to C1, one at a time, with instant feedback.
-struct PlacementTestView: View {
+/// Lets a learner skip the test and pick a starting level.
+struct ChooseLevelView: View {
     @EnvironmentObject private var language: LanguageStore
-    let questions: [QuizQuestion]
-    let onDone: ([Bool]) -> Void
-
-    @State private var index = 0
-    @State private var picked: Int?
-    @State private var results: [Bool] = []
+    let onPick: (WordLevel) -> Void
 
     var body: some View {
-        VStack(spacing: 20) {
+        ScrollView {
+            VStack(spacing: 12) {
+                Text(language.t("onb.choose.title")).font(.title2.bold()).foregroundStyle(Theme.cream)
+                    .multilineTextAlignment(.center).padding(.top, 36).padding(.bottom, 8)
+                ForEach(WordLevel.allCases) { level in
+                    Button { onPick(level) } label: {
+                        HStack(spacing: 14) {
+                            Text(level.rawValue).font(.title3.weight(.heavy)).foregroundStyle(Theme.amber).frame(width: 44)
+                            Text(language.t("level.\(level.rawValue.lowercased())")).font(.title3.weight(.semibold))
+                                .foregroundStyle(Theme.cream)
+                            Spacer()
+                            Image(systemName: "chevron.right").foregroundStyle(Theme.muted)
+                        }
+                        .padding(.horizontal, 20).frame(minHeight: 60)
+                        .background(Theme.surface, in: RoundedRectangle(cornerRadius: 18))
+                        .overlay(RoundedRectangle(cornerRadius: 18).stroke(Theme.amber.opacity(0.25)))
+                    }
+                }
+            }
+            .padding(24)
+        }
+    }
+}
+
+/// Adaptive placement test: one word at a time, harder after a right answer, easier after a wrong one.
+struct PlacementTestView: View {
+    @EnvironmentObject private var language: LanguageStore
+    let onDone: (PlacementEngine) -> Void
+
+    @State private var engine: PlacementEngine
+    @State private var question: QuizQuestion?
+    @State private var picked: Int?
+
+    init(language: NativeLanguage, onDone: @escaping (PlacementEngine) -> Void) {
+        self.onDone = onDone
+        _engine = State(initialValue: PlacementEngine(language: language))
+    }
+
+    var body: some View {
+        VStack(spacing: 18) {
             Text(language.t("onb.test.title")).font(.title.bold()).foregroundStyle(Theme.amber).padding(.top, 24)
-            Text(language.t("onb.test.progress", index + 1, questions.count)).foregroundStyle(Theme.muted)
-            ProgressView(value: Double(index + (picked == nil ? 0 : 1)), total: Double(max(1, questions.count)))
+            Text(language.t("onb.test.subtitle")).font(.subheadline).foregroundStyle(Theme.muted)
+                .multilineTextAlignment(.center)
+            ProgressView(value: Double(engine.answers.count + (picked == nil ? 0 : 1)),
+                         total: Double(PlacementEngine.maxQuestions))
                 .tint(Theme.amber)
-            if questions.indices.contains(index) {
-                QuestionView(question: questions[index], picked: $picked)
+            if let question {
+                QuestionView(question: question, picked: $picked).id(question.id)
             }
             Spacer()
             if picked != nil {
@@ -145,53 +188,51 @@ struct PlacementTestView: View {
             }
         }
         .padding(24)
+        .onAppear { if question == nil { question = engine.nextQuestion() } }
     }
 
     private func next() {
-        guard let picked else { return }
-        results.append(picked == questions[index].correctIndex)
-        if index + 1 < questions.count {
-            index += 1
-            self.picked = nil
+        guard let picked, let question else { return }
+        engine.record(correct: picked == question.correctIndex)
+        self.picked = nil
+        if engine.isFinished {
+            onDone(engine)
+        } else if let next = engine.nextQuestion() {
+            self.question = next
         } else {
-            onDone(results)
+            onDone(engine)
         }
     }
 }
 
 struct PlacementResultView: View {
     @EnvironmentObject private var language: LanguageStore
-    @EnvironmentObject private var progress: ProgressStore
-    let questions: [QuizQuestion]
-    let answers: [Bool]
+    let engine: PlacementEngine
     let onNext: () -> Void
 
-    private var missed: [Word] {
-        zip(questions, answers).filter { !$0.1 }.map(\.0.word)
-    }
+    private var level: WordLevel { engine.result }
 
     var body: some View {
-        VStack(spacing: 22) {
+        VStack(spacing: 20) {
             Spacer()
-            Text(language.t("onb.result.score", answers.filter { $0 }.count, answers.count))
+            CrownMark(size: 48)
+            Text(language.t("onb.result.level", level.rawValue))
                 .font(.system(size: 34, weight: .bold, design: .serif)).foregroundStyle(Theme.cream)
                 .multilineTextAlignment(.center)
-            Text(language.t("onb.result.level", progress.level.rawValue))
+            Text(language.t("level.\(level.rawValue.lowercased())"))
                 .font(.title3.weight(.semibold)).foregroundStyle(Theme.amber)
-            if missed.isEmpty {
-                Text(language.t("onb.result.perfect")).foregroundStyle(Theme.muted).multilineTextAlignment(.center)
-            } else {
-                Text(language.t("onb.result.missed")).foregroundStyle(Theme.muted).multilineTextAlignment(.center)
-                HStack {
-                    ForEach(missed.prefix(3)) { word in
-                        Text(word.w).font(.headline).foregroundStyle(Theme.amber)
-                            .padding(.horizontal, 14).padding(.vertical, 8)
-                            .background(Theme.surfaceHigh, in: Capsule())
-                    }
-                }
+            VStack(spacing: 6) {
+                Text("~\(engine.estimatedWords(counts: PlacementEngine.levelCounts))")
+                    .font(.system(size: 56, weight: .heavy, design: .rounded)).foregroundStyle(Theme.amber)
+                    .monospacedDigit()
+                Text(language.t("onb.result.vocab")).font(.headline).foregroundStyle(Theme.muted)
+                    .multilineTextAlignment(.center)
             }
+            .cardStyle()
+            Text(language.t("onb.result.score", engine.correctCount, engine.answers.count))
+                .font(.subheadline).foregroundStyle(Theme.muted)
             Spacer()
-            Button(language.t("common.continue"), action: onNext).buttonStyle(PrimaryButtonStyle())
+            Button(language.t("onb.result.journey", level.rawValue), action: onNext).buttonStyle(PrimaryButtonStyle())
         }
         .padding(28)
     }
