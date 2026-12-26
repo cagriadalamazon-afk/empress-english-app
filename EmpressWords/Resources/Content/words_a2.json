@@ -18763,5 +18763,1625 @@
 },
 "e": "☹️",
 "c": "feelings"
+},
+{
+"id": "a2-exercise",
+"w": "exercise",
+"ipa": "ˈek.sər.saɪz",
+"pos": "n",
+"lvl": "A2",
+"def": "Moving your body to stay healthy.",
+"ex": "Exercise is good for your heart.",
+"m": {
+"tr": "egzersiz",
+"es": "ejercicio físico",
+"pt": "exercício físico",
+"de": "Bewegung, Sport",
+"ru": "физические упражнения",
+"uk": "фізичні вправи"
+},
+"d": {
+"tr": "Sağlıklı kalmak için vücudunu hareket ettirmek.",
+"es": "Mover el cuerpo para mantenerse sano.",
+"pt": "Mexer o corpo para ficar saudável.",
+"de": "Den Körper bewegen, um gesund zu bleiben.",
+"ru": "Движение тела ради здоровья.",
+"uk": "Рух тіла заради здоров'я."
+},
+"e": "🏋️",
+"c": "health"
+},
+{
+"id": "a2-unhealthy",
+"w": "unhealthy",
+"ipa": "ʌnˈhel.θi",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not good for your body.",
+"ex": "Eating a lot of sugar is unhealthy.",
+"m": {
+"tr": "sağlıksız",
+"es": "poco saludable",
+"pt": "pouco saudável",
+"de": "ungesund",
+"ru": "вредный для здоровья",
+"uk": "шкідливий для здоров'я"
+},
+"d": {
+"tr": "Vücuduna iyi gelmeyen.",
+"es": "Que no es bueno para el cuerpo.",
+"pt": "Que não faz bem ao corpo.",
+"de": "Nicht gut für den Körper.",
+"ru": "Плохой для организма.",
+"uk": "Поганий для організму."
+},
+"e": "🍟",
+"c": "health"
+},
+{
+"id": "a2-junk-food",
+"w": "junk food",
+"ipa": "ˈdʒʌŋk ˌfud",
+"pos": "n",
+"lvl": "A2",
+"def": "Food that tastes good but is bad for you.",
+"ex": "Try not to eat junk food every day.",
+"m": {
+"tr": "abur cubur",
+"es": "comida basura",
+"pt": "porcaria (comida)",
+"de": "Junkfood",
+"ru": "вредная еда",
+"uk": "шкідлива їжа"
+},
+"d": {
+"tr": "Tadı güzel ama sana zararlı yiyecek.",
+"es": "Comida rica pero mala para la salud.",
+"pt": "Comida gostosa mas ruim para a saúde.",
+"de": "Essen, das gut schmeckt, aber schadet.",
+"ru": "Вкусная, но вредная еда.",
+"uk": "Смачна, але шкідлива їжа."
+},
+"e": "🍔",
+"c": "health"
+},
+{
+"id": "a2-fresh-air",
+"w": "fresh air",
+"ipa": "ˌfreʃ ˈer",
+"pos": "n",
+"lvl": "A2",
+"def": "Clean air outside.",
+"ex": "Open the window and get some fresh air.",
+"m": {
+"tr": "temiz hava",
+"es": "aire fresco",
+"pt": "ar fresco",
+"de": "frische Luft",
+"ru": "свежий воздух",
+"uk": "свіже повітря"
+},
+"d": {
+"tr": "Dışarıdaki temiz hava.",
+"es": "Aire limpio del exterior.",
+"pt": "Ar limpo do lado de fora.",
+"de": "Saubere Luft draußen.",
+"ru": "Чистый воздух на улице.",
+"uk": "Чисте повітря надворі."
+},
+"e": "🌳",
+"c": "health"
+},
+{
+"id": "a2-keep-fit",
+"w": "keep fit",
+"ipa": "ˌkip ˈfɪt",
+"pos": "phr",
+"lvl": "A2",
+"def": "To stay healthy and strong by exercising.",
+"ex": "I swim to keep fit.",
+"m": {
+"tr": "formda kalmak",
+"es": "mantenerse en forma",
+"pt": "manter a forma",
+"de": "fit bleiben",
+"ru": "поддерживать форму",
+"uk": "підтримувати форму"
+},
+"d": {
+"tr": "Egzersiz yaparak sağlıklı ve güçlü kalmak.",
+"es": "Seguir sano y fuerte haciendo ejercicio.",
+"pt": "Ficar saudável e forte fazendo exercício.",
+"de": "Durch Sport gesund und stark bleiben.",
+"ru": "Оставаться здоровым благодаря спорту.",
+"uk": "Залишатися здоровим завдяки спорту."
+},
+"e": "🤸",
+"c": "health"
+},
+{
+"id": "a2-lose-weight",
+"w": "lose weight",
+"ipa": "ˌluz ˈweɪt",
+"pos": "phr",
+"lvl": "A2",
+"def": "To become lighter.",
+"ex": "He wants to lose weight before summer.",
+"m": {
+"tr": "kilo vermek",
+"es": "adelgazar",
+"pt": "emagrecer",
+"de": "abnehmen",
+"ru": "худеть",
+"uk": "худнути"
+},
+"d": {
+"tr": "Daha hafif olmak.",
+"es": "Volverse más ligero.",
+"pt": "Ficar mais leve.",
+"de": "Leichter werden.",
+"ru": "Становиться легче по весу.",
+"uk": "Ставати легшим за вагою."
+},
+"e": "📉",
+"c": "health"
+},
+{
+"id": "a2-put-on-weight",
+"w": "put on weight",
+"ipa": "ˌpʊt ɑn ˈweɪt",
+"pos": "phr",
+"lvl": "A2",
+"def": "To become heavier.",
+"ex": "I put on weight during the holidays.",
+"m": {
+"tr": "kilo almak",
+"es": "engordar",
+"pt": "engordar",
+"de": "zunehmen",
+"ru": "набирать вес",
+"uk": "набирати вагу"
+},
+"d": {
+"tr": "Daha ağır olmak.",
+"es": "Volverse más pesado.",
+"pt": "Ficar mais pesado.",
+"de": "Schwerer werden.",
+"ru": "Становиться тяжелее.",
+"uk": "Ставати важчим."
+},
+"e": "📈",
+"c": "health"
+},
+{
+"id": "a2-healthy-eating",
+"w": "healthy eating",
+"ipa": "ˌhel.θi ˈi.tɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Choosing food that is good for your body.",
+"ex": "Healthy eating means lots of fruit and vegetables.",
+"m": {
+"tr": "sağlıklı beslenme",
+"es": "alimentación sana",
+"pt": "alimentação saudável",
+"de": "gesunde Ernährung",
+"ru": "здоровое питание",
+"uk": "здорове харчування"
+},
+"d": {
+"tr": "Vücuduna iyi gelen yiyecekleri seçmek.",
+"es": "Elegir comida buena para el cuerpo.",
+"pt": "Escolher comida boa para o corpo.",
+"de": "Essen wählen, das dem Körper guttut.",
+"ru": "Выбор полезной для тела еды.",
+"uk": "Вибір корисної для тіла їжі."
+},
+"e": "🥦",
+"c": "health"
+},
+{
+"id": "a2-stay-healthy",
+"w": "stay healthy",
+"ipa": "ˌsteɪ ˈhel.θi",
+"pos": "phr",
+"lvl": "A2",
+"def": "To continue to be well and not get ill.",
+"ex": "Sleep well to stay healthy.",
+"m": {
+"tr": "sağlıklı kalmak",
+"es": "mantenerse sano",
+"pt": "manter-se saudável",
+"de": "gesund bleiben",
+"ru": "оставаться здоровым",
+"uk": "залишатися здоровим"
+},
+"d": {
+"tr": "İyi olmaya devam etmek ve hasta olmamak.",
+"es": "Seguir estando bien sin enfermar.",
+"pt": "Continuar bem sem ficar doente.",
+"de": "Weiter gesund sein und nicht krank werden.",
+"ru": "Продолжать быть здоровым, не болеть.",
+"uk": "Продовжувати бути здоровим, не хворіти."
+},
+"e": "💪",
+"c": "health"
+},
+{
+"id": "a2-drink-water",
+"w": "drink water",
+"ipa": "ˌdrɪŋk ˈwɔ.tər",
+"pos": "phr",
+"lvl": "A2",
+"def": "To have water as a drink.",
+"ex": "Drink water when it's hot.",
+"m": {
+"tr": "su içmek",
+"es": "beber agua",
+"pt": "beber água",
+"de": "Wasser trinken",
+"ru": "пить воду",
+"uk": "пити воду"
+},
+"d": {
+"tr": "İçecek olarak su almak.",
+"es": "Tomar agua como bebida.",
+"pt": "Tomar água como bebida.",
+"de": "Wasser als Getränk zu sich nehmen.",
+"ru": "Употреблять воду как напиток.",
+"uk": "Вживати воду як напій."
+},
+"e": "💧",
+"c": "health"
+},
+{
+"id": "a2-energy",
+"w": "energy",
+"ipa": "ˈen.ər.dʒi",
+"pos": "n",
+"lvl": "A2",
+"def": "The power to be active and do things.",
+"ex": "I have no energy today.",
+"m": {
+"tr": "enerji",
+"es": "energía",
+"pt": "energia",
+"de": "Energie",
+"ru": "энергия, силы",
+"uk": "енергія, сили"
+},
+"d": {
+"tr": "Aktif olmak ve bir şeyler yapmak için güç.",
+"es": "La fuerza para estar activo y hacer cosas.",
+"pt": "A força para ser ativo e fazer coisas.",
+"de": "Kraft, aktiv zu sein.",
+"ru": "Силы быть активным.",
+"uk": "Сили бути активним."
+},
+"e": "⚡",
+"c": "health"
+},
+{
+"id": "a2-weak",
+"w": "weak",
+"ipa": "wik",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not strong in your body.",
+"ex": "She felt weak after the flu.",
+"m": {
+"tr": "güçsüz, zayıf",
+"es": "débil",
+"pt": "fraco",
+"de": "schwach",
+"ru": "слабый",
+"uk": "слабкий"
+},
+"d": {
+"tr": "Vücudu güçlü olmayan.",
+"es": "Sin fuerza en el cuerpo.",
+"pt": "Sem força no corpo.",
+"de": "Körperlich nicht stark.",
+"ru": "Без сил в теле.",
+"uk": "Без сил у тілі."
+},
+"e": "🥀",
+"c": "health"
+},
+{
+"id": "a2-illness",
+"w": "illness",
+"ipa": "ˈɪl.nəs",
+"pos": "n",
+"lvl": "A2",
+"def": "Being ill; a sickness.",
+"ex": "He was off work because of illness.",
+"m": {
+"tr": "hastalık",
+"es": "enfermedad (estado)",
+"pt": "doença (estado)",
+"de": "Krankheit (Zustand)",
+"ru": "болезнь (недомогание)",
+"uk": "хвороба (нездужання)"
+},
+"d": {
+"tr": "Hasta olma hali.",
+"es": "El estado de estar enfermo.",
+"pt": "O estado de estar doente.",
+"de": "Der Zustand, krank zu sein.",
+"ru": "Состояние болезни.",
+"uk": "Стан хвороби."
+},
+"e": "🤒",
+"c": "health"
+},
+{
+"id": "a2-disease",
+"w": "disease",
+"ipa": "dɪˈziz",
+"pos": "n",
+"lvl": "A2",
+"def": "A serious illness, often with a name.",
+"ex": "Heart disease is very common.",
+"m": {
+"tr": "hastalık (ciddi)",
+"es": "enfermedad (grave)",
+"pt": "doença (grave)",
+"de": "Krankheit (ernst)",
+"ru": "заболевание",
+"uk": "захворювання"
+},
+"d": {
+"tr": "Genelde adı olan ciddi hastalık.",
+"es": "Enfermedad grave, a menudo con nombre.",
+"pt": "Doença grave, muitas vezes com nome.",
+"de": "Ernste Krankheit, oft mit Namen.",
+"ru": "Серьёзная болезнь, часто с названием.",
+"uk": "Серйозна хвороба, часто з назвою."
+},
+"e": "🦠",
+"c": "health"
+},
+{
+"id": "a2-wash-your-hands",
+"w": "wash your hands",
+"ipa": "ˌwɑʃ jər ˈhændz",
+"pos": "phr",
+"lvl": "A2",
+"def": "To clean your hands with soap and water.",
+"ex": "Wash your hands before you eat.",
+"m": {
+"tr": "ellerini yıkamak",
+"es": "lavarse las manos",
+"pt": "lavar as mãos",
+"de": "sich die Hände waschen",
+"ru": "мыть руки",
+"uk": "мити руки"
+},
+"d": {
+"tr": "Ellerini sabun ve suyla temizlemek.",
+"es": "Limpiarse las manos con agua y jabón.",
+"pt": "Limpar as mãos com água e sabão.",
+"de": "Die Hände mit Seife und Wasser säubern.",
+"ru": "Чистить руки мылом и водой.",
+"uk": "Чистити руки милом і водою."
+},
+"e": "🧼",
+"c": "health"
+},
+{
+"id": "a2-germs",
+"w": "germs",
+"ipa": "dʒɜrmz",
+"pos": "n",
+"lvl": "A2",
+"def": "Very small living things that can make you ill.",
+"ex": "Soap kills germs.",
+"m": {
+"tr": "mikroplar",
+"es": "gérmenes",
+"pt": "germes",
+"de": "Keime",
+"ru": "микробы",
+"uk": "мікроби"
+},
+"d": {
+"tr": "Seni hasta edebilen çok küçük canlılar.",
+"es": "Seres vivos diminutos que pueden enfermarte.",
+"pt": "Seres vivos minúsculos que podem deixar você doente.",
+"de": "Winzige Lebewesen, die krank machen können.",
+"ru": "Крошечные организмы, вызывающие болезни.",
+"uk": "Крихітні організми, що спричиняють хвороби."
+},
+"e": "🧫",
+"c": "health"
+},
+{
+"id": "a2-builder",
+"w": "builder",
+"ipa": "ˈbɪl.dər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person whose job is to make houses and buildings.",
+"ex": "The builders are working on our roof.",
+"m": {
+"tr": "inşaat işçisi",
+"es": "albañil",
+"pt": "pedreiro",
+"de": "Bauarbeiter",
+"ru": "строитель",
+"uk": "будівельник"
+},
+"d": {
+"tr": "İşi ev ve bina yapmak olan kişi.",
+"es": "Persona que construye casas y edificios.",
+"pt": "Pessoa que constrói casas e prédios.",
+"de": "Person, die Häuser baut.",
+"ru": "Человек, который строит дома.",
+"uk": "Людина, яка будує будинки."
+},
+"e": "👷",
+"c": "jobs"
+},
+{
+"id": "a2-cleaner",
+"w": "cleaner",
+"ipa": "ˈkli.nər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person whose job is to clean houses or offices.",
+"ex": "The cleaner comes on Fridays.",
+"m": {
+"tr": "temizlikçi",
+"es": "limpiador",
+"pt": "faxineiro",
+"de": "Reinigungskraft",
+"ru": "уборщик",
+"uk": "прибиральник"
+},
+"d": {
+"tr": "İşi ev ya da ofis temizlemek olan kişi.",
+"es": "Persona que limpia casas u oficinas.",
+"pt": "Pessoa que limpa casas ou escritórios.",
+"de": "Person, die Häuser oder Büros putzt.",
+"ru": "Человек, который убирает помещения.",
+"uk": "Людина, яка прибирає приміщення."
+},
+"e": "🧽",
+"c": "jobs"
+},
+{
+"id": "a2-secretary",
+"w": "secretary",
+"ipa": "ˈsek.rə.ter.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who types letters and answers phones in an office.",
+"ex": "Ask the secretary for an appointment.",
+"m": {
+"tr": "sekreter",
+"es": "secretario",
+"pt": "secretário",
+"de": "Sekretär",
+"ru": "секретарь",
+"uk": "секретар"
+},
+"d": {
+"tr": "Ofiste mektup yazan ve telefonlara bakan kişi.",
+"es": "Persona que escribe cartas y contesta el teléfono en una oficina.",
+"pt": "Pessoa que digita cartas e atende telefones no escritório.",
+"de": "Person, die im Büro Briefe schreibt und telefoniert.",
+"ru": "Человек в офисе, который печатает и отвечает на звонки.",
+"uk": "Людина в офісі, що друкує й відповідає на дзвінки."
+},
+"e": "🗂️",
+"c": "jobs"
+},
+{
+"id": "a2-actor",
+"w": "actor",
+"ipa": "ˈæk.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who acts in films or plays.",
+"ex": "He wants to be an actor.",
+"m": {
+"tr": "aktör",
+"es": "actor",
+"pt": "ator",
+"de": "Schauspieler",
+"ru": "актёр",
+"uk": "актор"
+},
+"d": {
+"tr": "Filmlerde ya da oyunlarda rol yapan kişi.",
+"es": "Persona que actúa en películas u obras.",
+"pt": "Pessoa que atua em filmes ou peças.",
+"de": "Person, die in Filmen spielt.",
+"ru": "Человек, играющий в фильмах.",
+"uk": "Людина, що грає у фільмах."
+},
+"e": "🎭",
+"c": "jobs"
+},
+{
+"id": "a2-postman",
+"w": "postman",
+"ipa": "ˈpoʊst.mən",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who brings letters to your house.",
+"ex": "The postman brought a parcel.",
+"m": {
+"tr": "postacı",
+"es": "cartero",
+"pt": "carteiro",
+"de": "Briefträger",
+"ru": "почтальон",
+"uk": "листоноша"
+},
+"d": {
+"tr": "Evine mektup getiren kişi.",
+"es": "Persona que trae las cartas a tu casa.",
+"pt": "Pessoa que traz as cartas à sua casa.",
+"de": "Person, die Briefe ins Haus bringt.",
+"ru": "Человек, который приносит письма.",
+"uk": "Людина, яка приносить листи."
+},
+"e": "📬",
+"c": "jobs"
+},
+{
+"id": "a2-gardener",
+"w": "gardener",
+"ipa": "ˈɡɑrd.nər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person whose job is to look after gardens.",
+"ex": "The gardener cut the grass.",
+"m": {
+"tr": "bahçıvan",
+"es": "jardinero",
+"pt": "jardineiro",
+"de": "Gärtner",
+"ru": "садовник",
+"uk": "садівник"
+},
+"d": {
+"tr": "İşi bahçelere bakmak olan kişi.",
+"es": "Persona que cuida jardines.",
+"pt": "Pessoa que cuida de jardins.",
+"de": "Person, die Gärten pflegt.",
+"ru": "Человек, ухаживающий за садом.",
+"uk": "Людина, що доглядає сад."
+},
+"e": "👨‍🌾",
+"c": "jobs"
+},
+{
+"id": "a2-singer",
+"w": "singer",
+"ipa": "ˈsɪŋ.ər",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who sings, often as a job.",
+"ex": "She is a famous singer.",
+"m": {
+"tr": "şarkıcı",
+"es": "cantante",
+"pt": "cantor",
+"de": "Sänger",
+"ru": "певец",
+"uk": "співак"
+},
+"d": {
+"tr": "Genelde iş olarak şarkı söyleyen kişi.",
+"es": "Persona que canta, a menudo como trabajo.",
+"pt": "Pessoa que canta, muitas vezes por profissão.",
+"de": "Person, die beruflich singt.",
+"ru": "Человек, который поёт, часто профессионально.",
+"uk": "Людина, яка співає, часто професійно."
+},
+"e": "🎤",
+"c": "jobs"
+},
+{
+"id": "a2-internet",
+"w": "internet",
+"ipa": "ˈɪn.tər.net",
+"pos": "n",
+"lvl": "A2",
+"def": "The system that connects computers all over the world.",
+"ex": "I found the answer on the internet.",
+"m": {
+"tr": "internet",
+"es": "internet",
+"pt": "internet",
+"de": "Internet",
+"ru": "интернет",
+"uk": "інтернет"
+},
+"d": {
+"tr": "Tüm dünyadaki bilgisayarları birbirine bağlayan sistem.",
+"es": "Sistema que conecta ordenadores de todo el mundo.",
+"pt": "Sistema que conecta computadores no mundo todo.",
+"de": "System, das Computer weltweit verbindet.",
+"ru": "Система, соединяющая компьютеры мира.",
+"uk": "Система, що з'єднує комп'ютери світу."
+},
+"e": "🌐",
+"c": "onlineSafety"
+},
+{
+"id": "a2-online",
+"w": "online",
+"ipa": "ˌɑnˈlaɪn",
+"pos": "adv",
+"lvl": "A2",
+"def": "Using the internet.",
+"ex": "I pay my bills online.",
+"m": {
+"tr": "internetten",
+"es": "en línea",
+"pt": "online",
+"de": "online",
+"ru": "онлайн",
+"uk": "онлайн"
+},
+"d": {
+"tr": "İnternet kullanarak.",
+"es": "Usando internet.",
+"pt": "Usando a internet.",
+"de": "Über das Internet.",
+"ru": "Через интернет.",
+"uk": "Через інтернет."
+},
+"e": "🟢",
+"c": "onlineSafety"
+},
+{
+"id": "a2-inbox",
+"w": "inbox",
+"ipa": "ˈɪn.bɑks",
+"pos": "n",
+"lvl": "A2",
+"def": "The place where new emails arrive.",
+"ex": "Check your inbox for the code.",
+"m": {
+"tr": "gelen kutusu",
+"es": "bandeja de entrada",
+"pt": "caixa de entrada",
+"de": "Posteingang",
+"ru": "входящие",
+"uk": "вхідні"
+},
+"d": {
+"tr": "Yeni e-postaların geldiği yer.",
+"es": "El sitio donde llegan los correos nuevos.",
+"pt": "O lugar onde chegam os e-mails novos.",
+"de": "Ort, an dem neue E-Mails ankommen.",
+"ru": "Место, куда приходят новые письма.",
+"uk": "Місце, куди надходять нові листи."
+},
+"e": "📥",
+"c": "onlineSafety"
+},
+{
+"id": "a2-computer",
+"w": "computer",
+"ipa": "kəmˈpju.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A machine for working with information and the internet.",
+"ex": "I use the computer for work.",
+"m": {
+"tr": "bilgisayar",
+"es": "ordenador",
+"pt": "computador",
+"de": "Computer",
+"ru": "компьютер",
+"uk": "комп'ютер"
+},
+"d": {
+"tr": "Bilgi ve internetle çalışmak için makine.",
+"es": "Máquina para trabajar con información e internet.",
+"pt": "Máquina para trabalhar com informação e internet.",
+"de": "Maschine für Daten und Internet.",
+"ru": "Машина для работы с информацией.",
+"uk": "Машина для роботи з інформацією."
+},
+"e": "🖥️",
+"c": "onlineSafety"
+},
+{
+"id": "a2-laptop",
+"w": "laptop",
+"ipa": "ˈlæp.tɑp",
+"pos": "n",
+"lvl": "A2",
+"def": "A small computer you can carry.",
+"ex": "I take my laptop to the café.",
+"m": {
+"tr": "dizüstü bilgisayar",
+"es": "portátil",
+"pt": "notebook",
+"de": "Laptop",
+"ru": "ноутбук",
+"uk": "ноутбук"
+},
+"d": {
+"tr": "Taşıyabildiğin küçük bilgisayar.",
+"es": "Ordenador pequeño que puedes llevar.",
+"pt": "Computador pequeno que se pode levar.",
+"de": "Kleiner tragbarer Computer.",
+"ru": "Небольшой переносной компьютер.",
+"uk": "Невеликий переносний комп'ютер."
+},
+"e": "💻",
+"c": "onlineSafety"
+},
+{
+"id": "a2-log-out",
+"w": "log out",
+"ipa": "ˌlɔɡ ˈaʊt",
+"pos": "pv",
+"lvl": "A2",
+"def": "To stop using your account on a website or app.",
+"ex": "Always log out on a shared computer.",
+"m": {
+"tr": "çıkış yapmak",
+"es": "cerrar sesión",
+"pt": "sair da conta",
+"de": "sich abmelden",
+"ru": "выйти из аккаунта",
+"uk": "вийти з акаунта"
+},
+"d": {
+"tr": "Bir sitede ya da uygulamada hesabını kullanmayı bitirmek.",
+"es": "Dejar de usar tu cuenta en una web o app.",
+"pt": "Parar de usar sua conta num site ou app.",
+"de": "Sein Konto auf einer Website verlassen.",
+"ru": "Прекратить сеанс в аккаунте.",
+"uk": "Завершити сеанс в акаунті."
+},
+"e": "🚪",
+"c": "onlineSafety"
+},
+{
+"id": "a2-sign-up",
+"w": "sign up",
+"ipa": "ˌsaɪn ˈʌp",
+"pos": "pv",
+"lvl": "A2",
+"def": "To make a new account.",
+"ex": "Sign up with your email address.",
+"m": {
+"tr": "kaydolmak (hesap)",
+"es": "registrarse",
+"pt": "cadastrar-se",
+"de": "sich registrieren",
+"ru": "зарегистрироваться",
+"uk": "зареєструватися"
+},
+"d": {
+"tr": "Yeni bir hesap oluşturmak.",
+"es": "Crear una cuenta nueva.",
+"pt": "Criar uma conta nova.",
+"de": "Ein neues Konto anlegen.",
+"ru": "Создать новый аккаунт.",
+"uk": "Створити новий акаунт."
+},
+"e": "✍️",
+"c": "onlineSafety"
+},
+{
+"id": "a2-link",
+"w": "link",
+"ipa": "lɪŋk",
+"pos": "n",
+"lvl": "A2",
+"def": "Words or a picture you click to go to another page.",
+"ex": "Don't open links from people you don't know.",
+"m": {
+"tr": "bağlantı",
+"es": "enlace",
+"pt": "link",
+"de": "Link",
+"ru": "ссылка",
+"uk": "посилання"
+},
+"d": {
+"tr": "Başka bir sayfaya gitmek için tıkladığın yazı ya da resim.",
+"es": "Palabras o imagen para ir a otra página.",
+"pt": "Palavras ou imagem para ir a outra página.",
+"de": "Text oder Bild, mit dem man zu einer Seite kommt.",
+"ru": "Текст или картинка для перехода на страницу.",
+"uk": "Текст чи картинка для переходу на сторінку."
+},
+"e": "🔗",
+"c": "onlineSafety"
+},
+{
+"id": "a2-account",
+"w": "account",
+"ipa": "əˈkaʊnt",
+"pos": "n",
+"lvl": "A2",
+"def": "Your personal space on a website or app.",
+"ex": "I have an account on this website.",
+"m": {
+"tr": "hesap (internet)",
+"es": "cuenta (en línea)",
+"pt": "conta (online)",
+"de": "Konto (online)",
+"ru": "аккаунт",
+"uk": "акаунт"
+},
+"d": {
+"tr": "Bir sitede ya da uygulamada kişisel alanın.",
+"es": "Tu espacio personal en una web o app.",
+"pt": "Seu espaço pessoal num site ou app.",
+"de": "Persönlicher Bereich auf einer Website.",
+"ru": "Личный профиль на сайте.",
+"uk": "Особистий профіль на сайті."
+},
+"e": "👤",
+"c": "onlineSafety"
+},
+{
+"id": "a2-delete",
+"w": "delete",
+"ipa": "dɪˈlit",
+"pos": "v",
+"lvl": "A2",
+"def": "To remove something from a computer or phone.",
+"ex": "Delete the message, it's a scam.",
+"m": {
+"tr": "silmek",
+"es": "borrar",
+"pt": "apagar",
+"de": "löschen",
+"ru": "удалять",
+"uk": "видаляти"
+},
+"d": {
+"tr": "Bilgisayardan ya da telefondan bir şeyi kaldırmak.",
+"es": "Quitar algo del ordenador o el móvil.",
+"pt": "Tirar algo do computador ou celular.",
+"de": "Etwas vom Computer oder Handy entfernen.",
+"ru": "Убирать что-то из компьютера или телефона.",
+"uk": "Прибирати щось із комп'ютера чи телефона."
+},
+"e": "🗑️",
+"c": "onlineSafety"
+},
+{
+"id": "a2-profile",
+"w": "profile",
+"ipa": "ˈproʊ.faɪl",
+"pos": "n",
+"lvl": "A2",
+"def": "The page with your photo and information on a website.",
+"ex": "Change your profile to private.",
+"m": {
+"tr": "profil",
+"es": "perfil",
+"pt": "perfil",
+"de": "Profil",
+"ru": "профиль",
+"uk": "профіль"
+},
+"d": {
+"tr": "Bir sitede fotoğrafın ve bilgilerinin olduğu sayfa.",
+"es": "La página con tu foto e información en una web.",
+"pt": "A página com sua foto e informações num site.",
+"de": "Seite mit Foto und Infos auf einer Website.",
+"ru": "Страница с фото и информацией на сайте.",
+"uk": "Сторінка з фото й інформацією на сайті."
+},
+"e": "🪪",
+"c": "onlineSafety"
+},
+{
+"id": "a2-message",
+"w": "message",
+"ipa": "ˈmes.ɪdʒ",
+"pos": "n",
+"lvl": "A2",
+"def": "Words you send to someone by phone or online.",
+"ex": "I got a strange message from a stranger.",
+"m": {
+"tr": "mesaj",
+"es": "mensaje",
+"pt": "mensagem",
+"de": "Nachricht",
+"ru": "сообщение",
+"uk": "повідомлення"
+},
+"d": {
+"tr": "Telefonla ya da internetten birine gönderdiğin yazı.",
+"es": "Palabras que mandas a alguien por móvil o internet.",
+"pt": "Palavras que você manda por celular ou internet.",
+"de": "Text, den man per Handy oder online schickt.",
+"ru": "Текст, отправленный по телефону или в сети.",
+"uk": "Текст, надісланий телефоном чи в мережі."
+},
+"e": "💬",
+"c": "onlineSafety"
+},
+{
+"id": "a2-post",
+"w": "post",
+"ipa": "poʊst",
+"pos": "v",
+"lvl": "A2",
+"def": "To put a photo or text on the internet.",
+"ex": "Think before you post photos of your children.",
+"m": {
+"tr": "paylaşmak (gönderi)",
+"es": "publicar",
+"pt": "postar",
+"de": "posten",
+"ru": "выкладывать",
+"uk": "викладати"
+},
+"d": {
+"tr": "İnternete fotoğraf ya da yazı koymak.",
+"es": "Poner una foto o texto en internet.",
+"pt": "Colocar uma foto ou texto na internet.",
+"de": "Ein Foto oder Text ins Internet stellen.",
+"ru": "Размещать фото или текст в интернете.",
+"uk": "Розміщувати фото чи текст в інтернеті."
+},
+"e": "📲",
+"c": "onlineSafety"
+},
+{
+"id": "a2-comment",
+"w": "comment",
+"ipa": "ˈkɑm.ent",
+"pos": "n",
+"lvl": "A2",
+"def": "What you write under a post online.",
+"ex": "She wrote a nice comment on my photo.",
+"m": {
+"tr": "yorum",
+"es": "comentario",
+"pt": "comentário",
+"de": "Kommentar",
+"ru": "комментарий",
+"uk": "коментар"
+},
+"d": {
+"tr": "İnternette bir gönderinin altına yazdığın şey.",
+"es": "Lo que escribes debajo de una publicación.",
+"pt": "O que você escreve embaixo de um post.",
+"de": "Was man unter einen Beitrag schreibt.",
+"ru": "То, что пишут под постом.",
+"uk": "Те, що пишуть під дописом."
+},
+"e": "🗨️",
+"c": "onlineSafety"
+},
+{
+"id": "a2-follow",
+"w": "follow",
+"ipa": "ˈfɑl.oʊ",
+"pos": "v",
+"lvl": "A2",
+"def": "To choose to see someone's posts online.",
+"ex": "Only follow people you know.",
+"m": {
+"tr": "takip etmek",
+"es": "seguir",
+"pt": "seguir",
+"de": "folgen",
+"ru": "подписываться",
+"uk": "підписуватися"
+},
+"d": {
+"tr": "İnternette birinin gönderilerini görmeyi seçmek.",
+"es": "Elegir ver las publicaciones de alguien.",
+"pt": "Escolher ver as postagens de alguém.",
+"de": "Wählen, die Beiträge von jemandem zu sehen.",
+"ru": "Выбрать видеть чьи-то посты.",
+"uk": "Вибрати бачити чиїсь дописи."
+},
+"e": "➕",
+"c": "onlineSafety"
+},
+{
+"id": "a2-private",
+"w": "private",
+"ipa": "ˈpraɪ.vət",
+"pos": "adj",
+"lvl": "A2",
+"def": "Only for you or people you choose.",
+"ex": "My account is private.",
+"m": {
+"tr": "gizli, özel",
+"es": "privado",
+"pt": "privado",
+"de": "privat",
+"ru": "закрытый, личный",
+"uk": "закритий, особистий"
+},
+"d": {
+"tr": "Sadece senin ya da seçtiğin kişiler için.",
+"es": "Solo para ti o la gente que eliges.",
+"pt": "Só para você ou as pessoas que escolher.",
+"de": "Nur für dich oder ausgewählte Personen.",
+"ru": "Только для тебя или выбранных людей.",
+"uk": "Лише для тебе чи обраних людей."
+},
+"e": "🔒",
+"c": "onlineSafety"
+},
+{
+"id": "a2-wifi",
+"w": "wifi",
+"ipa": "ˈwaɪ.faɪ",
+"pos": "n",
+"lvl": "A2",
+"def": "A way to connect to the internet without wires.",
+"ex": "Don't use free wifi for banking.",
+"m": {
+"tr": "kablosuz internet",
+"es": "wifi",
+"pt": "wi-fi",
+"de": "WLAN",
+"ru": "вайфай",
+"uk": "вайфай"
+},
+"d": {
+"tr": "Kablosuz internete bağlanma yolu.",
+"es": "Forma de conectarse a internet sin cables.",
+"pt": "Forma de conectar à internet sem fios.",
+"de": "Verbindung zum Internet ohne Kabel.",
+"ru": "Подключение к интернету без проводов.",
+"uk": "Підключення до інтернету без дротів."
+},
+"e": "📶",
+"c": "onlineSafety"
+},
+{
+"id": "a2-search",
+"w": "search",
+"ipa": "sɜrtʃ",
+"pos": "v",
+"lvl": "A2",
+"def": "To look for information on the internet.",
+"ex": "Search for the shop's address online.",
+"m": {
+"tr": "internette aramak",
+"es": "buscar en internet",
+"pt": "pesquisar",
+"de": "im Internet suchen",
+"ru": "искать в интернете",
+"uk": "шукати в інтернеті"
+},
+"d": {
+"tr": "İnternette bilgi aramak.",
+"es": "Buscar información en internet.",
+"pt": "Procurar informação na internet.",
+"de": "Im Internet nach Informationen suchen.",
+"ru": "Искать информацию в интернете.",
+"uk": "Шукати інформацію в інтернеті."
+},
+"e": "🔍",
+"c": "onlineSafety"
+},
+{
+"id": "a2-send",
+"w": "send",
+"ipa": "send",
+"pos": "v",
+"lvl": "A2",
+"def": "To make a message or email go to someone.",
+"ex": "Never send your password to anyone.",
+"m": {
+"tr": "göndermek",
+"es": "enviar",
+"pt": "enviar",
+"de": "senden",
+"ru": "отправлять",
+"uk": "надсилати"
+},
+"d": {
+"tr": "Bir mesajı ya da e-postayı birine ulaştırmak.",
+"es": "Hacer que un mensaje llegue a alguien.",
+"pt": "Fazer uma mensagem chegar a alguém.",
+"de": "Eine Nachricht an jemanden schicken.",
+"ru": "Делать так, чтобы сообщение дошло.",
+"uk": "Робити так, щоб повідомлення дійшло."
+},
+"e": "📤",
+"c": "onlineSafety"
+},
+{
+"id": "a2-mr",
+"w": "Mr",
+"ipa": "ˈmɪs.tər",
+"pos": "n",
+"lvl": "A2",
+"def": "A title before a man's family name.",
+"ex": "Mr Brown is our new neighbour.",
+"m": {
+"tr": "Bay",
+"es": "Sr.",
+"pt": "Sr.",
+"de": "Herr",
+"ru": "господин",
+"uk": "пан"
+},
+"d": {
+"tr": "Bir erkeğin soyadından önce gelen unvan.",
+"es": "Título delante del apellido de un hombre.",
+"pt": "Título antes do sobrenome de um homem.",
+"de": "Titel vor dem Nachnamen eines Mannes.",
+"ru": "Обращение перед фамилией мужчины.",
+"uk": "Звертання перед прізвищем чоловіка."
+},
+"e": "👨‍💼",
+"c": "personal"
+},
+{
+"id": "a2-mrs",
+"w": "Mrs",
+"ipa": "ˈmɪs.ɪz",
+"pos": "n",
+"lvl": "A2",
+"def": "A title before a married woman's family name.",
+"ex": "Mrs Green is the school nurse.",
+"m": {
+"tr": "Bayan (evli)",
+"es": "Sra.",
+"pt": "Sra.",
+"de": "Frau (verheiratet)",
+"ru": "госпожа (замужняя)",
+"uk": "пані (заміжня)"
+},
+"d": {
+"tr": "Evli bir kadının soyadından önce gelen unvan.",
+"es": "Título delante del apellido de una mujer casada.",
+"pt": "Título antes do sobrenome de uma mulher casada.",
+"de": "Titel vor dem Namen einer verheirateten Frau.",
+"ru": "Обращение к замужней женщине.",
+"uk": "Звертання до заміжньої жінки."
+},
+"e": "👩‍💼",
+"c": "personal"
+},
+{
+"id": "a2-ms",
+"w": "Ms",
+"ipa": "mɪz",
+"pos": "n",
+"lvl": "A2",
+"def": "A title before any woman's family name.",
+"ex": "Write \"Ms\" if you don't know if she is married.",
+"m": {
+"tr": "Bayan (genel)",
+"es": "Sra. (sin estado civil)",
+"pt": "Sra. (sem estado civil)",
+"de": "Frau (allgemein)",
+"ru": "госпожа (без указания брака)",
+"uk": "пані (без зазначення шлюбу)"
+},
+"d": {
+"tr": "Herhangi bir kadının soyadından önce gelen unvan.",
+"es": "Título delante del apellido de cualquier mujer.",
+"pt": "Título antes do sobrenome de qualquer mulher.",
+"de": "Titel vor dem Namen jeder Frau.",
+"ru": "Обращение к любой женщине.",
+"uk": "Звертання до будь-якої жінки."
+},
+"e": "👩",
+"c": "personal"
+},
+{
+"id": "a2-mobile-number",
+"w": "mobile number",
+"ipa": "ˈmoʊ.bəl ˌnʌm.bər",
+"pos": "n",
+"lvl": "A2",
+"def": "The phone number of your mobile phone.",
+"ex": "Please write your mobile number here.",
+"m": {
+"tr": "cep telefonu numarası",
+"es": "número de móvil",
+"pt": "número de celular",
+"de": "Handynummer",
+"ru": "номер мобильного",
+"uk": "номер мобільного"
+},
+"d": {
+"tr": "Cep telefonunun numarası.",
+"es": "El número de tu teléfono móvil.",
+"pt": "O número do seu celular.",
+"de": "Die Nummer des Handys.",
+"ru": "Номер сотового телефона.",
+"uk": "Номер мобільного телефона."
+},
+"e": "📱",
+"c": "personal"
+},
+{
+"id": "a2-country",
+"w": "country",
+"ipa": "ˈkʌn.tri",
+"pos": "n",
+"lvl": "A2",
+"def": "An area of land with its own government, like Turkey.",
+"ex": "Which country are you from?",
+"m": {
+"tr": "ülke",
+"es": "país",
+"pt": "país",
+"de": "Land (Staat)",
+"ru": "страна",
+"uk": "країна"
+},
+"d": {
+"tr": "Türkiye gibi kendi hükümeti olan toprak parçası.",
+"es": "Territorio con su propio gobierno, como Turquía.",
+"pt": "Território com seu próprio governo, como a Turquia.",
+"de": "Gebiet mit eigener Regierung, wie die Türkei.",
+"ru": "Территория со своим правительством.",
+"uk": "Територія з власним урядом."
+},
+"e": "🌍",
+"c": "personal"
+},
+{
+"id": "a2-street-name",
+"w": "street name",
+"ipa": "ˈstrit ˌneɪm",
+"pos": "n",
+"lvl": "A2",
+"def": "The name of the street where you live.",
+"ex": "Write the street name and house number.",
+"m": {
+"tr": "sokak adı",
+"es": "nombre de la calle",
+"pt": "nome da rua",
+"de": "Straßenname",
+"ru": "название улицы",
+"uk": "назва вулиці"
+},
+"d": {
+"tr": "Yaşadığın sokağın adı.",
+"es": "El nombre de la calle donde vives.",
+"pt": "O nome da rua onde você mora.",
+"de": "Der Name der Straße, in der man wohnt.",
+"ru": "Название улицы, где живёшь.",
+"uk": "Назва вулиці, де живеш."
+},
+"e": "🛣️",
+"c": "personal"
+},
+{
+"id": "a2-house-number",
+"w": "house number",
+"ipa": "ˈhaʊs ˌnʌm.bər",
+"pos": "n",
+"lvl": "A2",
+"def": "The number of your house on the street.",
+"ex": "What's your house number?",
+"m": {
+"tr": "kapı numarası",
+"es": "número de la casa",
+"pt": "número da casa",
+"de": "Hausnummer",
+"ru": "номер дома",
+"uk": "номер будинку"
+},
+"d": {
+"tr": "Evinin sokaktaki numarası.",
+"es": "El número de tu casa en la calle.",
+"pt": "O número da sua casa na rua.",
+"de": "Die Nummer des Hauses in der Straße.",
+"ru": "Номер твоего дома на улице.",
+"uk": "Номер твого будинку на вулиці."
+},
+"e": "🔢",
+"c": "personal"
+},
+{
+"id": "a2-form",
+"w": "form",
+"ipa": "fɔrm",
+"pos": "n",
+"lvl": "A2",
+"def": "A paper with spaces where you write information.",
+"ex": "Please fill in this form.",
+"m": {
+"tr": "form",
+"es": "formulario",
+"pt": "formulário",
+"de": "Formular",
+"ru": "анкета, бланк",
+"uk": "анкета, бланк"
+},
+"d": {
+"tr": "Bilgi yazdığın boşlukları olan kâğıt.",
+"es": "Papel con espacios para escribir datos.",
+"pt": "Papel com espaços para escrever dados.",
+"de": "Papier mit Feldern für Angaben.",
+"ru": "Бумага с полями для данных.",
+"uk": "Папір із полями для даних."
+},
+"e": "📋",
+"c": "personal"
+},
+{
+"id": "a2-capital-letters",
+"w": "capital letters",
+"ipa": "ˌkæp.ɪ.təl ˈlet.ərz",
+"pos": "n",
+"lvl": "A2",
+"def": "Big letters like A, B, C.",
+"ex": "Write your name in capital letters.",
+"m": {
+"tr": "büyük harfler",
+"es": "letras mayúsculas",
+"pt": "letras maiúsculas",
+"de": "Großbuchstaben",
+"ru": "заглавные буквы",
+"uk": "великі літери"
+},
+"d": {
+"tr": "A, B, C gibi büyük harfler.",
+"es": "Letras grandes como A, B, C.",
+"pt": "Letras grandes como A, B, C.",
+"de": "Große Buchstaben wie A, B, C.",
+"ru": "Большие буквы, как A, B, C.",
+"uk": "Великі літери, як A, B, C."
+},
+"e": "🔠",
+"c": "personal"
+},
+{
+"id": "a2-tick",
+"w": "tick",
+"ipa": "tɪk",
+"pos": "v",
+"lvl": "A2",
+"def": "To put a ✓ mark in a box.",
+"ex": "Tick the box if you agree.",
+"m": {
+"tr": "işaretlemek (✓)",
+"es": "marcar con una señal",
+"pt": "marcar (✓)",
+"de": "ankreuzen, abhaken",
+"ru": "отмечать галочкой",
+"uk": "позначати галочкою"
+},
+"d": {
+"tr": "Bir kutuya ✓ işareti koymak.",
+"es": "Poner una ✓ en una casilla.",
+"pt": "Colocar um ✓ num quadrado.",
+"de": "Ein ✓ in ein Kästchen setzen.",
+"ru": "Ставить ✓ в клетку.",
+"uk": "Ставити ✓ у клітинку."
+},
+"e": "✅",
+"c": "personal"
+},
+{
+"id": "a2-male",
+"w": "male",
+"ipa": "meɪl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Of the sex that cannot have babies; a man or boy.",
+"ex": "Tick male or female.",
+"m": {
+"tr": "erkek (cinsiyet)",
+"es": "masculino",
+"pt": "masculino",
+"de": "männlich",
+"ru": "мужской",
+"uk": "чоловічий"
+},
+"d": {
+"tr": "Bebek doğuramayan cinsiyetten; erkek.",
+"es": "Del sexo que no puede tener bebés; hombre.",
+"pt": "Do sexo que não pode ter bebês; homem.",
+"de": "Vom Geschlecht, das keine Kinder bekommt.",
+"ru": "Мужского пола.",
+"uk": "Чоловічої статі."
+},
+"e": "♂️",
+"c": "personal"
+},
+{
+"id": "a2-female",
+"w": "female",
+"ipa": "ˈfi.meɪl",
+"pos": "adj",
+"lvl": "A2",
+"def": "Of the sex that can have babies; a woman or girl.",
+"ex": "Is the patient male or female?",
+"m": {
+"tr": "kadın (cinsiyet)",
+"es": "femenino",
+"pt": "feminino",
+"de": "weiblich",
+"ru": "женский",
+"uk": "жіночий"
+},
+"d": {
+"tr": "Bebek doğurabilen cinsiyetten; kadın.",
+"es": "Del sexo que puede tener bebés; mujer.",
+"pt": "Do sexo que pode ter bebês; mulher.",
+"de": "Vom Geschlecht, das Kinder bekommen kann.",
+"ru": "Женского пола.",
+"uk": "Жіночої статі."
+},
+"e": "♀️",
+"c": "personal"
+},
+{
+"id": "a2-suitcase",
+"w": "suitcase",
+"ipa": "ˈsut.keɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A big bag with a handle for carrying clothes when you travel.",
+"ex": "My suitcase is too heavy.",
+"m": {
+"tr": "bavul",
+"es": "maleta",
+"pt": "mala",
+"de": "Koffer",
+"ru": "чемодан",
+"uk": "валіза"
+},
+"d": {
+"tr": "Seyahatte kıyafet taşımak için saplı büyük çanta.",
+"es": "Bolsa grande con asa para la ropa cuando viajas.",
+"pt": "Mala grande com alça para levar roupa na viagem.",
+"de": "Große Tasche mit Griff für Kleidung auf Reisen.",
+"ru": "Большая сумка с ручкой для одежды в поездке.",
+"uk": "Велика сумка з ручкою для одягу в подорожі."
+},
+"e": "🧳",
+"c": "travel"
+},
+{
+"id": "a2-backpack",
+"w": "backpack",
+"ipa": "ˈbæk.pæk",
+"pos": "n",
+"lvl": "A2",
+"def": "A bag you carry on your back.",
+"ex": "I travel with just a backpack.",
+"m": {
+"tr": "sırt çantası",
+"es": "mochila",
+"pt": "mochila",
+"de": "Rucksack",
+"ru": "рюкзак",
+"uk": "рюкзак"
+},
+"d": {
+"tr": "Sırtında taşıdığın çanta.",
+"es": "Bolsa que llevas a la espalda.",
+"pt": "Bolsa que se leva nas costas.",
+"de": "Tasche, die man auf dem Rücken trägt.",
+"ru": "Сумка, которую носят на спине.",
+"uk": "Сумка, яку носять на спині."
+},
+"e": "🎒",
+"c": "travel"
+},
+{
+"id": "a2-check-in",
+"w": "check in",
+"ipa": "ˌtʃek ˈɪn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To tell a hotel or airport that you have arrived.",
+"ex": "We check in at the hotel at two.",
+"m": {
+"tr": "giriş yapmak (otel, havalimanı)",
+"es": "registrarse, facturar",
+"pt": "fazer check-in",
+"de": "einchecken",
+"ru": "регистрироваться",
+"uk": "реєструватися"
+},
+"d": {
+"tr": "Otele ya da havalimanına geldiğini bildirmek.",
+"es": "Decir en el hotel o aeropuerto que has llegado.",
+"pt": "Avisar o hotel ou aeroporto que você chegou.",
+"de": "Im Hotel oder Flughafen seine Ankunft melden.",
+"ru": "Сообщать отелю или аэропорту о прибытии.",
+"uk": "Повідомляти готелю чи аеропорту про прибуття."
+},
+"e": "🛎️",
+"c": "travel"
+},
+{
+"id": "a2-tour",
+"w": "tour",
+"ipa": "tʊr",
+"pos": "n",
+"lvl": "A2",
+"def": "A trip to visit many places.",
+"ex": "We went on a bus tour of the city.",
+"m": {
+"tr": "tur",
+"es": "recorrido, gira",
+"pt": "excursão",
+"de": "Rundfahrt, Tour",
+"ru": "экскурсия, тур",
+"uk": "екскурсія, тур"
+},
+"d": {
+"tr": "Birçok yeri gezmek için yapılan yolculuk.",
+"es": "Viaje para visitar muchos sitios.",
+"pt": "Viagem para visitar muitos lugares.",
+"de": "Reise, um viele Orte zu besuchen.",
+"ru": "Поездка с посещением многих мест.",
+"uk": "Поїздка з відвідуванням багатьох місць."
+},
+"e": "🚌",
+"c": "travel"
+},
+{
+"id": "a2-campsite",
+"w": "campsite",
+"ipa": "ˈkæmp.saɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where people stay in tents.",
+"ex": "The campsite is next to the lake.",
+"m": {
+"tr": "kamp alanı",
+"es": "camping",
+"pt": "área de camping",
+"de": "Campingplatz",
+"ru": "палаточный лагерь",
+"uk": "наметовий табір"
+},
+"d": {
+"tr": "İnsanların çadırda kaldığı yer.",
+"es": "Lugar donde la gente se queda en tiendas.",
+"pt": "Lugar onde as pessoas ficam em barracas.",
+"de": "Ort, an dem man in Zelten übernachtet.",
+"ru": "Место, где живут в палатках.",
+"uk": "Місце, де живуть у наметах."
+},
+"e": "⛺",
+"c": "travel"
+},
+{
+"id": "a2-postcard",
+"w": "postcard",
+"ipa": "ˈpoʊst.kɑrd",
+"pos": "n",
+"lvl": "A2",
+"def": "A card with a picture that you send from a holiday.",
+"ex": "I sent my mum a postcard from Paris.",
+"m": {
+"tr": "kartpostal",
+"es": "postal",
+"pt": "cartão-postal",
+"de": "Postkarte",
+"ru": "открытка",
+"uk": "листівка"
+},
+"d": {
+"tr": "Tatilden gönderdiğin resimli kart.",
+"es": "Tarjeta con una foto que mandas de vacaciones.",
+"pt": "Cartão com foto que você manda das férias.",
+"de": "Karte mit Bild, die man aus dem Urlaub schickt.",
+"ru": "Карточка с картинкой из отпуска.",
+"uk": "Картка з малюнком із відпустки."
+},
+"e": "🖼️",
+"c": "travel"
 }
 ]
