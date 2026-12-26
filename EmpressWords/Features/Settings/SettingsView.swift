@@ -59,6 +59,8 @@ struct SettingsView: View {
                     Button(language.t("settings.reset"), role: .destructive) { confirmReset = true }
                     Text("Empress English · \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")")
                         .font(.footnote).foregroundStyle(Theme.muted)
+                    Text("Word levels: CEFR-J Vocabulary Profile 1.5 (Tono Laboratory, Tokyo University of Foreign Studies) and Octanove Vocabulary Profile C1/C2 1.0 (Octanove Labs, CC BY-SA 4.0).")
+                        .font(.caption2).foregroundStyle(Theme.muted)
                 }
             }
             .scrollContentBackground(.hidden)
