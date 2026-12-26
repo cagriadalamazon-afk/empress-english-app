@@ -11500,5 +11500,1355 @@
 },
 "e": "🌟",
 "c": "describing"
+},
+{
+"id": "b2-slide",
+"w": "slide",
+"ipa": "slaɪd",
+"pos": "n",
+"lvl": "B2",
+"def": "One page of a presentation shown on a screen.",
+"ex": "Let's look at the next slide.",
+"m": {
+"tr": "slayt",
+"es": "diapositiva",
+"pt": "slide",
+"de": "Folie",
+"ru": "слайд",
+"uk": "слайд"
+},
+"d": {
+"tr": "Ekranda gösterilen sunumun bir sayfası.",
+"es": "Una página de una presentación en pantalla.",
+"pt": "Uma página de uma apresentação na tela.",
+"de": "Eine Seite einer Präsentation.",
+"ru": "Одна страница презентации на экране.",
+"uk": "Одна сторінка презентації на екрані."
+},
+"e": "🖼️",
+"c": "bizPresentations"
+},
+{
+"id": "b2-handout",
+"w": "handout",
+"ipa": "ˈhænd.aʊt",
+"pos": "n",
+"lvl": "B2",
+"def": "Printed information given to people at a talk.",
+"ex": "Everyone has a handout with the main points.",
+"m": {
+"tr": "dağıtılan doküman",
+"es": "material impreso",
+"pt": "material de apoio",
+"de": "Handout",
+"ru": "раздаточный материал",
+"uk": "роздатковий матеріал"
+},
+"d": {
+"tr": "Bir konuşmada insanlara verilen basılı bilgi.",
+"es": "Información impresa que se da en una charla.",
+"pt": "Informação impressa entregue numa palestra.",
+"de": "Gedruckte Infos für Zuhörer.",
+"ru": "Печатные материалы для слушателей.",
+"uk": "Друковані матеріали для слухачів."
+},
+"e": "📄",
+"c": "bizPresentations"
+},
+{
+"id": "b2-audience",
+"w": "audience",
+"ipa": "ˈɔ.di.əns",
+"pos": "n",
+"lvl": "B2",
+"def": "The people who watch or listen to a talk.",
+"ex": "Know your audience before you start.",
+"m": {
+"tr": "dinleyici kitlesi",
+"es": "público",
+"pt": "público",
+"de": "Publikum",
+"ru": "аудитория",
+"uk": "аудиторія"
+},
+"d": {
+"tr": "Bir konuşmayı izleyen ya da dinleyen insanlar.",
+"es": "Las personas que ven o escuchan una charla.",
+"pt": "As pessoas que assistem ou ouvem uma palestra.",
+"de": "Die Leute, die einem Vortrag zuhören.",
+"ru": "Люди, слушающие выступление.",
+"uk": "Люди, що слухають виступ."
+},
+"e": "👥",
+"c": "bizPresentations"
+},
+{
+"id": "b2-outline",
+"w": "outline",
+"ipa": "ˈaʊt.laɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A short plan of the main points.",
+"ex": "First, I'll give you an outline of my talk.",
+"m": {
+"tr": "ana hatlar",
+"es": "esquema",
+"pt": "esboço",
+"de": "Gliederung",
+"ru": "план (тезисы)",
+"uk": "план (тези)"
+},
+"d": {
+"tr": "Ana noktaların kısa planı.",
+"es": "Plan breve de los puntos principales.",
+"pt": "Plano breve dos pontos principais.",
+"de": "Kurzer Plan der Hauptpunkte.",
+"ru": "Краткий план основных пунктов.",
+"uk": "Короткий план основних пунктів."
+},
+"e": "🗒️",
+"c": "bizPresentations"
+},
+{
+"id": "b2-visual-aid",
+"w": "visual aid",
+"ipa": "ˌvɪʒ.u.əl ˈeɪd",
+"pos": "n",
+"lvl": "B2",
+"def": "A picture, chart or video that helps explain a talk.",
+"ex": "Use visual aids to keep people interested.",
+"m": {
+"tr": "görsel materyal",
+"es": "apoyo visual",
+"pt": "recurso visual",
+"de": "Anschauungsmaterial",
+"ru": "наглядное пособие",
+"uk": "наочний матеріал"
+},
+"d": {
+"tr": "Bir konuşmayı açıklamaya yardım eden resim, grafik ya da video.",
+"es": "Imagen, gráfico o vídeo que ayuda a explicar una charla.",
+"pt": "Imagem, gráfico ou vídeo que ajuda a explicar.",
+"de": "Bild oder Grafik, das den Vortrag erklärt.",
+"ru": "Картинка или видео, поясняющие доклад.",
+"uk": "Картинка чи відео, що пояснюють доповідь."
+},
+"e": "📺",
+"c": "bizPresentations"
+},
+{
+"id": "b2-bullet-point",
+"w": "bullet point",
+"ipa": "ˈbʊl.ɪt ˌpɔɪnt",
+"pos": "n",
+"lvl": "B2",
+"def": "A short line of text with a dot in front.",
+"ex": "Keep each slide to three bullet points.",
+"m": {
+"tr": "madde işareti",
+"es": "viñeta",
+"pt": "tópico (marcador)",
+"de": "Aufzählungspunkt",
+"ru": "пункт списка",
+"uk": "пункт списку"
+},
+"d": {
+"tr": "Önünde nokta olan kısa metin satırı.",
+"es": "Línea corta de texto con un punto delante.",
+"pt": "Linha curta de texto com um ponto na frente.",
+"de": "Kurze Textzeile mit Punkt davor.",
+"ru": "Короткая строка с точкой впереди.",
+"uk": "Короткий рядок із крапкою попереду."
+},
+"e": "•",
+"c": "bizPresentations"
+},
+{
+"id": "b2-graph",
+"w": "graph",
+"ipa": "ɡræf",
+"pos": "n",
+"lvl": "B2",
+"def": "A drawing with lines that shows how numbers change.",
+"ex": "The graph shows sales over five years.",
+"m": {
+"tr": "grafik (çizgi)",
+"es": "gráfica",
+"pt": "gráfico (de linhas)",
+"de": "Diagramm (Linie)",
+"ru": "график",
+"uk": "графік"
+},
+"d": {
+"tr": "Sayıların nasıl değiştiğini çizgilerle gösteren çizim.",
+"es": "Dibujo con líneas que muestra cómo cambian los números.",
+"pt": "Desenho com linhas que mostra a variação dos números.",
+"de": "Zeichnung mit Linien für Zahlenverläufe.",
+"ru": "Рисунок с линиями изменения чисел.",
+"uk": "Малюнок із лініями зміни чисел."
+},
+"e": "📈",
+"c": "bizPresentations"
+},
+{
+"id": "b2-pie-chart",
+"w": "pie chart",
+"ipa": "ˈpaɪ ˌtʃɑrt",
+"pos": "n",
+"lvl": "B2",
+"def": "A circle divided into parts to show amounts.",
+"ex": "The pie chart shows where our customers live.",
+"m": {
+"tr": "pasta grafik",
+"es": "gráfico circular",
+"pt": "gráfico de pizza",
+"de": "Kreisdiagramm",
+"ru": "круговая диаграмма",
+"uk": "кругова діаграма"
+},
+"d": {
+"tr": "Miktarları göstermek için parçalara bölünmüş daire.",
+"es": "Círculo dividido en partes para mostrar cantidades.",
+"pt": "Círculo dividido em partes para mostrar quantidades.",
+"de": "Kreis, in Teile geteilt, für Mengen.",
+"ru": "Круг, разделённый на доли.",
+"uk": "Коло, поділене на частки."
+},
+"e": "🥧",
+"c": "bizPresentations"
+},
+{
+"id": "b2-bar-chart",
+"w": "bar chart",
+"ipa": "ˈbɑr ˌtʃɑrt",
+"pos": "n",
+"lvl": "B2",
+"def": "A chart with long blocks that show amounts.",
+"ex": "The bar chart compares our four shops.",
+"m": {
+"tr": "sütun grafik",
+"es": "gráfico de barras",
+"pt": "gráfico de barras",
+"de": "Balkendiagramm",
+"ru": "столбчатая диаграмма",
+"uk": "стовпчикова діаграма"
+},
+"d": {
+"tr": "Miktarları uzun bloklarla gösteren grafik.",
+"es": "Gráfico con barras que muestran cantidades.",
+"pt": "Gráfico com barras que mostram quantidades.",
+"de": "Diagramm mit Balken für Mengen.",
+"ru": "Диаграмма со столбиками.",
+"uk": "Діаграма зі стовпчиками."
+},
+"e": "📊",
+"c": "bizPresentations"
+},
+{
+"id": "b2-q-a-session",
+"w": "Q&A session",
+"ipa": "ˌkju.ənˈeɪ ˌseʃ.ən",
+"pos": "n",
+"lvl": "B2",
+"def": "Time at the end of a talk for questions.",
+"ex": "We'll have a Q&A session at the end.",
+"m": {
+"tr": "soru-cevap bölümü",
+"es": "turno de preguntas",
+"pt": "sessão de perguntas",
+"de": "Fragerunde",
+"ru": "сессия вопросов и ответов",
+"uk": "сесія запитань і відповідей"
+},
+"d": {
+"tr": "Konuşmanın sonunda sorular için ayrılan süre.",
+"es": "Tiempo al final de una charla para preguntas.",
+"pt": "Tempo no fim da palestra para perguntas.",
+"de": "Zeit am Ende für Fragen.",
+"ru": "Время для вопросов в конце.",
+"uk": "Час для запитань наприкінці."
+},
+"e": "❓",
+"c": "bizPresentations"
+},
+{
+"id": "b2-opening",
+"w": "opening",
+"ipa": "ˈoʊ.pə.nɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "The first part of a talk.",
+"ex": "A strong opening catches attention.",
+"m": {
+"tr": "açılış",
+"es": "introducción",
+"pt": "abertura",
+"de": "Einstieg",
+"ru": "вступление",
+"uk": "вступ"
+},
+"d": {
+"tr": "Bir konuşmanın ilk bölümü.",
+"es": "La primera parte de una charla.",
+"pt": "A primeira parte de uma palestra.",
+"de": "Der erste Teil eines Vortrags.",
+"ru": "Первая часть выступления.",
+"uk": "Перша частина виступу."
+},
+"e": "🎬",
+"c": "bizPresentations"
+},
+{
+"id": "b2-conclusion",
+"w": "conclusion",
+"ipa": "kənˈklu.ʒən",
+"pos": "n",
+"lvl": "B2",
+"def": "The last part of a talk that sums it up.",
+"ex": "In conclusion, we need more staff.",
+"m": {
+"tr": "sonuç (bölümü)",
+"es": "conclusión",
+"pt": "conclusão",
+"de": "Schluss",
+"ru": "заключение",
+"uk": "висновок"
+},
+"d": {
+"tr": "Konuşmanın özetleyen son bölümü.",
+"es": "La última parte que resume una charla.",
+"pt": "A última parte que resume uma palestra.",
+"de": "Der letzte, zusammenfassende Teil.",
+"ru": "Последняя, итоговая часть выступления.",
+"uk": "Остання, підсумкова частина виступу."
+},
+"e": "🏁",
+"c": "bizPresentations"
+},
+{
+"id": "b2-refer-to",
+"w": "refer to",
+"ipa": "rɪˈfɜr tu",
+"pos": "pv",
+"lvl": "B2",
+"def": "To mention or look at something.",
+"ex": "Please refer to page 4 of the handout.",
+"m": {
+"tr": "başvurmak, değinmek",
+"es": "remitirse a",
+"pt": "consultar",
+"de": "verweisen auf",
+"ru": "ссылаться на",
+"uk": "посилатися на"
+},
+"d": {
+"tr": "Bir şeyden bahsetmek ya da ona bakmak.",
+"es": "Mencionar o mirar algo.",
+"pt": "Mencionar ou olhar algo.",
+"de": "Etwas erwähnen oder nachsehen.",
+"ru": "Упоминать или смотреть.",
+"uk": "Згадувати чи дивитися."
+},
+"e": "👉",
+"c": "bizPresentations"
+},
+{
+"id": "b2-highlight",
+"w": "highlight",
+"ipa": "ˈhaɪ.laɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To show that something is important.",
+"ex": "I'd like to highlight three key results.",
+"m": {
+"tr": "öne çıkarmak",
+"es": "resaltar",
+"pt": "destacar",
+"de": "hervorheben",
+"ru": "выделять",
+"uk": "виділяти"
+},
+"d": {
+"tr": "Bir şeyin önemli olduğunu göstermek.",
+"es": "Mostrar que algo es importante.",
+"pt": "Mostrar que algo é importante.",
+"de": "Zeigen, dass etwas wichtig ist.",
+"ru": "Отмечать важность.",
+"uk": "Позначати важливість."
+},
+"e": "🖍️",
+"c": "bizPresentations"
+},
+{
+"id": "b2-illustrate",
+"w": "illustrate",
+"ipa": "ˈɪl.ə.streɪt",
+"pos": "v",
+"lvl": "B2",
+"def": "To explain something by using examples or pictures.",
+"ex": "Let me illustrate this with an example.",
+"m": {
+"tr": "örneklerle açıklamak",
+"es": "ilustrar",
+"pt": "ilustrar",
+"de": "veranschaulichen",
+"ru": "иллюстрировать",
+"uk": "ілюструвати"
+},
+"d": {
+"tr": "Bir şeyi örnek ya da resim kullanarak açıklamak.",
+"es": "Explicar algo con ejemplos o imágenes.",
+"pt": "Explicar algo com exemplos ou imagens.",
+"de": "Mit Beispielen erklären.",
+"ru": "Объяснять с примерами.",
+"uk": "Пояснювати на прикладах."
+},
+"e": "🎨",
+"c": "bizPresentations"
+},
+{
+"id": "b2-overview",
+"w": "overview",
+"ipa": "ˈoʊ.vər.vju",
+"pos": "n",
+"lvl": "B2",
+"def": "A short general description of something.",
+"ex": "Here is an overview of the project.",
+"m": {
+"tr": "genel bakış",
+"es": "visión general",
+"pt": "visão geral",
+"de": "Überblick",
+"ru": "обзор",
+"uk": "огляд"
+},
+"d": {
+"tr": "Bir şeyin kısa genel tanımı.",
+"es": "Descripción general y breve de algo.",
+"pt": "Descrição geral e breve de algo.",
+"de": "Kurze allgemeine Beschreibung.",
+"ru": "Краткое общее описание.",
+"uk": "Короткий загальний опис."
+},
+"e": "🔭",
+"c": "bizPresentations"
+},
+{
+"id": "b2-rehearse",
+"w": "rehearse",
+"ipa": "rɪˈhɜrs",
+"pos": "v",
+"lvl": "B2",
+"def": "To practise a talk before you give it.",
+"ex": "I rehearsed my presentation three times.",
+"m": {
+"tr": "prova yapmak",
+"es": "ensayar",
+"pt": "ensaiar",
+"de": "proben",
+"ru": "репетировать",
+"uk": "репетирувати"
+},
+"d": {
+"tr": "Bir konuşmayı yapmadan önce alıştırma yapmak.",
+"es": "Practicar una charla antes de darla.",
+"pt": "Praticar uma palestra antes de fazê-la.",
+"de": "Einen Vortrag vorher üben.",
+"ru": "Отрабатывать выступление заранее.",
+"uk": "Відпрацьовувати виступ заздалегідь."
+},
+"e": "🎭",
+"c": "bizPresentations"
+},
+{
+"id": "b2-projector",
+"w": "projector",
+"ipa": "prəˈdʒek.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A machine that shows pictures on a wall or screen.",
+"ex": "The projector isn't working.",
+"m": {
+"tr": "projeksiyon cihazı",
+"es": "proyector",
+"pt": "projetor",
+"de": "Beamer",
+"ru": "проектор",
+"uk": "проєктор"
+},
+"d": {
+"tr": "Resimleri duvara ya da ekrana yansıtan makine.",
+"es": "Aparato que muestra imágenes en una pared o pantalla.",
+"pt": "Aparelho que mostra imagens numa parede ou tela.",
+"de": "Gerät, das Bilder an die Wand wirft.",
+"ru": "Прибор, показывающий изображение на экране.",
+"uk": "Прилад, що показує зображення на екрані."
+},
+"e": "📽️",
+"c": "bizPresentations"
+},
+{
+"id": "b2-key-takeaway",
+"w": "key takeaway",
+"ipa": "ˌki ˈteɪk.ə.weɪ",
+"pos": "n",
+"lvl": "B2",
+"def": "The most important point people should remember.",
+"ex": "The key takeaway is: customers want speed.",
+"m": {
+"tr": "ana çıkarım",
+"es": "idea clave",
+"pt": "principal lição",
+"de": "wichtigste Erkenntnis",
+"ru": "главный вывод",
+"uk": "головний висновок"
+},
+"d": {
+"tr": "İnsanların hatırlaması gereken en önemli nokta.",
+"es": "El punto más importante que se debe recordar.",
+"pt": "O ponto mais importante a lembrar.",
+"de": "Wichtigster Punkt zum Merken.",
+"ru": "Самое важное, что нужно запомнить.",
+"uk": "Найважливіше, що треба запам'ятати."
+},
+"e": "🔑",
+"c": "bizPresentations"
+},
+{
+"id": "b2-stage-fright",
+"w": "stage fright",
+"ipa": "ˈsteɪdʒ ˌfraɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "Fear of speaking in front of many people.",
+"ex": "I always get stage fright before presentations.",
+"m": {
+"tr": "sahne korkusu",
+"es": "miedo escénico",
+"pt": "medo de palco",
+"de": "Lampenfieber",
+"ru": "страх сцены",
+"uk": "страх сцени"
+},
+"d": {
+"tr": "Birçok kişinin önünde konuşma korkusu.",
+"es": "Miedo a hablar delante de mucha gente.",
+"pt": "Medo de falar na frente de muita gente.",
+"de": "Angst, vor vielen Menschen zu sprechen.",
+"ru": "Страх выступать перед людьми.",
+"uk": "Страх виступати перед людьми."
+},
+"e": "😰",
+"c": "bizPresentations"
+},
+{
+"id": "b2-deliver",
+"w": "deliver",
+"ipa": "dɪˈlɪv.ər",
+"pos": "v",
+"lvl": "B2",
+"def": "To give a speech or presentation.",
+"ex": "She delivered an excellent presentation.",
+"m": {
+"tr": "sunmak (konuşma)",
+"es": "dar (una charla)",
+"pt": "fazer (uma apresentação)",
+"de": "halten (Vortrag)",
+"ru": "выступать с (речью)",
+"uk": "виголошувати"
+},
+"d": {
+"tr": "Bir konuşma ya da sunum yapmak.",
+"es": "Dar un discurso o presentación.",
+"pt": "Fazer um discurso ou apresentação.",
+"de": "Eine Rede oder einen Vortrag halten.",
+"ru": "Произносить речь или доклад.",
+"uk": "Виголошувати промову чи доповідь."
+},
+"e": "🎤",
+"c": "bizPresentations"
+},
+{
+"id": "b2-turn-to",
+"w": "turn to",
+"ipa": "ˈtɜrn tu",
+"pos": "pv",
+"lvl": "B2",
+"def": "To start talking about a new topic.",
+"ex": "Now let's turn to the budget.",
+"m": {
+"tr": "geçmek (konuya)",
+"es": "pasar a",
+"pt": "passar para",
+"de": "übergehen zu",
+"ru": "переходить к",
+"uk": "переходити до"
+},
+"d": {
+"tr": "Yeni bir konudan bahsetmeye başlamak.",
+"es": "Empezar a hablar de otro tema.",
+"pt": "Começar a falar de outro assunto.",
+"de": "Mit einem neuen Thema beginnen.",
+"ru": "Начинать говорить о новой теме.",
+"uk": "Починати говорити про нову тему."
+},
+"e": "➡️",
+"c": "bizPresentations"
+},
+{
+"id": "b2-trend",
+"w": "trend",
+"ipa": "trend",
+"pos": "n",
+"lvl": "B2",
+"def": "A general direction of change.",
+"ex": "There is a trend towards online shopping.",
+"m": {
+"tr": "trend, akım",
+"es": "tendencia del mercado",
+"pt": "tendência de mercado",
+"de": "Trend",
+"ru": "тенденция",
+"uk": "тенденція"
+},
+"d": {
+"tr": "Değişimin genel yönü.",
+"es": "Dirección general de un cambio.",
+"pt": "Direção geral de uma mudança.",
+"de": "Allgemeine Richtung einer Veränderung.",
+"ru": "Общее направление изменений.",
+"uk": "Загальний напрям змін."
+},
+"e": "📉",
+"c": "bizPresentations"
+},
+{
+"id": "b2-figures",
+"w": "figures",
+"ipa": "ˈfɪɡ.jərz",
+"pos": "n",
+"lvl": "B2",
+"def": "Numbers, especially official ones.",
+"ex": "The latest figures show strong growth.",
+"m": {
+"tr": "rakamlar",
+"es": "cifras",
+"pt": "números",
+"de": "Zahlen",
+"ru": "цифры, данные",
+"uk": "цифри, дані"
+},
+"d": {
+"tr": "Özellikle resmî sayılar.",
+"es": "Números, sobre todo oficiales.",
+"pt": "Números, sobretudo oficiais.",
+"de": "Zahlen, besonders offizielle.",
+"ru": "Числа, особенно официальные.",
+"uk": "Числа, особливо офіційні."
+},
+"e": "🔢",
+"c": "bizPresentations"
+},
+{
+"id": "b2-keynote-speech",
+"w": "keynote speech",
+"ipa": "ˈki.noʊt ˌspitʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "The main talk at a conference.",
+"ex": "The CEO gave the keynote speech.",
+"m": {
+"tr": "açılış konuşması",
+"es": "discurso principal",
+"pt": "palestra principal",
+"de": "Grundsatzrede",
+"ru": "основной доклад",
+"uk": "основна доповідь"
+},
+"d": {
+"tr": "Bir konferanstaki ana konuşma.",
+"es": "La charla principal de un congreso.",
+"pt": "A palestra principal de uma conferência.",
+"de": "Hauptrede auf einer Konferenz.",
+"ru": "Главный доклад на конференции.",
+"uk": "Головна доповідь на конференції."
+},
+"e": "🎙️",
+"c": "bizPresentations"
+},
+{
+"id": "b2-brand-awareness",
+"w": "brand awareness",
+"ipa": "ˈbrænd əˌwer.nəs",
+"pos": "n",
+"lvl": "B2",
+"def": "How well people know a brand.",
+"ex": "The campaign increased brand awareness.",
+"m": {
+"tr": "marka bilinirliği",
+"es": "reconocimiento de marca",
+"pt": "reconhecimento da marca",
+"de": "Markenbekanntheit",
+"ru": "узнаваемость бренда",
+"uk": "упізнаваність бренду"
+},
+"d": {
+"tr": "İnsanların bir markayı ne kadar iyi tanıdığı.",
+"es": "Lo bien que la gente conoce una marca.",
+"pt": "Quanto as pessoas conhecem uma marca.",
+"de": "Wie gut Leute eine Marke kennen.",
+"ru": "Насколько люди знают бренд.",
+"uk": "Наскільки люди знають бренд."
+},
+"e": "🧠",
+"c": "bizMarketing"
+},
+{
+"id": "b2-target-market",
+"w": "target market",
+"ipa": "ˈtɑr.ɡɪt ˌmɑr.kɪt",
+"pos": "n",
+"lvl": "B2",
+"def": "The group of people a company wants to sell to.",
+"ex": "Our target market is young families.",
+"m": {
+"tr": "hedef pazar",
+"es": "mercado objetivo",
+"pt": "mercado-alvo",
+"de": "Zielmarkt",
+"ru": "целевой рынок",
+"uk": "цільовий ринок"
+},
+"d": {
+"tr": "Bir şirketin satış yapmak istediği insan grubu.",
+"es": "Grupo de gente a la que quiere vender una empresa.",
+"pt": "Grupo de pessoas para quem a empresa quer vender.",
+"de": "Gruppe, an die eine Firma verkaufen will.",
+"ru": "Группа людей, которым хотят продавать.",
+"uk": "Група людей, яким хочуть продавати."
+},
+"e": "🎯",
+"c": "bizMarketing"
+},
+{
+"id": "b2-advertising-campaign",
+"w": "advertising campaign",
+"ipa": "ˈæd.vər.taɪ.zɪŋ kæmˌpeɪn",
+"pos": "n",
+"lvl": "B2",
+"def": "A series of adverts for one product.",
+"ex": "The new advertising campaign starts in May.",
+"m": {
+"tr": "reklam kampanyası",
+"es": "campaña publicitaria",
+"pt": "campanha publicitária",
+"de": "Werbekampagne",
+"ru": "рекламная кампания",
+"uk": "рекламна кампанія"
+},
+"d": {
+"tr": "Bir ürün için bir dizi reklam.",
+"es": "Serie de anuncios para un producto.",
+"pt": "Série de anúncios de um produto.",
+"de": "Reihe von Werbungen für ein Produkt.",
+"ru": "Серия реклам одного товара.",
+"uk": "Серія реклам одного товару."
+},
+"e": "📢",
+"c": "bizMarketing"
+},
+{
+"id": "b2-slogan",
+"w": "slogan",
+"ipa": "ˈsloʊ.ɡən",
+"pos": "n",
+"lvl": "B2",
+"def": "A short phrase that is easy to remember, used in adverts.",
+"ex": "\"Just do it\" is a famous slogan.",
+"m": {
+"tr": "slogan",
+"es": "eslogan",
+"pt": "slogan",
+"de": "Werbespruch",
+"ru": "слоган",
+"uk": "слоган"
+},
+"d": {
+"tr": "Reklamlarda kullanılan, akılda kalması kolay kısa söz.",
+"es": "Frase corta y fácil de recordar usada en anuncios.",
+"pt": "Frase curta e fácil de lembrar usada em anúncios.",
+"de": "Kurzer, einprägsamer Werbesatz.",
+"ru": "Короткая запоминающаяся фраза.",
+"uk": "Коротка фраза, що запам'ятовується."
+},
+"e": "💬",
+"c": "bizMarketing"
+},
+{
+"id": "b2-logo",
+"w": "logo",
+"ipa": "ˈloʊ.ɡoʊ",
+"pos": "n",
+"lvl": "B2",
+"def": "A design that shows a company's name or brand.",
+"ex": "They changed their logo last year.",
+"m": {
+"tr": "logo",
+"es": "logotipo",
+"pt": "logotipo",
+"de": "Logo",
+"ru": "логотип",
+"uk": "логотип"
+},
+"d": {
+"tr": "Bir şirketin adını ya da markasını gösteren tasarım.",
+"es": "Diseño que representa a una empresa o marca.",
+"pt": "Desenho que representa uma empresa ou marca.",
+"de": "Zeichen für eine Firma oder Marke.",
+"ru": "Знак компании или бренда.",
+"uk": "Знак компанії чи бренду."
+},
+"e": "🔣",
+"c": "bizMarketing"
+},
+{
+"id": "b2-market-research",
+"w": "market research",
+"ipa": "ˌmɑr.kɪt rɪˈsɜrtʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "Finding out what customers want and need.",
+"ex": "Market research showed people want cheaper options.",
+"m": {
+"tr": "pazar araştırması",
+"es": "estudio de mercado",
+"pt": "pesquisa de mercado",
+"de": "Marktforschung",
+"ru": "маркетинговое исследование",
+"uk": "маркетингове дослідження"
+},
+"d": {
+"tr": "Müşterilerin ne istediğini ve neye ihtiyaç duyduğunu bulmak.",
+"es": "Averiguar qué quieren y necesitan los clientes.",
+"pt": "Descobrir o que os clientes querem e precisam.",
+"de": "Herausfinden, was Kunden wollen.",
+"ru": "Выяснение потребностей клиентов.",
+"uk": "З'ясування потреб клієнтів."
+},
+"e": "🔬",
+"c": "bizMarketing"
+},
+{
+"id": "b2-survey",
+"w": "survey",
+"ipa": "ˈsɜr.veɪ",
+"pos": "n",
+"lvl": "B2",
+"def": "A set of questions to find out people's opinions.",
+"ex": "Please complete our short customer survey.",
+"m": {
+"tr": "anket",
+"es": "encuesta",
+"pt": "pesquisa (questionário)",
+"de": "Umfrage",
+"ru": "опрос",
+"uk": "опитування"
+},
+"d": {
+"tr": "İnsanların görüşlerini öğrenmek için soru dizisi.",
+"es": "Conjunto de preguntas para conocer opiniones.",
+"pt": "Conjunto de perguntas para saber opiniões.",
+"de": "Fragen, um Meinungen zu erfahren.",
+"ru": "Набор вопросов для выяснения мнений.",
+"uk": "Набір питань для з'ясування думок."
+},
+"e": "📋",
+"c": "bizMarketing"
+},
+{
+"id": "b2-consumer",
+"w": "consumer",
+"ipa": "kənˈsu.mər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person who buys and uses products.",
+"ex": "Consumers are spending less this year.",
+"m": {
+"tr": "tüketici",
+"es": "consumidor",
+"pt": "consumidor",
+"de": "Verbraucher",
+"ru": "потребитель",
+"uk": "споживач"
+},
+"d": {
+"tr": "Ürün satın alıp kullanan kişi.",
+"es": "Persona que compra y usa productos.",
+"pt": "Pessoa que compra e usa produtos.",
+"de": "Person, die Produkte kauft und nutzt.",
+"ru": "Человек, покупающий товары.",
+"uk": "Людина, що купує товари."
+},
+"e": "🛍️",
+"c": "bizMarketing"
+},
+{
+"id": "b2-competitor",
+"w": "competitor",
+"ipa": "kəmˈpet.ɪ.tər",
+"pos": "n",
+"lvl": "B2",
+"def": "A company that sells the same things as you.",
+"ex": "Our main competitor lowered its prices.",
+"m": {
+"tr": "rakip firma",
+"es": "competidor",
+"pt": "concorrente",
+"de": "Konkurrent",
+"ru": "конкурент",
+"uk": "конкурент"
+},
+"d": {
+"tr": "Seninle aynı şeyleri satan şirket.",
+"es": "Empresa que vende lo mismo que tú.",
+"pt": "Empresa que vende o mesmo que você.",
+"de": "Firma, die dasselbe verkauft.",
+"ru": "Компания, продающая то же самое.",
+"uk": "Компанія, що продає те саме."
+},
+"e": "🥊",
+"c": "bizMarketing"
+},
+{
+"id": "b2-launch",
+"w": "launch",
+"ipa": "lɔntʃ",
+"pos": "v",
+"lvl": "B2",
+"def": "To start selling a new product.",
+"ex": "We will launch the app in March.",
+"m": {
+"tr": "piyasaya sürmek",
+"es": "lanzar",
+"pt": "lançar",
+"de": "auf den Markt bringen",
+"ru": "запускать (продукт)",
+"uk": "запускати (продукт)"
+},
+"d": {
+"tr": "Yeni bir ürünü satmaya başlamak.",
+"es": "Empezar a vender un producto nuevo.",
+"pt": "Começar a vender um produto novo.",
+"de": "Ein neues Produkt verkaufen beginnen.",
+"ru": "Начинать продажу нового товара.",
+"uk": "Починати продаж нового товару."
+},
+"e": "🚀",
+"c": "bizMarketing"
+},
+{
+"id": "b2-social-media",
+"w": "social media",
+"ipa": "ˌsoʊ.ʃəl ˈmi.di.ə",
+"pos": "n",
+"lvl": "B2",
+"def": "Websites and apps where people share posts.",
+"ex": "We advertise mostly on social media.",
+"m": {
+"tr": "sosyal medya",
+"es": "redes sociales",
+"pt": "redes sociais",
+"de": "soziale Medien",
+"ru": "соцсети",
+"uk": "соцмережі"
+},
+"d": {
+"tr": "İnsanların paylaşım yaptığı site ve uygulamalar.",
+"es": "Webs y apps donde la gente comparte publicaciones.",
+"pt": "Sites e apps onde as pessoas compartilham posts.",
+"de": "Websites und Apps zum Teilen von Beiträgen.",
+"ru": "Сайты и приложения для публикаций.",
+"uk": "Сайти й застосунки для публікацій."
+},
+"e": "📱",
+"c": "bizMarketing"
+},
+{
+"id": "b2-influencer",
+"w": "influencer",
+"ipa": "ˈɪn.flu.ən.sər",
+"pos": "n",
+"lvl": "B2",
+"def": "A person with many online followers who promotes products.",
+"ex": "We paid an influencer to show our product.",
+"m": {
+"tr": "fenomen",
+"es": "influencer",
+"pt": "influenciador",
+"de": "Influencer",
+"ru": "инфлюенсер",
+"uk": "інфлюенсер"
+},
+"d": {
+"tr": "Ürünleri tanıtan, çok sayıda çevrimiçi takipçisi olan kişi.",
+"es": "Persona con muchos seguidores que promociona productos.",
+"pt": "Pessoa com muitos seguidores que divulga produtos.",
+"de": "Person mit vielen Followern, die Werbung macht.",
+"ru": "Человек с подписчиками, рекламирующий товары.",
+"uk": "Людина з підписниками, що рекламує товари."
+},
+"e": "🤳",
+"c": "bizMarketing"
+},
+{
+"id": "b2-advert",
+"w": "advert",
+"ipa": "ˈæd.vɜrt",
+"pos": "n",
+"lvl": "B2",
+"def": "A picture, film or text that tries to sell something.",
+"ex": "I saw an advert for this phone on TV.",
+"m": {
+"tr": "reklam",
+"es": "anuncio",
+"pt": "anúncio",
+"de": "Werbung, Anzeige",
+"ru": "реклама",
+"uk": "реклама"
+},
+"d": {
+"tr": "Bir şey satmaya çalışan resim, film ya da yazı.",
+"es": "Imagen, vídeo o texto que intenta vender algo.",
+"pt": "Imagem, filme ou texto que tenta vender algo.",
+"de": "Bild oder Film, der etwas verkaufen will.",
+"ru": "Изображение или текст для продажи.",
+"uk": "Зображення чи текст для продажу."
+},
+"e": "📰",
+"c": "bizMarketing"
+},
+{
+"id": "b2-commercial",
+"w": "commercial",
+"ipa": "kəˈmɜr.ʃəl",
+"pos": "n",
+"lvl": "B2",
+"def": "An advert on television or radio.",
+"ex": "They made a funny commercial for the Super Bowl.",
+"m": {
+"tr": "reklam filmi",
+"es": "spot publicitario",
+"pt": "comercial (de TV)",
+"de": "Werbespot",
+"ru": "рекламный ролик",
+"uk": "рекламний ролик"
+},
+"d": {
+"tr": "Televizyonda ya da radyoda reklam.",
+"es": "Anuncio en televisión o radio.",
+"pt": "Anúncio na TV ou rádio.",
+"de": "Werbung im Fernsehen oder Radio.",
+"ru": "Реклама на ТВ или радио.",
+"uk": "Реклама на ТБ чи радіо."
+},
+"e": "📺",
+"c": "bizMarketing"
+},
+{
+"id": "b2-market-share",
+"w": "market share",
+"ipa": "ˌmɑr.kɪt ˈʃer",
+"pos": "n",
+"lvl": "B2",
+"def": "The part of all sales that one company has.",
+"ex": "Our market share grew to 15%.",
+"m": {
+"tr": "pazar payı",
+"es": "cuota de mercado",
+"pt": "participação de mercado",
+"de": "Marktanteil",
+"ru": "доля рынка",
+"uk": "частка ринку"
+},
+"d": {
+"tr": "Bir şirketin tüm satışlardaki payı.",
+"es": "La parte de todas las ventas que tiene una empresa.",
+"pt": "A parte de todas as vendas de uma empresa.",
+"de": "Anteil einer Firma an allen Verkäufen.",
+"ru": "Часть всех продаж у одной компании.",
+"uk": "Частка всіх продажів однієї компанії."
+},
+"e": "🥧",
+"c": "bizMarketing"
+},
+{
+"id": "b2-niche",
+"w": "niche",
+"ipa": "nitʃ",
+"pos": "n",
+"lvl": "B2",
+"def": "A small, special part of a market.",
+"ex": "They found a niche selling vegan shoes.",
+"m": {
+"tr": "niş",
+"es": "nicho",
+"pt": "nicho",
+"de": "Nische",
+"ru": "ниша",
+"uk": "ніша"
+},
+"d": {
+"tr": "Bir pazarın küçük, özel bir bölümü.",
+"es": "Parte pequeña y especial de un mercado.",
+"pt": "Parte pequena e especial de um mercado.",
+"de": "Kleiner, spezieller Marktbereich.",
+"ru": "Небольшая особая часть рынка.",
+"uk": "Невелика особлива частина ринку."
+},
+"e": "🔍",
+"c": "bizMarketing"
+},
+{
+"id": "b2-demographic",
+"w": "demographic",
+"ipa": "ˌdem.əˈɡræf.ɪk",
+"pos": "n",
+"lvl": "B2",
+"def": "A group of people of the same age, income, etc.",
+"ex": "Our app is popular with the 18–24 demographic.",
+"m": {
+"tr": "demografik grup",
+"es": "grupo demográfico",
+"pt": "público demográfico",
+"de": "Zielgruppe (demografisch)",
+"ru": "демографическая группа",
+"uk": "демографічна група"
+},
+"d": {
+"tr": "Aynı yaş, gelir vb. olan insan grubu.",
+"es": "Grupo de personas de la misma edad, ingresos, etc.",
+"pt": "Grupo de pessoas da mesma idade, renda etc.",
+"de": "Gruppe mit gleichem Alter, Einkommen usw.",
+"ru": "Группа людей одного возраста, дохода и т. п.",
+"uk": "Група людей одного віку, доходу тощо."
+},
+"e": "👨‍👩‍👧",
+"c": "bizMarketing"
+},
+{
+"id": "b2-word-of-mouth",
+"w": "word of mouth",
+"ipa": "ˌwɜrd əv ˈmaʊθ",
+"pos": "n",
+"lvl": "B2",
+"def": "When people tell their friends about a product.",
+"ex": "Most of our customers come by word of mouth.",
+"m": {
+"tr": "kulaktan kulağa",
+"es": "boca a boca",
+"pt": "boca a boca",
+"de": "Mundpropaganda",
+"ru": "сарафанное радио",
+"uk": "сарафанне радіо"
+},
+"d": {
+"tr": "İnsanların bir ürünü arkadaşlarına anlatması.",
+"es": "Cuando la gente habla de un producto a sus amigos.",
+"pt": "Quando as pessoas falam de um produto aos amigos.",
+"de": "Wenn Leute Freunden von einem Produkt erzählen.",
+"ru": "Когда люди советуют товар друзьям.",
+"uk": "Коли люди радять товар друзям."
+},
+"e": "🗣️",
+"c": "bizMarketing"
+},
+{
+"id": "b2-go-viral",
+"w": "go viral",
+"ipa": "ˌɡoʊ ˈvaɪ.rəl",
+"pos": "phr",
+"lvl": "B2",
+"def": "To spread very quickly on the internet.",
+"ex": "We hope our new video will go viral.",
+"m": {
+"tr": "viral olmak",
+"es": "hacerse viral",
+"pt": "viralizar",
+"de": "viral gehen",
+"ru": "стать вирусным",
+"uk": "стати вірусним"
+},
+"d": {
+"tr": "İnternette çok hızlı yayılmak.",
+"es": "Difundirse muy rápido por internet.",
+"pt": "Espalhar muito rápido na internet.",
+"de": "Sich im Internet sehr schnell verbreiten.",
+"ru": "Очень быстро распространиться в сети.",
+"uk": "Дуже швидко поширитися в мережі."
+},
+"e": "🔥",
+"c": "bizMarketing"
+},
+{
+"id": "b2-engagement",
+"w": "engagement",
+"ipa": "ɪnˈɡeɪdʒ.mənt",
+"pos": "n",
+"lvl": "B2",
+"def": "How much people like, comment on and share posts.",
+"ex": "Short videos get the most engagement.",
+"m": {
+"tr": "etkileşim",
+"es": "interacción",
+"pt": "engajamento",
+"de": "Interaktion",
+"ru": "вовлечённость",
+"uk": "залученість"
+},
+"d": {
+"tr": "İnsanların gönderileri ne kadar beğenip yorumlayıp paylaştığı.",
+"es": "Cuánto gustan, comentan y comparten las publicaciones.",
+"pt": "Quanto as pessoas curtem, comentam e compartilham.",
+"de": "Wie oft Beiträge geliked und geteilt werden.",
+"ru": "Сколько лайков, комментариев и репостов.",
+"uk": "Скільки вподобань, коментарів і поширень."
+},
+"e": "❤️",
+"c": "bizMarketing"
+},
+{
+"id": "b2-rebrand",
+"w": "rebrand",
+"ipa": "riˈbrænd",
+"pos": "v",
+"lvl": "B2",
+"def": "To change a company's name, logo or image.",
+"ex": "The bank decided to rebrand.",
+"m": {
+"tr": "markayı yenilemek",
+"es": "cambiar la imagen de marca",
+"pt": "reposicionar a marca",
+"de": "neu positionieren",
+"ru": "провести ребрендинг",
+"uk": "провести ребрендинг"
+},
+"d": {
+"tr": "Bir şirketin adını, logosunu ya da imajını değiştirmek.",
+"es": "Cambiar el nombre, logo o imagen de una empresa.",
+"pt": "Mudar o nome, logo ou imagem de uma empresa.",
+"de": "Namen, Logo oder Image ändern.",
+"ru": "Менять имя, логотип или образ компании.",
+"uk": "Змінювати ім'я, логотип чи образ компанії."
+},
+"e": "🔄",
+"c": "bizMarketing"
+},
+{
+"id": "b2-packaging",
+"w": "packaging",
+"ipa": "ˈpæk.ɪ.dʒɪŋ",
+"pos": "n",
+"lvl": "B2",
+"def": "The box or cover that a product is sold in.",
+"ex": "The new packaging is fully recyclable.",
+"m": {
+"tr": "ambalaj",
+"es": "embalaje",
+"pt": "embalagem",
+"de": "Verpackung",
+"ru": "упаковка",
+"uk": "упаковка"
+},
+"d": {
+"tr": "Bir ürünün satıldığı kutu ya da örtü.",
+"es": "La caja o envoltorio en que se vende un producto.",
+"pt": "A caixa ou embalagem em que um produto é vendido.",
+"de": "Schachtel oder Hülle eines Produkts.",
+"ru": "Коробка или обёртка товара.",
+"uk": "Коробка чи обгортка товару."
+},
+"e": "📦",
+"c": "bizMarketing"
+},
+{
+"id": "b2-unique-selling-point",
+"w": "unique selling point",
+"ipa": "juˌnik ˈsel.ɪŋ ˌpɔɪnt",
+"pos": "n",
+"lvl": "B2",
+"def": "What makes a product different from all others.",
+"ex": "Our unique selling point is free delivery.",
+"m": {
+"tr": "benzersiz satış noktası",
+"es": "propuesta única de venta",
+"pt": "diferencial",
+"de": "Alleinstellungsmerkmal",
+"ru": "уникальное торговое предложение",
+"uk": "унікальна торгова пропозиція"
+},
+"d": {
+"tr": "Bir ürünü diğerlerinden farklı yapan şey.",
+"es": "Lo que hace a un producto distinto de los demás.",
+"pt": "O que torna um produto diferente dos outros.",
+"de": "Was ein Produkt einzigartig macht.",
+"ru": "То, что отличает товар от других.",
+"uk": "Те, що відрізняє товар від інших."
+},
+"e": "⭐",
+"c": "bizMarketing"
+},
+{
+"id": "b2-sponsor",
+"w": "sponsor",
+"ipa": "ˈspɑn.sər",
+"pos": "v",
+"lvl": "B2",
+"def": "To pay for an event or team to get advertising.",
+"ex": "A big bank sponsors the football team.",
+"m": {
+"tr": "sponsor olmak",
+"es": "patrocinar",
+"pt": "patrocinar",
+"de": "sponsern",
+"ru": "спонсировать",
+"uk": "спонсорувати"
+},
+"d": {
+"tr": "Reklam için bir etkinliğin ya da takımın masrafını ödemek.",
+"es": "Pagar un evento o equipo a cambio de publicidad.",
+"pt": "Pagar um evento ou time em troca de publicidade.",
+"de": "Ein Event oder Team für Werbung bezahlen.",
+"ru": "Платить за событие ради рекламы.",
+"uk": "Платити за подію заради реклами."
+},
+"e": "🏟️",
+"c": "bizMarketing"
+},
+{
+"id": "b2-free-sample",
+"w": "free sample",
+"ipa": "ˌfri ˈsæm.pəl",
+"pos": "n",
+"lvl": "B2",
+"def": "A small amount of a product given free to try.",
+"ex": "They gave out free samples in the shop.",
+"m": {
+"tr": "ücretsiz numune",
+"es": "muestra gratuita",
+"pt": "amostra grátis",
+"de": "Gratisprobe",
+"ru": "бесплатный образец",
+"uk": "безкоштовний зразок"
+},
+"d": {
+"tr": "Denemek için ücretsiz verilen küçük ürün miktarı.",
+"es": "Pequeña cantidad de producto gratis para probar.",
+"pt": "Pequena quantidade grátis de produto para testar.",
+"de": "Kleine kostenlose Menge zum Testen.",
+"ru": "Небольшая бесплатная порция для пробы.",
+"uk": "Невелика безкоштовна порція для проби."
+},
+"e": "🎁",
+"c": "bizMarketing"
 }
 ]
