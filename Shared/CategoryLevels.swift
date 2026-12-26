@@ -23,7 +23,7 @@ extension WordCategory {
         case .transport: [.a1, .a2]
         case .weather: [.a1, .a2]
         case .furniture: [.a2]
-        case .hobbies: [.a2]
+        case .hobbies: [.a1, .a2]
         case .atSchool: [.a2, .b1]
         case .doctor: [.a2, .b1]
         case .emergency: [.a2, .b1]

@@ -4,7 +4,7 @@ CATEGORY_LEVELS = {
     "colours": "A1", "everyday": "A1 A2", "family": "A1 A2", "food": "A1 A2", "home": "A1 A2",
     "nature": "A1 A2", "numbers": "A1", "routine": "A1 A2", "school": "A1 A2", "shopping": "A1 A2",
     "time": "A1 A2", "transport": "A1 A2", "weather": "A1 A2",
-    "furniture": "A2", "hobbies": "A2",
+    "furniture": "A2", "hobbies": "A1 A2",
     "atSchool": "A2 B1", "doctor": "A2 B1", "emergency": "A2 B1", "feelings": "A2 B1", "health": "A2 B1",
     "jobs": "A2 B1", "onlineSafety": "A2 B1", "personal": "A2 B1", "pharmacy": "A2 B1",
     "publicTransport": "A2 B1", "schoolNurse": "A2 B1", "sports": "A2 B1", "trafficSafety": "A2 B1",
