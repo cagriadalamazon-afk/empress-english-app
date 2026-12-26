@@ -15280,5 +15280,1679 @@
 },
 "e": "💵",
 "c": "shopping"
+},
+{
+"id": "a2-date",
+"w": "date",
+"ipa": "deɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "The day, month and year of something.",
+"ex": "What's the date today?",
+"m": {
+"tr": "tarih (gün)",
+"es": "fecha",
+"pt": "data",
+"de": "Datum",
+"ru": "дата",
+"uk": "дата"
+},
+"d": {
+"tr": "Bir şeyin günü, ayı ve yılı.",
+"es": "El día, mes y año de algo.",
+"pt": "O dia, mês e ano de algo.",
+"de": "Tag, Monat und Jahr von etwas.",
+"ru": "День, месяц и год чего-либо.",
+"uk": "День, місяць і рік чогось."
+},
+"e": "📅",
+"c": "time"
+},
+{
+"id": "a2-fortnight",
+"w": "fortnight",
+"ipa": "ˈfɔrt.naɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "Two weeks.",
+"ex": "We're going on holiday for a fortnight.",
+"m": {
+"tr": "iki hafta",
+"es": "quincena",
+"pt": "quinzena",
+"de": "vierzehn Tage",
+"ru": "две недели",
+"uk": "два тижні"
+},
+"d": {
+"tr": "İki haftalık süre.",
+"es": "Periodo de dos semanas.",
+"pt": "Período de duas semanas.",
+"de": "Zeitraum von zwei Wochen.",
+"ru": "Срок в четырнадцать дней.",
+"uk": "Строк у чотирнадцять днів."
+},
+"e": "🗓️",
+"c": "time"
+},
+{
+"id": "a2-nowadays",
+"w": "nowadays",
+"ipa": "ˈnaʊ.ə.deɪz",
+"pos": "adv",
+"lvl": "A2",
+"def": "At the present time, compared with the past.",
+"ex": "Nowadays most people have a smartphone.",
+"m": {
+"tr": "günümüzde",
+"es": "hoy en día",
+"pt": "hoje em dia",
+"de": "heutzutage",
+"ru": "в наши дни",
+"uk": "нині"
+},
+"d": {
+"tr": "Geçmişe kıyasla şimdiki zamanda.",
+"es": "En el tiempo actual, comparado con el pasado.",
+"pt": "No tempo atual, comparado ao passado.",
+"de": "In der heutigen Zeit, verglichen mit früher.",
+"ru": "В настоящее время, по сравнению с прошлым.",
+"uk": "У теперішній час, порівняно з минулим."
+},
+"e": "📱",
+"c": "time"
+},
+{
+"id": "a2-recently",
+"w": "recently",
+"ipa": "ˈri.sənt.li",
+"pos": "adv",
+"lvl": "A2",
+"def": "Not long ago.",
+"ex": "I recently moved to Antalya.",
+"m": {
+"tr": "son zamanlarda",
+"es": "recientemente",
+"pt": "recentemente",
+"de": "kürzlich",
+"ru": "недавно",
+"uk": "нещодавно"
+},
+"d": {
+"tr": "Çok uzun zaman önce değil.",
+"es": "Hace poco tiempo.",
+"pt": "Há pouco tempo.",
+"de": "Vor kurzer Zeit.",
+"ru": "Совсем незадолго до этого.",
+"uk": "Зовсім незадовго до цього."
+},
+"e": "🆕",
+"c": "time"
+},
+{
+"id": "a2-already",
+"w": "already",
+"ipa": "ɔlˈred.i",
+"pos": "adv",
+"lvl": "A2",
+"def": "Before now, or sooner than expected.",
+"ex": "I've already eaten, thanks.",
+"m": {
+"tr": "zaten, çoktan",
+"es": "ya",
+"pt": "já",
+"de": "schon",
+"ru": "уже",
+"uk": "вже"
+},
+"d": {
+"tr": "Şimdiden önce ya da beklenenden erken.",
+"es": "Antes de ahora o antes de lo esperado.",
+"pt": "Antes de agora ou antes do esperado.",
+"de": "Vor jetzt oder früher als erwartet.",
+"ru": "Раньше, чем сейчас или чем ожидалось.",
+"uk": "Раніше, ніж зараз або ніж очікувалося."
+},
+"e": "✔️",
+"c": "time"
+},
+{
+"id": "a2-yet",
+"w": "yet",
+"ipa": "jet",
+"pos": "adv",
+"lvl": "A2",
+"def": "Until now (in questions and negatives).",
+"ex": "Have you finished yet?",
+"m": {
+"tr": "henüz",
+"es": "todavía (en preguntas y negaciones)",
+"pt": "ainda (em perguntas e negações)",
+"de": "schon, noch nicht",
+"ru": "ещё (в вопросах и отрицаниях)",
+"uk": "ще (у питаннях і запереченнях)"
+},
+"d": {
+"tr": "Şimdiye kadar (soru ve olumsuzlarda).",
+"es": "Hasta ahora (en preguntas y negaciones).",
+"pt": "Até agora (em perguntas e negações).",
+"de": "Bis jetzt (in Fragen und Verneinungen).",
+"ru": "До сих пор (в вопросах и отрицаниях).",
+"uk": "Досі (у питаннях і запереченнях)."
+},
+"e": "⌛",
+"c": "time"
+},
+{
+"id": "a2-still",
+"w": "still",
+"ipa": "stɪl",
+"pos": "adv",
+"lvl": "A2",
+"def": "Continuing until now.",
+"ex": "Are you still at work?",
+"m": {
+"tr": "hâlâ",
+"es": "todavía, aún",
+"pt": "ainda (continua)",
+"de": "immer noch",
+"ru": "всё ещё",
+"uk": "досі, все ще"
+},
+"d": {
+"tr": "Şimdiye kadar devam eden.",
+"es": "Que sigue hasta ahora.",
+"pt": "Que continua até agora.",
+"de": "Bis jetzt andauernd.",
+"ru": "Продолжающийся до сих пор.",
+"uk": "Що триває досі."
+},
+"e": "🔄",
+"c": "time"
+},
+{
+"id": "a2-just",
+"w": "just",
+"ipa": "dʒʌst",
+"pos": "adv",
+"lvl": "A2",
+"def": "A very short time ago.",
+"ex": "I've just arrived.",
+"m": {
+"tr": "az önce",
+"es": "acabar de",
+"pt": "acabou de",
+"de": "gerade eben",
+"ru": "только что",
+"uk": "щойно"
+},
+"d": {
+"tr": "Çok kısa bir süre önce.",
+"es": "Hace muy poco tiempo.",
+"pt": "Há bem pouco tempo.",
+"de": "Vor ganz kurzer Zeit.",
+"ru": "Очень недавно, мгновение назад.",
+"uk": "Дуже недавно, мить тому."
+},
+"e": "⚡",
+"c": "time"
+},
+{
+"id": "a2-at-the-moment",
+"w": "at the moment",
+"ipa": "ˌæt ðə ˈmoʊ.mənt",
+"pos": "phr",
+"lvl": "A2",
+"def": "Now, at this time.",
+"ex": "She's busy at the moment.",
+"m": {
+"tr": "şu anda",
+"es": "en este momento",
+"pt": "no momento",
+"de": "im Moment",
+"ru": "в данный момент",
+"uk": "наразі"
+},
+"d": {
+"tr": "Şimdi, bu sırada.",
+"es": "Ahora, en este tiempo.",
+"pt": "Agora, neste período.",
+"de": "Jetzt, zu dieser Zeit.",
+"ru": "Сейчас, в это время.",
+"uk": "Зараз, у цей час."
+},
+"e": "⏯️",
+"c": "time"
+},
+{
+"id": "a2-once",
+"w": "once",
+"ipa": "wʌns",
+"pos": "adv",
+"lvl": "A2",
+"def": "One time.",
+"ex": "I go to the gym once a week.",
+"m": {
+"tr": "bir kez",
+"es": "una vez",
+"pt": "uma vez",
+"de": "einmal",
+"ru": "один раз",
+"uk": "один раз"
+},
+"d": {
+"tr": "Bir defa.",
+"es": "Una sola vez.",
+"pt": "Uma só vez.",
+"de": "Ein Mal.",
+"ru": "Единожды.",
+"uk": "Одного разу."
+},
+"e": "1️⃣",
+"c": "time"
+},
+{
+"id": "a2-twice",
+"w": "twice",
+"ipa": "twaɪs",
+"pos": "adv",
+"lvl": "A2",
+"def": "Two times.",
+"ex": "I've been to London twice.",
+"m": {
+"tr": "iki kez",
+"es": "dos veces",
+"pt": "duas vezes",
+"de": "zweimal",
+"ru": "дважды",
+"uk": "двічі"
+},
+"d": {
+"tr": "İki defa.",
+"es": "En dos ocasiones.",
+"pt": "Em duas ocasiões.",
+"de": "Zwei Mal.",
+"ru": "Два раза.",
+"uk": "Два рази."
+},
+"e": "2️⃣",
+"c": "time"
+},
+{
+"id": "a2-in-the-past",
+"w": "in the past",
+"ipa": "ˌɪn ðə ˈpæst",
+"pos": "phr",
+"lvl": "A2",
+"def": "At a time before now.",
+"ex": "In the past, people wrote letters.",
+"m": {
+"tr": "geçmişte",
+"es": "en el pasado",
+"pt": "no passado",
+"de": "früher",
+"ru": "в прошлом",
+"uk": "у минулому"
+},
+"d": {
+"tr": "Şimdiden önceki bir zamanda.",
+"es": "En un tiempo anterior a ahora.",
+"pt": "Num tempo anterior a agora.",
+"de": "Zu einer Zeit vor jetzt.",
+"ru": "Во время до настоящего.",
+"uk": "У час до теперішнього."
+},
+"e": "🕰️",
+"c": "time"
+},
+{
+"id": "a2-in-the-future",
+"w": "in the future",
+"ipa": "ˌɪn ðə ˈfju.tʃər",
+"pos": "phr",
+"lvl": "A2",
+"def": "At a time after now.",
+"ex": "In the future, I want to live by the sea.",
+"m": {
+"tr": "gelecekte",
+"es": "en el futuro",
+"pt": "no futuro",
+"de": "in Zukunft",
+"ru": "в будущем",
+"uk": "у майбутньому"
+},
+"d": {
+"tr": "Şimdiden sonraki bir zamanda.",
+"es": "En un tiempo después de ahora.",
+"pt": "Num tempo depois de agora.",
+"de": "Zu einer Zeit nach jetzt.",
+"ru": "Во время после настоящего.",
+"uk": "У час після теперішнього."
+},
+"e": "🔮",
+"c": "time"
+},
+{
+"id": "a2-on-time",
+"w": "on time",
+"ipa": "ˌɑn ˈtaɪm",
+"pos": "phr",
+"lvl": "A2",
+"def": "At the correct time, not late.",
+"ex": "The train arrived on time.",
+"m": {
+"tr": "zamanında",
+"es": "a tiempo",
+"pt": "na hora",
+"de": "pünktlich",
+"ru": "вовремя",
+"uk": "вчасно"
+},
+"d": {
+"tr": "Doğru saatte, geç kalmadan.",
+"es": "A la hora correcta, sin retraso.",
+"pt": "Na hora certa, sem atraso.",
+"de": "Zur richtigen Zeit, nicht zu spät.",
+"ru": "В нужное время, без опоздания.",
+"uk": "У потрібний час, без запізнення."
+},
+"e": "🎯",
+"c": "time"
+},
+{
+"id": "a2-daily",
+"w": "daily",
+"ipa": "ˈdeɪ.li",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happening every day.",
+"ex": "I read the daily news on my phone.",
+"m": {
+"tr": "günlük",
+"es": "diario",
+"pt": "diário",
+"de": "täglich",
+"ru": "ежедневный",
+"uk": "щоденний"
+},
+"d": {
+"tr": "Her gün olan.",
+"es": "Que pasa cada día.",
+"pt": "Que acontece todo dia.",
+"de": "Jeden Tag geschehend.",
+"ru": "Происходящий каждый день.",
+"uk": "Що відбувається щодня."
+},
+"e": "📰",
+"c": "time"
+},
+{
+"id": "a2-weekly",
+"w": "weekly",
+"ipa": "ˈwik.li",
+"pos": "adj",
+"lvl": "A2",
+"def": "Happening every week.",
+"ex": "We have a weekly meeting on Monday.",
+"m": {
+"tr": "haftalık",
+"es": "semanal",
+"pt": "semanal",
+"de": "wöchentlich",
+"ru": "еженедельный",
+"uk": "щотижневий"
+},
+"d": {
+"tr": "Her hafta olan.",
+"es": "Que pasa cada semana.",
+"pt": "Que acontece toda semana.",
+"de": "Jede Woche geschehend.",
+"ru": "Происходящий каждую неделю.",
+"uk": "Що відбувається щотижня."
+},
+"e": "📆",
+"c": "time"
+},
+{
+"id": "a2-for-ages",
+"w": "for ages",
+"ipa": "fər ˈeɪ.dʒɪz",
+"pos": "phr",
+"lvl": "A2",
+"def": "For a very long time.",
+"ex": "I haven't seen you for ages!",
+"m": {
+"tr": "uzun zamandır",
+"es": "desde hace siglos",
+"pt": "há séculos",
+"de": "seit Ewigkeiten",
+"ru": "целую вечность",
+"uk": "цілу вічність"
+},
+"d": {
+"tr": "Çok uzun bir süredir.",
+"es": "Durante muchísimo tiempo.",
+"pt": "Por muitíssimo tempo.",
+"de": "Sehr lange Zeit.",
+"ru": "Очень долгое время.",
+"uk": "Дуже довгий час."
+},
+"e": "🐢",
+"c": "time"
+},
+{
+"id": "a2-journey",
+"w": "journey",
+"ipa": "ˈdʒɜr.ni",
+"pos": "n",
+"lvl": "A2",
+"def": "Travelling from one place to another.",
+"ex": "The journey to work takes an hour.",
+"m": {
+"tr": "yolculuk",
+"es": "viaje, trayecto",
+"pt": "viagem, trajeto",
+"de": "Fahrt, Reise",
+"ru": "путь, дорога",
+"uk": "подорож, дорога"
+},
+"d": {
+"tr": "Bir yerden başka bir yere gitmek.",
+"es": "Ir de un lugar a otro.",
+"pt": "Ir de um lugar a outro.",
+"de": "Von einem Ort zum anderen reisen.",
+"ru": "Перемещение из одного места в другое.",
+"uk": "Переміщення з одного місця в інше."
+},
+"e": "🧳",
+"c": "transport"
+},
+{
+"id": "a2-depart",
+"w": "depart",
+"ipa": "dɪˈpɑrt",
+"pos": "v",
+"lvl": "A2",
+"def": "To leave, especially to start a journey.",
+"ex": "The plane departs at 10:15.",
+"m": {
+"tr": "kalkmak (araç)",
+"es": "salir, partir",
+"pt": "partir",
+"de": "abfahren, abfliegen",
+"ru": "отправляться",
+"uk": "відправлятися"
+},
+"d": {
+"tr": "Özellikle bir yolculuğa başlamak için ayrılmak.",
+"es": "Irse, sobre todo al empezar un viaje.",
+"pt": "Sair, sobretudo para começar uma viagem.",
+"de": "Weggehen, besonders zu Reisebeginn.",
+"ru": "Уезжать, начиная путь.",
+"uk": "Від'їжджати, починаючи шлях."
+},
+"e": "🛫",
+"c": "transport"
+},
+{
+"id": "a2-miss",
+"w": "miss",
+"ipa": "mɪs",
+"pos": "v",
+"lvl": "A2",
+"def": "To be too late for a bus, train or plane.",
+"ex": "Hurry or we'll miss the train!",
+"m": {
+"tr": "kaçırmak",
+"es": "perder (el tren)",
+"pt": "perder (o trem)",
+"de": "verpassen",
+"ru": "опоздать на",
+"uk": "запізнитися на"
+},
+"d": {
+"tr": "Otobüse, trene ya da uçağa geç kalmak.",
+"es": "Llegar tarde a un autobús, tren o avión.",
+"pt": "Chegar tarde para um ônibus, trem ou avião.",
+"de": "Zu spät für Bus, Zug oder Flugzeug sein.",
+"ru": "Не успеть на автобус, поезд или самолёт.",
+"uk": "Не встигнути на автобус, поїзд чи літак."
+},
+"e": "🏃‍♂️",
+"c": "transport"
+},
+{
+"id": "a2-parking",
+"w": "parking",
+"ipa": "ˈpɑr.kɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Leaving your car in a place for a time.",
+"ex": "Parking is free after six.",
+"m": {
+"tr": "park etme",
+"es": "aparcamiento (acción)",
+"pt": "estacionamento (ato)",
+"de": "Parken",
+"ru": "парковка (стоянка)",
+"uk": "паркування"
+},
+"d": {
+"tr": "Arabanı bir süre bir yerde bırakmak.",
+"es": "Dejar el coche en un sitio un tiempo.",
+"pt": "Deixar o carro num lugar por um tempo.",
+"de": "Das Auto eine Zeit lang abstellen.",
+"ru": "Оставление машины на время.",
+"uk": "Залишення машини на якийсь час."
+},
+"e": "🅿️",
+"c": "transport"
+},
+{
+"id": "a2-ferry",
+"w": "ferry",
+"ipa": "ˈfer.i",
+"pos": "n",
+"lvl": "A2",
+"def": "A boat that carries people and cars across water.",
+"ex": "We took the ferry across the Bosphorus.",
+"m": {
+"tr": "feribot, vapur",
+"es": "ferri",
+"pt": "balsa",
+"de": "Fähre",
+"ru": "паром",
+"uk": "пором"
+},
+"d": {
+"tr": "İnsanları ve arabaları suyun karşısına taşıyan gemi.",
+"es": "Barco que lleva personas y coches al otro lado del agua.",
+"pt": "Barco que leva pessoas e carros para o outro lado.",
+"de": "Boot, das Menschen und Autos übersetzt.",
+"ru": "Судно для перевозки людей и машин через воду.",
+"uk": "Судно для перевезення людей і машин через воду."
+},
+"e": "⛴️",
+"c": "transport"
+},
+{
+"id": "a2-cyclist",
+"w": "cyclist",
+"ipa": "ˈsaɪ.klɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "A person who rides a bicycle.",
+"ex": "Watch out for cyclists on this road.",
+"m": {
+"tr": "bisikletli",
+"es": "ciclista",
+"pt": "ciclista",
+"de": "Radfahrer",
+"ru": "велосипедист",
+"uk": "велосипедист"
+},
+"d": {
+"tr": "Bisiklet süren kişi.",
+"es": "Persona que va en bicicleta.",
+"pt": "Pessoa que anda de bicicleta.",
+"de": "Person, die Fahrrad fährt.",
+"ru": "Человек на велосипеде.",
+"uk": "Людина на велосипеді."
+},
+"e": "🚴",
+"c": "transport"
+},
+{
+"id": "a2-speed",
+"w": "speed",
+"ipa": "spid",
+"pos": "n",
+"lvl": "A2",
+"def": "How fast something moves.",
+"ex": "The car was going at high speed.",
+"m": {
+"tr": "hız",
+"es": "velocidad",
+"pt": "velocidade",
+"de": "Geschwindigkeit",
+"ru": "скорость",
+"uk": "швидкість"
+},
+"d": {
+"tr": "Bir şeyin ne kadar hızlı hareket ettiği.",
+"es": "Lo rápido que se mueve algo.",
+"pt": "Quão rápido algo se move.",
+"de": "Wie schnell sich etwas bewegt.",
+"ru": "Насколько быстро что-то движется.",
+"uk": "Наскільки швидко щось рухається."
+},
+"e": "💨",
+"c": "transport"
+},
+{
+"id": "a2-cancel",
+"w": "cancel",
+"ipa": "ˈkæn.səl",
+"pos": "v",
+"lvl": "A2",
+"def": "To say that something planned will not happen.",
+"ex": "Our flight was cancelled.",
+"m": {
+"tr": "iptal etmek",
+"es": "cancelar",
+"pt": "cancelar",
+"de": "absagen, stornieren",
+"ru": "отменять",
+"uk": "скасовувати"
+},
+"d": {
+"tr": "Planlanan bir şeyin olmayacağını söylemek.",
+"es": "Decir que algo planeado no va a ocurrir.",
+"pt": "Dizer que algo planejado não vai acontecer.",
+"de": "Sagen, dass etwas Geplantes nicht stattfindet.",
+"ru": "Объявлять, что запланированное не состоится.",
+"uk": "Оголошувати, що заплановане не відбудеться."
+},
+"e": "🚫",
+"c": "transport"
+},
+{
+"id": "a2-fuel",
+"w": "fuel",
+"ipa": "ˈfju.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "What you put in a car to make it go, like petrol.",
+"ex": "We need to stop for fuel.",
+"m": {
+"tr": "yakıt",
+"es": "combustible",
+"pt": "combustível",
+"de": "Kraftstoff",
+"ru": "топливо",
+"uk": "пальне"
+},
+"d": {
+"tr": "Arabanın gitmesi için içine koyduğun benzin gibi şey.",
+"es": "Lo que pones en el coche para que ande, como la gasolina.",
+"pt": "O que se põe no carro para ele andar, como gasolina.",
+"de": "Was man ins Auto füllt, damit es fährt.",
+"ru": "То, что заливают в машину, чтобы ехала.",
+"uk": "Те, що заливають у машину, щоб їхала."
+},
+"e": "⛽",
+"c": "transport"
+},
+{
+"id": "a2-tyre",
+"w": "tyre",
+"ipa": "taɪr",
+"pos": "n",
+"lvl": "A2",
+"def": "The rubber ring around a wheel.",
+"ex": "I have a flat tyre.",
+"m": {
+"tr": "lastik",
+"es": "neumático",
+"pt": "pneu",
+"de": "Reifen",
+"ru": "шина",
+"uk": "шина"
+},
+"d": {
+"tr": "Tekerleğin etrafındaki kauçuk halka.",
+"es": "El anillo de goma alrededor de la rueda.",
+"pt": "O anel de borracha em volta da roda.",
+"de": "Der Gummiring um ein Rad.",
+"ru": "Резиновое кольцо на колесе.",
+"uk": "Гумове кільце на колесі."
+},
+"e": "🛞",
+"c": "transport"
+},
+{
+"id": "a2-engine",
+"w": "engine",
+"ipa": "ˈen.dʒɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "The machine that makes a car or train move.",
+"ex": "The engine won't start.",
+"m": {
+"tr": "motor",
+"es": "motor",
+"pt": "motor",
+"de": "Motor",
+"ru": "двигатель",
+"uk": "двигун"
+},
+"d": {
+"tr": "Arabayı ya da treni hareket ettiren makine.",
+"es": "La máquina que hace moverse un coche o tren.",
+"pt": "A máquina que faz o carro ou trem andar.",
+"de": "Die Maschine, die ein Auto antreibt.",
+"ru": "Механизм, который двигает машину.",
+"uk": "Механізм, що рухає машину."
+},
+"e": "⚙️",
+"c": "transport"
+},
+{
+"id": "a2-horn",
+"w": "horn",
+"ipa": "hɔrn",
+"pos": "n",
+"lvl": "A2",
+"def": "The thing in a car you press to make a loud warning sound.",
+"ex": "The driver hit the horn.",
+"m": {
+"tr": "korna",
+"es": "claxon",
+"pt": "buzina",
+"de": "Hupe",
+"ru": "гудок, клаксон",
+"uk": "клаксон"
+},
+"d": {
+"tr": "Arabada uyarmak için bastığın yüksek ses çıkaran şey.",
+"es": "Lo que pulsas en el coche para avisar con un ruido fuerte.",
+"pt": "O que se aperta no carro para avisar com som alto.",
+"de": "Das, was man im Auto drückt, um laut zu warnen.",
+"ru": "Сигнал в машине для громкого предупреждения.",
+"uk": "Сигнал у машині для гучного попередження."
+},
+"e": "📯",
+"c": "transport"
+},
+{
+"id": "a2-car-hire",
+"w": "car hire",
+"ipa": "ˈkɑr ˌhaɪr",
+"pos": "n",
+"lvl": "A2",
+"def": "Paying to use a car for a short time.",
+"ex": "Is there car hire at the airport?",
+"m": {
+"tr": "araç kiralama",
+"es": "alquiler de coches",
+"pt": "aluguel de carros",
+"de": "Autovermietung",
+"ru": "прокат автомобилей",
+"uk": "прокат авто"
+},
+"d": {
+"tr": "Kısa süre bir arabayı kullanmak için ödeme yapmak.",
+"es": "Pagar por usar un coche poco tiempo.",
+"pt": "Pagar para usar um carro por pouco tempo.",
+"de": "Bezahlen, um ein Auto kurz zu nutzen.",
+"ru": "Плата за пользование машиной на время.",
+"uk": "Плата за користування машиною на час."
+},
+"e": "🚘",
+"c": "transport"
+},
+{
+"id": "a2-tunnel",
+"w": "tunnel",
+"ipa": "ˈtʌn.əl",
+"pos": "n",
+"lvl": "A2",
+"def": "A long passage under the ground or through a hill.",
+"ex": "The train went through a long tunnel.",
+"m": {
+"tr": "tünel",
+"es": "túnel",
+"pt": "túnel",
+"de": "Tunnel",
+"ru": "туннель",
+"uk": "тунель"
+},
+"d": {
+"tr": "Yerin altında ya da tepenin içinden geçen uzun yol.",
+"es": "Paso largo bajo tierra o a través de un cerro.",
+"pt": "Passagem longa debaixo da terra ou por dentro de um morro.",
+"de": "Langer Durchgang unter der Erde oder durch einen Berg.",
+"ru": "Длинный проход под землёй или сквозь гору.",
+"uk": "Довгий прохід під землею чи крізь гору."
+},
+"e": "🚇",
+"c": "transport"
+},
+{
+"id": "a2-go-straight-on",
+"w": "go straight on",
+"ipa": "ˌɡoʊ ˌstreɪt ˈɑn",
+"pos": "phr",
+"lvl": "A2",
+"def": "To continue in the same direction.",
+"ex": "Go straight on for 200 metres.",
+"m": {
+"tr": "düz devam etmek",
+"es": "seguir recto",
+"pt": "seguir em frente",
+"de": "geradeaus gehen",
+"ru": "идти прямо",
+"uk": "іти прямо"
+},
+"d": {
+"tr": "Aynı yönde devam etmek.",
+"es": "Continuar en la misma dirección.",
+"pt": "Continuar na mesma direção.",
+"de": "In dieselbe Richtung weitergehen.",
+"ru": "Продолжать в том же направлении.",
+"uk": "Продовжувати в тому ж напрямку."
+},
+"e": "⬆️",
+"c": "transport"
+},
+{
+"id": "a2-by-car",
+"w": "by car",
+"ipa": "baɪ ˈkɑr",
+"pos": "phr",
+"lvl": "A2",
+"def": "Using a car to travel.",
+"ex": "We went to Izmir by car.",
+"m": {
+"tr": "arabayla",
+"es": "en coche",
+"pt": "de carro",
+"de": "mit dem Auto",
+"ru": "на машине",
+"uk": "на машині"
+},
+"d": {
+"tr": "Yolculuk için araba kullanarak.",
+"es": "Usando un coche para viajar.",
+"pt": "Usando um carro para viajar.",
+"de": "Mit einem Auto reisend.",
+"ru": "Используя машину для поездки.",
+"uk": "Використовуючи машину для поїздки."
+},
+"e": "🚗",
+"c": "transport"
+},
+{
+"id": "a2-taxi-rank",
+"w": "taxi rank",
+"ipa": "ˈtæk.si ˌræŋk",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where taxis wait for passengers.",
+"ex": "There's a taxi rank outside the station.",
+"m": {
+"tr": "taksi durağı",
+"es": "parada de taxis",
+"pt": "ponto de táxi",
+"de": "Taxistand",
+"ru": "стоянка такси",
+"uk": "стоянка таксі"
+},
+"d": {
+"tr": "Taksilerin yolcu beklediği yer.",
+"es": "Lugar donde los taxis esperan clientes.",
+"pt": "Lugar onde os táxis esperam passageiros.",
+"de": "Ort, an dem Taxis auf Fahrgäste warten.",
+"ru": "Место, где такси ждут пассажиров.",
+"uk": "Місце, де таксі чекають пасажирів."
+},
+"e": "🚕",
+"c": "transport"
+},
+{
+"id": "a2-go-by-train",
+"w": "go by train",
+"ipa": "ˌɡoʊ baɪ ˈtreɪn",
+"pos": "phr",
+"lvl": "A2",
+"def": "To travel using a train.",
+"ex": "We often go by train to Ankara.",
+"m": {
+"tr": "trenle gitmek",
+"es": "ir en tren",
+"pt": "ir de trem",
+"de": "mit dem Zug fahren",
+"ru": "ехать на поезде",
+"uk": "їхати потягом"
+},
+"d": {
+"tr": "Tren kullanarak yolculuk etmek.",
+"es": "Viajar usando el tren.",
+"pt": "Viajar usando o trem.",
+"de": "Mit dem Zug reisen.",
+"ru": "Путешествовать поездом.",
+"uk": "Подорожувати потягом."
+},
+"e": "🚆",
+"c": "transport"
+},
+{
+"id": "a2-sat-nav",
+"w": "sat nav",
+"ipa": "ˈsæt ˌnæv",
+"pos": "n",
+"lvl": "A2",
+"def": "A machine in a car that tells you which way to go.",
+"ex": "The sat nav says turn left.",
+"m": {
+"tr": "navigasyon cihazı",
+"es": "GPS (navegador)",
+"pt": "GPS (navegador)",
+"de": "Navi",
+"ru": "навигатор",
+"uk": "навігатор"
+},
+"d": {
+"tr": "Arabada hangi yöne gideceğini söyleyen alet.",
+"es": "Aparato del coche que te dice por dónde ir.",
+"pt": "Aparelho do carro que diz por onde ir.",
+"de": "Gerät im Auto, das den Weg zeigt.",
+"ru": "Прибор в машине, показывающий дорогу.",
+"uk": "Прилад у машині, що показує дорогу."
+},
+"e": "🧭",
+"c": "transport"
+},
+{
+"id": "a2-thunderstorm",
+"w": "thunderstorm",
+"ipa": "ˈθʌn.dər.stɔrm",
+"pos": "n",
+"lvl": "A2",
+"def": "A storm with thunder and lightning.",
+"ex": "There was a big thunderstorm last night.",
+"m": {
+"tr": "gök gürültülü fırtına",
+"es": "tormenta eléctrica",
+"pt": "tempestade com trovões",
+"de": "Gewitter",
+"ru": "гроза",
+"uk": "гроза"
+},
+"d": {
+"tr": "Gök gürültüsü ve şimşekli fırtına.",
+"es": "Tormenta con truenos y relámpagos.",
+"pt": "Tempestade com trovões e relâmpagos.",
+"de": "Sturm mit Donner und Blitz.",
+"ru": "Буря с громом и молнией.",
+"uk": "Буря з громом і блискавкою."
+},
+"e": "⛈️",
+"c": "weather"
+},
+{
+"id": "a2-breeze",
+"w": "breeze",
+"ipa": "briz",
+"pos": "n",
+"lvl": "A2",
+"def": "A light, gentle wind.",
+"ex": "A cool breeze came from the sea.",
+"m": {
+"tr": "esinti",
+"es": "brisa",
+"pt": "brisa",
+"de": "Brise",
+"ru": "ветерок",
+"uk": "вітерець"
+},
+"d": {
+"tr": "Hafif, yumuşak rüzgâr.",
+"es": "Viento suave y ligero.",
+"pt": "Vento leve e suave.",
+"de": "Leichter, sanfter Wind.",
+"ru": "Лёгкий, мягкий ветер.",
+"uk": "Легкий, м'який вітер."
+},
+"e": "🍃",
+"c": "weather"
+},
+{
+"id": "a2-mild",
+"w": "mild",
+"ipa": "maɪld",
+"pos": "adj",
+"lvl": "A2",
+"def": "Not too hot and not too cold.",
+"ex": "We had a mild winter this year.",
+"m": {
+"tr": "ılıman",
+"es": "templado (clima)",
+"pt": "ameno",
+"de": "mild",
+"ru": "мягкий (о погоде)",
+"uk": "м'який (про погоду)"
+},
+"d": {
+"tr": "Ne çok sıcak ne çok soğuk.",
+"es": "Ni demasiado caliente ni demasiado frío.",
+"pt": "Nem quente demais nem frio demais.",
+"de": "Weder zu heiß noch zu kalt.",
+"ru": "Не слишком жаркий и не слишком холодный.",
+"uk": "Не надто жаркий і не надто холодний."
+},
+"e": "🌤️",
+"c": "weather"
+},
+{
+"id": "a2-frost",
+"w": "frost",
+"ipa": "frɔst",
+"pos": "n",
+"lvl": "A2",
+"def": "A thin white layer of ice on things on a cold morning.",
+"ex": "There was frost on the car this morning.",
+"m": {
+"tr": "kırağı",
+"es": "escarcha",
+"pt": "geada",
+"de": "Frost, Reif",
+"ru": "иней",
+"uk": "іній"
+},
+"d": {
+"tr": "Soğuk sabahlarda eşyaların üstündeki ince beyaz buz tabakası.",
+"es": "Capa fina de hielo blanco sobre las cosas en mañanas frías.",
+"pt": "Camada fina de gelo branco sobre as coisas em manhãs frias.",
+"de": "Dünne weiße Eisschicht an kalten Morgen.",
+"ru": "Тонкий белый слой льда холодным утром.",
+"uk": "Тонкий білий шар льоду холодного ранку."
+},
+"e": "❄️",
+"c": "weather"
+},
+{
+"id": "a2-melt",
+"w": "melt",
+"ipa": "melt",
+"pos": "v",
+"lvl": "A2",
+"def": "To change from hard to liquid because of heat.",
+"ex": "The snow melted in the sun.",
+"m": {
+"tr": "erimek",
+"es": "derretirse",
+"pt": "derreter",
+"de": "schmelzen",
+"ru": "таять",
+"uk": "танути"
+},
+"d": {
+"tr": "Isı yüzünden katıdan sıvıya dönüşmek.",
+"es": "Pasar de sólido a líquido por el calor.",
+"pt": "Passar de sólido a líquido por causa do calor.",
+"de": "Durch Wärme von fest zu flüssig werden.",
+"ru": "Превращаться из твёрдого в жидкое от тепла.",
+"uk": "Перетворюватися з твердого на рідке від тепла."
+},
+"e": "🫠",
+"c": "weather"
+},
+{
+"id": "a2-snowflake",
+"w": "snowflake",
+"ipa": "ˈsnoʊ.fleɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "One small piece of falling snow.",
+"ex": "Every snowflake is different.",
+"m": {
+"tr": "kar tanesi",
+"es": "copo de nieve",
+"pt": "floco de neve",
+"de": "Schneeflocke",
+"ru": "снежинка",
+"uk": "сніжинка"
+},
+"d": {
+"tr": "Yağan karın küçük bir parçası.",
+"es": "Un trocito de la nieve que cae.",
+"pt": "Um pedacinho da neve que cai.",
+"de": "Ein kleines Stück fallender Schnee.",
+"ru": "Одна маленькая частица падающего снега.",
+"uk": "Одна маленька частинка снігу, що падає."
+},
+"e": "❄️",
+"c": "weather"
+},
+{
+"id": "a2-boiling",
+"w": "boiling",
+"ipa": "ˈbɔɪ.lɪŋ",
+"pos": "adj",
+"lvl": "A2",
+"def": "Very, very hot.",
+"ex": "It's boiling today, let's go to the beach.",
+"m": {
+"tr": "kavurucu sıcak",
+"es": "achicharrante",
+"pt": "um calor de rachar",
+"de": "brütend heiß",
+"ru": "ужасно жаркий",
+"uk": "страшенно спекотний"
+},
+"d": {
+"tr": "Çok çok sıcak.",
+"es": "Que hace muchísimo calor.",
+"pt": "Muito, muito quente.",
+"de": "Extrem heiß.",
+"ru": "Очень-очень жаркий.",
+"uk": "Дуже-дуже спекотний."
+},
+"e": "🥵",
+"c": "weather"
+},
+{
+"id": "a2-chilly",
+"w": "chilly",
+"ipa": "ˈtʃɪl.i",
+"pos": "adj",
+"lvl": "A2",
+"def": "Cold in a way that is not nice.",
+"ex": "It's a bit chilly, take a jacket.",
+"m": {
+"tr": "serin, soğukça",
+"es": "fresquito",
+"pt": "friozinho",
+"de": "kühl, frisch",
+"ru": "прохладно, зябко",
+"uk": "прохолодно, зимно"
+},
+"d": {
+"tr": "Hoş olmayan bir şekilde soğuk.",
+"es": "Frío de forma poco agradable.",
+"pt": "Frio de forma desagradável.",
+"de": "Unangenehm kühl.",
+"ru": "Неприятно холодный.",
+"uk": "Неприємно холодний."
+},
+"e": "🧣",
+"c": "weather"
+},
+{
+"id": "a2-minus",
+"w": "minus",
+"ipa": "ˈmaɪ.nəs",
+"pos": "prep",
+"lvl": "A2",
+"def": "Below zero degrees.",
+"ex": "It was minus five last night.",
+"m": {
+"tr": "eksi",
+"es": "bajo cero",
+"pt": "abaixo de zero",
+"de": "minus",
+"ru": "минус",
+"uk": "мінус"
+},
+"d": {
+"tr": "Sıfır derecenin altında.",
+"es": "Por debajo de cero grados.",
+"pt": "Abaixo de zero grau.",
+"de": "Unter null Grad.",
+"ru": "Ниже нуля градусов.",
+"uk": "Нижче нуля градусів."
+},
+"e": "➖",
+"c": "weather"
+},
+{
+"id": "a2-sunscreen",
+"w": "sunscreen",
+"ipa": "ˈsʌn.skrin",
+"pos": "n",
+"lvl": "A2",
+"def": "Cream that protects your skin from the sun.",
+"ex": "Put on sunscreen before you go out.",
+"m": {
+"tr": "güneş kremi",
+"es": "protector solar",
+"pt": "protetor solar",
+"de": "Sonnencreme",
+"ru": "солнцезащитный крем",
+"uk": "сонцезахисний крем"
+},
+"d": {
+"tr": "Derini güneşten koruyan krem.",
+"es": "Crema que protege la piel del sol.",
+"pt": "Creme que protege a pele do sol.",
+"de": "Creme, der die Haut vor der Sonne schützt.",
+"ru": "Крем, защищающий кожу от солнца.",
+"uk": "Крем, що захищає шкіру від сонця."
+},
+"e": "🧴",
+"c": "weather"
+},
+{
+"id": "a2-heavy-rain",
+"w": "heavy rain",
+"ipa": "ˌhev.i ˈreɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A lot of rain falling hard.",
+"ex": "Heavy rain is expected tomorrow.",
+"m": {
+"tr": "şiddetli yağmur",
+"es": "lluvia fuerte",
+"pt": "chuva forte",
+"de": "starker Regen",
+"ru": "сильный дождь",
+"uk": "сильний дощ"
+},
+"d": {
+"tr": "Sertçe yağan bol yağmur.",
+"es": "Mucha lluvia que cae con fuerza.",
+"pt": "Muita chuva caindo forte.",
+"de": "Viel Regen, der stark fällt.",
+"ru": "Много дождя, льющего сильно.",
+"uk": "Багато дощу, що ллє сильно."
+},
+"e": "🌧️",
+"c": "weather"
+},
+{
+"id": "a2-light-rain",
+"w": "light rain",
+"ipa": "ˌlaɪt ˈreɪn",
+"pos": "n",
+"lvl": "A2",
+"def": "A small amount of rain.",
+"ex": "There's only light rain, we can walk.",
+"m": {
+"tr": "hafif yağmur",
+"es": "lluvia ligera",
+"pt": "chuva fraca",
+"de": "leichter Regen",
+"ru": "небольшой дождь",
+"uk": "невеликий дощ"
+},
+"d": {
+"tr": "Az miktarda yağmur.",
+"es": "Poca cantidad de lluvia.",
+"pt": "Pouca quantidade de chuva.",
+"de": "Wenig Regen.",
+"ru": "Немного дождя.",
+"uk": "Трохи дощу."
+},
+"e": "🌦️",
+"c": "weather"
+},
+{
+"id": "a2-strong-wind",
+"w": "strong wind",
+"ipa": "ˌstrɔŋ ˈwɪnd",
+"pos": "n",
+"lvl": "A2",
+"def": "Air that moves very hard and fast.",
+"ex": "The strong wind blew the tree down.",
+"m": {
+"tr": "şiddetli rüzgâr",
+"es": "viento fuerte",
+"pt": "vento forte",
+"de": "starker Wind",
+"ru": "сильный ветер",
+"uk": "сильний вітер"
+},
+"d": {
+"tr": "Çok sert ve hızlı hareket eden hava.",
+"es": "Aire que se mueve muy fuerte y rápido.",
+"pt": "Ar que se move muito forte e rápido.",
+"de": "Luft, die sehr stark und schnell weht.",
+"ru": "Воздух, движущийся очень сильно.",
+"uk": "Повітря, що рухається дуже сильно."
+},
+"e": "🌪️",
+"c": "weather"
+},
+{
+"id": "a2-clear",
+"w": "clear",
+"ipa": "klɪr",
+"pos": "adj",
+"lvl": "A2",
+"def": "With no clouds.",
+"ex": "The sky is clear tonight.",
+"m": {
+"tr": "açık (gökyüzü)",
+"es": "despejado",
+"pt": "limpo (céu)",
+"de": "klar (Himmel)",
+"ru": "ясный",
+"uk": "ясний"
+},
+"d": {
+"tr": "Bulutsuz.",
+"es": "Sin nubes.",
+"pt": "Sem nuvens.",
+"de": "Ohne Wolken.",
+"ru": "Без облаков.",
+"uk": "Без хмар."
+},
+"e": "🌌",
+"c": "weather"
+},
+{
+"id": "a2-pour",
+"w": "pour",
+"ipa": "pɔr",
+"pos": "v",
+"lvl": "A2",
+"def": "To rain very hard.",
+"ex": "It's pouring outside!",
+"m": {
+"tr": "sağanak yağmak",
+"es": "llover a cántaros",
+"pt": "chover muito",
+"de": "in Strömen regnen",
+"ru": "лить (о дожде)",
+"uk": "лити (про дощ)"
+},
+"d": {
+"tr": "Çok şiddetli yağmur yağmak.",
+"es": "Llover con mucha fuerza.",
+"pt": "Chover com muita força.",
+"de": "Sehr stark regnen.",
+"ru": "Очень сильно идти (о дожде).",
+"uk": "Дуже сильно йти (про дощ)."
+},
+"e": "🌧️",
+"c": "weather"
+},
+{
+"id": "a2-blow",
+"w": "blow",
+"ipa": "bloʊ",
+"pos": "v",
+"lvl": "A2",
+"def": "When wind moves air.",
+"ex": "The wind is blowing from the north.",
+"m": {
+"tr": "esmek",
+"es": "soplar",
+"pt": "soprar",
+"de": "wehen",
+"ru": "дуть",
+"uk": "дути"
+},
+"d": {
+"tr": "Rüzgârın havayı hareket ettirmesi.",
+"es": "Cuando el viento mueve el aire.",
+"pt": "Quando o vento move o ar.",
+"de": "Wenn der Wind die Luft bewegt.",
+"ru": "Когда ветер движет воздух.",
+"uk": "Коли вітер рухає повітря."
+},
+"e": "🌬️",
+"c": "weather"
+},
+{
+"id": "a2-pillow",
+"w": "pillow",
+"ipa": "ˈpɪl.oʊ",
+"pos": "n",
+"lvl": "A2",
+"def": "A soft thing you put your head on in bed.",
+"ex": "I like a soft pillow.",
+"m": {
+"tr": "yastık",
+"es": "almohada",
+"pt": "travesseiro",
+"de": "Kopfkissen",
+"ru": "подушка",
+"uk": "подушка"
+},
+"d": {
+"tr": "Yatakta başını koyduğun yumuşak şey.",
+"es": "Cosa blanda donde apoyas la cabeza en la cama.",
+"pt": "Coisa macia onde se apoia a cabeça na cama.",
+"de": "Weiches Ding für den Kopf im Bett.",
+"ru": "Мягкая вещь под голову в кровати.",
+"uk": "М'яка річ під голову в ліжку."
+},
+"e": "🛌",
+"c": "furniture"
+},
+{
+"id": "a2-blanket",
+"w": "blanket",
+"ipa": "ˈblæŋ.kɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A thick warm cover for a bed.",
+"ex": "Can I have another blanket? I'm cold.",
+"m": {
+"tr": "battaniye",
+"es": "manta",
+"pt": "cobertor",
+"de": "Decke (Bett)",
+"ru": "одеяло",
+"uk": "ковдра"
+},
+"d": {
+"tr": "Yatak için kalın sıcak örtü.",
+"es": "Cubierta gruesa y caliente para la cama.",
+"pt": "Coberta grossa e quente para a cama.",
+"de": "Dicke warme Bettdecke.",
+"ru": "Толстое тёплое покрывало для кровати.",
+"uk": "Товсте тепле покривало для ліжка."
+},
+"e": "🛏️",
+"c": "furniture"
+},
+{
+"id": "a2-desk-lamp",
+"w": "desk lamp",
+"ipa": "ˈdesk ˌlæmp",
+"pos": "n",
+"lvl": "A2",
+"def": "A small light you put on a desk.",
+"ex": "Turn on the desk lamp to read.",
+"m": {
+"tr": "masa lambası",
+"es": "lámpara de escritorio",
+"pt": "luminária de mesa",
+"de": "Schreibtischlampe",
+"ru": "настольная лампа",
+"uk": "настільна лампа"
+},
+"d": {
+"tr": "Masaya koyduğun küçük lamba.",
+"es": "Luz pequeña que pones en el escritorio.",
+"pt": "Luz pequena que se põe na escrivaninha.",
+"de": "Kleine Lampe für den Schreibtisch.",
+"ru": "Небольшая лампа для стола.",
+"uk": "Невелика лампа для столу."
+},
+"e": "💡",
+"c": "furniture"
+},
+{
+"id": "a2-coat-hook",
+"w": "coat hook",
+"ipa": "ˈkoʊt ˌhʊk",
+"pos": "n",
+"lvl": "A2",
+"def": "A small hook on a wall for hanging coats.",
+"ex": "Hang your jacket on the coat hook.",
+"m": {
+"tr": "askı kancası",
+"es": "percha de pared",
+"pt": "gancho de casaco",
+"de": "Garderobenhaken",
+"ru": "крючок для одежды",
+"uk": "гачок для одягу"
+},
+"d": {
+"tr": "Duvarda palto asmak için küçük kanca.",
+"es": "Gancho pequeño en la pared para colgar abrigos.",
+"pt": "Gancho pequeno na parede para pendurar casacos.",
+"de": "Kleiner Haken an der Wand für Mäntel.",
+"ru": "Крючок на стене для пальто.",
+"uk": "Гачок на стіні для пальта."
+},
+"e": "🪝",
+"c": "furniture"
+},
+{
+"id": "a2-mattress",
+"w": "mattress",
+"ipa": "ˈmæt.rəs",
+"pos": "n",
+"lvl": "A2",
+"def": "The thick soft part of a bed you lie on.",
+"ex": "This mattress is too hard.",
+"m": {
+"tr": "yatak (şilte)",
+"es": "colchón",
+"pt": "colchão",
+"de": "Matratze",
+"ru": "матрас",
+"uk": "матрац"
+},
+"d": {
+"tr": "Yatağın üzerine yattığın kalın yumuşak kısmı.",
+"es": "La parte gruesa y blanda de la cama donde te tumbas.",
+"pt": "A parte grossa e macia da cama onde se deita.",
+"de": "Der dicke weiche Teil des Bettes.",
+"ru": "Толстая мягкая часть кровати.",
+"uk": "Товста м'яка частина ліжка."
+},
+"e": "🛏️",
+"c": "furniture"
+},
+{
+"id": "a2-dressing-table",
+"w": "dressing table",
+"ipa": "ˈdres.ɪŋ ˌteɪ.bəl",
+"pos": "n",
+"lvl": "A2",
+"def": "A table with a mirror where you do your hair and make-up.",
+"ex": "Her perfume is on the dressing table.",
+"m": {
+"tr": "makyaj masası",
+"es": "tocador",
+"pt": "penteadeira",
+"de": "Schminktisch",
+"ru": "туалетный столик",
+"uk": "туалетний столик"
+},
+"d": {
+"tr": "Saçını ve makyajını yaptığın aynalı masa.",
+"es": "Mesa con espejo para peinarte y maquillarte.",
+"pt": "Mesa com espelho para pentear e maquiar.",
+"de": "Tisch mit Spiegel zum Frisieren und Schminken.",
+"ru": "Столик с зеркалом для причёски и макияжа.",
+"uk": "Столик із дзеркалом для зачіски й макіяжу."
+},
+"e": "🪞",
+"c": "furniture"
+},
+{
+"id": "a2-coffee-table",
+"w": "coffee table",
+"ipa": "ˈkɔ.fi ˌteɪ.bəl",
+"pos": "n",
+"lvl": "A2",
+"def": "A low table in a living room.",
+"ex": "Put your cup on the coffee table.",
+"m": {
+"tr": "sehpa",
+"es": "mesa de centro",
+"pt": "mesa de centro",
+"de": "Couchtisch",
+"ru": "журнальный столик",
+"uk": "журнальний столик"
+},
+"d": {
+"tr": "Oturma odasındaki alçak masa.",
+"es": "Mesa baja del salón.",
+"pt": "Mesa baixa da sala.",
+"de": "Niedriger Tisch im Wohnzimmer.",
+"ru": "Низкий столик в гостиной.",
+"uk": "Низький столик у вітальні."
+},
+"e": "☕",
+"c": "furniture"
+},
+{
+"id": "a2-sofa-bed",
+"w": "sofa bed",
+"ipa": "ˈsoʊ.fə ˌbed",
+"pos": "n",
+"lvl": "A2",
+"def": "A sofa that opens to make a bed.",
+"ex": "Guests can sleep on the sofa bed.",
+"m": {
+"tr": "çekyat",
+"es": "sofá cama",
+"pt": "sofá-cama",
+"de": "Schlafsofa",
+"ru": "диван-кровать",
+"uk": "диван-ліжко"
+},
+"d": {
+"tr": "Açılınca yatak olan kanepe.",
+"es": "Sofá que se abre y se convierte en cama.",
+"pt": "Sofá que abre e vira cama.",
+"de": "Sofa, das man zum Bett ausklappt.",
+"ru": "Диван, который раскладывается в кровать.",
+"uk": "Диван, що розкладається в ліжко."
+},
+"e": "🛋️",
+"c": "furniture"
+},
+{
+"id": "a2-high-chair",
+"w": "high chair",
+"ipa": "ˈhaɪ ˌtʃer",
+"pos": "n",
+"lvl": "A2",
+"def": "A tall chair for a baby to sit in when eating.",
+"ex": "Put the baby in the high chair.",
+"m": {
+"tr": "mama sandalyesi",
+"es": "trona",
+"pt": "cadeirão",
+"de": "Hochstuhl",
+"ru": "детский стульчик",
+"uk": "дитячий стільчик"
+},
+"d": {
+"tr": "Bebeğin yemek yerken oturduğu yüksek sandalye.",
+"es": "Silla alta para que un bebé coma.",
+"pt": "Cadeira alta para o bebê comer.",
+"de": "Hoher Stuhl, in dem ein Baby isst.",
+"ru": "Высокий стул для кормления малыша.",
+"uk": "Високий стілець для годування малюка."
+},
+"e": "👶",
+"c": "furniture"
+},
+{
+"id": "a2-shoe-rack",
+"w": "shoe rack",
+"ipa": "ˈʃu ˌræk",
+"pos": "n",
+"lvl": "A2",
+"def": "A small shelf for keeping shoes.",
+"ex": "Put your shoes on the shoe rack.",
+"m": {
+"tr": "ayakkabılık",
+"es": "zapatero (mueble)",
+"pt": "sapateira",
+"de": "Schuhregal",
+"ru": "обувница",
+"uk": "взуттєва полиця"
+},
+"d": {
+"tr": "Ayakkabı koymak için küçük raf.",
+"es": "Estante pequeña para guardar zapatos.",
+"pt": "Prateleira pequena para guardar sapatos.",
+"de": "Kleines Regal für Schuhe.",
+"ru": "Полочка для обуви.",
+"uk": "Поличка для взуття."
+},
+"e": "👞",
+"c": "furniture"
 }
 ]
