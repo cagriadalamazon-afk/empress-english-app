@@ -41,6 +41,7 @@ S = {
     "Кожне слово важливе! Кілька хвилин на день — і ти здивуєшся, як далеко просунешся. У тебе все вийде!"),
 "onb.welcome.start": ("Find my level", "Seviyemi bul", "Descubrir mi nivel", "Descobrir meu nível", "Mein Niveau finden", "Узнать мой уровень", "Дізнатися мій рівень"),
 "onb.welcome.choose": ("I'll choose my level", "Seviyemi kendim seçeceğim", "Elegiré mi nivel", "Vou escolher meu nível", "Ich wähle mein Niveau selbst", "Я выберу уровень сам(а)", "Я виберу рівень сам(а)"),
+"settings.retakeTest": ("Retake the placement test", "Seviye testini yeniden yap", "Repetir la prueba de nivel", "Refazer o teste de nível", "Einstufungstest wiederholen", "Пройти тест уровня снова", "Пройти тест рівня ще раз"),
 "onb.choose.title": ("Where do you want to start?", "Nereden başlamak istersin?", "¿Dónde quieres empezar?", "Por onde você quer começar?", "Wo möchtest du anfangen?", "С чего хочешь начать?", "З чого хочеш почати?"),
 "onb.test.subtitle": ("No pressure, just pick what you think. The test adapts to your answers.",
     "Stres yok, sadece aklına geleni seç. Test cevaplarına göre uyum sağlar.",

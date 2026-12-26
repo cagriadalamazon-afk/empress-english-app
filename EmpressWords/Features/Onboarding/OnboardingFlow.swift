@@ -56,6 +56,50 @@ struct OnboardingFlow: View {
     private func finish() { progress.hasOnboarded = true }
 }
 
+/// The welcome page and placement test again, from Settings. Sets the level and closes.
+struct PlacementRetakeFlow: View {
+    enum Step { case welcome, test, choose, result }
+    @Environment(\.dismiss) private var dismiss
+    @EnvironmentObject private var language: LanguageStore
+    @EnvironmentObject private var progress: ProgressStore
+    @State private var step: Step = .welcome
+    @State private var finished: PlacementEngine?
+
+    var body: some View {
+        ZStack(alignment: .topTrailing) {
+            Theme.backgroundGradient.ignoresSafeArea()
+            Group {
+                switch step {
+                case .welcome:
+                    WelcomeStep(onTest: { step = .test }, onChoose: { step = .choose })
+                case .test:
+                    PlacementTestView(language: language.current) { engine in
+                        finished = engine
+                        progress.level = engine.result
+                        step = .result
+                    }
+                case .choose:
+                    ChooseLevelView { level in
+                        progress.level = level
+                        dismiss()
+                    }
+                case .result:
+                    if let finished {
+                        PlacementResultView(engine: finished) { dismiss() }
+                    }
+                }
+            }
+            .animation(.easeInOut, value: step)
+            Button { dismiss() } label: {
+                Image(systemName: "xmark").font(.headline.weight(.bold)).foregroundStyle(Theme.muted)
+                    .frame(width: 40, height: 40).background(Theme.surfaceHigh, in: Circle())
+            }
+            .padding(.trailing, 20).padding(.top, 8)
+            .accessibilityLabel(language.t("common.close"))
+        }
+    }
+}
+
 struct LanguagePickView: View {
     @EnvironmentObject private var language: LanguageStore
     let onPick: (NativeLanguage) -> Void

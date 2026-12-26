@@ -8,6 +8,7 @@ struct SettingsView: View {
     @Environment(\.openURL) private var openURL
     @State private var confirmReset = false
     @State private var showPaywall = false
+    @State private var showPlacement = false
 
     var body: some View {
         NavigationStack {
@@ -20,6 +21,9 @@ struct SettingsView: View {
                     }
                     Picker(language.t("settings.level"), selection: $progress.level) {
                         ForEach(WordLevel.allCases) { Text($0.rawValue).tag($0) }
+                    }
+                    Button { showPlacement = true } label: {
+                        Label(language.t("settings.retakeTest"), systemImage: "sparkles")
                     }
                 }
                 Section(language.t("settings.reminder")) {
@@ -74,6 +78,7 @@ struct SettingsView: View {
                 Button(language.t("settings.reset"), role: .destructive) { progress.resetProgress() }
             }
             .sheet(isPresented: $showPaywall) { PaywallView() }
+            .fullScreenCover(isPresented: $showPlacement) { PlacementRetakeFlow() }
         }
     }
 

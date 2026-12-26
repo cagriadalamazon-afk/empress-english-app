@@ -202,6 +202,7 @@
 "settings.reminderOn" = "Щоденне нагадування";
 "settings.reset" = "Скинути прогрес";
 "settings.resetConfirm" = "Буде видалено збережені слова, помилки та серії.";
+"settings.retakeTest" = "Пройти тест рівня ще раз";
 "settings.sounds" = "Звуки";
 "settings.soundsOn" = "Звук правильної/неправильної відповіді";
 "settings.support" = "Допомога й підтримка";

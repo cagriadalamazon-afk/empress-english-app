@@ -202,6 +202,7 @@
 "settings.reminderOn" = "Günlük hatırlatma";
 "settings.reset" = "İlerlememi sıfırla";
 "settings.resetConfirm" = "Bu işlem kaydettiğin kelimeleri, hatalarını ve serilerini siler.";
+"settings.retakeTest" = "Seviye testini yeniden yap";
 "settings.sounds" = "Sesler";
 "settings.soundsOn" = "Doğru/yanlış cevap sesi";
 "settings.support" = "Yardım ve destek";

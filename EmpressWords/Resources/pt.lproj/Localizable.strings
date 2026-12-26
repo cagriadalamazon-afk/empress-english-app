@@ -202,6 +202,7 @@
 "settings.reminderOn" = "Lembrete diário";
 "settings.reset" = "Redefinir meu progresso";
 "settings.resetConfirm" = "Isso apaga suas palavras salvas, erros e sequências.";
+"settings.retakeTest" = "Refazer o teste de nível";
 "settings.sounds" = "Sons";
 "settings.soundsOn" = "Som de acerto/erro";
 "settings.support" = "Ajuda e suporte";
