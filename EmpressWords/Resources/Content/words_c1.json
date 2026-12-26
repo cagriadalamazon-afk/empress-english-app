@@ -7234,5 +7234,1355 @@
 },
 "e": "🎯",
 "c": "goals"
+},
+{
+"id": "c1-allocate",
+"w": "allocate",
+"ipa": "ˈæl.ə.keɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To give a share of money, time or work for a purpose.",
+"ex": "We allocate 10% of the budget to training.",
+"m": {
+"tr": "tahsis etmek",
+"es": "asignar",
+"pt": "alocar",
+"de": "zuweisen",
+"ru": "выделять (средства)",
+"uk": "виділяти (кошти)"
+},
+"d": {
+"tr": "Bir amaç için para, zaman ya da işten pay vermek.",
+"es": "Dar una parte de dinero, tiempo o trabajo para algo.",
+"pt": "Destinar parte do dinheiro, tempo ou trabalho a algo.",
+"de": "Geld, Zeit oder Arbeit für einen Zweck verteilen.",
+"ru": "Отводить часть денег или времени на цель.",
+"uk": "Відводити частину грошей чи часу на мету."
+},
+"e": "📦",
+"c": "work"
+},
+{
+"id": "c1-oversee",
+"w": "oversee",
+"ipa": "ˌoʊ.vərˈsi",
+"pos": "v",
+"lvl": "C1",
+"def": "To watch and manage work to make sure it is done well.",
+"ex": "She will oversee the whole project.",
+"m": {
+"tr": "denetlemek, gözetmek",
+"es": "supervisar",
+"pt": "supervisionar",
+"de": "beaufsichtigen",
+"ru": "курировать",
+"uk": "наглядати"
+},
+"d": {
+"tr": "İyi yapıldığından emin olmak için işi izleyip yönetmek.",
+"es": "Vigilar y dirigir un trabajo para que salga bien.",
+"pt": "Acompanhar e gerir um trabalho para que saia bem.",
+"de": "Arbeit beobachten und leiten.",
+"ru": "Следить за работой и руководить ею.",
+"uk": "Стежити за роботою й керувати нею."
+},
+"e": "👁️",
+"c": "work"
+},
+{
+"id": "c1-procure",
+"w": "procure",
+"ipa": "proʊˈkjʊr",
+"pos": "v",
+"lvl": "C1",
+"def": "To get something, especially with effort, for a company.",
+"ex": "We need to procure new equipment.",
+"m": {
+"tr": "tedarik etmek",
+"es": "adquirir",
+"pt": "adquirir",
+"de": "beschaffen",
+"ru": "закупать",
+"uk": "закуповувати"
+},
+"d": {
+"tr": "Özellikle bir şirket için çabayla bir şey elde etmek.",
+"es": "Conseguir algo, sobre todo para una empresa.",
+"pt": "Obter algo, sobretudo para uma empresa.",
+"de": "Etwas, vor allem für eine Firma, besorgen.",
+"ru": "Приобретать что-то для организации.",
+"uk": "Придбавати щось для організації."
+},
+"e": "🛒",
+"c": "work"
+},
+{
+"id": "c1-expedite",
+"w": "expedite",
+"ipa": "ˈek.spə.daɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To make a process happen faster.",
+"ex": "Can you expedite my order?",
+"m": {
+"tr": "hızlandırmak",
+"es": "agilizar",
+"pt": "agilizar",
+"de": "beschleunigen",
+"ru": "ускорять (процесс)",
+"uk": "прискорювати (процес)"
+},
+"d": {
+"tr": "Bir sürecin daha hızlı olmasını sağlamak.",
+"es": "Hacer que un proceso vaya más rápido.",
+"pt": "Fazer um processo andar mais rápido.",
+"de": "Einen Ablauf schneller machen.",
+"ru": "Делать процесс быстрее.",
+"uk": "Робити процес швидшим."
+},
+"e": "⚡",
+"c": "work"
+},
+{
+"id": "c1-streamline",
+"w": "streamline",
+"ipa": "ˈstrim.laɪn",
+"pos": "v",
+"lvl": "C1",
+"def": "To make a system simpler and more efficient.",
+"ex": "We streamlined the ordering process.",
+"m": {
+"tr": "sadeleştirmek",
+"es": "racionalizar",
+"pt": "simplificar (processos)",
+"de": "straffen",
+"ru": "оптимизировать",
+"uk": "оптимізувати"
+},
+"d": {
+"tr": "Bir sistemi daha basit ve verimli yapmak.",
+"es": "Hacer un sistema más simple y eficaz.",
+"pt": "Tornar um sistema mais simples e eficiente.",
+"de": "Ein System einfacher und effizienter machen.",
+"ru": "Делать систему проще и эффективнее.",
+"uk": "Робити систему простішою й ефективнішою."
+},
+"e": "🌊",
+"c": "work"
+},
+{
+"id": "c1-deploy",
+"w": "deploy",
+"ipa": "dɪˈplɔɪ",
+"pos": "v",
+"lvl": "C1",
+"def": "To put people or resources into use for a purpose.",
+"ex": "The company deployed new software across all offices.",
+"m": {
+"tr": "konuşlandırmak, devreye almak",
+"es": "desplegar",
+"pt": "implantar",
+"de": "einsetzen",
+"ru": "развёртывать",
+"uk": "розгортати"
+},
+"d": {
+"tr": "İnsanları ya da kaynakları bir amaç için kullanıma sokmak.",
+"es": "Poner personas o recursos en uso para algo.",
+"pt": "Colocar pessoas ou recursos em uso para algo.",
+"de": "Menschen oder Mittel für einen Zweck einsetzen.",
+"ru": "Пускать людей или ресурсы в дело.",
+"uk": "Пускати людей чи ресурси в справу."
+},
+"e": "🚀",
+"c": "work"
+},
+{
+"id": "c1-comply",
+"w": "comply",
+"ipa": "kəmˈplaɪ",
+"pos": "v",
+"lvl": "C1",
+"def": "To obey a rule or law.",
+"ex": "All products must comply with safety rules.",
+"m": {
+"tr": "uymak (kurala)",
+"es": "cumplir (con)",
+"pt": "cumprir",
+"de": "einhalten",
+"ru": "соблюдать",
+"uk": "дотримуватися"
+},
+"d": {
+"tr": "Bir kurala ya da yasaya uymak.",
+"es": "Obedecer una norma o ley.",
+"pt": "Obedecer a uma regra ou lei.",
+"de": "Eine Regel oder ein Gesetz befolgen.",
+"ru": "Подчиняться правилу или закону.",
+"uk": "Підкорятися правилу чи закону."
+},
+"e": "📜",
+"c": "work"
+},
+{
+"id": "c1-enforce",
+"w": "enforce",
+"ipa": "ɪnˈfɔrs",
+"pos": "v",
+"lvl": "C1",
+"def": "To make people obey a rule or law.",
+"ex": "The police enforce the speed limit here.",
+"m": {
+"tr": "uygulamak (zorla)",
+"es": "hacer cumplir",
+"pt": "fazer cumprir",
+"de": "durchsetzen",
+"ru": "обеспечивать соблюдение",
+"uk": "забезпечувати дотримання"
+},
+"d": {
+"tr": "İnsanların bir kurala ya da yasaya uymasını sağlamak.",
+"es": "Obligar a la gente a obedecer una norma.",
+"pt": "Fazer as pessoas obedecerem a uma regra.",
+"de": "Dafür sorgen, dass Regeln befolgt werden.",
+"ru": "Заставлять людей соблюдать правило.",
+"uk": "Змушувати людей дотримуватися правила."
+},
+"e": "👮",
+"c": "work"
+},
+{
+"id": "c1-utilise",
+"w": "utilise",
+"ipa": "ˈju.tə.laɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To use something in an effective way.",
+"ex": "We should utilise our team's skills better.",
+"m": {
+"tr": "yararlanmak",
+"es": "utilizar",
+"pt": "utilizar",
+"de": "nutzen",
+"ru": "использовать (эффективно)",
+"uk": "використовувати (ефективно)"
+},
+"d": {
+"tr": "Bir şeyi etkili bir şekilde kullanmak.",
+"es": "Usar algo de forma eficaz.",
+"pt": "Usar algo de forma eficaz.",
+"de": "Etwas wirksam einsetzen.",
+"ru": "Применять что-то эффективно.",
+"uk": "Застосовувати щось ефективно."
+},
+"e": "🔧",
+"c": "work"
+},
+{
+"id": "c1-adhere",
+"w": "adhere",
+"ipa": "ədˈhɪr",
+"pos": "v",
+"lvl": "C1",
+"def": "To follow a rule, plan or belief exactly.",
+"ex": "Staff must adhere to the dress code.",
+"m": {
+"tr": "bağlı kalmak",
+"es": "atenerse a",
+"pt": "aderir a",
+"de": "sich halten an",
+"ru": "придерживаться",
+"uk": "дотримуватися (точно)"
+},
+"d": {
+"tr": "Bir kurala, plana ya da inanca tam olarak uymak.",
+"es": "Seguir exactamente una norma, plan o creencia.",
+"pt": "Seguir exatamente uma regra, plano ou crença.",
+"de": "Sich genau an eine Regel halten.",
+"ru": "Точно следовать правилу или плану.",
+"uk": "Точно слідувати правилу чи плану."
+},
+"e": "🧷",
+"c": "work"
+},
+{
+"id": "c1-discern",
+"w": "discern",
+"ipa": "dɪˈsɜrn",
+"pos": "v",
+"lvl": "C1",
+"def": "To notice or understand something that is not obvious.",
+"ex": "It's hard to discern his real reasons.",
+"m": {
+"tr": "ayırt etmek",
+"es": "discernir",
+"pt": "discernir",
+"de": "erkennen",
+"ru": "различать",
+"uk": "розрізняти"
+},
+"d": {
+"tr": "Açık olmayan bir şeyi fark etmek ya da anlamak.",
+"es": "Notar o entender algo que no es obvio.",
+"pt": "Perceber ou entender algo que não é óbvio.",
+"de": "Etwas nicht Offensichtliches erkennen.",
+"ru": "Замечать неочевидное.",
+"uk": "Помічати неочевидне."
+},
+"e": "🔍",
+"c": "thinking"
+},
+{
+"id": "c1-deem",
+"w": "deem",
+"ipa": "dim",
+"pos": "v",
+"lvl": "C1",
+"def": "To consider something in a particular way.",
+"ex": "The plan was deemed too expensive.",
+"m": {
+"tr": "saymak, addetmek",
+"es": "considerar",
+"pt": "considerar",
+"de": "erachten",
+"ru": "считать (признавать)",
+"uk": "вважати (визнавати)"
+},
+"d": {
+"tr": "Bir şeyi belirli bir şekilde değerlendirmek.",
+"es": "Considerar algo de una manera concreta.",
+"pt": "Considerar algo de certo modo.",
+"de": "Etwas auf eine bestimmte Weise ansehen.",
+"ru": "Признавать чем-то.",
+"uk": "Визнавати чимось."
+},
+"e": "⚖️",
+"c": "thinking"
+},
+{
+"id": "c1-reconcile",
+"w": "reconcile",
+"ipa": "ˈrek.ən.saɪl",
+"pos": "v",
+"lvl": "C1",
+"def": "To find a way for two different ideas to exist together.",
+"ex": "It's hard to reconcile work and family life.",
+"m": {
+"tr": "bağdaştırmak",
+"es": "conciliar",
+"pt": "conciliar",
+"de": "in Einklang bringen",
+"ru": "примирять (совмещать)",
+"uk": "узгоджувати"
+},
+"d": {
+"tr": "İki farklı fikrin birlikte var olmasının yolunu bulmak.",
+"es": "Hacer compatibles dos ideas distintas.",
+"pt": "Fazer duas ideias diferentes conviverem.",
+"de": "Zwei Ideen miteinander vereinbaren.",
+"ru": "Совмещать две разные идеи.",
+"uk": "Поєднувати дві різні ідеї."
+},
+"e": "🤝",
+"c": "thinking"
+},
+{
+"id": "c1-scrutinise",
+"w": "scrutinise",
+"ipa": "ˈskru.tə.naɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To examine something very carefully.",
+"ex": "The lawyer scrutinised every line of the contract.",
+"m": {
+"tr": "dikkatle incelemek",
+"es": "escudriñar",
+"pt": "examinar minuciosamente",
+"de": "genau prüfen",
+"ru": "тщательно изучать",
+"uk": "ретельно вивчати"
+},
+"d": {
+"tr": "Bir şeyi çok dikkatli incelemek.",
+"es": "Examinar algo con mucho cuidado.",
+"pt": "Examinar algo com muito cuidado.",
+"de": "Etwas sehr gründlich untersuchen.",
+"ru": "Изучать очень внимательно.",
+"uk": "Вивчати дуже уважно."
+},
+"e": "🔬",
+"c": "thinking"
+},
+{
+"id": "c1-substantiate",
+"w": "substantiate",
+"ipa": "səbˈstæn.ʃi.eɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To show that something is true with evidence.",
+"ex": "Can you substantiate your claim?",
+"m": {
+"tr": "kanıtlamak",
+"es": "fundamentar",
+"pt": "comprovar",
+"de": "belegen",
+"ru": "подтверждать (доказами)",
+"uk": "підтверджувати (доказами)"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğunu kanıtla göstermek.",
+"es": "Demostrar con pruebas que algo es cierto.",
+"pt": "Mostrar com provas que algo é verdade.",
+"de": "Mit Beweisen zeigen, dass etwas stimmt.",
+"ru": "Доказывать правоту фактами.",
+"uk": "Доводити правоту фактами."
+},
+"e": "📑",
+"c": "thinking"
+},
+{
+"id": "c1-construe",
+"w": "construe",
+"ipa": "kənˈstru",
+"pos": "v",
+"lvl": "C1",
+"def": "To understand something in a particular way.",
+"ex": "His silence was construed as agreement.",
+"m": {
+"tr": "yorumlamak (anlamak)",
+"es": "interpretar como",
+"pt": "interpretar como",
+"de": "auffassen",
+"ru": "истолковывать",
+"uk": "тлумачити як"
+},
+"d": {
+"tr": "Bir şeyi belirli bir şekilde anlamak.",
+"es": "Entender algo de una manera concreta.",
+"pt": "Entender algo de certo modo.",
+"de": "Etwas auf bestimmte Weise verstehen.",
+"ru": "Понимать что-то определённым образом.",
+"uk": "Розуміти щось певним чином."
+},
+"e": "🧩",
+"c": "thinking"
+},
+{
+"id": "c1-extrapolate",
+"w": "extrapolate",
+"ipa": "ɪkˈstræp.ə.leɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To guess future facts from facts you already have.",
+"ex": "We can extrapolate future sales from this data.",
+"m": {
+"tr": "tahminle genelleştirmek",
+"es": "extrapolar",
+"pt": "extrapolar",
+"de": "hochrechnen",
+"ru": "экстраполировать",
+"uk": "екстраполювати"
+},
+"d": {
+"tr": "Elindeki gerçeklerden gelecekteki gerçekleri tahmin etmek.",
+"es": "Calcular datos futuros a partir de los que tienes.",
+"pt": "Estimar dados futuros a partir dos atuais.",
+"de": "Aus Daten künftige Werte ableiten.",
+"ru": "Предсказывать по имеющимся данным.",
+"uk": "Передбачати за наявними даними."
+},
+"e": "📈",
+"c": "thinking"
+},
+{
+"id": "c1-surmise",
+"w": "surmise",
+"ipa": "sərˈmaɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To guess something from the little information you have.",
+"ex": "From his face, I surmised the news was bad.",
+"m": {
+"tr": "tahmin yürütmek",
+"es": "conjeturar",
+"pt": "deduzir (supor)",
+"de": "mutmaßen",
+"ru": "догадываться",
+"uk": "здогадуватися"
+},
+"d": {
+"tr": "Elindeki az bilgiden bir şeyi tahmin etmek.",
+"es": "Adivinar algo con poca información.",
+"pt": "Adivinhar algo com pouca informação.",
+"de": "Aus wenig Information etwas vermuten.",
+"ru": "Догадываться по немногим сведениям.",
+"uk": "Здогадуватися з небагатьох відомостей."
+},
+"e": "🕵️",
+"c": "thinking"
+},
+{
+"id": "c1-juxtapose",
+"w": "juxtapose",
+"ipa": "ˈdʒʌk.stə.poʊz",
+"pos": "v",
+"lvl": "C1",
+"def": "To put two things side by side to compare them.",
+"ex": "The exhibition juxtaposes old and new photos.",
+"m": {
+"tr": "yan yana koymak",
+"es": "yuxtaponer",
+"pt": "justapor",
+"de": "gegenüberstellen",
+"ru": "сопоставлять",
+"uk": "зіставляти"
+},
+"d": {
+"tr": "Karşılaştırmak için iki şeyi yan yana koymak.",
+"es": "Poner dos cosas una al lado de otra para compararlas.",
+"pt": "Colocar duas coisas lado a lado para comparar.",
+"de": "Zwei Dinge zum Vergleich nebeneinanderstellen.",
+"ru": "Ставить рядом для сравнения.",
+"uk": "Ставити поруч для порівняння."
+},
+"e": "↔️",
+"c": "thinking"
+},
+{
+"id": "c1-postulate",
+"w": "postulate",
+"ipa": "ˈpɑs.tʃə.leɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To suggest an idea as a basis for discussion or theory.",
+"ex": "Scientists postulate that life exists on other planets.",
+"m": {
+"tr": "varsaymak (kuramsal)",
+"es": "postular",
+"pt": "postular",
+"de": "postulieren",
+"ru": "постулировать",
+"uk": "постулювати"
+},
+"d": {
+"tr": "Tartışma ya da kuram için temel olarak bir fikir önermek.",
+"es": "Proponer una idea como base de una teoría.",
+"pt": "Propor uma ideia como base de uma teoria.",
+"de": "Eine Idee als Grundlage aufstellen.",
+"ru": "Выдвигать как исходное положение.",
+"uk": "Висувати як вихідне положення."
+},
+"e": "🧪",
+"c": "thinking"
+},
+{
+"id": "c1-hamper",
+"w": "hamper",
+"ipa": "ˈhæm.pər",
+"pos": "v",
+"lvl": "C1",
+"def": "To make it difficult for something to happen.",
+"ex": "Bad weather hampered the rescue.",
+"m": {
+"tr": "sekteye uğratmak",
+"es": "entorpecer",
+"pt": "atrapalhar",
+"de": "erschweren",
+"ru": "затруднять",
+"uk": "утруднювати"
+},
+"d": {
+"tr": "Bir şeyin olmasını zorlaştırmak.",
+"es": "Hacer difícil que algo ocurra.",
+"pt": "Dificultar que algo aconteça.",
+"de": "Erschweren, dass etwas geschieht.",
+"ru": "Делать что-то трудным.",
+"uk": "Робити щось важким."
+},
+"e": "🧱",
+"c": "problems"
+},
+{
+"id": "c1-impede",
+"w": "impede",
+"ipa": "ɪmˈpid",
+"pos": "v",
+"lvl": "C1",
+"def": "To slow down or stop the progress of something.",
+"ex": "Lack of money impeded the research.",
+"m": {
+"tr": "engellemek (ilerlemeyi)",
+"es": "impedir el avance",
+"pt": "impedir",
+"de": "hemmen",
+"ru": "тормозить (развитие)",
+"uk": "перешкоджати"
+},
+"d": {
+"tr": "Bir şeyin ilerlemesini yavaşlatmak ya da durdurmak.",
+"es": "Frenar o parar el avance de algo.",
+"pt": "Frear ou parar o avanço de algo.",
+"de": "Den Fortschritt verlangsamen.",
+"ru": "Тормозить продвижение чего-то.",
+"uk": "Гальмувати просування чогось."
+},
+"e": "🚫",
+"c": "problems"
+},
+{
+"id": "c1-curtail",
+"w": "curtail",
+"ipa": "kərˈteɪl",
+"pos": "v",
+"lvl": "C1",
+"def": "To reduce or limit something.",
+"ex": "The trip was curtailed because of the storm.",
+"m": {
+"tr": "kısıtlamak",
+"es": "recortar",
+"pt": "reduzir",
+"de": "beschneiden",
+"ru": "сокращать",
+"uk": "скорочувати"
+},
+"d": {
+"tr": "Bir şeyi azaltmak ya da sınırlamak.",
+"es": "Reducir o limitar algo.",
+"pt": "Reduzir ou limitar algo.",
+"de": "Etwas verringern oder begrenzen.",
+"ru": "Уменьшать или ограничивать.",
+"uk": "Зменшувати чи обмежувати."
+},
+"e": "✂️",
+"c": "problems"
+},
+{
+"id": "c1-negate",
+"w": "negate",
+"ipa": "nɪˈɡeɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To stop something from having any effect.",
+"ex": "The price rise negated the benefit.",
+"m": {
+"tr": "etkisiz kılmak",
+"es": "anular",
+"pt": "anular",
+"de": "zunichtemachen",
+"ru": "сводить на нет",
+"uk": "зводити нанівець"
+},
+"d": {
+"tr": "Bir şeyin etkisini tamamen yok etmek.",
+"es": "Hacer que algo no tenga efecto.",
+"pt": "Fazer algo não ter efeito.",
+"de": "Die Wirkung von etwas aufheben.",
+"ru": "Лишать что-то эффекта.",
+"uk": "Позбавляти щось ефекту."
+},
+"e": "➖",
+"c": "problems"
+},
+{
+"id": "c1-preclude",
+"w": "preclude",
+"ipa": "prɪˈklud",
+"pos": "v",
+"lvl": "C1",
+"def": "To make something impossible.",
+"ex": "His injury precludes him from playing.",
+"m": {
+"tr": "imkânsız kılmak",
+"es": "excluir (la posibilidad)",
+"pt": "impossibilitar",
+"de": "unmöglich machen",
+"ru": "исключать (возможность)",
+"uk": "унеможливлювати"
+},
+"d": {
+"tr": "Bir şeyi imkânsız hale getirmek.",
+"es": "Hacer que algo sea imposible.",
+"pt": "Tornar algo impossível.",
+"de": "Etwas unmöglich machen.",
+"ru": "Делать невозможным.",
+"uk": "Робити неможливим."
+},
+"e": "⛔",
+"c": "problems"
+},
+{
+"id": "c1-avert",
+"w": "avert",
+"ipa": "əˈvɜrt",
+"pos": "v",
+"lvl": "C1",
+"def": "To stop something bad from happening.",
+"ex": "Quick action averted a disaster.",
+"m": {
+"tr": "önlemek (felaketi)",
+"es": "evitar (un desastre)",
+"pt": "evitar (um desastre)",
+"de": "abwenden",
+"ru": "предотвращать",
+"uk": "відвертати (лихо)"
+},
+"d": {
+"tr": "Kötü bir şeyin olmasını durdurmak.",
+"es": "Impedir que pase algo malo.",
+"pt": "Impedir que algo ruim aconteça.",
+"de": "Verhindern, dass etwas Schlimmes passiert.",
+"ru": "Не допускать беды.",
+"uk": "Не допускати лиха."
+},
+"e": "🛡️",
+"c": "problems"
+},
+{
+"id": "c1-thwart",
+"w": "thwart",
+"ipa": "θwɔrt",
+"pos": "v",
+"lvl": "C1",
+"def": "To stop someone from doing what they planned.",
+"ex": "Police thwarted the robbery.",
+"m": {
+"tr": "engel olmak, boşa çıkarmak",
+"es": "frustrar",
+"pt": "frustrar",
+"de": "vereiteln",
+"ru": "срывать (планы)",
+"uk": "зривати (плани)"
+},
+"d": {
+"tr": "Birinin planladığını yapmasını durdurmak.",
+"es": "Impedir que alguien haga lo que planeaba.",
+"pt": "Impedir alguém de fazer o que planejou.",
+"de": "Jemanden an seinem Plan hindern.",
+"ru": "Мешать осуществить задуманное.",
+"uk": "Заважати здійснити задумане."
+},
+"e": "🙅",
+"c": "problems"
+},
+{
+"id": "c1-perpetuate",
+"w": "perpetuate",
+"ipa": "pərˈpetʃ.u.eɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To make a bad situation or belief continue.",
+"ex": "Films can perpetuate stereotypes.",
+"m": {
+"tr": "sürdürmek (kötü durumu)",
+"es": "perpetuar",
+"pt": "perpetuar",
+"de": "aufrechterhalten",
+"ru": "увековечивать",
+"uk": "увічнювати"
+},
+"d": {
+"tr": "Kötü bir durumun ya da inancın sürmesini sağlamak.",
+"es": "Hacer que continúe algo malo.",
+"pt": "Fazer algo ruim continuar.",
+"de": "Etwas Schlechtes weiterbestehen lassen.",
+"ru": "Продлевать плохое положение.",
+"uk": "Подовжувати погане становище."
+},
+"e": "♾️",
+"c": "problems"
+},
+{
+"id": "c1-entail",
+"w": "entail",
+"ipa": "ɪnˈteɪl",
+"pos": "v",
+"lvl": "C1",
+"def": "To involve something as a necessary part.",
+"ex": "The job entails a lot of travel.",
+"m": {
+"tr": "gerektirmek",
+"es": "conllevar",
+"pt": "implicar",
+"de": "mit sich bringen",
+"ru": "влечь за собой",
+"uk": "тягнути за собою"
+},
+"d": {
+"tr": "Bir şeyi gerekli bir parça olarak içermek.",
+"es": "Incluir algo como parte necesaria.",
+"pt": "Envolver algo como parte necessária.",
+"de": "Etwas notwendig beinhalten.",
+"ru": "Включать как необходимую часть.",
+"uk": "Включати як необхідну частину."
+},
+"e": "🔗",
+"c": "problems"
+},
+{
+"id": "c1-incur",
+"w": "incur",
+"ipa": "ɪnˈkɜr",
+"pos": "v",
+"lvl": "C1",
+"def": "To have to pay or suffer something because of your actions.",
+"ex": "You will incur a fee for late payment.",
+"m": {
+"tr": "maruz kalmak, üstlenmek (masraf)",
+"es": "incurrir en",
+"pt": "incorrer em",
+"de": "verursachen (Kosten)",
+"ru": "понести (расходы)",
+"uk": "зазнати (витрат)"
+},
+"d": {
+"tr": "Eylemlerin yüzünden bir şeyi ödemek ya da çekmek zorunda kalmak.",
+"es": "Tener que pagar o sufrir algo por tus actos.",
+"pt": "Ter que pagar ou sofrer algo por seus atos.",
+"de": "Wegen eigener Handlungen etwas zahlen müssen.",
+"ru": "Нести расходы из-за своих действий.",
+"uk": "Нести витрати через свої дії."
+},
+"e": "💸",
+"c": "problems"
+},
+{
+"id": "c1-assert",
+"w": "assert",
+"ipa": "əˈsɜrt",
+"pos": "v",
+"lvl": "C1",
+"def": "To say something firmly and clearly.",
+"ex": "She asserted that she was innocent.",
+"m": {
+"tr": "iddia etmek",
+"es": "afirmar",
+"pt": "afirmar",
+"de": "behaupten",
+"ru": "утверждать",
+"uk": "стверджувати"
+},
+"d": {
+"tr": "Bir şeyi kesin ve açık bir şekilde söylemek.",
+"es": "Decir algo con firmeza y claridad.",
+"pt": "Dizer algo com firmeza e clareza.",
+"de": "Etwas fest und klar sagen.",
+"ru": "Твёрдо и ясно заявлять.",
+"uk": "Твердо й ясно заявляти."
+},
+"e": "📢",
+"c": "communication"
+},
+{
+"id": "c1-elicit",
+"w": "elicit",
+"ipa": "iˈlɪs.ɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To get information or a reaction from someone.",
+"ex": "The teacher tried to elicit answers from the class.",
+"m": {
+"tr": "ortaya çıkarmak (yanıt)",
+"es": "suscitar",
+"pt": "suscitar",
+"de": "hervorrufen",
+"ru": "вызывать (ответ)",
+"uk": "викликати (відповідь)"
+},
+"d": {
+"tr": "Birinden bilgi ya da tepki almak.",
+"es": "Obtener información o una reacción de alguien.",
+"pt": "Obter informação ou reação de alguém.",
+"de": "Informationen oder eine Reaktion herauslocken.",
+"ru": "Добиваться ответа или реакции.",
+"uk": "Домагатися відповіді чи реакції."
+},
+"e": "🎣",
+"c": "communication"
+},
+{
+"id": "c1-disseminate",
+"w": "disseminate",
+"ipa": "dɪˈsem.ə.neɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To spread information to many people.",
+"ex": "The results were disseminated online.",
+"m": {
+"tr": "yaymak (bilgi)",
+"es": "difundir",
+"pt": "disseminar",
+"de": "verbreiten",
+"ru": "распространять",
+"uk": "поширювати"
+},
+"d": {
+"tr": "Bilgiyi birçok kişiye yaymak.",
+"es": "Hacer llegar información a mucha gente.",
+"pt": "Espalhar informação para muitas pessoas.",
+"de": "Informationen an viele weitergeben.",
+"ru": "Распространять сведения среди многих.",
+"uk": "Поширювати відомості серед багатьох."
+},
+"e": "📡",
+"c": "communication"
+},
+{
+"id": "c1-endorse",
+"w": "endorse",
+"ipa": "ɪnˈdɔrs",
+"pos": "v",
+"lvl": "C1",
+"def": "To say publicly that you support something.",
+"ex": "The doctor endorsed the new treatment.",
+"m": {
+"tr": "desteklemek (açıkça)",
+"es": "respaldar",
+"pt": "endossar",
+"de": "befürworten",
+"ru": "одобрять (публично)",
+"uk": "схвалювати (публічно)"
+},
+"d": {
+"tr": "Bir şeyi desteklediğini açıkça söylemek.",
+"es": "Decir públicamente que apoyas algo.",
+"pt": "Dizer publicamente que apoia algo.",
+"de": "Öffentlich seine Unterstützung zeigen.",
+"ru": "Публично выражать поддержку.",
+"uk": "Публічно висловлювати підтримку."
+},
+"e": "👍",
+"c": "communication"
+},
+{
+"id": "c1-delineate",
+"w": "delineate",
+"ipa": "dɪˈlɪn.i.eɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To describe something exactly and in detail.",
+"ex": "The report delineates each person's duties.",
+"m": {
+"tr": "ana hatlarıyla belirtmek",
+"es": "delinear",
+"pt": "delinear",
+"de": "umreißen",
+"ru": "очерчивать",
+"uk": "окреслювати"
+},
+"d": {
+"tr": "Bir şeyi tam ve ayrıntılı tarif etmek.",
+"es": "Describir algo con exactitud y detalle.",
+"pt": "Descrever algo com exatidão e detalhe.",
+"de": "Etwas genau und ausführlich beschreiben.",
+"ru": "Точно и подробно описывать.",
+"uk": "Точно й докладно описувати."
+},
+"e": "✏️",
+"c": "communication"
+},
+{
+"id": "c1-divulge",
+"w": "divulge",
+"ipa": "daɪˈvʌldʒ",
+"pos": "v",
+"lvl": "C1",
+"def": "To tell information that was secret.",
+"ex": "He refused to divulge his sources.",
+"m": {
+"tr": "ifşa etmek",
+"es": "revelar",
+"pt": "divulgar",
+"de": "preisgeben",
+"ru": "разглашать",
+"uk": "розголошувати"
+},
+"d": {
+"tr": "Gizli olan bilgiyi söylemek.",
+"es": "Contar información que era secreta.",
+"pt": "Contar informação que era secreta.",
+"de": "Geheime Informationen verraten.",
+"ru": "Раскрывать секретные сведения.",
+"uk": "Розкривати таємні відомості."
+},
+"e": "🤫",
+"c": "communication"
+},
+{
+"id": "c1-underscore",
+"w": "underscore",
+"ipa": "ˈʌn.dər.skɔr",
+"pos": "v",
+"lvl": "C1",
+"def": "To show that something is important.",
+"ex": "The accident underscores the need for safety.",
+"m": {
+"tr": "altını çizmek (vurgulamak)",
+"es": "subrayar (destacar)",
+"pt": "ressaltar",
+"de": "unterstreichen",
+"ru": "подчёркивать (важность)",
+"uk": "підкреслювати (важливість)"
+},
+"d": {
+"tr": "Bir şeyin önemli olduğunu göstermek.",
+"es": "Mostrar que algo es importante.",
+"pt": "Mostrar que algo é importante.",
+"de": "Zeigen, dass etwas wichtig ist.",
+"ru": "Показывать важность чего-то.",
+"uk": "Показувати важливість чогось."
+},
+"e": "➖",
+"c": "communication"
+},
+{
+"id": "c1-rebut",
+"w": "rebut",
+"ipa": "rɪˈbʌt",
+"pos": "v",
+"lvl": "C1",
+"def": "To argue that something said against you is false.",
+"ex": "The minister rebutted the accusations.",
+"m": {
+"tr": "reddetmek (savla)",
+"es": "rebatir",
+"pt": "rebater",
+"de": "zurückweisen",
+"ru": "давать отпор (доводом)",
+"uk": "давати відсіч (доводом)"
+},
+"d": {
+"tr": "Sana karşı söylenenin yanlış olduğunu savunmak.",
+"es": "Argumentar que una acusación es falsa.",
+"pt": "Argumentar que uma acusação é falsa.",
+"de": "Argumentieren, dass ein Vorwurf falsch ist.",
+"ru": "Доказывать ложность обвинения.",
+"uk": "Доводити хибність звинувачення."
+},
+"e": "🛡️",
+"c": "communication"
+},
+{
+"id": "c1-contend",
+"w": "contend",
+"ipa": "kənˈtend",
+"pos": "v",
+"lvl": "C1",
+"def": "To say firmly that something is true.",
+"ex": "Experts contend that the policy will fail.",
+"m": {
+"tr": "ileri sürmek",
+"es": "sostener",
+"pt": "sustentar",
+"de": "behaupten (vertreten)",
+"ru": "утверждать (отстаивать)",
+"uk": "обстоювати"
+},
+"d": {
+"tr": "Bir şeyin doğru olduğunu kesinlikle söylemek.",
+"es": "Decir con firmeza que algo es cierto.",
+"pt": "Dizer com firmeza que algo é verdade.",
+"de": "Fest behaupten, dass etwas stimmt.",
+"ru": "Твёрдо отстаивать мнение.",
+"uk": "Твердо обстоювати думку."
+},
+"e": "🗣️",
+"c": "communication"
+},
+{
+"id": "c1-solicit",
+"w": "solicit",
+"ipa": "səˈlɪs.ɪt",
+"pos": "v",
+"lvl": "C1",
+"def": "To ask for money, help or opinions.",
+"ex": "We are soliciting feedback from customers.",
+"m": {
+"tr": "talep etmek",
+"es": "solicitar",
+"pt": "solicitar",
+"de": "erbitten",
+"ru": "запрашивать",
+"uk": "запитувати"
+},
+"d": {
+"tr": "Para, yardım ya da görüş istemek.",
+"es": "Pedir dinero, ayuda u opiniones.",
+"pt": "Pedir dinheiro, ajuda ou opiniões.",
+"de": "Um Geld, Hilfe oder Meinungen bitten.",
+"ru": "Просить деньги, помощь или мнения.",
+"uk": "Просити гроші, допомогу чи думки."
+},
+"e": "🙏",
+"c": "communication"
+},
+{
+"id": "c1-bolster",
+"w": "bolster",
+"ipa": "ˈboʊl.stər",
+"pos": "v",
+"lvl": "C1",
+"def": "To make something stronger or more confident.",
+"ex": "The win bolstered the team's confidence.",
+"m": {
+"tr": "güçlendirmek",
+"es": "reforzar",
+"pt": "fortalecer",
+"de": "stärken",
+"ru": "укреплять",
+"uk": "зміцнювати"
+},
+"d": {
+"tr": "Bir şeyi daha güçlü ya da özgüvenli yapmak.",
+"es": "Hacer algo más fuerte o seguro.",
+"pt": "Tornar algo mais forte ou confiante.",
+"de": "Etwas stärker oder sicherer machen.",
+"ru": "Делать сильнее или увереннее.",
+"uk": "Робити сильнішим чи впевненішим."
+},
+"e": "🧱",
+"c": "goals"
+},
+{
+"id": "c1-augment",
+"w": "augment",
+"ipa": "ɔɡˈment",
+"pos": "v",
+"lvl": "C1",
+"def": "To make something bigger by adding to it.",
+"ex": "He works weekends to augment his income.",
+"m": {
+"tr": "artırmak",
+"es": "aumentar",
+"pt": "aumentar",
+"de": "steigern",
+"ru": "увеличивать (дополнять)",
+"uk": "збільшувати (доповнювати)"
+},
+"d": {
+"tr": "Bir şeye ekleyerek onu büyütmek.",
+"es": "Hacer algo más grande añadiéndole cosas.",
+"pt": "Aumentar algo acrescentando a ele.",
+"de": "Etwas durch Hinzufügen vergrößern.",
+"ru": "Увеличивать, добавляя.",
+"uk": "Збільшувати, додаючи."
+},
+"e": "➕",
+"c": "goals"
+},
+{
+"id": "c1-harness",
+"w": "harness",
+"ipa": "ˈhɑr.nɪs",
+"pos": "v",
+"lvl": "C1",
+"def": "To control and use something for a purpose.",
+"ex": "We can harness the power of the sun.",
+"m": {
+"tr": "yararlanmak (gücünden)",
+"es": "aprovechar",
+"pt": "aproveitar",
+"de": "nutzbar machen",
+"ru": "использовать (силу)",
+"uk": "використовувати (силу)"
+},
+"d": {
+"tr": "Bir şeyi kontrol edip bir amaç için kullanmak.",
+"es": "Controlar y usar algo para un fin.",
+"pt": "Controlar e usar algo para um fim.",
+"de": "Etwas kontrollieren und nutzen.",
+"ru": "Подчинять и использовать.",
+"uk": "Підкоряти й використовувати."
+},
+"e": "☀️",
+"c": "goals"
+},
+{
+"id": "c1-galvanise",
+"w": "galvanise",
+"ipa": "ˈɡæl.və.naɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To shock or excite people into taking action.",
+"ex": "The speech galvanised the workers.",
+"m": {
+"tr": "harekete geçirmek",
+"es": "galvanizar",
+"pt": "galvanizar",
+"de": "aufrütteln",
+"ru": "воодушевлять",
+"uk": "надихати на дії"
+},
+"d": {
+"tr": "İnsanları harekete geçmeye coşturmak.",
+"es": "Animar a la gente a actuar.",
+"pt": "Estimular as pessoas a agir.",
+"de": "Menschen zum Handeln bewegen.",
+"ru": "Побуждать людей к действию.",
+"uk": "Спонукати людей до дії."
+},
+"e": "⚡",
+"c": "goals"
+},
+{
+"id": "c1-mobilise",
+"w": "mobilise",
+"ipa": "ˈmoʊ.bə.laɪz",
+"pos": "v",
+"lvl": "C1",
+"def": "To organise people or things for a purpose.",
+"ex": "We mobilised volunteers to clean the beach.",
+"m": {
+"tr": "seferber etmek",
+"es": "movilizar",
+"pt": "mobilizar",
+"de": "mobilisieren",
+"ru": "мобилизовать",
+"uk": "мобілізувати"
+},
+"d": {
+"tr": "İnsanları ya da şeyleri bir amaç için örgütlemek.",
+"es": "Organizar personas o cosas para un fin.",
+"pt": "Organizar pessoas ou coisas para um fim.",
+"de": "Menschen oder Mittel für einen Zweck organisieren.",
+"ru": "Собирать людей или ресурсы для цели.",
+"uk": "Збирати людей чи ресурси для мети."
+},
+"e": "🚩",
+"c": "goals"
+},
+{
+"id": "c1-forge",
+"w": "forge",
+"ipa": "fɔrdʒ",
+"pos": "v",
+"lvl": "C1",
+"def": "To create something strong with effort.",
+"ex": "We forged strong links with local schools.",
+"m": {
+"tr": "kurmak (sağlam bağ)",
+"es": "forjar",
+"pt": "forjar",
+"de": "schmieden",
+"ru": "выковывать (связи)",
+"uk": "кувати (зв'язки)"
+},
+"d": {
+"tr": "Çabayla güçlü bir şey oluşturmak.",
+"es": "Crear algo fuerte con esfuerzo.",
+"pt": "Criar algo forte com esforço.",
+"de": "Mit Mühe etwas Starkes schaffen.",
+"ru": "Создавать что-то прочное с усилием.",
+"uk": "Створювати щось міцне зусиллям."
+},
+"e": "🔨",
+"c": "goals"
+},
+{
+"id": "c1-embark-on",
+"w": "embark on",
+"ipa": "ɪmˈbɑrk ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To start something new and important.",
+"ex": "She embarked on a new career.",
+"m": {
+"tr": "girişmek",
+"es": "emprender",
+"pt": "embarcar em",
+"de": "in Angriff nehmen",
+"ru": "приступать к",
+"uk": "розпочинати"
+},
+"d": {
+"tr": "Yeni ve önemli bir şeye başlamak.",
+"es": "Empezar algo nuevo e importante.",
+"pt": "Começar algo novo e importante.",
+"de": "Etwas Neues und Wichtiges beginnen.",
+"ru": "Начинать новое важное дело.",
+"uk": "Починати нову важливу справу."
+},
+"e": "⛵",
+"c": "goals"
+},
+{
+"id": "c1-uphold",
+"w": "uphold",
+"ipa": "ʌpˈhoʊld",
+"pos": "v",
+"lvl": "C1",
+"def": "To support a law, rule or value and keep it.",
+"ex": "We must uphold the highest standards.",
+"m": {
+"tr": "korumak (ilkeyi)",
+"es": "defender (un principio)",
+"pt": "manter (princípios)",
+"de": "wahren",
+"ru": "отстаивать (принципы)",
+"uk": "відстоювати (принципи)"
+},
+"d": {
+"tr": "Bir yasayı, kuralı ya da değeri destekleyip korumak.",
+"es": "Apoyar y mantener una ley o un valor.",
+"pt": "Apoiar e manter uma lei ou valor.",
+"de": "Ein Gesetz oder einen Wert hochhalten.",
+"ru": "Поддерживать закон или ценность.",
+"uk": "Підтримувати закон чи цінність."
+},
+"e": "🏛️",
+"c": "goals"
+},
+{
+"id": "c1-relinquish",
+"w": "relinquish",
+"ipa": "rɪˈlɪŋ.kwɪʃ",
+"pos": "v",
+"lvl": "C1",
+"def": "To give up power or control.",
+"ex": "He relinquished control of the company.",
+"m": {
+"tr": "bırakmak (yetki)",
+"es": "renunciar a",
+"pt": "abrir mão de",
+"de": "aufgeben (Macht)",
+"ru": "уступать (власть)",
+"uk": "поступатися (владою)"
+},
+"d": {
+"tr": "Gücü ya da kontrolü bırakmak.",
+"es": "Renunciar al poder o al control.",
+"pt": "Abrir mão do poder ou do controle.",
+"de": "Macht oder Kontrolle abgeben.",
+"ru": "Отказываться от власти или контроля.",
+"uk": "Відмовлятися від влади чи контролю."
+},
+"e": "🫳",
+"c": "goals"
+},
+{
+"id": "c1-capitalise-on",
+"w": "capitalise on",
+"ipa": "ˈkæp.ə.tə.laɪz ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To use a situation to get an advantage.",
+"ex": "We should capitalise on our success.",
+"m": {
+"tr": "fırsata çevirmek",
+"es": "sacar partido de",
+"pt": "tirar proveito de",
+"de": "Kapital schlagen aus",
+"ru": "извлекать выгоду из",
+"uk": "отримувати вигоду з"
+},
+"d": {
+"tr": "Avantaj elde etmek için bir durumu kullanmak.",
+"es": "Usar una situación para sacar ventaja.",
+"pt": "Usar uma situação para levar vantagem.",
+"de": "Eine Lage zum eigenen Vorteil nutzen.",
+"ru": "Использовать ситуацию с выгодой.",
+"uk": "Використовувати ситуацію з вигодою."
+},
+"e": "💡",
+"c": "goals"
 }
 ]
