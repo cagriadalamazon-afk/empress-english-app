@@ -20383,5 +20383,1598 @@
 },
 "e": "🖼️",
 "c": "travel"
+},
+{
+"id": "a2-chemist",
+"w": "chemist",
+"ipa": "ˈkem.ɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "A shop that sells medicine and things for washing.",
+"ex": "I'll get some plasters at the chemist.",
+"m": {
+"tr": "eczane (dükkân)",
+"es": "droguería-farmacia",
+"pt": "drogaria",
+"de": "Drogerie, Apotheke",
+"ru": "аптека-магазин",
+"uk": "аптека-крамниця"
+},
+"d": {
+"tr": "İlaç ve temizlik ürünleri satan dükkân.",
+"es": "Tienda que vende medicinas y productos de aseo.",
+"pt": "Loja que vende remédios e produtos de higiene.",
+"de": "Laden für Medikamente und Pflegeprodukte.",
+"ru": "Магазин лекарств и средств гигиены.",
+"uk": "Крамниця ліків і засобів гігієни."
+},
+"e": "🏪",
+"c": "pharmacy"
+},
+{
+"id": "a2-skin-cream",
+"w": "skin cream",
+"ipa": "ˈskɪn ˌkrim",
+"pos": "n",
+"lvl": "A2",
+"def": "A soft thick liquid you put on your skin.",
+"ex": "Use this skin cream twice a day.",
+"m": {
+"tr": "cilt kremi",
+"es": "crema para la piel",
+"pt": "creme para a pele",
+"de": "Hautcreme",
+"ru": "крем для кожи",
+"uk": "крем для шкіри"
+},
+"d": {
+"tr": "Derine sürdüğün yumuşak koyu sıvı.",
+"es": "Líquido espeso y suave que pones en la piel.",
+"pt": "Líquido espesso e macio que se passa na pele.",
+"de": "Weiche dicke Masse für die Haut.",
+"ru": "Мягкое густое средство для кожи.",
+"uk": "М'який густий засіб для шкіри."
+},
+"e": "🧴",
+"c": "pharmacy"
+},
+{
+"id": "a2-toothpaste",
+"w": "toothpaste",
+"ipa": "ˈtuθ.peɪst",
+"pos": "n",
+"lvl": "A2",
+"def": "A paste you put on a brush to clean your teeth.",
+"ex": "We need a new tube of toothpaste.",
+"m": {
+"tr": "diş macunu",
+"es": "pasta de dientes",
+"pt": "pasta de dente",
+"de": "Zahnpasta",
+"ru": "зубная паста",
+"uk": "зубна паста"
+},
+"d": {
+"tr": "Dişlerini temizlemek için fırçaya sürdüğün macun.",
+"es": "Pasta que pones en el cepillo para limpiar los dientes.",
+"pt": "Pasta que se põe na escova para limpar os dentes.",
+"de": "Paste auf der Bürste zum Zähneputzen.",
+"ru": "Паста на щётку для чистки зубов.",
+"uk": "Паста на щітку для чищення зубів."
+},
+"e": "🪥",
+"c": "pharmacy"
+},
+{
+"id": "a2-toothbrush",
+"w": "toothbrush",
+"ipa": "ˈtuθ.brʌʃ",
+"pos": "n",
+"lvl": "A2",
+"def": "A small brush for cleaning your teeth.",
+"ex": "Change your toothbrush every three months.",
+"m": {
+"tr": "diş fırçası",
+"es": "cepillo de dientes",
+"pt": "escova de dentes",
+"de": "Zahnbürste",
+"ru": "зубная щётка",
+"uk": "зубна щітка"
+},
+"d": {
+"tr": "Dişlerini temizlemek için küçük fırça.",
+"es": "Cepillo pequeño para limpiar los dientes.",
+"pt": "Escova pequena para limpar os dentes.",
+"de": "Kleine Bürste zum Zähneputzen.",
+"ru": "Маленькая щётка для чистки зубов.",
+"uk": "Маленька щітка для чищення зубів."
+},
+"e": "🪥",
+"c": "pharmacy"
+},
+{
+"id": "a2-shampoo",
+"w": "shampoo",
+"ipa": "ʃæmˈpu",
+"pos": "n",
+"lvl": "A2",
+"def": "Liquid soap for washing your hair.",
+"ex": "This shampoo is for dry hair.",
+"m": {
+"tr": "şampuan",
+"es": "champú",
+"pt": "xampu",
+"de": "Shampoo",
+"ru": "шампунь",
+"uk": "шампунь"
+},
+"d": {
+"tr": "Saçını yıkamak için sıvı sabun.",
+"es": "Jabón líquido para lavar el pelo.",
+"pt": "Sabão líquido para lavar o cabelo.",
+"de": "Flüssige Seife für die Haare.",
+"ru": "Жидкое мыло для волос.",
+"uk": "Рідке мило для волосся."
+},
+"e": "🧴",
+"c": "pharmacy"
+},
+{
+"id": "a2-soap",
+"w": "soap",
+"ipa": "soʊp",
+"pos": "n",
+"lvl": "A2",
+"def": "You use it with water to wash your hands and body.",
+"ex": "There's no soap in the bathroom.",
+"m": {
+"tr": "sabun",
+"es": "jabón",
+"pt": "sabonete",
+"de": "Seife",
+"ru": "мыло",
+"uk": "мило"
+},
+"d": {
+"tr": "Ellerini ve vücudunu yıkamak için suyla kullandığın şey.",
+"es": "Lo que usas con agua para lavarte las manos y el cuerpo.",
+"pt": "O que se usa com água para lavar mãos e corpo.",
+"de": "Damit wäscht man sich mit Wasser Hände und Körper.",
+"ru": "Средство для мытья рук и тела с водой.",
+"uk": "Засіб для миття рук і тіла з водою."
+},
+"e": "🧼",
+"c": "pharmacy"
+},
+{
+"id": "a2-tissues",
+"w": "tissues",
+"ipa": "ˈtɪʃ.uz",
+"pos": "n",
+"lvl": "A2",
+"def": "Soft paper for blowing your nose.",
+"ex": "Do you have any tissues? I have a cold.",
+"m": {
+"tr": "kâğıt mendil",
+"es": "pañuelos de papel",
+"pt": "lenços de papel",
+"de": "Taschentücher",
+"ru": "бумажные салфетки",
+"uk": "паперові серветки"
+},
+"d": {
+"tr": "Burnunu silmek için yumuşak kâğıt.",
+"es": "Papel suave para sonarse la nariz.",
+"pt": "Papel macio para assoar o nariz.",
+"de": "Weiches Papier zum Naseputzen.",
+"ru": "Мягкая бумага, чтобы высморкаться.",
+"uk": "М'який папір, щоб висякатися."
+},
+"e": "🤧",
+"c": "pharmacy"
+},
+{
+"id": "a2-cotton-wool",
+"w": "cotton wool",
+"ipa": "ˌkɑt.ən ˈwʊl",
+"pos": "n",
+"lvl": "A2",
+"def": "A soft white material for cleaning skin or cuts.",
+"ex": "Clean the cut with cotton wool.",
+"m": {
+"tr": "pamuk",
+"es": "algodón (de farmacia)",
+"pt": "algodão",
+"de": "Watte",
+"ru": "вата",
+"uk": "вата"
+},
+"d": {
+"tr": "Deriyi ya da kesiği temizlemek için yumuşak beyaz malzeme.",
+"es": "Material blanco y suave para limpiar la piel o heridas.",
+"pt": "Material branco e macio para limpar pele ou cortes.",
+"de": "Weiches weißes Material zum Reinigen von Haut.",
+"ru": "Мягкий белый материал для очистки кожи.",
+"uk": "М'який білий матеріал для очищення шкіри."
+},
+"e": "☁️",
+"c": "pharmacy"
+},
+{
+"id": "a2-hand-gel",
+"w": "hand gel",
+"ipa": "ˈhænd ˌdʒel",
+"pos": "n",
+"lvl": "A2",
+"def": "A liquid that cleans your hands without water.",
+"ex": "Use hand gel before you eat.",
+"m": {
+"tr": "el dezenfektanı",
+"es": "gel de manos",
+"pt": "álcool em gel",
+"de": "Handgel",
+"ru": "антисептик для рук",
+"uk": "антисептик для рук"
+},
+"d": {
+"tr": "Ellerini susuz temizleyen sıvı.",
+"es": "Líquido que limpia las manos sin agua.",
+"pt": "Líquido que limpa as mãos sem água.",
+"de": "Flüssigkeit, die Hände ohne Wasser reinigt.",
+"ru": "Средство для очистки рук без воды.",
+"uk": "Засіб для очищення рук без води."
+},
+"e": "🫧",
+"c": "pharmacy"
+},
+{
+"id": "a2-face-mask",
+"w": "face mask",
+"ipa": "ˈfeɪs ˌmæsk",
+"pos": "n",
+"lvl": "A2",
+"def": "Something you wear over your nose and mouth to stop germs.",
+"ex": "Please wear a face mask in the hospital.",
+"m": {
+"tr": "yüz maskesi",
+"es": "mascarilla",
+"pt": "máscara facial",
+"de": "Mundschutz",
+"ru": "медицинская маска",
+"uk": "медична маска"
+},
+"d": {
+"tr": "Mikropları durdurmak için burnuna ve ağzına taktığın şey.",
+"es": "Lo que llevas sobre la nariz y la boca contra gérmenes.",
+"pt": "O que se usa sobre nariz e boca contra germes.",
+"de": "Etwas über Nase und Mund gegen Keime.",
+"ru": "Повязка на нос и рот против микробов.",
+"uk": "Пов'язка на ніс і рот проти мікробів."
+},
+"e": "😷",
+"c": "pharmacy"
+},
+{
+"id": "a2-nappies",
+"w": "nappies",
+"ipa": "ˈnæp.iz",
+"pos": "n",
+"lvl": "A2",
+"def": "Soft pants for babies who can't use the toilet.",
+"ex": "We need to buy more nappies.",
+"m": {
+"tr": "bebek bezi",
+"es": "pañales",
+"pt": "fraldas",
+"de": "Windeln",
+"ru": "подгузники",
+"uk": "підгузки"
+},
+"d": {
+"tr": "Tuvaleti kullanamayan bebekler için yumuşak külot.",
+"es": "Prenda suave para bebés que no usan el váter.",
+"pt": "Peça macia para bebês que não usam o banheiro.",
+"de": "Weiche Hosen für Babys.",
+"ru": "Мягкие трусики для малышей.",
+"uk": "М'які трусики для малюків."
+},
+"e": "👶",
+"c": "pharmacy"
+},
+{
+"id": "a2-swallow",
+"w": "swallow",
+"ipa": "ˈswɑl.oʊ",
+"pos": "v",
+"lvl": "A2",
+"def": "To make food or medicine go down your throat.",
+"ex": "Swallow the tablet with water.",
+"m": {
+"tr": "yutmak",
+"es": "tragar",
+"pt": "engolir",
+"de": "schlucken",
+"ru": "глотать",
+"uk": "ковтати"
+},
+"d": {
+"tr": "Yiyeceği ya da ilacı boğazından aşağı indirmek.",
+"es": "Hacer bajar comida o medicina por la garganta.",
+"pt": "Fazer comida ou remédio descer pela garganta.",
+"de": "Essen oder Medizin hinunterschlucken.",
+"ru": "Проводить еду или лекарство в горло.",
+"uk": "Проводити їжу чи ліки в горло."
+},
+"e": "😮",
+"c": "pharmacy"
+},
+{
+"id": "a2-shake-well",
+"w": "shake well",
+"ipa": "ˌʃeɪk ˈwel",
+"pos": "phr",
+"lvl": "A2",
+"def": "To move a bottle up and down before using it.",
+"ex": "Shake well before use.",
+"m": {
+"tr": "iyice çalkalayın",
+"es": "agítese bien",
+"pt": "agite bem",
+"de": "gut schütteln",
+"ru": "хорошо взболтать",
+"uk": "добре збовтати"
+},
+"d": {
+"tr": "Kullanmadan önce şişeyi yukarı aşağı sallamak.",
+"es": "Mover el frasco arriba y abajo antes de usarlo.",
+"pt": "Mexer o frasco para cima e para baixo antes de usar.",
+"de": "Die Flasche vor Gebrauch auf und ab bewegen.",
+"ru": "Потрясти флакон перед применением.",
+"uk": "Потрусити флакон перед застосуванням."
+},
+"e": "🫨",
+"c": "pharmacy"
+},
+{
+"id": "a2-twice-a-day",
+"w": "twice a day",
+"ipa": "ˌtwaɪs ə ˈdeɪ",
+"pos": "phr",
+"lvl": "A2",
+"def": "Two times every day.",
+"ex": "Take one tablet twice a day.",
+"m": {
+"tr": "günde iki kez",
+"es": "dos veces al día",
+"pt": "duas vezes ao dia",
+"de": "zweimal täglich",
+"ru": "два раза в день",
+"uk": "двічі на день"
+},
+"d": {
+"tr": "Her gün iki defa.",
+"es": "Dos veces cada día.",
+"pt": "Duas vezes todo dia.",
+"de": "Zwei Mal jeden Tag.",
+"ru": "Два раза каждый день.",
+"uk": "Два рази щодня."
+},
+"e": "🕑",
+"c": "pharmacy"
+},
+{
+"id": "a2-after-meals",
+"w": "after meals",
+"ipa": "ˌæf.tər ˈmilz",
+"pos": "phr",
+"lvl": "A2",
+"def": "When you have finished eating.",
+"ex": "Take this medicine after meals.",
+"m": {
+"tr": "yemeklerden sonra",
+"es": "después de las comidas",
+"pt": "depois das refeições",
+"de": "nach den Mahlzeiten",
+"ru": "после еды",
+"uk": "після їжі"
+},
+"d": {
+"tr": "Yemeyi bitirdiğinde.",
+"es": "Cuando terminas de comer.",
+"pt": "Quando você termina de comer.",
+"de": "Wenn man fertig gegessen hat.",
+"ru": "Когда закончил есть.",
+"uk": "Коли закінчив їсти."
+},
+"e": "🍽️",
+"c": "pharmacy"
+},
+{
+"id": "a2-before-bed",
+"w": "before bed",
+"ipa": "bɪˌfɔr ˈbed",
+"pos": "phr",
+"lvl": "A2",
+"def": "Just before you go to sleep.",
+"ex": "Use the drops before bed.",
+"m": {
+"tr": "yatmadan önce",
+"es": "antes de dormir",
+"pt": "antes de dormir",
+"de": "vor dem Schlafengehen",
+"ru": "перед сном",
+"uk": "перед сном"
+},
+"d": {
+"tr": "Uyumaya gitmeden hemen önce.",
+"es": "Justo antes de irte a dormir.",
+"pt": "Logo antes de ir dormir.",
+"de": "Kurz bevor man schlafen geht.",
+"ru": "Прямо перед тем, как лечь спать.",
+"uk": "Прямо перед тим, як лягти спати."
+},
+"e": "🛏️",
+"c": "pharmacy"
+},
+{
+"id": "a2-every-four-hours",
+"w": "every four hours",
+"ipa": "ˌev.ri ˌfɔr ˈaʊ.ərz",
+"pos": "phr",
+"lvl": "A2",
+"def": "Again and again with four hours between.",
+"ex": "Take two tablets every four hours.",
+"m": {
+"tr": "dört saatte bir",
+"es": "cada cuatro horas",
+"pt": "a cada quatro horas",
+"de": "alle vier Stunden",
+"ru": "каждые четыре часа",
+"uk": "кожні чотири години"
+},
+"d": {
+"tr": "Arada dört saat olacak şekilde tekrar tekrar.",
+"es": "Una y otra vez con cuatro horas entre medias.",
+"pt": "Repetidamente com quatro horas de intervalo.",
+"de": "Immer wieder mit vier Stunden Abstand.",
+"ru": "Снова и снова с интервалом в четыре часа.",
+"uk": "Знову й знову з інтервалом у чотири години."
+},
+"e": "⏲️",
+"c": "pharmacy"
+},
+{
+"id": "a2-spoonful",
+"w": "spoonful",
+"ipa": "ˈspun.fʊl",
+"pos": "n",
+"lvl": "A2",
+"def": "The amount a spoon holds.",
+"ex": "Give the child one spoonful of syrup.",
+"m": {
+"tr": "kaşık dolusu",
+"es": "cucharada",
+"pt": "colherada",
+"de": "Löffelvoll",
+"ru": "ложка (мера)",
+"uk": "ложка (міра)"
+},
+"d": {
+"tr": "Bir kaşığın aldığı miktar.",
+"es": "La cantidad que cabe en una cuchara.",
+"pt": "A quantidade que cabe numa colher.",
+"de": "Die Menge, die ein Löffel fasst.",
+"ru": "Количество, которое вмещает ложка.",
+"uk": "Кількість, яку вміщує ложка."
+},
+"e": "🥄",
+"c": "pharmacy"
+},
+{
+"id": "a2-lip-balm",
+"w": "lip balm",
+"ipa": "ˈlɪp ˌbɑm",
+"pos": "n",
+"lvl": "A2",
+"def": "A cream for dry lips.",
+"ex": "I use lip balm in winter.",
+"m": {
+"tr": "dudak kremi",
+"es": "bálsamo labial",
+"pt": "protetor labial",
+"de": "Lippenbalsam",
+"ru": "бальзам для губ",
+"uk": "бальзам для губ"
+},
+"d": {
+"tr": "Kuru dudaklar için krem.",
+"es": "Crema para los labios secos.",
+"pt": "Creme para lábios secos.",
+"de": "Creme für trockene Lippen.",
+"ru": "Средство для сухих губ.",
+"uk": "Засіб для сухих губ."
+},
+"e": "💄",
+"c": "pharmacy"
+},
+{
+"id": "a2-teaspoon",
+"w": "teaspoon",
+"ipa": "ˈti.spun",
+"pos": "n",
+"lvl": "A2",
+"def": "A small spoon, also used to measure medicine.",
+"ex": "Take one teaspoon after breakfast.",
+"m": {
+"tr": "çay kaşığı",
+"es": "cucharilla",
+"pt": "colher de chá",
+"de": "Teelöffel",
+"ru": "чайная ложка",
+"uk": "чайна ложка"
+},
+"d": {
+"tr": "İlaç ölçmek için de kullanılan küçük kaşık.",
+"es": "Cuchara pequeña, también para medir medicinas.",
+"pt": "Colher pequena, também para medir remédio.",
+"de": "Kleiner Löffel, auch zum Abmessen von Medizin.",
+"ru": "Маленькая ложка, также для лекарств.",
+"uk": "Маленька ложка, також для ліків."
+},
+"e": "🥄",
+"c": "pharmacy"
+},
+{
+"id": "a2-deodorant",
+"w": "deodorant",
+"ipa": "diˈoʊ.dər.ənt",
+"pos": "n",
+"lvl": "A2",
+"def": "Something you put under your arms to stop bad smells.",
+"ex": "I forgot my deodorant.",
+"m": {
+"tr": "deodorant",
+"es": "desodorante",
+"pt": "desodorante",
+"de": "Deo",
+"ru": "дезодорант",
+"uk": "дезодорант"
+},
+"d": {
+"tr": "Kötü kokuyu önlemek için koltuk altına sürdüğün şey.",
+"es": "Lo que te pones en las axilas contra el mal olor.",
+"pt": "O que se passa nas axilas contra o mau cheiro.",
+"de": "Mittel unter den Armen gegen Geruch.",
+"ru": "Средство под мышки от запаха.",
+"uk": "Засіб під пахви від запаху."
+},
+"e": "🧴",
+"c": "pharmacy"
+},
+{
+"id": "a2-bus-pass",
+"w": "bus pass",
+"ipa": "ˈbʌs ˌpæs",
+"pos": "n",
+"lvl": "A2",
+"def": "A card that lets you travel on buses.",
+"ex": "Show your bus pass to the driver.",
+"m": {
+"tr": "otobüs kartı",
+"es": "abono de autobús",
+"pt": "passe de ônibus",
+"de": "Buskarte",
+"ru": "проездной на автобус",
+"uk": "проїзний на автобус"
+},
+"d": {
+"tr": "Otobüslerde yolculuk etmeni sağlayan kart.",
+"es": "Tarjeta que te deja viajar en autobús.",
+"pt": "Cartão que deixa você andar de ônibus.",
+"de": "Karte für Busfahrten.",
+"ru": "Карточка для поездок на автобусе.",
+"uk": "Картка для поїздок автобусом."
+},
+"e": "🎫",
+"c": "publicTransport"
+},
+{
+"id": "a2-ticket-office",
+"w": "ticket office",
+"ipa": "ˈtɪk.ɪt ˌɔ.fɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A place where you buy tickets.",
+"ex": "The ticket office opens at six.",
+"m": {
+"tr": "bilet gişesi",
+"es": "venta de billetes",
+"pt": "bilheteria",
+"de": "Fahrkartenschalter",
+"ru": "билетная касса",
+"uk": "квиткова каса"
+},
+"d": {
+"tr": "Bilet aldığın yer.",
+"es": "Lugar donde compras billetes.",
+"pt": "Lugar onde se compram passagens.",
+"de": "Ort, an dem man Fahrkarten kauft.",
+"ru": "Место, где покупают билеты.",
+"uk": "Місце, де купують квитки."
+},
+"e": "🏢",
+"c": "publicTransport"
+},
+{
+"id": "a2-stop-button",
+"w": "stop button",
+"ipa": "ˈstɑp ˌbʌt.ən",
+"pos": "n",
+"lvl": "A2",
+"def": "A button you press on a bus when you want to get off.",
+"ex": "Press the stop button before your stop.",
+"m": {
+"tr": "durak düğmesi",
+"es": "botón de parada",
+"pt": "botão de parada",
+"de": "Haltewunschtaste",
+"ru": "кнопка остановки",
+"uk": "кнопка зупинки"
+},
+"d": {
+"tr": "Otobüste inmek istediğinde bastığın düğme.",
+"es": "Botón que pulsas en el autobús para bajar.",
+"pt": "Botão que se aperta no ônibus para descer.",
+"de": "Knopf im Bus, wenn man aussteigen will.",
+"ru": "Кнопка в автобусе, чтобы выйти.",
+"uk": "Кнопка в автобусі, щоб вийти."
+},
+"e": "🔴",
+"c": "publicTransport"
+},
+{
+"id": "a2-night-bus",
+"w": "night bus",
+"ipa": "ˈnaɪt ˌbʌs",
+"pos": "n",
+"lvl": "A2",
+"def": "A bus that runs late at night.",
+"ex": "We took the night bus home.",
+"m": {
+"tr": "gece otobüsü",
+"es": "autobús nocturno",
+"pt": "ônibus noturno",
+"de": "Nachtbus",
+"ru": "ночной автобус",
+"uk": "нічний автобус"
+},
+"d": {
+"tr": "Gece geç saatte çalışan otobüs.",
+"es": "Autobús que circula de noche.",
+"pt": "Ônibus que circula de madrugada.",
+"de": "Bus, der spät nachts fährt.",
+"ru": "Автобус, который ходит ночью.",
+"uk": "Автобус, що ходить уночі."
+},
+"e": "🌙",
+"c": "publicTransport"
+},
+{
+"id": "a2-last-bus",
+"w": "last bus",
+"ipa": "ˌlæst ˈbʌs",
+"pos": "n",
+"lvl": "A2",
+"def": "The final bus of the day.",
+"ex": "The last bus leaves at 11:30.",
+"m": {
+"tr": "son otobüs",
+"es": "último autobús",
+"pt": "último ônibus",
+"de": "letzter Bus",
+"ru": "последний автобус",
+"uk": "останній автобус"
+},
+"d": {
+"tr": "Günün en son otobüsü.",
+"es": "El último autobús del día.",
+"pt": "O último ônibus do dia.",
+"de": "Der letzte Bus des Tages.",
+"ru": "Последний автобус дня.",
+"uk": "Останній автобус дня."
+},
+"e": "🚌",
+"c": "publicTransport"
+},
+{
+"id": "a2-window-seat",
+"w": "window seat",
+"ipa": "ˈwɪn.doʊ ˌsit",
+"pos": "n",
+"lvl": "A2",
+"def": "A seat next to the window.",
+"ex": "Can I have a window seat?",
+"m": {
+"tr": "cam kenarı koltuk",
+"es": "asiento de ventanilla",
+"pt": "assento da janela",
+"de": "Fensterplatz",
+"ru": "место у окна",
+"uk": "місце біля вікна"
+},
+"d": {
+"tr": "Pencerenin yanındaki koltuk.",
+"es": "Asiento junto a la ventana.",
+"pt": "Assento perto da janela.",
+"de": "Platz am Fenster.",
+"ru": "Место рядом с окном.",
+"uk": "Місце поруч із вікном."
+},
+"e": "🪟",
+"c": "publicTransport"
+},
+{
+"id": "a2-aisle-seat",
+"w": "aisle seat",
+"ipa": "ˈaɪl ˌsit",
+"pos": "n",
+"lvl": "A2",
+"def": "A seat next to the passage in the middle.",
+"ex": "I prefer an aisle seat on long journeys.",
+"m": {
+"tr": "koridor koltuğu",
+"es": "asiento de pasillo",
+"pt": "assento do corredor",
+"de": "Gangplatz",
+"ru": "место у прохода",
+"uk": "місце біля проходу"
+},
+"d": {
+"tr": "Ortadaki geçidin yanındaki koltuk.",
+"es": "Asiento junto al pasillo central.",
+"pt": "Assento perto do corredor central.",
+"de": "Platz am Gang.",
+"ru": "Место рядом с проходом.",
+"uk": "Місце поруч із проходом."
+},
+"e": "💺",
+"c": "publicTransport"
+},
+{
+"id": "a2-on-board",
+"w": "on board",
+"ipa": "ˌɑn ˈbɔrd",
+"pos": "phr",
+"lvl": "A2",
+"def": "On a bus, train, ship or plane.",
+"ex": "Everyone is on board, the train can leave.",
+"m": {
+"tr": "araçta, gemide",
+"es": "a bordo",
+"pt": "a bordo",
+"de": "an Bord",
+"ru": "на борту",
+"uk": "на борту"
+},
+"d": {
+"tr": "Otobüste, trende, gemide ya da uçakta.",
+"es": "En un autobús, tren, barco o avión.",
+"pt": "Num ônibus, trem, navio ou avião.",
+"de": "In Bus, Zug, Schiff oder Flugzeug.",
+"ru": "В автобусе, поезде, на корабле или в самолёте.",
+"uk": "В автобусі, поїзді, на кораблі чи в літаку."
+},
+"e": "🚆",
+"c": "publicTransport"
+},
+{
+"id": "a2-hold-on",
+"w": "hold on",
+"ipa": "ˌhoʊld ˈɑn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To hold something so you don't fall.",
+"ex": "Hold on, the bus is moving.",
+"m": {
+"tr": "tutunmak",
+"es": "agarrarse",
+"pt": "segurar-se",
+"de": "sich festhalten",
+"ru": "держаться",
+"uk": "триматися"
+},
+"d": {
+"tr": "Düşmemek için bir şeye tutunmak.",
+"es": "Agarrarse a algo para no caerse.",
+"pt": "Segurar em algo para não cair.",
+"de": "Sich festhalten, um nicht zu fallen.",
+"ru": "Держаться, чтобы не упасть.",
+"uk": "Триматися, щоб не впасти."
+},
+"e": "🤚",
+"c": "publicTransport"
+},
+{
+"id": "a2-bump",
+"w": "bump",
+"ipa": "bʌmp",
+"pos": "n",
+"lvl": "A2",
+"def": "A raised part on your skin after you hit something.",
+"ex": "He has a bump on his head.",
+"m": {
+"tr": "şişlik (darbe)",
+"es": "chichón",
+"pt": "galo",
+"de": "Beule",
+"ru": "шишка",
+"uk": "ґуля"
+},
+"d": {
+"tr": "Bir yere çarptıktan sonra derindeki kabarık kısım.",
+"es": "Bulto en la piel tras darte un golpe.",
+"pt": "Calombo na pele depois de bater em algo.",
+"de": "Schwellung nach einem Stoß.",
+"ru": "Шишка на коже после удара.",
+"uk": "Ґуля на шкірі після удару."
+},
+"e": "🤕",
+"c": "schoolNurse"
+},
+{
+"id": "a2-fall-over",
+"w": "fall over",
+"ipa": "ˌfɔl ˈoʊ.vər",
+"pos": "pv",
+"lvl": "A2",
+"def": "To fall to the ground while walking or running.",
+"ex": "Be careful, don't fall over!",
+"m": {
+"tr": "düşmek (yürürken)",
+"es": "caerse al suelo",
+"pt": "levar um tombo",
+"de": "hinfallen (beim Laufen)",
+"ru": "споткнуться и упасть",
+"uk": "спіткнутися й упасти"
+},
+"d": {
+"tr": "Yürürken ya da koşarken yere düşmek.",
+"es": "Caer al suelo al andar o correr.",
+"pt": "Cair no chão ao andar ou correr.",
+"de": "Beim Gehen oder Laufen zu Boden fallen.",
+"ru": "Упасть во время ходьбы или бега.",
+"uk": "Упасти під час ходьби чи бігу."
+},
+"e": "🏃‍♀️",
+"c": "schoolNurse"
+},
+{
+"id": "a2-bleed",
+"w": "bleed",
+"ipa": "blid",
+"pos": "v",
+"lvl": "A2",
+"def": "To lose blood.",
+"ex": "His knee is bleeding.",
+"m": {
+"tr": "kanamak",
+"es": "sangrar",
+"pt": "sangrar",
+"de": "bluten",
+"ru": "кровоточить",
+"uk": "кровоточити"
+},
+"d": {
+"tr": "Kan kaybetmek.",
+"es": "Perder sangre.",
+"pt": "Perder sangue.",
+"de": "Blut verlieren.",
+"ru": "Терять кровь.",
+"uk": "Втрачати кров."
+},
+"e": "🩸",
+"c": "schoolNurse"
+},
+{
+"id": "a2-feel-hot",
+"w": "feel hot",
+"ipa": "ˌfil ˈhɑt",
+"pos": "phr",
+"lvl": "A2",
+"def": "To have a body that is hotter than usual.",
+"ex": "I feel hot and my head hurts.",
+"m": {
+"tr": "ateşli hissetmek",
+"es": "tener calor (fiebre)",
+"pt": "sentir calor (febre)",
+"de": "sich heiß fühlen",
+"ru": "чувствовать жар",
+"uk": "відчувати жар"
+},
+"d": {
+"tr": "Vücudunun her zamankinden sıcak olması.",
+"es": "Tener el cuerpo más caliente de lo normal.",
+"pt": "Ter o corpo mais quente que o normal.",
+"de": "Einen heißeren Körper als sonst haben.",
+"ru": "Ощущать тело горячее обычного.",
+"uk": "Відчувати тіло гарячішим, ніж зазвичай."
+},
+"e": "🥵",
+"c": "schoolNurse"
+},
+{
+"id": "a2-go-home-early",
+"w": "go home early",
+"ipa": "ˌɡoʊ ˌhoʊm ˈɜr.li",
+"pos": "phr",
+"lvl": "A2",
+"def": "To leave school or work before the normal time.",
+"ex": "You're ill, you should go home early.",
+"m": {
+"tr": "eve erken gitmek",
+"es": "irse a casa antes",
+"pt": "ir para casa mais cedo",
+"de": "früher nach Hause gehen",
+"ru": "уйти домой пораньше",
+"uk": "піти додому раніше"
+},
+"d": {
+"tr": "Okuldan ya da işten normal saatten önce ayrılmak.",
+"es": "Salir del colegio o el trabajo antes de tiempo.",
+"pt": "Sair da escola ou do trabalho antes do horário.",
+"de": "Schule oder Arbeit vor der normalen Zeit verlassen.",
+"ru": "Уйти из школы или с работы раньше.",
+"uk": "Піти зі школи чи роботи раніше."
+},
+"e": "🏠",
+"c": "schoolNurse"
+},
+{
+"id": "a2-call-your-parents",
+"w": "call your parents",
+"ipa": "ˌkɔl jər ˈper.ənts",
+"pos": "phr",
+"lvl": "A2",
+"def": "To phone your mother or father.",
+"ex": "The nurse will call your parents.",
+"m": {
+"tr": "ailene telefon etmek",
+"es": "llamar a tus padres",
+"pt": "ligar para os seus pais",
+"de": "deine Eltern anrufen",
+"ru": "позвонить родителям",
+"uk": "подзвонити батькам"
+},
+"d": {
+"tr": "Annene ya da babana telefon etmek.",
+"es": "Telefonear a tu madre o a tu padre.",
+"pt": "Telefonar para sua mãe ou seu pai.",
+"de": "Mutter oder Vater anrufen.",
+"ru": "Позвонить маме или папе.",
+"uk": "Подзвонити мамі чи татові."
+},
+"e": "📞",
+"c": "schoolNurse"
+},
+{
+"id": "a2-wash-the-cut",
+"w": "wash the cut",
+"ipa": "ˌwɑʃ ðə ˈkʌt",
+"pos": "phr",
+"lvl": "A2",
+"def": "To clean a small wound with water.",
+"ex": "First, wash the cut with clean water.",
+"m": {
+"tr": "kesiği yıkamak",
+"es": "lavar la herida",
+"pt": "lavar o corte",
+"de": "die Wunde auswaschen",
+"ru": "промыть порез",
+"uk": "промити поріз"
+},
+"d": {
+"tr": "Küçük bir yarayı suyla temizlemek.",
+"es": "Limpiar una herida pequeña con agua.",
+"pt": "Limpar um ferimento pequeno com água.",
+"de": "Eine kleine Wunde mit Wasser reinigen.",
+"ru": "Очистить небольшую рану водой.",
+"uk": "Очистити невелику рану водою."
+},
+"e": "🚰",
+"c": "schoolNurse"
+},
+{
+"id": "a2-tummy-ache",
+"w": "tummy ache",
+"ipa": "ˈtʌm.i ˌeɪk",
+"pos": "n",
+"lvl": "A2",
+"def": "A child's word for a pain in the stomach.",
+"ex": "I have a tummy ache, miss.",
+"m": {
+"tr": "karın ağrısı (çocuk dili)",
+"es": "dolor de barriguita",
+"pt": "dorzinha de barriga",
+"de": "Bauchweh",
+"ru": "болит животик",
+"uk": "болить животик"
+},
+"d": {
+"tr": "Mide ağrısı için çocuk kelimesi.",
+"es": "Palabra infantil para el dolor de estómago.",
+"pt": "Palavra infantil para dor de estômago.",
+"de": "Kinderwort für Bauchschmerzen.",
+"ru": "Детское слово для боли в животе.",
+"uk": "Дитяче слово для болю в животі."
+},
+"e": "🤢",
+"c": "schoolNurse"
+},
+{
+"id": "a2-lie-still",
+"w": "lie still",
+"ipa": "ˌlaɪ ˈstɪl",
+"pos": "phr",
+"lvl": "A2",
+"def": "To lie down and not move.",
+"ex": "Lie still while I look at your arm.",
+"m": {
+"tr": "kıpırdamadan yatmak",
+"es": "quedarse tumbado sin moverse",
+"pt": "ficar deitado parado",
+"de": "still liegen",
+"ru": "лежать спокойно",
+"uk": "лежати спокійно"
+},
+"d": {
+"tr": "Yatıp hiç kıpırdamamak.",
+"es": "Estar tumbado sin moverse.",
+"pt": "Ficar deitado sem se mexer.",
+"de": "Liegen, ohne sich zu bewegen.",
+"ru": "Лежать не двигаясь.",
+"uk": "Лежати не рухаючись."
+},
+"e": "🛌",
+"c": "schoolNurse"
+},
+{
+"id": "a2-race",
+"w": "race",
+"ipa": "reɪs",
+"pos": "n",
+"lvl": "A2",
+"def": "A competition to see who is the fastest.",
+"ex": "He won the 100-metre race.",
+"m": {
+"tr": "yarış",
+"es": "carrera",
+"pt": "corrida (competição)",
+"de": "Rennen",
+"ru": "гонка, забег",
+"uk": "перегони, забіг"
+},
+"d": {
+"tr": "Kimin en hızlı olduğunu görmek için yarışma.",
+"es": "Competición para ver quién es el más rápido.",
+"pt": "Competição para ver quem é o mais rápido.",
+"de": "Wettkampf, wer der Schnellste ist.",
+"ru": "Соревнование, кто быстрее.",
+"uk": "Змагання, хто швидший."
+},
+"e": "🏁",
+"c": "sports"
+},
+{
+"id": "a2-racket",
+"w": "racket",
+"ipa": "ˈræk.ɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "A thing with strings that you hit a ball with in tennis.",
+"ex": "I need a new tennis racket.",
+"m": {
+"tr": "raket",
+"es": "raqueta",
+"pt": "raquete",
+"de": "Schläger",
+"ru": "ракетка",
+"uk": "ракетка"
+},
+"d": {
+"tr": "Teniste topa vurduğun telli alet.",
+"es": "Objeto con cuerdas para golpear la pelota en el tenis.",
+"pt": "Objeto com cordas para bater na bola no tênis.",
+"de": "Gerät mit Saiten zum Schlagen im Tennis.",
+"ru": "Предмет со струнами для удара по мячу.",
+"uk": "Предмет зі струнами для удару по м'ячу."
+},
+"e": "🎾",
+"c": "sports"
+},
+{
+"id": "a2-golf",
+"w": "golf",
+"ipa": "ɡɑlf",
+"pos": "n",
+"lvl": "A2",
+"def": "A game where you hit a small ball into holes.",
+"ex": "My boss plays golf on Sundays.",
+"m": {
+"tr": "golf",
+"es": "golf",
+"pt": "golfe",
+"de": "Golf",
+"ru": "гольф",
+"uk": "гольф"
+},
+"d": {
+"tr": "Küçük bir topu deliklere soktuğun oyun.",
+"es": "Juego en el que metes una bola pequeña en hoyos.",
+"pt": "Jogo em que se coloca uma bolinha em buracos.",
+"de": "Spiel, bei dem man einen kleinen Ball ins Loch schlägt.",
+"ru": "Игра, где маленький мяч загоняют в лунки.",
+"uk": "Гра, де маленький м'яч заганяють у лунки."
+},
+"e": "⛳",
+"c": "sports"
+},
+{
+"id": "a2-skiing",
+"w": "skiing",
+"ipa": "ˈski.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "Moving over snow on long narrow boards.",
+"ex": "We go skiing in Uludağ every winter.",
+"m": {
+"tr": "kayak",
+"es": "esquí",
+"pt": "esqui",
+"de": "Skifahren",
+"ru": "лыжный спорт",
+"uk": "лижний спорт"
+},
+"d": {
+"tr": "Uzun dar tahtalarla kar üstünde kaymak.",
+"es": "Deslizarse por la nieve con tablas largas.",
+"pt": "Deslizar na neve com pranchas compridas.",
+"de": "Auf langen Brettern über Schnee gleiten.",
+"ru": "Катание по снегу на длинных досках.",
+"uk": "Катання по снігу на довгих дошках."
+},
+"e": "⛷️",
+"c": "sports"
+},
+{
+"id": "a2-net",
+"w": "net",
+"ipa": "net",
+"pos": "n",
+"lvl": "A2",
+"def": "Material with holes, used in tennis or football.",
+"ex": "The ball hit the net.",
+"m": {
+"tr": "file",
+"es": "red",
+"pt": "rede",
+"de": "Netz",
+"ru": "сетка",
+"uk": "сітка"
+},
+"d": {
+"tr": "Teniste ya da futbolda kullanılan delikli malzeme.",
+"es": "Material con agujeros que se usa en el tenis o el fútbol.",
+"pt": "Material com furos usado no tênis ou futebol.",
+"de": "Material mit Löchern im Tennis oder Fußball.",
+"ru": "Материал с ячейками в теннисе или футболе.",
+"uk": "Матеріал із комірками в тенісі чи футболі."
+},
+"e": "🥅",
+"c": "sports"
+},
+{
+"id": "a2-kick",
+"w": "kick",
+"ipa": "kɪk",
+"pos": "v",
+"lvl": "A2",
+"def": "To hit something with your foot.",
+"ex": "Kick the ball to me!",
+"m": {
+"tr": "tekmelemek",
+"es": "patear",
+"pt": "chutar",
+"de": "treten, kicken",
+"ru": "пинать",
+"uk": "бити ногою"
+},
+"d": {
+"tr": "Bir şeye ayağınla vurmak.",
+"es": "Golpear algo con el pie.",
+"pt": "Bater em algo com o pé.",
+"de": "Mit dem Fuß gegen etwas schlagen.",
+"ru": "Ударять ногой.",
+"uk": "Ударяти ногою."
+},
+"e": "🦵",
+"c": "sports"
+},
+{
+"id": "a2-throw",
+"w": "throw",
+"ipa": "θroʊ",
+"pos": "v",
+"lvl": "A2",
+"def": "To send something through the air with your hand.",
+"ex": "Throw the ball to your partner.",
+"m": {
+"tr": "atmak, fırlatmak",
+"es": "lanzar",
+"pt": "arremessar",
+"de": "werfen",
+"ru": "бросать",
+"uk": "кидати"
+},
+"d": {
+"tr": "Bir şeyi elinle havaya göndermek.",
+"es": "Mandar algo por el aire con la mano.",
+"pt": "Mandar algo pelo ar com a mão.",
+"de": "Etwas mit der Hand durch die Luft schicken.",
+"ru": "Посылать что-то рукой по воздуху.",
+"uk": "Посилати щось рукою в повітря."
+},
+"e": "🤾",
+"c": "sports"
+},
+{
+"id": "a2-catch",
+"w": "catch",
+"ipa": "kætʃ",
+"pos": "v",
+"lvl": "A2",
+"def": "To take hold of something that is moving through the air.",
+"ex": "Can you catch the ball?",
+"m": {
+"tr": "yakalamak",
+"es": "atrapar",
+"pt": "pegar (agarrar)",
+"de": "fangen",
+"ru": "ловить",
+"uk": "ловити"
+},
+"d": {
+"tr": "Havada hareket eden bir şeyi tutmak.",
+"es": "Coger algo que va por el aire.",
+"pt": "Agarrar algo que vem pelo ar.",
+"de": "Etwas Fliegendes festhalten.",
+"ru": "Хватать то, что летит.",
+"uk": "Хапати те, що летить."
+},
+"e": "🫴",
+"c": "sports"
+},
+{
+"id": "a2-hit",
+"w": "hit",
+"ipa": "hɪt",
+"pos": "v",
+"lvl": "A2",
+"def": "To touch something hard and fast.",
+"ex": "Hit the ball as hard as you can.",
+"m": {
+"tr": "vurmak",
+"es": "golpear",
+"pt": "bater",
+"de": "schlagen",
+"ru": "ударять",
+"uk": "бити"
+},
+"d": {
+"tr": "Bir şeye sert ve hızlıca dokunmak.",
+"es": "Tocar algo con fuerza y rapidez.",
+"pt": "Tocar algo com força e rapidez.",
+"de": "Etwas stark und schnell berühren.",
+"ru": "Касаться чего-то сильно и быстро.",
+"uk": "Торкатися чогось сильно й швидко."
+},
+"e": "🏏",
+"c": "sports"
+},
+{
+"id": "a2-look-both-ways",
+"w": "look both ways",
+"ipa": "ˌlʊk ˌboʊθ ˈweɪz",
+"pos": "phr",
+"lvl": "A2",
+"def": "To look left and right before you cross a road.",
+"ex": "Always look both ways before crossing.",
+"m": {
+"tr": "iki tarafa bakmak",
+"es": "mirar a ambos lados",
+"pt": "olhar para os dois lados",
+"de": "nach beiden Seiten schauen",
+"ru": "посмотреть в обе стороны",
+"uk": "подивитися в обидва боки"
+},
+"d": {
+"tr": "Yolu geçmeden önce sola ve sağa bakmak.",
+"es": "Mirar a izquierda y derecha antes de cruzar.",
+"pt": "Olhar para esquerda e direita antes de atravessar.",
+"de": "Vor dem Überqueren links und rechts schauen.",
+"ru": "Смотреть налево и направо перед переходом.",
+"uk": "Дивитися ліворуч і праворуч перед переходом."
+},
+"e": "👀",
+"c": "trafficSafety"
+},
+{
+"id": "a2-green-man",
+"w": "green man",
+"ipa": "ˌɡrin ˈmæn",
+"pos": "n",
+"lvl": "A2",
+"def": "The green light that shows people can cross.",
+"ex": "Wait for the green man.",
+"m": {
+"tr": "yeşil yaya ışığı",
+"es": "muñeco verde (semáforo)",
+"pt": "bonequinho verde",
+"de": "grünes Männchen",
+"ru": "зелёный человечек",
+"uk": "зелений чоловічок"
+},
+"d": {
+"tr": "İnsanların geçebileceğini gösteren yeşil ışık.",
+"es": "La luz verde que indica que puedes cruzar.",
+"pt": "A luz verde que mostra que pode atravessar.",
+"de": "Grünes Licht, das Fußgänger gehen lässt.",
+"ru": "Зелёный сигнал для пешеходов.",
+"uk": "Зелений сигнал для пішоходів."
+},
+"e": "🚶",
+"c": "trafficSafety"
+},
+{
+"id": "a2-red-light",
+"w": "red light",
+"ipa": "ˌred ˈlaɪt",
+"pos": "n",
+"lvl": "A2",
+"def": "The light that tells cars and people to stop.",
+"ex": "Never drive through a red light.",
+"m": {
+"tr": "kırmızı ışık",
+"es": "semáforo en rojo",
+"pt": "sinal vermelho",
+"de": "rote Ampel",
+"ru": "красный свет",
+"uk": "червоне світло"
+},
+"d": {
+"tr": "Arabalara ve insanlara durmasını söyleyen ışık.",
+"es": "La luz que manda parar a coches y personas.",
+"pt": "A luz que manda carros e pessoas pararem.",
+"de": "Licht, das Autos und Menschen anhalten lässt.",
+"ru": "Сигнал, требующий остановиться.",
+"uk": "Сигнал, що вимагає зупинитися."
+},
+"e": "🔴",
+"c": "trafficSafety"
+},
+{
+"id": "a2-cross-the-road",
+"w": "cross the road",
+"ipa": "ˌkrɔs ðə ˈroʊd",
+"pos": "phr",
+"lvl": "A2",
+"def": "To go from one side of the road to the other.",
+"ex": "Hold my hand when we cross the road.",
+"m": {
+"tr": "yolun karşısına geçmek",
+"es": "cruzar la calle",
+"pt": "atravessar a rua",
+"de": "die Straße überqueren",
+"ru": "переходить дорогу",
+"uk": "переходити дорогу"
+},
+"d": {
+"tr": "Yolun bir tarafından diğerine geçmek.",
+"es": "Ir de un lado de la calle al otro.",
+"pt": "Ir de um lado da rua ao outro.",
+"de": "Von einer Straßenseite zur anderen gehen.",
+"ru": "Идти с одной стороны дороги на другую.",
+"uk": "Іти з одного боку дороги на інший."
+},
+"e": "🛣️",
+"c": "trafficSafety"
+},
+{
+"id": "a2-slow-down",
+"w": "slow down",
+"ipa": "ˌsloʊ ˈdaʊn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To go less fast.",
+"ex": "Slow down near the school.",
+"m": {
+"tr": "yavaşlamak",
+"es": "reducir la velocidad",
+"pt": "diminuir a velocidade",
+"de": "langsamer fahren",
+"ru": "сбавить скорость",
+"uk": "знизити швидкість"
+},
+"d": {
+"tr": "Daha az hızlı gitmek.",
+"es": "Ir menos rápido.",
+"pt": "Ir menos rápido.",
+"de": "Weniger schnell fahren.",
+"ru": "Ехать медленнее.",
+"uk": "Їхати повільніше."
+},
+"e": "🐌",
+"c": "trafficSafety"
+},
+{
+"id": "a2-car-seat",
+"w": "car seat",
+"ipa": "ˈkɑr ˌsit",
+"pos": "n",
+"lvl": "A2",
+"def": "A special seat for a baby or child in a car.",
+"ex": "Young children must sit in a car seat.",
+"m": {
+"tr": "çocuk oto koltuğu",
+"es": "silla de coche infantil",
+"pt": "cadeirinha de carro",
+"de": "Kindersitz",
+"ru": "детское автокресло",
+"uk": "дитяче автокрісло"
+},
+"d": {
+"tr": "Arabada bebek ya da çocuk için özel koltuk.",
+"es": "Asiento especial para bebés o niños en el coche.",
+"pt": "Assento especial para bebês ou crianças no carro.",
+"de": "Spezieller Sitz für Kinder im Auto.",
+"ru": "Специальное сиденье для ребёнка в машине.",
+"uk": "Спеціальне сидіння для дитини в машині."
+},
+"e": "👶",
+"c": "trafficSafety"
+},
+{
+"id": "a2-safety",
+"w": "safety",
+"ipa": "ˈseɪf.ti",
+"pos": "n",
+"lvl": "A2",
+"def": "Being safe from danger.",
+"ex": "Road safety is important for children.",
+"m": {
+"tr": "güvenlik",
+"es": "seguridad",
+"pt": "segurança",
+"de": "Sicherheit",
+"ru": "безопасность",
+"uk": "безпека"
+},
+"d": {
+"tr": "Tehlikeden korunmuş olma hali.",
+"es": "Estar a salvo del peligro.",
+"pt": "Estar livre de perigo.",
+"de": "Geschützt vor Gefahr sein.",
+"ru": "Защищённость от опасности.",
+"uk": "Захищеність від небезпеки."
+},
+"e": "🦺",
+"c": "trafficSafety"
+},
+{
+"id": "a2-school-crossing",
+"w": "school crossing",
+"ipa": "ˌskul ˈkrɔs.ɪŋ",
+"pos": "n",
+"lvl": "A2",
+"def": "A place near a school where children cross the road.",
+"ex": "Drivers must stop at the school crossing.",
+"m": {
+"tr": "okul geçidi",
+"es": "paso escolar",
+"pt": "faixa escolar",
+"de": "Schulweg-Übergang",
+"ru": "школьный переход",
+"uk": "шкільний перехід"
+},
+"d": {
+"tr": "Okulun yakınında çocukların yolu geçtiği yer.",
+"es": "Sitio cerca del colegio donde cruzan los niños.",
+"pt": "Lugar perto da escola onde as crianças atravessam.",
+"de": "Übergang nahe der Schule für Kinder.",
+"ru": "Переход у школы для детей.",
+"uk": "Перехід біля школи для дітей."
+},
+"e": "🏫",
+"c": "trafficSafety"
+},
+{
+"id": "a2-hold-hands",
+"w": "hold hands",
+"ipa": "ˌhoʊld ˈhændz",
+"pos": "phr",
+"lvl": "A2",
+"def": "To hold another person's hand.",
+"ex": "Hold hands with an adult near the road.",
+"m": {
+"tr": "el ele tutuşmak",
+"es": "ir de la mano",
+"pt": "dar as mãos",
+"de": "Händchen halten",
+"ru": "держаться за руки",
+"uk": "триматися за руки"
+},
+"d": {
+"tr": "Başka birinin elini tutmak.",
+"es": "Coger la mano de otra persona.",
+"pt": "Segurar a mão de outra pessoa.",
+"de": "Die Hand einer anderen Person halten.",
+"ru": "Держать руку другого человека.",
+"uk": "Тримати руку іншої людини."
+},
+"e": "🤝",
+"c": "trafficSafety"
+},
+{
+"id": "a2-watch-out",
+"w": "watch out",
+"ipa": "ˌwɑtʃ ˈaʊt",
+"pos": "pv",
+"lvl": "A2",
+"def": "Be careful! Something dangerous is near.",
+"ex": "Watch out! A car is coming.",
+"m": {
+"tr": "dikkat!",
+"es": "¡cuidado!",
+"pt": "cuidado!",
+"de": "Vorsicht!",
+"ru": "осторожно!",
+"uk": "обережно!"
+},
+"d": {
+"tr": "Dikkatli ol! Yakında tehlikeli bir şey var.",
+"es": "¡Ten cuidado! Hay algo peligroso cerca.",
+"pt": "Cuidado! Há algo perigoso perto.",
+"de": "Pass auf! Etwas Gefährliches ist nah.",
+"ru": "Берегись! Рядом опасность.",
+"uk": "Стережися! Поруч небезпека."
+},
+"e": "🚨",
+"c": "trafficSafety"
+},
+{
+"id": "a2-footpath",
+"w": "footpath",
+"ipa": "ˈfʊt.pæθ",
+"pos": "n",
+"lvl": "A2",
+"def": "A path for people walking, not cars.",
+"ex": "Walk on the footpath, not the road.",
+"m": {
+"tr": "yaya yolu",
+"es": "sendero peatonal",
+"pt": "caminho de pedestres",
+"de": "Fußweg",
+"ru": "пешеходная дорожка",
+"uk": "пішохідна доріжка"
+},
+"d": {
+"tr": "Arabalar için değil, yürüyenler için yol.",
+"es": "Camino para peatones, no para coches.",
+"pt": "Caminho para pedestres, não para carros.",
+"de": "Weg für Fußgänger, nicht für Autos.",
+"ru": "Дорожка для пешеходов, не для машин.",
+"uk": "Доріжка для пішоходів, не для машин."
+},
+"e": "🥾",
+"c": "trafficSafety"
 }
 ]
