@@ -28483,5 +28483,1706 @@
 },
 "e": "⚓",
 "c": "travel"
+},
+{
+"id": "b1-hardware",
+"w": "hardware",
+"ipa": "ˈhɑrd.wɛr",
+"pos": "n",
+"lvl": "B1",
+"def": "The physical parts of a computer.",
+"ex": "The problem is with the hardware.",
+"m": {
+"tr": "donanım",
+"es": "hardware",
+"pt": "hardware",
+"de": "Hardware",
+"ru": "оборудование (железо)",
+"uk": "апаратне забезпечення"
+},
+"d": {
+"tr": "Bilgisayarın fiziksel parçaları.",
+"es": "Partes físicas de un ordenador.",
+"pt": "Partes físicas de um computador.",
+"de": "Physische Teile eines Computers.",
+"ru": "Физические части компьютера.",
+"uk": "Фізичні частини комп'ютера."
+},
+"e": "🖥️",
+"c": "onlineSafety"
+},
+{
+"id": "b1-hatch",
+"w": "hatch",
+"ipa": "hætʃ",
+"pos": "v",
+"lvl": "B1",
+"def": "When a baby bird comes out of its egg.",
+"ex": "The chicks will hatch soon.",
+"m": {
+"tr": "yumurtadan çıkmak",
+"es": "salir del cascarón",
+"pt": "eclodir",
+"de": "schlüpfen",
+"ru": "вылупляться",
+"uk": "вилуплюватися"
+},
+"d": {
+"tr": "Yavru kuşun yumurtadan çıkması.",
+"es": "Cuando un pollito sale del huevo.",
+"pt": "Quando um pintainho sai do ovo.",
+"de": "Wenn ein Küken aus dem Ei kommt.",
+"ru": "Когда птенец выходит из яйца.",
+"uk": "Коли пташеня виходить з яйця."
+},
+"e": "🐣",
+"c": "nature"
+},
+{
+"id": "b1-hatred",
+"w": "hatred",
+"ipa": "ˈheɪ.trɪd",
+"pos": "n",
+"lvl": "B1",
+"def": "A very strong feeling of not liking someone.",
+"ex": "There is no hatred in her heart.",
+"m": {
+"tr": "nefret",
+"es": "odio",
+"pt": "ódio",
+"de": "Hass",
+"ru": "ненависть",
+"uk": "ненависть"
+},
+"d": {
+"tr": "Birini hiç sevmeme duygusu.",
+"es": "Sentimiento fuerte de rechazo.",
+"pt": "Sentimento forte de rejeição.",
+"de": "Sehr starke Abneigung.",
+"ru": "Сильнейшая неприязнь.",
+"uk": "Найсильніша неприязнь."
+},
+"e": "💢",
+"c": "feelings"
+},
+{
+"id": "b1-haunt",
+"w": "haunt",
+"ipa": "hɔnt",
+"pos": "v",
+"lvl": "B1",
+"def": "When a ghost visits a place.",
+"ex": "People say a ghost haunts the castle.",
+"m": {
+"tr": "musallat olmak (hayalet)",
+"es": "rondar, embrujar",
+"pt": "assombrar",
+"de": "spuken",
+"ru": "являться (о призраке)",
+"uk": "з'являтися (про привида)"
+},
+"d": {
+"tr": "Bir hayaletin bir yere gelip gitmesi.",
+"es": "Cuando un fantasma aparece en un lugar.",
+"pt": "Quando um fantasma aparece num lugar.",
+"de": "Wenn ein Geist an einem Ort erscheint.",
+"ru": "Появляться в месте, как призрак.",
+"uk": "З'являтися в місці, як привид."
+},
+"e": "👻",
+"c": "hobbies"
+},
+{
+"id": "b1-hazard",
+"w": "hazard",
+"ipa": "ˈhæz.ərd",
+"pos": "n",
+"lvl": "B1",
+"def": "A danger.",
+"ex": "Wet floors are a hazard.",
+"m": {
+"tr": "tehlike, risk",
+"es": "peligro, riesgo",
+"pt": "perigo, risco",
+"de": "Gefahr (Risiko)",
+"ru": "опасность, риск",
+"uk": "небезпека, ризик"
+},
+"d": {
+"tr": "Bir tehlike.",
+"es": "Algo peligroso.",
+"pt": "Algo perigoso.",
+"de": "Ein Risiko.",
+"ru": "Угроза.",
+"uk": "Загроза."
+},
+"e": "☢️",
+"c": "emergency"
+},
+{
+"id": "b1-headline",
+"w": "headline",
+"ipa": "ˈhɛd.laɪn",
+"pos": "n",
+"lvl": "B1",
+"def": "The title of a news story.",
+"ex": "Did you read the headlines?",
+"m": {
+"tr": "manşet",
+"es": "titular",
+"pt": "manchete",
+"de": "Schlagzeile",
+"ru": "заголовок",
+"uk": "заголовок"
+},
+"d": {
+"tr": "Bir haberin başlığı.",
+"es": "Título de una noticia.",
+"pt": "Título de uma notícia.",
+"de": "Titel einer Nachricht.",
+"ru": "Название новости.",
+"uk": "Назва новини."
+},
+"e": "📰",
+"c": "communication"
+},
+{
+"id": "b1-healing",
+"w": "healing",
+"ipa": "ˈhi.lɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "The process of getting better.",
+"ex": "Rest helps healing.",
+"m": {
+"tr": "iyileşme",
+"es": "curación",
+"pt": "cura",
+"de": "Heilung",
+"ru": "заживление",
+"uk": "загоєння"
+},
+"d": {
+"tr": "Daha iyi olma süreci.",
+"es": "Proceso de mejorar de una herida.",
+"pt": "Processo de melhorar de uma ferida.",
+"de": "Das Gesundwerden.",
+"ru": "Процесс выздоровления.",
+"uk": "Процес одужання."
+},
+"e": "🩹",
+"c": "health"
+},
+{
+"id": "b1-hearing",
+"w": "hearing",
+"ipa": "ˈhɪr.ɪŋ",
+"pos": "n",
+"lvl": "B1",
+"def": "The ability to hear.",
+"ex": "My grandpa's hearing is bad.",
+"m": {
+"tr": "işitme",
+"es": "oído (sentido)",
+"pt": "audição",
+"de": "Gehör",
+"ru": "слух",
+"uk": "слух"
+},
+"d": {
+"tr": "Duyabilme yetisi.",
+"es": "Capacidad de oír.",
+"pt": "Capacidade de ouvir.",
+"de": "Fähigkeit zu hören.",
+"ru": "Способность слышать.",
+"uk": "Здатність чути."
+},
+"e": "👂",
+"c": "health"
+},
+{
+"id": "b1-heat",
+"w": "heat",
+"ipa": "hit",
+"pos": "n",
+"lvl": "B1",
+"def": "Being hot, or high temperature.",
+"ex": "I can't stand the heat in summer.",
+"m": {
+"tr": "sıcaklık",
+"es": "calor",
+"pt": "calor",
+"de": "Hitze",
+"ru": "жара",
+"uk": "спека"
+},
+"d": {
+"tr": "Sıcak olma ya da yüksek ısı.",
+"es": "Temperatura alta.",
+"pt": "Temperatura alta.",
+"de": "Hohe Temperatur.",
+"ru": "Высокая температура.",
+"uk": "Висока температура."
+},
+"e": "🔥",
+"c": "nature"
+},
+{
+"id": "b1-heater",
+"w": "heater",
+"ipa": "ˈhi.tər",
+"pos": "n",
+"lvl": "B1",
+"def": "A machine that makes a room warm.",
+"ex": "Turn on the heater, it's cold.",
+"m": {
+"tr": "ısıtıcı",
+"es": "calefactor",
+"pt": "aquecedor",
+"de": "Heizgerät",
+"ru": "обогреватель",
+"uk": "обігрівач"
+},
+"d": {
+"tr": "Odayı ısıtan makine.",
+"es": "Aparato que calienta una habitación.",
+"pt": "Aparelho que aquece um quarto.",
+"de": "Gerät zum Wärmen.",
+"ru": "Прибор для тепла.",
+"uk": "Прилад для тепла."
+},
+"e": "♨️",
+"c": "apartment"
+},
+{
+"id": "b1-heaven",
+"w": "heaven",
+"ipa": "ˈhɛv.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A perfect place where some believe good people go after death.",
+"ex": "This beach is heaven!",
+"m": {
+"tr": "cennet",
+"es": "cielo (paraíso)",
+"pt": "céu (paraíso)",
+"de": "Himmel (Paradies)",
+"ru": "рай, небеса",
+"uk": "рай, небеса"
+},
+"d": {
+"tr": "Bazılarına göre iyi insanların öldükten sonra gittiği yer.",
+"es": "Lugar perfecto tras la muerte, según creencias.",
+"pt": "Lugar perfeito após a morte, segundo crenças.",
+"de": "Vollkommener Ort nach dem Tod.",
+"ru": "Идеальное место после смерти.",
+"uk": "Ідеальне місце після смерті."
+},
+"e": "☁️",
+"c": "people"
+},
+{
+"id": "b1-helpless",
+"w": "helpless",
+"ipa": "ˈhɛlp.ləs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not able to do anything for yourself.",
+"ex": "I felt helpless.",
+"m": {
+"tr": "çaresiz (güçsüz)",
+"es": "indefenso",
+"pt": "indefeso",
+"de": "hilflos",
+"ru": "беспомощный",
+"uk": "безпорадний"
+},
+"d": {
+"tr": "Kendisi için bir şey yapamayan.",
+"es": "Que no puede valerse.",
+"pt": "Que não se consegue valer.",
+"de": "Kann sich nicht helfen.",
+"ru": "Не способный себе помочь.",
+"uk": "Нездатний собі допомогти."
+},
+"e": "😩",
+"c": "feelings"
+},
+{
+"id": "b1-hidden",
+"w": "hidden",
+"ipa": "ˈhɪd.ən",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not easy to see or find.",
+"ex": "There are hidden costs.",
+"m": {
+"tr": "gizli (saklı)",
+"es": "oculto",
+"pt": "escondido",
+"de": "versteckt",
+"ru": "скрытый",
+"uk": "прихований"
+},
+"d": {
+"tr": "Görmesi ya da bulması zor olan.",
+"es": "Difícil de ver o encontrar.",
+"pt": "Difícil de ver ou encontrar.",
+"de": "Schwer zu sehen.",
+"ru": "Трудный для обнаружения.",
+"uk": "Важкий для виявлення."
+},
+"e": "🙈",
+"c": "describing"
+},
+{
+"id": "b1-highly",
+"w": "highly",
+"ipa": "ˈhaɪ.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "Very.",
+"ex": "I highly recommend this book.",
+"m": {
+"tr": "son derece",
+"es": "altamente",
+"pt": "altamente",
+"de": "sehr, höchst",
+"ru": "весьма",
+"uk": "вельми"
+},
+"d": {
+"tr": "Çok fazla.",
+"es": "Mucho.",
+"pt": "Muito.",
+"de": "In hohem Maß.",
+"ru": "В высокой степени.",
+"uk": "У високій мірі."
+},
+"e": "⭐",
+"c": "describing"
+},
+{
+"id": "b1-historian",
+"w": "historian",
+"ipa": "hɪˈstɔr.i.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "A person who studies history.",
+"ex": "She is a famous historian.",
+"m": {
+"tr": "tarihçi",
+"es": "historiador",
+"pt": "historiador",
+"de": "Historiker",
+"ru": "историк",
+"uk": "історик"
+},
+"d": {
+"tr": "Tarih inceleyen kişi.",
+"es": "Persona que estudia la historia.",
+"pt": "Pessoa que estuda a história.",
+"de": "Wer Geschichte erforscht.",
+"ru": "Знаток истории.",
+"uk": "Знавець історії."
+},
+"e": "📜",
+"c": "jobs"
+},
+{
+"id": "b1-historic",
+"w": "historic",
+"ipa": "hɪˈstɔr.ɪk",
+"pos": "adj",
+"lvl": "B1",
+"def": "Important in history.",
+"ex": "This is a historic day.",
+"m": {
+"tr": "tarihi (önemli)",
+"es": "histórico (importante)",
+"pt": "histórico (importante)",
+"de": "historisch (bedeutend)",
+"ru": "исторический (важный)",
+"uk": "історичний (важливий)"
+},
+"d": {
+"tr": "Tarihte önemli olan.",
+"es": "Importante en la historia.",
+"pt": "Importante na história.",
+"de": "Wichtig für die Geschichte.",
+"ru": "Важный для истории.",
+"uk": "Важливий для історії."
+},
+"e": "🏰",
+"c": "travel"
+},
+{
+"id": "b1-historical",
+"w": "historical",
+"ipa": "hɪˈstɔr.ɪ.kəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "About history.",
+"ex": "I like historical novels.",
+"m": {
+"tr": "tarihsel",
+"es": "histórico (del pasado)",
+"pt": "histórico (do passado)",
+"de": "geschichtlich",
+"ru": "исторический (о прошлом)",
+"uk": "історичний (про минуле)"
+},
+"d": {
+"tr": "Tarihle ilgili.",
+"es": "Relacionado con la historia.",
+"pt": "Relacionado com a história.",
+"de": "Die Geschichte betreffend.",
+"ru": "Относящийся к прошлому.",
+"uk": "Що стосується минулого."
+},
+"e": "📚",
+"c": "school"
+},
+{
+"id": "b1-honestly",
+"w": "honestly",
+"ipa": "ˈɑn.ɪst.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "Truthfully.",
+"ex": "Honestly, I don't know.",
+"m": {
+"tr": "dürüst olmak gerekirse",
+"es": "sinceramente",
+"pt": "sinceramente",
+"de": "ehrlich gesagt",
+"ru": "честно говоря",
+"uk": "чесно кажучи"
+},
+"d": {
+"tr": "Doğruyu söylemek gerekirse.",
+"es": "Diciendo la verdad.",
+"pt": "Dizendo a verdade.",
+"de": "Um die Wahrheit zu sagen.",
+"ru": "Говоря правду.",
+"uk": "Кажучи правду."
+},
+"e": "🫡",
+"c": "communication"
+},
+{
+"id": "b1-honesty",
+"w": "honesty",
+"ipa": "ˈɑn.ə.sti",
+"pos": "n",
+"lvl": "B1",
+"def": "Being honest.",
+"ex": "I value honesty in friends.",
+"m": {
+"tr": "dürüstlük",
+"es": "honestidad",
+"pt": "honestidade",
+"de": "Ehrlichkeit",
+"ru": "честность",
+"uk": "чесність"
+},
+"d": {
+"tr": "Dürüst olma.",
+"es": "Cualidad de no mentir.",
+"pt": "Qualidade de não mentir.",
+"de": "Das Ehrlichsein.",
+"ru": "Свойство не лгать.",
+"uk": "Властивість не брехати."
+},
+"e": "💯",
+"c": "people"
+},
+{
+"id": "b1-honeymoon",
+"w": "honeymoon",
+"ipa": "ˈhʌn.i.mun",
+"pos": "n",
+"lvl": "B1",
+"def": "A trip just after a wedding.",
+"ex": "They went to Bali on their honeymoon.",
+"m": {
+"tr": "balayı",
+"es": "luna de miel",
+"pt": "lua de mel",
+"de": "Flitterwochen",
+"ru": "медовый месяц",
+"uk": "медовий місяць"
+},
+"d": {
+"tr": "Düğünden hemen sonraki yolculuk.",
+"es": "Viaje justo después de la boda.",
+"pt": "Viagem logo depois do casamento.",
+"de": "Reise nach der Hochzeit.",
+"ru": "Поездка сразу после свадьбы.",
+"uk": "Подорож одразу після весілля."
+},
+"e": "💑",
+"c": "travel"
+},
+{
+"id": "b1-hop",
+"w": "hop",
+"ipa": "hɑp",
+"pos": "v",
+"lvl": "B1",
+"def": "To jump on one foot, or jump quickly.",
+"ex": "Hop on the bus!",
+"m": {
+"tr": "sekmek, zıplamak (tek ayak)",
+"es": "saltar a la pata coja",
+"pt": "saltitar",
+"de": "hüpfen",
+"ru": "прыгать (скакать)",
+"uk": "скакати"
+},
+"d": {
+"tr": "Tek ayakla ya da hızlıca zıplamak.",
+"es": "Saltar sobre un pie.",
+"pt": "Saltar num pé só.",
+"de": "Auf einem Bein springen.",
+"ru": "Скакать на одной ноге.",
+"uk": "Скакати на одній нозі."
+},
+"e": "🐇",
+"c": "sports"
+},
+{
+"id": "b1-hopefully",
+"w": "hopefully",
+"ipa": "ˈhoʊp.fə.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "Used to say what you hope.",
+"ex": "Hopefully, it won't rain.",
+"m": {
+"tr": "umarım",
+"es": "ojalá",
+"pt": "tomara que",
+"de": "hoffentlich",
+"ru": "надеюсь",
+"uk": "сподіваюся"
+},
+"d": {
+"tr": "Ne umduğunu söylemek için kullanılır.",
+"es": "Se usa para expresar un deseo.",
+"pt": "Usa-se para exprimir um desejo.",
+"de": "Drückt eine Hoffnung aus.",
+"ru": "Выражает надежду.",
+"uk": "Виражає надію."
+},
+"e": "🤞",
+"c": "feelings"
+},
+{
+"id": "b1-hopeless",
+"w": "hopeless",
+"ipa": "ˈhoʊp.ləs",
+"pos": "adj",
+"lvl": "B1",
+"def": "With no hope, or very bad at something.",
+"ex": "I'm hopeless at math.",
+"m": {
+"tr": "umutsuz",
+"es": "desesperanzado, negado",
+"pt": "sem esperança, péssimo",
+"de": "hoffnungslos",
+"ru": "безнадёжный",
+"uk": "безнадійний"
+},
+"d": {
+"tr": "Umudu olmayan ya da bir şeyde çok kötü.",
+"es": "Sin esperanza o muy malo en algo.",
+"pt": "Sem esperança ou muito mau em algo.",
+"de": "Ohne Hoffnung.",
+"ru": "Лишённый надежды.",
+"uk": "Позбавлений надії."
+},
+"e": "😞",
+"c": "feelings"
+},
+{
+"id": "b1-horizon",
+"w": "horizon",
+"ipa": "həˈraɪ.zən",
+"pos": "n",
+"lvl": "B1",
+"def": "The line where the sky seems to meet the land or sea.",
+"ex": "The sun went down below the horizon.",
+"m": {
+"tr": "ufuk",
+"es": "horizonte",
+"pt": "horizonte",
+"de": "Horizont",
+"ru": "горизонт",
+"uk": "обрій"
+},
+"d": {
+"tr": "Gökyüzünün yerle birleştiği görünen çizgi.",
+"es": "Línea donde el cielo toca la tierra.",
+"pt": "Linha onde o céu toca a terra.",
+"de": "Linie zwischen Himmel und Erde.",
+"ru": "Линия встречи неба и земли.",
+"uk": "Лінія зустрічі неба й землі."
+},
+"e": "🌅",
+"c": "nature"
+},
+{
+"id": "b1-horrible",
+"w": "horrible",
+"ipa": "ˈhɔr.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very bad or unpleasant.",
+"ex": "What a horrible smell!",
+"m": {
+"tr": "korkunç, iğrenç",
+"es": "horrible (desagradable)",
+"pt": "horrível (desagradável)",
+"de": "grässlich",
+"ru": "ужасный (противный)",
+"uk": "жахливий (гидкий)"
+},
+"d": {
+"tr": "Çok kötü ya da hoş olmayan.",
+"es": "Muy desagradable.",
+"pt": "Muito desagradável.",
+"de": "Sehr unangenehm.",
+"ru": "Очень неприятный.",
+"uk": "Дуже неприємний."
+},
+"e": "😱",
+"c": "describing"
+},
+{
+"id": "b1-household",
+"w": "household",
+"ipa": "ˈhaʊs.hoʊld",
+"pos": "n",
+"lvl": "B1",
+"def": "All the people who live in one house.",
+"ex": "Every household gets a letter.",
+"m": {
+"tr": "hane",
+"es": "hogar (familia)",
+"pt": "agregado familiar",
+"de": "Haushalt",
+"ru": "домохозяйство",
+"uk": "домогосподарство"
+},
+"d": {
+"tr": "Bir evde yaşayan bütün insanlar.",
+"es": "Personas que viven en una casa.",
+"pt": "Pessoas que vivem numa casa.",
+"de": "Alle Menschen in einem Haus.",
+"ru": "Все живущие в одном доме.",
+"uk": "Усі, хто живе в одному домі."
+},
+"e": "🏠",
+"c": "home"
+},
+{
+"id": "b1-huge",
+"w": "huge",
+"ipa": "hjudʒ",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very big.",
+"ex": "They live in a huge house.",
+"m": {
+"tr": "kocaman",
+"es": "enorme (gran tamaño)",
+"pt": "enorme (tamanho)",
+"de": "riesengroß",
+"ru": "огромный (здоровенный)",
+"uk": "величезний (здоровенний)"
+},
+"d": {
+"tr": "Çok büyük.",
+"es": "Grandísimo.",
+"pt": "Grandíssimo.",
+"de": "Riesig.",
+"ru": "Очень большой.",
+"uk": "Дуже великий."
+},
+"e": "🐘",
+"c": "describing"
+},
+{
+"id": "b1-humanity",
+"w": "humanity",
+"ipa": "hjuˈmæn.ə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "All people, or kindness.",
+"ex": "It was a crime against humanity.",
+"m": {
+"tr": "insanlık",
+"es": "humanidad",
+"pt": "humanidade",
+"de": "Menschheit",
+"ru": "человечество",
+"uk": "людство"
+},
+"d": {
+"tr": "Bütün insanlar ya da iyilik.",
+"es": "Todas las personas o bondad.",
+"pt": "Todas as pessoas ou bondade.",
+"de": "Alle Menschen oder Güte.",
+"ru": "Все люди или доброта.",
+"uk": "Усі люди або доброта."
+},
+"e": "🌏",
+"c": "people"
+},
+{
+"id": "b1-humid",
+"w": "humid",
+"ipa": "ˈhju.mɪd",
+"pos": "adj",
+"lvl": "B1",
+"def": "Hot and wet (air).",
+"ex": "It's very humid in Antalya in summer.",
+"m": {
+"tr": "nemli",
+"es": "húmedo",
+"pt": "úmido",
+"de": "feucht (schwül)",
+"ru": "влажный",
+"uk": "вологий"
+},
+"d": {
+"tr": "Sıcak ve nemli (hava).",
+"es": "Caliente y con mucha humedad.",
+"pt": "Quente e com muita humidade.",
+"de": "Warm und feucht.",
+"ru": "Жаркий и сырой.",
+"uk": "Жаркий і сирий."
+},
+"e": "💦",
+"c": "nature"
+},
+{
+"id": "b1-humor",
+"w": "humor",
+"ipa": "ˈhju.mər",
+"pos": "n",
+"lvl": "B1",
+"def": "The ability to find things funny.",
+"ex": "He has a great sense of humor.",
+"m": {
+"tr": "mizah",
+"es": "humor",
+"pt": "humor",
+"de": "Humor",
+"ru": "юмор",
+"uk": "гумор"
+},
+"d": {
+"tr": "Şeyleri komik bulabilme.",
+"es": "Capacidad de ver la gracia.",
+"pt": "Capacidade de ver a graça.",
+"de": "Sinn für Witz.",
+"ru": "Способность видеть смешное.",
+"uk": "Здатність бачити смішне."
+},
+"e": "😆",
+"c": "people"
+},
+{
+"id": "b1-humorous",
+"w": "humorous",
+"ipa": "ˈhju.mər.əs",
+"pos": "adj",
+"lvl": "B1",
+"def": "Funny.",
+"ex": "It's a humorous story.",
+"m": {
+"tr": "mizahi",
+"es": "humorístico",
+"pt": "humorístico",
+"de": "humorvoll",
+"ru": "юмористический",
+"uk": "гумористичний"
+},
+"d": {
+"tr": "Komik.",
+"es": "Que tiene gracia.",
+"pt": "Que tem graça.",
+"de": "Witzig.",
+"ru": "Смешной.",
+"uk": "Смішний."
+},
+"e": "😂",
+"c": "describing"
+},
+{
+"id": "b1-hunger",
+"w": "hunger",
+"ipa": "ˈhʌŋ.ɡər",
+"pos": "n",
+"lvl": "B1",
+"def": "The feeling of needing food.",
+"ex": "Millions suffer from hunger.",
+"m": {
+"tr": "açlık",
+"es": "hambre",
+"pt": "fome",
+"de": "Hunger",
+"ru": "голод",
+"uk": "голод"
+},
+"d": {
+"tr": "Yemeğe ihtiyaç duyma hissi.",
+"es": "Necesidad de comer.",
+"pt": "Necessidade de comer.",
+"de": "Bedürfnis nach Essen.",
+"ru": "Потребность в еде.",
+"uk": "Потреба в їжі."
+},
+"e": "🍽️",
+"c": "health"
+},
+{
+"id": "b1-hunt",
+"w": "hunt",
+"ipa": "hʌnt",
+"pos": "v",
+"lvl": "B1",
+"def": "To chase and kill animals for food or sport.",
+"ex": "Lions hunt at night.",
+"m": {
+"tr": "avlamak",
+"es": "cazar",
+"pt": "caçar",
+"de": "jagen",
+"ru": "охотиться",
+"uk": "полювати"
+},
+"d": {
+"tr": "Yiyecek ya da spor için hayvan avlamak.",
+"es": "Perseguir y matar animales.",
+"pt": "Perseguir e matar animais.",
+"de": "Tiere verfolgen und töten.",
+"ru": "Выслеживать и убивать зверей.",
+"uk": "Вистежувати й убивати звірів."
+},
+"e": "🏹",
+"c": "nature"
+},
+{
+"id": "b1-hut",
+"w": "hut",
+"ipa": "hʌt",
+"pos": "n",
+"lvl": "B1",
+"def": "A small, simple house.",
+"ex": "We slept in a hut on the mountain.",
+"m": {
+"tr": "kulübe (basit)",
+"es": "choza",
+"pt": "cabana (simples)",
+"de": "Hütte (einfach)",
+"ru": "хижина",
+"uk": "хижа"
+},
+"d": {
+"tr": "Küçük, basit ev.",
+"es": "Casa pequeña y sencilla.",
+"pt": "Casa pequena e simples.",
+"de": "Kleines einfaches Haus.",
+"ru": "Маленький простой домик.",
+"uk": "Маленький простий будиночок."
+},
+"e": "🛖",
+"c": "travel"
+},
+{
+"id": "b1-ice-hockey",
+"w": "ice hockey",
+"ipa": "ˈaɪs ˌhɑk.i",
+"pos": "n",
+"lvl": "B1",
+"def": "Hockey played on ice.",
+"ex": "Ice hockey is popular in Canada.",
+"m": {
+"tr": "buz hokeyi",
+"es": "hockey sobre hielo",
+"pt": "hóquei no gelo",
+"de": "Eishockey",
+"ru": "хоккей с шайбой",
+"uk": "хокей на льоду"
+},
+"d": {
+"tr": "Buz üstünde oynanan hokey.",
+"es": "Hockey que se juega en hielo.",
+"pt": "Hóquei jogado no gelo.",
+"de": "Hockey auf dem Eis.",
+"ru": "Хоккей на льду.",
+"uk": "Хокей на кризі."
+},
+"e": "🏒",
+"c": "sports"
+},
+{
+"id": "b1-identity",
+"w": "identity",
+"ipa": "aɪˈdɛn.tə.ti",
+"pos": "n",
+"lvl": "B1",
+"def": "Who someone is.",
+"ex": "Can you prove your identity?",
+"m": {
+"tr": "kimlik (kim olduğu)",
+"es": "identidad",
+"pt": "identidade",
+"de": "Identität",
+"ru": "личность",
+"uk": "особа (ідентичність)"
+},
+"d": {
+"tr": "Birinin kim olduğu.",
+"es": "Quién es alguien.",
+"pt": "Quem é alguém.",
+"de": "Wer jemand ist.",
+"ru": "То, кто ты есть.",
+"uk": "Те, хто ти є."
+},
+"e": "🪪",
+"c": "personal"
+},
+{
+"id": "b1-idiom",
+"w": "idiom",
+"ipa": "ˈɪd.i.əm",
+"pos": "n",
+"lvl": "B1",
+"def": "A group of words with a special meaning.",
+"ex": "\"It's raining cats and dogs\" is an idiom.",
+"m": {
+"tr": "deyim",
+"es": "modismo",
+"pt": "expressão idiomática",
+"de": "Redewendung",
+"ru": "идиома",
+"uk": "ідіома"
+},
+"d": {
+"tr": "Özel anlamı olan kelime grubu.",
+"es": "Grupo de palabras con sentido especial.",
+"pt": "Grupo de palavras com sentido especial.",
+"de": "Wortgruppe mit besonderer Bedeutung.",
+"ru": "Выражение с особым смыслом.",
+"uk": "Вираз з особливим змістом."
+},
+"e": "💡",
+"c": "communication"
+},
+{
+"id": "b1-idol",
+"w": "idol",
+"ipa": "ˈaɪ.dəl",
+"pos": "n",
+"lvl": "B1",
+"def": "A famous person that many people love.",
+"ex": "He was my childhood idol.",
+"m": {
+"tr": "idol, hayran olunan kişi",
+"es": "ídolo",
+"pt": "ídolo",
+"de": "Idol",
+"ru": "кумир",
+"uk": "кумир"
+},
+"d": {
+"tr": "Birçok kişinin sevdiği ünlü.",
+"es": "Famoso al que muchos admiran.",
+"pt": "Famoso que muitos admiram.",
+"de": "Berühmter, von vielen verehrt.",
+"ru": "Знаменитость, которую обожают.",
+"uk": "Знаменитість, яку обожнюють."
+},
+"e": "⭐",
+"c": "hobbies"
+},
+{
+"id": "b1-ignore",
+"w": "ignore",
+"ipa": "ɪɡˈnɔr",
+"pos": "v",
+"lvl": "B1",
+"def": "To not pay attention to someone or something.",
+"ex": "Just ignore him.",
+"m": {
+"tr": "görmezden gelmek",
+"es": "ignorar",
+"pt": "ignorar",
+"de": "ignorieren",
+"ru": "игнорировать",
+"uk": "ігнорувати"
+},
+"d": {
+"tr": "Bir şeye ya da birine dikkat etmemek.",
+"es": "No prestar atención a algo.",
+"pt": "Não prestar atenção a algo.",
+"de": "Nicht beachten.",
+"ru": "Не обращать внимания.",
+"uk": "Не звертати уваги."
+},
+"e": "🙉",
+"c": "people"
+},
+{
+"id": "b1-imaginary",
+"w": "imaginary",
+"ipa": "ɪˈmædʒ.ə.nɛr.i",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not real; only in your mind.",
+"ex": "My son has an imaginary friend.",
+"m": {
+"tr": "hayali",
+"es": "imaginario",
+"pt": "imaginário",
+"de": "eingebildet, imaginär",
+"ru": "воображаемый",
+"uk": "уявний"
+},
+"d": {
+"tr": "Gerçek değil, sadece zihinde.",
+"es": "No real, solo en la mente.",
+"pt": "Não real, só na mente.",
+"de": "Nur in Gedanken.",
+"ru": "Существующий лишь в уме.",
+"uk": "Що існує лише в уяві."
+},
+"e": "🦄",
+"c": "thinking"
+},
+{
+"id": "b1-imitate",
+"w": "imitate",
+"ipa": "ˈɪm.ə.teɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "To copy how someone speaks or acts.",
+"ex": "He can imitate his teacher's voice.",
+"m": {
+"tr": "taklit etmek",
+"es": "imitar",
+"pt": "imitar",
+"de": "nachahmen",
+"ru": "подражать",
+"uk": "наслідувати"
+},
+"d": {
+"tr": "Birinin konuşmasını ya da davranışını kopyalamak.",
+"es": "Copiar la forma de hablar de alguien.",
+"pt": "Copiar a forma de falar de alguém.",
+"de": "Jemanden nachmachen.",
+"ru": "Копировать манеры кого-то.",
+"uk": "Копіювати манери когось."
+},
+"e": "🦜",
+"c": "people"
+},
+{
+"id": "b1-immediate",
+"w": "immediate",
+"ipa": "ɪˈmi.di.ət",
+"pos": "adj",
+"lvl": "B1",
+"def": "Happening now, with no delay.",
+"ex": "We need an immediate answer.",
+"m": {
+"tr": "acil, anında",
+"es": "inmediato",
+"pt": "imediato",
+"de": "sofortig",
+"ru": "немедленный",
+"uk": "негайний"
+},
+"d": {
+"tr": "Gecikmeden şimdi olan.",
+"es": "Que pasa ya, sin espera.",
+"pt": "Que acontece já, sem espera.",
+"de": "Ohne Verzögerung.",
+"ru": "Происходящий без задержки.",
+"uk": "Що відбувається без затримки."
+},
+"e": "⚡",
+"c": "time"
+},
+{
+"id": "b1-immediately",
+"w": "immediately",
+"ipa": "ɪˈmi.di.ət.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "Now, at once.",
+"ex": "Call me immediately.",
+"m": {
+"tr": "hemen",
+"es": "inmediatamente",
+"pt": "imediatamente",
+"de": "sofort",
+"ru": "немедленно",
+"uk": "негайно"
+},
+"d": {
+"tr": "Hiç beklemeden.",
+"es": "Ahora mismo.",
+"pt": "Agora mesmo.",
+"de": "Auf der Stelle.",
+"ru": "Сию минуту.",
+"uk": "Цієї ж миті."
+},
+"e": "🏃",
+"c": "time"
+},
+{
+"id": "b1-immigrate",
+"w": "immigrate",
+"ipa": "ˈɪm.ə.ɡreɪt",
+"pos": "v",
+"lvl": "B1",
+"def": "To come to live in a new country.",
+"ex": "They immigrated to Canada.",
+"m": {
+"tr": "göç etmek (bir ülkeye)",
+"es": "inmigrar",
+"pt": "imigrar",
+"de": "einwandern",
+"ru": "иммигрировать",
+"uk": "іммігрувати"
+},
+"d": {
+"tr": "Yaşamak için yeni bir ülkeye gelmek.",
+"es": "Llegar a vivir a otro país.",
+"pt": "Vir viver para outro país.",
+"de": "In ein neues Land ziehen.",
+"ru": "Переезжать жить в страну.",
+"uk": "Переїжджати жити в країну."
+},
+"e": "🛂",
+"c": "personal"
+},
+{
+"id": "b1-immigration",
+"w": "immigration",
+"ipa": "ˌɪm.əˈɡreɪ.ʃən",
+"pos": "n",
+"lvl": "B1",
+"def": "Coming to live in a new country, or the passport check at an airport.",
+"ex": "We waited at immigration for an hour.",
+"m": {
+"tr": "göç, pasaport kontrolü",
+"es": "inmigración",
+"pt": "imigração",
+"de": "Einwanderung, Passkontrolle",
+"ru": "иммиграция, паспортный контроль",
+"uk": "імміграція, паспортний контроль"
+},
+"d": {
+"tr": "Yeni ülkeye yerleşme ya da havalimanında pasaport kontrolü.",
+"es": "Llegada a otro país o control de pasaportes.",
+"pt": "Chegada a outro país ou controlo de passaportes.",
+"de": "Einwandern oder Passkontrolle.",
+"ru": "Въезд в страну или контроль паспортов.",
+"uk": "В'їзд у країну або контроль паспортів."
+},
+"e": "🛃",
+"c": "travel"
+},
+{
+"id": "b1-impression",
+"w": "impression",
+"ipa": "ɪmˈprɛʃ.ən",
+"pos": "n",
+"lvl": "B1",
+"def": "The idea or feeling you get about someone.",
+"ex": "She made a good impression.",
+"m": {
+"tr": "izlenim",
+"es": "impresión",
+"pt": "impressão",
+"de": "Eindruck",
+"ru": "впечатление",
+"uk": "враження"
+},
+"d": {
+"tr": "Biri hakkında edindiğin fikir.",
+"es": "Idea que te formas de alguien.",
+"pt": "Ideia que fazes de alguém.",
+"de": "Gefühl, das man von jemandem hat.",
+"ru": "Мнение, сложившееся о ком-то.",
+"uk": "Думка, що склалася про когось."
+},
+"e": "✨",
+"c": "people"
+},
+{
+"id": "b1-impressive",
+"w": "impressive",
+"ipa": "ɪmˈprɛs.ɪv",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very good, making you admire it.",
+"ex": "Your English is impressive.",
+"m": {
+"tr": "etkileyici",
+"es": "impresionante",
+"pt": "impressionante",
+"de": "beeindruckend",
+"ru": "впечатляющий",
+"uk": "вражаючий"
+},
+"d": {
+"tr": "Hayranlık uyandıracak kadar iyi.",
+"es": "Tan bueno que causa admiración.",
+"pt": "Tão bom que causa admiração.",
+"de": "So gut, dass man staunt.",
+"ru": "Вызывающий восхищение.",
+"uk": "Що викликає захоплення."
+},
+"e": "👏",
+"c": "describing"
+},
+{
+"id": "b1-improvement",
+"w": "improvement",
+"ipa": "ɪmˈpruv.mənt",
+"pos": "n",
+"lvl": "B1",
+"def": "A change that makes something better.",
+"ex": "There's a big improvement in your writing.",
+"m": {
+"tr": "gelişme, iyileşme",
+"es": "mejora",
+"pt": "melhoria",
+"de": "Verbesserung",
+"ru": "улучшение",
+"uk": "покращення"
+},
+"d": {
+"tr": "Bir şeyi daha iyi yapan değişiklik.",
+"es": "Cambio que mejora algo.",
+"pt": "Mudança que melhora algo.",
+"de": "Änderung zum Besseren.",
+"ru": "Изменение к лучшему.",
+"uk": "Зміна на краще."
+},
+"e": "📈",
+"c": "goals"
+},
+{
+"id": "b1-incident",
+"w": "incident",
+"ipa": "ˈɪn.sə.dənt",
+"pos": "n",
+"lvl": "B1",
+"def": "Something that happens, often bad.",
+"ex": "The police are looking into the incident.",
+"m": {
+"tr": "olay (genelde kötü)",
+"es": "incidente",
+"pt": "incidente",
+"de": "Vorfall",
+"ru": "происшествие",
+"uk": "інцидент"
+},
+"d": {
+"tr": "Çoğu zaman kötü olan bir olay.",
+"es": "Hecho que ocurre, a menudo malo.",
+"pt": "Acontecimento, muitas vezes mau.",
+"de": "Ereignis, oft schlecht.",
+"ru": "Событие, часто неприятное.",
+"uk": "Подія, часто неприємна."
+},
+"e": "🚨",
+"c": "emergency"
+},
+{
+"id": "b1-including",
+"w": "including",
+"ipa": "ɪnˈklu.dɪŋ",
+"pos": "prep",
+"lvl": "B1",
+"def": "With something as a part.",
+"ex": "Six people came, including me.",
+"m": {
+"tr": "dahil",
+"es": "incluido, incluyendo",
+"pt": "incluindo",
+"de": "einschließlich",
+"ru": "включая",
+"uk": "включно з"
+},
+"d": {
+"tr": "Bir şeyi de içine alarak.",
+"es": "Contando también algo.",
+"pt": "Contando também algo.",
+"de": "Mit eingeschlossen.",
+"ru": "Вместе с чем-то.",
+"uk": "Разом із чимось."
+},
+"e": "➕",
+"c": "describing"
+},
+{
+"id": "b1-income",
+"w": "income",
+"ipa": "ˈɪn.kʌm",
+"pos": "n",
+"lvl": "B1",
+"def": "Money you get from work.",
+"ex": "What is your monthly income?",
+"m": {
+"tr": "gelir",
+"es": "ingresos",
+"pt": "rendimento, renda",
+"de": "Einkommen",
+"ru": "доход",
+"uk": "дохід"
+},
+"d": {
+"tr": "İşten kazandığın para.",
+"es": "Dinero que ganas trabajando.",
+"pt": "Dinheiro que ganhas a trabalhar.",
+"de": "Geld aus Arbeit.",
+"ru": "Деньги, получаемые за труд.",
+"uk": "Гроші, отримувані за працю."
+},
+"e": "💵",
+"c": "bank"
+},
+{
+"id": "b1-inconvenient",
+"w": "inconvenient",
+"ipa": "ˌɪn.kənˈvin.jənt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Causing problems or not suitable.",
+"ex": "Is this an inconvenient time?",
+"m": {
+"tr": "uygunsuz, zahmetli",
+"es": "inconveniente",
+"pt": "inconveniente",
+"de": "ungünstig",
+"ru": "неудобный (некстати)",
+"uk": "незручний (недоречний)"
+},
+"d": {
+"tr": "Sorun çıkaran ya da uygun olmayan.",
+"es": "Que causa molestias.",
+"pt": "Que causa transtorno.",
+"de": "Passt schlecht.",
+"ru": "Доставляющий хлопоты.",
+"uk": "Що завдає клопоту."
+},
+"e": "😕",
+"c": "problems"
+},
+{
+"id": "b1-incorrect",
+"w": "incorrect",
+"ipa": "ˌɪn.kəˈrɛkt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not correct.",
+"ex": "Your answer is incorrect.",
+"m": {
+"tr": "yanlış (hatalı)",
+"es": "incorrecto",
+"pt": "incorreto",
+"de": "falsch (unrichtig)",
+"ru": "неверный",
+"uk": "невірний"
+},
+"d": {
+"tr": "Doğru olmayan.",
+"es": "Que tiene un error.",
+"pt": "Que tem um erro.",
+"de": "Fehlerhaft.",
+"ru": "Содержащий ошибку.",
+"uk": "Що містить помилку."
+},
+"e": "❌",
+"c": "school"
+},
+{
+"id": "b1-increasingly",
+"w": "increasingly",
+"ipa": "ɪnˈkri.sɪŋ.li",
+"pos": "adv",
+"lvl": "B1",
+"def": "More and more.",
+"ex": "It's becoming increasingly hot.",
+"m": {
+"tr": "giderek",
+"es": "cada vez más",
+"pt": "cada vez mais",
+"de": "zunehmend",
+"ru": "всё больше",
+"uk": "дедалі більше"
+},
+"d": {
+"tr": "Gittikçe daha fazla.",
+"es": "Cada vez en mayor medida.",
+"pt": "Cada vez em maior medida.",
+"de": "Immer mehr.",
+"ru": "Чем дальше, тем больше.",
+"uk": "Що далі, то більше."
+},
+"e": "📈",
+"c": "describing"
+},
+{
+"id": "b1-incredible",
+"w": "incredible",
+"ipa": "ɪnˈkrɛd.ə.bəl",
+"pos": "adj",
+"lvl": "B1",
+"def": "Very surprising or very good.",
+"ex": "The view was incredible.",
+"m": {
+"tr": "inanılmaz (olağanüstü)",
+"es": "increíble (asombroso)",
+"pt": "incrível (fantástico)",
+"de": "unglaublich",
+"ru": "невероятный",
+"uk": "неймовірний"
+},
+"d": {
+"tr": "Çok şaşırtıcı ya da çok iyi.",
+"es": "Difícil de creer.",
+"pt": "Difícil de acreditar.",
+"de": "Kaum zu glauben.",
+"ru": "Такой, что трудно поверить.",
+"uk": "Такий, що важко повірити."
+},
+"e": "🤯",
+"c": "describing"
+},
+{
+"id": "b1-incredibly",
+"w": "incredibly",
+"ipa": "ɪnˈkrɛd.ə.bli",
+"pos": "adv",
+"lvl": "B1",
+"def": "Extremely.",
+"ex": "She is incredibly smart.",
+"m": {
+"tr": "inanılmaz derecede",
+"es": "increíblemente",
+"pt": "incrivelmente",
+"de": "unglaublich (Adverb)",
+"ru": "невероятно",
+"uk": "неймовірно"
+},
+"d": {
+"tr": "Son derece.",
+"es": "Muchísimo.",
+"pt": "Muitíssimo.",
+"de": "Außerordentlich.",
+"ru": "Чрезвычайно.",
+"uk": "Надзвичайно."
+},
+"e": "‼️",
+"c": "describing"
+},
+{
+"id": "b1-indirect",
+"w": "indirect",
+"ipa": "ˌɪn.dəˈrɛkt",
+"pos": "adj",
+"lvl": "B1",
+"def": "Not direct.",
+"ex": "He gave an indirect answer.",
+"m": {
+"tr": "dolaylı",
+"es": "indirecto",
+"pt": "indireto",
+"de": "indirekt",
+"ru": "косвенный",
+"uk": "непрямий"
+},
+"d": {
+"tr": "Doğrudan olmayan.",
+"es": "No directo.",
+"pt": "Não direto.",
+"de": "Nicht direkt.",
+"ru": "Не прямой.",
+"uk": "Не прямий."
+},
+"e": "↪️",
+"c": "communication"
+},
+{
+"id": "b1-individual",
+"w": "individual",
+"ipa": "ˌɪn.dəˈvɪdʒ.u.əl",
+"pos": "n",
+"lvl": "B1",
+"def": "One person.",
+"ex": "Every individual is different.",
+"m": {
+"tr": "birey",
+"es": "individuo",
+"pt": "indivíduo",
+"de": "Einzelperson",
+"ru": "личность (человек)",
+"uk": "особистість (людина)"
+},
+"d": {
+"tr": "Tek bir kişi.",
+"es": "Una sola persona.",
+"pt": "Uma só pessoa.",
+"de": "Ein einzelner Mensch.",
+"ru": "Отдельный человек.",
+"uk": "Окрема людина."
+},
+"e": "🧍",
+"c": "people"
+},
+{
+"id": "b1-indoors",
+"w": "indoors",
+"ipa": "ˌɪnˈdɔrz",
+"pos": "adv",
+"lvl": "B1",
+"def": "In or into a building.",
+"ex": "Stay indoors when it's this hot.",
+"m": {
+"tr": "içeride (bina)",
+"es": "dentro de casa",
+"pt": "dentro de casa",
+"de": "drinnen (im Haus)",
+"ru": "в помещении",
+"uk": "у приміщенні"
+},
+"d": {
+"tr": "Bir binanın içinde.",
+"es": "Dentro de un edificio.",
+"pt": "Dentro de um edifício.",
+"de": "Im Gebäude.",
+"ru": "Внутри здания.",
+"uk": "Усередині будівлі."
+},
+"e": "🏠",
+"c": "home"
+},
+{
+"id": "b1-industrial",
+"w": "industrial",
+"ipa": "ɪnˈdʌs.tri.əl",
+"pos": "adj",
+"lvl": "B1",
+"def": "About factories and industry.",
+"ex": "It's an industrial city.",
+"m": {
+"tr": "endüstriyel",
+"es": "industrial",
+"pt": "industrial",
+"de": "industriell",
+"ru": "промышленный",
+"uk": "промисловий"
+},
+"d": {
+"tr": "Fabrika ve sanayiyle ilgili.",
+"es": "Relacionado con las fábricas.",
+"pt": "Relacionado com as fábricas.",
+"de": "Fabriken betreffend.",
+"ru": "Связанный с заводами.",
+"uk": "Пов'язаний із заводами."
+},
+"e": "🏭",
+"c": "work"
+},
+{
+"id": "b1-industry",
+"w": "industry",
+"ipa": "ˈɪn.də.stri",
+"pos": "n",
+"lvl": "B1",
+"def": "Making goods in factories, or one type of business.",
+"ex": "He works in the car industry.",
+"m": {
+"tr": "sanayi, sektör",
+"es": "industria",
+"pt": "indústria",
+"de": "Industrie",
+"ru": "промышленность, отрасль",
+"uk": "промисловість, галузь"
+},
+"d": {
+"tr": "Fabrikada mal üretme ya da bir iş kolu.",
+"es": "Fabricación o un tipo de negocio.",
+"pt": "Fabrico ou um tipo de negócio.",
+"de": "Herstellung oder Branche.",
+"ru": "Производство или отрасль.",
+"uk": "Виробництво або галузь."
+},
+"e": "⚙️",
+"c": "work"
+},
+{
+"id": "b1-infinitive",
+"w": "infinitive",
+"ipa": "ɪnˈfɪn.ə.tɪv",
+"pos": "n",
+"lvl": "B1",
+"def": "The basic form of a verb, like \"to go\".",
+"ex": "\"To eat\" is an infinitive.",
+"m": {
+"tr": "mastar",
+"es": "infinitivo",
+"pt": "infinitivo",
+"de": "Infinitiv",
+"ru": "инфинитив",
+"uk": "інфінітив"
+},
+"d": {
+"tr": "Fiilin temel biçimi, \"to go\" gibi.",
+"es": "Forma básica de un verbo.",
+"pt": "Forma básica de um verbo.",
+"de": "Grundform eines Verbs.",
+"ru": "Начальная форма глагола.",
+"uk": "Початкова форма дієслова."
+},
+"e": "🔤",
+"c": "school"
+},
+{
+"id": "b1-inform",
+"w": "inform",
+"ipa": "ɪnˈfɔrm",
+"pos": "v",
+"lvl": "B1",
+"def": "To tell someone facts.",
+"ex": "Please inform us of any changes.",
+"m": {
+"tr": "bilgilendirmek",
+"es": "informar",
+"pt": "informar",
+"de": "informieren",
+"ru": "информировать",
+"uk": "інформувати"
+},
+"d": {
+"tr": "Birine bilgi vermek.",
+"es": "Dar datos a alguien.",
+"pt": "Dar dados a alguém.",
+"de": "Jemandem Fakten mitteilen.",
+"ru": "Сообщать сведения.",
+"uk": "Повідомляти відомості."
+},
+"e": "ℹ️",
+"c": "communication"
 }
 ]
