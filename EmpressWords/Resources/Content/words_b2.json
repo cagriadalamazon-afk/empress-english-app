@@ -19271,7 +19271,7 @@
 "es": "Acerca de un tema.",
 "pt": "Acerca de um tema.",
 "de": "Zu einem Thema.",
-"ru": "Касаемо темы.",
+"ru": "Касающийся какой-то темы.",
 "uk": "Що торкається теми."
 },
 "e": "📧",
@@ -20135,8 +20135,8 @@
 "es": "Persona sin valor.",
 "pt": "Pessoa sem coragem.",
 "de": "Wer keinen Mut hat.",
-"ru": "Нехрабрый человек.",
-"uk": "Нехоробра людина."
+"ru": "Тот, кому не хватает смелости.",
+"uk": "Той, кому бракує сміливості."
 },
 "e": "🐔",
 "c": "people"
@@ -20297,8 +20297,8 @@
 "es": "Hacer algo nuevo o lo hecho.",
 "pt": "Fazer algo novo ou o feito.",
 "de": "Etwas Neues Geschaffenes.",
-"ru": "Созданное новое.",
-"uk": "Створене нове."
+"ru": "Нечто новое, что кто-то создал.",
+"uk": "Щось нове, що хтось створив."
 },
 "e": "🎨",
 "c": "goals"
