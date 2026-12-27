@@ -173,7 +173,11 @@ struct PictureCardsView: View {
 // MARK: Words from your own photo
 
 struct PhotoWordsView: View {
+    enum Mode: Hashable { case objects, text }
     @EnvironmentObject private var language: LanguageStore
+    @State private var mode: Mode = .objects
+    @State private var text = ""
+    @State private var showTextTranslation = false
     @State private var pickerItem: PhotosPickerItem?
     @State private var image: UIImage?
     @State private var labels: [String] = []
@@ -184,6 +188,14 @@ struct PhotoWordsView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
+                Picker("", selection: $mode) {
+                    Text(language.t("picture.mode.objects")).tag(Mode.objects)
+                    Text(language.t("picture.mode.text")).tag(Mode.text)
+                }
+                .pickerStyle(.segmented)
+                .onChange(of: mode) { _, _ in
+                    if let image { Task { await analyze(image) } }
+                }
                 if let image {
                     Image(uiImage: image).resizable().scaledToFill()
                         .frame(maxWidth: .infinity, maxHeight: 280).clipped()
@@ -191,7 +203,8 @@ struct PhotoWordsView: View {
                 } else {
                     VStack(spacing: 10) {
                         Text("📸").font(.system(size: 90))
-                        Text(language.t("picture.photoHint")).multilineTextAlignment(.center).foregroundStyle(Theme.cream)
+                        Text(language.t(mode == .text ? "picture.textHint" : "picture.photoHint"))
+                            .multilineTextAlignment(.center).foregroundStyle(Theme.cream)
                     }
                     .frame(maxWidth: .infinity).cardStyle()
                 }
@@ -209,11 +222,19 @@ struct PhotoWordsView: View {
                 }
                 if looking {
                     ProgressView(language.t("picture.looking")).tint(Theme.amber).foregroundStyle(Theme.muted)
-                } else if image != nil && labels.isEmpty {
-                    Text(language.t("picture.nothingFound")).foregroundStyle(Theme.muted).multilineTextAlignment(.center)
-                }
-                ForEach(labels, id: \.self) { label in
-                    PhotoLabelRow(label: label) { openWord = $0 }
+                } else if mode == .text {
+                    if image != nil && text.isEmpty {
+                        Text(language.t("picture.noText")).foregroundStyle(Theme.muted).multilineTextAlignment(.center)
+                    } else if !text.isEmpty {
+                        textResult
+                    }
+                } else {
+                    if image != nil && labels.isEmpty {
+                        Text(language.t("picture.nothingFound")).foregroundStyle(Theme.muted).multilineTextAlignment(.center)
+                    }
+                    ForEach(labels, id: \.self) { label in
+                        PhotoLabelRow(label: label) { openWord = $0 }
+                    }
                 }
             }
             .padding(20)
@@ -241,9 +262,53 @@ struct PhotoWordsView: View {
     private func analyze(_ picked: UIImage) async {
         image = picked
         labels = []
+        text = ""
         looking = true
-        labels = await PhotoClassifier.labels(for: picked)
+        if mode == .text {
+            text = await PhotoTextReader.text(in: picked)
+        } else {
+            labels = await PhotoClassifier.labels(for: picked)
+        }
         looking = false
+    }
+
+    /// The text read from the photo, a whole-text translation, and the app's words found in it.
+    private var textResult: some View {
+        let found = PhotoTextReader.appWords(in: text)
+        return VStack(alignment: .leading, spacing: 14) {
+            HStack {
+                Text(language.t("picture.textFound")).font(.headline).foregroundStyle(Theme.cream)
+                Spacer()
+                ListenButtons(text: text)
+            }
+            Text(text).font(.body).foregroundStyle(Theme.cream).textSelection(.enabled)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            Button { showTextTranslation = true } label: {
+                Label(language.t("picture.translateAll"), systemImage: "character.bubble.fill")
+            }
+            .buttonStyle(PrimaryButtonStyle())
+            if !found.isEmpty {
+                Text(language.t("picture.wordsInText")).font(.headline).foregroundStyle(Theme.cream).padding(.top, 4)
+                ForEach(found) { word in
+                    Button { openWord = word } label: {
+                        HStack {
+                            Text(word.w).font(.headline).foregroundStyle(Theme.amber)
+                            Text(word.lvl.rawValue).font(.caption2.weight(.heavy)).foregroundStyle(Theme.muted)
+                            if language.current.hasMeanings {
+                                Text(word.meaning(in: language.current)).font(.subheadline).foregroundStyle(Theme.cream)
+                                    .lineLimit(1)
+                            }
+                            Spacer()
+                            Image(systemName: "chevron.right").font(.caption).foregroundStyle(Theme.muted)
+                        }
+                        .padding(12)
+                        .background(Theme.surface, in: RoundedRectangle(cornerRadius: 14))
+                    }
+                }
+            }
+        }
+        .cardStyle()
+        .modifier(TranslationSheet(isPresented: $showTextTranslation, text: text))
     }
 }
 
@@ -299,6 +364,45 @@ private struct TranslationSheet: ViewModifier {
         #else
         content
         #endif
+    }
+}
+
+/// On-device text recognition (Vision): reads printed or clear handwritten text in a photo.
+enum PhotoTextReader {
+    static func text(in image: UIImage) async -> String {
+        guard let cgImage = image.cgImage else { return "" }
+        let orientation = CGImagePropertyOrientation(image.imageOrientation)
+        return await Task.detached(priority: .userInitiated) {
+            let request = VNRecognizeTextRequest()
+            request.recognitionLevel = .accurate
+            request.usesLanguageCorrection = true
+            request.automaticallyDetectsLanguage = true
+            let handler = VNImageRequestHandler(cgImage: cgImage, orientation: orientation)
+            do { try handler.perform([request]) } catch { return "" }
+            let lines = (request.results ?? []).compactMap { $0.topCandidates(1).first?.string }
+            return lines.joined(separator: "\n").trimmingCharacters(in: .whitespacesAndNewlines)
+        }.value
+    }
+
+    /// Words of the app that appear in the text (simple endings like -s, -es, -ed, -ing are matched too).
+    static func appWords(in text: String, limit: Int = 40) -> [Word] {
+        let byWord = Dictionary(WordBank.all.map { ($0.w.lowercased(), $0) }, uniquingKeysWith: { first, _ in first })
+        var seen = Set<String>()
+        var result: [Word] = []
+        let tokens = text.lowercased().split { !$0.isLetter && $0 != "'" && $0 != "-" }.map(String.init)
+        for token in tokens where token.count > 2 {
+            var forms = [token]
+            for suffix in ["ies", "es", "s", "ed", "ing", "d"] where token.hasSuffix(suffix) {
+                let stem = String(token.dropLast(suffix.count))
+                forms.append(suffix == "ies" ? stem + "y" : stem)
+                if suffix == "ing" || suffix == "ed" { forms.append(stem + "e") }
+            }
+            if let word = forms.lazy.compactMap({ byWord[$0] }).first, seen.insert(word.id).inserted {
+                result.append(word)
+                if result.count == limit { break }
+            }
+        }
+        return result
     }
 }
 
