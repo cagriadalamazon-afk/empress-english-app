@@ -31,7 +31,20 @@ final class ProgressStore: ObservableObject {
 
     @Published var hasOnboarded: Bool { didSet { defaults.set(hasOnboarded, forKey: Key.onboarded) } }
     /// Starting level from the placement test; the Home deck starts here.
-    @Published var level: WordLevel { didSet { defaults.set(level.rawValue, forKey: Key.level) } }
+    @Published var level: WordLevel {
+        didSet {
+            defaults.set(level.rawValue, forKey: Key.level)
+            if level > reachedLevel { reachedLevel = level }
+        }
+    }
+    /// Highest level the learner has earned (placement test, level-up test or first choice).
+    /// Settings can move back down to any level up to this one, but never above it.
+    @Published private(set) var reachedLevel: WordLevel { didSet { defaults.set(reachedLevel.rawValue, forKey: "ee.reachedLevel") } }
+
+    /// Words of a level open only when the learner's level has reached it.
+    func isLevelOpen(_ item: WordLevel) -> Bool { item <= level }
+    /// Levels the learner can study now.
+    var openLevels: [WordLevel] { WordLevel.allCases.filter { $0 <= level } }
     @Published private(set) var savedWords: [String] { didSet { defaults.set(savedWords, forKey: Key.saved) } }
     @Published private(set) var mistakes: [String] { didSet { defaults.set(mistakes, forKey: Key.mistakes) } }
     @Published private(set) var passedStages: Set<Int> { didSet { defaults.set(Array(passedStages), forKey: Key.passed) } }
@@ -62,7 +75,9 @@ final class ProgressStore: ObservableObject {
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
         hasOnboarded = defaults.bool(forKey: Key.onboarded)
-        level = WordLevel(rawValue: defaults.string(forKey: Key.level) ?? "") ?? .a1
+        let storedLevel = WordLevel(rawValue: defaults.string(forKey: Key.level) ?? "") ?? .a1
+        reachedLevel = max(storedLevel, WordLevel(rawValue: defaults.string(forKey: "ee.reachedLevel") ?? "") ?? .a1)
+        level = storedLevel
         savedWords = defaults.stringArray(forKey: Key.saved) ?? []
         mistakes = defaults.stringArray(forKey: Key.mistakes) ?? []
         passedStages = Set((defaults.array(forKey: Key.passed) as? [Int]) ?? [])

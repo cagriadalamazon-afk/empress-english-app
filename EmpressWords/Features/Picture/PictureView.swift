@@ -43,7 +43,7 @@ struct PictureCardsView: View {
     @State private var level: WordLevel = .a1
     /// "All levels": every level at once (Everyday English starts this way).
     @State private var allLevels = false
-    private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... WordLevel.c2 : level...level }
+    private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... progress.level : level...level }
     @State private var index = 0
     @State private var flipped = false
     @State private var didSetUp = false
@@ -87,7 +87,7 @@ struct PictureCardsView: View {
         .onAppear {
             guard !didSetUp else { return }
             didSetUp = true
-            let offered = WordBank.pictureLevels
+            let offered = WordBank.pictureLevels.filter { progress.isLevelOpen($0) }
             level = offered.contains(progress.level) ? progress.level
                 : (WordBank.nearest(to: progress.level, in: offered) ?? .a1)
         }
@@ -103,7 +103,7 @@ struct PictureCardsView: View {
                     .foregroundStyle(allLevels ? Theme.background : Theme.cream)
                     .background(allLevels ? Theme.amber : Theme.surfaceHigh, in: Capsule())
             }
-            ForEach(WordBank.pictureLevels) { item in
+            ForEach(WordBank.pictureLevels.filter { progress.isLevelOpen($0) }) { item in
                 Button {
                     allLevels = false; level = item; index = 0; flipped = false
                 } label: {

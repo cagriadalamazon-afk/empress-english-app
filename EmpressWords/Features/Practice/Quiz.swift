@@ -322,7 +322,8 @@ struct PracticeMapView: View {
 
     @ViewBuilder private func stageRow(_ stage: Stage) -> some View {
         let premiumLocked = stage.number > Stage.freeCount && !store.isPremium(progress)
-        let unlocked = progress.isStageUnlocked(stage)
+        // A stage above the learner's level stays locked until the level-up test is passed.
+        let unlocked = progress.isStageUnlocked(stage) && progress.isLevelOpen(stage.level)
         let passed = progress.passedStages.contains(stage.number)
         let row = HStack(spacing: 16) {
             ZStack {

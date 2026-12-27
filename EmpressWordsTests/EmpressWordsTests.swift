@@ -153,6 +153,19 @@ final class ProgressTests: XCTestCase {
         return ProgressStore(defaults: defaults)
     }
 
+    func testLevelsOpenOnlyUpToLearnerLevel() {
+        let store = makeStore()
+        XCTAssertEqual(store.openLevels, [.a1])
+        XCTAssertFalse(store.isLevelOpen(.a2))
+        store.levelUp(from: .a1)
+        XCTAssertEqual(store.level, .a2)
+        XCTAssertEqual(store.reachedLevel, .a2)
+        XCTAssertTrue(store.isLevelOpen(.a2))
+        store.level = .a1   // going back down keeps the earned level
+        XCTAssertEqual(store.reachedLevel, .a2)
+        XCTAssertFalse(store.isLevelOpen(.b1))
+    }
+
     func testDayStreak() {
         let store = makeStore()
         let calendar = Calendar(identifier: .gregorian)

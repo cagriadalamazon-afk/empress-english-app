@@ -11,7 +11,7 @@ struct HomeView: View {
     @State private var level: WordLevel = .a1
     /// "All levels": every level at once (Everyday English starts this way).
     @State private var allLevels = false
-    private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... WordLevel.c2 : level...level }
+    private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... progress.level : level...level }
     @State private var section: WordSection = .topics
     @State private var category: WordCategory?
     @State private var index = 0
@@ -30,13 +30,13 @@ struct HomeView: View {
                         if category?.section != section { category = nil }
                         allLevels = section != .topics || category != nil
                         // Only levels with enough words are offered; move to the first one if needed.
-                        let offered = WordBank.levels(with: section)
+                        let offered = WordBank.levels(with: section).filter { progress.isLevelOpen($0) }
                         if !offered.contains(level), let first = offered.first { level = first }
                         index = hourIndex ?? 0
                     }
                     .onChange(of: category) { _, _ in
                         // Keep the topic: move to the nearest level it has words for.
-                        let offered = WordBank.levels(with: section, category: category)
+                        let offered = WordBank.levels(with: section, category: category).filter { progress.isLevelOpen($0) }
                         if !allLevels, !offered.contains(level) {
                             if let near = WordBank.nearest(to: level, in: offered) { level = near } else { allLevels = true }
                         }
@@ -83,7 +83,7 @@ struct HomeView: View {
         // After a level-up test (or a change in Settings), show the new level.
         .onChange(of: progress.level) { _, newLevel in
             allLevels = false
-            let offered = WordBank.levels(with: section, category: category)
+            let offered = WordBank.levels(with: section, category: category).filter { progress.isLevelOpen($0) }
             level = offered.contains(newLevel) ? newLevel : (WordBank.nearest(to: newLevel, in: offered) ?? newLevel)
             index = hourIndex ?? 0
         }
@@ -106,7 +106,7 @@ struct HomeView: View {
                     .foregroundStyle(allLevels ? Theme.background : Theme.cream)
                     .background(allLevels ? Theme.amber : Theme.surfaceHigh, in: Capsule())
             }
-            ForEach(WordBank.levels(with: section, category: category)) { item in
+            ForEach(WordBank.levels(with: section, category: category).filter { progress.isLevelOpen($0) }) { item in
                 Button {
                     allLevels = false
                     level = item

@@ -20,7 +20,7 @@ struct SettingsView: View {
                         ForEach(NativeLanguage.allCases) { Text($0.nativeName).tag($0) }
                     }
                     Picker(language.t("settings.level"), selection: $progress.level) {
-                        ForEach(WordLevel.allCases) { Text($0.rawValue).tag($0) }
+                        ForEach(WordLevel.allCases.filter { $0 <= progress.reachedLevel }) { Text($0.rawValue).tag($0) }
                     }
                     Button { showPlacement = true } label: {
                         Label(language.t("settings.retakeTest"), systemImage: "sparkles")

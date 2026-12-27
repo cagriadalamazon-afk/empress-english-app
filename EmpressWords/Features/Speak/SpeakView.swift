@@ -18,7 +18,7 @@ struct SpeakView: View {
 
     /// The chosen level, or the nearest allowed one.
     private var currentLevel: WordLevel {
-        let wanted = level ?? progress.level
+        let wanted = min(level ?? progress.level, progress.level)
         if allowed(wanted) { return wanted }
         return min(max(wanted, FreeTier.levels.lowerBound), FreeTier.levels.upperBound)
     }
@@ -51,7 +51,7 @@ struct SpeakView: View {
 
     private var levelPicker: some View {
         HStack(spacing: 6) {
-            ForEach(WordLevel.allCases) { item in
+            ForEach(progress.openLevels) { item in
                 Button {
                     level = item
                     nextWordIfPlaying()
