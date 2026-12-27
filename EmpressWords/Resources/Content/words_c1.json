@@ -3726,6 +3726,2436 @@
 "c": "college"
 },
 {
+"id": "c1-build-up",
+"w": "build up",
+"ipa": "ˌbɪld ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To increase or develop slowly over time.",
+"ex": "It takes years to build up a business.",
+"m": {
+"tr": "zamanla geliştirmek, biriktirmek",
+"es": "acumular, ir construyendo",
+"pt": "construir aos poucos, acumular",
+"de": "aufbauen",
+"ru": "наращивать, постепенно создавать",
+"uk": "нарощувати, поступово створювати"
+},
+"d": {
+"tr": "Zaman içinde yavaş yavaş artırmak ya da geliştirmek.",
+"es": "Aumentar o desarrollar algo poco a poco.",
+"pt": "Aumentar ou desenvolver algo aos poucos.",
+"de": "Langsam steigern oder entwickeln.",
+"ru": "Постепенно увеличивать или развивать.",
+"uk": "Поступово збільшувати або розвивати."
+},
+"e": "📈",
+"c": "goals"
+},
+{
+"id": "c1-bump-into",
+"w": "bump into",
+"ipa": "ˈbʌmp ˌɪntu",
+"pos": "pv",
+"lvl": "C1",
+"def": "To meet someone you know by chance.",
+"ex": "I often bump into my old teacher at the market.",
+"m": {
+"tr": "tesadüfen karşılaşmak",
+"es": "encontrarse por casualidad con",
+"pt": "esbarrar em, topar com",
+"de": "zufällig treffen",
+"ru": "случайно встретить",
+"uk": "випадково зустріти"
+},
+"d": {
+"tr": "Tanıdığın biriyle tesadüfen karşılaşmak.",
+"es": "Ver por casualidad a alguien que conoces.",
+"pt": "Encontrar por acaso alguém que você conhece.",
+"de": "Jemanden, den man kennt, zufällig treffen.",
+"ru": "Случайно встретить знакомого.",
+"uk": "Випадково зустріти знайомого."
+},
+"e": "😲",
+"c": "people"
+},
+{
+"id": "c1-call-on",
+"w": "call on",
+"ipa": "ˈkɔl ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To formally ask someone to do something.",
+"ex": "The union will call on the government to act.",
+"m": {
+"tr": "çağrıda bulunmak",
+"es": "instar a, pedir a",
+"pt": "apelar a, convocar",
+"de": "auffordern",
+"ru": "призывать",
+"uk": "закликати"
+},
+"d": {
+"tr": "Birinden resmî olarak bir şey yapmasını istemek.",
+"es": "Pedir formalmente a alguien que haga algo.",
+"pt": "Pedir formalmente que alguém faça algo.",
+"de": "Jemanden förmlich auffordern, etwas zu tun.",
+"ru": "Официально просить кого-то что-то сделать.",
+"uk": "Офіційно просити когось щось зробити."
+},
+"e": "📣",
+"c": "communication"
+},
+{
+"id": "c1-catch-on",
+"w": "catch on",
+"ipa": "ˌkætʃ ˈɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To become popular, or to start to understand something.",
+"ex": "The idea didn't catch on.",
+"m": {
+"tr": "tutmak, yaygınlaşmak",
+"es": "ponerse de moda, cuajar",
+"pt": "pegar, virar moda",
+"de": "sich durchsetzen",
+"ru": "приживаться, входить в моду",
+"uk": "приживатися, входити в моду"
+},
+"d": {
+"tr": "Popüler olmak ya da bir şeyi anlamaya başlamak.",
+"es": "Hacerse popular o empezar a entender algo.",
+"pt": "Ficar popular ou começar a entender algo.",
+"de": "Beliebt werden oder etwas zu verstehen beginnen.",
+"ru": "Стать популярным или начать понимать.",
+"uk": "Стати популярним або почати розуміти."
+},
+"e": "🔥",
+"c": "describing"
+},
+{
+"id": "c1-cater-for",
+"w": "cater for",
+"ipa": "ˈkeɪtər fɔr",
+"pos": "pv",
+"lvl": "C1",
+"def": "To provide what a group of people needs.",
+"ex": "The hotel can cater for large groups.",
+"m": {
+"tr": "ihtiyaçlarını karşılamak, hizmet vermek",
+"es": "atender a, ofrecer servicio a",
+"pt": "atender a",
+"de": "ausgerichtet sein auf",
+"ru": "обслуживать, удовлетворять запросы",
+"uk": "обслуговувати, задовольняти потреби"
+},
+"d": {
+"tr": "Bir grubun ihtiyaç duyduğu şeyi sağlamak.",
+"es": "Dar lo que necesita un grupo de personas.",
+"pt": "Oferecer o que um grupo de pessoas precisa.",
+"de": "Liefern, was eine Gruppe braucht.",
+"ru": "Обеспечивать то, что нужно группе людей.",
+"uk": "Забезпечувати те, що потрібно групі людей."
+},
+"e": "🍽️",
+"c": "work"
+},
+{
+"id": "c1-cater-to",
+"w": "cater to",
+"ipa": "ˈkeɪtər tu",
+"pos": "pv",
+"lvl": "C1",
+"def": "To give people exactly what they want, sometimes too much.",
+"ex": "The show caters to teenagers.",
+"m": {
+"tr": "hitap etmek",
+"es": "complacer a, dirigirse a",
+"pt": "agradar a, ser voltado para",
+"de": "bedienen, sich richten an",
+"ru": "потакать, ориентироваться на",
+"uk": "потурати, орієнтуватися на"
+},
+"d": {
+"tr": "İnsanlara tam istediklerini, bazen fazlasıyla vermek.",
+"es": "Dar a la gente justo lo que quiere, a veces demasiado.",
+"pt": "Dar às pessoas exatamente o que querem, às vezes demais.",
+"de": "Leuten genau das geben, was sie wollen, manchmal zu sehr.",
+"ru": "Давать людям ровно то, что они хотят, иногда слишком.",
+"uk": "Давати людям саме те, чого вони хочуть, іноді надто."
+},
+"e": "🎯",
+"c": "work"
+},
+{
+"id": "c1-check-on",
+"w": "check on",
+"ipa": "ˈtʃɛk ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To make sure someone or something is all right.",
+"ex": "Nurses check on patients every hour.",
+"m": {
+"tr": "kontrol etmek, durumuna bakmak",
+"es": "ver cómo está",
+"pt": "dar uma olhada em, checar",
+"de": "nachsehen bei",
+"ru": "проверять, как дела у",
+"uk": "перевіряти, як справи в"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin iyi olduğundan emin olmak.",
+"es": "Comprobar que alguien o algo está bien.",
+"pt": "Ver se alguém ou algo está bem.",
+"de": "Nachsehen, ob mit jemandem oder etwas alles in Ordnung ist.",
+"ru": "Убедиться, что с кем-то или чем-то всё в порядке.",
+"uk": "Переконатися, що з кимось чи чимось усе гаразд."
+},
+"e": "🩺",
+"c": "people"
+},
+{
+"id": "c1-clear-away",
+"w": "clear away",
+"ipa": "ˌklɪr əˈweɪ",
+"pos": "pv",
+"lvl": "C1",
+"def": "To remove things to make a place tidy.",
+"ex": "Please clear away your plates after dinner.",
+"m": {
+"tr": "kaldırmak, toplamak (masa)",
+"es": "recoger, quitar",
+"pt": "tirar (a mesa), recolher",
+"de": "wegräumen",
+"ru": "убирать (со стола)",
+"uk": "прибирати (зі столу)"
+},
+"d": {
+"tr": "Bir yeri düzenlemek için eşyaları kaldırmak.",
+"es": "Quitar cosas para dejar un lugar ordenado.",
+"pt": "Tirar coisas para deixar um lugar arrumado.",
+"de": "Dinge entfernen, um Ordnung zu schaffen.",
+"ru": "Убрать вещи, чтобы навести порядок.",
+"uk": "Прибрати речі, щоб навести лад."
+},
+"e": "🧹",
+"c": "describing"
+},
+{
+"id": "c1-close-off",
+"w": "close off",
+"ipa": "ˌkloʊz ˈɔf",
+"pos": "pv",
+"lvl": "C1",
+"def": "To stop people from entering an area.",
+"ex": "Police will close off the street.",
+"m": {
+"tr": "kapatmak (girişe)",
+"es": "acordonar, cerrar el paso a",
+"pt": "interditar, isolar",
+"de": "absperren",
+"ru": "перекрывать, оцеплять",
+"uk": "перекривати, оточувати"
+},
+"d": {
+"tr": "İnsanların bir alana girmesini engellemek.",
+"es": "Impedir que la gente entre en una zona.",
+"pt": "Impedir que as pessoas entrem em uma área.",
+"de": "Verhindern, dass Menschen einen Bereich betreten.",
+"ru": "Не пускать людей в какую-то зону.",
+"uk": "Не пускати людей у якусь зону."
+},
+"e": "🚧",
+"c": "problems"
+},
+{
+"id": "c1-come-off",
+"w": "come off",
+"ipa": "ˌkʌm ˈɔf",
+"pos": "pv",
+"lvl": "C1",
+"def": "To succeed, or to come away from something it was fixed to.",
+"ex": "I hope our plan will come off.",
+"m": {
+"tr": "başarılı olmak, kopmak",
+"es": "salir bien, desprenderse",
+"pt": "dar certo, soltar-se",
+"de": "klappen, abgehen",
+"ru": "удаваться, отрываться",
+"uk": "вдаватися, відриватися"
+},
+"d": {
+"tr": "Başarılı olmak ya da bağlı olduğu yerden ayrılmak.",
+"es": "Tener éxito o soltarse de donde estaba sujeto.",
+"pt": "Dar certo ou se soltar de onde estava preso.",
+"de": "Gelingen oder sich lösen.",
+"ru": "Удаться или оторваться.",
+"uk": "Вдатися або відірватися."
+},
+"e": "🎉",
+"c": "goals"
+},
+{
+"id": "c1-come-under",
+"w": "come under",
+"ipa": "ˈkʌm ˈʌndər",
+"pos": "pv",
+"lvl": "C1",
+"def": "To experience something such as criticism or pressure.",
+"ex": "The minister will come under pressure to resign.",
+"m": {
+"tr": "maruz kalmak",
+"es": "ser objeto de, sufrir",
+"pt": "sofrer, ser alvo de",
+"de": "geraten unter",
+"ru": "подвергаться",
+"uk": "зазнавати"
+},
+"d": {
+"tr": "Eleştiri ya da baskı gibi bir şey yaşamak.",
+"es": "Vivir algo como críticas o presión.",
+"pt": "Passar por algo como críticas ou pressão.",
+"de": "Etwas wie Kritik oder Druck erleben.",
+"ru": "Испытывать критику, давление и т. п.",
+"uk": "Зазнавати критики, тиску тощо."
+},
+"e": "🎯",
+"c": "problems"
+},
+{
+"id": "c1-come-up-against",
+"w": "come up against",
+"ipa": "ˌkʌm ˌʌp əˈɡɛnst",
+"pos": "pv",
+"lvl": "C1",
+"def": "To have to deal with a difficult problem.",
+"ex": "We may come up against some opposition.",
+"m": {
+"tr": "ile karşı karşıya kalmak",
+"es": "enfrentarse a",
+"pt": "esbarrar em (obstáculo)",
+"de": "stoßen auf",
+"ru": "сталкиваться с",
+"uk": "стикатися з"
+},
+"d": {
+"tr": "Zor bir sorunla uğraşmak zorunda kalmak.",
+"es": "Tener que enfrentarse a un problema difícil.",
+"pt": "Ter que lidar com um problema difícil.",
+"de": "Mit einem schwierigen Problem konfrontiert werden.",
+"ru": "Столкнуться с трудной проблемой.",
+"uk": "Зіткнутися зі складною проблемою."
+},
+"e": "🧗",
+"c": "problems"
+},
+{
+"id": "c1-cover-up",
+"w": "cover up",
+"ipa": "ˌkʌvər ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To hide a mistake or crime so people don't find out.",
+"ex": "They tried to cover up the scandal.",
+"m": {
+"tr": "örtbas etmek",
+"es": "encubrir",
+"pt": "encobrir, abafar",
+"de": "vertuschen",
+"ru": "скрывать, замять",
+"uk": "приховувати, зам'яти"
+},
+"d": {
+"tr": "İnsanlar öğrenmesin diye bir hatayı ya da suçu saklamak.",
+"es": "Esconder un error o delito para que nadie se entere.",
+"pt": "Esconder um erro ou crime para ninguém descobrir.",
+"de": "Einen Fehler oder ein Verbrechen verbergen.",
+"ru": "Скрыть ошибку или преступление.",
+"uk": "Приховати помилку чи злочин."
+},
+"e": "🙈",
+"c": "problems"
+},
+{
+"id": "c1-cut-out",
+"w": "cut out",
+"ipa": "ˌkʌt ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To stop eating or doing something, or to remove something by cutting.",
+"ex": "My doctor told me to cut out sugar.",
+"m": {
+"tr": "bırakmak (yemeyi), kesip çıkarmak",
+"es": "eliminar, dejar de tomar",
+"pt": "cortar (da dieta), recortar",
+"de": "weglassen, ausschneiden",
+"ru": "исключать (из рациона), вырезать",
+"uk": "виключати (з раціону), вирізати"
+},
+"d": {
+"tr": "Bir şeyi yemeyi ya da yapmayı bırakmak veya bir şeyi keserek çıkarmak.",
+"es": "Dejar de comer o hacer algo, o quitar algo cortándolo.",
+"pt": "Parar de comer ou fazer algo, ou tirar algo cortando.",
+"de": "Mit etwas aufhören oder etwas ausschneiden.",
+"ru": "Перестать есть или делать что-то или вырезать.",
+"uk": "Перестати їсти чи робити щось або вирізати."
+},
+"e": "✂️",
+"c": "goals"
+},
+{
+"id": "c1-derive-from",
+"w": "derive from",
+"ipa": "dɪˈraɪv frʌm",
+"pos": "pv",
+"lvl": "C1",
+"def": "To come from something, or to get something from a source.",
+"ex": "Many English words derive from Latin.",
+"m": {
+"tr": "-den türemek",
+"es": "derivar de, proceder de",
+"pt": "derivar de",
+"de": "stammen von",
+"ru": "происходить от",
+"uk": "походити від"
+},
+"d": {
+"tr": "Bir şeyden gelmek ya da bir kaynaktan bir şey almak.",
+"es": "Venir de algo o sacar algo de una fuente.",
+"pt": "Vir de algo ou obter algo de uma fonte.",
+"de": "Von etwas herkommen oder aus einer Quelle gewinnen.",
+"ru": "Происходить от чего-то или получать из источника.",
+"uk": "Походити від чогось або отримувати з джерела."
+},
+"e": "🌱",
+"c": "thinking"
+},
+{
+"id": "c1-dispose-of",
+"w": "dispose of",
+"ipa": "dɪˈspoʊz əv",
+"pos": "pv",
+"lvl": "C1",
+"def": "To get rid of something, especially by throwing it away.",
+"ex": "How should we dispose of old batteries?",
+"m": {
+"tr": "elden çıkarmak, atmak",
+"es": "deshacerse de",
+"pt": "descartar, se desfazer de",
+"de": "entsorgen",
+"ru": "утилизировать, избавляться от",
+"uk": "утилізувати, позбуватися"
+},
+"d": {
+"tr": "Bir şeyden özellikle atarak kurtulmak.",
+"es": "Deshacerse de algo, sobre todo tirándolo.",
+"pt": "Se livrar de algo, sobretudo jogando fora.",
+"de": "Etwas loswerden, besonders durch Wegwerfen.",
+"ru": "Избавиться от чего-то, особенно выбросив.",
+"uk": "Позбутися чогось, особливо викинувши."
+},
+"e": "♻️",
+"c": "problems"
+},
+{
+"id": "c1-do-away-with",
+"w": "do away with",
+"ipa": "ˌdu əˈweɪ wɪð",
+"pos": "pv",
+"lvl": "C1",
+"def": "To get rid of a rule or system.",
+"ex": "The company wants to do away with paper forms.",
+"m": {
+"tr": "kaldırmak, son vermek",
+"es": "eliminar, acabar con",
+"pt": "acabar com, abolir",
+"de": "abschaffen",
+"ru": "отменять, покончить с",
+"uk": "скасовувати, покінчити з"
+},
+"d": {
+"tr": "Bir kuralı ya da sistemi ortadan kaldırmak.",
+"es": "Eliminar una norma o un sistema.",
+"pt": "Acabar com uma regra ou sistema.",
+"de": "Eine Regel oder ein System abschaffen.",
+"ru": "Отменить правило или систему.",
+"uk": "Скасувати правило чи систему."
+},
+"e": "🚮",
+"c": "work"
+},
+{
+"id": "c1-draw-on",
+"w": "draw on",
+"ipa": "ˈdrɔ ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To use your knowledge or experience to help you.",
+"ex": "She can draw on years of experience.",
+"m": {
+"tr": "-den yararlanmak",
+"es": "recurrir a, aprovechar",
+"pt": "recorrer a, se valer de",
+"de": "zurückgreifen auf",
+"ru": "опираться на, черпать из",
+"uk": "спиратися на, черпати з"
+},
+"d": {
+"tr": "Sana yardımcı olması için bilgini ya da deneyimini kullanmak.",
+"es": "Usar tu conocimiento o experiencia para ayudarte.",
+"pt": "Usar seu conhecimento ou experiência para ajudar.",
+"de": "Sein Wissen oder seine Erfahrung nutzen.",
+"ru": "Использовать свои знания или опыт.",
+"uk": "Використовувати свої знання чи досвід."
+},
+"e": "📚",
+"c": "thinking"
+},
+{
+"id": "c1-draw-up",
+"w": "draw up",
+"ipa": "ˌdrɔ ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To prepare a written plan, list or contract.",
+"ex": "The lawyer will draw up the contract.",
+"m": {
+"tr": "hazırlamak (belge), düzenlemek",
+"es": "redactar, elaborar",
+"pt": "redigir, elaborar",
+"de": "aufsetzen, erstellen",
+"ru": "составлять (документ)",
+"uk": "складати (документ)"
+},
+"d": {
+"tr": "Yazılı bir plan, liste ya da sözleşme hazırlamak.",
+"es": "Preparar por escrito un plan, una lista o un contrato.",
+"pt": "Preparar por escrito um plano, uma lista ou um contrato.",
+"de": "Einen schriftlichen Plan, eine Liste oder einen Vertrag erstellen.",
+"ru": "Подготовить письменный план, список или договор.",
+"uk": "Підготувати письмовий план, список чи договір."
+},
+"e": "📃",
+"c": "work"
+},
+{
+"id": "c1-dwell-on",
+"w": "dwell on",
+"ipa": "ˈdwɛl ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To keep thinking about something bad.",
+"ex": "Try not to dwell on the past.",
+"m": {
+"tr": "takılıp kalmak (kötü şeye)",
+"es": "quedarse pensando en (lo malo)",
+"pt": "ficar remoendo",
+"de": "grübeln über",
+"ru": "зацикливаться на",
+"uk": "зациклюватися на"
+},
+"d": {
+"tr": "Kötü bir şeyi düşünmeye devam etmek.",
+"es": "Seguir pensando en algo malo.",
+"pt": "Continuar pensando em algo ruim.",
+"de": "Immer wieder über etwas Schlechtes nachdenken.",
+"ru": "Постоянно думать о плохом.",
+"uk": "Постійно думати про погане."
+},
+"e": "🌧️",
+"c": "thinking"
+},
+{
+"id": "c1-finish-off",
+"w": "finish off",
+"ipa": "ˌfɪnɪʃ ˈɔf",
+"pos": "pv",
+"lvl": "C1",
+"def": "To complete the last part of something, or to eat the last part of food.",
+"ex": "I need to finish off this report.",
+"m": {
+"tr": "bitirmek (son kısmını)",
+"es": "rematar, acabar",
+"pt": "terminar, finalizar",
+"de": "fertig machen, aufessen",
+"ru": "доделывать, доедать",
+"uk": "доробляти, доїдати"
+},
+"d": {
+"tr": "Bir şeyin son kısmını tamamlamak ya da yiyeceğin sonunu yemek.",
+"es": "Terminar la última parte de algo o comerse lo que queda.",
+"pt": "Terminar a última parte de algo ou comer o resto.",
+"de": "Den letzten Teil fertig machen oder aufessen.",
+"ru": "Закончить последнюю часть или доесть.",
+"uk": "Закінчити останню частину або доїсти."
+},
+"e": "🏁",
+"c": "work"
+},
+{
+"id": "c1-fit-in",
+"w": "fit in",
+"ipa": "ˌfɪt ˈɪn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To feel happy and accepted in a group.",
+"ex": "It took me a while to fit in at my new school.",
+"m": {
+"tr": "uyum sağlamak, kaynaşmak",
+"es": "integrarse, encajar",
+"pt": "se enturmar, se adaptar",
+"de": "sich einfügen, dazugehören",
+"ru": "вписаться, прижиться",
+"uk": "вписатися, прижитися"
+},
+"d": {
+"tr": "Bir grupta mutlu ve kabul görmüş hissetmek.",
+"es": "Sentirse feliz y aceptado en un grupo.",
+"pt": "Se sentir feliz e aceito em um grupo.",
+"de": "Sich in einer Gruppe wohl und akzeptiert fühlen.",
+"ru": "Чувствовать себя своим в группе.",
+"uk": "Почуватися своїм у групі."
+},
+"e": "🧩",
+"c": "people"
+},
+{
+"id": "c1-fix-up",
+"w": "fix up",
+"ipa": "ˌfɪks ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To repair or improve a place, or to arrange something.",
+"ex": "They're going to fix up an old farmhouse.",
+"m": {
+"tr": "onarmak, ayarlamak",
+"es": "arreglar, organizar",
+"pt": "reformar, arranjar",
+"de": "herrichten, organisieren",
+"ru": "отремонтировать, устроить",
+"uk": "відремонтувати, влаштувати"
+},
+"d": {
+"tr": "Bir yeri onarmak ya da iyileştirmek veya bir şey ayarlamak.",
+"es": "Reparar o mejorar un sitio, u organizar algo.",
+"pt": "Consertar ou melhorar um lugar, ou arranjar algo.",
+"de": "Einen Ort reparieren oder etwas organisieren.",
+"ru": "Отремонтировать место или что-то устроить.",
+"uk": "Відремонтувати місце або щось влаштувати."
+},
+"e": "🏚️",
+"c": "work"
+},
+{
+"id": "c1-get-through-to",
+"w": "get through to",
+"ipa": "ˌɡɛt ˈθru tu",
+"pos": "pv",
+"lvl": "C1",
+"def": "To make someone understand, or to reach someone by phone.",
+"ex": "I just can't get through to him.",
+"m": {
+"tr": "anlatabilmek, telefonla ulaşmak",
+"es": "hacerse entender, comunicarse con",
+"pt": "fazer entender, conseguir falar com",
+"de": "durchdringen zu, durchkommen zu",
+"ru": "достучаться до, дозвониться",
+"uk": "достукатися до, додзвонитися"
+},
+"d": {
+"tr": "Birine bir şeyi anlatabilmek ya da telefonla ulaşmak.",
+"es": "Lograr que alguien entienda o contactar por teléfono.",
+"pt": "Fazer alguém entender ou conseguir falar por telefone.",
+"de": "Jemanden erreichen, damit er versteht, oder telefonisch.",
+"ru": "Добиться понимания или дозвониться.",
+"uk": "Досягти розуміння або додзвонитися."
+},
+"e": "📞",
+"c": "communication"
+},
+{
+"id": "c1-go-into",
+"w": "go into",
+"ipa": "ˈɡoʊ ˈɪntu",
+"pos": "pv",
+"lvl": "C1",
+"def": "To describe or discuss something in detail.",
+"ex": "I won't go into the details now.",
+"m": {
+"tr": "ayrıntısına girmek",
+"es": "entrar en (detalles)",
+"pt": "entrar em (detalhes)",
+"de": "eingehen auf",
+"ru": "вдаваться в (подробности)",
+"uk": "вдаватися в (подробиці)"
+},
+"d": {
+"tr": "Bir şeyi ayrıntılı olarak anlatmak ya da tartışmak.",
+"es": "Describir o hablar de algo con detalle.",
+"pt": "Descrever ou discutir algo em detalhe.",
+"de": "Etwas ausführlich beschreiben oder besprechen.",
+"ru": "Подробно описывать или обсуждать.",
+"uk": "Докладно описувати або обговорювати."
+},
+"e": "🔎",
+"c": "communication"
+},
+{
+"id": "c1-hold-back",
+"w": "hold back",
+"ipa": "ˌhoʊld ˈbæk",
+"pos": "pv",
+"lvl": "C1",
+"def": "To stop someone or something from moving forward, or to not show your feelings.",
+"ex": "Fear can hold you back.",
+"m": {
+"tr": "engellemek, tutmak",
+"es": "frenar, contener",
+"pt": "segurar, conter",
+"de": "zurückhalten",
+"ru": "сдерживать",
+"uk": "стримувати"
+},
+"d": {
+"tr": "Birinin ya da bir şeyin ilerlemesini engellemek veya duygularını göstermemek.",
+"es": "Impedir que alguien o algo avance, o no mostrar tus sentimientos.",
+"pt": "Impedir que alguém ou algo avance, ou não mostrar seus sentimentos.",
+"de": "Jemanden oder etwas aufhalten oder Gefühle verbergen.",
+"ru": "Мешать продвигаться или не показывать чувств.",
+"uk": "Заважати просуватися або не показувати почуттів."
+},
+"e": "🛑",
+"c": "problems"
+},
+{
+"id": "c1-insist-on",
+"w": "insist on",
+"ipa": "ɪnˈsɪst ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To demand that something happens.",
+"ex": "My father will insist on paying.",
+"m": {
+"tr": "-de ısrar etmek",
+"es": "insistir en",
+"pt": "insistir em",
+"de": "bestehen auf",
+"ru": "настаивать на",
+"uk": "наполягати на"
+},
+"d": {
+"tr": "Bir şeyin olmasını kesinlikle istemek.",
+"es": "Exigir que algo pase.",
+"pt": "Exigir que algo aconteça.",
+"de": "Verlangen, dass etwas geschieht.",
+"ru": "Требовать, чтобы что-то произошло.",
+"uk": "Вимагати, щоб щось відбулося."
+},
+"e": "☝️",
+"c": "communication"
+},
+{
+"id": "c1-keep-from",
+"w": "keep from",
+"ipa": "ˈkip frʌm",
+"pos": "pv",
+"lvl": "C1",
+"def": "To stop someone from doing something, or to not tell someone something.",
+"ex": "Don't keep secrets from me.",
+"m": {
+"tr": "alıkoymak, saklamak",
+"es": "evitar, ocultar",
+"pt": "impedir, esconder de",
+"de": "abhalten von, verheimlichen",
+"ru": "удерживать от, скрывать от",
+"uk": "утримувати від, приховувати від"
+},
+"d": {
+"tr": "Birini bir şey yapmaktan alıkoymak ya da birine bir şeyi söylememek.",
+"es": "Impedir que alguien haga algo, o no contarle algo.",
+"pt": "Impedir alguém de fazer algo, ou não contar algo a alguém.",
+"de": "Jemanden von etwas abhalten oder etwas verheimlichen.",
+"ru": "Удерживать от чего-то или скрывать что-то от кого-то.",
+"uk": "Утримувати від чогось або приховувати щось від когось."
+},
+"e": "🚫",
+"c": "problems"
+},
+{
+"id": "c1-kick-in",
+"w": "kick in",
+"ipa": "ˌkɪk ˈɪn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To start to have an effect.",
+"ex": "The medicine will kick in after twenty minutes.",
+"m": {
+"tr": "etkisini göstermeye başlamak",
+"es": "hacer efecto",
+"pt": "fazer efeito",
+"de": "wirken, einsetzen",
+"ru": "начинать действовать",
+"uk": "починати діяти"
+},
+"d": {
+"tr": "Bir ilacın ya da sistemin işe yaramaya başlaması.",
+"es": "Empezar a tener efecto.",
+"pt": "Começar a ter efeito.",
+"de": "Zu wirken beginnen.",
+"ru": "Начать действовать.",
+"uk": "Почати діяти."
+},
+"e": "⚙️",
+"c": "describing"
+},
+{
+"id": "c1-kick-off",
+"w": "kick off",
+"ipa": "ˌkɪk ˈɔf",
+"pos": "pv",
+"lvl": "C1",
+"def": "To start, especially a meeting or a football match.",
+"ex": "Let's kick off the meeting with some news.",
+"m": {
+"tr": "başlamak, başlatmak",
+"es": "empezar, arrancar",
+"pt": "dar o pontapé inicial",
+"de": "anfangen, anpfeifen",
+"ru": "начинать, стартовать",
+"uk": "починати, стартувати"
+},
+"d": {
+"tr": "Özellikle bir toplantıyı ya da maçı başlatmak.",
+"es": "Empezar, sobre todo una reunión o un partido.",
+"pt": "Começar, sobretudo uma reunião ou partida.",
+"de": "Beginnen, besonders ein Treffen oder Spiel.",
+"ru": "Начинать, особенно встречу или матч.",
+"uk": "Починати, особливо зустріч чи матч."
+},
+"e": "🚀",
+"c": "work"
+},
+{
+"id": "c1-kick-out",
+"w": "kick out",
+"ipa": "ˌkɪk ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To make someone leave a place or group.",
+"ex": "They will kick you out of the club if you're late again.",
+"m": {
+"tr": "kapı dışarı etmek",
+"es": "echar, expulsar",
+"pt": "botar para fora",
+"de": "rausschmeißen",
+"ru": "выгонять",
+"uk": "виганяти"
+},
+"d": {
+"tr": "Birini bir yerden ya da gruptan çıkarmak.",
+"es": "Hacer que alguien se vaya de un lugar o grupo.",
+"pt": "Fazer alguém sair de um lugar ou grupo.",
+"de": "Jemanden aus einem Ort oder einer Gruppe werfen.",
+"ru": "Выгнать кого-то откуда-то.",
+"uk": "Вигнати когось звідкись."
+},
+"e": "👢",
+"c": "problems"
+},
+{
+"id": "c1-lay-out",
+"w": "lay out",
+"ipa": "ˌleɪ ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To arrange things in a planned way, or to explain a plan clearly.",
+"ex": "She will lay out her ideas at the meeting.",
+"m": {
+"tr": "düzenlemek, ortaya koymak",
+"es": "disponer, exponer",
+"pt": "dispor, expor",
+"de": "auslegen, darlegen",
+"ru": "раскладывать, излагать",
+"uk": "розкладати, викладати"
+},
+"d": {
+"tr": "Şeyleri planlı bir şekilde yerleştirmek ya da bir planı açıkça anlatmak.",
+"es": "Colocar cosas de forma planeada o explicar un plan con claridad.",
+"pt": "Arrumar coisas de forma planejada ou explicar um plano com clareza.",
+"de": "Dinge geplant anordnen oder einen Plan klar darlegen.",
+"ru": "Раскладывать по плану или ясно излагать план.",
+"uk": "Розкладати за планом або чітко викладати план."
+},
+"e": "📐",
+"c": "work"
+},
+{
+"id": "c1-lie-ahead",
+"w": "lie ahead",
+"ipa": "ˌlaɪ əˈhɛd",
+"pos": "pv",
+"lvl": "C1",
+"def": "To be going to happen in the future.",
+"ex": "Difficult times lie ahead.",
+"m": {
+"tr": "önünde durmak, beklemek",
+"es": "esperar, quedar por delante",
+"pt": "estar pela frente",
+"de": "bevorstehen",
+"ru": "ждать впереди",
+"uk": "чекати попереду"
+},
+"d": {
+"tr": "Gelecekte olacak olmak.",
+"es": "Ir a pasar en el futuro.",
+"pt": "Estar para acontecer no futuro.",
+"de": "In Zukunft geschehen werden.",
+"ru": "Предстоять в будущем.",
+"uk": "Мати статися в майбутньому."
+},
+"e": "🔮",
+"c": "goals"
+},
+{
+"id": "c1-look-on-as",
+"w": "look on as",
+"ipa": "ˈlʊk ɑn æz",
+"pos": "pv",
+"lvl": "C1",
+"def": "To think of someone or something in a particular way.",
+"ex": "I look on him as a brother.",
+"m": {
+"tr": "olarak görmek",
+"es": "considerar como",
+"pt": "considerar como, ver como",
+"de": "betrachten als",
+"ru": "считать (кем-то)",
+"uk": "вважати (кимось)"
+},
+"d": {
+"tr": "Birini ya da bir şeyi belli bir şekilde düşünmek.",
+"es": "Pensar en alguien o algo de cierta manera.",
+"pt": "Pensar em alguém ou algo de certa forma.",
+"de": "Jemanden oder etwas auf eine bestimmte Weise sehen.",
+"ru": "Воспринимать кого-то или что-то определённым образом.",
+"uk": "Сприймати когось чи щось певним чином."
+},
+"e": "👁️",
+"c": "thinking"
+},
+{
+"id": "c1-mess-around",
+"w": "mess around",
+"ipa": "ˌmɛs əˈraʊnd",
+"pos": "pv",
+"lvl": "C1",
+"def": "To behave in a silly way, or to waste time.",
+"ex": "Don't mess around in class.",
+"m": {
+"tr": "oyalanmak, saçmalamak",
+"es": "hacer el tonto",
+"pt": "ficar de bobeira",
+"de": "herumalbern",
+"ru": "валять дурака",
+"uk": "дуркувати"
+},
+"d": {
+"tr": "Aptalca davranmak ya da zaman kaybetmek.",
+"es": "Comportarse de forma tonta o perder el tiempo.",
+"pt": "Agir de forma boba ou perder tempo.",
+"de": "Sich albern benehmen oder Zeit verschwenden.",
+"ru": "Дурачиться или тратить время впустую.",
+"uk": "Дуркувати або марнувати час."
+},
+"e": "🤪",
+"c": "people"
+},
+{
+"id": "c1-read-up-on",
+"w": "read up on",
+"ipa": "ˌrid ˈʌp ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To read a lot about a subject to learn about it.",
+"ex": "I need to read up on the company before the interview.",
+"m": {
+"tr": "hakkında okuyup bilgi edinmek",
+"es": "documentarse sobre",
+"pt": "ler bastante sobre",
+"de": "sich einlesen in",
+"ru": "почитать о, изучить",
+"uk": "почитати про, вивчити"
+},
+"d": {
+"tr": "Bir konuyu öğrenmek için onun hakkında çok okumak.",
+"es": "Leer mucho sobre un tema para aprenderlo.",
+"pt": "Ler muito sobre um assunto para aprender.",
+"de": "Viel über ein Thema lesen, um es zu lernen.",
+"ru": "Много читать о теме, чтобы её изучить.",
+"uk": "Багато читати про тему, щоб її вивчити."
+},
+"e": "📖",
+"c": "college"
+},
+{
+"id": "c1-relate-to",
+"w": "relate to",
+"ipa": "rɪˈleɪt tu",
+"pos": "pv",
+"lvl": "C1",
+"def": "To understand how someone feels, or to be connected with something.",
+"ex": "Many teenagers can relate to this song.",
+"m": {
+"tr": "kendini bulmak, anlamak",
+"es": "identificarse con, sentirse reflejado en",
+"pt": "se identificar com (sentimento)",
+"de": "nachempfinden",
+"ru": "понимать, находить отклик",
+"uk": "розуміти, відгукуватися"
+},
+"d": {
+"tr": "Birinin nasıl hissettiğini anlamak ya da bir şeyle ilgili olmak.",
+"es": "Entender cómo se siente alguien o estar conectado con algo.",
+"pt": "Entender como alguém se sente ou ter ligação com algo.",
+"de": "Verstehen, wie sich jemand fühlt, oder mit etwas zu tun haben.",
+"ru": "Понимать чувства другого или быть связанным с чем-то.",
+"uk": "Розуміти почуття іншого або бути пов'язаним із чимось."
+},
+"e": "🫶",
+"c": "people"
+},
+{
+"id": "c1-run-down",
+"w": "run down",
+"ipa": "ˌrʌn ˈdaʊn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To criticize someone or something unfairly, or to lose power slowly.",
+"ex": "Don't run down your own work.",
+"m": {
+"tr": "kötülemek, azalmak (pil)",
+"es": "criticar, descargarse",
+"pt": "falar mal de, descarregar",
+"de": "schlechtmachen, sich entladen",
+"ru": "принижать, разряжаться",
+"uk": "принижувати, розряджатися"
+},
+"d": {
+"tr": "Birini ya da bir şeyi haksızca eleştirmek veya enerjisinin yavaşça bitmesi.",
+"es": "Criticar injustamente a alguien o algo, o perder energía poco a poco.",
+"pt": "Criticar alguém ou algo de forma injusta, ou perder energia aos poucos.",
+"de": "Unfair kritisieren oder langsam Energie verlieren.",
+"ru": "Несправедливо критиковать или постепенно терять заряд.",
+"uk": "Несправедливо критикувати або поступово втрачати заряд."
+},
+"e": "👎",
+"c": "communication"
+},
+{
+"id": "c1-run-on",
+"w": "run on",
+"ipa": "ˈrʌn ɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To use a type of fuel or power to work.",
+"ex": "This bus can run on electricity.",
+"m": {
+"tr": "ile çalışmak (yakıt)",
+"es": "funcionar con",
+"pt": "funcionar com, rodar a",
+"de": "laufen mit",
+"ru": "работать на (топливе)",
+"uk": "працювати на (паливі)"
+},
+"d": {
+"tr": "Çalışmak için bir tür yakıt ya da enerji kullanmak.",
+"es": "Usar un tipo de combustible o energía para funcionar.",
+"pt": "Usar um tipo de combustível ou energia para funcionar.",
+"de": "Mit einem bestimmten Treibstoff oder Strom laufen.",
+"ru": "Работать на определённом топливе или энергии.",
+"uk": "Працювати на певному паливі чи енергії."
+},
+"e": "🔋",
+"c": "describing"
+},
+{
+"id": "c1-rush-into",
+"w": "rush into",
+"ipa": "ˈrʌʃ ˈɪntu",
+"pos": "pv",
+"lvl": "C1",
+"def": "To do something too quickly without thinking enough.",
+"ex": "Don't rush into marriage.",
+"m": {
+"tr": "aceleyle girişmek",
+"es": "precipitarse a",
+"pt": "se precipitar em",
+"de": "überstürzen",
+"ru": "бросаться очертя голову в",
+"uk": "кидатися стрімголов у"
+},
+"d": {
+"tr": "Bir şeyi yeterince düşünmeden çok hızlı yapmak.",
+"es": "Hacer algo demasiado rápido sin pensarlo bien.",
+"pt": "Fazer algo rápido demais sem pensar o bastante.",
+"de": "Etwas zu schnell und ohne Nachdenken tun.",
+"ru": "Делать что-то слишком быстро, не подумав.",
+"uk": "Робити щось надто швидко, не подумавши."
+},
+"e": "⚡",
+"c": "thinking"
+},
+{
+"id": "c1-scare-away",
+"w": "scare away",
+"ipa": "ˌskɛr əˈweɪ",
+"pos": "pv",
+"lvl": "C1",
+"def": "To make a person or animal go away because they are afraid.",
+"ex": "Loud noises scare away the birds.",
+"m": {
+"tr": "korkutup kaçırmak",
+"es": "ahuyentar",
+"pt": "espantar",
+"de": "verscheuchen",
+"ru": "отпугивать",
+"uk": "відлякувати"
+},
+"d": {
+"tr": "Bir insanı ya da hayvanı korkutarak uzaklaştırmak.",
+"es": "Hacer que alguien o un animal se vaya por miedo.",
+"pt": "Fazer uma pessoa ou animal ir embora por medo.",
+"de": "Jemanden oder ein Tier durch Angst vertreiben.",
+"ru": "Отпугнуть человека или животное.",
+"uk": "Відлякати людину чи тварину."
+},
+"e": "🐦",
+"c": "problems"
+},
+{
+"id": "c1-set-back",
+"w": "set back",
+"ipa": "ˌsɛt ˈbæk",
+"pos": "pv",
+"lvl": "C1",
+"def": "To delay the progress of something.",
+"ex": "The injury will set back his career.",
+"m": {
+"tr": "geciktirmek, geriletmek",
+"es": "retrasar",
+"pt": "atrasar",
+"de": "zurückwerfen",
+"ru": "отбрасывать назад, задерживать",
+"uk": "відкидати назад, затримувати"
+},
+"d": {
+"tr": "Bir şeyin ilerlemesini geciktirmek.",
+"es": "Retrasar el avance de algo.",
+"pt": "Atrasar o progresso de algo.",
+"de": "Den Fortschritt verzögern.",
+"ru": "Задержать продвижение чего-то.",
+"uk": "Затримати просування чогось."
+},
+"e": "⏪",
+"c": "problems"
+},
+{
+"id": "c1-settle-in",
+"w": "settle in",
+"ipa": "ˌsɛtəl ˈɪn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To start to feel comfortable in a new home or job.",
+"ex": "It will take time to settle in.",
+"m": {
+"tr": "alışmak, yerleşmek",
+"es": "adaptarse, instalarse",
+"pt": "se ambientar",
+"de": "sich einleben",
+"ru": "освоиться",
+"uk": "освоїтися"
+},
+"d": {
+"tr": "Yeni bir evde ya da işte rahat hissetmeye başlamak.",
+"es": "Empezar a sentirse cómodo en una casa o un trabajo nuevos.",
+"pt": "Começar a se sentir à vontade em casa ou trabalho novos.",
+"de": "Sich im neuen Zuhause oder Job wohlfühlen.",
+"ru": "Начать чувствовать себя комфортно на новом месте.",
+"uk": "Почати почуватися комфортно на новому місці."
+},
+"e": "📦",
+"c": "people"
+},
+{
+"id": "c1-shake-up",
+"w": "shake up",
+"ipa": "ˌʃeɪk ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To make big changes to an organization, or to shock someone.",
+"ex": "The new boss wants to shake up the department.",
+"m": {
+"tr": "köklü değişiklik yapmak, sarsmak",
+"es": "reestructurar, sacudir",
+"pt": "reformular, sacudir",
+"de": "umkrempeln",
+"ru": "встряхнуть, провести перестановки",
+"uk": "струсити, провести перестановки"
+},
+"d": {
+"tr": "Bir kurumda büyük değişiklikler yapmak ya da birini şoke etmek.",
+"es": "Hacer grandes cambios en una organización o impactar a alguien.",
+"pt": "Fazer grandes mudanças em uma organização ou chocar alguém.",
+"de": "Eine Organisation stark verändern oder jemanden erschüttern.",
+"ru": "Провести большие перемены или потрясти кого-то.",
+"uk": "Провести великі зміни або приголомшити когось."
+},
+"e": "🌪️",
+"c": "work"
+},
+{
+"id": "c1-stand-up-to",
+"w": "stand up to",
+"ipa": "ˌstænd ˈʌp tu",
+"pos": "pv",
+"lvl": "C1",
+"def": "To refuse to accept bad treatment from someone powerful.",
+"ex": "You must stand up to bullies.",
+"m": {
+"tr": "karşı koymak, kafa tutmak",
+"es": "plantar cara a",
+"pt": "enfrentar",
+"de": "die Stirn bieten",
+"ru": "давать отпор",
+"uk": "давати відсіч"
+},
+"d": {
+"tr": "Güçlü birinin kötü davranışını kabul etmemek.",
+"es": "Negarse a aceptar malos tratos de alguien poderoso.",
+"pt": "Se recusar a aceitar maus-tratos de alguém poderoso.",
+"de": "Schlechte Behandlung durch Mächtige nicht hinnehmen.",
+"ru": "Не позволять сильному плохо обращаться с собой.",
+"uk": "Не дозволяти сильному погано з тобою поводитися."
+},
+"e": "🦁",
+"c": "people"
+},
+{
+"id": "c1-start-out",
+"w": "start out",
+"ipa": "ˌstɑrt ˈaʊt",
+"pos": "pv",
+"lvl": "C1",
+"def": "To begin your life or work in a particular way.",
+"ex": "Many actors start out in theatre.",
+"m": {
+"tr": "işe başlamak, ilk adımı atmak",
+"es": "empezar, comenzar (carrera)",
+"pt": "começar (a carreira)",
+"de": "anfangen, beginnen (Laufbahn)",
+"ru": "начинать (карьеру)",
+"uk": "починати (кар'єру)"
+},
+"d": {
+"tr": "Hayatına ya da işine belli bir şekilde başlamak.",
+"es": "Comenzar tu vida o tu trabajo de cierta manera.",
+"pt": "Começar sua vida ou trabalho de certa forma.",
+"de": "Sein Leben oder seine Arbeit auf bestimmte Weise beginnen.",
+"ru": "Начинать жизнь или работу определённым образом.",
+"uk": "Починати життя чи роботу певним чином."
+},
+"e": "🌱",
+"c": "work"
+},
+{
+"id": "c1-stay-away-from",
+"w": "stay away from",
+"ipa": "ˌsteɪ əˈweɪ frʌm",
+"pos": "pv",
+"lvl": "C1",
+"def": "To not go near someone or something.",
+"ex": "Stay away from that dog.",
+"m": {
+"tr": "-den uzak durmak",
+"es": "alejarse de",
+"pt": "ficar longe de",
+"de": "sich fernhalten von",
+"ru": "держаться подальше от",
+"uk": "триматися подалі від"
+},
+"d": {
+"tr": "Birine ya da bir şeye yaklaşmamak.",
+"es": "No acercarse a alguien o algo.",
+"pt": "Não chegar perto de alguém ou algo.",
+"de": "Sich jemandem oder etwas nicht nähern.",
+"ru": "Не приближаться к кому-то или чему-то.",
+"uk": "Не наближатися до когось чи чогось."
+},
+"e": "🙅",
+"c": "problems"
+},
+{
+"id": "c1-stay-on",
+"w": "stay on",
+"ipa": "ˌsteɪ ˈɑn",
+"pos": "pv",
+"lvl": "C1",
+"def": "To continue to work or study somewhere longer than planned.",
+"ex": "She decided to stay on for another year.",
+"m": {
+"tr": "kalmaya devam etmek",
+"es": "quedarse más tiempo",
+"pt": "ficar mais tempo",
+"de": "bleiben (länger)",
+"ru": "оставаться (дольше)",
+"uk": "залишатися (довше)"
+},
+"d": {
+"tr": "Bir yerde planlanandan daha uzun süre çalışmaya ya da okumaya devam etmek.",
+"es": "Seguir trabajando o estudiando en un sitio más de lo previsto.",
+"pt": "Continuar trabalhando ou estudando num lugar mais do que o previsto.",
+"de": "Länger als geplant irgendwo arbeiten oder studieren.",
+"ru": "Продолжать работать или учиться дольше запланированного.",
+"uk": "Продовжувати працювати чи вчитися довше запланованого."
+},
+"e": "⏳",
+"c": "work"
+},
+{
+"id": "c1-stem-from",
+"w": "stem from",
+"ipa": "ˈstɛm frʌm",
+"pos": "pv",
+"lvl": "C1",
+"def": "To be caused by something.",
+"ex": "His anger seems to stem from fear.",
+"m": {
+"tr": "-den kaynaklanmak",
+"es": "derivarse de, tener su origen en",
+"pt": "originar-se de, decorrer de",
+"de": "herrühren von",
+"ru": "проистекать из, коренится в",
+"uk": "випливати з, корінитися в"
+},
+"d": {
+"tr": "Bir şeyden kaynaklanmak.",
+"es": "Ser causado por algo.",
+"pt": "Ser causado por algo.",
+"de": "Von etwas verursacht werden.",
+"ru": "Быть вызванным чем-то.",
+"uk": "Бути спричиненим чимось."
+},
+"e": "🌿",
+"c": "thinking"
+},
+{
+"id": "c1-store-up",
+"w": "store up",
+"ipa": "ˌstɔr ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To keep feelings or problems that will cause trouble later.",
+"ex": "If you ignore it, you store up problems for later.",
+"m": {
+"tr": "biriktirmek (sorun)",
+"es": "acumular (problemas)",
+"pt": "acumular (problemas)",
+"de": "anstauen",
+"ru": "копить (проблемы)",
+"uk": "накопичувати (проблеми)"
+},
+"d": {
+"tr": "İleride sorun çıkaracak duyguları ya da sorunları biriktirmek.",
+"es": "Acumular sentimientos o problemas que causarán dificultades después.",
+"pt": "Acumular sentimentos ou problemas que vão causar dificuldades depois.",
+"de": "Gefühle oder Probleme anstauen, die später schaden.",
+"ru": "Копить чувства или проблемы, которые позже навредят.",
+"uk": "Накопичувати почуття чи проблеми, які згодом зашкодять."
+},
+"e": "🗄️",
+"c": "problems"
+},
+{
+"id": "c1-take-to",
+"w": "take to",
+"ipa": "ˈteɪk tu",
+"pos": "pv",
+"lvl": "C1",
+"def": "To start to like someone or something.",
+"ex": "The children will soon take to their new teacher.",
+"m": {
+"tr": "ısınmak, sevmek",
+"es": "tomar cariño a",
+"pt": "simpatizar com, pegar gosto por",
+"de": "Gefallen finden an",
+"ru": "проникнуться симпатией к",
+"uk": "перейнятися симпатією до"
+},
+"d": {
+"tr": "Birinden ya da bir şeyden hoşlanmaya başlamak.",
+"es": "Empezar a sentir cariño por alguien o algo.",
+"pt": "Começar a gostar de alguém ou algo.",
+"de": "Anfangen, jemanden oder etwas zu mögen.",
+"ru": "Начать испытывать симпатию к кому-то или чему-то.",
+"uk": "Почати відчувати симпатію до когось чи чогось."
+},
+"e": "💗",
+"c": "people"
+},
+{
+"id": "c1-tear-up",
+"w": "tear up",
+"ipa": "ˌtɛr ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To destroy paper by pulling it into pieces.",
+"ex": "He decided to tear up the letter.",
+"m": {
+"tr": "yırtıp atmak",
+"es": "romper (papel)",
+"pt": "rasgar",
+"de": "zerreißen",
+"ru": "рвать на куски",
+"uk": "рвати на шматки"
+},
+"d": {
+"tr": "Kâğıdı parçalara ayırarak yok etmek.",
+"es": "Destruir un papel rompiéndolo en trozos.",
+"pt": "Destruir um papel rasgando em pedaços.",
+"de": "Papier in Stücke reißen.",
+"ru": "Порвать бумагу на куски.",
+"uk": "Порвати папір на шматки."
+},
+"e": "📃",
+"c": "describing"
+},
+{
+"id": "c1-throw-yourself-into",
+"w": "throw yourself into",
+"ipa": "ˌθroʊ jərˈsɛlf ˈɪntu",
+"pos": "phr",
+"lvl": "C1",
+"def": "To start doing something with a lot of energy.",
+"ex": "After the divorce, she decided to throw herself into her work.",
+"m": {
+"tr": "kendini vermek",
+"es": "volcarse en",
+"pt": "se jogar em, mergulhar em",
+"de": "sich stürzen in",
+"ru": "с головой уйти в",
+"uk": "з головою поринути в"
+},
+"d": {
+"tr": "Bir şeyi büyük bir enerjiyle yapmaya başlamak.",
+"es": "Empezar a hacer algo con mucha energía.",
+"pt": "Começar a fazer algo com muita energia.",
+"de": "Mit viel Energie mit etwas anfangen.",
+"ru": "С большой энергией взяться за что-то.",
+"uk": "З великою енергією взятися за щось."
+},
+"e": "🏊",
+"c": "goals"
+},
+{
+"id": "c1-write-up",
+"w": "write up",
+"ipa": "ˌraɪt ˈʌp",
+"pos": "pv",
+"lvl": "C1",
+"def": "To write a full report from notes.",
+"ex": "I have to write up my research by Friday.",
+"m": {
+"tr": "rapor haline getirmek, yazıya dökmek",
+"es": "redactar (a limpio)",
+"pt": "redigir (relatório)",
+"de": "ausarbeiten",
+"ru": "оформлять (отчёт)",
+"uk": "оформлювати (звіт)"
+},
+"d": {
+"tr": "Notlardan tam bir rapor yazmak.",
+"es": "Escribir un informe completo a partir de notas.",
+"pt": "Escrever um relatório completo a partir de anotações.",
+"de": "Aus Notizen einen vollständigen Bericht schreiben.",
+"ru": "Написать полный отчёт по заметкам.",
+"uk": "Написати повний звіт за нотатками."
+},
+"e": "🖋️",
+"c": "college"
+},
+{
+"id": "c1-a-fine-line",
+"w": "a fine line",
+"ipa": "ə ˌfaɪn ˈlaɪn",
+"pos": "phr",
+"lvl": "C1",
+"def": "A very small difference between two things.",
+"ex": "There's a fine line between confidence and arrogance.",
+"m": {
+"tr": "ince bir çizgi",
+"es": "una línea muy fina",
+"pt": "uma linha tênue",
+"de": "ein schmaler Grat",
+"ru": "тонкая грань",
+"uk": "тонка межа"
+},
+"d": {
+"tr": "İki şey arasındaki çok küçük fark.",
+"es": "Una diferencia muy pequeña entre dos cosas.",
+"pt": "Uma diferença muito pequena entre duas coisas.",
+"de": "Ein sehr kleiner Unterschied zwischen zwei Dingen.",
+"ru": "Очень маленькая разница между двумя вещами.",
+"uk": "Дуже маленька різниця між двома речами."
+},
+"e": "➖",
+"c": "thinking"
+},
+{
+"id": "c1-a-rule-of-thumb",
+"w": "a rule of thumb",
+"ipa": "ə ˌrul əv ˈθʌm",
+"pos": "phr",
+"lvl": "C1",
+"def": "A simple rule based on experience, not exact science.",
+"ex": "As a rule of thumb, drink two litres of water a day.",
+"m": {
+"tr": "pratik bir kural",
+"es": "una regla general",
+"pt": "uma regra prática",
+"de": "eine Faustregel",
+"ru": "эмпирическое правило",
+"uk": "практичне правило"
+},
+"d": {
+"tr": "Bilime değil, deneyime dayanan basit bir kural.",
+"es": "Una regla sencilla basada en la experiencia, no en la ciencia.",
+"pt": "Uma regra simples baseada na experiência, não na ciência.",
+"de": "Eine einfache Regel aus Erfahrung, nicht aus Wissenschaft.",
+"ru": "Простое правило, основанное на опыте, а не на науке.",
+"uk": "Просте правило, що ґрунтується на досвіді, а не на науці."
+},
+"e": "👍",
+"c": "thinking"
+},
+{
+"id": "c1-around-the-clock",
+"w": "around the clock",
+"ipa": "əˌraʊnd ðə ˈklɑk",
+"pos": "phr",
+"lvl": "C1",
+"def": "All day and all night without stopping.",
+"ex": "Doctors worked around the clock.",
+"m": {
+"tr": "gece gündüz, aralıksız",
+"es": "día y noche, las 24 horas",
+"pt": "dia e noite, sem parar",
+"de": "rund um die Uhr",
+"ru": "круглосуточно",
+"uk": "цілодобово"
+},
+"d": {
+"tr": "Durmadan bütün gün ve bütün gece.",
+"es": "Todo el día y toda la noche sin parar.",
+"pt": "O dia todo e a noite toda sem parar.",
+"de": "Den ganzen Tag und die ganze Nacht ohne Pause.",
+"ru": "Весь день и всю ночь без перерыва.",
+"uk": "Увесь день і всю ніч без перерви."
+},
+"e": "🕛",
+"c": "work"
+},
+{
+"id": "c1-at-face-value",
+"w": "at face value",
+"ipa": "ət ˌfeɪs ˈvælju",
+"pos": "phr",
+"lvl": "C1",
+"def": "Accepting something as it seems, without thinking more deeply.",
+"ex": "Don't take his promises at face value.",
+"m": {
+"tr": "göründüğü gibi",
+"es": "al pie de la letra",
+"pt": "ao pé da letra",
+"de": "für bare Münze",
+"ru": "за чистую монету",
+"uk": "за чисту монету"
+},
+"d": {
+"tr": "Bir şeyi daha derin düşünmeden göründüğü gibi kabul etmek.",
+"es": "Aceptar algo tal como parece, sin pensarlo más.",
+"pt": "Aceitar algo como parece, sem pensar mais a fundo.",
+"de": "Etwas so hinnehmen, wie es scheint.",
+"ru": "Принимать что-то как есть, не задумываясь.",
+"uk": "Сприймати щось як є, не замислюючись."
+},
+"e": "🎭",
+"c": "thinking"
+},
+{
+"id": "c1-a-far-cry-from",
+"w": "a far cry from",
+"ipa": "ə ˌfɑr ˈkraɪ frʌm",
+"pos": "phr",
+"lvl": "C1",
+"def": "Very different from something.",
+"ex": "This flat is a far cry from our old house.",
+"m": {
+"tr": "-den çok farklı",
+"es": "muy distinto de",
+"pt": "muito diferente de",
+"de": "weit entfernt von",
+"ru": "далеко не то же, что",
+"uk": "зовсім не те, що"
+},
+"d": {
+"tr": "Bir şeyden çok farklı.",
+"es": "Muy diferente de algo.",
+"pt": "Muito diferente de algo.",
+"de": "Sehr verschieden von etwas.",
+"ru": "Совсем не похоже на что-то.",
+"uk": "Зовсім не схоже на щось."
+},
+"e": "↔️",
+"c": "describing"
+},
+{
+"id": "c1-a-pain-in-the-neck",
+"w": "a pain in the neck",
+"ipa": "ə ˌpeɪn ɪn ðə ˈnɛk",
+"pos": "phr",
+"lvl": "C1",
+"def": "A very annoying person or thing.",
+"ex": "Filling in these forms is a pain in the neck.",
+"m": {
+"tr": "baş belası, can sıkıcı şey",
+"es": "un fastidio, un incordio",
+"pt": "um pé no saco, uma chatice enorme",
+"de": "ein Ärgernis",
+"ru": "сущее наказание",
+"uk": "справжня морока"
+},
+"d": {
+"tr": "Çok sinir bozucu bir kişi ya da şey.",
+"es": "Una persona o cosa muy molesta.",
+"pt": "Uma pessoa ou coisa muito irritante.",
+"de": "Eine sehr lästige Person oder Sache.",
+"ru": "Очень надоедливый человек или вещь.",
+"uk": "Дуже набридлива людина чи річ."
+},
+"e": "😖",
+"c": "people"
+},
+{
+"id": "c1-in-the-public-eye",
+"w": "in the public eye",
+"ipa": "ɪn ðə ˌpʌblɪk ˈaɪ",
+"pos": "phr",
+"lvl": "C1",
+"def": "Famous and often seen on TV or in newspapers.",
+"ex": "Politicians live their lives in the public eye.",
+"m": {
+"tr": "kamuoyunun gözü önünde",
+"es": "en el ojo público",
+"pt": "sob os holofotes",
+"de": "im Rampenlicht",
+"ru": "на виду у публики",
+"uk": "на очах у публіки"
+},
+"d": {
+"tr": "Ünlü ve sık sık televizyonda ya da gazetelerde görülen.",
+"es": "Famoso y que sale a menudo en la tele o la prensa.",
+"pt": "Famoso e visto com frequência na TV ou nos jornais.",
+"de": "Berühmt und oft im Fernsehen oder in Zeitungen.",
+"ru": "Известный и часто появляющийся в СМИ.",
+"uk": "Відомий і часто з'являється в ЗМІ."
+},
+"e": "📸",
+"c": "people"
+},
+{
+"id": "c1-on-the-ball",
+"w": "on the ball",
+"ipa": "ɑn ðə ˈbɔl",
+"pos": "phr",
+"lvl": "C1",
+"def": "Quick to understand and react.",
+"ex": "Our new assistant is really on the ball.",
+"m": {
+"tr": "tetikte, işini bilen",
+"es": "despierto, espabilado",
+"pt": "esperto, ligado",
+"de": "auf Zack",
+"ru": "сообразительный, начеку",
+"uk": "кмітливий, напоготові"
+},
+"d": {
+"tr": "Hızlı anlayan ve tepki veren.",
+"es": "Rápido para entender y reaccionar.",
+"pt": "Rápido para entender e reagir.",
+"de": "Schnell im Verstehen und Reagieren.",
+"ru": "Быстро соображающий и реагирующий.",
+"uk": "Швидко тямить і реагує."
+},
+"e": "⚽",
+"c": "work"
+},
+{
+"id": "c1-down-to-earth",
+"w": "down to earth",
+"ipa": "ˌdaʊn tu ˈɜrθ",
+"pos": "phr",
+"lvl": "C1",
+"def": "Practical, honest and not trying to seem important.",
+"ex": "Despite her fame, she's very down to earth.",
+"m": {
+"tr": "ayakları yere basan, mütevazı",
+"es": "con los pies en la tierra",
+"pt": "pé no chão",
+"de": "bodenständig",
+"ru": "простой, приземлённый",
+"uk": "простий, приземлений"
+},
+"d": {
+"tr": "Pratik, dürüst ve kendini önemli göstermeye çalışmayan.",
+"es": "Práctico, sincero y sin darse importancia.",
+"pt": "Prático, honesto e sem se achar importante.",
+"de": "Praktisch, ehrlich und nicht wichtigtuerisch.",
+"ru": "Практичный, честный и без важности.",
+"uk": "Практичний, чесний і без зверхності."
+},
+"e": "🌍",
+"c": "people"
+},
+{
+"id": "c1-easier-said-than-done",
+"w": "easier said than done",
+"ipa": "ˌiziər ˌsɛd ðən ˈdʌn",
+"pos": "phr",
+"lvl": "C1",
+"def": "Easy to talk about but difficult to do.",
+"ex": "Saving money is easier said than done.",
+"m": {
+"tr": "söylemesi kolay",
+"es": "del dicho al hecho hay mucho trecho",
+"pt": "falar é fácil",
+"de": "leichter gesagt als getan",
+"ru": "легче сказать, чем сделать",
+"uk": "легше сказати, ніж зробити"
+},
+"d": {
+"tr": "Söylemesi kolay ama yapması zor.",
+"es": "Fácil de decir pero difícil de hacer.",
+"pt": "Fácil de falar, mas difícil de fazer.",
+"de": "Leicht zu sagen, aber schwer zu tun.",
+"ru": "Легко сказать, но трудно сделать.",
+"uk": "Легко сказати, але важко зробити."
+},
+"e": "🧗",
+"c": "thinking"
+},
+{
+"id": "c1-face-the-music",
+"w": "face the music",
+"ipa": "ˌfeɪs ðə ˈmjuzɪk",
+"pos": "phr",
+"lvl": "C1",
+"def": "To accept the bad results of something you did.",
+"ex": "He broke the rules, and now he has to face the music.",
+"m": {
+"tr": "sonuçlarına katlanmak",
+"es": "dar la cara, afrontar las consecuencias",
+"pt": "encarar as consequências",
+"de": "die Konsequenzen tragen",
+"ru": "отвечать за последствия",
+"uk": "відповідати за наслідки"
+},
+"d": {
+"tr": "Yaptığın bir şeyin kötü sonuçlarını kabullenmek.",
+"es": "Aceptar las malas consecuencias de algo que hiciste.",
+"pt": "Aceitar as consequências ruins de algo que fez.",
+"de": "Die schlechten Folgen seines Handelns hinnehmen.",
+"ru": "Принять плохие последствия своих поступков.",
+"uk": "Прийняти погані наслідки своїх вчинків."
+},
+"e": "🎶",
+"c": "problems"
+},
+{
+"id": "c1-from-scratch",
+"w": "from scratch",
+"ipa": "frʌm ˈskrætʃ",
+"pos": "phr",
+"lvl": "C1",
+"def": "From the very beginning, with nothing prepared before.",
+"ex": "We built the company from scratch.",
+"m": {
+"tr": "sıfırdan",
+"es": "desde cero",
+"pt": "do zero",
+"de": "von Grund auf",
+"ru": "с нуля",
+"uk": "з нуля"
+},
+"d": {
+"tr": "En baştan, önceden hiçbir şey hazırlanmadan.",
+"es": "Desde el principio, sin nada preparado antes.",
+"pt": "Desde o início, sem nada preparado antes.",
+"de": "Ganz von vorn, ohne Vorbereitung.",
+"ru": "С самого начала, без подготовки.",
+"uk": "З самого початку, без підготовки."
+},
+"e": "🧱",
+"c": "work"
+},
+{
+"id": "c1-gain-ground",
+"w": "gain ground",
+"ipa": "ˌɡeɪn ˈɡraʊnd",
+"pos": "phr",
+"lvl": "C1",
+"def": "To become more popular, successful or accepted.",
+"ex": "Electric cars continue to gain ground.",
+"m": {
+"tr": "yaygınlaşmak, mevzi kazanmak",
+"es": "ganar terreno",
+"pt": "ganhar terreno",
+"de": "an Boden gewinnen",
+"ru": "набирать популярность, завоёвывать позиции",
+"uk": "набирати популярності, завойовувати позиції"
+},
+"d": {
+"tr": "Daha popüler, başarılı ya da kabul görür hale gelmek.",
+"es": "Hacerse más popular, exitoso o aceptado.",
+"pt": "Ficar mais popular, bem-sucedido ou aceito.",
+"de": "Beliebter, erfolgreicher oder anerkannter werden.",
+"ru": "Становиться популярнее, успешнее или признаннее.",
+"uk": "Ставати популярнішим, успішнішим чи визнанішим."
+},
+"e": "📈",
+"c": "goals"
+},
+{
+"id": "c1-get-a-grip",
+"w": "get a grip",
+"ipa": "ˌɡɛt ə ˈɡrɪp",
+"pos": "phr",
+"lvl": "C1",
+"def": "To control your feelings and behave more calmly.",
+"ex": "Get a grip! It's only a spider.",
+"m": {
+"tr": "kendine gelmek, kendini toparlamak",
+"es": "controlarse, calmarse",
+"pt": "se controlar, se recompor",
+"de": "sich zusammenreißen",
+"ru": "взять себя в руки",
+"uk": "опанувати себе"
+},
+"d": {
+"tr": "Duygularını kontrol edip daha sakin davranmak.",
+"es": "Controlar tus emociones y comportarte con más calma.",
+"pt": "Controlar suas emoções e agir com mais calma.",
+"de": "Seine Gefühle kontrollieren und ruhiger werden.",
+"ru": "Взять под контроль чувства и успокоиться.",
+"uk": "Взяти під контроль почуття й заспокоїтися."
+},
+"e": "✊",
+"c": "people"
+},
+{
+"id": "c1-go-hand-in-hand",
+"w": "go hand in hand",
+"ipa": "ˌɡoʊ ˌhænd ɪn ˈhænd",
+"pos": "phr",
+"lvl": "C1",
+"def": "When two things are closely connected.",
+"ex": "Poverty and poor health often go hand in hand.",
+"m": {
+"tr": "el ele gitmek",
+"es": "ir de la mano",
+"pt": "andar de mãos dadas",
+"de": "Hand in Hand gehen",
+"ru": "идти рука об руку",
+"uk": "іти пліч-о-пліч"
+},
+"d": {
+"tr": "İki şeyin birbirine sıkıca bağlı olması.",
+"es": "Estar dos cosas muy relacionadas.",
+"pt": "Duas coisas estarem muito ligadas.",
+"de": "Wenn zwei Dinge eng zusammenhängen.",
+"ru": "Когда две вещи тесно связаны.",
+"uk": "Коли дві речі тісно пов'язані."
+},
+"e": "🤝",
+"c": "thinking"
+},
+{
+"id": "c1-the-best-of-both-worlds",
+"w": "the best of both worlds",
+"ipa": "ðə ˌbɛst əv ˌboʊθ ˈwɜrldz",
+"pos": "phr",
+"lvl": "C1",
+"def": "The advantages of two different things at the same time.",
+"ex": "Working from home gives me the best of both worlds.",
+"m": {
+"tr": "iki tarafın da avantajı",
+"es": "lo mejor de los dos mundos",
+"pt": "o melhor dos dois mundos",
+"de": "das Beste aus beiden Welten",
+"ru": "лучшее из обоих миров",
+"uk": "найкраще з обох світів"
+},
+"d": {
+"tr": "Aynı anda iki farklı şeyin avantajları.",
+"es": "Las ventajas de dos cosas distintas a la vez.",
+"pt": "As vantagens de duas coisas diferentes ao mesmo tempo.",
+"de": "Die Vorteile von zwei Dingen zugleich.",
+"ru": "Преимущества двух разных вещей одновременно.",
+"uk": "Переваги двох різних речей водночас."
+},
+"e": "🌗",
+"c": "describing"
+},
+{
+"id": "c1-in-a-nutshell",
+"w": "in a nutshell",
+"ipa": "ɪn ə ˈnʌtʃɛl",
+"pos": "phr",
+"lvl": "C1",
+"def": "Using very few words.",
+"ex": "In a nutshell, we need more money.",
+"m": {
+"tr": "kısacası",
+"es": "en pocas palabras",
+"pt": "em poucas palavras",
+"de": "kurz gesagt",
+"ru": "в двух словах",
+"uk": "у двох словах"
+},
+"d": {
+"tr": "Çok az kelime kullanarak.",
+"es": "Usando muy pocas palabras.",
+"pt": "Usando pouquíssimas palavras.",
+"de": "Mit sehr wenigen Worten.",
+"ru": "Очень кратко.",
+"uk": "Дуже коротко."
+},
+"e": "🥜",
+"c": "communication"
+},
+{
+"id": "c1-keep-a-low-profile",
+"w": "keep a low profile",
+"ipa": "ˌkip ə ˌloʊ ˈproʊfaɪl",
+"pos": "phr",
+"lvl": "C1",
+"def": "To avoid attracting attention.",
+"ex": "After the scandal, he tried to keep a low profile.",
+"m": {
+"tr": "göze batmamak, sessiz kalmak",
+"es": "pasar desapercibido",
+"pt": "ficar na moita, ser discreto",
+"de": "sich bedeckt halten",
+"ru": "не высовываться",
+"uk": "не висовуватися"
+},
+"d": {
+"tr": "Dikkat çekmekten kaçınmak.",
+"es": "Evitar llamar la atención.",
+"pt": "Evitar chamar a atenção.",
+"de": "Vermeiden, Aufmerksamkeit zu erregen.",
+"ru": "Избегать внимания.",
+"uk": "Уникати уваги."
+},
+"e": "🤫",
+"c": "people"
+},
+{
+"id": "c1-keep-an-eye-out-for",
+"w": "keep an eye out for",
+"ipa": "ˌkip ən ˈaɪ ˌaʊt fɔr",
+"pos": "phr",
+"lvl": "C1",
+"def": "To watch carefully so you notice someone or something.",
+"ex": "Keep an eye out for a cheap flight.",
+"m": {
+"tr": "gözünü dört açmak, kollamak (bir şey için)",
+"es": "estar pendiente de",
+"pt": "ficar atento a",
+"de": "Ausschau halten",
+"ru": "высматривать, быть начеку",
+"uk": "пильнувати, виглядати"
+},
+"d": {
+"tr": "Birini ya da bir şeyi fark etmek için dikkatle bakmak.",
+"es": "Mirar con atención para notar a alguien o algo.",
+"pt": "Prestar atenção para notar alguém ou algo.",
+"de": "Aufmerksam schauen, um jemanden oder etwas zu bemerken.",
+"ru": "Внимательно следить, чтобы заметить что-то.",
+"uk": "Уважно стежити, щоб помітити щось."
+},
+"e": "🔍",
+"c": "people"
+},
+{
+"id": "c1-keep-someone-posted",
+"w": "keep someone posted",
+"ipa": "ˌkip ˌsʌmwʌn ˈpoʊstɪd",
+"pos": "phr",
+"lvl": "C1",
+"def": "To tell someone the latest news about something.",
+"ex": "Keep me posted about the interview.",
+"m": {
+"tr": "haberdar etmek",
+"es": "mantener al tanto",
+"pt": "manter informado",
+"de": "auf dem Laufenden halten",
+"ru": "держать в курсе",
+"uk": "тримати в курсі"
+},
+"d": {
+"tr": "Birine bir konudaki son haberleri vermek.",
+"es": "Contarle a alguien las últimas noticias sobre algo.",
+"pt": "Contar a alguém as últimas notícias sobre algo.",
+"de": "Jemandem die neuesten Infos geben.",
+"ru": "Сообщать кому-то последние новости.",
+"uk": "Повідомляти комусь останні новини."
+},
+"e": "📲",
+"c": "communication"
+},
+{
+"id": "c1-keep-your-cool",
+"w": "keep your cool",
+"ipa": "ˌkip jər ˈkul",
+"pos": "phr",
+"lvl": "C1",
+"def": "To stay calm in a difficult situation.",
+"ex": "She managed to keep her cool during the argument.",
+"m": {
+"tr": "soğukkanlılığını korumak",
+"es": "mantener la calma",
+"pt": "manter a calma",
+"de": "die Ruhe bewahren",
+"ru": "сохранять хладнокровие",
+"uk": "зберігати холоднокровність"
+},
+"d": {
+"tr": "Zor bir durumda sakin kalmak.",
+"es": "Seguir tranquilo en una situación difícil.",
+"pt": "Ficar calmo numa situação difícil.",
+"de": "In einer schwierigen Lage ruhig bleiben.",
+"ru": "Оставаться спокойным в трудной ситуации.",
+"uk": "Залишатися спокійним у складній ситуації."
+},
+"e": "😌",
+"c": "people"
+},
+{
+"id": "c1-know-inside-out",
+"w": "know inside out",
+"ipa": "ˌnoʊ ˌɪnsaɪd ˈaʊt",
+"pos": "phr",
+"lvl": "C1",
+"def": "To know something completely and in detail.",
+"ex": "He knows the city inside out.",
+"m": {
+"tr": "avucunun içi gibi bilmek",
+"es": "conocer como la palma de la mano",
+"pt": "conhecer como a palma da mão",
+"de": "in- und auswendig kennen",
+"ru": "знать как свои пять пальцев",
+"uk": "знати як свої п'ять пальців"
+},
+"d": {
+"tr": "Bir şeyi tamamen ve ayrıntılı bilmek.",
+"es": "Conocer algo por completo y con detalle.",
+"pt": "Conhecer algo completamente e em detalhe.",
+"de": "Etwas ganz genau kennen.",
+"ru": "Знать что-то полностью и в деталях.",
+"uk": "Знати щось повністю й у деталях."
+},
+"e": "🗺️",
+"c": "thinking"
+},
+{
+"id": "c1-lose-your-head",
+"w": "lose your head",
+"ipa": "ˌluz jər ˈhɛd",
+"pos": "phr",
+"lvl": "C1",
+"def": "To stop thinking clearly because you are angry or afraid.",
+"ex": "Don't lose your head – stay calm.",
+"m": {
+"tr": "soğukkanlılığını kaybetmek",
+"es": "perder la cabeza",
+"pt": "perder a cabeça",
+"de": "den Kopf verlieren",
+"ru": "терять голову",
+"uk": "втрачати голову"
+},
+"d": {
+"tr": "Öfke ya da korku yüzünden net düşünememek.",
+"es": "Dejar de pensar con claridad por enfado o miedo.",
+"pt": "Parar de pensar com clareza por raiva ou medo.",
+"de": "Vor Wut oder Angst nicht mehr klar denken.",
+"ru": "Перестать ясно мыслить от гнева или страха.",
+"uk": "Перестати ясно мислити від гніву чи страху."
+},
+"e": "🤯",
+"c": "problems"
+},
+{
+"id": "c1-make-ends-meet",
+"w": "make ends meet",
+"ipa": "ˌmeɪk ˌɛndz ˈmit",
+"pos": "phr",
+"lvl": "C1",
+"def": "To have just enough money to pay for what you need.",
+"ex": "Many families struggle to make ends meet.",
+"m": {
+"tr": "geçinebilmek, iki yakayı bir araya getirmek",
+"es": "llegar a fin de mes",
+"pt": "fechar as contas no fim do mês",
+"de": "über die Runden kommen",
+"ru": "сводить концы с концами",
+"uk": "зводити кінці з кінцями"
+},
+"d": {
+"tr": "İhtiyaçlarını karşılamaya ancak yetecek kadar paraya sahip olmak.",
+"es": "Tener el dinero justo para pagar lo necesario.",
+"pt": "Ter o dinheiro certo para pagar o necessário.",
+"de": "Gerade genug Geld für das Nötigste haben.",
+"ru": "Иметь денег впритык на необходимое.",
+"uk": "Мати грошей упритул на необхідне."
+},
+"e": "💸",
+"c": "problems"
+},
+{
+"id": "c1-new-blood",
+"w": "new blood",
+"ipa": "ˌnu ˈblʌd",
+"pos": "phr",
+"lvl": "C1",
+"def": "New people with new ideas in a group.",
+"ex": "The team needs some new blood.",
+"m": {
+"tr": "taze kan",
+"es": "savia nueva",
+"pt": "sangue novo",
+"de": "frisches Blut",
+"ru": "свежая кровь",
+"uk": "свіжа кров"
+},
+"d": {
+"tr": "Bir gruba yeni fikirlerle gelen yeni kişiler.",
+"es": "Gente nueva con ideas nuevas en un grupo.",
+"pt": "Pessoas novas com ideias novas em um grupo.",
+"de": "Neue Leute mit neuen Ideen in einer Gruppe.",
+"ru": "Новые люди с новыми идеями в коллективе.",
+"uk": "Нові люди з новими ідеями в колективі."
+},
+"e": "🆕",
+"c": "work"
+},
+{
+"id": "c1-off-the-record",
+"w": "off the record",
+"ipa": "ˌɔf ðə ˈrɛkərd",
+"pos": "phr",
+"lvl": "C1",
+"def": "Said privately and not to be reported officially.",
+"ex": "Off the record, I think he'll resign.",
+"m": {
+"tr": "kayıt dışı, aramızda",
+"es": "extraoficialmente",
+"pt": "em off, extraoficialmente",
+"de": "inoffiziell",
+"ru": "не для протокола",
+"uk": "не для запису"
+},
+"d": {
+"tr": "Özel olarak söylenen ve resmî olarak aktarılmaması gereken.",
+"es": "Dicho en privado y que no debe publicarse.",
+"pt": "Dito em particular e que não deve ser divulgado.",
+"de": "Privat gesagt und nicht für die Öffentlichkeit.",
+"ru": "Сказанное неофициально, не для огласки.",
+"uk": "Сказане неофіційно, не для розголосу."
+},
+"e": "🎙️",
+"c": "communication"
+},
+{
+"id": "c1-on-track",
+"w": "on track",
+"ipa": "ɑn ˈtræk",
+"pos": "phr",
+"lvl": "C1",
+"def": "Making progress as planned.",
+"ex": "The project is on track to finish in June.",
+"m": {
+"tr": "yolunda, planlandığı gibi",
+"es": "en buen camino",
+"pt": "no caminho certo",
+"de": "auf Kurs",
+"ru": "по плану, на верном пути",
+"uk": "за планом, на правильному шляху"
+},
+"d": {
+"tr": "Planlandığı gibi ilerleyen.",
+"es": "Avanzando según lo previsto.",
+"pt": "Avançando conforme o planejado.",
+"de": "Wie geplant vorankommend.",
+"ru": "Продвигающийся по плану.",
+"uk": "Що просувається за планом."
+},
+"e": "🛤️",
+"c": "goals"
+},
+{
+"id": "c1-out-of-the-blue",
+"w": "out of the blue",
+"ipa": "ˌaʊt əv ðə ˈblu",
+"pos": "phr",
+"lvl": "C1",
+"def": "Completely unexpectedly.",
+"ex": "She called me out of the blue after ten years.",
+"m": {
+"tr": "hiç beklenmedik bir anda",
+"es": "de repente, sin avisar",
+"pt": "do nada, de repente",
+"de": "aus heiterem Himmel",
+"ru": "как гром среди ясного неба",
+"uk": "як грім серед ясного неба"
+},
+"d": {
+"tr": "Tamamen beklenmedik bir şekilde.",
+"es": "De forma totalmente inesperada.",
+"pt": "De forma totalmente inesperada.",
+"de": "Völlig unerwartet.",
+"ru": "Совершенно неожиданно.",
+"uk": "Цілком несподівано."
+},
+"e": "🌀",
+"c": "describing"
+},
+{
+"id": "c1-put-someone-in-the-picture",
+"w": "put someone in the picture",
+"ipa": "ˌpʊt ˌsʌmwʌn ɪn ðə ˈpɪktʃər",
+"pos": "phr",
+"lvl": "C1",
+"def": "To tell someone what they need to know about a situation.",
+"ex": "Let me put you in the picture before the meeting.",
+"m": {
+"tr": "durumdan haberdar etmek",
+"es": "poner al corriente",
+"pt": "deixar a par",
+"de": "ins Bild setzen",
+"ru": "ввести в курс дела",
+"uk": "ввести в курс справи"
+},
+"d": {
+"tr": "Birine bir durum hakkında bilmesi gerekenleri anlatmak.",
+"es": "Contarle a alguien lo que necesita saber de una situación.",
+"pt": "Contar a alguém o que precisa saber sobre uma situação.",
+"de": "Jemandem sagen, was er über eine Lage wissen muss.",
+"ru": "Рассказать кому-то, что нужно знать о ситуации.",
+"uk": "Розповісти комусь, що треба знати про ситуацію."
+},
+"e": "🖼️",
+"c": "communication"
+},
+{
+"id": "c1-set-the-record-straight",
+"w": "set the record straight",
+"ipa": "ˌsɛt ðə ˌrɛkərd ˈstreɪt",
+"pos": "phr",
+"lvl": "C1",
+"def": "To correct a false story or wrong idea.",
+"ex": "I'd like to set the record straight about what happened.",
+"m": {
+"tr": "yanlışı düzeltmek, gerçeği ortaya koymak",
+"es": "aclarar las cosas",
+"pt": "esclarecer os fatos",
+"de": "etwas richtigstellen",
+"ru": "расставить все точки над «и»",
+"uk": "розставити крапки над «і»"
+},
+"d": {
+"tr": "Yanlış bir hikâyeyi ya da yanlış bir fikri düzeltmek.",
+"es": "Corregir una historia falsa o una idea equivocada.",
+"pt": "Corrigir uma história falsa ou uma ideia errada.",
+"de": "Eine falsche Geschichte oder Vorstellung korrigieren.",
+"ru": "Исправить ложную историю или неверное мнение.",
+"uk": "Виправити неправдиву історію чи хибну думку."
+},
+"e": "📢",
+"c": "communication"
+},
+{
+"id": "c1-take-on-board",
+"w": "take on board",
+"ipa": "ˌteɪk ɑn ˈbɔrd",
+"pos": "phr",
+"lvl": "C1",
+"def": "To understand and accept an idea or suggestion.",
+"ex": "I'll take your comments on board.",
+"m": {
+"tr": "dikkate almak",
+"es": "asumir, hacer suyo",
+"pt": "levar em consideração",
+"de": "berücksichtigen",
+"ru": "принять к сведению",
+"uk": "взяти до уваги"
+},
+"d": {
+"tr": "Bir fikri ya da öneriyi anlayıp kabul etmek.",
+"es": "Entender y aceptar una idea o sugerencia.",
+"pt": "Entender e aceitar uma ideia ou sugestão.",
+"de": "Eine Idee oder einen Vorschlag annehmen.",
+"ru": "Понять и принять идею или предложение.",
+"uk": "Зрозуміти й прийняти ідею чи пропозицію."
+},
+"e": "📥",
+"c": "thinking"
+},
+{
+"id": "c1-the-easy-way-out",
+"w": "the easy way out",
+"ipa": "ði ˌizi weɪ ˈaʊt",
+"pos": "phr",
+"lvl": "C1",
+"def": "The simplest way to escape a difficult situation, often not the best one.",
+"ex": "Quitting would be the easy way out.",
+"m": {
+"tr": "kolay yol, kestirme çözüm",
+"es": "la salida fácil",
+"pt": "o caminho mais fácil",
+"de": "der bequeme Ausweg",
+"ru": "лёгкий путь",
+"uk": "найлегший вихід"
+},
+"d": {
+"tr": "Zor bir durumdan kurtulmanın en basit, ama çoğu zaman en iyi olmayan yolu.",
+"es": "La forma más sencilla de salir de una situación difícil, no siempre la mejor.",
+"pt": "O jeito mais simples de sair de uma situação difícil, nem sempre o melhor.",
+"de": "Der einfachste, oft nicht beste Ausweg.",
+"ru": "Самый простой, но не всегда лучший выход.",
+"uk": "Найпростіший, але не завжди найкращий вихід."
+},
+"e": "🚪",
+"c": "problems"
+},
+{
+"id": "c1-the-last-straw",
+"w": "the last straw",
+"ipa": "ðə ˌlæst ˈstrɔ",
+"pos": "phr",
+"lvl": "C1",
+"def": "The final problem that makes you lose patience.",
+"ex": "When he forgot my birthday, that was the last straw.",
+"m": {
+"tr": "bardağı taşıran son damla",
+"es": "la gota que colma el vaso",
+"pt": "a gota d'água",
+"de": "der Tropfen, der das Fass zum Überlaufen bringt",
+"ru": "последняя капля",
+"uk": "остання крапля"
+},
+"d": {
+"tr": "Sabrını taşıran son sorun.",
+"es": "El último problema que te hace perder la paciencia.",
+"pt": "O último problema que faz perder a paciência.",
+"de": "Das letzte Problem, das die Geduld sprengt.",
+"ru": "Последняя проблема, после которой лопается терпение.",
+"uk": "Остання проблема, після якої уривається терпець."
+},
+"e": "🐫",
+"c": "problems"
+},
+{
+"id": "c1-to-cut-a-long-story-short",
+"w": "to cut a long story short",
+"ipa": "tu ˌkʌt ə ˌlɔŋ ˈstɔri ʃɔrt",
+"pos": "phr",
+"lvl": "C1",
+"def": "Used when you tell only the main facts.",
+"ex": "To cut a long story short, we missed the flight.",
+"m": {
+"tr": "uzun lafın kısası",
+"es": "en resumidas cuentas",
+"pt": "resumindo a história",
+"de": "um es kurz zu machen",
+"ru": "короче говоря",
+"uk": "коротше кажучи"
+},
+"d": {
+"tr": "Sadece ana olayları anlatırken kullanılır.",
+"es": "Se usa para contar solo lo principal.",
+"pt": "Usado para contar só o principal.",
+"de": "Wenn man nur das Wichtigste erzählt.",
+"ru": "Используется, чтобы рассказать только главное.",
+"uk": "Вживається, щоб розповісти лише головне."
+},
+"e": "✂️",
+"c": "communication"
+},
+{
+"id": "c1-turn-a-blind-eye",
+"w": "turn a blind eye",
+"ipa": "ˌtɜrn ə ˌblaɪnd ˈaɪ",
+"pos": "phr",
+"lvl": "C1",
+"def": "To pretend not to notice something wrong.",
+"ex": "The manager will turn a blind eye to small mistakes.",
+"m": {
+"tr": "göz yummak",
+"es": "hacer la vista gorda",
+"pt": "fazer vista grossa",
+"de": "ein Auge zudrücken",
+"ru": "закрывать глаза на",
+"uk": "закривати очі на"
+},
+"d": {
+"tr": "Yanlış bir şeyi fark etmemiş gibi yapmak.",
+"es": "Fingir no ver algo que está mal.",
+"pt": "Fingir não ver algo errado.",
+"de": "So tun, als bemerke man etwas Falsches nicht.",
+"ru": "Делать вид, что не замечаешь плохого.",
+"uk": "Удавати, що не помічаєш поганого."
+},
+"e": "🙈",
+"c": "problems"
+},
+{
+"id": "c1-with-flying-colours",
+"w": "with flying colours",
+"ipa": "wɪð ˌflaɪɪŋ ˈkʌlərz",
+"pos": "phr",
+"lvl": "C1",
+"def": "With great success, often with a very high mark.",
+"ex": "She passed the exam with flying colours.",
+"m": {
+"tr": "başarıyla, parlak bir şekilde",
+"es": "con matrícula de honor, con éxito rotundo",
+"pt": "com louvor",
+"de": "mit Bravour",
+"ru": "блестяще, с отличием",
+"uk": "блискуче, з відзнакою"
+},
+"d": {
+"tr": "Büyük bir başarıyla, çoğu zaman çok yüksek bir notla.",
+"es": "Con mucho éxito, a menudo con una nota muy alta.",
+"pt": "Com grande sucesso, muitas vezes com nota muito alta.",
+"de": "Mit großem Erfolg, oft mit sehr guter Note.",
+"ru": "С большим успехом, часто с очень высокой оценкой.",
+"uk": "З великим успіхом, часто з дуже високою оцінкою."
+},
+"e": "🏅",
+"c": "college"
+},
+{
 "id": "c1-thesis",
 "w": "thesis",
 "ipa": "ˈθi.sɪs",

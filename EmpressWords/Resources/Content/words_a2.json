@@ -10551,6 +10551,114 @@
 "c": "onlineSafety"
 },
 {
+"id": "a2-come-from",
+"w": "come from",
+"ipa": "ˌkʌm ˈfrʌm",
+"pos": "pv",
+"lvl": "A2",
+"def": "To be born in a place or live there.",
+"ex": "Where do you come from?",
+"m": {
+"tr": "-den gelmek, -li olmak",
+"es": "ser de, venir de",
+"pt": "ser de, vir de",
+"de": "kommen aus",
+"ru": "быть родом из",
+"uk": "бути родом з"
+},
+"d": {
+"tr": "Bir yerde doğmuş olmak ya da oralı olmak.",
+"es": "Haber nacido en un lugar o ser de allí.",
+"pt": "Ter nascido em um lugar ou ser de lá.",
+"de": "An einem Ort geboren sein oder dort herkommen.",
+"ru": "Родиться в каком-то месте или жить там.",
+"uk": "Народитися в якомусь місці або бути звідти."
+},
+"e": "🌍",
+"c": "personal"
+},
+{
+"id": "a2-bring-back",
+"w": "bring back",
+"ipa": "ˌbrɪŋ ˈbæk",
+"pos": "pv",
+"lvl": "A2",
+"def": "To return something, or to come back with something.",
+"ex": "Can you bring back my book tomorrow?",
+"m": {
+"tr": "geri getirmek",
+"es": "devolver, traer de vuelta",
+"pt": "trazer de volta",
+"de": "zurückbringen",
+"ru": "приносить обратно",
+"uk": "приносити назад"
+},
+"d": {
+"tr": "Bir şeyi geri vermek ya da dönerken bir şey getirmek.",
+"es": "Devolver algo o volver con algo.",
+"pt": "Devolver algo ou voltar com algo.",
+"de": "Etwas zurückgeben oder mit etwas zurückkommen.",
+"ru": "Вернуть вещь или привезти что-то с собой.",
+"uk": "Повернути річ або привезти щось із собою."
+},
+"e": "↩️",
+"c": "everyday"
+},
+{
+"id": "a2-come-round",
+"w": "come round",
+"ipa": "ˌkʌm ˈraʊnd",
+"pos": "pv",
+"lvl": "A2",
+"def": "To visit someone at their home.",
+"ex": "Come round for dinner on Saturday.",
+"m": {
+"tr": "uğramak, ziyarete gelmek",
+"es": "pasarse (por casa)",
+"pt": "dar uma passada",
+"de": "vorbeikommen",
+"ru": "заходить в гости",
+"uk": "заходити в гості"
+},
+"d": {
+"tr": "Birinin evine ziyarete gitmek.",
+"es": "Visitar a alguien en su casa.",
+"pt": "Visitar alguém na casa dela.",
+"de": "Jemanden zu Hause besuchen.",
+"ru": "Навестить кого-то дома.",
+"uk": "Відвідати когось удома."
+},
+"e": "🏠",
+"c": "family"
+},
+{
+"id": "a2-go-in",
+"w": "go in",
+"ipa": "ˌɡoʊ ˈɪn",
+"pos": "pv",
+"lvl": "A2",
+"def": "To enter a room or building.",
+"ex": "It's cold, let's go in.",
+"m": {
+"tr": "içeri girmek",
+"es": "entrar",
+"pt": "entrar",
+"de": "hineingehen",
+"ru": "входить, заходить внутрь",
+"uk": "заходити всередину"
+},
+"d": {
+"tr": "Bir odaya ya da binaya girmek.",
+"es": "Pasar al interior de un sitio.",
+"pt": "Passar para dentro de um lugar.",
+"de": "In einen Raum oder ein Gebäude gehen.",
+"ru": "Войти в комнату или здание.",
+"uk": "Увійти до кімнати чи будинку."
+},
+"e": "🚪",
+"c": "home"
+},
+{
 "id": "a2-deer",
 "w": "deer",
 "ipa": "dɪr",
