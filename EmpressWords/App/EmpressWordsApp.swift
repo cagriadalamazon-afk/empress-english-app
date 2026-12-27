@@ -73,7 +73,7 @@ struct MainTabView: View {
                 .tabItem { Label(language.t("tab.practice"), systemImage: "book.fill") }
                 .tag(AppRouter.Tab.practice)
             NavigationStack { PictureView() }
-                .tabItem { Label(language.t("tab.picture"), systemImage: "photo.fill") }
+                .tabItem { Label(language.t("tab.picture"), systemImage: "camera.fill") }
                 .tag(AppRouter.Tab.picture)
             NavigationStack { WidgetsGuideView() }
                 .tabItem { Label(language.t("tab.widgets"), systemImage: "square.grid.2x2.fill") }

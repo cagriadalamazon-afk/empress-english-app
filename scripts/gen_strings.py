@@ -304,7 +304,7 @@ S = {
 "topic.change": ("Change", "Değiştir", "Cambiar", "Mudar", "Ändern", "Сменить", "Змінити"),
 "topic.choose": ("Choose a topic", "Konu seç", "Elige un tema", "Escolha um tema", "Thema wählen", "Выбери тему", "Обери тему"),
 "topic.words": ("%d words", "%d kelime", "%d palabras", "%d palavras", "%d Wörter", "Слов: %d", "Слів: %d"),
-"tab.picture": ("Pictures", "Resim", "Imágenes", "Imagens", "Bilder", "Картинки", "Картинки"),
+"tab.picture": ("Camera", "Kamera", "Cámara", "Câmera", "Kamera", "Камера", "Камера"),
 "picture.cards": ("Picture cards", "Resimli kartlar", "Tarjetas", "Cartões", "Bildkarten", "Карточки", "Картки"),
 "picture.photo": ("From a photo", "Fotoğraftan", "Desde una foto", "De uma foto", "Aus einem Foto", "По фото", "З фото"),
 "picture.tapToFlip": ("Tap to flip the card", "Kartı çevirmek için dokun", "Toca para girar la tarjeta", "Toque para virar o cartão", "Tippen zum Umdrehen", "Нажми, чтобы перевернуть", "Натисни, щоб перевернути"),

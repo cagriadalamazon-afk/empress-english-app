@@ -5,30 +5,18 @@ import Vision
 import Translation
 #endif
 
-/// "Resim" tab: emoji picture cards, and English words for things in the user's own photos.
+/// Camera tab: English words for things in the user's own photos.
 struct PictureView: View {
     @EnvironmentObject private var language: LanguageStore
-    private enum Mode: Hashable { case cards, photo }
-    @State private var mode: Mode = .cards
 
     var body: some View {
-        VStack(spacing: 14) {
-            Picker("", selection: $mode) {
-                Text(language.t("picture.cards")).tag(Mode.cards)
-                Text(language.t("picture.photo")).tag(Mode.photo)
-            }
-            .pickerStyle(.segmented)
-            .padding(.horizontal, 20)
+        // Point the camera at something (or pick a photo) and see the English words for it.
+        PhotoWordsView()
             .padding(.top, 8)
-            switch mode {
-            case .cards: PictureCardsView()
-            case .photo: PhotoWordsView()
-            }
-        }
-        .screenBackground()
-        .navigationTitle(language.t("tab.picture"))
-        .navigationBarTitleDisplayMode(.inline)
-        .appToolbar()
+            .screenBackground()
+            .navigationTitle(language.t("tab.picture"))
+            .navigationBarTitleDisplayMode(.inline)
+            .appToolbar()
     }
 }
 
