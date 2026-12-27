@@ -5550,25 +5550,25 @@
 "ipa": "rɪˈvaɪz",
 "pos": "v",
 "lvl": "B1",
-"def": "To study again what you learned before an exam.",
-"ex": "I need to revise for my test.",
+"def": "To change something to make it better or more correct. In British English, also: to study again before an exam.",
+"ex": "We need to revise our plans after the meeting.",
 "m": {
-"tr": "sınava tekrar çalışmak",
-"es": "repasar",
-"pt": "revisar a matéria",
-"de": "wiederholen (lernen)",
-"ru": "повторять материал",
-"uk": "повторювати матеріал"
+"tr": "revize etmek, gözden geçirip değiştirmek",
+"es": "revisar, modificar",
+"pt": "revisar, reformular",
+"de": "überarbeiten",
+"ru": "пересматривать, изменять",
+"uk": "переглядати, змінювати"
 },
 "d": {
-"tr": "Sınavdan önce öğrendiklerini yeniden çalışmak.",
-"es": "Estudiar otra vez lo aprendido antes de un examen.",
-"pt": "Estudar de novo o que aprendeu antes de uma prova.",
-"de": "Vor einer Prüfung das Gelernte wiederholen.",
-"ru": "Повторять выученное перед экзаменом.",
-"uk": "Повторювати вивчене перед іспитом."
+"tr": "Bir şeyi daha iyi ya da daha doğru yapmak için değiştirmek. İngiliz İngilizcesinde ayrıca: sınavdan önce tekrar çalışmak.",
+"es": "Cambiar algo para mejorarlo o corregirlo. En inglés británico, también: repasar antes de un examen.",
+"pt": "Mudar algo para melhorar ou corrigir. No inglês britânico, também: revisar a matéria antes de uma prova.",
+"de": "Etwas ändern, um es besser oder richtiger zu machen. Im britischen Englisch auch: vor einer Prüfung lernen.",
+"ru": "Изменить что-то, чтобы стало лучше или точнее. В британском английском также: повторять материал перед экзаменом.",
+"uk": "Змінити щось, щоб стало краще або точніше. У британській англійській також: повторювати матеріал перед іспитом."
 },
-"e": "📖",
+"e": "✏️",
 "c": "school"
 },
 {
