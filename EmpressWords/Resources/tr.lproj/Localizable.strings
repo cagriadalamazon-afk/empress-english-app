@@ -129,6 +129,12 @@
 "onb.welcome.choose" = "Seviyemi kendim seçeceğim";
 "onb.welcome.start" = "Seviyemi bul";
 "onb.welcome.title" = "Empress English'e hoş geldin";
+"pairs.again" = "Tekrar dene";
+"pairs.compare" = "Farkı duymak için bir kelimeye dokun";
+"pairs.intro" = "İki ses seç. Bir kelime duyacaksın, hangisi olduğunu seç.";
+"pairs.missed" = "Bu çiftleri çalış";
+"pairs.subtitle" = "Kulağını eğit: ship mi, sheep mi?";
+"pairs.title" = "Benzer sesler";
 "paywall.best" = "En iyi fiyat";
 "paywall.billing" = "Aboneliğin başlar";
 "paywall.continue" = "Devam et";

@@ -129,6 +129,12 @@
 "onb.welcome.choose" = "Vou escolher meu nível";
 "onb.welcome.start" = "Descobrir meu nível";
 "onb.welcome.title" = "Boas-vindas ao Empress English";
+"pairs.again" = "Tentar de novo";
+"pairs.compare" = "Toque numa palavra para ouvir a diferença";
+"pairs.intro" = "Escolha dois sons. Você vai ouvir uma palavra e escolher qual era.";
+"pairs.missed" = "Pratique estes pares";
+"pairs.subtitle" = "Treine o ouvido: ship ou sheep?";
+"pairs.title" = "Sons parecidos";
 "paywall.best" = "Melhor preço";
 "paywall.billing" = "Sua assinatura começa";
 "paywall.continue" = "Continuar";

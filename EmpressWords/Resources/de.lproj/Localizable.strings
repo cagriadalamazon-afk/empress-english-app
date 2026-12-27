@@ -129,6 +129,12 @@
 "onb.welcome.choose" = "Ich wähle mein Niveau selbst";
 "onb.welcome.start" = "Mein Niveau finden";
 "onb.welcome.title" = "Willkommen bei Empress English";
+"pairs.again" = "Nochmal versuchen";
+"pairs.compare" = "Tippe auf ein Wort, um den Unterschied zu hören";
+"pairs.intro" = "Wähle zwei Laute. Du hörst ein Wort und wählst, welches es war.";
+"pairs.missed" = "Übe diese Paare";
+"pairs.subtitle" = "Trainiere dein Gehör: ship oder sheep?";
+"pairs.title" = "Ähnliche Laute";
 "paywall.best" = "Bester Preis";
 "paywall.billing" = "Dein Abo beginnt";
 "paywall.continue" = "Weiter";

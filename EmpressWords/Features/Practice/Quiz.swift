@@ -258,6 +258,7 @@ struct PracticeMapView: View {
         ScrollView {
             VStack(spacing: 16) {
                 reviewCard
+                MinimalPairsCard()
                 HStack(spacing: 12) {
                     NavigationLink {
                         if progress.mistakeDeck.isEmpty {

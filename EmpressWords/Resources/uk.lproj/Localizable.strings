@@ -129,6 +129,12 @@
 "onb.welcome.choose" = "Я виберу рівень сам(а)";
 "onb.welcome.start" = "Дізнатися мій рівень";
 "onb.welcome.title" = "Ласкаво просимо до Empress English";
+"pairs.again" = "Ще раз";
+"pairs.compare" = "Натисни на слово, щоб почути різницю";
+"pairs.intro" = "Обери два звуки. Ти почуєш слово й обереш, яке це було.";
+"pairs.missed" = "Потренуй ці пари";
+"pairs.subtitle" = "Тренуй слух: ship чи sheep?";
+"pairs.title" = "Схожі звуки";
 "paywall.best" = "Найвигідніше";
 "paywall.billing" = "Починається підписка";
 "paywall.continue" = "Продовжити";
