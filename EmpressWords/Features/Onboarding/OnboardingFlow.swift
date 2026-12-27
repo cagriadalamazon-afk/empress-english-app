@@ -290,40 +290,13 @@ struct PlacementResultView: View {
                     .cardStyle()
                     Text(language.t("onb.result.score", engine.correctCount, engine.answers.count))
                         .font(.subheadline).foregroundStyle(Theme.muted)
-                    if !engine.reviews.isEmpty { review }
+                    if !engine.reviews.isEmpty { AnswerReviewList(items: engine.reviews) }
                 }
                 .padding(.horizontal, 24).padding(.bottom, 16)
             }
             Button(language.t("onb.result.journey", level.rawValue), action: onNext).buttonStyle(PrimaryButtonStyle())
                 .padding(.horizontal, 24).padding(.bottom, 20).padding(.top, 8)
         }
-    }
-
-    /// Every word of the test with the learner's answer and the right one.
-    private var review: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text(language.t("onb.result.review")).font(.headline).foregroundStyle(Theme.cream)
-            ForEach(engine.reviews) { item in
-                HStack(alignment: .top, spacing: 12) {
-                    Image(systemName: item.isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
-                        .font(.title3).foregroundStyle(item.isCorrect ? Theme.good : Theme.bad)
-                    VStack(alignment: .leading, spacing: 3) {
-                        HStack(spacing: 6) {
-                            Text(item.word.w).font(.headline).foregroundStyle(Theme.amber)
-                            Text(item.word.lvl.rawValue).font(.caption2.weight(.heavy)).foregroundStyle(Theme.muted)
-                        }
-                        Text(item.answer).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.cream)
-                        if !item.isCorrect {
-                            Text(item.picked).font(.subheadline).strikethrough().foregroundStyle(Theme.bad)
-                        }
-                    }
-                    Spacer(minLength: 0)
-                }
-                .padding(12)
-                .background(Theme.surface, in: RoundedRectangle(cornerRadius: 16))
-            }
-        }
-        .padding(.top, 6)
     }
 }
 

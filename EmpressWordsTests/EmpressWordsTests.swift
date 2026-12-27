@@ -62,6 +62,16 @@ final class QuizTests: XCTestCase {
         }
     }
 
+    func testNextLevelAndLevelUpTestSize() {
+        XCTAssertEqual(WordLevel.a1.next, .a2)
+        XCTAssertEqual(WordLevel.c1.next, .c2)
+        XCTAssertNil(WordLevel.c2.next)
+        for level in WordLevel.allCases {
+            XCTAssertGreaterThanOrEqual(WordBank.words(levels: level...level).count, LevelUpTestView.questionCount)
+        }
+        XCTAssertLessThan(LevelUpTestView.passMark, LevelUpTestView.questionCount)
+    }
+
     func testTopicLevelButtonsAlwaysHaveWords() {
         for category in WordCategory.allCases {
             for level in WordBank.levels(with: category.section, category: category) {

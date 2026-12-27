@@ -95,6 +95,17 @@
 "level.b2" = "Orta üstü";
 "level.c1" = "İleri";
 "level.c2" = "Uzman";
+"levelup.early" = "Bu kelimeleri zaten biliyor musun? %@ testine girip seviye atla →";
+"levelup.fail.body" = "%ld/%ld doğru. %ld gerekli. Aşağıdaki kelimeleri çalış ve tekrar dene.";
+"levelup.fail.title" = "Az kaldı!";
+"levelup.learned" = "%ld / %ld kelime";
+"levelup.pass.body" = "Seni yeni kelimeler bekliyor. Devam et!";
+"levelup.pass.title" = "Tebrikler! Artık %@ seviyesindesin";
+"levelup.progress" = "%@ ilerlemen";
+"levelup.ready" = "Hazırsın! %@ testine gir";
+"levelup.subtitle" = "%ld kelime. Seviye atlamak için %ld doğru gerekli. Cevaplar sonda gösterilir.";
+"levelup.title" = "Seviye testi: %@ → %@";
+"levelup.top" = "En üst seviyedesin 👑";
 "onb.choose.title" = "Nereden başlamak istersin?";
 "onb.counter.body" = "Widget'ı kilit ekranına ekle, her baktığında yeni bir kelime öğren.";
 "onb.counter.start" = "Öğrenmeye başla";

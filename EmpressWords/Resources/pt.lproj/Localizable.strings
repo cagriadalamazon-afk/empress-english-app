@@ -95,6 +95,17 @@
 "level.b2" = "Intermediário superior";
 "level.c1" = "Avançado";
 "level.c2" = "Proficiente";
+"levelup.early" = "Já conhece estas palavras? Faça o teste do %@ para subir →";
+"levelup.fail.body" = "Você acertou %ld de %ld. Precisa de %ld. Pratique as palavras abaixo e tente de novo.";
+"levelup.fail.title" = "Quase lá!";
+"levelup.learned" = "%ld / %ld palavras";
+"levelup.pass.body" = "Novas palavras esperam por você. Continue!";
+"levelup.pass.title" = "Parabéns! Agora você está no %@";
+"levelup.progress" = "Seu progresso no %@";
+"levelup.ready" = "Você está pronto! Faça o teste do %@";
+"levelup.subtitle" = "%ld palavras. Acerte %ld para subir. As respostas aparecem no final.";
+"levelup.title" = "Teste de nível: %@ → %@";
+"levelup.top" = "Você chegou ao nível mais alto 👑";
 "onb.choose.title" = "Por onde você quer começar?";
 "onb.counter.body" = "Adicione o widget à tela de bloqueio e aprenda uma palavra cada vez que olhar.";
 "onb.counter.start" = "Começar a aprender";

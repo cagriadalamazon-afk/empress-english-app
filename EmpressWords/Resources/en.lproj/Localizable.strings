@@ -95,6 +95,17 @@
 "level.b2" = "Upper intermediate";
 "level.c1" = "Advanced";
 "level.c2" = "Proficient";
+"levelup.early" = "Already know these words? Take the %@ test to move up →";
+"levelup.fail.body" = "You got %ld of %ld right. You need %ld. Practise the words below and try again.";
+"levelup.fail.title" = "Almost there!";
+"levelup.learned" = "%ld / %ld words";
+"levelup.pass.body" = "New words are waiting for you. Keep going!";
+"levelup.pass.title" = "Congratulations! You're now %@";
+"levelup.progress" = "Your %@ progress";
+"levelup.ready" = "You're ready! Take the %@ test";
+"levelup.subtitle" = "%ld words. Get %ld right to move up. Answers are shown at the end.";
+"levelup.title" = "Level-up test: %@ → %@";
+"levelup.top" = "You've reached the top level 👑";
 "onb.choose.title" = "Where do you want to start?";
 "onb.counter.body" = "Add the widget to your lock screen and learn a new word every time you look at it.";
 "onb.counter.start" = "Start learning";

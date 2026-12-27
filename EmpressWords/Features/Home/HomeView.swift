@@ -24,6 +24,7 @@ struct HomeView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 18) {
+                LevelProgressCard()
                 TopicSelector(section: $section, category: $category, levels: levels, count: deck.count)
                     .onChange(of: section) { _, _ in
                         if category?.section != section { category = nil }
@@ -79,6 +80,13 @@ struct HomeView: View {
         .navigationBarTitleDisplayMode(.inline)
         .appToolbar(search: true)
         .onAppear(perform: setUp)
+        // After a level-up test (or a change in Settings), show the new level.
+        .onChange(of: progress.level) { _, newLevel in
+            allLevels = false
+            let offered = WordBank.levels(with: section, category: category)
+            level = offered.contains(newLevel) ? newLevel : (WordBank.nearest(to: newLevel, in: offered) ?? newLevel)
+            index = hourIndex ?? 0
+        }
         .onChange(of: router.focusWordID) { _, _ in focusFromWidget() }
     }
 

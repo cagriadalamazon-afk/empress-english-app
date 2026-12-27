@@ -357,3 +357,12 @@ extension WordBank {
         return scored.sorted { $0.score < $1.score }.prefix(limit).map(\.word)
     }
 }
+
+extension WordLevel {
+    /// The level after this one, or nil at C2.
+    var next: WordLevel? {
+        let all = WordLevel.allCases
+        let i = rank + 1
+        return i < all.count ? all[i] : nil
+    }
+}

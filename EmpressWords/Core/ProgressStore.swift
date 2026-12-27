@@ -171,6 +171,27 @@ final class ProgressStore: ObservableObject {
 
     func passStage(_ stage: Stage) { passedStages.insert(stage.number) }
 
+    // MARK: Level up
+
+    /// Share of a level's words a learner needs before the level-up test is suggested.
+    static let levelUpShare = 0.8
+
+    /// Words of a level answered right at least once.
+    func learnedCount(at level: WordLevel) -> Int {
+        WordBank.words(levels: level...level).filter { knownWords.contains($0.id) }.count
+    }
+
+    func isReadyForLevelUp(from level: WordLevel) -> Bool {
+        let total = WordBank.words(levels: level...level).count
+        return total > 0 && Double(learnedCount(at: level)) >= Double(total) * Self.levelUpShare
+    }
+
+    /// Moves the learner to the next level after a passed level-up test.
+    func levelUp(from passed: WordLevel) {
+        guard let next = passed.next, level <= passed else { return }
+        level = next
+    }
+
     func isStageUnlocked(_ stage: Stage) -> Bool {
         stage.number == 1 || passedStages.contains(stage.number - 1) || passedStages.contains(stage.number)
     }

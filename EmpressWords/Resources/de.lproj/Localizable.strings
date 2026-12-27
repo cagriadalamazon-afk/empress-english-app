@@ -95,6 +95,17 @@
 "level.b2" = "Obere Mittelstufe";
 "level.c1" = "Fortgeschritten";
 "level.c2" = "Kompetent";
+"levelup.early" = "Kennst du diese Wörter schon? Mach den %@-Test und steig auf →";
+"levelup.fail.body" = "%ld von %ld richtig. Du brauchst %ld. Übe die Wörter unten und versuch es noch mal.";
+"levelup.fail.title" = "Fast geschafft!";
+"levelup.learned" = "%ld / %ld Wörter";
+"levelup.pass.body" = "Neue Wörter warten auf dich. Weiter so!";
+"levelup.pass.title" = "Glückwunsch! Du bist jetzt auf %@";
+"levelup.progress" = "Dein %@-Fortschritt";
+"levelup.ready" = "Du bist bereit! Mach den %@-Test";
+"levelup.subtitle" = "%ld Wörter. %ld richtig zum Aufsteigen. Die Antworten kommen am Ende.";
+"levelup.title" = "Aufstiegstest: %@ → %@";
+"levelup.top" = "Du hast das höchste Niveau erreicht 👑";
 "onb.choose.title" = "Wo möchtest du anfangen?";
 "onb.counter.body" = "Füge das Widget zum Sperrbildschirm hinzu und lerne bei jedem Blick ein neues Wort.";
 "onb.counter.start" = "Jetzt lernen";
