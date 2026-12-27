@@ -197,9 +197,13 @@ struct PhotoWordsView: View {
                     if let image { Task { await analyze(image) } }
                 }
                 if let image {
-                    Image(uiImage: image).resizable().scaledToFill()
-                        .frame(maxWidth: .infinity, maxHeight: 280).clipped()
+                    // A fixed-size box, so a tall or wide photo can't push the screen wider
+                    // or cover the buttons and the Objects/Text switch.
+                    Color.clear
+                        .frame(maxWidth: .infinity).frame(height: 240)
+                        .overlay(Image(uiImage: image).resizable().scaledToFill().allowsHitTesting(false))
                         .clipShape(RoundedRectangle(cornerRadius: 22))
+                        .contentShape(RoundedRectangle(cornerRadius: 22))
                 } else {
                     VStack(spacing: 10) {
                         Text("📸").font(.system(size: 90))
@@ -212,11 +216,13 @@ struct PhotoWordsView: View {
                     if UIImagePickerController.isSourceTypeAvailable(.camera) {
                         Button { showCamera = true } label: {
                             Label(language.t("picture.takePhoto"), systemImage: "camera.fill")
+                                .lineLimit(1).minimumScaleFactor(0.6)
                         }
                         .buttonStyle(PrimaryButtonStyle())
                     }
                     PhotosPicker(selection: $pickerItem, matching: .images) {
                         Label(language.t("picture.choosePhoto"), systemImage: "photo.on.rectangle")
+                            .lineLimit(1).minimumScaleFactor(0.6)
                     }
                     .buttonStyle(SecondaryButtonStyle())
                 }

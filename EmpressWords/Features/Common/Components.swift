@@ -391,6 +391,11 @@ extension WordBank {
         var id: String { category.rawValue }
     }
 
+    /// Parts (Topics / Everyday / Business / Professions) that have words at the learner's open levels.
+    static func sections(upTo maxLevel: WordLevel) -> [WordSection] {
+        WordSection.allCases.filter { !words(levels: WordLevel.a1...maxLevel, section: $0, category: nil).isEmpty }
+    }
+
     static func topics(in section: WordSection, levels: ClosedRange<WordLevel>) -> [TopicCount] {
         let single = levels.lowerBound == levels.upperBound ? levels.lowerBound : nil
         let minimum = single == nil ? 1 : minimumPerLevel
@@ -407,6 +412,7 @@ extension WordBank {
 /// The big "what am I studying" button: shows the current topic and opens the topic grid.
 struct TopicSelector: View {
     @EnvironmentObject private var language: LanguageStore
+    @EnvironmentObject private var progress: ProgressStore
     @Binding var section: WordSection
     @Binding var category: WordCategory?
     let levels: ClosedRange<WordLevel>
@@ -449,6 +455,8 @@ struct TopicSelector: View {
         .sheet(isPresented: $showPicker) {
             TopicPickerSheet(section: $section, category: $category, levels: levels)
         }
+        .onAppear { leaveClosedSection() }
+        .onChange(of: progress.level) { _, _ in leaveClosedSection() }
         .onChange(of: levels) { _, newLevels in
             if let current = category,
                !WordBank.topics(in: section, levels: newLevels).contains(where: { $0.category == current }) {
@@ -458,10 +466,21 @@ struct TopicSelector: View {
     }
 }
 
+extension TopicSelector {
+    /// A part with no words at the learner's levels is hidden, so don't stay on it.
+    fileprivate func leaveClosedSection() {
+        if !WordBank.sections(upTo: progress.level).contains(section) {
+            section = .topics
+            category = nil
+        }
+    }
+}
+
 /// Full-screen grid of topics, with the three parts (Topics / Everyday / Business) as tabs on top.
 struct TopicPickerSheet: View {
     @Environment(\.dismiss) private var dismiss
     @EnvironmentObject private var language: LanguageStore
+    @EnvironmentObject private var progress: ProgressStore
     @Binding var section: WordSection
     @Binding var category: WordCategory?
     let levels: ClosedRange<WordLevel>
@@ -474,9 +493,8 @@ struct TopicPickerSheet: View {
         if WordBank.words(levels: levels, section: browsing, category: nil).count >= WordBank.minimumPerLevel {
             return levels
         }
-        let offered = WordBank.levels(with: browsing)
-        guard let first = offered.first, let last = offered.last else { return levels }
-        return first...last
+        // Otherwise every level the learner has open (never levels above theirs).
+        return WordLevel.a1...progress.level
     }
 
     private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
@@ -485,18 +503,23 @@ struct TopicPickerSheet: View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 18) {
-                    Picker("", selection: $browsing) {
-                        ForEach(WordSection.allCases) { part in
-                            Text(language.t(part.key)).tag(part)
+                    let parts = WordBank.sections(upTo: progress.level)
+                    if parts.count > 1 {
+                        Picker("", selection: $browsing) {
+                            ForEach(parts) { part in
+                                Text(language.t(part.key)).tag(part)
+                            }
                         }
+                        .pickerStyle(.segmented)
                     }
-                    .pickerStyle(.segmented)
 
-                    let topics = WordBank.topics(in: browsing, levels: browseLevels)
+                    let topics = WordBank.topics(in: browsing, levels: browseLevels).filter { $0.count > 0 }
                     let total = WordBank.words(levels: browseLevels, section: browsing, category: nil).count
                     LazyVGrid(columns: columns, spacing: 12) {
-                        tile(emoji: "✨", title: language.t("topic.allTopics"), count: total,
-                             selected: section == browsing && category == nil) { choose(nil) }
+                        if total > 0 {
+                            tile(emoji: "✨", title: language.t("topic.allTopics"), count: total,
+                                 selected: section == browsing && category == nil) { choose(nil) }
+                        }
                         ForEach(topics) { item in
                             tile(emoji: item.category.emoji, title: language.t(item.category.key), count: item.count,
                                  selected: section == browsing && category == item.category) { choose(item.category) }
@@ -515,7 +538,10 @@ struct TopicPickerSheet: View {
             }
         }
         .tint(Theme.amber)
-        .onAppear { browsing = section }
+        .onAppear {
+            let parts = WordBank.sections(upTo: progress.level)
+            browsing = parts.contains(section) ? section : (parts.first ?? .topics)
+        }
         .presentationDragIndicator(.visible)
     }
 
