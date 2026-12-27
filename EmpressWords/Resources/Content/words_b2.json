@@ -5763,7 +5763,7 @@
 "ex": "Wait for the soup to cool down.",
 "m": {
 "tr": "soğumak, sakinleşmek",
-"es": "enfriarse, calmarse",
+"es": "esfriar; acalmar-se",
 "pt": "esfriar, se acalmar",
 "de": "abkühlen",
 "ru": "остывать, успокаиваться",
@@ -7225,7 +7225,7 @@
 "pt": "derrubar sem querer",
 "de": "umstoßen",
 "ru": "опрокидывать",
-"uk": "перекидати"
+"uk": "перекинути, перекинутися"
 },
 "d": {
 "tr": "Bir şeye çarpıp düşürmek.",
@@ -8195,7 +8195,7 @@
 "tr": "içini dökmek, (içecek) koymak",
 "es": "desahogarse, servir",
 "pt": "desabafar, servir",
-"de": "ausschütten",
+"de": "ausschütten (Flüssigkeit); sich jemandem anvertrauen / sich etwas von der Seele reden",
 "ru": "изливать (душу), наливать",
 "uk": "виливати (душу), наливати"
 },
@@ -8734,7 +8734,7 @@
 "m": {
 "tr": "yola çıkmak, işe girişmek",
 "es": "ponerse en camino, proponerse",
-"pt": "partir, se propor",
+"pt": "partir; propor-se a (fazer algo)",
 "de": "aufbrechen, sich vornehmen",
 "ru": "отправляться в путь, задаться целью",
 "uk": "вирушати, ставити собі за мету"
@@ -9221,7 +9221,7 @@
 "tr": "-e çekmek, benzemek",
 "es": "parecerse a",
 "pt": "puxar a, parecer com",
-"de": "nachschlagen, ähneln",
+"de": "jemandem ähneln; nach jemandem kommen",
 "ru": "быть похожим на (родителя)",
 "uk": "бути схожим на (батьків)"
 },
@@ -10109,12 +10109,12 @@
 "def": "To not know what is happening or how much time has passed.",
 "ex": "Sorry I'm late, I lose track of time when I read.",
 "m": {
-"tr": "takibini kaybetmek",
-"es": "perder la noción",
-"pt": "perder a noção",
-"de": "den Überblick verlieren",
+"tr": "zamanın nasıl geçtiğini fark etmemek; izini kaybetmek",
+"es": "perder la noción del tiempo; perder la pista",
+"pt": "perder a noção do tempo; perder o fio à meada",
+"de": "die Zeit aus den Augen verlieren; den Überblick verlieren",
 "ru": "терять счёт времени; не замечать, как проходит время",
-"uk": "збитися з ліку, втратити лік"
+"uk": "втрачати лік часу; не помічати, як минає час"
 },
 "d": {
 "tr": "Neler olduğunu ya da ne kadar zaman geçtiğini bilememek.",

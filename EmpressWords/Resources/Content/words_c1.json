@@ -3844,7 +3844,7 @@
 "m": {
 "tr": "ihtiyaçlarını karşılamak, hizmet vermek",
 "es": "atender a, ofrecer servicio a",
-"pt": "atender a",
+"pt": "atender às necessidades de; oferecer serviços a",
 "de": "ausgerichtet sein auf",
 "ru": "обслуживать, удовлетворять запросы",
 "uk": "обслуговувати, задовольняти потреби"
@@ -4358,7 +4358,7 @@
 "tr": "anlatabilmek, telefonla ulaşmak",
 "es": "hacerse entender, comunicarse con",
 "pt": "fazer entender, conseguir falar com",
-"de": "durchdringen zu, durchkommen zu",
+"de": "jemanden erreichen / zu jemandem durchdringen; telefonisch durchkommen",
 "ru": "достучаться до, дозвониться",
 "uk": "достукатися до, додзвонитися"
 },
@@ -4735,10 +4735,10 @@
 "m": {
 "tr": "kötülemek, azalmak (pil)",
 "es": "criticar, descargarse",
-"pt": "falar mal de, descarregar",
-"de": "schlechtmachen, sich entladen",
+"pt": "falar mal de; (sobre a bateria) descarregar",
+"de": "schlechtmachen; (Batterie) sich entladen",
 "ru": "критиковать, плохо отзываться; (о батарее) разряжаться",
-"uk": "принижувати, розряджатися"
+"uk": "критикувати, погано відгукуватися; (про батарею) розряджатися"
 },
 "d": {
 "tr": "Birini ya da bir şeyi haksızca eleştirmek veya enerjisinin yavaşça bitmesi.",
@@ -5273,9 +5273,9 @@
 "def": "Accepting something as it seems, without thinking more deeply.",
 "ex": "Don't take his promises at face value.",
 "m": {
-"tr": "göründüğü gibi",
-"es": "al pie de la letra",
-"pt": "ao pé da letra",
+"tr": "göründüğü gibi kabul etmek; sorgulamadan inanmak",
+"es": "aceptar algo tal como parece, sin cuestionarlo",
+"pt": "aceitar algo pelo seu valor aparente, sem questionar",
 "de": "für bare Münze",
 "ru": "за чистую монету",
 "uk": "за чисту монету"
@@ -5413,7 +5413,7 @@
 "pt": "pé no chão",
 "de": "bodenständig",
 "ru": "простой, непритязательный, без высокомерия",
-"uk": "простий, приземлений"
+"uk": "простий, невибагливий, без пихи"
 },
 "d": {
 "tr": "Pratik, dürüst ve kendini önemli göstermeye çalışmayan.",
