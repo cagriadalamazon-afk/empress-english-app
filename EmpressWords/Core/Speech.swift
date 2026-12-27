@@ -17,6 +17,8 @@ final class Voice: NSObject, ObservableObject {
     private let synthesizer = AVSpeechSynthesizer()
     /// Increases with every request so a late, delayed utterance never plays over a newer one.
     private var request = 0
+    /// Set when iOS actually begins speaking the latest utterance.
+    private var started = false
 
     override init() {
         super.init()
@@ -32,16 +34,32 @@ final class Voice: NSObject, ObservableObject {
         Task { @MainActor in
             if wasBusy { try? await Task.sleep(for: .milliseconds(150)) }
             guard current == self.request else { return }
-            AudioSessionConfigurator.configure()
-            try? AVAudioSession.sharedInstance().setActive(true)
-            let utterance = AVSpeechUtterance(string: text)
-            utterance.voice = Self.bestVoice
-            let base = Double(AVSpeechUtteranceDefaultSpeechRate) * 0.92
-            let slowRate = max(base * 0.6, Double(AVSpeechUtteranceMinimumSpeechRate) + 0.1)
-            utterance.rate = Float(slow ? slowRate : base)
-            utterance.volume = 1
-            self.synthesizer.speak(utterance)
-            self.isSpeaking = true
+            self.speakNow(text, slow: slow, request: current, attempt: 0)
+        }
+    }
+
+    /// Speaks, then checks that iOS really started; a dropped utterance is tried again (up to twice).
+    private func speakNow(_ text: String, slow: Bool, request current: Int, attempt: Int) {
+        let session = AVAudioSession.sharedInstance()
+        if session.category != .playAndRecord { AudioSessionConfigurator.configure() }
+        try? session.setActive(true)
+        let utterance = AVSpeechUtterance(string: text)
+        utterance.voice = Self.bestVoice
+        let base = Double(AVSpeechUtteranceDefaultSpeechRate) * 0.92
+        let slowRate = max(base * 0.6, Double(AVSpeechUtteranceMinimumSpeechRate) + 0.1)
+        utterance.rate = Float(slow ? slowRate : base)
+        utterance.volume = 1
+        started = false
+        synthesizer.speak(utterance)
+        isSpeaking = true
+        guard attempt < 2 else { return }
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(700))
+            guard current == self.request, !self.started else { return }
+            self.synthesizer.stopSpeaking(at: .immediate)
+            try? await Task.sleep(for: .milliseconds(150))
+            guard current == self.request else { return }
+            self.speakNow(text, slow: slow, request: current, attempt: attempt + 1)
         }
     }
 
@@ -65,6 +83,10 @@ final class Voice: NSObject, ObservableObject {
 }
 
 extension Voice: AVSpeechSynthesizerDelegate {
+    nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didStart utterance: AVSpeechUtterance) {
+        Task { @MainActor in self.started = true }
+    }
+
     nonisolated func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
         Task { @MainActor in self.isSpeaking = synthesizer.isSpeaking }
     }
