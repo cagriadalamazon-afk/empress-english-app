@@ -1701,13 +1701,13 @@
 "c": "college"
 },
 {
-"id": "b2-tuition-fees",
-"w": "tuition fees",
-"ipa": "tʃuˈɪʃ.ən ˌfiz",
+"id": "b2-tuition",
+"w": "tuition",
+"ipa": "tuˈɪʃən",
 "pos": "n",
 "lvl": "B2",
 "def": "The money you pay to study at a college or university.",
-"ex": "Tuition fees are very high in some countries.",
+"ex": "Tuition goes up every year.",
 "m": {
 "tr": "öğrenim ücreti",
 "es": "matrícula, tasas académicas",
@@ -2355,7 +2355,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Something you do in your free time for pleasure.",
-"ex": "Reading is my favourite pastime.",
+"ex": "Reading is my favorite pastime.",
 "m": {
 "tr": "boş zaman uğraşı",
 "es": "pasatiempo, entretenimiento",
@@ -3870,7 +3870,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "The way fresh air comes into a room.",
-"ex": "Poor ventilation causes mould.",
+"ex": "Poor ventilation causes mold.",
 "m": {
 "tr": "havalandırma",
 "es": "ventilación",
@@ -3972,28 +3972,28 @@
 "c": "bills"
 },
 {
-"id": "b2-council-tax",
-"w": "council tax",
-"ipa": "ˈkaʊn.səl ˌtæks",
+"id": "b2-property-tax",
+"w": "property tax",
+"ipa": "ˈprɑpərti ˌtæks",
 "pos": "n",
 "lvl": "B2",
-"def": "A tax you pay to the local government for services.",
-"ex": "Council tax pays for rubbish collection.",
+"def": "A tax you pay on your house or land to the local government.",
+"ex": "Property taxes are high in this state.",
 "m": {
-"tr": "emlak vergisi (belediye)",
-"es": "impuesto municipal",
-"pt": "IPTU (imposto municipal)",
-"de": "Gemeindesteuer",
-"ru": "муниципальный налог",
-"uk": "муніципальний податок"
+"tr": "emlak vergisi",
+"es": "impuesto sobre la propiedad",
+"pt": "imposto predial (IPTU)",
+"de": "Grundsteuer",
+"ru": "налог на недвижимость",
+"uk": "податок на нерухомість"
 },
 "d": {
-"tr": "Hizmetler için yerel yönetime ödediğin vergi.",
-"es": "Impuesto que pagas al ayuntamiento por sus servicios.",
-"pt": "Imposto pago à prefeitura pelos serviços.",
-"de": "Steuer an die Gemeinde für ihre Dienste.",
-"ru": "Налог местным властям за услуги.",
-"uk": "Податок місцевій владі за послуги."
+"tr": "Evin ya da arazin için yerel yönetime ödediğin vergi.",
+"es": "Impuesto que pagas al gobierno local por tu casa o terreno.",
+"pt": "Imposto que você paga ao governo local pela casa ou terreno.",
+"de": "Steuer, die man für Haus oder Land an die Gemeinde zahlt.",
+"ru": "Налог местным властям за дом или землю.",
+"uk": "Податок місцевій владі за будинок чи землю."
 },
 "e": "🏛️",
 "c": "bills"
@@ -4024,33 +4024,6 @@
 },
 "e": "📅",
 "c": "bills"
-},
-{
-"id": "b2-l-plates",
-"w": "L-plates",
-"ipa": "ˈel ˌpleɪts",
-"pos": "n",
-"lvl": "B2",
-"def": "Signs with an L that show a learner is driving.",
-"ex": "Put the L-plates on the car before your lesson.",
-"m": {
-"tr": "acemi sürücü levhası",
-"es": "placa de conductor en prácticas",
-"pt": "placa de aprendiz",
-"de": "L-Schilder (Fahrschüler)",
-"ru": "знак «Учебное транспортное средство»",
-"uk": "знак «Навчальний автомобіль»"
-},
-"d": {
-"tr": "Acemi birinin araba kullandığını gösteren L harfli levhalar.",
-"es": "Placas con una L que muestran que conduce un aprendiz.",
-"pt": "Placas com L mostrando que um aprendiz está dirigindo.",
-"de": "Schilder mit L, die zeigen, dass ein Anfänger fährt.",
-"ru": "Знаки с буквой L, показывающие, что водит ученик.",
-"uk": "Знаки з літерою L, що показують, що водить учень."
-},
-"e": "🔰",
-"c": "license"
 },
 {
 "id": "b2-hazard-perception",
@@ -4086,7 +4059,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Turning a car round in a narrow road using forward and back moves.",
-"ex": "Practise your three-point turn in a quiet street.",
+"ex": "Practice your three-point turn in a quiet street.",
 "m": {
 "tr": "üç noktada dönüş",
 "es": "cambio de sentido en tres maniobras",
@@ -4139,7 +4112,7 @@
 "ipa": "ˈpen.əl.ti ˌpɔɪnts",
 "pos": "n",
 "lvl": "B2",
-"def": "Points added to your licence when you break a driving law.",
+"def": "Points added to your license when you break a driving law.",
 "ex": "He got three penalty points for speeding.",
 "m": {
 "tr": "ceza puanı",
@@ -4161,13 +4134,13 @@
 "c": "license"
 },
 {
-"id": "b2-provisional-licence",
-"w": "provisional licence",
+"id": "b2-provisional-license",
+"w": "provisional license",
 "ipa": "prəˌvɪʒ.ən.əl ˈlaɪ.səns",
 "pos": "n",
 "lvl": "B2",
-"def": "A licence that lets a learner drive with an experienced driver.",
-"ex": "You need a provisional licence before your first lesson.",
+"def": "A license that lets a learner drive with an experienced driver.",
+"ex": "You need a provisional license before your first lesson.",
 "m": {
 "tr": "geçici ehliyet",
 "es": "permiso provisional",
@@ -4248,7 +4221,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Putting money into something to make more money.",
-"ex": "Buying a flat is a good investment.",
+"ex": "Buying an apartment is a good investment.",
 "m": {
 "tr": "yatırım",
 "es": "inversión",
@@ -4296,28 +4269,28 @@
 "c": "bank"
 },
 {
-"id": "b2-cheque",
-"w": "cheque",
-"ipa": "tʃek",
+"id": "b2-checkbook",
+"w": "checkbook",
+"ipa": "ˈtʃɛkˌbʊk",
 "pos": "n",
 "lvl": "B2",
-"def": "A printed paper you sign to pay someone from your account.",
-"ex": "Few people pay by cheque now.",
+"def": "A small book of checks you use to pay from your bank account.",
+"ex": "I left my checkbook at home.",
 "m": {
-"tr": "çek",
-"es": "cheque",
-"pt": "cheque",
-"de": "Scheck",
-"ru": "чек (банковский)",
-"uk": "чек (банківський)"
+"tr": "çek defteri",
+"es": "chequera",
+"pt": "talão de cheques",
+"de": "Scheckheft",
+"ru": "чековая книжка",
+"uk": "чекова книжка"
 },
 "d": {
-"tr": "Hesabından birine ödeme yapmak için imzaladığın kâğıt.",
-"es": "Papel que firmas para pagar a alguien desde tu cuenta.",
-"pt": "Papel que você assina para pagar alguém da sua conta.",
-"de": "Papier, das man unterschreibt, um vom Konto zu zahlen.",
-"ru": "Бумага, подписав которую платишь со своего счёта.",
-"uk": "Папір, підписавши який платиш зі свого рахунку."
+"tr": "Banka hesabından ödeme yapmak için kullanılan çek defteri.",
+"es": "Libreta de cheques para pagar desde tu cuenta.",
+"pt": "Bloco de cheques para pagar com sua conta.",
+"de": "Ein Heft mit Schecks zum Bezahlen vom Konto.",
+"ru": "Книжка чеков для оплаты со счёта.",
+"uk": "Книжка чеків для оплати з рахунку."
 },
 "e": "🖋️",
 "c": "bank"
@@ -4382,7 +4355,7 @@
 "ipa": "ˌloʊ.kəl əˈθɔr.ə.ti",
 "pos": "n",
 "lvl": "B2",
-"def": "The organisation that runs services in an area.",
+"def": "The organization that runs services in an area.",
 "ex": "Contact the local authority about school places.",
 "m": {
 "tr": "yerel yönetim",
@@ -4458,13 +4431,13 @@
 "c": "townServices"
 },
 {
-"id": "b2-polling-station",
-"w": "polling station",
-"ipa": "ˈpoʊ.lɪŋ ˌsteɪ.ʃən",
+"id": "b2-polling-place",
+"w": "polling place",
+"ipa": "ˈpoʊlɪŋ ˌpleɪs",
 "pos": "n",
 "lvl": "B2",
 "def": "The place where people go to vote.",
-"ex": "The polling station is in the school.",
+"ex": "My polling place is the local school.",
 "m": {
 "tr": "oy verme yeri, sandık",
 "es": "colegio electoral",
@@ -4890,13 +4863,13 @@
 "c": "college"
 },
 {
-"id": "b2-enrol",
-"w": "enrol",
+"id": "b2-enroll",
+"w": "enroll",
 "ipa": "ɪnˈroʊl",
 "pos": "v",
 "lvl": "B2",
 "def": "To officially join a course or school.",
-"ex": "You must enrol before 1 September.",
+"ex": "You must enroll before 1 September.",
 "m": {
 "tr": "kaydolmak",
 "es": "matricularse",
@@ -5598,7 +5571,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To go somewhere with someone, or to arrive.",
-"ex": "We're going to the cinema. Do you want to come along?",
+"ex": "We're going to the movie theater. Do you want to come along?",
 "m": {
 "tr": "katılmak, birlikte gelmek",
 "es": "venir (con alguien), apuntarse",
@@ -6326,7 +6299,7 @@
 "ipa": "ˌɡɛt əˈweɪ",
 "pos": "pv",
 "lvl": "B2",
-"def": "To escape, or to go on holiday somewhere.",
+"def": "To escape, or to go on vacation somewhere.",
 "ex": "We hope to get away for a few days in May.",
 "m": {
 "tr": "kaçmak, tatile kaçmak",
@@ -6354,7 +6327,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To make someone feel sad or tired.",
-"ex": "Don't let this grey weather get you down.",
+"ex": "Don't let this gray weather get you down.",
 "m": {
 "tr": "keyfini kaçırmak, moralini bozmak",
 "es": "deprimir, desanimar",
@@ -6543,7 +6516,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To tell a secret by mistake, or to give something for free.",
-"ex": "Don't give away the ending of the film!",
+"ex": "Don't give away the ending of the movie!",
 "m": {
 "tr": "ağzından kaçırmak, bedava vermek",
 "es": "revelar, regalar",
@@ -6894,7 +6867,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To help someone, especially in a difficult situation.",
-"ex": "My neighbours help out when I'm busy.",
+"ex": "My neighbors help out when I'm busy.",
 "m": {
 "tr": "yardım etmek, el vermek",
 "es": "echar una mano",
@@ -7434,7 +7407,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To think that something is the most important thing in your life.",
-"ex": "He lives for football.",
+"ex": "He lives for soccer.",
 "m": {
 "tr": "için yaşamak",
 "es": "vivir para",
@@ -7515,7 +7488,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To be as good as people expected.",
-"ex": "The film didn't live up to my expectations.",
+"ex": "The movie didn't live up to my expectations.",
 "m": {
 "tr": "beklentiyi karşılamak",
 "es": "estar a la altura de",
@@ -7757,7 +7730,7 @@
 "ipa": "ˈmeɪk fɔr",
 "pos": "pv",
 "lvl": "B2",
-"def": "To go towards a place, or to help make something happen.",
+"def": "To go toward a place, or to help make something happen.",
 "ex": "Let's make for the exit before the crowd.",
 "m": {
 "tr": "-e doğru gitmek, sağlamak",
@@ -7785,7 +7758,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To change something into something else.",
-"ex": "They want to make the old factory into flats.",
+"ex": "They want to make the old factory into apartments.",
 "m": {
 "tr": "-e dönüştürmek",
 "es": "convertir en",
@@ -8163,7 +8136,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To become a large amount, or to put things on top of each other.",
-"ex": "My emails pile up when I'm on holiday.",
+"ex": "My emails pile up when I'm on vacation.",
 "m": {
 "tr": "birikmek, yığılmak",
 "es": "acumularse, amontonarse",
@@ -8217,7 +8190,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To destroy a building.",
-"ex": "They will pull down the old cinema next year.",
+"ex": "They will pull down the old movie theater next year.",
 "m": {
 "tr": "yerle bir etmek",
 "es": "demoler, derribar",
@@ -9054,7 +9027,7 @@
 "pos": "pv",
 "lvl": "B2",
 "def": "To go past the edge of something, or to be easy to notice.",
-"ex": "Bright colours really stick out in a crowd.",
+"ex": "Bright colors really stick out in a crowd.",
 "m": {
 "tr": "dışarı çıkmak, göze batmak",
 "es": "sobresalir, asomar",
@@ -9350,7 +9323,7 @@
 "ipa": "ˌteɪk ˈaʊt",
 "pos": "pv",
 "lvl": "B2",
-"def": "To get money from a bank, or to take someone to a restaurant or cinema.",
+"def": "To get money from a bank, or to take someone to a restaurant or movie theater.",
 "ex": "I need to take out some cash.",
 "m": {
 "tr": "çekmek (para), dışarı götürmek",
@@ -10290,13 +10263,13 @@
 "c": "apartment"
 },
 {
-"id": "b2-letting-agent",
-"w": "letting agent",
-"ipa": "ˈlet.ɪŋ ˌeɪ.dʒənt",
+"id": "b2-property-manager",
+"w": "property manager",
+"ipa": "ˈprɑpərti ˌmænɪdʒər",
 "pos": "n",
 "lvl": "B2",
-"def": "A company that rents homes for landlords.",
-"ex": "Call the letting agent about the boiler.",
+"def": "A person or company that rents out homes for the owners.",
+"ex": "Call the property manager about the leak.",
 "m": {
 "tr": "kiralama acentesi",
 "es": "agencia de alquiler",
@@ -10404,7 +10377,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Windows with two layers of glass to keep heat in.",
-"ex": "Double glazing makes the flat quieter.",
+"ex": "Double glazing makes the apartment quieter.",
 "m": {
 "tr": "çift cam",
 "es": "doble acristalamiento",
@@ -10512,7 +10485,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "A large number of insects or animals living where they shouldn't.",
-"ex": "The flat had an infestation of ants.",
+"ex": "The apartment had an infestation of ants.",
 "m": {
 "tr": "haşere istilası",
 "es": "plaga",
@@ -10641,13 +10614,13 @@
 "c": "apartment"
 },
 {
-"id": "b2-current-account",
-"w": "current account",
-"ipa": "ˈkɜr.ənt əˌkaʊnt",
+"id": "b2-checking-account",
+"w": "checking account",
+"ipa": "ˈtʃɛkɪŋ əˌkaʊnt",
 "pos": "n",
 "lvl": "B2",
 "def": "A bank account for everyday money.",
-"ex": "My salary goes into my current account.",
+"ex": "My salary goes into my checking account.",
 "m": {
 "tr": "vadesiz hesap",
 "es": "cuenta corriente",
@@ -10830,13 +10803,13 @@
 "c": "bank"
 },
 {
-"id": "b2-authorise",
-"w": "authorise",
+"id": "b2-authorize",
+"w": "authorize",
 "ipa": "ˈɔ.θə.raɪz",
 "pos": "v",
 "lvl": "B2",
 "def": "To give official permission for something.",
-"ex": "Please authorise the payment in your app.",
+"ex": "Please authorize the payment in your app.",
 "m": {
 "tr": "onaylamak, yetki vermek",
 "es": "autorizar",
@@ -11079,7 +11052,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "One payment or movement of money.",
-"ex": "I don't recognise this transaction.",
+"ex": "I don't recognize this transaction.",
 "m": {
 "tr": "işlem",
 "es": "transacción",
@@ -11154,13 +11127,13 @@
 "c": "bank"
 },
 {
-"id": "b2-itemised-bill",
-"w": "itemised bill",
+"id": "b2-itemized-bill",
+"w": "itemized bill",
 "ipa": "ˌaɪ.tə.maɪzd ˈbɪl",
 "pos": "n",
 "lvl": "B2",
 "def": "A bill that shows every cost separately.",
-"ex": "Ask for an itemised bill to check the calls.",
+"ex": "Ask for an itemized bill to check the calls.",
 "m": {
 "tr": "ayrıntılı fatura",
 "es": "factura detallada",
@@ -11370,13 +11343,13 @@
 "c": "bills"
 },
 {
-"id": "b2-vat",
-"w": "VAT",
-"ipa": "ˌvi.eɪˈti",
+"id": "b2-sales-tax",
+"w": "sales tax",
+"ipa": "ˈseɪlz ˌtæks",
 "pos": "n",
 "lvl": "B2",
-"def": "A tax added to the price of goods and services.",
-"ex": "The price includes VAT.",
+"def": "A tax added to the price of things you buy.",
+"ex": "Sales tax is added at the register.",
 "m": {
 "tr": "KDV",
 "es": "IVA",
@@ -11781,7 +11754,7 @@
 "pos": "adj",
 "lvl": "B2",
 "def": "Safe enough to be driven on the road.",
-"ex": "The car isn't roadworthy with these tyres.",
+"ex": "The car isn't roadworthy with these tires.",
 "m": {
 "tr": "yola çıkmaya uygun",
 "es": "apto para circular",
@@ -11802,13 +11775,13 @@
 "c": "license"
 },
 {
-"id": "b2-mot",
-"w": "MOT",
-"ipa": "ˌem.oʊˈti",
+"id": "b2-car-inspection",
+"w": "car inspection",
+"ipa": "ˈkɑr ɪnˌspɛkʃən",
 "pos": "n",
 "lvl": "B2",
-"def": "A yearly test that checks a car is safe (UK).",
-"ex": "My car failed its MOT.",
+"def": "A yearly test that checks a car is safe.",
+"ex": "My car needs a car inspection this month.",
 "m": {
 "tr": "araç muayenesi",
 "es": "inspección técnica (ITV)",
@@ -11856,13 +11829,13 @@
 "c": "license"
 },
 {
-"id": "b2-number-plate",
-"w": "number plate",
-"ipa": "ˈnʌm.bər ˌpleɪt",
+"id": "b2-license-plate",
+"w": "license plate",
+"ipa": "ˈlaɪsəns ˌpleɪt",
 "pos": "n",
 "lvl": "B2",
 "def": "The sign with letters and numbers on a car.",
-"ex": "The camera read his number plate.",
+"ex": "The police wrote down his license plate.",
 "m": {
 "tr": "plaka",
 "es": "matrícula",
@@ -11880,33 +11853,6 @@
 "uk": "Табличка з літерами й цифрами на машині."
 },
 "e": "🔤",
-"c": "license"
-},
-{
-"id": "b2-manoeuvre",
-"w": "manoeuvre",
-"ipa": "məˈnu.vər",
-"pos": "n",
-"lvl": "B2",
-"def": "A careful movement of a car, like parking or turning.",
-"ex": "You'll be asked to do one manoeuvre in the test.",
-"m": {
-"tr": "manevra",
-"es": "maniobra",
-"pt": "manobra",
-"de": "Fahrmanöver",
-"ru": "манёвр",
-"uk": "маневр"
-},
-"d": {
-"tr": "Park etme ya da dönme gibi dikkatli araba hareketi.",
-"es": "Movimiento cuidadoso del coche, como aparcar o girar.",
-"pt": "Movimento cuidadoso do carro, como estacionar ou virar.",
-"de": "Vorsichtige Bewegung wie Einparken oder Wenden.",
-"ru": "Осторожное движение машины, как парковка.",
-"uk": "Обережний рух машини, як паркування."
-},
-"e": "🔄",
 "c": "license"
 },
 {
@@ -12072,13 +12018,13 @@
 "c": "license"
 },
 {
-"id": "b2-speed-awareness-course",
-"w": "speed awareness course",
-"ipa": "ˈspid əˌwer.nəs ˌkɔrs",
+"id": "b2-traffic-school",
+"w": "traffic school",
+"ipa": "ˈtræfɪk ˌskul",
 "pos": "n",
 "lvl": "B2",
-"def": "A class some drivers take after speeding instead of points.",
-"ex": "I did a speed awareness course instead of getting points.",
+"def": "A class drivers can take after a traffic ticket to avoid points.",
+"ex": "He went to traffic school after his ticket.",
 "m": {
 "tr": "hız farkındalık kursu",
 "es": "curso de concienciación sobre velocidad",
@@ -12159,7 +12105,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "A system that keeps the car at the same speed.",
-"ex": "I use cruise control on the motorway.",
+"ex": "I use cruise control on the highway.",
 "m": {
 "tr": "hız sabitleyici",
 "es": "control de crucero",
@@ -12212,8 +12158,8 @@
 "ipa": "ɪnˈdɔrs.mənt",
 "pos": "n",
 "lvl": "B2",
-"def": "A record of an offence added to a driving licence.",
-"ex": "He has two endorsements on his licence.",
+"def": "A record of an offense added to a driver's license.",
+"ex": "He has two endorsements on his license.",
 "m": {
 "tr": "ehliyete işlenen ceza kaydı",
 "es": "anotación en el carné",
@@ -12396,13 +12342,13 @@
 "c": "support"
 },
 {
-"id": "b2-counselling",
-"w": "counselling",
+"id": "b2-counseling",
+"w": "counseling",
 "ipa": "ˈkaʊn.sə.lɪŋ",
 "pos": "n",
 "lvl": "B2",
 "def": "Talking with a trained person about personal problems.",
-"ex": "The college offers free counselling.",
+"ex": "The college offers free counseling.",
 "m": {
 "tr": "psikolojik danışmanlık",
 "es": "asesoramiento psicológico",
@@ -12672,7 +12618,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Help from people with the same experience as you.",
-"ex": "The group offers peer support for new mums.",
+"ex": "The group offers peer support for new moms.",
 "m": {
 "tr": "akran desteği",
 "es": "apoyo entre iguales",
@@ -12833,7 +12779,7 @@
 "ipa": "ˈflaɪ ˌtɪp.ɪŋ",
 "pos": "n",
 "lvl": "B2",
-"def": "Leaving rubbish illegally in a public place.",
+"def": "Leaving trash illegally in a public place.",
 "ex": "Fly-tipping is a big problem near the woods.",
 "m": {
 "tr": "kaçak çöp dökme",
@@ -12936,13 +12882,13 @@
 "c": "townServices"
 },
 {
-"id": "b2-civic-centre",
-"w": "civic centre",
+"id": "b2-civic-center",
+"w": "civic center",
 "ipa": "ˈsɪv.ɪk ˌsen.tər",
 "pos": "n",
 "lvl": "B2",
 "def": "A building with local council offices and services.",
-"ex": "You can pay council tax at the civic centre.",
+"ex": "You can pay council tax at the civic center.",
 "m": {
 "tr": "belediye hizmet binası",
 "es": "centro cívico",
@@ -12969,7 +12915,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Useful places in an area, like shops, parks and schools.",
-"ex": "The flat is close to all amenities.",
+"ex": "The apartment is close to all amenities.",
 "m": {
 "tr": "olanaklar, imkânlar",
 "es": "servicios (de la zona)",
@@ -13103,7 +13049,7 @@
 "ipa": "ˈlɪt̬.ər",
 "pos": "n",
 "lvl": "B2",
-"def": "Rubbish left on the ground in public places.",
+"def": "Trash left on the ground in public places.",
 "ex": "There's a fine for dropping litter.",
 "m": {
 "tr": "yere atılan çöp",
@@ -13125,13 +13071,13 @@
 "c": "townServices"
 },
 {
-"id": "b2-recycling-centre",
-"w": "recycling centre",
+"id": "b2-recycling-center",
+"w": "recycling center",
 "ipa": "riˈsaɪ.klɪŋ ˌsen.tər",
 "pos": "n",
 "lvl": "B2",
 "def": "A place where you take glass, paper and plastic to be recycled.",
-"ex": "Take the old TV to the recycling centre.",
+"ex": "Take the old TV to the recycling center.",
 "m": {
 "tr": "geri dönüşüm merkezi",
 "es": "punto limpio",
@@ -13233,13 +13179,13 @@
 "c": "townServices"
 },
 {
-"id": "b2-neighbourhood-watch",
-"w": "neighbourhood watch",
+"id": "b2-neighborhood-watch",
+"w": "neighborhood watch",
 "ipa": "ˌneɪ.bər.hʊd ˈwɑtʃ",
 "pos": "n",
 "lvl": "B2",
-"def": "A group of neighbours who watch for crime in their street.",
-"ex": "We joined the neighbourhood watch.",
+"def": "A group of neighbors who watch for crime in their street.",
+"ex": "We joined the neighborhood watch.",
 "m": {
 "tr": "mahalle bekçiliği grubu",
 "es": "vigilancia vecinal",
@@ -13449,13 +13395,13 @@
 "c": "college"
 },
 {
-"id": "b2-halls-of-residence",
-"w": "halls of residence",
-"ipa": "ˌhɔlz əv ˈrez.ɪ.dəns",
+"id": "b2-dorm",
+"w": "dorm",
+"ipa": "dɔrm",
 "pos": "n",
 "lvl": "B2",
-"def": "University buildings where students live.",
-"ex": "First-year students live in halls of residence.",
+"def": "A college building where students live.",
+"ex": "I lived in a dorm my first year.",
 "m": {
 "tr": "öğrenci yurdu",
 "es": "residencia universitaria",
@@ -13746,13 +13692,13 @@
 "c": "communication"
 },
 {
-"id": "b2-criticise",
-"w": "criticise",
+"id": "b2-criticize",
+"w": "criticize",
 "ipa": "ˈkrɪt.ə.saɪz",
 "pos": "v",
 "lvl": "B2",
 "def": "To say what is bad about someone or something.",
-"ex": "He always criticises my cooking.",
+"ex": "He always criticizes my cooking.",
 "m": {
 "tr": "eleştirmek",
 "es": "criticar",
@@ -14292,7 +14238,7 @@
 "pos": "adj",
 "lvl": "B2",
 "def": "Boring and not interesting.",
-"ex": "The film was long and dull.",
+"ex": "The movie was long and dull.",
 "m": {
 "tr": "sıkıcı, yavan",
 "es": "aburrido, soso",
@@ -14665,8 +14611,8 @@
 "c": "goals"
 },
 {
-"id": "b2-fulfil",
-"w": "fulfil",
+"id": "b2-fulfill",
+"w": "fulfill",
 "ipa": "fʊlˈfɪl",
 "pos": "v",
 "lvl": "B2",
@@ -14690,33 +14636,6 @@
 },
 "e": "✅",
 "c": "goals"
-},
-{
-"id": "b2-analyse",
-"w": "analyse",
-"ipa": "ˈæn.əl.aɪz",
-"pos": "v",
-"lvl": "B2",
-"def": "To study something in detail to understand it.",
-"ex": "We need to analyse the results.",
-"m": {
-"tr": "analiz etmek",
-"es": "analizar",
-"pt": "analisar",
-"de": "analysieren",
-"ru": "анализировать",
-"uk": "аналізувати"
-},
-"d": {
-"tr": "Bir şeyi anlamak için ayrıntılı incelemek.",
-"es": "Estudiar algo en detalle para entenderlo.",
-"pt": "Estudar algo em detalhe para entender.",
-"de": "Etwas genau untersuchen, um es zu verstehen.",
-"ru": "Подробно изучать, чтобы понять.",
-"uk": "Детально вивчати, щоб зрозуміти."
-},
-"e": "📊",
-"c": "thinking"
 },
 {
 "id": "b2-conclude",
@@ -14800,13 +14719,13 @@
 "c": "thinking"
 },
 {
-"id": "b2-realise",
-"w": "realise",
+"id": "b2-realize",
+"w": "realize",
 "ipa": "ˈri.ə.laɪz",
 "pos": "v",
 "lvl": "B2",
 "def": "To understand something suddenly.",
-"ex": "I realised I had left my keys at home.",
+"ex": "I realized I had left my keys at home.",
 "m": {
 "tr": "farkına varmak",
 "es": "darse cuenta",
@@ -15858,7 +15777,7 @@
 "ipa": "ˌsɔrt ˈaʊt",
 "pos": "pv",
 "lvl": "B2",
-"def": "To fix a problem or organise something.",
+"def": "To fix a problem or organize something.",
 "ex": "Don't worry, we'll sort it out.",
 "m": {
 "tr": "çözmek, yoluna koymak",
@@ -16285,13 +16204,13 @@
 "c": "work"
 },
 {
-"id": "b2-cv",
-"w": "CV",
-"ipa": "ˌsiˈvi",
+"id": "b2-r-sum",
+"w": "résumé",
+"ipa": "ˈrɛzəˌmeɪ",
 "pos": "n",
 "lvl": "B2",
 "def": "A document about your education and work experience.",
-"ex": "Send your CV with the application.",
+"ex": "Send us your résumé by Friday.",
 "m": {
 "tr": "özgeçmiş",
 "es": "currículum",
@@ -17155,7 +17074,7 @@
 "ipa": "rɪˈhɜrs",
 "pos": "v",
 "lvl": "B2",
-"def": "To practise a talk before you give it.",
+"def": "To practice a talk before you give it.",
 "ex": "I rehearsed my presentation three times.",
 "m": {
 "tr": "prova yapmak",
@@ -17211,7 +17130,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "The most important point people should remember.",
-"ex": "The key takeaway is: customers want speed.",
+"ex": "The key takeout is: customers want speed.",
 "m": {
 "tr": "ana çıkarım",
 "es": "idea clave",
@@ -17319,7 +17238,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "A general direction of change.",
-"ex": "There is a trend towards online shopping.",
+"ex": "There is a trend toward online shopping.",
 "m": {
 "tr": "trend, akım",
 "es": "tendencia del mercado",
@@ -17723,7 +17642,7 @@
 "ipa": "ˈæd.vɜrt",
 "pos": "n",
 "lvl": "B2",
-"def": "A picture, film or text that tries to sell something.",
+"def": "A picture, movie or text that tries to sell something.",
 "ex": "I saw an advert for this phone on TV.",
 "m": {
 "tr": "reklam",
@@ -18021,7 +17940,7 @@
 "pos": "v",
 "lvl": "B2",
 "def": "To pay for an event or team to get advertising.",
-"ex": "A big bank sponsors the football team.",
+"ex": "A big bank sponsors the soccer team.",
 "m": {
 "tr": "sponsor olmak",
 "es": "patrocinar",
@@ -18393,13 +18312,13 @@
 "c": "bizSales"
 },
 {
-"id": "b2-loyalty-programme",
-"w": "loyalty programme",
+"id": "b2-loyalty-program",
+"w": "loyalty program",
 "ipa": "ˈlɔɪ.əl.ti ˌproʊ.ɡræm",
 "pos": "n",
 "lvl": "B2",
 "def": "A system that rewards customers who keep buying.",
-"ex": "Join our loyalty programme and get points.",
+"ex": "Join our loyalty program and get points.",
 "m": {
 "tr": "sadakat programı",
 "es": "programa de fidelización",
@@ -18696,7 +18615,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "The place where a customer pays.",
-"ex": "We put sweets near the point of sale.",
+"ex": "We put candy near the point of sale.",
 "m": {
 "tr": "satış noktası",
 "es": "punto de venta",
@@ -19128,7 +19047,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "The department that hires staff and looks after them.",
-"ex": "Send your CV to human resources.",
+"ex": "Send your résumé to human resources.",
 "m": {
 "tr": "insan kaynakları",
 "es": "recursos humanos",
@@ -20445,33 +20364,6 @@
 "c": "feelings"
 },
 {
-"id": "b2-amongst",
-"w": "amongst",
-"ipa": "əˈmʌŋst",
-"pos": "prep",
-"lvl": "B2",
-"def": "Among.",
-"ex": "He was amongst friends.",
-"m": {
-"tr": "arasında (kitap dili)",
-"es": "entre (formal)",
-"pt": "entre (formal)",
-"de": "inmitten",
-"ru": "среди (книжн.)",
-"uk": "поміж"
-},
-"d": {
-"tr": "Arasında.",
-"es": "En medio de varios.",
-"pt": "No meio de vários.",
-"de": "Mitten unter.",
-"ru": "Посреди многих.",
-"uk": "Посеред багатьох."
-},
-"e": "👥",
-"c": "communication"
-},
-{
 "id": "b2-amplify",
 "w": "amplify",
 "ipa": "ˈæm.plə.faɪ",
@@ -20532,7 +20424,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "A comparison that explains something.",
-"ex": "He used a football analogy.",
+"ex": "He used a soccer analogy.",
 "m": {
 "tr": "benzetme",
 "es": "analogía",
@@ -20910,7 +20802,7 @@
 "ipa": "æʃ",
 "pos": "n",
 "lvl": "B2",
-"def": "The grey powder left after something burns.",
+"def": "The gray powder left after something burns.",
 "ex": "The volcano covered the town in ash.",
 "m": {
 "tr": "kül",
@@ -23102,13 +22994,13 @@
 "c": "moreEveryday"
 },
 {
-"id": "b2-caravan",
-"w": "caravan",
-"ipa": "ˈkær.ə.væn",
+"id": "b2-rv",
+"w": "RV",
+"ipa": "ˌɑr ˈvi",
 "pos": "n",
 "lvl": "B2",
-"def": "A vehicle you can live in on holiday.",
-"ex": "We spent the summer in a caravan.",
+"def": "A large vehicle with beds and a kitchen that you can travel and live in.",
+"ex": "We drove across the country in an RV.",
 "m": {
 "tr": "karavan",
 "es": "caravana",
@@ -23264,13 +23156,13 @@
 "c": "work"
 },
 {
-"id": "b2-catalogue",
-"w": "catalogue",
+"id": "b2-catalog",
+"w": "catalog",
 "ipa": "ˈkæt.əl.ɔɡ",
 "pos": "n",
 "lvl": "B2",
 "def": "A list or book of things to buy.",
-"ex": "Look in the catalogue.",
+"ex": "Look in the catalog.",
 "m": {
 "tr": "katalog",
 "es": "catálogo",
@@ -23622,7 +23514,7 @@
 "pos": "adj",
 "lvl": "B2",
 "def": "Very good and popular for a long time.",
-"ex": "It's a classic film.",
+"ex": "It's a classic movie.",
 "m": {
 "tr": "klasik (değerli)",
 "es": "clásico (de culto)",
@@ -25568,7 +25460,7 @@
 "ipa": "kru",
 "pos": "n",
 "lvl": "B2",
-"def": "The people who work on a ship, plane or film.",
+"def": "The people who work on a ship, plane or movie.",
 "ex": "The crew welcomed us on board.",
 "m": {
 "tr": "mürettebat, ekip",
@@ -29543,7 +29435,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "A belief about what will happen.",
-"ex": "The film didn't meet my expectations.",
+"ex": "The movie didn't meet my expectations.",
 "m": {
 "tr": "beklenti",
 "es": "expectativa",
@@ -30974,7 +30866,7 @@
 "ipa": "ˈʒɑn.rə",
 "pos": "n",
 "lvl": "B2",
-"def": "A type of film, music or book.",
+"def": "A type of movie, music or book.",
 "ex": "What's your favorite movie genre?",
 "m": {
 "tr": "tür (film, müzik)",
@@ -31921,7 +31813,7 @@
 "pos": "adj",
 "lvl": "B2",
 "def": "Making you feel happy and loved.",
-"ex": "It was a heartwarming film.",
+"ex": "It was a heartwarming movie.",
 "m": {
 "tr": "içini ısıtan",
 "es": "conmovedor (tierno)",
@@ -34299,7 +34191,7 @@
 "pos": "adj",
 "lvl": "B2",
 "def": "Not able to be seen.",
-"ex": "The man in the film is invisible.",
+"ex": "The man in the movie is invisible.",
 "m": {
 "tr": "görünmez",
 "es": "invisible",
@@ -34949,7 +34841,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "An old famous story, or a very famous person.",
-"ex": "He is a football legend.",
+"ex": "He is a soccer legend.",
 "m": {
 "tr": "efsane",
 "es": "leyenda",
@@ -35809,33 +35701,6 @@
 "c": "goals"
 },
 {
-"id": "b2-mate",
-"w": "mate",
-"ipa": "meɪt",
-"pos": "n",
-"lvl": "B2",
-"def": "A friend (informal), or a partner.",
-"ex": "He's my best mate.",
-"m": {
-"tr": "kanka, eş",
-"es": "compañero, colega",
-"pt": "amigo, companheiro",
-"de": "Kumpel, Partner",
-"ru": "приятель, напарник",
-"uk": "товариш, напарник"
-},
-"d": {
-"tr": "Arkadaş (samimi) ya da eş.",
-"es": "Amigo informal o pareja.",
-"pt": "Amigo informal ou parceiro.",
-"de": "Freund, locker.",
-"ru": "Друг, разговорно.",
-"uk": "Друг, розмовно."
-},
-"e": "🤝",
-"c": "people"
-},
-{
 "id": "b2-mathematical",
 "w": "mathematical",
 "ipa": "ˌmæθ.əˈmæt.ɪ.kəl",
@@ -36141,7 +36006,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Moving from one place to another, often by birds or people.",
-"ex": "Bird migration starts in autumn.",
+"ex": "Bird migration starts in fall.",
 "m": {
 "tr": "göç (hareket)",
 "es": "migración",
@@ -36627,7 +36492,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Ideas about right and wrong.",
-"ex": "The film is about morality.",
+"ex": "The movie is about morality.",
 "m": {
 "tr": "ahlak",
 "es": "moralidad",
@@ -36654,7 +36519,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Movement.",
-"ex": "The film is in slow motion.",
+"ex": "The movie is in slow motion.",
 "m": {
 "tr": "hareket (devinim)",
 "es": "movimiento (moción)",
@@ -37761,7 +37626,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Something you can't stop thinking about.",
-"ex": "Football is his obsession.",
+"ex": "Soccer is his obsession.",
 "m": {
 "tr": "takıntı",
 "es": "obsesión",
@@ -39870,7 +39735,7 @@
 "ipa": "plɑt",
 "pos": "n",
 "lvl": "B2",
-"def": "The story of a film or book.",
+"def": "The story of a movie or book.",
 "ex": "The plot is very exciting.",
 "m": {
 "tr": "olay örgüsü, arsa",
@@ -40214,33 +40079,6 @@
 },
 "e": "📮",
 "c": "townServices"
-},
-{
-"id": "b2-prawn",
-"w": "prawn",
-"ipa": "prɔn",
-"pos": "n",
-"lvl": "B2",
-"def": "A large shrimp.",
-"ex": "I ordered garlic prawns.",
-"m": {
-"tr": "büyük karides",
-"es": "langostino",
-"pt": "gamba (camarão grande)",
-"de": "Riesengarnele",
-"ru": "королевская креветка",
-"uk": "королівська креветка"
-},
-"d": {
-"tr": "İri boyutlu bir deniz kabuklusu.",
-"es": "Gamba grande.",
-"pt": "Camarão grande.",
-"de": "Große Garnele.",
-"ru": "Крупная креветка.",
-"uk": "Велика креветка."
-},
-"e": "🦐",
-"c": "people"
 },
 {
 "id": "b2-precede",
@@ -41113,7 +40951,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "Attention from the media.",
-"ex": "The film got a lot of publicity.",
+"ex": "The movie got a lot of publicity.",
 "m": {
 "tr": "tanıtım, reklam",
 "es": "publicidad (difusión)",
@@ -42867,7 +42705,7 @@
 "ipa": "rɪˈvju",
 "pos": "n",
 "lvl": "B2",
-"def": "An opinion about a product or film, or a check.",
+"def": "An opinion about a product or movie, or a check.",
 "ex": "The hotel has great reviews.",
 "m": {
 "tr": "inceleme, yorum",
@@ -45194,8 +45032,8 @@
 "ipa": "ˈsaʊnd.træk",
 "pos": "n",
 "lvl": "B2",
-"def": "The music of a film.",
-"ex": "The film has a great soundtrack.",
+"def": "The music of a movie.",
+"ex": "The movie has a great soundtrack.",
 "m": {
 "tr": "film müziği",
 "es": "banda sonora",
@@ -46518,7 +46356,7 @@
 "ipa": "ˈsʌb.plɑt",
 "pos": "n",
 "lvl": "B2",
-"def": "A second, smaller story in a book or film.",
+"def": "A second, smaller story in a book or movie.",
 "ex": "The subplot is about her brother.",
 "m": {
 "tr": "yan hikâye",
@@ -46599,8 +46437,8 @@
 "ipa": "ˈsʌb.taɪ.təl",
 "pos": "n",
 "lvl": "B2",
-"def": "Words at the bottom of a film screen.",
-"ex": "I watch films with subtitles.",
+"def": "Words at the bottom of a movie screen.",
+"ex": "I watch movies with subtitles.",
 "m": {
 "tr": "altyazı",
 "es": "subtítulo",
@@ -48136,13 +47974,13 @@
 "c": "describing"
 },
 {
-"id": "b2-torch",
-"w": "torch",
-"ipa": "tɔrtʃ",
+"id": "b2-flashlight",
+"w": "flashlight",
+"ipa": "ˈflæʃˌlaɪt",
 "pos": "n",
 "lvl": "B2",
-"def": "A light you carry (UK), or a stick with fire.",
-"ex": "Bring a torch for the dark.",
+"def": "A small electric light you carry in your hand.",
+"ex": "Take a flashlight – it's dark outside.",
 "m": {
 "tr": "el feneri, meşale",
 "es": "linterna, antorcha",
@@ -48250,8 +48088,8 @@
 "ipa": "ˈtreɪ.lər",
 "pos": "n",
 "lvl": "B2",
-"def": "A vehicle pulled by a car, or a film preview.",
-"ex": "Did you see the trailer for the film?",
+"def": "A vehicle pulled by a car, or a movie preview.",
+"ex": "Did you see the trailer for the movie?",
 "m": {
 "tr": "römork, fragman",
 "es": "remolque, tráiler",
@@ -50035,7 +49873,7 @@
 "pos": "adj",
 "lvl": "B2",
 "def": "Not right for a purpose.",
-"ex": "This film is unsuitable for kids.",
+"ex": "This movie is unsuitable for kids.",
 "m": {
 "tr": "uygun olmayan",
 "es": "inadecuado",
@@ -51001,13 +50839,13 @@
 "c": "work"
 },
 {
-"id": "b2-waistcoat",
-"w": "waistcoat",
-"ipa": "ˈweɪst.koʊt",
+"id": "b2-vest",
+"w": "vest",
+"ipa": "vɛst",
 "pos": "n",
 "lvl": "B2",
-"def": "A jacket with no sleeves (UK).",
-"ex": "He wore a suit with a waistcoat.",
+"def": "A jacket with no sleeves, worn over a shirt.",
+"ex": "He wore a vest with his suit.",
 "m": {
 "tr": "yelek",
 "es": "chaleco",
@@ -52413,7 +52251,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "A brain injury from a hit on the head.",
-"ex": "He got a concussion playing football.",
+"ex": "He got a concussion playing soccer.",
 "m": {
 "tr": "beyin sarsıntısı",
 "es": "conmoción cerebral",
@@ -52467,7 +52305,7 @@
 "pos": "n",
 "lvl": "B2",
 "def": "A serious infection of the lungs.",
-"ex": "She was in hospital with pneumonia.",
+"ex": "She was in the hospital with pneumonia.",
 "m": {
 "tr": "zatürre",
 "es": "neumonía",

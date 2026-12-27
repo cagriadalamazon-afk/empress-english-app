@@ -1,12 +1,12 @@
 # word|ipa|pos|definition|example|tr|es|pt|de|ru|uk
 travel|ˈtræv.əl|v|To go from one place to another, often far.|I love to travel by train.|seyahat etmek|viajar|viajar|reisen|путешествовать|подорожувати
 weather|ˈweð.ər|n|The temperature, rain, wind and sun outside.|The weather is lovely today.|hava durumu|tiempo|tempo, clima|Wetter|погода|погода
-holiday|ˈhɑl.ə.deɪ|n|Time when you don't work or go to school.|We are going on holiday in July.|tatil|vacaciones|férias|Urlaub|отпуск|відпустка
+holiday|ˈhɑləˌdeɪ|n|A special day when people celebrate and often don't work, like New Year's Day.|Thanksgiving is my favorite holiday.|bayram, resmî tatil|día festivo|feriado|Feiertag|праздник|свято
 ticket|ˈtɪk.ɪt|n|A paper that lets you travel or enter.|I bought two tickets for the concert.|bilet|billete, entrada|ingresso, passagem|Fahrkarte, Ticket|билет|квиток
 airport|ˈer.pɔrt|n|A place where planes land and take off.|We arrived at the airport early.|havalimanı|aeropuerto|aeroporto|Flughafen|аэропорт|аеропорт
 hotel|hoʊˈtel|n|A building where you pay to stay.|Our hotel is near the beach.|otel|hotel|hotel|Hotel|гостиница|готель
 doctor|ˈdɑk.tər|n|A person who treats sick people.|You should see a doctor.|doktor|médico|médico|Arzt|врач|лікар
-hospital|ˈhɑs.pɪ.təl|n|A place where sick people get treatment.|He is in hospital with a broken leg.|hastane|hospital|hospital|Krankenhaus|больница|лікарня
+hospital|ˈhɑs.pɪ.təl|n|A place where sick people get treatment.|He is in the hospital with a broken leg.|hastane|hospital|hospital|Krankenhaus|больница|лікарня
 healthy|ˈhel.θi|adj|Strong and not ill; good for your body.|Fruit is healthy food.|sağlıklı|saludable|saudável|gesund|здоровый|здоровий
 hungry|ˈhʌŋ.ɡri|adj|Wanting to eat.|I'm hungry. Let's have lunch.|aç|hambriento|com fome|hungrig|голодный|голодний
 tired|taɪrd|adj|Needing rest or sleep.|I'm very tired after work.|yorgun|cansado|cansado|müde|уставший|втомлений
@@ -23,7 +23,7 @@ usually|ˈju.ʒu.ə.li|adv|In most cases.|I usually have breakfast at eight.|gen
 often|ˈɑf.ən|adv|Many times.|I often visit my parents.|sık sık|a menudo|frequentemente|oft|часто|часто
 remember|rɪˈmem.bər|v|To keep something in your mind.|Do you remember my name?|hatırlamak|recordar|lembrar|sich erinnern|помнить|пам'ятати
 forget|fəˈɡet|v|To not remember.|Don't forget your keys!|unutmak|olvidar|esquecer|vergessen|забывать|забувати
-choose|tʃuz|v|To pick one from several things.|Choose a colour you like.|seçmek|elegir|escolher|wählen|выбирать|обирати
+choose|tʃuz|v|To pick one from several things.|Choose a color you like.|seçmek|elegir|escolher|wählen|выбирать|обирати
 decide|dɪˈsaɪd|v|To make a choice after thinking.|We decided to stay at home.|karar vermek|decidir|decidir|entscheiden|решать|вирішувати
 explain|ɪkˈspleɪn|v|To make something clear and easy to understand.|Can you explain this word?|açıklamak|explicar|explicar|erklären|объяснять|пояснювати
 carry|ˈkær.i|v|To hold something while you move.|Can you help me carry this box?|taşımak|llevar, cargar|carregar|tragen|нести|нести
@@ -40,8 +40,8 @@ save|seɪv|v|To keep money to use later.|I'm saving for a new car.|biriktirmek|a
 pay|peɪ|v|To give money for something.|Can I pay by card?|ödemek|pagar|pagar|bezahlen|платить|платити
 cost|kɑst|v|To have a price.|How much does this cost?|tutmak, mal olmak|costar|custar|kosten|стоить|коштувати
 weight|weɪt|n|How heavy someone or something is.|What is your weight?|ağırlık, kilo|peso|peso|Gewicht|вес|вага
-height|haɪt|n|How tall someone or something is.|The height of the door is two metres.|boy, yükseklik|altura|altura|Höhe, Größe|рост, высота|зріст, висота
-neighbour|ˈneɪ.bər|n|A person who lives near you.|Our neighbours are very friendly.|komşu|vecino|vizinho|Nachbar|сосед|сусід
+height|haɪt|n|How tall someone or something is.|The height of the door is two meters.|boy, yükseklik|altura|altura|Höhe, Größe|рост, высота|зріст, висота
+neighbor|ˈneɪ.bər|n|A person who lives near you.|Our neighbors are very friendly.|komşu|vecino|vizinho|Nachbar|сосед|сусід
 boss|bɑs|n|The person in charge of you at work.|My boss gave me a day off.|patron|jefe|chefe|Chef|начальник|начальник
 colleague|ˈkɑl.iɡ|n|A person you work with.|I had lunch with a colleague.|iş arkadaşı|compañero de trabajo|colega de trabalho|Kollege|коллега|колега
 meeting|ˈmi.tɪŋ|n|When people come together to talk.|The meeting starts at ten.|toplantı|reunión|reunião|Besprechung|встреча, собрание|нарада
@@ -101,7 +101,7 @@ passport|ˈpæs.pɔrt|n|An official book you need to travel to other countries.|
 luggage|ˈlʌɡ.ɪdʒ|n|The bags you take when you travel.|My luggage is too heavy.|bagaj, valizler|equipaje|bagagem|Gepäck|багаж|багаж
 flight|flaɪt|n|A trip on a plane.|Our flight leaves at six.|uçuş|vuelo|voo|Flug|рейс, полёт|рейс, політ
 trip|trɪp|n|A short journey to a place and back.|We had a great trip to Cappadocia.|gezi|viaje corto, excursión|passeio, viagem curta|Ausflug|поездка|поїздка
-tourist|ˈtʊr.rɪst|n|A person who visits a place on holiday.|Many tourists visit Antalya.|turist|turista|turista|Tourist|турист|турист
+tourist|ˈtʊr.rɪst|n|A person who visits a place on vacation.|Many tourists visit Antalya.|turist|turista|turista|Tourist|турист|турист
 beach|bitʃ|n|The sandy land next to the sea.|We spent the day on the beach.|plaj, sahil|playa|praia|Strand|пляж|пляж
 museum|mjuˈzi.əm|n|A building where you can see old or important things.|The museum is free on Sundays.|müze|museo|museu|Museum|музей|музей
 library|ˈlaɪ.brər.i|n|A place where you can read or borrow books.|I study at the library.|kütüphane|biblioteca|biblioteca|Bibliothek|библиотека|бібліотека
@@ -123,10 +123,10 @@ finger|ˈfɪŋ.ɡər|n|One of the five long parts at the end of your hand.|I cut
 neck|nek|n|The part of your body between your head and shoulders.|She wears a scarf around her neck.|boyun|cuello|pescoço|Hals|шея|шия
 stomach|ˈstʌm.ək|n|The part inside your body where food goes.|My stomach hurts after lunch.|mide, karın|estómago|estômago|Magen|желудок, живот|шлунок, живіт
 shoulder|ˈʃoʊl.dər|n|The part of your body between your neck and arm.|He carries the bag on his shoulder.|omuz|hombro|ombro|Schulter|плечо|плече
-sofa|ˈsoʊ.fə|n|A long soft seat for two or more people.|Let's sit on the sofa and watch a film.|kanepe|sofá|sofá|Sofa|диван|диван
+sofa|ˈsoʊ.fə|n|A long soft seat for two or more people.|Let's sit on the sofa and watch a movie.|kanepe|sofá|sofá|Sofa|диван|диван
 lamp|læmp|n|A thing that gives light, often on a table.|Turn on the lamp, please.|lamba|lámpara|luminária|Lampe|лампа|лампа
 shelf|ʃelf|n|A flat board on a wall for putting things on.|The books are on the top shelf.|raf|estante|prateleira|Regal|полка|полиця
-wardrobe|ˈwɔr.droʊb|n|A tall cupboard for clothes.|Hang your coat in the wardrobe.|gardırop|armario ropero|guarda-roupa|Kleiderschrank|платяной шкаф|шафа для одягу
+closet|ˈklɑzɪt|n|A small room or cupboard where you keep clothes.|Hang your coat in the closet.|gardırop|armario ropero|guarda-roupa|Kleiderschrank|платяной шкаф|шафа для одягу
 desk|desk|n|A table you work or study at.|My laptop is on my desk.|çalışma masası|escritorio|escrivaninha|Schreibtisch|письменный стол|письмовий стіл
 mirror|ˈmɪr.ər|n|Glass where you can see yourself.|She looks in the mirror.|ayna|espejo|espelho|Spiegel|зеркало|дзеркало
 carpet|ˈkɑr.pɪt|n|A thick cloth that covers a floor.|We bought a Turkish carpet.|halı|alfombra|tapete|Teppich|ковёр|килим
@@ -134,7 +134,7 @@ curtain|ˈkɜr.tən|n|Cloth that hangs at a window.|Close the curtains, it's too
 cupboard|ˈkʌb.əd|n|Furniture with doors and shelves to keep things in.|The cups are in the cupboard.|dolap|alacena|armário|Schrank|шкаф (кухонный)|шафа (кухонна)
 coat|koʊt|n|A long warm piece of clothing you wear outside.|Wear your coat, it's freezing.|palto, mont|abrigo|casaco|Mantel|пальто|пальто
 skirt|skɜrt|n|Clothing for women that hangs from the waist.|She wears a long skirt.|etek|falda|saia|Rock|юбка|спідниця
-jeans|dʒinz|n|Trousers made of strong blue cotton.|I wear jeans every day.|kot pantolon|vaqueros|calça jeans|Jeans|джинсы|джинси
+jeans|dʒinz|n|Pants made of strong blue cotton.|I wear jeans every day.|kot pantolon|vaqueros|calça jeans|Jeans|джинсы|джинси
 sweater|ˈswet.ər|n|A warm piece of clothing for the top of your body.|My grandmother made this sweater.|kazak|jersey|suéter|Pullover|свитер|светр
 lion|ˈlaɪ.ən|n|A large wild cat from Africa.|The lion is the king of the animals.|aslan|león|leão|Löwe|лев|лев
 bear|ber|n|A large, heavy wild animal with thick fur.|We saw a bear in the forest.|ayı|oso|urso|Bär|медведь|ведмідь
@@ -147,7 +147,6 @@ farmer|ˈfɑr.mər|n|A person who grows food or keeps animals on a farm.|The far
 lawyer|ˈlɔɪ.ər|n|A person who helps people with the law.|You should talk to a lawyer.|avukat|abogado|advogado|Anwalt|юрист, адвокат|юрист, адвокат
 chef|ʃef|n|A person who cooks in a restaurant.|The chef makes amazing kebabs.|aşçı, şef|chef|chef de cozinha|Koch|шеф-повар|шеф-кухар
 police|pəˈlis|n|The people whose job is to stop crime.|Call the police!|polis|policía|polícia|Polizei|полиция|поліція
-football|ˈfʊt.bɔl|n|A game where two teams kick a ball.|We watch football every Sunday.|futbol|fútbol|futebol|Fußball|футбол|футбол
 swim|swɪm|v|To move through water using your arms and legs.|I swim in the sea every morning.|yüzmek|nadar|nadar|schwimmen|плавать|плавати
 tennis|ˈten.ɪs|n|A game where players hit a ball over a net.|Do you play tennis?|tenis|tenis|tênis|Tennis|теннис|теніс
 team|tim|n|A group of people who play or work together.|Our team won the match.|takım|equipo|time, equipe|Mannschaft|команда|команда
@@ -159,26 +158,25 @@ routine|ruˈtin|n|The things you usually do every day, in the same order.|Exerci
 nap|næp|n|A short sleep during the day.|My grandfather has a nap after lunch.|şekerleme, kısa uyku|siesta|cochilo|Nickerchen|короткий сон|короткий сон
 laundry|ˈlɔn.dri|n|Clothes that need washing or have just been washed.|I do the laundry on Sundays.|çamaşır|ropa sucia, colada|roupa para lavar|Wäsche|стирка|прання
 guitar|ɡɪˈtɑr|n|A musical instrument with six strings.|He plays the guitar in a band.|gitar|guitarra|violão|Gitarre|гитара|гітара
-camping|ˈkæm.pɪŋ|n|Sleeping in a tent outside on holiday.|We go camping in the mountains.|kamp yapma|acampada|acampamento|Camping|кемпинг|кемпінг
-photography|fəˈtɑɡ.rə.fi|n|Taking photos as a hobby or a job.|Photography is my favourite hobby.|fotoğrafçılık|fotografía|fotografia|Fotografie|фотография (занятие)|фотографія (заняття)
+camping|ˈkæm.pɪŋ|n|Sleeping in a tent outside on vacation.|We go camping in the mountains.|kamp yapma|acampada|acampamento|Camping|кемпинг|кемпінг
+photography|fəˈtɑɡ.rə.fi|n|Taking photos as a hobby or a job.|Photography is my favorite hobby.|fotoğrafçılık|fotografía|fotografia|Fotografie|фотография (занятие)|фотографія (заняття)
 hobby|ˈhɑb.i|n|Something you like doing in your free time.|What are your hobbies?|hobi|pasatiempo|passatempo|Hobby|хобби|хобі
 chess|tʃes|n|A board game for two players with kings and queens.|My son is good at chess.|satranç|ajedrez|xadrez|Schach|шахматы|шахи
 collect|kəˈlekt|v|To get and keep things of one type as a hobby.|I collect old coins.|koleksiyon yapmak|coleccionar|colecionar|sammeln|коллекционировать|колекціонувати
-motorbike|ˈmoʊ.tə.baɪk|n|A vehicle with two wheels and an engine.|He rides his motorbike to work.|motosiklet|moto|moto|Motorrad|мотоцикл|мотоцикл
-petrol|ˈpet.rəl|n|The fuel that most cars use.|Petrol is very expensive now.|benzin|gasolina|gasolina|Benzin|бензин|бензин
-timetable|ˈtaɪmˌteɪ.bəl|n|A list of the times when buses or trains leave.|Check the bus timetable.|tarife, sefer saatleri|horario|horário|Fahrplan|расписание|розклад
+gasoline|ˈɡæsəˌlin|n|The fuel that most cars use; often just called gas.|Gasoline prices went up again.|benzin|gasolina|gasolina|Benzin|бензин|бензин
+bus schedule|ˈbʌs ˌskɛdʒul|n|A list of the times when buses leave.|Check the bus schedule before you go.|tarife, sefer saatleri|horario|horário|Fahrplan|расписание|розклад
 fog|fɑɡ|n|Thick cloud near the ground that is hard to see through.|The fog was so thick we couldn't drive.|sis|niebla|neblina|Nebel|туман|туман
 thunder|ˈθʌn.dər|n|The loud noise in the sky during a storm.|The thunder woke the baby.|gök gürültüsü|trueno|trovão|Donner|гром|грім
 puppy|ˈpʌp.i|n|A young dog.|Our puppy chews everything.|yavru köpek|cachorro (perrito)|filhote de cachorro|Welpe|щенок|цуценя
 kitten|ˈkɪt.ən|n|A young cat.|The kitten is playing with a ball.|yavru kedi|gatito|gatinho|Kätzchen|котёнок|кошеня
-parrot|ˈpær.ət|n|A colourful bird that can copy words.|Our parrot says "hello".|papağan|loro|papagaio|Papagei|попугай|папуга
+parrot|ˈpær.ət|n|A colorful bird that can copy words.|Our parrot says "hello".|papağan|loro|papagaio|Papagei|попугай|папуга
 balcony|ˈbæl.kə.ni|n|A small area outside an upstairs window or door.|We drink tea on the balcony.|balkon|balcón|varanda|Balkon|балкон|балкон
-stairs|sterz|n|Steps that go from one floor to another.|Take the stairs, the lift is broken.|merdiven|escaleras|escada|Treppe|лестница|сходи
+stairs|sterz|n|Steps that go from one floor to another.|Take the stairs, the elevator is broken.|merdiven|escaleras|escada|Treppe|лестница|сходи
 roof|ruf|n|The top cover of a building.|There is a cat on the roof.|çatı|tejado|telhado|Dach|крыша|дах
 scarf|skæf|n|A long piece of cloth you wear around your neck.|Wear a scarf, it's windy.|atkı|bufanda|cachecol|Schal|шарф|шарф
 gloves|ɡlʌvz|n|Clothing for your hands with a part for each finger.|My hands are cold, where are my gloves?|eldiven|guantes|luvas|Handschuhe|перчатки|рукавички
 belt|belt|n|A strip of leather you wear around your waist.|These jeans need a belt.|kemer|cinturón|cinto|Gürtel|ремень|ремінь
-souvenir|ˌsu.vəˈnɪr|n|Something you buy on holiday to remember a place.|I bought a souvenir for my mother.|hediyelik eşya|recuerdo|lembrancinha|Andenken|сувенир|сувенір
+souvenir|ˌsu.vəˈnɪr|n|Something you buy on vacation to remember a place.|I bought a souvenir for my mother.|hediyelik eşya|recuerdo|lembrancinha|Andenken|сувенир|сувенір
 reservation|ˌrez.əˈveɪ.ʃən|n|An arrangement to keep a room, table or seat for you.|I have a reservation for two nights.|rezervasyon|reserva|reserva|Reservierung|бронирование|бронювання
 sightseeing|ˈsaɪtˌsi.ɪŋ|n|Visiting famous places as a tourist.|We went sightseeing in Istanbul.|gezip görme|turismo, visitas|passeio turístico|Besichtigung|осмотр достопримечательностей|огляд пам'яток
 guide|ɡaɪd|n|A person who shows tourists around a place.|Our guide spoke three languages.|rehber|guía|guia|Reiseführer (Person)|гид|гід
@@ -203,16 +201,15 @@ signature|ˈsɪɡ.nə.tʃər|n|Your name written in your own special way.|Put yo
 marital status|ˈmær.ɪ.təl ˌsteɪ.təs|n|Whether you are single, married or divorced.|The form asks for your marital status.|medeni durum|estado civil|estado civil|Familienstand|семейное положение|сімейний стан
 stomachache|ˈstʌm.ək.eɪk|n|A pain in your stomach.|I have a stomachache after lunch.|karın ağrısı|dolor de barriga|dor de barriga|Bauchschmerzen|боль в животе|біль у животі
 sore throat|ˌsɔr ˈθroʊt|n|A pain in your throat, often when you have a cold.|I have a sore throat and can't speak.|boğaz ağrısı|dolor de garganta|dor de garganta|Halsschmerzen|боль в горле|біль у горлі
-plaster|ˈplæ.stər|n|A small sticky piece of material you put over a cut.|The nurse put a plaster on my knee.|yara bandı|tirita|curativo adesivo|Pflaster|пластырь|пластир
 ice pack|ˈaɪs ˌpæk|n|A cold bag you put on a part of your body that hurts.|Put an ice pack on your ankle.|buz torbası|bolsa de hielo|bolsa de gelo|Kühlpack|пакет со льдом|пакет із льодом
 dizzy|ˈdɪz.i|adj|Feeling that everything is turning and you might fall.|I feel dizzy when I stand up.|başı dönen|mareado|tonto, com tontura|schwindelig|чувствующий головокружение|запаморочений
 feel sick|fil sɪk|phr|To feel that you might vomit.|I feel sick on the bus.|midesi bulanmak|tener náuseas|estar enjoado|übel sein|тошнить|нудити
 bruise|bruz|n|A dark mark on your skin after you hit something.|He has a big bruise on his arm.|morluk|moretón|hematoma, roxo|blauer Fleck|синяк|синець
 nurse's office|ˈnɜr.sɪz ˌɑf.ɪs|n|The room in a school where the nurse helps sick students.|Go to the nurse's office if you feel ill.|revir|enfermería (escolar)|enfermaria (da escola)|Krankenzimmer (Schule)|медпункт|медпункт
 emergency|ɪˈmɜr.dʒən.si|n|A sudden dangerous situation where you need help fast.|In an emergency, call 112.|acil durum|emergencia|emergência|Notfall|чрезвычайная ситуация|надзвичайна ситуація
-ambulance|ˈæm.bjə.ləns|n|A vehicle that takes sick or hurt people to hospital.|Call an ambulance!|ambulans|ambulancia|ambulância|Krankenwagen|скорая помощь|швидка допомога
+ambulance|ˈæm.bjə.ləns|n|A vehicle that takes sick or hurt people to the hospital.|Call an ambulance!|ambulans|ambulancia|ambulância|Krankenwagen|скорая помощь|швидка допомога
 fire|faɪr|n|Flames and heat that burn something.|There is a fire in the kitchen!|yangın|incendio|incêndio|Feuer, Brand|пожар|пожежа
-accident|ˈæk.sɪ.dənt|n|Something bad that happens by chance, like a car crash.|There was an accident on the motorway.|kaza|accidente|acidente|Unfall|авария, несчастный случай|аварія, нещасний випадок
+accident|ˈæk.sɪ.dənt|n|Something bad that happens by chance, like a car crash.|There was an accident on the highway.|kaza|accidente|acidente|Unfall|авария, несчастный случай|аварія, нещасний випадок
 injured|ˈɪn.dʒəd|adj|Hurt in an accident.|Two people were injured in the crash.|yaralı|herido|ferido|verletzt|раненый|поранений
 bleeding|ˈbli.dɪŋ|n|Blood coming out of your body.|Press here to stop the bleeding.|kanama|sangrado|sangramento|Blutung|кровотечение|кровотеча
 first aid|ˌfɜrst ˈeɪd|n|Simple help you give an injured person before a doctor comes.|Every teacher learns first aid.|ilk yardım|primeros auxilios|primeiros socorros|Erste Hilfe|первая помощь|перша допомога
@@ -222,37 +219,36 @@ pedestrian crossing|pəˌdes.tri.ən ˈkrɑs.ɪŋ|n|A marked place where people 
 traffic light|ˈtræf.ɪk ˌlaɪt|n|Red, yellow and green lights that control cars.|Stop when the traffic light is red.|trafik ışığı|semáforo|semáforo|Ampel|светофор|світлофор
 seat belt|ˈsit ˌbelt|n|A belt in a car that holds you in your seat.|Put on your seat belt.|emniyet kemeri|cinturón de seguridad|cinto de segurança|Sicherheitsgurt|ремень безопасности|ремінь безпеки
 helmet|ˈhel.mət|n|A hard hat that protects your head.|Always wear a helmet on your bike.|kask|casco|capacete|Helm|шлем|шолом
-give way|ɡɪv ˈweɪ|phr|To let other cars go first.|Give way to cars on the right.|yol vermek|ceder el paso|dar preferência|Vorfahrt gewähren|уступать дорогу|поступатися дорогою
 one-way street|ˌwʌn.weɪ ˈstrit|n|A street where cars can go in only one direction.|You can't turn here, it's a one-way street.|tek yönlü yol|calle de sentido único|rua de mão única|Einbahnstraße|улица с односторонним движением|вулиця з одностороннім рухом
 no parking|noʊ ˈpɑr.kɪŋ|phr|A sign that says you must not leave your car here.|You can't stop here, it says no parking.|park yapılmaz|prohibido aparcar|proibido estacionar|Parkverbot|стоянка запрещена|стоянку заборонено
 bus stop|ˈbʌs ˌstɑp|n|A place where a bus stops to let people on and off.|Wait for me at the bus stop.|otobüs durağı|parada de autobús|ponto de ônibus|Bushaltestelle|автобусная остановка|автобусна зупинка
 platform|ˈplæt.fɔrm|n|The place at a station where you get on a train.|The train leaves from platform 4.|peron|andén|plataforma|Bahnsteig|платформа|платформа
 fare|fer|n|The money you pay for a bus, train or taxi.|The bus fare is 20 lira.|bilet ücreti|tarifa, billete|tarifa|Fahrpreis|стоимость проезда|вартість проїзду
-return ticket|rɪˌtɜrn ˈtɪk.ɪt|n|A ticket to go somewhere and come back.|A return ticket to Ankara, please.|gidiş-dönüş bileti|billete de ida y vuelta|passagem de ida e volta|Rückfahrkarte|билет туда и обратно|квиток туди й назад
+round-trip ticket|ˌraʊnd ˈtrɪp ˌtɪkɪt|n|A ticket to go somewhere and come back.|A round-trip ticket is cheaper.|gidiş-dönüş bileti|billete de ida y vuelta|passagem de ida e volta|Rückfahrkarte|билет туда и обратно|квиток туди й назад
 travel card|ˈtræv.əl ˌkɑrd|n|A card you use to pay for buses and trains.|Top up your travel card at the machine.|ulaşım kartı|tarjeta de transporte|cartão de transporte|Fahrkarte (Zeitkarte)|проездной|проїзний
 get on|ɡet ˈɑn|pv|To go into a bus, train or plane.|Get on the bus at the front door.|binmek (araca)|subir (al autobús)|entrar (no ônibus)|einsteigen|садиться (в транспорт)|сідати (в транспорт)
 get off|ɡet ˈɑf|pv|To leave a bus, train or plane.|Get off at the next stop.|inmek (araçtan)|bajar (del autobús)|descer (do ônibus)|aussteigen|выходить (из транспорта)|виходити (з транспорту)
 delay|dɪˈleɪ|n|A time when something is later than planned.|There is a 20-minute delay on the metro.|gecikme, rötar|retraso|atraso|Verspätung|задержка|затримка
 principal|ˈprɪn.sə.pəl|n|The head of a school.|The principal wants to see your parents.|okul müdürü|director (de escuela)|diretor (de escola)|Schulleiter|директор школы|директор школи
 classroom|ˈklæs.rum|n|A room where students have lessons.|Our classroom is on the second floor.|sınıf (oda)|aula (sala)|sala de aula|Klassenzimmer|классная комната|клас (кімната)
-break time|ˈbreɪk ˌtaɪm|n|The short free time between lessons.|We play football at break time.|teneffüs|recreo|recreio|Pause (Schule)|перемена|перерва
+break time|ˈbreɪk ˌtaɪm|n|The short free time between lessons.|We play soccer at break time.|teneffüs|recreo|recreio|Pause (Schule)|перемена|перерва
 uniform|ˈju.nɪ.fɔrm|n|Special clothes that all students or workers wear.|Students wear a blue uniform.|üniforma, forma|uniforme|uniforme|Uniform|форма (одежда)|форма (одяг)
 report card|rɪˈpɔrt ˌkɑrd|n|A paper with a student's marks.|My report card has all A's.|karne|boletín de notas|boletim escolar|Zeugnis|табель успеваемости|табель успішності
 absent|ˈæb.sənt|adj|Not at school or work.|Ali was absent yesterday.|devamsız, gelmemiş|ausente|ausente|abwesend|отсутствующий|відсутній
 parent-teacher meeting|ˌper.rənt ˈti.tʃər ˌmi.tɪŋ|n|A meeting where parents and teachers talk about a student.|The parent-teacher meeting is on Thursday.|veli toplantısı|reunión de padres|reunião de pais|Elternabend|родительское собрание|батьківські збори
-canteen|kænˈtin|n|A place in a school or office where you can buy food.|We eat lunch in the canteen.|yemekhane, kantin|comedor|cantina|Kantine|столовая|їдальня
+cafeteria|ˌkæfəˈtɪriə|n|A place in a school or office where you can buy food.|We eat lunch in the school cafeteria.|yemekhane, kantin|comedor|cantina|Kantine|столовая|їдальня
 dirty|ˈdɜr.ti|adj|Not clean.|Your shoes are dirty.|kirli|sucio|sujo|schmutzig|грязный|брудний
 heavy|ˈhev.i|adj|Weighing a lot.|This suitcase is too heavy.|ağır|pesado|pesado|schwer (Gewicht)|тяжёлый|важкий (вагою)
 rich|rɪtʃ|adj|Having a lot of money.|He is a rich businessman.|zengin|rico|rico|reich|богатый|багатий
 poor|pɔr|adj|Having very little money.|They were poor when they were young.|fakir|pobre|pobre|arm|бедный|бідний
 safe|seɪf|adj|Not in danger.|This area is very safe at night.|güvenli|seguro|seguro|sicher|безопасный|безпечний
 dangerous|ˈdeɪn.dʒər.əs|adj|Able to hurt you.|It's dangerous to swim here.|tehlikeli|peligroso|perigoso|gefährlich|опасный|небезпечний
-friendly|ˈfrend.li|adj|Kind and nice to other people.|Our neighbours are very friendly.|cana yakın|simpático|simpático|freundlich|дружелюбный|доброзичливий
+friendly|ˈfrend.li|adj|Kind and nice to other people.|Our neighbors are very friendly.|cana yakın|simpático|simpático|freundlich|дружелюбный|доброзичливий
 kind|kaɪnd|adj|Caring and helpful to others.|It was kind of you to help me.|iyi kalpli|amable|gentil|nett, gütig|добрый|добрий
 lazy|ˈleɪ.zi|adj|Not wanting to work or do anything.|I feel lazy on Sundays.|tembel|perezoso|preguiçoso|faul|ленивый|лінивий
 interesting|ˈɪn.trəs.tɪŋ|adj|Making you want to know more.|This book is really interesting.|ilginç|interesante|interessante|interessant|интересный|цікавий
 turn on|ˌtɜrn ˈɑn|pv|To make a machine or light start working.|Turn on the light, please.|açmak (cihaz)|encender|ligar (aparelho)|einschalten|включать|вмикати
-turn off|ˌtɜrn ˈɑf|pv|To make a machine or light stop working.|Turn off your phone in the cinema.|kapatmak (cihaz)|apagar|desligar|ausschalten|выключать|вимикати
+turn off|ˌtɜrn ˈɑf|pv|To make a machine or light stop working.|Turn off your phone in the movie theater.|kapatmak (cihaz)|apagar|desligar|ausschalten|выключать|вимикати
 put on|ˌpʊt ˈɑn|pv|To start wearing a piece of clothing.|Put on your coat, it's cold.|giymek, takmak|ponerse (ropa)|vestir, colocar (roupa)|anziehen (Kleidung)|надевать|надягати
 take off|ˌteɪk ˈɑf|pv|To remove a piece of clothing.|Take off your shoes at the door.|çıkarmak (giysi)|quitarse (ropa)|tirar (roupa)|ausziehen (Kleidung)|снимать (одежду)|знімати (одяг)
 look for|ˈlʊk fɔr|pv|To try to find something.|I'm looking for my keys.|aramak (bulmaya çalışmak)|buscar|procurar|suchen|искать|шукати

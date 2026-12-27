@@ -18,7 +18,7 @@
 "cat.city" = "City";
 "cat.clothes" = "Clothing";
 "cat.college" = "Applying to college";
-"cat.colours" = "Colours";
+"cat.colours" = "Colors";
 "cat.communication" = "Communication";
 "cat.describing" = "Describing things";
 "cat.doctor" = "Doctor's appointment";
@@ -83,7 +83,7 @@
 "dict.translate" = "Translate";
 "dict.translating" = "Translating…";
 "home.card" = "%ld of %ld";
-"home.locked" = "%@ words are part of Premium. Unlock them to see every card and practise speaking.";
+"home.locked" = "%@ words are part of Premium. Unlock them to see every card and practice speaking.";
 "home.next" = "Next word";
 "home.previous" = "Previous word";
 "home.save" = "Save";
@@ -96,7 +96,7 @@
 "level.c1" = "Advanced";
 "level.c2" = "Proficient";
 "levelup.early" = "Already know these words? Take the %@ test to move up →";
-"levelup.fail.body" = "You got %ld of %ld right. You need %ld. Practise the words below and try again.";
+"levelup.fail.body" = "You got %ld of %ld right. You need %ld. Practice the words below and try again.";
 "levelup.fail.title" = "Almost there!";
 "levelup.learned" = "%ld / %ld words";
 "levelup.pass.body" = "New words are waiting for you. Keep going!";
@@ -132,7 +132,7 @@
 "pairs.again" = "Try again";
 "pairs.compare" = "Tap a word to hear the difference";
 "pairs.intro" = "Pick two sounds. You will hear one word, then choose which one it was.";
-"pairs.missed" = "Practise these pairs";
+"pairs.missed" = "Practice these pairs";
 "pairs.subtitle" = "Train your ear: ship or sheep?";
 "pairs.title" = "Similar sounds";
 "paywall.best" = "Best value";
@@ -187,7 +187,7 @@
 "practice.quizSaved" = "Quiz my saved words";
 "practice.review" = "Time to review";
 "practice.reviewCount" = "%ld words are waiting";
-"practice.reviewNone" = "Nothing due now. Words you practise come back here at the right time.";
+"practice.reviewNone" = "Nothing due now. Words you practice come back here at the right time.";
 "practice.saved" = "Saved words";
 "practice.stage" = "Stage %ld";
 "practice.words" = "%ld words";

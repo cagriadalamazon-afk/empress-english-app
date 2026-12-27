@@ -1107,13 +1107,13 @@
 "c": "people"
 },
 {
-"id": "b1-behaviour",
-"w": "behaviour",
+"id": "b1-behavior",
+"w": "behavior",
 "ipa": "bɪˈheɪ.vjər",
 "pos": "n",
 "lvl": "B1",
 "def": "The way someone acts.",
-"ex": "His behaviour was very rude.",
+"ex": "His behavior was very rude.",
 "m": {
 "tr": "davranış",
 "es": "comportamiento",
@@ -1248,7 +1248,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "What you think about something.",
-"ex": "In my opinion, the film was too long.",
+"ex": "In my opinion, the movie was too long.",
 "m": {
 "tr": "görüş",
 "es": "opinión",
@@ -2189,40 +2189,13 @@
 "c": "apartment"
 },
 {
-"id": "b1-mould",
-"w": "mould",
-"ipa": "moʊld",
-"pos": "n",
-"lvl": "B1",
-"def": "Black or green stuff that grows on wet walls.",
-"ex": "There's mould in the bathroom.",
-"m": {
-"tr": "küf",
-"es": "moho",
-"pt": "mofo",
-"de": "Schimmel",
-"ru": "плесень",
-"uk": "пліснява"
-},
-"d": {
-"tr": "Nemli duvarlarda büyüyen siyah ya da yeşil madde.",
-"es": "Sustancia negra o verde que crece en paredes húmedas.",
-"pt": "Coisa preta ou verde que cresce em paredes úmidas.",
-"de": "Schwarzes oder grünes Zeug, das an feuchten Wänden wächst.",
-"ru": "Чёрный или зелёный налёт на сырых стенах.",
-"uk": "Чорний чи зелений наліт на вологих стінах."
-},
-"e": "🦠",
-"c": "apartment"
-},
-{
-"id": "b1-power-cut",
-"w": "power cut",
-"ipa": "ˈpaʊr ˌkʌt",
+"id": "b1-power-outage",
+"w": "power outage",
+"ipa": "ˈpaʊər ˌaʊtɪdʒ",
 "pos": "n",
 "lvl": "B1",
 "def": "A time when there is no electricity.",
-"ex": "We had a power cut last night.",
+"ex": "We had a power outage last night.",
 "m": {
 "tr": "elektrik kesintisi",
 "es": "apagón",
@@ -2249,7 +2222,7 @@
 "pos": "adj",
 "lvl": "B1",
 "def": "Unable to get into your home because you don't have the key.",
-"ex": "I'm locked out of my flat.",
+"ex": "I'm locked out of my apartment.",
 "m": {
 "tr": "kapıda kalmış",
 "es": "quedarse fuera sin llave",
@@ -2465,7 +2438,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "Money you pay regularly to get a service.",
-"ex": "I cancelled my music subscription.",
+"ex": "I canceled my music subscription.",
 "m": {
 "tr": "abonelik",
 "es": "suscripción",
@@ -2491,7 +2464,7 @@
 "ipa": "ˈdraɪ.vɪŋ ˌtest",
 "pos": "n",
 "lvl": "B1",
-"def": "The test you take to get a driving licence.",
+"def": "The test you take to get a driver's license.",
 "ex": "I passed my driving test the first time!",
 "m": {
 "tr": "direksiyon sınavı",
@@ -2518,7 +2491,7 @@
 "ipa": "ˈlɜr.nəz ˌpɜr.mɪt",
 "pos": "n",
 "lvl": "B1",
-"def": "A paper that lets you practise driving with a teacher.",
+"def": "A paper that lets you practice driving with a teacher.",
 "ex": "You need a learner's permit before driving lessons.",
 "m": {
 "tr": "öğrenci sürücü izni",
@@ -2567,13 +2540,13 @@
 "c": "license"
 },
 {
-"id": "b1-theory-test",
-"w": "theory test",
-"ipa": "ˈθɪr.ri ˌtest",
+"id": "b1-written-test",
+"w": "written test",
+"ipa": "ˈrɪtən ˌtɛst",
 "pos": "n",
 "lvl": "B1",
 "def": "A written test about road rules.",
-"ex": "Study the road signs for the theory test.",
+"ex": "I passed the written test on my first try.",
 "m": {
 "tr": "teorik sınav",
 "es": "examen teórico",
@@ -2783,13 +2756,13 @@
 "c": "bank"
 },
 {
-"id": "b1-cash-machine",
-"w": "cash machine",
-"ipa": "ˈkæʃ məˌʃin",
+"id": "b1-atm",
+"w": "ATM",
+"ipa": "ˌeɪ ti ˈɛm",
 "pos": "n",
 "lvl": "B1",
 "def": "A machine in the street where you get money with your card.",
-"ex": "Is there a cash machine near here?",
+"ex": "Is there an ATM near here?",
 "m": {
 "tr": "bankamatik, ATM",
 "es": "cajero automático",
@@ -2919,13 +2892,13 @@
 "c": "bank"
 },
 {
-"id": "b1-town-hall",
-"w": "town hall",
-"ipa": "ˌtaʊn ˈhɔl",
+"id": "b1-city-hall",
+"w": "city hall",
+"ipa": "ˌsɪti ˈhɔl",
 "pos": "n",
 "lvl": "B1",
 "def": "The building where the local government works.",
-"ex": "You can get the form at the town hall.",
+"ex": "The meeting is at city hall.",
 "m": {
 "tr": "belediye binası",
 "es": "ayuntamiento",
@@ -2974,13 +2947,13 @@
 "p": "♻️"
 },
 {
-"id": "b1-rubbish-collection",
-"w": "rubbish collection",
-"ipa": "ˈrʌb.ɪʃ kəˌlek.ʃən",
+"id": "b1-trash-collection",
+"w": "trash collection",
+"ipa": "ˈtræʃ kəˌlɛkʃən",
 "pos": "n",
 "lvl": "B1",
-"def": "When the town takes away your rubbish.",
-"ex": "Rubbish collection is on Tuesday mornings.",
+"def": "When the city takes away your trash.",
+"ex": "Trash collection is on Tuesday.",
 "m": {
 "tr": "çöp toplama",
 "es": "recogida de basura",
@@ -3055,13 +3028,13 @@
 "c": "townServices"
 },
 {
-"id": "b1-council",
-"w": "council",
-"ipa": "ˈkaʊn.səl",
+"id": "b1-city-council",
+"w": "city council",
+"ipa": "ˌsɪti ˈkaʊnsəl",
 "pos": "n",
 "lvl": "B1",
-"def": "The group of people who run a town or city.",
-"ex": "The council is building a new park.",
+"def": "The group of people who run a city or town.",
+"ex": "The city council voted for a new park.",
 "m": {
 "tr": "belediye meclisi",
 "es": "consejo municipal",
@@ -3082,13 +3055,13 @@
 "c": "townServices"
 },
 {
-"id": "b1-community-centre",
-"w": "community centre",
+"id": "b1-community-center",
+"w": "community center",
 "ipa": "kəˈmju.nə.ti ˌsen.tər",
 "pos": "n",
 "lvl": "B1",
 "def": "A building where local people meet and take classes.",
-"ex": "There are free English classes at the community centre.",
+"ex": "There are free English classes at the community center.",
 "m": {
 "tr": "halk merkezi",
 "es": "centro comunitario",
@@ -3136,13 +3109,13 @@
 "c": "townServices"
 },
 {
-"id": "b1-counsellor",
-"w": "counsellor",
+"id": "b1-counselor",
+"w": "counselor",
 "ipa": "ˈkaʊn.səl.ər",
 "pos": "n",
 "lvl": "B1",
 "def": "A person whose job is to listen and give advice about problems.",
-"ex": "The school counsellor helped me a lot.",
+"ex": "The school counselor helped me a lot.",
 "m": {
 "tr": "danışman, rehber öğretmen",
 "es": "orientador, consejero",
@@ -3276,7 +3249,7 @@
 "ipa": "ˈtʃær.ə.ti",
 "pos": "n",
 "lvl": "B1",
-"def": "An organisation that collects money to help people.",
+"def": "An organization that collects money to help people.",
 "ex": "We give old clothes to charity.",
 "m": {
 "tr": "hayır kurumu",
@@ -3951,7 +3924,7 @@
 "ipa": "ˈtɜr.kwɔɪz",
 "pos": "adj",
 "lvl": "B1",
-"def": "A blue-green colour like a tropical sea.",
+"def": "A blue-green color like a tropical sea.",
 "ex": "The water was turquoise.",
 "m": {
 "tr": "turkuaz",
@@ -3978,7 +3951,7 @@
 "ipa": "məˈruːn",
 "pos": "adj",
 "lvl": "B1",
-"def": "A dark red-brown colour.",
+"def": "A dark red-brown color.",
 "ex": "The school uniform is maroon.",
 "m": {
 "tr": "bordo",
@@ -4005,7 +3978,7 @@
 "ipa": "ˈlaɪ.lək",
 "pos": "adj",
 "lvl": "B1",
-"def": "A light purple colour.",
+"def": "A light purple color.",
 "ex": "She wore a lilac dress.",
 "m": {
 "tr": "leylak rengi",
@@ -4032,7 +4005,7 @@
 "ipa": "ʃeɪd",
 "pos": "n",
 "lvl": "B1",
-"def": "A slightly different form of a colour.",
+"def": "A slightly different form of a color.",
 "ex": "I like this shade of green.",
 "m": {
 "tr": "ton (renk)",
@@ -4135,13 +4108,13 @@
 "c": "moreTopics"
 },
 {
-"id": "b1-neighbourhood",
-"w": "neighbourhood",
+"id": "b1-neighborhood",
+"w": "neighborhood",
 "ipa": "ˈneɪ.bər.hʊd",
 "pos": "n",
 "lvl": "B1",
 "def": "The area around your home.",
-"ex": "It's a friendly neighbourhood.",
+"ex": "It's a friendly neighborhood.",
 "m": {
 "tr": "mahalle",
 "es": "barrio",
@@ -4162,13 +4135,13 @@
 "c": "moreTopics"
 },
 {
-"id": "b1-pavement",
-"w": "pavement",
-"ipa": "ˈpeɪv.mənt",
+"id": "b1-sidewalk",
+"w": "sidewalk",
+"ipa": "ˈsaɪdˌwɔk",
 "pos": "n",
 "lvl": "B1",
 "def": "The path at the side of a road for people to walk on.",
-"ex": "Walk on the pavement, not the road.",
+"ex": "Walk on the sidewalk, not on the road.",
 "m": {
 "tr": "kaldırım",
 "es": "acera",
@@ -4221,7 +4194,7 @@
 "ipa": "ˈlænd.mɑrk",
 "pos": "n",
 "lvl": "B1",
-"def": "A famous building or place that is easy to recognise.",
+"def": "A famous building or place that is easy to recognize.",
 "ex": "The Galata Tower is a famous landmark.",
 "m": {
 "tr": "simge yapı",
@@ -5061,7 +5034,7 @@
 "ipa": "ˈpæs.ən.dʒər",
 "pos": "n",
 "lvl": "B1",
-"def": "A person travelling in a car, bus, train or plane who is not driving.",
+"def": "A person traveling in a car, bus, train or plane who is not driving.",
 "ex": "The bus had twenty passengers.",
 "m": {
 "tr": "yolcu",
@@ -5111,13 +5084,13 @@
 "p": "🚙"
 },
 {
-"id": "b1-motorway",
-"w": "motorway",
-"ipa": "ˈmoʊ.tər.weɪ",
+"id": "b1-freeway",
+"w": "freeway",
+"ipa": "ˈfriˌweɪ",
 "pos": "n",
 "lvl": "B1",
 "def": "A big, fast road between cities.",
-"ex": "We drove to Ankara on the motorway.",
+"ex": "The freeway was busy this morning.",
 "m": {
 "tr": "otoyol",
 "es": "autopista",
@@ -5198,7 +5171,7 @@
 "ipa": "sut",
 "pos": "n",
 "lvl": "B1",
-"def": "A jacket and trousers made from the same cloth.",
+"def": "A jacket and pants made from the same cloth.",
 "ex": "He wears a suit to work.",
 "m": {
 "tr": "takım elbise",
@@ -5469,8 +5442,8 @@
 "ipa": "ˈsʌb.dʒɪkt",
 "pos": "n",
 "lvl": "B1",
-"def": "Something you study at school, like maths or history.",
-"ex": "My favourite subject is biology.",
+"def": "Something you study at school, like math or history.",
+"ex": "My favorite subject is biology.",
 "m": {
 "tr": "ders (konu)",
 "es": "asignatura",
@@ -5550,7 +5523,7 @@
 "ipa": "rɪˈvaɪz",
 "pos": "v",
 "lvl": "B1",
-"def": "To change something to make it better or more correct. In British English, also: to study again before an exam.",
+"def": "To change something to make it better or more correct.",
 "ex": "We need to revise our plans after the meeting.",
 "m": {
 "tr": "revize etmek, gözden geçirip değiştirmek",
@@ -5561,12 +5534,12 @@
 "uk": "переглядати, змінювати"
 },
 "d": {
-"tr": "Bir şeyi daha iyi ya da daha doğru yapmak için değiştirmek. İngiliz İngilizcesinde ayrıca: sınavdan önce tekrar çalışmak.",
-"es": "Cambiar algo para mejorarlo o corregirlo. En inglés británico, también: repasar antes de un examen.",
-"pt": "Mudar algo para melhorar ou corrigir. No inglês britânico, também: revisar a matéria antes de uma prova.",
-"de": "Etwas ändern, um es besser oder richtiger zu machen. Im britischen Englisch auch: vor einer Prüfung lernen.",
-"ru": "Изменить что-то, чтобы стало лучше или точнее. В британском английском также: повторять материал перед экзаменом.",
-"uk": "Змінити щось, щоб стало краще або точніше. У британській англійській також: повторювати матеріал перед іспитом."
+"tr": "Bir şeyi daha iyi ya da daha doğru yapmak için değiştirmek.",
+"es": "Cambiar algo para mejorarlo o corregirlo.",
+"pt": "Mudar algo para melhorar ou corrigir.",
+"de": "Etwas ändern, um es besser oder richtiger zu machen.",
+"ru": "Изменить что-то, чтобы стало лучше или точнее.",
+"uk": "Змінити щось, щоб стало краще або точніше."
 },
 "e": "✏️",
 "c": "school"
@@ -5821,7 +5794,7 @@
 "ipa": "ˌdes.təˈneɪ.ʃən",
 "pos": "n",
 "lvl": "B1",
-"def": "The place you are travelling to.",
+"def": "The place you are traveling to.",
 "ex": "We reached our destination at midnight.",
 "m": {
 "tr": "varış yeri",
@@ -6850,7 +6823,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "A teacher who teaches one student or a small group.",
-"ex": "She has a maths tutor on Saturdays.",
+"ex": "She has a math tutor on Saturdays.",
 "m": {
 "tr": "özel öğretmen",
 "es": "profesor particular",
@@ -7034,13 +7007,13 @@
 "c": "atSchool"
 },
 {
-"id": "b1-gp",
-"w": "GP",
-"ipa": "ˌdʒiˈpi",
+"id": "b1-family-doctor",
+"w": "family doctor",
+"ipa": "ˌfæməli ˈdɑktər",
 "pos": "n",
 "lvl": "B1",
 "def": "A family doctor who treats general illnesses.",
-"ex": "See your GP if the pain continues.",
+"ex": "Make an appointment with your family doctor.",
 "m": {
 "tr": "aile hekimi",
 "es": "médico de cabecera",
@@ -7063,26 +7036,26 @@
 {
 "id": "b1-surgery",
 "w": "surgery",
-"ipa": "ˈsɜr.dʒər.i",
+"ipa": "ˈsɜrdʒəri",
 "pos": "n",
 "lvl": "B1",
-"def": "The place where a doctor sees patients.",
-"ex": "The surgery opens at eight.",
+"def": "A medical operation, or the work of a surgeon.",
+"ex": "He needs surgery on his knee.",
 "m": {
-"tr": "muayenehane",
-"es": "consultorio",
-"pt": "consultório",
-"de": "Arztpraxis",
-"ru": "врачебный кабинет",
-"uk": "лікарський кабінет"
+"tr": "cerrahi müdahale, ameliyat",
+"es": "cirugía",
+"pt": "cirurgia (operação)",
+"de": "Operation, Chirurgie",
+"ru": "операция, хирургия",
+"uk": "операція, хірургія"
 },
 "d": {
-"tr": "Doktorun hastalarını gördüğü yer.",
-"es": "El lugar donde el médico atiende a los pacientes.",
-"pt": "O lugar onde o médico atende os pacientes.",
-"de": "Ort, an dem ein Arzt Patienten empfängt.",
-"ru": "Место, где врач принимает пациентов.",
-"uk": "Місце, де лікар приймає пацієнтів."
+"tr": "Tıbbi ameliyat ya da cerrahın işi.",
+"es": "Una operación médica o el trabajo de un cirujano.",
+"pt": "Uma operação médica ou o trabalho de um cirurgião.",
+"de": "Ein medizinischer Eingriff oder die Arbeit eines Chirurgen.",
+"ru": "Медицинская операция или работа хирурга.",
+"uk": "Медична операція або робота хірурга."
 },
 "e": "🏥",
 "c": "doctor"
@@ -7521,13 +7494,13 @@
 "c": "apartment"
 },
 {
-"id": "b1-flatmate",
-"w": "flatmate",
-"ipa": "ˈflæt.meɪt",
+"id": "b1-roommate",
+"w": "roommate",
+"ipa": "ˈrumˌmeɪt",
 "pos": "n",
 "lvl": "B1",
-"def": "A person you share a flat with.",
-"ex": "My flatmate cooks every Sunday.",
+"def": "A person you share an apartment or room with.",
+"ex": "My roommate is from Brazil.",
 "m": {
 "tr": "ev arkadaşı",
 "es": "compañero de piso",
@@ -7630,13 +7603,13 @@
 "p": "🪳"
 },
 {
-"id": "b1-noisy-neighbours",
-"w": "noisy neighbours",
+"id": "b1-noisy-neighbors",
+"w": "noisy neighbors",
 "ipa": "ˌnɔɪ.zi ˈneɪ.bərz",
 "pos": "n",
 "lvl": "B1",
 "def": "People living near you who make a lot of noise.",
-"ex": "Our noisy neighbours play music all night.",
+"ex": "Our noisy neighbors play music all night.",
 "m": {
 "tr": "gürültücü komşular",
 "es": "vecinos ruidosos",
@@ -7901,13 +7874,13 @@
 "c": "license"
 },
 {
-"id": "b1-indicator",
-"w": "indicator",
-"ipa": "ˈɪn.dɪ.keɪ.tər",
+"id": "b1-turn-signal",
+"w": "turn signal",
+"ipa": "ˈtɜrn ˌsɪɡnəl",
 "pos": "n",
 "lvl": "B1",
 "def": "A flashing light that shows which way a car will turn.",
-"ex": "Use your indicator before you turn.",
+"ex": "Use your turn signal before you turn.",
 "m": {
 "tr": "sinyal lambası",
 "es": "intermitente",
@@ -8333,20 +8306,20 @@
 "c": "townServices"
 },
 {
-"id": "b1-queue",
-"w": "queue",
-"ipa": "kju",
-"pos": "n",
+"id": "b1-wait-in-line",
+"w": "wait in line",
+"ipa": "ˌweɪt ɪn ˈlaɪn",
+"pos": "phr",
 "lvl": "B1",
-"def": "A line of people waiting for something.",
-"ex": "There was a long queue at the bank.",
+"def": "To stand behind other people until it is your turn.",
+"ex": "We had to wait in line for an hour.",
 "m": {
-"tr": "kuyruk, sıra",
-"es": "cola, fila",
-"pt": "fila",
-"de": "Warteschlange",
-"ru": "очередь",
-"uk": "черга"
+"tr": "sırada beklemek",
+"es": "hacer cola",
+"pt": "esperar na fila",
+"de": "Schlange stehen",
+"ru": "стоять в очереди",
+"uk": "стояти в черзі"
 },
 "d": {
 "tr": "Bir şeyi bekleyen insan sırası.",
@@ -8387,13 +8360,13 @@
 "c": "support"
 },
 {
-"id": "b1-advice-centre",
-"w": "advice centre",
+"id": "b1-advice-center",
+"w": "advice center",
 "ipa": "ədˈvaɪs ˌsen.tər",
 "pos": "n",
 "lvl": "B1",
 "def": "A place where you can get free help with problems.",
-"ex": "The advice centre helped me with my rent.",
+"ex": "The advice center helped me with my rent.",
 "m": {
 "tr": "danışma merkezi",
 "es": "centro de asesoramiento",
@@ -8851,7 +8824,7 @@
 "ipa": "ˈkɔrs.wɜrk",
 "pos": "n",
 "lvl": "B1",
-"def": "Work students do during a course that counts towards the final mark.",
+"def": "Work students do during a course that counts toward the final mark.",
 "ex": "Coursework is 40% of the final grade.",
 "m": {
 "tr": "dönem ödevi",
@@ -8983,26 +8956,26 @@
 {
 "id": "b1-revision",
 "w": "revision",
-"ipa": "rɪˈvɪʒ.ən",
+"ipa": "rɪˈvɪʒən",
 "pos": "n",
 "lvl": "B1",
-"def": "Studying again what you learned before an exam.",
-"ex": "I'm doing revision for my science test.",
+"def": "A change that makes something better, or a new, improved version.",
+"ex": "The report needs a few revisions.",
 "m": {
-"tr": "sınav tekrarı",
-"es": "repaso",
-"pt": "revisão (estudos)",
-"de": "Wiederholung (Lernen)",
-"ru": "повторение материала",
-"uk": "повторення матеріалу"
+"tr": "düzeltme, revizyon",
+"es": "corrección, revisión",
+"pt": "correção, revisão (de texto)",
+"de": "Überarbeitung",
+"ru": "исправление, переработка",
+"uk": "виправлення, доопрацювання"
 },
 "d": {
-"tr": "Sınavdan önce öğrendiklerini yeniden çalışmak.",
-"es": "Volver a estudiar lo aprendido antes de un examen.",
-"pt": "Estudar de novo o que aprendeu antes de uma prova.",
-"de": "Vor einer Prüfung den Stoff wiederholen.",
-"ru": "Повторное изучение перед экзаменом.",
-"uk": "Повторне вивчення перед іспитом."
+"tr": "Bir şeyi daha iyi yapan değişiklik ya da yeni, düzeltilmiş hali.",
+"es": "Un cambio que mejora algo, o una versión nueva y mejorada.",
+"pt": "Uma mudança que melhora algo, ou uma versão nova e melhorada.",
+"de": "Eine Änderung, die etwas verbessert, oder eine neue Fassung.",
+"ru": "Изменение к лучшему или новая, исправленная версия.",
+"uk": "Зміна на краще або нова, виправлена версія."
 },
 "e": "📖",
 "c": "atSchool"
@@ -9202,7 +9175,7 @@
 "ipa": "rɪˈwɔrd",
 "pos": "n",
 "lvl": "B1",
-"def": "Something good given for good work or behaviour.",
+"def": "Something good given for good work or behavior.",
 "ex": "Stickers are a reward for good work.",
 "m": {
 "tr": "ödül",
@@ -9251,13 +9224,13 @@
 "c": "atSchool"
 },
 {
-"id": "b1-school-counsellor",
-"w": "school counsellor",
+"id": "b1-school-counselor",
+"w": "school counselor",
 "ipa": "ˌskul ˈkaʊn.sə.lər",
 "pos": "n",
 "lvl": "B1",
 "def": "A person at school who helps students with problems.",
-"ex": "You can talk to the school counsellor in private.",
+"ex": "You can talk to the school counselor in private.",
 "m": {
 "tr": "okul rehber öğretmeni",
 "es": "orientador escolar",
@@ -9311,7 +9284,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "Getting better over time.",
-"ex": "Your son is making good progress in maths.",
+"ex": "Your son is making good progress in math.",
 "m": {
 "tr": "ilerleme",
 "es": "progreso",
@@ -9581,7 +9554,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "A safe place where people meet after leaving a building.",
-"ex": "Go to the assembly point in the car park.",
+"ex": "Go to the assembly point in the parking lot.",
 "m": {
 "tr": "toplanma noktası",
 "es": "punto de encuentro",
@@ -10202,7 +10175,7 @@
 "pos": "adj",
 "lvl": "B1",
 "def": "Feeling bad about something you did.",
-"ex": "He was ashamed of his behaviour.",
+"ex": "He was ashamed of his behavior.",
 "m": {
 "tr": "utanmış",
 "es": "abochornado (por culpa)",
@@ -11523,13 +11496,13 @@
 "c": "jobs"
 },
 {
-"id": "b1-estate-agent",
-"w": "estate agent",
-"ipa": "ɪˈsteɪt ˌeɪ.dʒənt",
+"id": "b1-real-estate-agent",
+"w": "real estate agent",
+"ipa": "ˈril ɪˌsteɪt ˌeɪdʒənt",
 "pos": "n",
 "lvl": "B1",
 "def": "A person who helps people buy, sell or rent homes.",
-"ex": "The estate agent showed us the flat.",
+"ex": "Our real real estate agent found us a great house.",
 "m": {
 "tr": "emlakçı",
 "es": "agente inmobiliario",
@@ -12907,7 +12880,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "One route of a metro or train system.",
-"ex": "Take the red line to the city centre.",
+"ex": "Take the red line to the city center.",
 "m": {
 "tr": "hat",
 "es": "línea",
@@ -13549,13 +13522,13 @@
 "c": "schoolNurse"
 },
 {
-"id": "b1-diarrhoea",
-"w": "diarrhoea",
+"id": "b1-diarrhea",
+"w": "diarrhea",
 "ipa": "ˌdaɪ.əˈri.ə",
 "pos": "n",
 "lvl": "B1",
 "def": "An illness when you need the toilet often and it is liquid.",
-"ex": "Drink lots of water if you have diarrhoea.",
+"ex": "Drink lots of water if you have diarrhea.",
 "m": {
 "tr": "ishal",
 "es": "diarrea",
@@ -13989,7 +13962,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "Practice to get better at a sport.",
-"ex": "We have football training on Tuesdays.",
+"ex": "We have soccer training on Tuesdays.",
 "m": {
 "tr": "antrenman (takım)",
 "es": "entrenamiento",
@@ -14016,7 +13989,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "A very fast run over a short distance.",
-"ex": "He won the 100-metre sprint.",
+"ex": "He won the 100-meter sprint.",
 "m": {
 "tr": "sürat koşusu",
 "es": "carrera de velocidad",
@@ -14042,7 +14015,7 @@
 "ipa": "ˈmer.ə.θɑn",
 "pos": "n",
 "lvl": "B1",
-"def": "A running race of about 42 kilometres.",
+"def": "A running race of about 42 kilometers.",
 "ex": "She ran the Istanbul marathon.",
 "m": {
 "tr": "maraton",
@@ -14226,13 +14199,13 @@
 "c": "sports"
 },
 {
-"id": "b1-traffic-warden",
-"w": "traffic warden",
-"ipa": "ˈtræf.ɪk ˌwɔr.dən",
+"id": "b1-parking-officer",
+"w": "parking officer",
+"ipa": "ˈpɑrkɪŋ ˌɔfəsər",
 "pos": "n",
 "lvl": "B1",
 "def": "A person who checks that cars are parked legally.",
-"ex": "The traffic warden gave me a ticket.",
+"ex": "A parking officer gave me a ticket.",
 "m": {
 "tr": "park görevlisi",
 "es": "controlador de aparcamiento",
@@ -14258,7 +14231,7 @@
 "ipa": "ˈhæz.ərd ˌlaɪts",
 "pos": "n",
 "lvl": "B1",
-"def": "All the car's indicators flashing to warn others.",
+"def": "All the car's turn signals flashing to warn others.",
 "ex": "Turn on your hazard lights if you break down.",
 "m": {
 "tr": "dörtlüler",
@@ -14367,7 +14340,7 @@
 "pos": "phr",
 "lvl": "B1",
 "def": "To stay a safe space behind the car in front.",
-"ex": "Keep your distance on the motorway.",
+"ex": "Keep your distance on the highway.",
 "m": {
 "tr": "mesafeni koru",
 "es": "mantener la distancia",
@@ -14502,7 +14475,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "A red triangle you put on the road behind a broken car.",
-"ex": "Put the warning triangle 50 metres behind the car.",
+"ex": "Put the warning triangle 50 meters behind the car.",
 "m": {
 "tr": "reflektör üçgen",
 "es": "triángulo de emergencia",
@@ -14550,13 +14523,13 @@
 "c": "trafficSafety"
 },
 {
-"id": "b1-dual-carriageway",
-"w": "dual carriageway",
-"ipa": "ˌdu.əl ˈker.ɪdʒ.weɪ",
+"id": "b1-divided-highway",
+"w": "divided highway",
+"ipa": "dɪˌvaɪdɪd ˈhaɪˌweɪ",
 "pos": "n",
 "lvl": "B1",
 "def": "A road with two lanes each way and a strip between them.",
-"ex": "The speed limit on the dual carriageway is 110.",
+"ex": "Stay in the right lane on the divided highway.",
 "m": {
 "tr": "bölünmüş yol",
 "es": "autovía",
@@ -15096,7 +15069,7 @@
 "ipa": "rɪˈzɔrt",
 "pos": "n",
 "lvl": "B1",
-"def": "A place where many people go on holiday.",
+"def": "A place where many people go on vacation.",
 "ex": "Bodrum is a popular resort.",
 "m": {
 "tr": "tatil yeri",
@@ -15259,7 +15232,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "The place where officers check passports.",
-"ex": "There was a long queue at passport control.",
+"ex": "There was a long line at passport control.",
 "m": {
 "tr": "pasaport kontrolü",
 "es": "control de pasaportes",
@@ -15368,7 +15341,7 @@
 "pos": "adj",
 "lvl": "B1",
 "def": "With no furniture in it.",
-"ex": "The flat is unfurnished, so we need a bed.",
+"ex": "The apartment is unfurnished, so we need a bed.",
 "m": {
 "tr": "eşyasız",
 "es": "sin amueblar",
@@ -15821,13 +15794,13 @@
 "c": "bank"
 },
 {
-"id": "b1-bank-holiday",
-"w": "bank holiday",
-"ipa": "ˌbæŋk ˈhɑl.ə.deɪ",
+"id": "b1-public-holiday",
+"w": "public holiday",
+"ipa": "ˌpʌblɪk ˈhɑləˌdeɪ",
 "pos": "n",
 "lvl": "B1",
-"def": "A public holiday when banks and many offices are closed.",
-"ex": "The bank is closed on Monday, it's a bank holiday.",
+"def": "A day when most offices, banks and schools are closed.",
+"ex": "Monday is a public holiday.",
 "m": {
 "tr": "resmî tatil",
 "es": "día festivo",
@@ -16199,13 +16172,13 @@
 "c": "license"
 },
 {
-"id": "b1-handbrake",
-"w": "handbrake",
-"ipa": "ˈhænd.breɪk",
+"id": "b1-parking-brake",
+"w": "parking brake",
+"ipa": "ˈpɑrkɪŋ ˌbreɪk",
 "pos": "n",
 "lvl": "B1",
-"def": "A brake you pull with your hand to keep a car still.",
-"ex": "Put the handbrake on when you park.",
+"def": "A brake you pull or press to keep a car still.",
+"ex": "Always use the parking brake on a hill.",
 "m": {
 "tr": "el freni",
 "es": "freno de mano",
@@ -16638,7 +16611,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "Food given without payment to people who need it.",
-"ex": "The centre offers free meals on Sundays.",
+"ex": "The center offers free meals on Sundays.",
 "m": {
 "tr": "ücretsiz yemek",
 "es": "comidas gratuitas",
@@ -16745,7 +16718,7 @@
 "ipa": "ˈbɪn ˌdeɪ",
 "pos": "n",
 "lvl": "B1",
-"def": "The day when rubbish is collected from your street.",
+"def": "The day when trash is collected from your street.",
 "ex": "Bin day is Thursday.",
 "m": {
 "tr": "çöp toplama günü",
@@ -16794,13 +16767,13 @@
 "c": "townServices"
 },
 {
-"id": "b1-leisure-centre",
-"w": "leisure centre",
-"ipa": "ˈleʒ.ər ˌsen.tər",
+"id": "b1-recreation-center",
+"w": "recreation center",
+"ipa": "ˌrɛkriˈeɪʃən ˌsɛntər",
 "pos": "n",
 "lvl": "B1",
 "def": "A public building with a gym, pool and sports rooms.",
-"ex": "The leisure centre has a new pool.",
+"ex": "The recreation center has a pool.",
 "m": {
 "tr": "spor ve eğlence merkezi",
 "es": "centro de ocio",
@@ -17442,13 +17415,13 @@
 "c": "bizMeetings"
 },
 {
-"id": "b1-summarise",
-"w": "summarise",
+"id": "b1-summarize",
+"w": "summarize",
 "ipa": "ˈsʌm.ə.raɪz",
 "pos": "v",
 "lvl": "B1",
 "def": "To give the main points in a short way.",
-"ex": "Could you summarise what we agreed?",
+"ex": "Could you summarize what we agreed?",
 "m": {
 "tr": "özetlemek",
 "es": "resumir",
@@ -18333,13 +18306,13 @@
 "c": "bizEmails"
 },
 {
-"id": "b1-enquiry",
-"w": "enquiry",
+"id": "b1-inquiry",
+"w": "inquiry",
 "ipa": "ɪnˈkwaɪr.i",
 "pos": "n",
 "lvl": "B1",
 "def": "A question asking for information.",
-"ex": "Thank you for your enquiry about our prices.",
+"ex": "Thank you for your inquiry about our prices.",
 "m": {
 "tr": "bilgi talebi",
 "es": "consulta",
@@ -18770,7 +18743,7 @@
 "ipa": "ˈæk.trəs",
 "pos": "n",
 "lvl": "B1",
-"def": "A woman who acts in films or plays.",
+"def": "A woman who acts in movies or plays.",
 "ex": "She is a famous actress.",
 "m": {
 "tr": "kadın oyuncu",
@@ -19418,7 +19391,7 @@
 "ipa": "ˌæn.əˈmeɪ.ʃən",
 "pos": "n",
 "lvl": "B1",
-"def": "Films made from drawings or computer pictures that move.",
+"def": "Movies made from drawings or computer pictures that move.",
 "ex": "She studies animation.",
 "m": {
 "tr": "animasyon",
@@ -21584,7 +21557,7 @@
 "ipa": "ˈkɑm.ə.di",
 "pos": "n",
 "lvl": "B1",
-"def": "A funny film or play.",
+"def": "A funny movie or play.",
 "ex": "Let's watch a comedy tonight.",
 "m": {
 "tr": "komedi",
@@ -22746,8 +22719,8 @@
 "ipa": "ˈkrɪt.ɪk",
 "pos": "n",
 "lvl": "B1",
-"def": "A person who writes about films, books or food.",
-"ex": "The critics loved the film.",
+"def": "A person who writes about movies, books or food.",
+"ex": "The critics loved the movie.",
 "m": {
 "tr": "eleştirmen",
 "es": "crítico",
@@ -23964,7 +23937,7 @@
 "ipa": "ˈdaɪ.ə.lɔɡ",
 "pos": "n",
 "lvl": "B1",
-"def": "A conversation, often in a book or film.",
+"def": "A conversation, often in a book or movie.",
 "ex": "Read the dialogue with a partner.",
 "m": {
 "tr": "diyalog",
@@ -24100,7 +24073,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "The sad feeling when something is not as good as hoped.",
-"ex": "The film was a big disappointment.",
+"ex": "The movie was a big disappointment.",
 "m": {
 "tr": "hayal kırıklığı",
 "es": "decepción",
@@ -24450,7 +24423,7 @@
 "ipa": "ˌdɑk.jəˈmɛn.tə.ri",
 "pos": "n",
 "lvl": "B1",
-"def": "A film about real facts.",
+"def": "A movie about real facts.",
 "ex": "We watched a documentary about whales.",
 "m": {
 "tr": "belgesel",
@@ -26529,7 +26502,7 @@
 "ipa": "ˈfɪlmˌmeɪ.kər",
 "pos": "n",
 "lvl": "B1",
-"def": "A person who makes films.",
+"def": "A person who makes movies.",
 "ex": "She is a young filmmaker.",
 "m": {
 "tr": "film yapımcısı",
@@ -27443,13 +27416,13 @@
 "c": "food"
 },
 {
-"id": "b1-full-stop",
-"w": "full stop",
-"ipa": "ˌfʊl ˈstɑp",
+"id": "b1-period",
+"w": "period",
+"ipa": "ˈpɪriəd",
 "pos": "n",
 "lvl": "B1",
 "def": "The mark . at the end of a sentence.",
-"ex": "Don't forget the full stop.",
+"ex": "Put a period at the end of the sentence.",
 "m": {
 "tr": "nokta (noktalama)",
 "es": "punto final",
@@ -33482,7 +33455,7 @@
 "pos": "adv",
 "lvl": "B1",
 "def": "Also, and more importantly.",
-"ex": "The flat is cheap. Moreover, it's near the sea.",
+"ex": "The apartment is cheap. Moreover, it's near the sea.",
 "m": {
 "tr": "üstelik",
 "es": "además (es más)",
@@ -36352,7 +36325,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "Corn that is heated until it opens.",
-"ex": "We eat popcorn at the cinema.",
+"ex": "We eat popcorn at the movie theater.",
 "m": {
 "tr": "patlamış mısır",
 "es": "palomitas",
@@ -37079,13 +37052,13 @@
 "c": "people"
 },
 {
-"id": "b1-primary-school",
-"w": "primary school",
-"ipa": "ˈpraɪ.mɛr.i ˌskul",
+"id": "b1-elementary-school",
+"w": "elementary school",
+"ipa": "ˌɛləˈmɛntri ˌskul",
 "pos": "n",
 "lvl": "B1",
 "def": "A school for children aged about 5 to 11.",
-"ex": "My son goes to primary school.",
+"ex": "My son is in elementary school.",
 "m": {
 "tr": "ilkokul",
 "es": "escuela primaria",
@@ -37301,7 +37274,7 @@
 "ipa": "prəˈdu.sər",
 "pos": "n",
 "lvl": "B1",
-"def": "A person or company that makes products or films.",
+"def": "A person or company that makes products or movies.",
 "ex": "He is a music producer.",
 "m": {
 "tr": "yapımcı, üretici",
@@ -39113,7 +39086,7 @@
 "ipa": "rɪˈlis",
 "pos": "v",
 "lvl": "B1",
-"def": "To let go, or to make a film or song available.",
+"def": "To let go, or to make a movie or song available.",
 "ex": "The band will release a new album.",
 "m": {
 "tr": "serbest bırakmak, yayınlamak",
@@ -40539,33 +40512,6 @@
 },
 "e": "♻️",
 "c": "moreTopics"
-},
-{
-"id": "b1-secondary-school",
-"w": "secondary school",
-"ipa": "ˈsɛk.ən.dɛr.i ˌskul",
-"pos": "n",
-"lvl": "B1",
-"def": "A school for children aged about 11 to 18.",
-"ex": "He goes to a secondary school.",
-"m": {
-"tr": "ortaokul ve lise",
-"es": "escuela secundaria",
-"pt": "escola secundária",
-"de": "weiterführende Schule",
-"ru": "средняя школа",
-"uk": "середня школа"
-},
-"d": {
-"tr": "Yaklaşık 11-18 yaş için okul.",
-"es": "Escuela para alumnos de 11 a 18 años.",
-"pt": "Escola para alunos dos 11 aos 18 anos.",
-"de": "Schule für 11- bis 18-Jährige.",
-"ru": "Школа для учеников 11–18 лет.",
-"uk": "Школа для учнів 11–18 років."
-},
-"e": "🏫",
-"c": "atSchool"
 },
 {
 "id": "b1-secretly",
@@ -42655,7 +42601,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "A place to keep things.",
-"ex": "The flat has lots of storage.",
+"ex": "The apartment has lots of storage.",
 "m": {
 "tr": "depolama, saklama yeri",
 "es": "almacenamiento",
@@ -43574,7 +43520,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "A warm cotton top with long sleeves.",
-"ex": "He's wearing a grey sweatshirt.",
+"ex": "He's wearing a gray sweatshirt.",
 "m": {
 "tr": "sweatshirt",
 "es": "sudadera",
@@ -43731,13 +43677,13 @@
 "c": "feelings"
 },
 {
-"id": "b1-takeaway",
-"w": "takeaway",
-"ipa": "ˈteɪk.ə.weɪ",
+"id": "b1-takeout",
+"w": "takeout",
+"ipa": "ˈteɪkˌaʊt",
 "pos": "n",
 "lvl": "B1",
 "def": "Food you buy to eat at home.",
-"ex": "Let's get a takeaway tonight.",
+"ex": "Let's get takeout tonight.",
 "m": {
 "tr": "paket servis",
 "es": "comida para llevar",
@@ -44142,7 +44088,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "A teenager.",
-"ex": "The film is popular with teens.",
+"ex": "The movie is popular with teens.",
 "m": {
 "tr": "genç (ergen)",
 "es": "adolescente",
@@ -44439,7 +44385,7 @@
 "ipa": "ˈθrɪl.ər",
 "pos": "n",
 "lvl": "B1",
-"def": "An exciting film or book about crime or danger.",
+"def": "An exciting movie or book about crime or danger.",
 "ex": "I'm reading a good thriller.",
 "m": {
 "tr": "gerilim filmi/romanı",
@@ -44596,13 +44542,13 @@
 "c": "home"
 },
 {
-"id": "b1-tin",
-"w": "tin",
-"ipa": "tɪn",
+"id": "b1-can",
+"w": "can",
+"ipa": "kæn",
 "pos": "n",
 "lvl": "B1",
-"def": "A metal container for food (UK).",
-"ex": "Open a tin of beans.",
+"def": "A metal container for food or drinks.",
+"ex": "Open a can of tomatoes.",
 "m": {
 "tr": "teneke kutu",
 "es": "lata",
@@ -44629,7 +44575,7 @@
 "pos": "adj",
 "lvl": "B1",
 "def": "Very small.",
-"ex": "The flat is tiny.",
+"ex": "The apartment is tiny.",
 "m": {
 "tr": "minicik",
 "es": "diminuto",
@@ -46388,7 +46334,7 @@
 "pos": "n",
 "lvl": "B1",
 "def": "A person hurt by a crime or accident.",
-"ex": "The victim was taken to hospital.",
+"ex": "The victim was taken to the hospital.",
 "m": {
 "tr": "kurban, mağdur",
 "es": "víctima",
@@ -47227,7 +47173,7 @@
 "pos": "adj",
 "lvl": "B1",
 "def": "Having a value, or good enough to do.",
-"ex": "The film is worth watching.",
+"ex": "The movie is worth watching.",
 "m": {
 "tr": "değer, değmek",
 "es": "vale (la pena)",
@@ -48202,7 +48148,7 @@
 "pos": "v",
 "lvl": "B1",
 "def": "To take someone into a hospital.",
-"ex": "He was admitted to hospital.",
+"ex": "He was admitted to the hospital.",
 "m": {
 "tr": "yatırmak (hastaneye)",
 "es": "ingresar",
@@ -48688,7 +48634,7 @@
 "ipa": "ˈkɑp.i.raɪt",
 "pos": "n",
 "lvl": "B1",
-"def": "The legal right to own a book, song or film.",
+"def": "The legal right to own a book, song or movie.",
 "ex": "The song is protected by copyright.",
 "m": {
 "tr": "telif hakkı",
@@ -48789,33 +48735,6 @@
 "uk": "Доказ, що був в іншому місці."
 },
 "e": "🕵️",
-"c": "legal"
-},
-{
-"id": "b1-offence",
-"w": "offence",
-"ipa": "əˈfɛns",
-"pos": "n",
-"lvl": "B1",
-"def": "A crime or broken law.",
-"ex": "Driving without a license is an offence.",
-"m": {
-"tr": "suç (kabahat)",
-"es": "delito (infracción)",
-"pt": "delito (infração)",
-"de": "Straftat (Vergehen)",
-"ru": "правонарушение",
-"uk": "правопорушення"
-},
-"d": {
-"tr": "Bir suç ya da çiğnenen kanun.",
-"es": "Acción contra la ley.",
-"pt": "Ação contra a lei.",
-"de": "Verstoß gegen das Gesetz.",
-"ru": "Нарушение закона.",
-"uk": "Порушення закону."
-},
-"e": "🚫",
 "c": "legal"
 },
 {
@@ -51739,13 +51658,13 @@
 "c": "hospitality"
 },
 {
-"id": "b1-starter",
-"w": "starter",
-"ipa": "ˈstɑr.tər",
+"id": "b1-appetizer",
+"w": "appetizer",
+"ipa": "ˈæpəˌtaɪzər",
 "pos": "n",
 "lvl": "B1",
 "def": "A small dish before the main meal.",
-"ex": "I'll have soup as a starter.",
+"ex": "We shared an appetizer before dinner.",
 "m": {
 "tr": "başlangıç (meze)",
 "es": "entrante",
@@ -51956,13 +51875,13 @@
 "c": "aviation"
 },
 {
-"id": "b1-cancelled",
-"w": "cancelled",
+"id": "b1-canceled",
+"w": "canceled",
 "ipa": "ˈkæn.səld",
 "pos": "adj",
 "lvl": "B1",
 "def": "Not going to happen.",
-"ex": "The flight was cancelled because of snow.",
+"ex": "The flight was canceled because of snow.",
 "m": {
 "tr": "iptal edilmiş",
 "es": "cancelado",

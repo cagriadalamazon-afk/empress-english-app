@@ -56,7 +56,7 @@ extension WordCategory {
         case .publicTransport: [.a2, .b1]
         case .routine: [.a1, .a2]
         case .school: [.a1, .a2, .b1]
-        case .schoolNurse: [.a2, .b1]
+        case .schoolNurse: [.b1]
         case .shopping: [.a1, .a2]
         case .sports: [.a2, .b1]
         case .support: [.b1, .b2]

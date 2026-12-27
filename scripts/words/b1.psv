@@ -40,12 +40,12 @@ effort|ˈef.ət|n|Physical or mental energy used to do something.|Learning a lan
 goal|ɡoʊl|n|Something you want to achieve.|My goal is to speak English fluently.|hedef|meta|meta|Ziel|цель|мета
 habit|ˈhæb.ɪt|n|Something you do often, almost without thinking.|Reading before bed is a good habit.|alışkanlık|hábito|hábito|Gewohnheit|привычка|звичка
 attitude|ˈæt.ɪ.tʃud|n|How you think or feel about something.|She has a positive attitude.|tutum|actitud|atitude|Einstellung|отношение|ставлення
-behaviour|bɪˈheɪ.vjər|n|The way someone acts.|His behaviour was very rude.|davranış|comportamiento|comportamento|Verhalten|поведение|поведінка
+behavior|bɪˈheɪ.vjər|n|The way someone acts.|His behavior was very rude.|davranış|comportamiento|comportamento|Verhalten|поведение|поведінка
 challenge|ˈtʃæl.ɪndʒ|n|Something difficult that tests your ability.|Moving to a new country is a big challenge.|zorluk|desafío|desafio|Herausforderung|испытание, вызов|виклик
 confidence|ˈkɑn.fɪ.dəns|n|The feeling that you can do something well.|Practice gives you confidence.|özgüven|confianza|confiança|Selbstvertrauen|уверенность|впевненість
 responsibility|rɪˌspɑn.səˈbɪl.ə.ti|n|A duty to take care of something.|It's my responsibility to lock the door.|sorumluluk|responsabilidad|responsabilidade|Verantwortung|ответственность|відповідальність
 skill|skɪl|n|The ability to do something well.|Cooking is a useful skill.|beceri|habilidad|habilidade|Fähigkeit|навык|навичка
-opinion|əˈpɪn.jən|n|What you think about something.|In my opinion, the film was too long.|görüş|opinión|opinião|Meinung|мнение|думка
+opinion|əˈpɪn.jən|n|What you think about something.|In my opinion, the movie was too long.|görüş|opinión|opinião|Meinung|мнение|думка
 reason|ˈri.zən|n|Why something happens.|What's the reason for the delay?|sebep|razón|motivo|Grund|причина|причина
 success|səkˈses|n|Getting what you wanted.|The party was a big success.|başarı|éxito|sucesso|Erfolg|успех|успіх
 solution|səˈlu.ʃən|n|A way to solve a problem.|We need to find a solution.|çözüm|solución|solução|Lösung|решение проблемы|розв'язання
@@ -80,9 +80,8 @@ leak|lik|n|A hole that lets water or gas come out.|There's a leak under the sink
 heating|ˈhi.tɪŋ|n|The system that keeps a building warm.|The heating isn't working and it's freezing.|ısıtma, kalorifer|calefacción|aquecimento|Heizung|отопление|опалення
 blocked|blɑkt|adj|Closed so that water cannot go through.|The kitchen sink is blocked.|tıkalı|atascado|entupido|verstopft|засорённый|засмічений
 repair|rɪˈper|v|To fix something that is broken.|When can you repair the shower?|tamir etmek|reparar|consertar|reparieren|ремонтировать|ремонтувати
-mould|moʊld|n|Black or green stuff that grows on wet walls.|There's mould in the bathroom.|küf|moho|mofo|Schimmel|плесень|пліснява
-power cut|ˈpaʊr ˌkʌt|n|A time when there is no electricity.|We had a power cut last night.|elektrik kesintisi|apagón|queda de energia|Stromausfall|отключение электричества|відключення світла
-locked out|ˌlɑkt ˈaʊt|adj|Unable to get into your home because you don't have the key.|I'm locked out of my flat.|kapıda kalmış|quedarse fuera sin llave|trancado do lado de fora|ausgesperrt|не может попасть домой|не може потрапити додому
+power outage|ˈpaʊər ˌaʊtɪdʒ|n|A time when there is no electricity.|We had a power outage last night.|elektrik kesintisi|apagón|queda de energia|Stromausfall|отключение электричества|відключення світла
+locked out|ˌlɑkt ˈaʊt|adj|Unable to get into your home because you don't have the key.|I'm locked out of my apartment.|kapıda kalmış|quedarse fuera sin llave|trancado do lado de fora|ausgesperrt|не может попасть домой|не може потрапити додому
 utilities|juˈtɪl.ə.tiz|n|Services like electricity, gas and water in a home.|Is the rent with utilities?|faturalar (elektrik, su, gaz)|suministros|contas de consumo|Nebenkosten|коммунальные услуги|комунальні послуги
 electricity|ˌel.ɪkˈtrɪs.ə.ti|n|The power that makes lights and machines work.|Our electricity bill is high this month.|elektrik|electricidad|eletricidade|Strom|электричество|електрика
 meter|ˈmi.tər|n|A machine that measures how much electricity, gas or water you use.|Someone came to read the gas meter.|sayaç|contador|medidor|Zähler|счётчик|лічильник
@@ -90,11 +89,11 @@ due date|ˈdu ˌdeɪt|n|The last day you can pay a bill.|The due date for this b
 late fee|ˈleɪt ˌfi|n|Extra money you pay when you pay a bill late.|If you pay late, there is a late fee.|gecikme ücreti|recargo por demora|multa por atraso|Säumnisgebühr|пеня за просрочку|пеня за прострочення
 overdue|ˌoʊ.vəˈdu|adj|Not paid by the time it should be.|This bill is two weeks overdue.|vadesi geçmiş|vencido, atrasado|atrasado, vencido|überfällig|просроченный|прострочений
 direct debit|daɪˌrekt ˈdeb.ɪt|n|When your bank pays a bill for you automatically every month.|I pay my phone bill by direct debit.|otomatik ödeme talimatı|domiciliación bancaria|débito automático|Lastschrift|автоплатёж|автоплатіж
-subscription|səbˈskrɪp.ʃən|n|Money you pay regularly to get a service.|I cancelled my music subscription.|abonelik|suscripción|assinatura (serviço)|Abonnement|подписка|підписка
-driving test|ˈdraɪ.vɪŋ ˌtest|n|The test you take to get a driving licence.|I passed my driving test the first time!|direksiyon sınavı|examen práctico de conducir|exame prático de direção|Fahrprüfung|экзамен по вождению|іспит з водіння
-learner's permit|ˈlɜr.nəz ˌpɜr.mɪt|n|A paper that lets you practise driving with a teacher.|You need a learner's permit before driving lessons.|öğrenci sürücü izni|permiso de aprendizaje|licença de aprendiz|Lernführerschein|ученическое разрешение на вождение|учнівський дозвіл на водіння
+subscription|səbˈskrɪp.ʃən|n|Money you pay regularly to get a service.|I canceled my music subscription.|abonelik|suscripción|assinatura (serviço)|Abonnement|подписка|підписка
+driving test|ˈdraɪ.vɪŋ ˌtest|n|The test you take to get a driver's license.|I passed my driving test the first time!|direksiyon sınavı|examen práctico de conducir|exame prático de direção|Fahrprüfung|экзамен по вождению|іспит з водіння
+learner's permit|ˈlɜr.nəz ˌpɜr.mɪt|n|A paper that lets you practice driving with a teacher.|You need a learner's permit before driving lessons.|öğrenci sürücü izni|permiso de aprendizaje|licença de aprendiz|Lernführerschein|ученическое разрешение на вождение|учнівський дозвіл на водіння
 driving lesson|ˈdraɪ.vɪŋ ˌles.ən|n|A lesson where you learn to drive.|I have a driving lesson every Saturday.|direksiyon dersi|clase de conducir|aula de direção|Fahrstunde|урок вождения|урок водіння
-theory test|ˈθɪr.ri ˌtest|n|A written test about road rules.|Study the road signs for the theory test.|teorik sınav|examen teórico|prova teórica|Theorieprüfung|теоретический экзамен|теоретичний іспит
+written test|ˈrɪtən ˌtɛst|n|A written test about road rules.|I passed the written test on my first try.|teorik sınav|examen teórico|prova teórica|Theorieprüfung|теоретический экзамен|теоретичний іспит
 driving instructor|ˈdraɪ.vɪŋ ɪnˌstrʌk.tər|n|A person who teaches people to drive.|My driving instructor is very patient.|direksiyon hocası|profesor de autoescuela|instrutor de direção|Fahrlehrer|инструктор по вождению|інструктор з водіння
 parallel parking|ˌpær.ə.lel ˈpɑr.kɪŋ|n|Parking your car in a line with other cars next to the road.|Parallel parking is the hardest part of the test.|paralel park|aparcamiento en línea|baliza|Einparken (längs)|параллельная парковка|паралельне паркування
 reverse|rɪˈvɜrs|v|To drive a car backwards.|Look behind you when you reverse.|geri gitmek (araçla)|dar marcha atrás|dar ré|rückwärts fahren|сдавать назад|здавати назад
@@ -102,25 +101,25 @@ pass a test|ˌpæs ə ˈtest|phr|To be successful in a test.|You need 80% to pas
 bank account|ˈbæŋk əˌkaʊnt|n|An arrangement where a bank keeps your money for you.|I opened a bank account today.|banka hesabı|cuenta bancaria|conta bancária|Bankkonto|банковский счёт|банківський рахунок
 deposit|dɪˈpɑz.ɪt|v|To put money into a bank account.|I deposit my salary every month.|para yatırmak|ingresar dinero|depositar|einzahlen|вносить (деньги)|вносити (гроші)
 withdraw|wɪðˈdrɔ|v|To take money out of a bank account.|I want to withdraw 500 lira.|para çekmek|retirar dinero|sacar dinheiro|abheben|снимать (деньги)|знімати (гроші)
-cash machine|ˈkæʃ məˌʃin|n|A machine in the street where you get money with your card.|Is there a cash machine near here?|bankamatik, ATM|cajero automático|caixa eletrônico|Geldautomat|банкомат|банкомат
+ATM|ˌeɪ ti ˈɛm|n|A machine in the street where you get money with your card.|Is there an ATM near here?|bankamatik, ATM|cajero automático|caixa eletrônico|Geldautomat|банкомат|банкомат
 PIN|pɪn|n|A secret number you use with your bank card.|Never tell anyone your PIN.|şifre (kart)|PIN|senha do cartão|PIN|ПИН-код|ПІН-код
 balance|ˈbæl.əns|n|The amount of money in your bank account.|Check your balance on the app.|bakiye|saldo|saldo|Kontostand|баланс счёта|баланс рахунку
 transfer|trænsˈfɜr|v|To send money from one account to another.|I'll transfer the rent to your account.|havale etmek|transferir|transferir|überweisen|переводить (деньги)|переказувати (гроші)
 loan|loʊn|n|Money that a bank lends you and you pay back later.|They got a loan to buy a house.|kredi, borç|préstamo|empréstimo|Kredit|кредит, заём|кредит, позика
-town hall|ˌtaʊn ˈhɔl|n|The building where the local government works.|You can get the form at the town hall.|belediye binası|ayuntamiento|prefeitura|Rathaus|мэрия|міськрада
+city hall|ˌsɪti ˈhɔl|n|The building where the local government works.|The meeting is at city hall.|belediye binası|ayuntamiento|prefeitura|Rathaus|мэрия|міськрада
 recycling|ˌriˈsaɪ.klɪŋ|n|Using old paper, glass and plastic again.|Put bottles in the recycling bin.|geri dönüşüm|reciclaje|reciclagem|Recycling|переработка отходов|переробка відходів
-rubbish collection|ˈrʌb.ɪʃ kəˌlek.ʃən|n|When the town takes away your rubbish.|Rubbish collection is on Tuesday mornings.|çöp toplama|recogida de basura|coleta de lixo|Müllabfuhr|вывоз мусора|вивезення сміття
+trash collection|ˈtræʃ kəˌlɛkʃən|n|When the city takes away your trash.|Trash collection is on Tuesday.|çöp toplama|recogida de basura|coleta de lixo|Müllabfuhr|вывоз мусора|вивезення сміття
 library card|ˈlaɪ.brər.i ˌkɑrd|n|A card that lets you borrow books from a library.|You need a library card to borrow books.|kütüphane kartı|carné de biblioteca|cartão da biblioteca|Bibliotheksausweis|читательский билет|читацький квиток
 parking permit|ˈpɑr.kɪŋ ˌpɜr.mɪt|n|A paper that lets you park in a certain area.|Residents need a parking permit.|park izni|permiso de aparcamiento|autorização de estacionamento|Parkausweis|разрешение на парковку|дозвіл на паркування
-council|ˈkaʊn.səl|n|The group of people who run a town or city.|The council is building a new park.|belediye meclisi|consejo municipal|câmara municipal|Gemeinderat|городской совет|міська рада
-community centre|kəˈmju.nə.ti ˌsen.tər|n|A building where local people meet and take classes.|There are free English classes at the community centre.|halk merkezi|centro comunitario|centro comunitário|Gemeindezentrum|культурный центр района|громадський центр
+city council|ˌsɪti ˈkaʊnsəl|n|The group of people who run a city or town.|The city council voted for a new park.|belediye meclisi|consejo municipal|câmara municipal|Gemeinderat|городской совет|міська рада
+community center|kəˈmju.nə.ti ˌsen.tər|n|A building where local people meet and take classes.|There are free English classes at the community center.|halk merkezi|centro comunitario|centro comunitário|Gemeindezentrum|культурный центр района|громадський центр
 register|ˈredʒ.ɪ.stər|v|To put your name on an official list.|You must register with a local doctor.|kayıt olmak|inscribirse|registrar-se|sich anmelden|регистрироваться|реєструватися
-counsellor|ˈkaʊn.səl.ər|n|A person whose job is to listen and give advice about problems.|The school counsellor helped me a lot.|danışman, rehber öğretmen|orientador, consejero|conselheiro|Berater|психолог-консультант|психолог-консультант
+counselor|ˈkaʊn.səl.ər|n|A person whose job is to listen and give advice about problems.|The school counselor helped me a lot.|danışman, rehber öğretmen|orientador, consejero|conselheiro|Berater|психолог-консультант|психолог-консультант
 social worker|ˈsoʊ.ʃəl ˌwɜr.kər|n|A person whose job is to help families with problems.|A social worker visited the family.|sosyal hizmet uzmanı|trabajador social|assistente social|Sozialarbeiter|социальный работник|соціальний працівник
 helpline|ˈhelp.laɪn|n|A phone number you can call for help or advice.|Call the helpline if you need to talk.|yardım hattı|línea de ayuda|linha de apoio|Hilfetelefon|горячая линия|гаряча лінія
 interpreter|ɪnˈtɜr.prɪ.tər|n|A person who changes spoken words into another language.|The hospital gave us an interpreter.|tercüman|intérprete|intérprete|Dolmetscher|устный переводчик|усний перекладач
 volunteer|ˌvɑl.ənˈtɪr|n|A person who works without pay to help others.|She is a volunteer at the animal shelter.|gönüllü|voluntario|voluntário|Freiwilliger|волонтёр|волонтер
-charity|ˈtʃær.ə.ti|n|An organisation that collects money to help people.|We give old clothes to charity.|hayır kurumu|organización benéfica|instituição de caridade|Wohltätigkeitsorganisation|благотворительная организация|благодійна організація
+charity|ˈtʃær.ə.ti|n|An organization that collects money to help people.|We give old clothes to charity.|hayır kurumu|organización benéfica|instituição de caridade|Wohltätigkeitsorganisation|благотворительная организация|благодійна організація
 food bank|ˈfud ˌbæŋk|n|A place that gives free food to people who need it.|The food bank opens on Mondays.|gıda bankası|banco de alimentos|banco de alimentos|Tafel|продовольственный банк|продовольчий банк
 benefits|ˈben.ɪ.fɪts|n|Money from the government for people who need help.|He gets benefits because he can't work.|sosyal yardım|ayudas sociales|benefícios sociais|Sozialleistungen|социальные пособия|соціальні виплати
 password|ˈpæs.wɜrd|n|A secret word you use to get into an account.|Use a strong password.|şifre, parola|contraseña|senha|Passwort|пароль|пароль

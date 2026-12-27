@@ -1485,33 +1485,6 @@
 "c": "people"
 },
 {
-"id": "c1-endeavour",
-"w": "endeavour",
-"ipa": "ɪnˈdev.ər",
-"pos": "n",
-"lvl": "C1",
-"def": "A serious attempt to do something.",
-"ex": "Good luck in your new endeavour.",
-"m": {
-"tr": "girişim",
-"es": "empeño",
-"pt": "empreendimento",
-"de": "Vorhaben",
-"ru": "попытка; начинание; деятельность",
-"uk": "починання"
-},
-"d": {
-"tr": "Bir şeyi yapmak için ciddi bir girişim.",
-"es": "Un intento serio de hacer algo.",
-"pt": "Uma tentativa séria de fazer algo.",
-"de": "Ein ernsthafter Versuch, etwas zu tun.",
-"ru": "Серьёзная попытка или усилие сделать что-либо.",
-"uk": "Серйозна спроба щось зробити."
-},
-"e": "🧗",
-"c": "goals"
-},
-{
 "id": "c1-inadvertently",
 "w": "inadvertently",
 "ipa": "ˌɪn.ədˈvɜr.tənt.li",
@@ -1625,7 +1598,7 @@
 "ipa": "ˌbrʌʃ ˈʌp ɑn",
 "pos": "pv",
 "lvl": "C1",
-"def": "To practise and improve a skill you have not used for a while.",
+"def": "To practice and improve a skill you have not used for a while.",
 "ex": "I need to brush up on my French before the trip.",
 "m": {
 "tr": "tazelemek (bilgi)",
@@ -1842,7 +1815,7 @@
 "pos": "pv",
 "lvl": "C1",
 "def": "To do something you didn't have time to do earlier.",
-"ex": "At the weekend I catch up on sleep.",
+"ex": "On the weekend I catch up on sleep.",
 "m": {
 "tr": "telafi etmek (eksik kalanı)",
 "es": "ponerse al día con",
@@ -2052,33 +2025,6 @@
 "c": "moreEveryday"
 },
 {
-"id": "c1-tenancy-agreement",
-"w": "tenancy agreement",
-"ipa": "ˈten.ən.si əˌɡri.mənt",
-"pos": "n",
-"lvl": "C1",
-"def": "A contract between a tenant and a landlord.",
-"ex": "Read the tenancy agreement before you sign.",
-"m": {
-"tr": "kira sözleşmesi",
-"es": "contrato de alquiler",
-"pt": "contrato de locação",
-"de": "Mietvertrag",
-"ru": "договор аренды",
-"uk": "договір оренди"
-},
-"d": {
-"tr": "Kiracı ile ev sahibi arasındaki sözleşme.",
-"es": "Contrato entre el inquilino y el casero.",
-"pt": "Contrato entre inquilino e senhorio.",
-"de": "Vertrag zwischen Mieter und Vermieter.",
-"ru": "Договор между арендатором и арендодателем.",
-"uk": "Договір між орендарем і орендодавцем."
-},
-"e": "📝",
-"c": "moreEveryday"
-},
-{
 "id": "c1-security-deposit",
 "w": "security deposit",
 "ipa": "sɪˈkjʊr.rə.ti dɪˌpɑz.ɪt",
@@ -2165,7 +2111,7 @@
 "ipa": "ˈaʊtˌpeɪ.ʃənt",
 "pos": "n",
 "lvl": "C1",
-"def": "A patient who goes to hospital for treatment but does not stay the night.",
+"def": "A patient who goes to the hospital for treatment but does not stay the night.",
 "ex": "The surgery is done as an outpatient.",
 "m": {
 "tr": "ayakta tedavi hastası",
@@ -2403,13 +2349,13 @@
 "c": "moreEveryday"
 },
 {
-"id": "c1-postgraduate",
-"w": "postgraduate",
-"ipa": "ˌpoʊstˈɡrædʒ.u.ət",
+"id": "c1-graduate-student",
+"w": "graduate student",
+"ipa": "ˈɡrædʒuət ˌstudənt",
 "pos": "n",
 "lvl": "C1",
-"def": "A student studying for a second degree after university.",
-"ex": "She is a postgraduate at Oxford.",
+"def": "A student studying for a second degree after college.",
+"ex": "She's a graduate student in biology.",
 "m": {
 "tr": "lisansüstü öğrenci",
 "es": "estudiante de posgrado",
@@ -2538,13 +2484,13 @@
 "c": "moreTopics"
 },
 {
-"id": "c1-redundancy",
-"w": "redundancy",
-"ipa": "rɪˈdʌn.dən.si",
+"id": "c1-layoff",
+"w": "layoff",
+"ipa": "ˈleɪˌɔf",
 "pos": "n",
 "lvl": "C1",
-"def": "Losing your job because the company does not need it any more.",
-"ex": "Hundreds of workers face redundancy.",
+"def": "Losing your job because the company has to cut jobs.",
+"ex": "There were 200 layoffs at the factory.",
 "m": {
 "tr": "işten çıkarılma (kadro)",
 "es": "despido (por reducción de plantilla)",
@@ -3246,7 +3192,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "When richer people move into a poor area and prices rise.",
-"ex": "Gentrification has changed our neighbourhood.",
+"ex": "Gentrification has changed our neighborhood.",
 "m": {
 "tr": "soylulaştırma",
 "es": "gentrificación",
@@ -3273,7 +3219,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "Too much traffic in a place.",
-"ex": "Congestion in the city centre is getting worse.",
+"ex": "Congestion in the city center is getting worse.",
 "m": {
 "tr": "trafik sıkışıklığı",
 "es": "congestión",
@@ -3516,7 +3462,7 @@
 "pos": "v",
 "lvl": "C1",
 "def": "To rent your rented home to another person.",
-"ex": "You can't sublet the flat without permission.",
+"ex": "You can't sublet the apartment without permission.",
 "m": {
 "tr": "alt kiraya vermek",
 "es": "subarrendar",
@@ -3624,7 +3570,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "Something you must have or do before you can do something else.",
-"ex": "Basic maths is a prerequisite for this course.",
+"ex": "Basic math is a prerequisite for this course.",
 "m": {
 "tr": "ön koşul",
 "es": "requisito previo",
@@ -4514,7 +4460,7 @@
 "ipa": "ˌkɪk ˈɔf",
 "pos": "pv",
 "lvl": "C1",
-"def": "To start, especially a meeting or a football match.",
+"def": "To start, especially a meeting or a soccer match.",
 "ex": "Let's kick off the meeting with some news.",
 "m": {
 "tr": "başlamak, başlatmak",
@@ -4947,7 +4893,7 @@
 "pos": "pv",
 "lvl": "C1",
 "def": "To begin your life or work in a particular way.",
-"ex": "Many actors start out in theatre.",
+"ex": "Many actors start out in theater.",
 "m": {
 "tr": "işe başlamak, ilk adımı atmak",
 "es": "empezar, comenzar (carrera)",
@@ -5217,7 +5163,7 @@
 "pos": "phr",
 "lvl": "C1",
 "def": "A simple rule based on experience, not exact science.",
-"ex": "As a rule of thumb, drink two litres of water a day.",
+"ex": "As a rule of thumb, drink two liters of water a day.",
 "m": {
 "tr": "pratik bir kural",
 "es": "una regla general",
@@ -6129,13 +6075,13 @@
 "c": "problems"
 },
 {
-"id": "c1-with-flying-colours",
-"w": "with flying colours",
+"id": "c1-with-flying-colors",
+"w": "with flying colors",
 "ipa": "wɪð ˌflaɪɪŋ ˈkʌlərz",
 "pos": "phr",
 "lvl": "C1",
 "def": "With great success, often with a very high mark.",
-"ex": "She passed the exam with flying colours.",
+"ex": "She passed the exam with flying colors.",
 "m": {
 "tr": "başarıyla, parlak bir şekilde",
 "es": "con matrícula de honor, con éxito rotundo",
@@ -6531,33 +6477,6 @@
 "uk": "Найвища оцінка в деяких іспитах."
 },
 "e": "🏅",
-"c": "college"
-},
-{
-"id": "c1-honours-degree",
-"w": "honours degree",
-"ipa": "ˈɑn.ərz dɪˌɡri",
-"pos": "n",
-"lvl": "C1",
-"def": "A bachelor's degree of a higher level.",
-"ex": "She graduated with a first-class honours degree.",
-"m": {
-"tr": "onur derecesi lisans",
-"es": "grado con honores",
-"pt": "bacharelado com honras",
-"de": "Bachelor mit Auszeichnung",
-"ru": "диплом бакалавра с отличием",
-"uk": "диплом бакалавра з відзнакою"
-},
-"d": {
-"tr": "Daha yüksek düzeyde lisans derecesi.",
-"es": "Grado universitario de nivel superior.",
-"pt": "Bacharelado de nível superior.",
-"de": "Bachelor auf höherem Niveau.",
-"ru": "Бакалавриат повышенного уровня.",
-"uk": "Бакалаврат підвищеного рівня."
-},
-"e": "🎖️",
 "c": "college"
 },
 {
@@ -7317,13 +7236,13 @@
 "c": "goals"
 },
 {
-"id": "c1-prioritise",
-"w": "prioritise",
+"id": "c1-prioritize",
+"w": "prioritize",
 "ipa": "praɪˈɔr.ə.taɪz",
 "pos": "v",
 "lvl": "C1",
 "def": "To decide what is most important and do it first.",
-"ex": "You need to prioritise your tasks.",
+"ex": "You need to prioritize your tasks.",
 "m": {
 "tr": "öncelik vermek",
 "es": "priorizar",
@@ -8376,7 +8295,7 @@
 "pos": "adj",
 "lvl": "C1",
 "def": "Not expected.",
-"ex": "The trip was cancelled due to unforeseen problems.",
+"ex": "The trip was canceled due to unforeseen problems.",
 "m": {
 "tr": "beklenmedik",
 "es": "imprevisto",
@@ -8726,7 +8645,7 @@
 "ipa": "ˈbaɪ.əs",
 "pos": "n",
 "lvl": "C1",
-"def": "Unfairly favouring one side.",
+"def": "Unfairly favoring one side.",
 "ex": "The report shows a clear bias.",
 "m": {
 "tr": "önyargı, taraflılık",
@@ -9882,33 +9801,6 @@
 "c": "work"
 },
 {
-"id": "c1-utilise",
-"w": "utilise",
-"ipa": "ˈju.tə.laɪz",
-"pos": "v",
-"lvl": "C1",
-"def": "To use something in an effective way.",
-"ex": "We should utilise our team's skills better.",
-"m": {
-"tr": "yararlanmak",
-"es": "utilizar",
-"pt": "utilizar",
-"de": "nutzen",
-"ru": "использовать (эффективно)",
-"uk": "використовувати (ефективно)"
-},
-"d": {
-"tr": "Bir şeyi etkili bir şekilde kullanmak.",
-"es": "Usar algo de forma eficaz.",
-"pt": "Usar algo de forma eficaz.",
-"de": "Etwas wirksam einsetzen.",
-"ru": "Применять что-то эффективно.",
-"uk": "Застосовувати щось ефективно."
-},
-"e": "🔧",
-"c": "work"
-},
-{
 "id": "c1-adhere",
 "w": "adhere",
 "ipa": "ədˈhɪr",
@@ -10017,13 +9909,13 @@
 "c": "thinking"
 },
 {
-"id": "c1-scrutinise",
-"w": "scrutinise",
+"id": "c1-scrutinize",
+"w": "scrutinize",
 "ipa": "ˈskru.tə.naɪz",
 "pos": "v",
 "lvl": "C1",
 "def": "To examine something very carefully.",
-"ex": "The lawyer scrutinised every line of the contract.",
+"ex": "The lawyer scrutinized every line of the contract.",
 "m": {
 "tr": "dikkatle incelemek",
 "es": "escudriñar",
@@ -10401,7 +10293,7 @@
 "pos": "v",
 "lvl": "C1",
 "def": "To make a bad situation or belief continue.",
-"ex": "Films can perpetuate stereotypes.",
+"ex": "Movies can perpetuate stereotypes.",
 "m": {
 "tr": "sürdürmek (kötü durumu)",
 "es": "perpetuar",
@@ -10827,13 +10719,13 @@
 "c": "goals"
 },
 {
-"id": "c1-galvanise",
-"w": "galvanise",
+"id": "c1-galvanize",
+"w": "galvanize",
 "ipa": "ˈɡæl.və.naɪz",
 "pos": "v",
 "lvl": "C1",
 "def": "To shock or excite people into taking action.",
-"ex": "The speech galvanised the workers.",
+"ex": "The speech galvanized the workers.",
 "m": {
 "tr": "harekete geçirmek",
 "es": "galvanizar",
@@ -10854,13 +10746,13 @@
 "c": "goals"
 },
 {
-"id": "c1-mobilise",
-"w": "mobilise",
+"id": "c1-mobilize",
+"w": "mobilize",
 "ipa": "ˈmoʊ.bə.laɪz",
 "pos": "v",
 "lvl": "C1",
-"def": "To organise people or things for a purpose.",
-"ex": "We mobilised volunteers to clean the beach.",
+"def": "To organize people or things for a purpose.",
+"ex": "We mobilized volunteers to clean the beach.",
 "m": {
 "tr": "seferber etmek",
 "es": "movilizar",
@@ -10989,13 +10881,13 @@
 "c": "goals"
 },
 {
-"id": "c1-capitalise-on",
-"w": "capitalise on",
+"id": "c1-capitalize-on",
+"w": "capitalize on",
 "ipa": "ˈkæp.ə.tə.laɪz ɑn",
 "pos": "pv",
 "lvl": "C1",
 "def": "To use a situation to get an advantage.",
-"ex": "We should capitalise on our success.",
+"ex": "We should capitalize on our success.",
 "m": {
 "tr": "fırsata çevirmek",
 "es": "sacar partido de",
@@ -11669,7 +11561,7 @@
 "ipa": "ˌvæl.juˈeɪ.ʃən",
 "pos": "n",
 "lvl": "C1",
-"def": "A judgement of how much something is worth.",
+"def": "A judgment of how much something is worth.",
 "ex": "The start-up's valuation is $50 million.",
 "m": {
 "tr": "değerleme",
@@ -13480,7 +13372,7 @@
 "ipa": "ˈblɑkˌbʌs.tər",
 "pos": "n",
 "lvl": "C1",
-"def": "A very successful film or book.",
+"def": "A very successful movie or book.",
 "ex": "It was a summer blockbuster.",
 "m": {
 "tr": "gişe rekortmeni",
@@ -13834,7 +13726,7 @@
 "ipa": "kæst",
 "pos": "n",
 "lvl": "C1",
-"def": "All the actors in a film or play.",
+"def": "All the actors in a movie or play.",
 "ex": "The cast was excellent.",
 "m": {
 "tr": "oyuncu kadrosu",
@@ -14267,7 +14159,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "The most exciting part of a story.",
-"ex": "The climax of the film was amazing.",
+"ex": "The climax of the movie was amazing.",
 "m": {
 "tr": "doruk noktası",
 "es": "clímax",
@@ -17425,8 +17317,8 @@
 "ipa": "ˈfɪks.tʃər",
 "pos": "n",
 "lvl": "C1",
-"def": "Something fixed in a house, like a bath or sink.",
-"ex": "The flat comes with new fixtures.",
+"def": "Something fixed in a house, like a bathtub or sink.",
+"ex": "The apartment comes with new fixtures.",
 "m": {
 "tr": "sabit tesisat",
 "es": "instalación fija",
@@ -17453,7 +17345,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "A part of a story that shows the past.",
-"ex": "The film uses many flashbacks.",
+"ex": "The movie uses many flashbacks.",
 "m": {
 "tr": "geri dönüş (sahne)",
 "es": "flashback (escena retrospectiva)",
@@ -18178,13 +18070,13 @@
 "c": "moreTopics"
 },
 {
-"id": "c1-gruelling",
-"w": "gruelling",
+"id": "c1-grueling",
+"w": "grueling",
 "ipa": "ˈɡru.ə.lɪŋ",
 "pos": "adj",
 "lvl": "C1",
 "def": "Very tiring and difficult.",
-"ex": "It was a gruelling day at work.",
+"ex": "It was a grueling day at work.",
 "m": {
 "tr": "yorucu (zahmetli)",
 "es": "agotador",
@@ -20669,7 +20561,7 @@
 "ipa": "ˈoʊ.vər.ɔlz",
 "pos": "n",
 "lvl": "C1",
-"def": "Trousers and top in one piece, for work.",
+"def": "Pants and top in one piece, for work.",
 "ex": "The painter wore overalls.",
 "m": {
 "tr": "iş tulumu",
@@ -20859,7 +20751,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "A quality that makes you feel sad and sorry.",
-"ex": "The film is full of pathos.",
+"ex": "The movie is full of pathos.",
 "m": {
 "tr": "acındırıcılık (dokunaklılık)",
 "es": "patetismo",
@@ -21534,8 +21426,8 @@
 "ipa": "pɔrˈtreɪ",
 "pos": "v",
 "lvl": "C1",
-"def": "To show or act someone in a film or book.",
-"ex": "He portrays a doctor in the film.",
+"def": "To show or act someone in a movie or book.",
+"ex": "He portrays a doctor in the movie.",
 "m": {
 "tr": "canlandırmak (rol)",
 "es": "interpretar (retratar)",
@@ -21561,7 +21453,7 @@
 "ipa": "pɔrˈtreɪ.əl",
 "pos": "n",
 "lvl": "C1",
-"def": "How someone is shown in a film or book.",
+"def": "How someone is shown in a movie or book.",
 "ex": "Her portrayal of the queen won awards.",
 "m": {
 "tr": "canlandırma (tasvir)",
@@ -21697,7 +21589,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "An idea that an argument is based on.",
-"ex": "The film's premise is simple.",
+"ex": "The movie's premise is simple.",
 "m": {
 "tr": "öncül (temel fikir)",
 "es": "premisa",
@@ -21885,7 +21777,7 @@
 "ipa": "prɑp",
 "pos": "n",
 "lvl": "C1",
-"def": "An object used in a play or film.",
+"def": "An object used in a play or movie.",
 "ex": "The sword was just a prop.",
 "m": {
 "tr": "sahne aksesuarı",
@@ -23478,7 +23370,7 @@
 "ipa": "ˈskrin.pleɪ",
 "pos": "n",
 "lvl": "C1",
-"def": "The written text of a film.",
+"def": "The written text of a movie.",
 "ex": "She wrote the screenplay.",
 "m": {
 "tr": "senaryo (film metni)",
@@ -23505,7 +23397,7 @@
 "ipa": "ˈskrinˌraɪ.tər",
 "pos": "n",
 "lvl": "C1",
-"def": "A person who writes films.",
+"def": "A person who writes movies.",
 "ex": "He is a famous screenwriter.",
 "m": {
 "tr": "senarist",
@@ -23695,8 +23587,8 @@
 "ipa": "ˈsi.kwəl",
 "pos": "n",
 "lvl": "C1",
-"def": "A book or film that continues a story.",
-"ex": "The sequel is better than the first film.",
+"def": "A book or movie that continues a story.",
+"ex": "The sequel is better than the first movie.",
 "m": {
 "tr": "devam filmi",
 "es": "secuela",
@@ -24048,7 +23940,7 @@
 "pos": "adj",
 "lvl": "C1",
 "def": "Large with lots of room.",
-"ex": "The flat is bright and spacious.",
+"ex": "The apartment is bright and spacious.",
 "m": {
 "tr": "ferah (geniş)",
 "es": "espacioso",
@@ -24831,7 +24723,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "A short summary of a story.",
-"ex": "Read the synopsis of the film.",
+"ex": "Read the synopsis of the movie.",
 "m": {
 "tr": "özet (konu özeti)",
 "es": "sinopsis",
@@ -25230,13 +25122,13 @@
 "c": "communication"
 },
 {
-"id": "c1-till",
-"w": "till",
-"ipa": "tɪl",
+"id": "c1-cash-register",
+"w": "cash register",
+"ipa": "ˈkæʃ ˌrɛdʒɪstər",
 "pos": "n",
 "lvl": "C1",
-"def": "A machine for money in a shop.",
-"ex": "She works on the till.",
+"def": "A machine for money in a store.",
+"ex": "There was no money in the cash register.",
 "m": {
 "tr": "yazar kasa",
 "es": "caja (registradora)",
@@ -26416,33 +26308,6 @@
 },
 "e": "🌊",
 "c": "moreEveryday"
-},
-{
-"id": "c1-whilst",
-"w": "whilst",
-"ipa": "waɪlst",
-"pos": "conj",
-"lvl": "C1",
-"def": "While (formal, UK).",
-"ex": "Whilst I agree, I have doubts.",
-"m": {
-"tr": "iken (resmî)",
-"es": "mientras (formal)",
-"pt": "enquanto (formal)",
-"de": "während (förmlich)",
-"ru": "в то время как",
-"uk": "у той час як"
-},
-"d": {
-"tr": "Resmî dilde \"iken\".",
-"es": "Mientras, en lenguaje formal.",
-"pt": "Enquanto, em registro formal.",
-"de": "Förmlich für \"während\".",
-"ru": "Формальное \"пока\".",
-"uk": "Формальне \"поки\"."
-},
-"e": "⏳",
-"c": "communication"
 },
 {
 "id": "c1-withdrawn",
@@ -29449,7 +29314,7 @@
 "pos": "n",
 "lvl": "C1",
 "def": "About one billion bytes of data.",
-"ex": "The film is two gigabytes.",
+"ex": "The movie is two gigabytes.",
 "m": {
 "tr": "gigabayt",
 "es": "gigabyte",

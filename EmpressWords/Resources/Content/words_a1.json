@@ -967,7 +967,7 @@
 "ipa": "kʌm",
 "pos": "v",
 "lvl": "A1",
-"def": "To move towards the speaker.",
+"def": "To move toward the speaker.",
 "ex": "Come here, please.",
 "m": {
 "tr": "gelmek",
@@ -1325,7 +1325,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "The room where you cook.",
-"ex": "Mum is in the kitchen.",
+"ex": "Mom is in the kitchen.",
 "m": {
 "tr": "mutfak",
 "es": "cocina",
@@ -1542,7 +1542,7 @@
 "pos": "adj",
 "lvl": "A1",
 "def": "Of high quality; nice.",
-"ex": "That was a good film.",
+"ex": "That was a good movie.",
 "m": {
 "tr": "iyi",
 "es": "bueno",
@@ -1677,7 +1677,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "A boy or man with the same parents as you.",
-"ex": "My brother plays football.",
+"ex": "My brother plays soccer.",
 "m": {
 "tr": "erkek kardeş",
 "es": "hermano",
@@ -2089,7 +2089,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "A farm bird, or its meat as food.",
-"ex": "Chicken is my favourite meat.",
+"ex": "Chicken is my favorite meat.",
 "m": {
 "tr": "tavuk",
 "es": "pollo",
@@ -2533,7 +2533,7 @@
 "ipa": "klaʊd",
 "pos": "n",
 "lvl": "A1",
-"def": "A white or grey shape in the sky.",
+"def": "A white or gray shape in the sky.",
 "ex": "There is not one cloud in the sky.",
 "m": {
 "tr": "bulut",
@@ -2889,13 +2889,13 @@
 "c": "city"
 },
 {
-"id": "a1-cinema",
-"w": "cinema",
-"ipa": "ˈsɪn.ə.mə",
+"id": "a1-movie-theater",
+"w": "movie theater",
+"ipa": "ˈmuvi ˌθiətər",
 "pos": "n",
 "lvl": "A1",
-"def": "A place where you watch films.",
-"ex": "Let's go to the cinema tonight.",
+"def": "A place where you watch movies.",
+"ex": "Let's go to the movie theater tonight.",
 "m": {
 "tr": "sinema",
 "es": "cine",
@@ -3197,7 +3197,7 @@
 "ipa": "ˈflaʊ.ər",
 "pos": "n",
 "lvl": "A1",
-"def": "The coloured part of a plant.",
+"def": "The colored part of a plant.",
 "ex": "She gave me a flower.",
 "m": {
 "tr": "çiçek",
@@ -3780,7 +3780,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "The day after Thursday.",
-"ex": "Friday is my favourite day.",
+"ex": "Friday is my favorite day.",
 "m": {
 "tr": "cuma",
 "es": "viernes",
@@ -4023,7 +4023,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "The seventh month of the year.",
-"ex": "We go on holiday in July.",
+"ex": "We go on vacation in July.",
 "m": {
 "tr": "temmuz",
 "es": "julio",
@@ -4184,7 +4184,7 @@
 "ipa": "red",
 "pos": "adj",
 "lvl": "A1",
-"def": "The colour of blood or a tomato.",
+"def": "The color of blood or a tomato.",
 "ex": "She has a red car.",
 "m": {
 "tr": "kırmızı",
@@ -4212,7 +4212,7 @@
 "ipa": "blu",
 "pos": "adj",
 "lvl": "A1",
-"def": "The colour of the sky on a sunny day.",
+"def": "The color of the sky on a sunny day.",
 "ex": "He wears a blue shirt.",
 "m": {
 "tr": "mavi",
@@ -4240,7 +4240,7 @@
 "ipa": "ɡrin",
 "pos": "adj",
 "lvl": "A1",
-"def": "The colour of grass.",
+"def": "The color of grass.",
 "ex": "The park is very green.",
 "m": {
 "tr": "yeşil",
@@ -4268,7 +4268,7 @@
 "ipa": "ˈjel.oʊ",
 "pos": "adj",
 "lvl": "A1",
-"def": "The colour of a lemon.",
+"def": "The color of a lemon.",
 "ex": "Taxis in New York are yellow.",
 "m": {
 "tr": "sarı",
@@ -4296,7 +4296,7 @@
 "ipa": "blæk",
 "pos": "adj",
 "lvl": "A1",
-"def": "The darkest colour, like the night.",
+"def": "The darkest color, like the night.",
 "ex": "I drink black coffee.",
 "m": {
 "tr": "siyah",
@@ -4324,7 +4324,7 @@
 "ipa": "waɪt",
 "pos": "adj",
 "lvl": "A1",
-"def": "The colour of snow or milk.",
+"def": "The color of snow or milk.",
 "ex": "The walls are white.",
 "m": {
 "tr": "beyaz",
@@ -4352,7 +4352,7 @@
 "ipa": "braʊn",
 "pos": "adj",
 "lvl": "A1",
-"def": "The colour of chocolate or wood.",
+"def": "The color of chocolate or wood.",
 "ex": "My dog has brown eyes.",
 "m": {
 "tr": "kahverengi",
@@ -4380,7 +4380,7 @@
 "ipa": "pɪŋk",
 "pos": "adj",
 "lvl": "A1",
-"def": "A light red colour.",
+"def": "A light red color.",
 "ex": "She loves pink flowers.",
 "m": {
 "tr": "pembe",
@@ -4408,7 +4408,7 @@
 "ipa": "ˈpɜr.pəl",
 "pos": "adj",
 "lvl": "A1",
-"def": "A colour made of red and blue.",
+"def": "A color made of red and blue.",
 "ex": "Our logo is purple.",
 "m": {
 "tr": "mor",
@@ -4431,13 +4431,13 @@
 "p": "🟪"
 },
 {
-"id": "a1-grey",
-"w": "grey",
+"id": "a1-gray",
+"w": "gray",
 "ipa": "ɡreɪ",
 "pos": "adj",
 "lvl": "A1",
-"def": "The colour between black and white.",
-"ex": "The sky is grey today.",
+"def": "The color between black and white.",
+"ex": "The sky is gray today.",
 "m": {
 "tr": "gri",
 "es": "gris",
@@ -4738,13 +4738,13 @@
 "p": "👗"
 },
 {
-"id": "a1-trousers",
-"w": "trousers",
-"ipa": "ˈtraʊ.zəz",
+"id": "a1-pants",
+"w": "pants",
+"ipa": "pænts",
 "pos": "n",
 "lvl": "A1",
 "def": "Clothing that covers each leg separately.",
-"ex": "These trousers are too long.",
+"ex": "These pants are too long.",
 "m": {
 "tr": "pantolon",
 "es": "pantalones",
@@ -5455,13 +5455,13 @@
 "c": "weather"
 },
 {
-"id": "a1-autumn",
-"w": "autumn",
-"ipa": "ˈɔ.təm",
+"id": "a1-fall",
+"w": "fall",
+"ipa": "fɔl",
 "pos": "n",
 "lvl": "A1",
 "def": "The season after summer, when leaves fall.",
-"ex": "Autumn is my favourite season.",
+"ex": "The leaves turn red in the fall.",
 "m": {
 "tr": "sonbahar",
 "es": "otoño",
@@ -5925,7 +5925,7 @@
 "pos": "adj",
 "lvl": "A1",
 "def": "Making you laugh.",
-"ex": "That film was so funny.",
+"ex": "That movie was so funny.",
 "m": {
 "tr": "komik",
 "es": "gracioso",
@@ -5979,7 +5979,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "A very high hill.",
-"ex": "We climbed a mountain on holiday.",
+"ex": "We climbed a mountain on vacation.",
 "m": {
 "tr": "dağ",
 "es": "montaña",
@@ -6199,7 +6199,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "The number 11.",
-"ex": "A football team has eleven players.",
+"ex": "A soccer team has eleven players.",
 "m": {
 "tr": "on bir",
 "es": "once",
@@ -6419,7 +6419,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "Sixty minutes.",
-"ex": "The film is two hours long.",
+"ex": "The movie is two hours long.",
 "m": {
 "tr": "saat (süre)",
 "es": "hora",
@@ -6583,7 +6583,7 @@
 "ipa": "maʊs",
 "pos": "n",
 "lvl": "A1",
-"def": "A very small grey animal with a long tail.",
+"def": "A very small gray animal with a long tail.",
 "ex": "There is a mouse under the table.",
 "m": {
 "tr": "fare",
@@ -6667,7 +6667,7 @@
 "ipa": "ˈbʌt.ər.flaɪ",
 "pos": "n",
 "lvl": "A1",
-"def": "An insect with big colourful wings.",
+"def": "An insect with big colorful wings.",
 "ex": "Look at that beautiful butterfly!",
 "m": {
 "tr": "kelebek",
@@ -6835,7 +6835,7 @@
 "ipa": "ˈdɑl.fɪn",
 "pos": "n",
 "lvl": "A1",
-"def": "A clever grey animal that lives in the sea.",
+"def": "A clever gray animal that lives in the sea.",
 "ex": "We saw a dolphin from the boat.",
 "m": {
 "tr": "yunus",
@@ -7408,33 +7408,6 @@
 "p": "🕌"
 },
 {
-"id": "a1-shopping-centre",
-"w": "shopping centre",
-"ipa": "ˈʃɑp.ɪŋ ˌsen.tər",
-"pos": "n",
-"lvl": "A1",
-"def": "A big building with many shops inside.",
-"ex": "Let's meet at the shopping centre.",
-"m": {
-"tr": "alışveriş merkezi",
-"es": "centro comercial",
-"pt": "shopping",
-"de": "Einkaufszentrum",
-"ru": "торговый центр",
-"uk": "торговий центр"
-},
-"d": {
-"tr": "İçinde birçok dükkân olan büyük bina.",
-"es": "Edificio grande con muchas tiendas dentro.",
-"pt": "Prédio grande com muitas lojas dentro.",
-"de": "Großes Gebäude mit vielen Geschäften.",
-"ru": "Большое здание со множеством магазинов.",
-"uk": "Велика будівля з багатьма магазинами."
-},
-"e": "🏬",
-"c": "city"
-},
-{
 "id": "a1-traffic-lights",
 "w": "traffic lights",
 "ipa": "ˈtræf.ɪk ˌlaɪts",
@@ -7544,13 +7517,13 @@
 "c": "city"
 },
 {
-"id": "a1-theatre",
-"w": "theatre",
+"id": "a1-theater",
+"w": "theater",
 "ipa": "ˈθi.ə.t̬ər",
 "pos": "n",
 "lvl": "A1",
 "def": "A building where you watch plays.",
-"ex": "We went to the theatre on Saturday.",
+"ex": "We went to the theater on Saturday.",
 "m": {
 "tr": "tiyatro",
 "es": "teatro",
@@ -7572,13 +7545,13 @@
 "p": "🎭"
 },
 {
-"id": "a1-car-park",
-"w": "car park",
-"ipa": "ˈkɑr ˌpɑrk",
+"id": "a1-parking-lot",
+"w": "parking lot",
+"ipa": "ˈpɑrkɪŋ ˌlɑt",
 "pos": "n",
 "lvl": "A1",
 "def": "A place where you leave your car.",
-"ex": "The car park is full.",
+"ex": "I left my car in the parking lot.",
 "m": {
 "tr": "otopark",
 "es": "aparcamiento",
@@ -7681,13 +7654,13 @@
 "c": "city"
 },
 {
-"id": "a1-flat",
-"w": "flat",
-"ipa": "flæt",
+"id": "a1-apartment",
+"w": "apartment",
+"ipa": "əˈpɑrtmənt",
 "pos": "n",
 "lvl": "A1",
-"def": "A home on one floor of a big building.",
-"ex": "We live in a flat on the third floor.",
+"def": "A home on one floor of a bigger building.",
+"ex": "We live in a small apartment downtown.",
 "m": {
 "tr": "daire",
 "es": "piso",
@@ -7735,40 +7708,13 @@
 "c": "city"
 },
 {
-"id": "a1-post-box",
-"w": "post box",
-"ipa": "ˈpoʊst ˌbɑks",
-"pos": "n",
-"lvl": "A1",
-"def": "A box in the street where you put letters.",
-"ex": "Put the letter in the post box.",
-"m": {
-"tr": "posta kutusu",
-"es": "buzón",
-"pt": "caixa de correio",
-"de": "Briefkasten",
-"ru": "почтовый ящик",
-"uk": "поштова скринька"
-},
-"d": {
-"tr": "Sokakta mektupları attığın kutu.",
-"es": "Caja en la calle donde echas las cartas.",
-"pt": "Caixa na rua onde você coloca as cartas.",
-"de": "Kasten auf der Straße für Briefe.",
-"ru": "Ящик на улице для писем.",
-"uk": "Скринька на вулиці для листів."
-},
-"e": "📮",
-"c": "city"
-},
-{
-"id": "a1-pyjamas",
-"w": "pyjamas",
-"ipa": "pəˈdʒɑ.məz",
+"id": "a1-pajamas",
+"w": "pajamas",
+"ipa": "pəˈdʒɑməz",
 "pos": "n",
 "lvl": "A1",
 "def": "Soft clothes you wear in bed.",
-"ex": "The kids are in their pyjamas.",
+"ex": "The kids are already in their pajamas.",
 "m": {
 "tr": "pijama",
 "es": "pijama",
@@ -7822,7 +7768,7 @@
 "ipa": "ʃɔrts",
 "pos": "n",
 "lvl": "A1",
-"def": "Short trousers that stop above the knee.",
+"def": "Short pants that stop above the knee.",
 "ex": "I wear shorts in summer.",
 "m": {
 "tr": "şort",
@@ -7873,13 +7819,13 @@
 "p": "🧢"
 },
 {
-"id": "a1-trainers",
-"w": "trainers",
-"ipa": "ˈtreɪ.nərz",
+"id": "a1-sneakers",
+"w": "sneakers",
+"ipa": "ˈsnikərz",
 "pos": "n",
 "lvl": "A1",
 "def": "Shoes for sport or walking.",
-"ex": "I need new trainers for the gym.",
+"ex": "I wear sneakers to the gym.",
 "m": {
 "tr": "spor ayakkabı",
 "es": "zapatillas de deporte",
@@ -8100,7 +8046,7 @@
 "ipa": "ˈɪr.ɪŋz",
 "pos": "n",
 "lvl": "A1",
-"def": "Jewellery you wear on your ears.",
+"def": "Jewelry you wear on your ears.",
 "ex": "She has gold earrings.",
 "m": {
 "tr": "küpe",
@@ -8155,7 +8101,7 @@
 "ipa": "ˈnek.ləs",
 "pos": "n",
 "lvl": "A1",
-"def": "Jewellery you wear around your neck.",
+"def": "Jewelry you wear around your neck.",
 "ex": "She is wearing a silver necklace.",
 "m": {
 "tr": "kolye",
@@ -8233,13 +8179,13 @@
 "p": "🩱"
 },
 {
-"id": "a1-colour",
-"w": "colour",
+"id": "a1-color",
+"w": "color",
 "ipa": "ˈkʌl.ər",
 "pos": "n",
 "lvl": "A1",
 "def": "Red, blue, green and so on.",
-"ex": "What colour is your car?",
+"ex": "What color is your car?",
 "m": {
 "tr": "renk",
 "es": "color",
@@ -8265,7 +8211,7 @@
 "ipa": "ˈreɪn.boʊ",
 "pos": "n",
 "lvl": "A1",
-"def": "An arc of colours in the sky after rain.",
+"def": "An arc of colors in the sky after rain.",
 "ex": "Look, there's a rainbow!",
 "m": {
 "tr": "gökkuşağı",
@@ -8293,7 +8239,7 @@
 "ipa": "peɪnt",
 "pos": "v",
 "lvl": "A1",
-"def": "To put colour on something with a brush.",
+"def": "To put color on something with a brush.",
 "ex": "We painted the kitchen yellow.",
 "m": {
 "tr": "boyamak",
@@ -8321,7 +8267,7 @@
 "ipa": "ˈkreɪ.ɑn",
 "pos": "n",
 "lvl": "A1",
-"def": "A stick of coloured wax for drawing.",
+"def": "A stick of colored wax for drawing.",
 "ex": "The child is drawing with crayons.",
 "m": {
 "tr": "pastel boya",
@@ -8349,7 +8295,7 @@
 "ipa": "laɪt",
 "pos": "adj",
 "lvl": "A1",
-"def": "Pale, not dark (about colours).",
+"def": "Pale, not dark (about colors).",
 "ex": "She has a light blue dress.",
 "m": {
 "tr": "açık (renk)",
@@ -8426,13 +8372,13 @@
 "c": "colours"
 },
 {
-"id": "a1-colouring-book",
-"w": "colouring book",
+"id": "a1-coloring-book",
+"w": "coloring book",
 "ipa": "ˈkʌl.ər.ɪŋ ˌbʊk",
 "pos": "n",
 "lvl": "A1",
-"def": "A book of pictures for children to colour.",
-"ex": "My son loves his colouring book.",
+"def": "A book of pictures for children to color.",
+"ex": "My son loves his coloring book.",
 "m": {
 "tr": "boyama kitabı",
 "es": "libro para colorear",
@@ -8458,8 +8404,8 @@
 "ipa": "ˌblæk ən ˈwaɪt",
 "pos": "adj",
 "lvl": "A1",
-"def": "With no colours except black and white.",
-"ex": "I love old black and white films.",
+"def": "With no colors except black and white.",
+"ex": "I love old black and white movies.",
 "m": {
 "tr": "siyah beyaz",
 "es": "en blanco y negro",
@@ -8485,7 +8431,7 @@
 "ipa": "ˌskaɪ ˈblu",
 "pos": "adj",
 "lvl": "A1",
-"def": "The light blue colour of the sky.",
+"def": "The light blue color of the sky.",
 "ex": "The baby's room is sky blue.",
 "m": {
 "tr": "gök mavisi",
@@ -8512,7 +8458,7 @@
 "ipa": "ˌdɑrk ˈblu",
 "pos": "adj",
 "lvl": "A1",
-"def": "A deep blue colour, nearly black.",
+"def": "A deep blue color, nearly black.",
 "ex": "He has a dark blue car.",
 "m": {
 "tr": "lacivert, koyu mavi",
@@ -8539,7 +8485,7 @@
 "ipa": "ˌlaɪt ˈɡrin",
 "pos": "adj",
 "lvl": "A1",
-"def": "A pale green colour.",
+"def": "A pale green color.",
 "ex": "The walls are light green.",
 "m": {
 "tr": "açık yeşil",
@@ -8561,13 +8507,13 @@
 "c": "colours"
 },
 {
-"id": "a1-favourite-colour",
-"w": "favourite colour",
+"id": "a1-favorite-color",
+"w": "favorite color",
 "ipa": "ˌfeɪ.vər.ɪt ˈkʌl.ər",
 "pos": "n",
 "lvl": "A1",
-"def": "The colour you like most.",
-"ex": "My favourite colour is purple.",
+"def": "The color you like most.",
+"ex": "My favorite color is purple.",
 "m": {
 "tr": "en sevdiğin renk",
 "es": "color favorito",
@@ -8643,13 +8589,13 @@
 "p": "👱"
 },
 {
-"id": "a1-mum",
-"w": "mum",
+"id": "a1-mom",
+"w": "mom",
 "ipa": "mʌm",
 "pos": "n",
 "lvl": "A1",
 "def": "An informal word for mother.",
-"ex": "My mum is a teacher.",
+"ex": "My mom is a teacher.",
 "m": {
 "tr": "anne (samimi)",
 "es": "mamá",
@@ -8730,7 +8676,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "A male child.",
-"ex": "The boy is playing football.",
+"ex": "The boy is playing soccer.",
 "m": {
 "tr": "oğlan",
 "es": "niño (varón)",
@@ -8814,7 +8760,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "An adult female person.",
-"ex": "That woman is my neighbour's sister.",
+"ex": "That woman is my neighbor's sister.",
 "m": {
 "tr": "kadın",
 "es": "mujer",
@@ -9089,7 +9035,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "A sweet food made from flour, eggs and sugar.",
-"ex": "My mum made a chocolate cake.",
+"ex": "My mom made a chocolate cake.",
 "m": {
 "tr": "pasta, kek",
 "es": "pastel",
@@ -9359,13 +9305,13 @@
 "c": "home"
 },
 {
-"id": "a1-bath",
-"w": "bath",
-"ipa": "bæθ",
+"id": "a1-bathtub",
+"w": "bathtub",
+"ipa": "ˈbæθˌtʌb",
 "pos": "n",
 "lvl": "A1",
 "def": "A long container you fill with water to wash your body.",
-"ex": "The bath is full of water.",
+"ex": "The bathtub is full of water.",
 "m": {
 "tr": "küvet",
 "es": "bañera",
@@ -9524,33 +9470,6 @@
 "c": "home"
 },
 {
-"id": "a1-cooker",
-"w": "cooker",
-"ipa": "ˈkʊk.ər",
-"pos": "n",
-"lvl": "A1",
-"def": "A machine in the kitchen for cooking food.",
-"ex": "The soup is on the cooker.",
-"m": {
-"tr": "fırınlı ocak",
-"es": "cocina (aparato)",
-"pt": "fogão",
-"de": "Herd",
-"ru": "плита",
-"uk": "плита"
-},
-"d": {
-"tr": "Mutfakta yemek pişirmek için alet.",
-"es": "Aparato de la cocina para cocinar.",
-"pt": "Aparelho da cozinha para cozinhar.",
-"de": "Küchengerät zum Kochen.",
-"ru": "Кухонный прибор для готовки.",
-"uk": "Кухонний прилад для готування."
-},
-"e": "🍳",
-"c": "home"
-},
-{
 "id": "a1-washing-machine",
 "w": "washing machine",
 "ipa": "ˈwɑʃ.ɪŋ məˌʃin",
@@ -9665,7 +9584,7 @@
 "ipa": "ˈtel.ə.vɪʒ.ən",
 "pos": "n",
 "lvl": "A1",
-"def": "A machine with a screen for watching programmes.",
+"def": "A machine with a screen for watching programs.",
 "ex": "Turn off the television, please.",
 "m": {
 "tr": "televizyon",
@@ -10375,7 +10294,7 @@
 "ipa": "ˌwɑtʃ ˌtiˈvi",
 "pos": "phr",
 "lvl": "A1",
-"def": "To look at programmes on television.",
+"def": "To look at programs on television.",
 "ex": "We watch TV after dinner.",
 "m": {
 "tr": "televizyon izlemek",
@@ -10970,7 +10889,7 @@
 "pos": "prep",
 "lvl": "A1",
 "def": "Later than something.",
-"ex": "We play football after school.",
+"ex": "We play soccer after school.",
 "m": {
 "tr": "sonra (bir şeyden)",
 "es": "después de",
@@ -11127,13 +11046,13 @@
 "p": "✏️"
 },
 {
-"id": "a1-rubber",
-"w": "rubber",
-"ipa": "ˈrʌb.ər",
+"id": "a1-eraser",
+"w": "eraser",
+"ipa": "ɪˈreɪsər",
 "pos": "n",
 "lvl": "A1",
 "def": "A small thing you use to remove pencil marks.",
-"ex": "Use a rubber to fix your mistake.",
+"ex": "Can I borrow your eraser?",
 "m": {
 "tr": "silgi",
 "es": "goma de borrar",
@@ -11564,13 +11483,13 @@
 "c": "school"
 },
 {
-"id": "a1-maths",
-"w": "maths",
-"ipa": "mæθs",
+"id": "a1-math",
+"w": "math",
+"ipa": "mæθ",
 "pos": "n",
 "lvl": "A1",
 "def": "The subject about numbers and shapes.",
-"ex": "Maths is my favourite subject.",
+"ex": "Math is my favorite subject.",
 "m": {
 "tr": "matematik",
 "es": "matemáticas",
@@ -11591,13 +11510,13 @@
 "c": "school"
 },
 {
-"id": "a1-shop-assistant",
-"w": "shop assistant",
-"ipa": "ˈʃɑp əˌsɪs.tənt",
+"id": "a1-sales-clerk",
+"w": "sales clerk",
+"ipa": "ˈseɪlz ˌklɜrk",
 "pos": "n",
 "lvl": "A1",
-"def": "A person who helps customers in a shop.",
-"ex": "Ask the shop assistant for help.",
+"def": "A person who helps customers in a store.",
+"ex": "The sales clerk found my size.",
 "m": {
 "tr": "tezgâhtar",
 "es": "dependiente",
@@ -11728,13 +11647,13 @@
 "p": "🧺"
 },
 {
-"id": "a1-trolley",
-"w": "trolley",
-"ipa": "ˈtrɑl.i",
+"id": "a1-shopping-cart",
+"w": "shopping cart",
+"ipa": "ˈʃɑpɪŋ ˌkɑrt",
 "pos": "n",
 "lvl": "A1",
-"def": "A big container on wheels you push in a supermarket.",
-"ex": "The trolley is full of food.",
+"def": "A big basket on wheels you push in a supermarket.",
+"ex": "Grab a shopping cart.",
 "m": {
 "tr": "alışveriş arabası",
 "es": "carrito",
@@ -11816,7 +11735,7 @@
 "pos": "n",
 "lvl": "A1",
 "def": "Something you give to someone, a present.",
-"ex": "I bought a gift for my mum.",
+"ex": "I bought a gift for my mom.",
 "m": {
 "tr": "hediye",
 "es": "regalo",
@@ -12327,13 +12246,13 @@
 "p": "🚢"
 },
 {
-"id": "a1-lorry",
-"w": "lorry",
-"ipa": "ˈlɔr.i",
+"id": "a1-truck",
+"w": "truck",
+"ipa": "trʌk",
 "pos": "n",
 "lvl": "A1",
 "def": "A big vehicle that carries goods.",
-"ex": "A lorry is blocking the road.",
+"ex": "A big truck was parked outside.",
 "m": {
 "tr": "kamyon",
 "es": "camión",
@@ -12410,13 +12329,13 @@
 "c": "transport"
 },
 {
-"id": "a1-underground",
-"w": "underground",
-"ipa": "ˈʌn.dər.ɡraʊnd",
+"id": "a1-subway",
+"w": "subway",
+"ipa": "ˈsʌbˌweɪ",
 "pos": "n",
 "lvl": "A1",
 "def": "A train system that runs under a city.",
-"ex": "I take the underground to work.",
+"ex": "I take the subway to work.",
 "m": {
 "tr": "metro",
 "es": "metro",
@@ -13208,7 +13127,7 @@
 "ipa": "ˈlʊk æt",
 "pos": "pv",
 "lvl": "A1",
-"def": "To turn your eyes towards something.",
+"def": "To turn your eyes toward something.",
 "ex": "Look at that beautiful bird!",
 "m": {
 "tr": "bakmak",
@@ -13397,7 +13316,7 @@
 "ipa": "ˌθroʊ əˈweɪ",
 "pos": "pv",
 "lvl": "A1",
-"def": "To put something you don't want in the bin.",
+"def": "To put something you don't want in the trash can.",
 "ex": "Don't throw away the box.",
 "m": {
 "tr": "atmak (çöpe)",
@@ -17404,28 +17323,28 @@
 "c": "food"
 },
 {
-"id": "a1-biscuit",
-"w": "biscuit",
-"ipa": "ˈbɪs.kɪt",
+"id": "a1-cookie",
+"w": "cookie",
+"ipa": "ˈkʊki",
 "pos": "n",
 "lvl": "A1",
-"def": "A small, soft bread (US) or a sweet cookie (UK).",
-"ex": "I eat a biscuit with my tea.",
+"def": "A small, flat, sweet baked food.",
+"ex": "Would you like a cookie with your coffee?",
 "m": {
-"tr": "bisküvi",
+"tr": "kurabiye",
 "es": "galleta",
-"pt": "biscoito",
+"pt": "biscoito, cookie",
 "de": "Keks",
 "ru": "печенье",
 "uk": "печиво"
 },
 "d": {
-"tr": "Küçük tatlı ya da yumuşak hamur işi.",
-"es": "Pequeño dulce horneado.",
-"pt": "Pequeno doce de forno.",
-"de": "Kleines Gebäck.",
-"ru": "Небольшое выпечное лакомство.",
-"uk": "Невеликі солодкі вироби з тіста."
+"tr": "Küçük, yassı, tatlı bir hamur işi.",
+"es": "Un dulce pequeño, plano y horneado.",
+"pt": "Um doce pequeno, achatado e assado.",
+"de": "Ein kleines, flaches, süßes Gebäck.",
+"ru": "Маленькое плоское сладкое изделие из теста.",
+"uk": "Маленький плаский солодкий виріб із тіста."
 },
 "e": "🍪",
 "c": "food",

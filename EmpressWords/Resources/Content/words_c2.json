@@ -357,7 +357,7 @@
 "pos": "n",
 "lvl": "C2",
 "def": "Being able to move quickly and easily.",
-"ex": "Football needs speed and agility.",
+"ex": "Soccer needs speed and agility.",
 "m": {
 "tr": "çeviklik",
 "es": "agilidad",
@@ -2004,7 +2004,7 @@
 "pos": "n",
 "lvl": "C2",
 "def": "The art of filming.",
-"ex": "The film's cinematography is stunning.",
+"ex": "The movie's cinematography is stunning.",
 "m": {
 "tr": "sinematografi (görüntü yönetimi)",
 "es": "fotografía (cinematografía)",
@@ -6217,7 +6217,7 @@
 "pos": "v",
 "lvl": "C2",
 "def": "To praise (formal).",
-"ex": "Critics lauded the film.",
+"ex": "Critics lauded the movie.",
 "m": {
 "tr": "övmek (göklere çıkarmak)",
 "es": "alabar (ensalzar)",
@@ -11320,7 +11320,7 @@
 "pos": "pv",
 "lvl": "C2",
 "def": "To give out in small amounts.",
-"ex": "She will dole out sweets to the kids.",
+"ex": "She will dole out candy to the kids.",
 "m": {
 "tr": "dağıtmak (azar azar)",
 "es": "repartir (con cuentagotas)",
@@ -11935,33 +11935,6 @@
 "c": "moreTopics"
 },
 {
-"id": "c2-headmistress",
-"w": "headmistress",
-"ipa": "ˌhɛdˈmɪs.trəs",
-"pos": "n",
-"lvl": "C2",
-"def": "A woman in charge of a school (UK).",
-"ex": "The headmistress gave a speech.",
-"m": {
-"tr": "okul müdiresi",
-"es": "directora (de colegio)",
-"pt": "diretora (de escola)",
-"de": "Schulleiterin",
-"ru": "директриса школы",
-"uk": "директорка школи"
-},
-"d": {
-"tr": "Okuldan sorumlu kadın.",
-"es": "Mujer al mando de un colegio.",
-"pt": "Mulher à frente de uma escola.",
-"de": "Frau, die eine Schule leitet.",
-"ru": "Женщина, руководящая школой.",
-"uk": "Жінка, що керує школою."
-},
-"e": "👩‍🏫",
-"c": "moreTopics"
-},
-{
 "id": "c2-hermetic",
 "w": "hermetic",
 "ipa": "hərˈmɛt.ɪk",
@@ -12373,7 +12346,7 @@
 "pos": "v",
 "lvl": "C2",
 "def": "To mix together closely.",
-"ex": "The film interweaves two stories.",
+"ex": "The movie interweaves two stories.",
 "m": {
 "tr": "iç içe geçirmek",
 "es": "entrelazar",
@@ -14934,13 +14907,13 @@
 "c": "describing"
 },
 {
-"id": "c2-sulphur",
-"w": "sulphur",
+"id": "c2-sulfur",
+"w": "sulfur",
 "ipa": "ˈsʌl.fər",
 "pos": "n",
 "lvl": "C2",
 "def": "A yellow chemical that smells bad when burned.",
-"ex": "The hot spring smells of sulphur.",
+"ex": "The hot spring smells of sulfur.",
 "m": {
 "tr": "kükürt",
 "es": "azufre",
@@ -15669,7 +15642,7 @@
 "pos": "n",
 "lvl": "C2",
 "def": "Seeming real or true.",
-"ex": "The film has great verisimilitude.",
+"ex": "The movie has great verisimilitude.",
 "m": {
 "tr": "gerçeğe benzerlik",
 "es": "verosimilitud",

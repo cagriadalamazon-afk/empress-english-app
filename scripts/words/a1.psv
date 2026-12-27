@@ -34,7 +34,7 @@ name|neɪm|n|What a person or thing is called.|What is your name?|isim, ad|nombr
 phone|foʊn|n|A device you use to call people.|My phone is on the table.|telefon|teléfono|telefone|Telefon|телефон|телефон
 love|lʌv|v|To like someone or something very much.|I love my family.|sevmek|amar|amar|lieben|любить|любити
 go|ɡoʊ|v|To move to another place.|We go to the beach every summer.|gitmek|ir|ir|gehen|идти|йти
-come|kʌm|v|To move towards the speaker.|Come here, please.|gelmek|venir|vir|kommen|приходить|приходити
+come|kʌm|v|To move toward the speaker.|Come here, please.|gelmek|venir|vir|kommen|приходить|приходити
 see|si|v|To notice with your eyes.|I can see the sea from my room.|görmek|ver|ver|sehen|видеть|бачити
 read|rid|v|To look at words and understand them.|I read the news every day.|okumak|leer|ler|lesen|читать|читати
 write|raɪt|v|To put words on paper or a screen.|Please write your name here.|yazmak|escribir|escrever|schreiben|писать|писати
@@ -47,7 +47,7 @@ door|dɔr|n|You open it to go into a room.|Someone is at the door.|kapı|puerta|
 window|ˈwɪn.doʊ|n|Glass in a wall that lets in light.|Can you close the window?|pencere|ventana|janela|Fenster|окно|вікно
 table|ˈteɪ.bəl|n|Furniture with a flat top and legs.|The keys are on the table.|masa|mesa|mesa|Tisch|стол|стіл
 chair|tʃer|n|A seat for one person.|Please sit on this chair.|sandalye|silla|cadeira|Stuhl|стул|стілець
-kitchen|ˈkɪtʃ.ən|n|The room where you cook.|Mum is in the kitchen.|mutfak|cocina|cozinha|Küche|кухня|кухня
+kitchen|ˈkɪtʃ.ən|n|The room where you cook.|Mom is in the kitchen.|mutfak|cocina|cozinha|Küche|кухня|кухня
 street|strit|n|A road in a town.|I live on a quiet street.|sokak|calle|rua|Straße|улица|вулиця
 shop|ʃɑp|n|A place where you buy things.|The shop opens at nine.|dükkân, mağaza|tienda|loja|Geschäft|магазин|магазин
 cheap|tʃip|adj|Not costing much money.|This shirt was very cheap.|ucuz|barato|barato|billig|дешёвый|дешевий
@@ -55,12 +55,12 @@ expensive|ɪkˈspen.sɪv|adj|Costing a lot of money.|Hotels in London are expens
 beautiful|ˈbju.tɪ.fəl|adj|Very nice to look at.|What a beautiful view!|güzel|hermoso|bonito|schön|красивый|красивий
 new|nu|adj|Not old; made or bought recently.|I have a new job.|yeni|nuevo|novo|neu|новый|новий
 old|oʊld|adj|Having lived or existed for a long time.|This is a very old church.|eski, yaşlı|viejo|velho|alt|старый|старий
-good|ɡʊd|adj|Of high quality; nice.|That was a good film.|iyi|bueno|bom|gut|хороший|добрий
+good|ɡʊd|adj|Of high quality; nice.|That was a good movie.|iyi|bueno|bom|gut|хороший|добрий
 bad|bæd|adj|Not good.|The weather is bad today.|kötü|malo|ruim|schlecht|плохой|поганий
 fast|fæst|adj|Moving quickly.|This train is very fast.|hızlı|rápido|rápido|schnell|быстрый|швидкий
 slow|sloʊ|adj|Not fast.|The internet is slow today.|yavaş|lento|lento|langsam|медленный|повільний
 sister|ˈsɪs.tər|n|A girl or woman with the same parents as you.|My sister is two years older than me.|kız kardeş|hermana|irmã|Schwester|сестра|сестра
-brother|ˈbrʌð.ər|n|A boy or man with the same parents as you.|My brother plays football.|erkek kardeş|hermano|irmão|Bruder|брат|брат
+brother|ˈbrʌð.ər|n|A boy or man with the same parents as you.|My brother plays soccer.|erkek kardeş|hermano|irmão|Bruder|брат|брат
 son|sʌn|n|Your male child.|Their son is ten years old.|oğul|hijo|filho|Sohn|сын|син
 daughter|ˈdɔ.tər|n|Your female child.|She has one daughter.|kız evlat|hija|filha|Tochter|дочь|донька
 baby|ˈbeɪ.bi|n|A very young child.|The baby is sleeping.|bebek|bebé|bebê|Baby|младенец|немовля
@@ -75,7 +75,7 @@ key|ki|n|A small metal thing that opens a lock.|I can't find my car key.|anahtar
 egg|eɡ|n|A round food that comes from a chicken.|I eat an egg every morning.|yumurta|huevo|ovo|Ei|яйцо|яйце
 milk|mɪlk|n|The white drink that comes from cows.|Do you want milk in your tea?|süt|leche|leite|Milch|молоко|молоко
 rice|raɪs|n|Small white grains that you cook and eat.|We have rice with chicken.|pirinç, pilav|arroz|arroz|Reis|рис|рис
-chicken|ˈtʃɪk.ɪn|n|A farm bird, or its meat as food.|Chicken is my favourite meat.|tavuk|pollo|frango|Hähnchen|курица|курка
+chicken|ˈtʃɪk.ɪn|n|A farm bird, or its meat as food.|Chicken is my favorite meat.|tavuk|pollo|frango|Hähnchen|курица|курка
 fish|fɪʃ|n|An animal that lives in water, or its meat.|We eat fish on Fridays.|balık|pescado, pez|peixe|Fisch|рыба|риба
 cheese|tʃiz|n|A food made from milk.|I like bread with cheese.|peynir|queso|queijo|Käse|сыр|сир
 orange|ˈɑr.ɪndʒ|n|A round, sweet fruit with a thick skin.|I drink orange juice.|portakal|naranja|laranja|Orange|апельсин|апельсин
@@ -91,7 +91,7 @@ sun|sʌn|n|The big star that gives us light and heat.|The sun is very hot today.
 rain|reɪn|n|Water that falls from the clouds.|Take an umbrella, there is rain.|yağmur|lluvia|chuva|Regen|дождь|дощ
 snow|snoʊ|n|Soft white ice that falls from the sky.|The children play in the snow.|kar|nieve|neve|Schnee|снег|сніг
 wind|wɪnd|n|Air that moves fast outside.|The wind is very strong today.|rüzgâr|viento|vento|Wind|ветер|вітер
-cloud|klaʊd|n|A white or grey shape in the sky.|There is not one cloud in the sky.|bulut|nube|nuvem|Wolke|облако|хмара
+cloud|klaʊd|n|A white or gray shape in the sky.|There is not one cloud in the sky.|bulut|nube|nuvem|Wolke|облако|хмара
 head|hed|n|The top part of your body, with your face.|My head hurts.|baş, kafa|cabeza|cabeça|Kopf|голова|голова
 hand|hænd|n|The part at the end of your arm.|Raise your hand.|el|mano|mão|Hand|рука, кисть|рука, кисть
 eye|aɪ|n|The part of your face you see with.|She has blue eyes.|göz|ojo|olho|Auge|глаз|око
@@ -104,7 +104,7 @@ bicycle|ˈbaɪ.sɪ.kəl|n|A vehicle with two wheels that you ride.|I ride my bic
 park|pɑrk|n|A large green public place with grass and trees.|We walk in the park every evening.|park|parque|parque|Park|парк|парк
 bank|bæŋk|n|A place that keeps money for people.|The bank opens at nine.|banka|banco|banco|Bank|банк|банк
 restaurant|ˈres.tər.ɑnt|n|A place where you pay to eat a meal.|We have dinner at a restaurant.|restoran|restaurante|restaurante|Restaurant|ресторан|ресторан
-cinema|ˈsɪn.ə.mə|n|A place where you watch films.|Let's go to the cinema tonight.|sinema|cine|cinema|Kino|кинотеатр|кінотеатр
+movie theater|ˈmuvi ˌθiətər|n|A place where you watch movies.|Let's go to the movie theater tonight.|sinema|cine|cinema|Kino|кинотеатр|кінотеатр
 pen|pen|n|A thing you write with, using ink.|Can I borrow your pen?|tükenmez kalem|bolígrafo|caneta|Kugelschreiber|ручка|ручка
 class|klæs|n|A group of students who learn together, or a lesson.|Our English class starts at ten.|sınıf, ders|clase|aula, turma|Klasse, Unterricht|класс, урок|клас, урок
 student|ˈstu.dənt|n|A person who studies at a school or university.|She is a student at the university.|öğrenci|estudiante|estudante|Student, Schüler|студент, ученик|студент, учень
@@ -115,7 +115,7 @@ today|təˈdeɪ|adv|On this day.|It is cold today.|bugün|hoy|hoje|heute|сег�
 tomorrow|təˈmɑr.oʊ|adv|On the day after today.|See you tomorrow!|yarın|mañana|amanhã|morgen|завтра|завтра
 yesterday|ˈjes.tə.deɪ|adv|On the day before today.|I saw him yesterday.|dün|ayer|ontem|gestern|вчера|учора
 tree|tri|n|A tall plant with a wooden trunk and leaves.|There is a big tree in our garden.|ağaç|árbol|árvore|Baum|дерево|дерево
-flower|ˈflaʊ.ər|n|The coloured part of a plant.|She gave me a flower.|çiçek|flor|flor|Blume|цветок|квітка
+flower|ˈflaʊ.ər|n|The colored part of a plant.|She gave me a flower.|çiçek|flor|flor|Blume|цветок|квітка
 dog|dɑɡ|n|An animal people often keep as a pet; it barks.|Our dog loves long walks.|köpek|perro|cachorro|Hund|собака|собака
 cat|kæt|n|A small furry pet that says "meow".|The cat is sleeping on the sofa.|kedi|gato|gato|Katze|кошка|кіт
 sea|si|n|The large area of salty water.|We swim in the sea in summer.|deniz|mar|mar|Meer|море|море
@@ -136,7 +136,7 @@ Monday|ˈmʌn.deɪ|n|The day after Sunday.|I start work on Monday.|pazartesi|lun
 Tuesday|ˈtʃuz.deɪ|n|The day after Monday.|We have English on Tuesday.|salı|martes|terça-feira|Dienstag|вторник|вівторок
 Wednesday|ˈwenz.deɪ|n|The day after Tuesday.|The market is on Wednesday.|çarşamba|miércoles|quarta-feira|Mittwoch|среда|середа
 Thursday|ˈθɜrz.deɪ|n|The day after Wednesday.|See you on Thursday.|perşembe|jueves|quinta-feira|Donnerstag|четверг|четвер
-Friday|ˈfraɪ.deɪ|n|The day after Thursday.|Friday is my favourite day.|cuma|viernes|sexta-feira|Freitag|пятница|п'ятниця
+Friday|ˈfraɪ.deɪ|n|The day after Thursday.|Friday is my favorite day.|cuma|viernes|sexta-feira|Freitag|пятница|п'ятниця
 Saturday|ˈsæt.ə.deɪ|n|The day after Friday.|We go shopping on Saturday.|cumartesi|sábado|sábado|Samstag|суббота|субота
 Sunday|ˈsʌn.deɪ|n|The day after Saturday.|On Sunday I sleep late.|pazar|domingo|domingo|Sonntag|воскресенье|неділя
 January|ˈdʒæn.ju.ər.i|n|The first month of the year.|It snows a lot in January.|ocak|enero|janeiro|Januar|январь|січень
@@ -145,22 +145,22 @@ March|mɑrtʃ|n|The third month of the year.|Spring starts in March.|mart|marzo|
 April|ˈeɪ.prəl|n|The fourth month of the year.|My birthday is in April.|nisan|abril|abril|April|апрель|квітень
 May|meɪ|n|The fifth month of the year.|The weather is lovely in May.|mayıs|mayo|maio|Mai|май|травень
 June|dʒun|n|The sixth month of the year.|School finishes in June.|haziran|junio|junho|Juni|июнь|червень
-July|dʒuˈlaɪ|n|The seventh month of the year.|We go on holiday in July.|temmuz|julio|julho|Juli|июль|липень
+July|dʒuˈlaɪ|n|The seventh month of the year.|We go on vacation in July.|temmuz|julio|julho|Juli|июль|липень
 August|ˈɔ.ɡəst|n|The eighth month of the year.|August is very hot here.|ağustos|agosto|agosto|August|август|серпень
 September|sepˈtem.bər|n|The ninth month of the year.|Children go back to school in September.|eylül|septiembre|setembro|September|сентябрь|вересень
 October|ɑkˈtoʊ.bər|n|The tenth month of the year.|The leaves fall in October.|ekim|octubre|outubro|Oktober|октябрь|жовтень
 November|noʊˈvem.bər|n|The eleventh month of the year.|It often rains in November.|kasım|noviembre|novembro|November|ноябрь|листопад
 December|dɪˈsem.bər|n|The twelfth and last month of the year.|The year ends in December.|aralık|diciembre|dezembro|Dezember|декабрь|грудень
-red|red|adj|The colour of blood or a tomato.|She has a red car.|kırmızı|rojo|vermelho|rot|красный|червоний
-blue|blu|adj|The colour of the sky on a sunny day.|He wears a blue shirt.|mavi|azul|azul|blau|синий|синій
-green|ɡrin|adj|The colour of grass.|The park is very green.|yeşil|verde|verde|grün|зелёный|зелений
-yellow|ˈjel.oʊ|adj|The colour of a lemon.|Taxis in New York are yellow.|sarı|amarillo|amarelo|gelb|жёлтый|жовтий
-black|blæk|adj|The darkest colour, like the night.|I drink black coffee.|siyah|negro|preto|schwarz|чёрный|чорний
-white|waɪt|adj|The colour of snow or milk.|The walls are white.|beyaz|blanco|branco|weiß|белый|білий
-brown|braʊn|adj|The colour of chocolate or wood.|My dog has brown eyes.|kahverengi|marrón|marrom|braun|коричневый|коричневий
-pink|pɪŋk|adj|A light red colour.|She loves pink flowers.|pembe|rosa|rosa|rosa|розовый|рожевий
-purple|ˈpɜr.pəl|adj|A colour made of red and blue.|Our logo is purple.|mor|morado|roxo|lila|фиолетовый|фіолетовий
-grey|ɡreɪ|adj|The colour between black and white.|The sky is grey today.|gri|gris|cinza|grau|серый|сірий
+red|red|adj|The color of blood or a tomato.|She has a red car.|kırmızı|rojo|vermelho|rot|красный|червоний
+blue|blu|adj|The color of the sky on a sunny day.|He wears a blue shirt.|mavi|azul|azul|blau|синий|синій
+green|ɡrin|adj|The color of grass.|The park is very green.|yeşil|verde|verde|grün|зелёный|зелений
+yellow|ˈjel.oʊ|adj|The color of a lemon.|Taxis in New York are yellow.|sarı|amarillo|amarelo|gelb|жёлтый|жовтий
+black|blæk|adj|The darkest color, like the night.|I drink black coffee.|siyah|negro|preto|schwarz|чёрный|чорний
+white|waɪt|adj|The color of snow or milk.|The walls are white.|beyaz|blanco|branco|weiß|белый|білий
+brown|braʊn|adj|The color of chocolate or wood.|My dog has brown eyes.|kahverengi|marrón|marrom|braun|коричневый|коричневий
+pink|pɪŋk|adj|A light red color.|She loves pink flowers.|pembe|rosa|rosa|rosa|розовый|рожевий
+purple|ˈpɜr.pəl|adj|A color made of red and blue.|Our logo is purple.|mor|morado|roxo|lila|фиолетовый|фіолетовий
+gray|ɡreɪ|adj|The color between black and white.|The sky is gray today.|gri|gris|cinza|grau|серый|сірий
 face|feɪs|n|The front part of your head.|Wash your face.|yüz (surat)|cara|rosto|Gesicht|лицо|обличчя
 arm|ɑrm|n|The long part of your body between your shoulder and hand.|I broke my arm.|kol|brazo|braço|Arm|рука (от плеча)|рука (від плеча)
 leg|leɡ|n|The long part of your body you walk on.|My legs are tired after the run.|bacak|pierna|perna|Bein|нога|нога
@@ -171,7 +171,7 @@ ear|ɪr|n|The part of your head you hear with.|She has small ears.|kulak|oreja|o
 hair|her|n|What grows on your head.|She has long black hair.|saç|pelo|cabelo|Haare|волосы|волосся
 teeth|tiθ|n|The hard white things in your mouth for biting.|Brush your teeth twice a day.|dişler|dientes|dentes|Zähne|зубы|зуби
 dress|dres|n|A piece of clothing for women that covers the body and part of the legs.|She bought a new dress.|elbise|vestido|vestido|Kleid|платье|сукня
-trousers|ˈtraʊ.zəz|n|Clothing that covers each leg separately.|These trousers are too long.|pantolon|pantalones|calça|Hose|брюки|штани
+pants|pænts|n|Clothing that covers each leg separately.|These pants are too long.|pantolon|pantalones|calça|Hose|брюки|штани
 jacket|ˈdʒæk.ɪt|n|A short coat.|Take a jacket, it's cool tonight.|ceket|chaqueta|jaqueta|Jacke|куртка|куртка
 hat|hæt|n|Something you wear on your head.|He always wears a hat in summer.|şapka|sombrero|chapéu|Hut|шляпа|капелюх
 socks|sɑks|n|Soft clothing you wear on your feet under shoes.|I need clean socks.|çorap|calcetines|meias|Socken|носки|шкарпетки
@@ -197,7 +197,7 @@ walk|wɔk|v|To move on your feet at a normal speed.|I walk to work every day.|y�
 drive|draɪv|v|To control a car and make it move.|Can you drive?|araba sürmek|conducir|dirigir|Auto fahren|водить машину|керувати машиною
 spring|sprɪŋ|n|The season after winter, when flowers grow.|The trees are green in spring.|ilkbahar|primavera|primavera|Frühling|весна|весна
 summer|ˈsʌm.ər|n|The hottest season of the year.|We go to the beach in summer.|yaz|verano|verão|Sommer|лето|літо
-autumn|ˈɔ.təm|n|The season after summer, when leaves fall.|Autumn is my favourite season.|sonbahar|otoño|outono|Herbst|осень|осінь
+fall|fɔl|n|The season after summer, when leaves fall.|The leaves turn red in the fall.|sonbahar|otoño|outono|Herbst|осень|осінь
 winter|ˈwɪn.tər|n|The coldest season of the year.|It snows in winter.|kış|invierno|inverno|Winter|зима|зима
 pet|pet|n|An animal you keep at home and look after.|Do you have a pet?|evcil hayvan|mascota|animal de estimação|Haustier|домашнее животное|домашня тварина
 wall|wɔl|n|One of the sides of a room or building.|There is a photo on the wall.|duvar|pared|parede|Wand|стена|стіна
@@ -214,4 +214,4 @@ difficult|ˈdɪf.ɪ.kəlt|adj|Not easy; needing a lot of effort.|English grammar
 full|fʊl|adj|With no more space inside.|The bus is full.|dolu|lleno|cheio|voll|полный|повний
 empty|ˈemp.ti|adj|With nothing inside.|The fridge is empty.|boş|vacío|vazio|leer|пустой|порожній
 strong|strɑŋ|adj|Having a lot of power in your body.|He is strong enough to carry the box.|güçlü|fuerte|forte|stark|сильный|сильний
-funny|ˈfʌn.i|adj|Making you laugh.|That film was so funny.|komik|gracioso|engraçado|lustig|смешной|смішний
+funny|ˈfʌn.i|adj|Making you laugh.|That movie was so funny.|komik|gracioso|engraçado|lustig|смешной|смішний

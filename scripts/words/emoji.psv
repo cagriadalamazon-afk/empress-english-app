@@ -101,7 +101,7 @@ pay|💳
 cost|💰
 weight|⚖️
 height|📏
-neighbour|🏘️
+neighbor|🏘️
 boss|👔
 colleague|🤝
 meeting|👥
@@ -160,7 +160,7 @@ effort|💪
 goal|🎯
 habit|🔄
 attitude|😎
-behaviour|🧍
+behavior|🧍
 challenge|⛰️
 confidence|🦁
 responsibility|🧑‍🍼
@@ -294,7 +294,6 @@ compelling|🧲
 complacent|🛋️
 deteriorate|🥀
 diligent|🐝
-endeavour|🧗
 inadvertently|😅
 resilient|🌾
 candid|🗨️
@@ -344,7 +343,7 @@ bicycle|🚲
 park|🏞️
 bank|🏦
 restaurant|🍽️
-cinema|🎬
+movie theater|🎬
 pen|🖊️
 class|🏫
 student|🧑‍🎓
@@ -460,7 +459,7 @@ white|⬜
 brown|🟫
 pink|🩷
 purple|🟪
-grey|🩶
+gray|🩶
 face|😀
 arm|💪
 leg|🦵
@@ -471,7 +470,7 @@ ear|👂
 hair|💇
 teeth|🦷
 dress|👗
-trousers|👖
+pants|👖
 jacket|🧥
 hat|👒
 socks|🧦
@@ -487,7 +486,7 @@ shoulder|🤷‍♂️
 sofa|🛋️
 lamp|💡
 shelf|📚
-wardrobe|🚪
+closet|🚪
 desk|🖥️
 mirror|🪞
 carpet|🟥
@@ -508,7 +507,6 @@ farmer|🧑‍🌾
 lawyer|⚖️
 chef|👨‍🍳
 police|👮
-football|⚽
 swim|🏊
 tennis|🎾
 team|👥
@@ -532,7 +530,7 @@ walk|🚶
 drive|🚗
 spring|🌸
 summer|☀️
-autumn|🍂
+fall|🍂
 winter|❄️
 pet|🐶
 wall|🧱
@@ -550,9 +548,8 @@ photography|📷
 hobby|🎨
 chess|♟️
 collect|🪙
-motorbike|🏍️
-petrol|⛽
-timetable|🕒
+gasoline|⛽
+bus schedule|🕒
 fog|🌫️
 thunder|🌩️
 puppy|🐶
@@ -589,7 +586,6 @@ signature|✍️
 marital status|💍
 stomachache|🤢
 sore throat|😷
-plaster|🩹
 ice pack|🧊
 dizzy|😵‍💫
 feel sick|🤮
@@ -608,7 +604,6 @@ pedestrian crossing|🚶
 traffic light|🚦
 seat belt|🚗
 helmet|⛑️
-give way|🔻
 one-way street|⬆️
 no parking|🚫
 symptom|🤒
@@ -632,8 +627,7 @@ leak|💧
 heating|♨️
 blocked|🚰
 repair|🔧
-mould|🦠
-power cut|🔌
+power outage|🔌
 locked out|🔐
 utilities|💡
 electricity|⚡
@@ -646,7 +640,7 @@ subscription|📺
 bus stop|🚏
 platform|🚉
 fare|🎟️
-return ticket|🔁
+round-trip ticket|🔁
 travel card|💳
 get on|🚌
 get off|🚶
@@ -658,11 +652,11 @@ uniform|👔
 report card|📊
 absent|🚫
 parent-teacher meeting|👨‍👩‍👦
-canteen|🍱
+cafeteria|🍱
 driving test|🚗
 learner's permit|🔰
 driving lesson|🧑‍🏫
-theory test|📝
+written test|📝
 driving instructor|👨‍🏫
 parallel parking|🅿️
 reverse|⏪
@@ -670,20 +664,20 @@ pass a test|✅
 bank account|🏦
 deposit|📥
 withdraw|📤
-cash machine|🏧
+ATM|🏧
 PIN|🔢
 balance|⚖️
 transfer|💸
 loan|🤝
-town hall|🏛️
+city hall|🏛️
 recycling|♻️
-rubbish collection|🗑️
+trash collection|🗑️
 library card|📇
 parking permit|🅿️
-council|🏛️
-community centre|🏘️
+city council|🏛️
+community center|🏘️
 register|🗒️
-counsellor|🗣️
+counselor|🗣️
 social worker|🤝
 helpline|☎️
 interpreter|🗨️
@@ -702,7 +696,7 @@ report|🚩
 application form|📝
 personal statement|📃
 scholarship|🎓
-tuition fees|💰
+tuition|💰
 degree|📜
 major|📘
 admission|📬
@@ -772,7 +766,6 @@ look into|🔍
 make up for|💐
 put up with|😤
 mortgage|🏠
-tenancy agreement|📝
 security deposit|💰
 referral|📨
 diagnosis|🩺
@@ -785,12 +778,12 @@ identity theft|🕵️
 terms and conditions|📜
 eligibility|✅
 advocate|🗣️
-postgraduate|🎓
+graduate student|🎓
 dissertation|📚
 chronic|⏳
 insomnia|🌙
 contagious|🦠
-redundancy|📦
+layoff|📦
 workload|📚
 recruitment|🧲
 freelance|💻

@@ -57,26 +57,26 @@
 {
 "id": "a2-holiday",
 "w": "holiday",
-"ipa": "ˈhɑl.ə.deɪ",
+"ipa": "ˈhɑləˌdeɪ",
 "pos": "n",
 "lvl": "A2",
-"def": "Time when you don't work or go to school.",
-"ex": "We are going on holiday in July.",
+"def": "A special day when people celebrate and often don't work, like New Year's Day.",
+"ex": "Thanksgiving is my favorite holiday.",
 "m": {
-"tr": "tatil",
-"es": "vacaciones",
-"pt": "férias",
-"de": "Urlaub",
-"ru": "отпуск",
-"uk": "відпустка"
+"tr": "bayram, resmî tatil",
+"es": "día festivo",
+"pt": "feriado",
+"de": "Feiertag",
+"ru": "праздник",
+"uk": "свято"
 },
 "d": {
-"tr": "Çalışmadığın ya da okula gitmediğin zaman.",
-"es": "Tiempo en que no trabajas ni vas a clase.",
-"pt": "Tempo em que você não trabalha nem estuda.",
-"de": "Zeit, in der man nicht arbeitet oder zur Schule geht.",
-"ru": "Время, когда не работаешь и не учишься.",
-"uk": "Час, коли не працюєш і не навчаєшся."
+"tr": "İnsanların kutlama yaptığı ve çoğu zaman çalışmadığı özel gün.",
+"es": "Un día especial en que la gente celebra y a menudo no trabaja.",
+"pt": "Um dia especial em que as pessoas celebram e muitas vezes não trabalham.",
+"de": "Ein besonderer Tag, an dem man feiert und oft nicht arbeitet.",
+"ru": "Особый день, когда люди празднуют и часто не работают.",
+"uk": "Особливий день, коли люди святкують і часто не працюють."
 },
 "e": "🏖️",
 "c": "travel"
@@ -200,7 +200,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A place where sick people get treatment.",
-"ex": "He is in hospital with a broken leg.",
+"ex": "He is in the hospital with a broken leg.",
 "m": {
 "tr": "hastane",
 "es": "hospital",
@@ -664,7 +664,7 @@
 "pos": "v",
 "lvl": "A2",
 "def": "To pick one from several things.",
-"ex": "Choose a colour you like.",
+"ex": "Choose a color you like.",
 "m": {
 "tr": "seçmek",
 "es": "elegir",
@@ -1123,7 +1123,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "How tall someone or something is.",
-"ex": "The height of the door is two metres.",
+"ex": "The height of the door is two meters.",
 "m": {
 "tr": "boy, yükseklik",
 "es": "altura",
@@ -1144,13 +1144,13 @@
 "c": "health"
 },
 {
-"id": "a2-neighbour",
-"w": "neighbour",
+"id": "a2-neighbor",
+"w": "neighbor",
 "ipa": "ˈneɪ.bər",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who lives near you.",
-"ex": "Our neighbours are very friendly.",
+"ex": "Our neighbors are very friendly.",
 "m": {
 "tr": "komşu",
 "es": "vecino",
@@ -2780,7 +2780,7 @@
 "ipa": "ˈtʊr.rɪst",
 "pos": "n",
 "lvl": "A2",
-"def": "A person who visits a place on holiday.",
+"def": "A person who visits a place on vacation.",
 "ex": "Many tourists visit Antalya.",
 "m": {
 "tr": "turist",
@@ -3388,7 +3388,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A long soft seat for two or more people.",
-"ex": "Let's sit on the sofa and watch a film.",
+"ex": "Let's sit on the sofa and watch a movie.",
 "m": {
 "tr": "kanepe",
 "es": "sofá",
@@ -3465,13 +3465,13 @@
 "c": "furniture"
 },
 {
-"id": "a2-wardrobe",
-"w": "wardrobe",
-"ipa": "ˈwɔr.droʊb",
+"id": "a2-closet",
+"w": "closet",
+"ipa": "ˈklɑzɪt",
 "pos": "n",
 "lvl": "A2",
-"def": "A tall cupboard for clothes.",
-"ex": "Hang your coat in the wardrobe.",
+"def": "A small room or cupboard where you keep clothes.",
+"ex": "Hang your coat in the closet.",
 "m": {
 "tr": "gardırop",
 "es": "armario ropero",
@@ -3688,7 +3688,7 @@
 "ipa": "dʒinz",
 "pos": "n",
 "lvl": "A2",
-"def": "Trousers made of strong blue cotton.",
+"def": "Pants made of strong blue cotton.",
 "ex": "I wear jeans every day.",
 "m": {
 "tr": "kot pantolon",
@@ -4043,34 +4043,6 @@
 "p": "👮"
 },
 {
-"id": "a2-football",
-"w": "football",
-"ipa": "ˈfʊt.bɔl",
-"pos": "n",
-"lvl": "A2",
-"def": "A game where two teams kick a ball.",
-"ex": "We watch football every Sunday.",
-"m": {
-"tr": "futbol",
-"es": "fútbol",
-"pt": "futebol",
-"de": "Fußball",
-"ru": "футбол",
-"uk": "футбол"
-},
-"d": {
-"tr": "İki takımın topa tekme attığı oyun.",
-"es": "Juego en el que dos equipos patean un balón.",
-"pt": "Jogo em que dois times chutam uma bola.",
-"de": "Spiel, bei dem zwei Teams einen Ball treten.",
-"ru": "Игра, где две команды бьют мяч ногами.",
-"uk": "Гра, де дві команди б'ють м'яч ногами."
-},
-"e": "⚽",
-"c": "sports",
-"p": "⚽"
-},
-{
 "id": "a2-swim",
 "w": "swim",
 "ipa": "swɪm",
@@ -4377,7 +4349,7 @@
 "ipa": "ˈkæm.pɪŋ",
 "pos": "n",
 "lvl": "A2",
-"def": "Sleeping in a tent outside on holiday.",
+"def": "Sleeping in a tent outside on vacation.",
 "ex": "We go camping in the mountains.",
 "m": {
 "tr": "kamp yapma",
@@ -4406,7 +4378,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "Taking photos as a hobby or a job.",
-"ex": "Photography is my favourite hobby.",
+"ex": "Photography is my favorite hobby.",
 "m": {
 "tr": "fotoğrafçılık",
 "es": "fotografía",
@@ -4509,41 +4481,13 @@
 "c": "hobbies"
 },
 {
-"id": "a2-motorbike",
-"w": "motorbike",
-"ipa": "ˈmoʊ.tə.baɪk",
+"id": "a2-gasoline",
+"w": "gasoline",
+"ipa": "ˈɡæsəˌlin",
 "pos": "n",
 "lvl": "A2",
-"def": "A vehicle with two wheels and an engine.",
-"ex": "He rides his motorbike to work.",
-"m": {
-"tr": "motosiklet",
-"es": "moto",
-"pt": "moto",
-"de": "Motorrad",
-"ru": "мотоцикл",
-"uk": "мотоцикл"
-},
-"d": {
-"tr": "Motoru olan iki tekerlekli taşıt.",
-"es": "Vehículo de dos ruedas con motor.",
-"pt": "Veículo de duas rodas com motor.",
-"de": "Fahrzeug mit zwei Rädern und Motor.",
-"ru": "Двухколёсный транспорт с мотором.",
-"uk": "Двоколісний транспорт із мотором."
-},
-"e": "🏍️",
-"c": "transport",
-"p": "🏍️"
-},
-{
-"id": "a2-petrol",
-"w": "petrol",
-"ipa": "ˈpet.rəl",
-"pos": "n",
-"lvl": "A2",
-"def": "The fuel that most cars use.",
-"ex": "Petrol is very expensive now.",
+"def": "The fuel that most cars use; often just called gas.",
+"ex": "Gasoline prices went up again.",
 "m": {
 "tr": "benzin",
 "es": "gasolina",
@@ -4564,13 +4508,13 @@
 "c": "transport"
 },
 {
-"id": "a2-timetable",
-"w": "timetable",
-"ipa": "ˈtaɪmˌteɪ.bəl",
+"id": "a2-bus-schedule",
+"w": "bus schedule",
+"ipa": "ˈbʌs ˌskɛdʒul",
 "pos": "n",
 "lvl": "A2",
-"def": "A list of the times when buses or trains leave.",
-"ex": "Check the bus timetable.",
+"def": "A list of the times when buses leave.",
+"ex": "Check the bus schedule before you go.",
 "m": {
 "tr": "tarife, sefer saatleri",
 "es": "horario",
@@ -4707,7 +4651,7 @@
 "ipa": "ˈpær.ət",
 "pos": "n",
 "lvl": "A2",
-"def": "A colourful bird that can copy words.",
+"def": "A colorful bird that can copy words.",
 "ex": "Our parrot says \"hello\".",
 "m": {
 "tr": "papağan",
@@ -4763,7 +4707,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "Steps that go from one floor to another.",
-"ex": "Take the stairs, the lift is broken.",
+"ex": "Take the stairs, the elevator is broken.",
 "m": {
 "tr": "merdiven",
 "es": "escaleras",
@@ -4899,7 +4843,7 @@
 "ipa": "ˌsu.vəˈnɪr",
 "pos": "n",
 "lvl": "A2",
-"def": "Something you buy on holiday to remember a place.",
+"def": "Something you buy on vacation to remember a place.",
 "ex": "I bought a souvenir for my mother.",
 "m": {
 "tr": "hediyelik eşya",
@@ -5543,7 +5487,7 @@
 "uk": "Неприємне відчуття болю в животі."
 },
 "e": "🤢",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-sore-throat",
@@ -5570,34 +5514,7 @@
 "uk": "Біль у горлі, часто під час застуди."
 },
 "e": "😷",
-"c": "schoolNurse"
-},
-{
-"id": "a2-plaster",
-"w": "plaster",
-"ipa": "ˈplæ.stər",
-"pos": "n",
-"lvl": "A2",
-"def": "A small sticky piece of material you put over a cut.",
-"ex": "The nurse put a plaster on my knee.",
-"m": {
-"tr": "yara bandı",
-"es": "tirita",
-"pt": "curativo adesivo",
-"de": "Pflaster",
-"ru": "пластырь",
-"uk": "пластир"
-},
-"d": {
-"tr": "Bir kesiğin üstüne yapıştırdığın küçük bant.",
-"es": "Trozo pequeño adhesivo que pones sobre un corte.",
-"pt": "Pedaço adesivo que você põe sobre um corte.",
-"de": "Kleines Klebeteil, das man auf eine Wunde klebt.",
-"ru": "Маленькая липкая полоска, которую клеят на порез.",
-"uk": "Маленька липка смужка, яку клеять на поріз."
-},
-"e": "🩹",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-ice-pack",
@@ -5624,7 +5541,7 @@
 "uk": "Холодний пакет, який прикладають до болючого місця."
 },
 "e": "🧊",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-dizzy",
@@ -5651,7 +5568,7 @@
 "uk": "Відчуття, що все крутиться і можна впасти."
 },
 "e": "😵‍💫",
-"c": "schoolNurse",
+"c": "moreEveryday",
 "p": "😵‍💫"
 },
 {
@@ -5679,7 +5596,7 @@
 "uk": "Відчувати, що може знудити."
 },
 "e": "🤮",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-bruise",
@@ -5706,7 +5623,7 @@
 "uk": "Темна пляма на шкірі після удару."
 },
 "e": "🟣",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-nurse-s-office",
@@ -5733,7 +5650,7 @@
 "uk": "Кабінет у школі, де медсестра допомагає хворим учням."
 },
 "e": "🏥",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-emergency",
@@ -5768,7 +5685,7 @@
 "ipa": "ˈæm.bjə.ləns",
 "pos": "n",
 "lvl": "A2",
-"def": "A vehicle that takes sick or hurt people to hospital.",
+"def": "A vehicle that takes sick or hurt people to the hospital.",
 "ex": "Call an ambulance!",
 "m": {
 "tr": "ambulans",
@@ -5825,7 +5742,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "Something bad that happens by chance, like a car crash.",
-"ex": "There was an accident on the motorway.",
+"ex": "There was an accident on the highway.",
 "m": {
 "tr": "kaza",
 "es": "accidente",
@@ -6092,33 +6009,6 @@
 "p": "⛑️"
 },
 {
-"id": "a2-give-way",
-"w": "give way",
-"ipa": "ɡɪv ˈweɪ",
-"pos": "phr",
-"lvl": "A2",
-"def": "To let other cars go first.",
-"ex": "Give way to cars on the right.",
-"m": {
-"tr": "yol vermek",
-"es": "ceder el paso",
-"pt": "dar preferência",
-"de": "Vorfahrt gewähren",
-"ru": "уступать дорогу",
-"uk": "поступатися дорогою"
-},
-"d": {
-"tr": "Diğer arabaların önce geçmesine izin vermek.",
-"es": "Dejar que otros coches pasen primero.",
-"pt": "Deixar outros carros passarem primeiro.",
-"de": "Andere Autos zuerst fahren lassen.",
-"ru": "Пропускать другие машины вперёд.",
-"uk": "Пропускати інші машини вперед."
-},
-"e": "🔻",
-"c": "trafficSafety"
-},
-{
 "id": "a2-one-way-street",
 "w": "one-way street",
 "ipa": "ˌwʌn.weɪ ˈstrit",
@@ -6255,13 +6145,13 @@
 "c": "publicTransport"
 },
 {
-"id": "a2-return-ticket",
-"w": "return ticket",
-"ipa": "rɪˌtɜrn ˈtɪk.ɪt",
+"id": "a2-round-trip-ticket",
+"w": "round-trip ticket",
+"ipa": "ˌraʊnd ˈtrɪp ˌtɪkɪt",
 "pos": "n",
 "lvl": "A2",
 "def": "A ticket to go somewhere and come back.",
-"ex": "A return ticket to Ankara, please.",
+"ex": "A round-trip ticket is cheaper.",
 "m": {
 "tr": "gidiş-dönüş bileti",
 "es": "billete de ida y vuelta",
@@ -6450,7 +6340,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "The short free time between lessons.",
-"ex": "We play football at break time.",
+"ex": "We play soccer at break time.",
 "m": {
 "tr": "teneffüs",
 "es": "recreo",
@@ -6579,13 +6469,13 @@
 "c": "atSchool"
 },
 {
-"id": "a2-canteen",
-"w": "canteen",
-"ipa": "kænˈtin",
+"id": "a2-cafeteria",
+"w": "cafeteria",
+"ipa": "ˌkæfəˈtɪriə",
 "pos": "n",
 "lvl": "A2",
 "def": "A place in a school or office where you can buy food.",
-"ex": "We eat lunch in the canteen.",
+"ex": "We eat lunch in the school cafeteria.",
 "m": {
 "tr": "yemekhane, kantin",
 "es": "comedor",
@@ -6774,7 +6664,7 @@
 "pos": "adj",
 "lvl": "A2",
 "def": "Kind and nice to other people.",
-"ex": "Our neighbours are very friendly.",
+"ex": "Our neighbors are very friendly.",
 "m": {
 "tr": "cana yakın",
 "es": "simpático",
@@ -6909,7 +6799,7 @@
 "pos": "pv",
 "lvl": "A2",
 "def": "To make a machine or light stop working.",
-"ex": "Turn off your phone in the cinema.",
+"ex": "Turn off your phone in the movie theater.",
 "m": {
 "tr": "kapatmak (cihaz)",
 "es": "apagar",
@@ -7318,7 +7208,7 @@
 "ipa": "ˈsɪl.vər",
 "pos": "adj",
 "lvl": "A2",
-"def": "The shiny grey colour of a coin or spoon.",
+"def": "The shiny gray color of a coin or spoon.",
 "ex": "She has a silver car.",
 "m": {
 "tr": "gümüş rengi",
@@ -7345,7 +7235,7 @@
 "ipa": "ɡoʊld",
 "pos": "adj",
 "lvl": "A2",
-"def": "The shiny yellow colour of gold.",
+"def": "The shiny yellow color of gold.",
 "ex": "He won a gold medal.",
 "m": {
 "tr": "altın rengi",
@@ -7400,7 +7290,7 @@
 "pos": "adj",
 "lvl": "A2",
 "def": "Strong and easy to see.",
-"ex": "She likes bright colours.",
+"ex": "She likes bright colors.",
 "m": {
 "tr": "canlı, parlak",
 "es": "vivo, brillante",
@@ -7421,39 +7311,12 @@
 "c": "moreTopics"
 },
 {
-"id": "a2-colourful",
-"w": "colourful",
-"ipa": "ˈkʌl.ər.fəl",
-"pos": "adj",
-"lvl": "A2",
-"def": "With many bright colours.",
-"ex": "The market is full of colourful fruit.",
-"m": {
-"tr": "rengârenk",
-"es": "colorido",
-"pt": "colorido",
-"de": "bunt",
-"ru": "красочный",
-"uk": "барвистий"
-},
-"d": {
-"tr": "Pek çok canlı rengi olan.",
-"es": "Con muchos colores vivos.",
-"pt": "Com muitas cores vivas.",
-"de": "Mit vielen leuchtenden Farben.",
-"ru": "С множеством ярких цветов.",
-"uk": "З безліччю яскравих кольорів."
-},
-"e": "🌈",
-"c": "moreTopics"
-},
-{
 "id": "a2-pale",
 "w": "pale",
 "ipa": "peɪl",
 "pos": "adj",
 "lvl": "A2",
-"def": "Light, with very little colour.",
+"def": "Light, with very little color.",
 "ex": "She painted the room pale yellow.",
 "m": {
 "tr": "açık, soluk",
@@ -7480,7 +7343,7 @@
 "ipa": "kriːm",
 "pos": "adj",
 "lvl": "A2",
-"def": "A very light yellow-white colour.",
+"def": "A very light yellow-white color.",
 "ex": "The sofa is cream.",
 "m": {
 "tr": "krem rengi",
@@ -7507,8 +7370,8 @@
 "ipa": "beɪʒ",
 "pos": "adj",
 "lvl": "A2",
-"def": "A light brown colour.",
-"ex": "He bought beige trousers.",
+"def": "A light brown color.",
+"ex": "He bought beige pants.",
 "m": {
 "tr": "bej",
 "es": "beis",
@@ -7971,7 +7834,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "Making bread or cakes in an oven.",
-"ex": "Baking is my favourite weekend activity.",
+"ex": "Baking is my favorite weekend activity.",
 "m": {
 "tr": "hamur işi yapma",
 "es": "repostería",
@@ -8489,7 +8352,7 @@
 "ipa": "ˈel.ə.fənt",
 "pos": "n",
 "lvl": "A2",
-"def": "A very large grey animal with a long nose.",
+"def": "A very large gray animal with a long nose.",
 "ex": "Elephants live in Africa and Asia.",
 "m": {
 "tr": "fil",
@@ -8629,7 +8492,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "The joint in the middle of your leg.",
-"ex": "I hurt my knee playing football.",
+"ex": "I hurt my knee playing soccer.",
 "m": {
 "tr": "diz",
 "es": "rodilla",
@@ -8813,13 +8676,13 @@
 "c": "personal"
 },
 {
-"id": "a2-postcode",
-"w": "postcode",
-"ipa": "ˈpoʊst.koʊd",
+"id": "a2-zip-code",
+"w": "zip code",
+"ipa": "ˈzɪp ˌkoʊd",
 "pos": "n",
 "lvl": "A2",
-"def": "Letters and numbers added to an address to help deliver post.",
-"ex": "Don't forget the postcode.",
+"def": "Numbers added to an address to help deliver mail.",
+"ex": "What's your zip code?",
 "m": {
 "tr": "posta kodu",
 "es": "código postal",
@@ -8864,7 +8727,7 @@
 "uk": "Захворіти на застуду."
 },
 "e": "🤧",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-runny-nose",
@@ -8891,7 +8754,7 @@
 "uk": "Коли з носа постійно тече."
 },
 "e": "🤧",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-earache",
@@ -8918,7 +8781,7 @@
 "uk": "Неприємне відчуття болю всередині вуха."
 },
 "e": "👂",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-toothache",
@@ -8945,7 +8808,7 @@
 "uk": "Неприємне відчуття болю в зубі."
 },
 "e": "🦷",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-sneeze",
@@ -8972,7 +8835,7 @@
 "uk": "Раптово й гучно видихати повітря носом."
 },
 "e": "🤧",
-"c": "schoolNurse",
+"c": "moreEveryday",
 "p": "🤧"
 },
 {
@@ -9000,7 +8863,7 @@
 "uk": "Лягти на ліжко чи підлогу."
 },
 "e": "🛌",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-scratch",
@@ -9027,7 +8890,7 @@
 "uk": "Невеликий поріз на шкірі."
 },
 "e": "🩹",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-cut",
@@ -9054,7 +8917,7 @@
 "uk": "Рана на шкірі від чогось гострого."
 },
 "e": "🔪",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-danger",
@@ -9144,7 +9007,7 @@
 "ipa": "smoʊk",
 "pos": "n",
 "lvl": "A2",
-"def": "The grey or black gas that comes from something burning.",
+"def": "The gray or black gas that comes from something burning.",
 "ex": "I can smell smoke!",
 "m": {
 "tr": "duman",
@@ -9465,13 +9328,13 @@
 "p": "🚇"
 },
 {
-"id": "a2-single-ticket",
-"w": "single ticket",
-"ipa": "ˌsɪŋ.ɡəl ˈtɪk.ɪt",
+"id": "a2-one-way-ticket",
+"w": "one-way ticket",
+"ipa": "ˌwʌn ˈweɪ ˌtɪkɪt",
 "pos": "n",
 "lvl": "A2",
 "def": "A ticket for a journey in one direction only.",
-"ex": "A single ticket to the airport, please.",
+"ex": "I only need a one-way ticket.",
 "m": {
 "tr": "tek yön bileti",
 "es": "billete sencillo",
@@ -9689,7 +9552,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A person in the same class as you.",
-"ex": "My classmate helped me with maths.",
+"ex": "My classmate helped me with math.",
 "m": {
 "tr": "sınıf arkadaşı",
 "es": "compañero de clase",
@@ -10089,13 +9952,13 @@
 "c": "moreEveryday"
 },
 {
-"id": "a2-driving-licence",
-"w": "driving licence",
-"ipa": "ˈdraɪ.vɪŋ ˌlaɪ.səns",
+"id": "a2-driver-s-license",
+"w": "driver's license",
+"ipa": "ˈdraɪvərz ˌlaɪsəns",
 "pos": "n",
 "lvl": "A2",
 "def": "An official card that shows you can drive.",
-"ex": "Can I see your driving licence, please?",
+"ex": "Can I see your driver's license?",
 "m": {
 "tr": "ehliyet",
 "es": "carné de conducir",
@@ -10253,13 +10116,13 @@
 "p": "🏤"
 },
 {
-"id": "a2-bin",
-"w": "bin",
-"ipa": "bɪn",
+"id": "a2-trash-can",
+"w": "trash can",
+"ipa": "ˈtræʃ ˌkæn",
 "pos": "n",
 "lvl": "A2",
-"def": "A container for rubbish.",
-"ex": "Put the bottle in the bin.",
+"def": "A container for trash.",
+"ex": "Put it in the trash can.",
 "m": {
 "tr": "çöp kutusu",
 "es": "cubo de basura",
@@ -10308,13 +10171,13 @@
 "c": "moreEveryday"
 },
 {
-"id": "a2-sports-centre",
-"w": "sports centre",
+"id": "a2-sports-center",
+"w": "sports center",
 "ipa": "ˈspɔrts ˌsen.tər",
 "pos": "n",
 "lvl": "A2",
 "def": "A building where you can do different sports.",
-"ex": "The sports centre has a big gym.",
+"ex": "The sports center has a big gym.",
 "m": {
 "tr": "spor merkezi",
 "es": "polideportivo",
@@ -11133,7 +10996,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "The middle part of your body, above your hips.",
-"ex": "These trousers are too big at the waist.",
+"ex": "These pants are too big at the waist.",
 "m": {
 "tr": "bel",
 "es": "cintura",
@@ -11542,7 +11405,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A building where many buses start and stop.",
-"ex": "The bus station is in the centre.",
+"ex": "The bus station is in the center.",
 "m": {
 "tr": "otogar",
 "es": "estación de autobuses",
@@ -11617,13 +11480,13 @@
 "c": "city"
 },
 {
-"id": "a2-high-street",
-"w": "high street",
-"ipa": "ˈhaɪ ˌstrit",
+"id": "a2-main-street",
+"w": "main street",
+"ipa": "ˈmeɪn ˌstrit",
 "pos": "n",
 "lvl": "A2",
-"def": "The main street of a town with many shops.",
-"ex": "The bank is on the high street.",
+"def": "The main street of a town with many stores.",
+"ex": "There's a new café on Main Street.",
 "m": {
 "tr": "ana cadde, çarşı",
 "es": "calle principal",
@@ -11836,13 +11699,13 @@
 "c": "city"
 },
 {
-"id": "a2-block-of-flats",
-"w": "block of flats",
-"ipa": "ˌblɑk əv ˈflæts",
+"id": "a2-apartment-building",
+"w": "apartment building",
+"ipa": "əˈpɑrtmənt ˌbɪldɪŋ",
 "pos": "n",
 "lvl": "A2",
 "def": "A tall building with many homes in it.",
-"ex": "We live in a block of flats near the park.",
+"ex": "I live on the fifth floor of an apartment building.",
 "m": {
 "tr": "apartman",
 "es": "bloque de pisos",
@@ -11950,7 +11813,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A path that goes under a road.",
-"ex": "Use the underpass to cross the motorway.",
+"ex": "Use the underpass to cross the highway.",
 "m": {
 "tr": "alt geçit",
 "es": "paso subterráneo",
@@ -12025,13 +11888,13 @@
 "c": "city"
 },
 {
-"id": "a2-petrol-station",
-"w": "petrol station",
-"ipa": "ˈpet.rəl ˌsteɪ.ʃən",
+"id": "a2-gas-station",
+"w": "gas station",
+"ipa": "ˈɡæs ˌsteɪʃən",
 "pos": "n",
 "lvl": "A2",
 "def": "A place where you buy fuel for your car.",
-"ex": "Stop at the petrol station, please.",
+"ex": "Let's stop at the next gas station.",
 "m": {
 "tr": "benzin istasyonu",
 "es": "gasolinera",
@@ -12247,7 +12110,7 @@
 "ipa": "ˈbreɪs.lət",
 "pos": "n",
 "lvl": "A2",
-"def": "Jewellery you wear around your wrist.",
+"def": "Jewelry you wear around your wrist.",
 "ex": "She has a gold bracelet.",
 "m": {
 "tr": "bilezik",
@@ -13416,13 +13279,13 @@
 "c": "home"
 },
 {
-"id": "a2-lift",
-"w": "lift",
-"ipa": "lɪft",
+"id": "a2-elevator",
+"w": "elevator",
+"ipa": "ˈɛləˌveɪtər",
 "pos": "n",
 "lvl": "A2",
 "def": "A machine that carries people up and down in a building.",
-"ex": "Take the lift to the fifth floor.",
+"ex": "Take the elevator to the tenth floor.",
 "m": {
 "tr": "asansör",
 "es": "ascensor",
@@ -13470,13 +13333,13 @@
 "c": "home"
 },
 {
-"id": "a2-tap",
-"w": "tap",
-"ipa": "tæp",
+"id": "a2-faucet",
+"w": "faucet",
+"ipa": "ˈfɔsɪt",
 "pos": "n",
 "lvl": "A2",
 "def": "The thing you turn to make water come out.",
-"ex": "Turn off the tap when you brush your teeth.",
+"ex": "The kitchen faucet is dripping.",
 "m": {
 "tr": "musluk",
 "es": "grifo",
@@ -14477,8 +14340,8 @@
 "ipa": "ˌteɪk aʊt ðə ˈrʌb.ɪʃ",
 "pos": "phr",
 "lvl": "A2",
-"def": "To carry the bin bag outside.",
-"ex": "It's your turn to take out the rubbish.",
+"def": "To carry the trash can bag outside.",
+"ex": "It's your turn to take out the trash.",
 "m": {
 "tr": "çöpü çıkarmak",
 "es": "sacar la basura",
@@ -14559,7 +14422,7 @@
 "pos": "pv",
 "lvl": "A2",
 "def": "To go to bed later than usual.",
-"ex": "We stayed up to watch the film.",
+"ex": "We stayed up to watch the movie.",
 "m": {
 "tr": "geç saate kadar oturmak",
 "es": "quedarse despierto",
@@ -14715,33 +14578,6 @@
 "c": "school"
 },
 {
-"id": "a2-mark",
-"w": "mark",
-"ipa": "mɑrk",
-"pos": "n",
-"lvl": "A2",
-"def": "A number or letter that shows how good your work is.",
-"ex": "I got a good mark in English.",
-"m": {
-"tr": "not",
-"es": "nota",
-"pt": "nota",
-"de": "Note",
-"ru": "оценка",
-"uk": "оцінка"
-},
-"d": {
-"tr": "Çalışmanın ne kadar iyi olduğunu gösteren sayı ya da harf.",
-"es": "Número o letra que muestra lo bueno que es tu trabajo.",
-"pt": "Número ou letra que mostra quão bom é seu trabalho.",
-"de": "Zahl oder Buchstabe für die Qualität der Arbeit.",
-"ru": "Цифра или буква, показывающая качество работы.",
-"uk": "Цифра чи літера, що показує якість роботи."
-},
-"e": "💯",
-"c": "school"
-},
-{
 "id": "a2-pass",
 "w": "pass",
 "ipa": "pæs",
@@ -14775,7 +14611,7 @@
 "pos": "v",
 "lvl": "A2",
 "def": "To not succeed in an exam.",
-"ex": "He failed the maths test.",
+"ex": "He failed the math test.",
 "m": {
 "tr": "kalmak (sınavdan)",
 "es": "suspender",
@@ -15554,33 +15390,6 @@
 "c": "time"
 },
 {
-"id": "a2-fortnight",
-"w": "fortnight",
-"ipa": "ˈfɔrt.naɪt",
-"pos": "n",
-"lvl": "A2",
-"def": "Two weeks.",
-"ex": "We're going on holiday for a fortnight.",
-"m": {
-"tr": "iki hafta",
-"es": "quincena",
-"pt": "quinzena",
-"de": "vierzehn Tage",
-"ru": "две недели",
-"uk": "два тижні"
-},
-"d": {
-"tr": "İki haftalık süre.",
-"es": "Periodo de dos semanas.",
-"pt": "Período de duas semanas.",
-"de": "Zeitraum von zwei Wochen.",
-"ru": "Срок в четырнадцать дней.",
-"uk": "Строк у чотирнадцять днів."
-},
-"e": "🗓️",
-"c": "time"
-},
-{
 "id": "a2-nowadays",
 "w": "nowadays",
 "ipa": "ˈnaʊ.ə.deɪz",
@@ -15991,7 +15800,7 @@
 "ipa": "ˈdʒɜr.ni",
 "pos": "n",
 "lvl": "A2",
-"def": "Travelling from one place to another.",
+"def": "Traveling from one place to another.",
 "ex": "The journey to work takes an hour.",
 "m": {
 "tr": "yolculuk",
@@ -16183,7 +15992,7 @@
 "pos": "v",
 "lvl": "A2",
 "def": "To say that something planned will not happen.",
-"ex": "Our flight was cancelled.",
+"ex": "Our flight was canceled.",
 "m": {
 "tr": "iptal etmek",
 "es": "cancelar",
@@ -16209,7 +16018,7 @@
 "ipa": "ˈfju.əl",
 "pos": "n",
 "lvl": "A2",
-"def": "What you put in a car to make it go, like petrol.",
+"def": "What you put in a car to make it go, like gas.",
 "ex": "We need to stop for fuel.",
 "m": {
 "tr": "yakıt",
@@ -16229,34 +16038,6 @@
 },
 "e": "⛽",
 "c": "transport"
-},
-{
-"id": "a2-tyre",
-"w": "tyre",
-"ipa": "taɪr",
-"pos": "n",
-"lvl": "A2",
-"def": "The rubber ring around a wheel.",
-"ex": "I have a flat tyre.",
-"m": {
-"tr": "lastik",
-"es": "neumático",
-"pt": "pneu",
-"de": "Reifen",
-"ru": "шина",
-"uk": "шина"
-},
-"d": {
-"tr": "Tekerleğin etrafındaki kauçuk halka.",
-"es": "El anillo de goma alrededor de la rueda.",
-"pt": "O anel de borracha em volta da roda.",
-"de": "Der Gummiring um ein Rad.",
-"ru": "Резиновое кольцо на колесе.",
-"uk": "Гумове кільце на колесі."
-},
-"e": "🛞",
-"c": "transport",
-"p": "🛞"
 },
 {
 "id": "a2-engine",
@@ -16314,13 +16095,13 @@
 "p": "📯"
 },
 {
-"id": "a2-car-hire",
-"w": "car hire",
-"ipa": "ˈkɑr ˌhaɪr",
+"id": "a2-car-rental",
+"w": "car rental",
+"ipa": "ˈkɑr ˌrɛntəl",
 "pos": "n",
 "lvl": "A2",
 "def": "Paying to use a car for a short time.",
-"ex": "Is there car hire at the airport?",
+"ex": "Car rental is cheaper at the airport.",
 "m": {
 "tr": "araç kiralama",
 "es": "alquiler de coches",
@@ -16374,7 +16155,7 @@
 "pos": "phr",
 "lvl": "A2",
 "def": "To continue in the same direction.",
-"ex": "Go straight on for 200 metres.",
+"ex": "Go straight on for 200 meters.",
 "m": {
 "tr": "düz devam etmek",
 "es": "seguir recto",
@@ -16473,33 +16254,6 @@
 "uk": "Подорожувати потягом."
 },
 "e": "🚆",
-"c": "transport"
-},
-{
-"id": "a2-sat-nav",
-"w": "sat nav",
-"ipa": "ˈsæt ˌnæv",
-"pos": "n",
-"lvl": "A2",
-"def": "A machine in a car that tells you which way to go.",
-"ex": "The sat nav says turn left.",
-"m": {
-"tr": "navigasyon cihazı",
-"es": "GPS (navegador)",
-"pt": "GPS (navegador)",
-"de": "Navi",
-"ru": "навигатор",
-"uk": "навігатор"
-},
-"d": {
-"tr": "Arabada hangi yöne gideceğini söyleyen alet.",
-"es": "Aparato del coche que te dice por dónde ir.",
-"pt": "Aparelho do carro que diz por onde ir.",
-"de": "Gerät im Auto, das den Weg zeigt.",
-"ru": "Прибор в машине, показывающий дорогу.",
-"uk": "Прилад у машині, що показує дорогу."
-},
-"e": "🧭",
 "c": "transport"
 },
 {
@@ -17353,7 +17107,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "Moving on ice in special boots with blades.",
-"ex": "We went ice skating at the weekend.",
+"ex": "We went ice skating on the weekend.",
 "m": {
 "tr": "buz pateni",
 "es": "patinaje sobre hielo",
@@ -18024,13 +17778,13 @@
 "c": "doctor"
 },
 {
-"id": "a2-health-centre",
-"w": "health centre",
+"id": "a2-health-center",
+"w": "health center",
 "ipa": "ˈhelθ ˌsen.tər",
 "pos": "n",
 "lvl": "A2",
 "def": "A building where local doctors and nurses work.",
-"ex": "Go to the health centre for your test.",
+"ex": "Go to the health center for your test.",
 "m": {
 "tr": "sağlık ocağı",
 "es": "centro de salud",
@@ -18544,7 +18298,7 @@
 "pos": "adj",
 "lvl": "A2",
 "def": "Not able to move or get out.",
-"ex": "We are stuck in the lift!",
+"ex": "We are stuck in the elevator!",
 "m": {
 "tr": "sıkışmış, mahsur",
 "es": "atrapado",
@@ -18652,7 +18406,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "Stairs outside a building to leave it in a fire.",
-"ex": "Use the fire escape, not the lift.",
+"ex": "Use the fire escape, not the elevator.",
 "m": {
 "tr": "yangın merdiveni",
 "es": "escalera de incendios",
@@ -19545,7 +19299,7 @@
 "ipa": "ˈæk.tər",
 "pos": "n",
 "lvl": "A2",
-"def": "A person who acts in films or plays.",
+"def": "A person who acts in movies or plays.",
 "ex": "He wants to be an actor.",
 "m": {
 "tr": "aktör",
@@ -19567,13 +19321,13 @@
 "c": "jobs"
 },
 {
-"id": "a2-postman",
-"w": "postman",
-"ipa": "ˈpoʊst.mən",
+"id": "a2-mail-carrier",
+"w": "mail carrier",
+"ipa": "ˈmeɪl ˌkæriər",
 "pos": "n",
 "lvl": "A2",
 "def": "A person who brings letters to your house.",
-"ex": "The postman brought a parcel.",
+"ex": "The mail carrier comes at ten.",
 "m": {
 "tr": "postacı",
 "es": "cartero",
@@ -20171,7 +19925,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A title before a man's family name.",
-"ex": "Mr Brown is our new neighbour.",
+"ex": "Mr Brown is our new neighbor.",
 "m": {
 "tr": "Bay",
 "es": "Sr.",
@@ -20246,13 +20000,13 @@
 "c": "personal"
 },
 {
-"id": "a2-mobile-number",
-"w": "mobile number",
-"ipa": "ˈmoʊ.bəl ˌnʌm.bər",
+"id": "a2-cell-phone-number",
+"w": "cell phone number",
+"ipa": "ˈsɛl foʊn ˌnʌmbər",
 "pos": "n",
 "lvl": "A2",
-"def": "The phone number of your mobile phone.",
-"ex": "Please write your mobile number here.",
+"def": "The phone number of your cell phone.",
+"ex": "What's your cell phone number?",
 "m": {
 "tr": "cep telefonu numarası",
 "es": "número de móvil",
@@ -20409,13 +20163,13 @@
 "p": "🔠"
 },
 {
-"id": "a2-tick",
-"w": "tick",
-"ipa": "tɪk",
-"pos": "v",
+"id": "a2-check-off",
+"w": "check off",
+"ipa": "ˌtʃɛk ˈɔf",
+"pos": "pv",
 "lvl": "A2",
-"def": "To put a ✓ mark in a box.",
-"ex": "Tick the box if you agree.",
+"def": "To put a ✓ next to something on a list.",
+"ex": "Check off each item when it's done.",
 "m": {
 "tr": "işaretlemek (✓)",
 "es": "marcar con una señal",
@@ -20632,7 +20386,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A card with a picture that you send from a holiday.",
-"ex": "I sent my mum a postcard from Paris.",
+"ex": "I sent my mom a postcard from Paris.",
 "m": {
 "tr": "kartpostal",
 "es": "postal",
@@ -20653,13 +20407,13 @@
 "c": "travel"
 },
 {
-"id": "a2-chemist",
-"w": "chemist",
-"ipa": "ˈkem.ɪst",
+"id": "a2-drugstore",
+"w": "drugstore",
+"ipa": "ˈdrʌɡˌstɔr",
 "pos": "n",
 "lvl": "A2",
-"def": "A shop that sells medicine and things for washing.",
-"ex": "I'll get some plasters at the chemist.",
+"def": "A store that sells medicine and things for washing.",
+"ex": "I bought some shampoo at the drugstore.",
 "m": {
 "tr": "eczane (dükkân)",
 "es": "droguería-farmacia",
@@ -20925,13 +20679,13 @@
 "c": "pharmacy"
 },
 {
-"id": "a2-nappies",
-"w": "nappies",
-"ipa": "ˈnæp.iz",
+"id": "a2-diapers",
+"w": "diapers",
+"ipa": "ˈdaɪpərz",
 "pos": "n",
 "lvl": "A2",
-"def": "Soft pants for babies who can't use the toilet.",
-"ex": "We need to buy more nappies.",
+"def": "Soft pants for babies who can't use the toilet yet.",
+"ex": "The baby needs clean diapers.",
 "m": {
 "tr": "bebek bezi",
 "es": "pañales",
@@ -21489,7 +21243,7 @@
 "uk": "Ґуля на шкірі після удару."
 },
 "e": "🤕",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-fall-over",
@@ -21516,7 +21270,7 @@
 "uk": "Упасти під час ходьби чи бігу."
 },
 "e": "🏃‍♀️",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-bleed",
@@ -21543,7 +21297,7 @@
 "uk": "Втрачати кров."
 },
 "e": "🩸",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-feel-hot",
@@ -21570,7 +21324,7 @@
 "uk": "Відчувати тіло гарячішим, ніж зазвичай."
 },
 "e": "🥵",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-go-home-early",
@@ -21597,7 +21351,7 @@
 "uk": "Піти зі школи чи роботи раніше."
 },
 "e": "🏠",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-call-your-parents",
@@ -21624,7 +21378,7 @@
 "uk": "Подзвонити мамі чи татові."
 },
 "e": "📞",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-wash-the-cut",
@@ -21651,7 +21405,7 @@
 "uk": "Очистити невелику рану водою."
 },
 "e": "🚰",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-tummy-ache",
@@ -21678,7 +21432,7 @@
 "uk": "Дитяче слово для болю в животі."
 },
 "e": "🤢",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-lie-still",
@@ -21705,7 +21459,7 @@
 "uk": "Лежати не рухаючись."
 },
 "e": "🛌",
-"c": "schoolNurse"
+"c": "moreEveryday"
 },
 {
 "id": "a2-race",
@@ -21714,7 +21468,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A competition to see who is the fastest.",
-"ex": "He won the 100-metre race.",
+"ex": "He won the 100-meter race.",
 "m": {
 "tr": "yarış",
 "es": "carrera",
@@ -21823,7 +21577,7 @@
 "ipa": "net",
 "pos": "n",
 "lvl": "A2",
-"def": "Material with holes, used in tennis or football.",
+"def": "Material with holes, used in tennis or soccer.",
 "ex": "The ball hit the net.",
 "m": {
 "tr": "file",
@@ -22311,7 +22065,7 @@
 "ipa": "ækt",
 "pos": "v",
 "lvl": "A2",
-"def": "To do something, or to play a role in a film or play.",
+"def": "To do something, or to play a role in a movie or play.",
 "ex": "She wants to act in movies.",
 "m": {
 "tr": "rol yapmak, davranmak",
@@ -25043,7 +24797,7 @@
 "pos": "v",
 "lvl": "A2",
 "def": "To hurt a person or animal.",
-"ex": "He injured his leg playing football.",
+"ex": "He injured his leg playing soccer.",
 "m": {
 "tr": "yaralamak",
 "es": "lesionar, herir",
@@ -26717,7 +26471,7 @@
 "pos": "adj",
 "lvl": "A2",
 "def": "About the body.",
-"ex": "Football is a physical sport.",
+"ex": "Soccer is a physical sport.",
 "m": {
 "tr": "fiziksel",
 "es": "físico",
@@ -27501,7 +27255,7 @@
 "pos": "adj",
 "lvl": "A2",
 "def": "Right for a person or situation.",
-"ex": "This film is not suitable for kids.",
+"ex": "This movie is not suitable for kids.",
 "m": {
 "tr": "uygun (yerinde)",
 "es": "apropiado",
@@ -29229,7 +28983,7 @@
 "pos": "adv",
 "lvl": "A2",
 "def": "Fairly, or completely.",
-"ex": "The film was quite good.",
+"ex": "The movie was quite good.",
 "m": {
 "tr": "oldukça, epey",
 "es": "bastante",
@@ -29601,13 +29355,13 @@
 "c": "time"
 },
 {
-"id": "a2-towards",
-"w": "towards",
-"ipa": "tɔrdz",
+"id": "a2-toward",
+"w": "toward",
+"ipa": "tɔrd",
 "pos": "prep",
 "lvl": "A2",
 "def": "In the direction of.",
-"ex": "He walked towards the door.",
+"ex": "He walked toward the door.",
 "m": {
 "tr": "-e doğru",
 "es": "hacia",
@@ -30039,7 +29793,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "A prize for doing something well.",
-"ex": "She won an award for her film.",
+"ex": "She won an award for her movie.",
 "m": {
 "tr": "ödül",
 "es": "premio",
@@ -33221,8 +32975,8 @@
 "ipa": "dəˈrɛk.tər",
 "pos": "n",
 "lvl": "A2",
-"def": "A person who manages a company or makes a film.",
-"ex": "The director of the film is Turkish.",
+"def": "A person who manages a company or makes a movie.",
+"ex": "The director of the movie is Turkish.",
 "m": {
 "tr": "yönetmen, müdür",
 "es": "director",
@@ -33873,7 +33627,7 @@
 "ipa": "ˈsi.saɪd",
 "pos": "n",
 "lvl": "A2",
-"def": "A place by the sea where people go on holiday.",
+"def": "A place by the sea where people go on vacation.",
 "ex": "We spent a week at the seaside.",
 "m": {
 "tr": "deniz kenarı",
@@ -34721,7 +34475,7 @@
 "ipa": "ˈhɔr.ər",
 "pos": "n",
 "lvl": "A2",
-"def": "A kind of film or story that makes you scared.",
+"def": "A kind of movie or story that makes you scared.",
 "ex": "I don't watch horror movies.",
 "m": {
 "tr": "korku (türü)",
@@ -35099,7 +34853,7 @@
 "ipa": "ˈtaɪ.təl",
 "pos": "n",
 "lvl": "A2",
-"def": "The name of a book, film or song.",
+"def": "The name of a book, movie or song.",
 "ex": "What's the title of the book?",
 "m": {
 "tr": "başlık, ad",
@@ -35967,7 +35721,7 @@
 "pos": "n",
 "lvl": "A2",
 "def": "The time when you are young.",
-"ex": "In his youth, he played football.",
+"ex": "In his youth, he played soccer.",
 "m": {
 "tr": "gençlik",
 "es": "juventud",

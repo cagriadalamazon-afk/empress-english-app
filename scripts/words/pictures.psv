@@ -11,14 +11,14 @@ a1|bank|🏦
 a1|baseball|⚾
 a1|basket|🧺
 a1|bat|🦇
-a1|bath|🛁
+a1|bathtub|🛁
 a1|bed|🛏️
 a1|bee|🐝
 a1|bell|🔔
 a1|bicycle|🚲
 a1|bird|🐦
 a1|birthday|🎂
-a1|biscuit|🍪
+a1|cookie|🍪
 a1|black|⬛
 a1|blond|👱
 a1|blood|🩸
@@ -51,7 +51,7 @@ a1|chicken|🍗
 a1|child|🧒
 a1|chocolate|🍫
 a1|church|⛪
-a1|cinema|🎦
+a1|movie theater|🎦
 a1|circle|⭕
 a1|city|🏙️
 a1|clock|🕰️
@@ -110,7 +110,7 @@ a1|grandma|👵
 a1|grandmother|👵
 a1|grandpa|👴
 a1|green|🟩
-a1|grey|🩶
+a1|gray|🩶
 a1|hair|💇
 a1|haircut|💇
 a1|hand|✋
@@ -137,7 +137,7 @@ a1|laugh|😂
 a1|leg|🦵
 a1|letter|✉️
 a1|lightning|⚡
-a1|lorry|🚚
+a1|truck|🚚
 a1|love|❤️
 a1|man|👨
 a1|map|🗺️
@@ -230,7 +230,7 @@ a1|tea|🍵
 a1|teacher|🧑‍🏫
 a1|television|📺
 a1|ten|🔟
-a1|theatre|🎭
+a1|theater|🎭
 a1|think|🤔
 a1|third|🥉
 a1|three|3️⃣
@@ -240,15 +240,15 @@ a1|tomato|🍅
 a1|tongue|👅
 a1|traffic lights|🚦
 a1|train|🚆
-a1|trainers|👟
+a1|sneakers|👟
 a1|tree|🌳
-a1|trolley|🛒
+a1|shopping cart|🛒
 a1|turkey|🦃
 a1|turtle|🐢
 a1|twelve|🕛
 a1|two|2️⃣
 a1|umbrella|☂️
-a1|underground|🚇
+a1|subway|🚇
 a1|van|🚐
 a1|video|📹
 a1|watch|⌚
@@ -277,7 +277,7 @@ a2|barber|💈
 a2|basketball|🏀
 a2|beach|🏖️
 a2|bear|🐻
-a2|bin|🗑️
+a2|trash can|🗑️
 a2|bored|🥱
 a2|brain|🧠
 a2|bride|👰
@@ -331,7 +331,6 @@ a2|fishing|🎣
 a2|fist|✊
 a2|fog|🌫️
 a2|folder|📂
-a2|football|⚽
 a2|fork|🍴
 a2|fountain|⛲
 a2|fruit|🍓
@@ -375,7 +374,6 @@ a2|minus|➖
 a2|mirror|🪞
 a2|monkey|🐒
 a2|moon|🌕
-a2|motorbike|🏍️
 a2|mug|☕
 a2|mushroom|🍄
 a2|nervous|😬
@@ -393,7 +391,7 @@ a2|pea|🫛
 a2|pear|🍐
 a2|penguin|🐧
 a2|pepper|🌶️
-a2|petrol station|⛽
+a2|gas station|⛽
 a2|pilot|🧑‍✈️
 a2|planet|🪐
 a2|plate|🍽️
@@ -463,7 +461,6 @@ a2|tower|🗼
 a2|traffic|🚦
 a2|traffic light|🚦
 a2|tram|🚋
-a2|tyre|🛞
 a2|video game|🎮
 a2|violin|🎻
 a2|volcano|🌋
@@ -520,7 +517,7 @@ b1|mailbox|📬
 b1|medal|🥇
 b1|mosquito|🦟
 b1|motorcycle|🏍️
-b1|motorway|🛣️
+b1|freeway|🛣️
 b1|muscle|💪
 b1|needle|🪡
 b1|nut|🔩
@@ -615,7 +612,7 @@ b2|swan|🦢
 b2|target|🎯
 b2|telescope|🔭
 b2|thread|🧵
-b2|torch|🔦
+b2|flashlight|🔦
 b2|triangle|🔺
 b2|tulip|🌷
 b2|worm|🪱
