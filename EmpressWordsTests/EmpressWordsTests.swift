@@ -62,6 +62,15 @@ final class QuizTests: XCTestCase {
         }
     }
 
+    func testPicturesTabOnlyShowsExactPictures() {
+        XCTAssertTrue(WordBank.pictureLevels.contains(.a1))
+        for level in WordBank.pictureLevels {
+            let words = WordBank.pictureWords(levels: level...level)
+            XCTAssertGreaterThanOrEqual(words.count, WordBank.minimumPictures)
+            XCTAssertTrue(words.allSatisfy { !($0.p ?? "").isEmpty })
+        }
+    }
+
     func testNextLevelAndLevelUpTestSize() {
         XCTAssertEqual(WordLevel.a1.next, .a2)
         XCTAssertEqual(WordLevel.c1.next, .c2)

@@ -83,6 +83,8 @@ struct Word: Codable, Identifiable, Hashable, Sendable {
     var e: String? = nil
     /// Topic category id (see WordCategory).
     var c: String? = nil
+    /// Exact picture for the Pictures tab, only when an emoji really shows the word.
+    var p: String? = nil
 
     var category: WordCategory { c.flatMap(WordCategory.init(rawValue:)) ?? (lvl <= .a2 ? .everyday : .ideas) }
 
@@ -355,6 +357,21 @@ extension WordBank {
             if score < Int.max { scored.append((score + min(word.w.count, 9), word)) }
         }
         return scored.sorted { $0.score < $1.score }.prefix(limit).map(\.word)
+    }
+}
+
+extension WordBank {
+    /// Fewest pictures a level needs before the Pictures tab offers it.
+    static let minimumPictures = 10
+
+    /// Words with an exact picture, in the given levels.
+    static func pictureWords(levels: ClosedRange<WordLevel>) -> [Word] {
+        words(levels: levels).filter { $0.p != nil }
+    }
+
+    /// Levels with enough exact pictures.
+    static var pictureLevels: [WordLevel] {
+        WordLevel.allCases.filter { pictureWords(levels: $0...$0).count >= minimumPictures }
     }
 }
 

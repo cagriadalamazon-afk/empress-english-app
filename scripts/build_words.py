@@ -111,6 +111,18 @@ def main():
         words.extend(extra[level])
         built[level] = words
     offered = balance_topics(built)
+    # Exact pictures for the Pictures tab (words without one stay out of that tab).
+    pictures = {}
+    with open(os.path.join(SRC, "pictures.psv"), encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#"):
+                lvl, w, e = line.split("|")
+                pictures[(lvl, w)] = e
+    for level in LEVELS:
+        for word in built[level]:
+            if (level, word["w"]) in pictures:
+                word["p"] = pictures[(level, word["w"])]
     for level in LEVELS:
         words = built[level]
         with open(os.path.join(OUT, f"words_{level}.json"), "w", encoding="utf-8") as f:

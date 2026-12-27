@@ -44,35 +44,17 @@ struct PictureCardsView: View {
     /// "All levels": every level at once (Everyday English starts this way).
     @State private var allLevels = false
     private var levels: ClosedRange<WordLevel> { allLevels ? WordLevel.a1 ... WordLevel.c2 : level...level }
-    @State private var section: WordSection = .topics
-    @State private var category: WordCategory?
     @State private var index = 0
     @State private var flipped = false
     @State private var didSetUp = false
 
-    private var deck: [Word] { WordBank.words(levels: levels, section: section, category: category) }
+    /// Only words that a picture really shows.
+    private var deck: [Word] { WordBank.pictureWords(levels: levels) }
     private func isLocked(_ word: Word) -> Bool { !FreeTier.allows(word.lvl) && !store.isPremium(progress) }
 
     var body: some View {
         ScrollView {
             VStack(spacing: 16) {
-                TopicSelector(section: $section, category: $category, levels: levels, count: deck.count)
-                    .onChange(of: section) { _, _ in
-                        if category?.section != section { category = nil }
-                        allLevels = section != .topics || category != nil
-                        // Only levels with enough words are offered; move to the first one if needed.
-                        let offered = WordBank.levels(with: section)
-                        if !offered.contains(level), let first = offered.first { level = first }
-                        index = 0; flipped = false
-                    }
-                    .onChange(of: category) { _, _ in
-                        // Keep the topic: move to the nearest level it has words for.
-                        let offered = WordBank.levels(with: section, category: category)
-                        if !allLevels, !offered.contains(level) {
-                            if let near = WordBank.nearest(to: level, in: offered) { level = near } else { allLevels = true }
-                        }
-                        index = 0; flipped = false
-                    }
                 levelPicker
                 if let word = deck[safe: index], isLocked(word) {
                     LockedCard(message: language.t("home.locked", word.lvl.rawValue))
@@ -105,7 +87,9 @@ struct PictureCardsView: View {
         .onAppear {
             guard !didSetUp else { return }
             didSetUp = true
-            level = progress.level
+            let offered = WordBank.pictureLevels
+            level = offered.contains(progress.level) ? progress.level
+                : (WordBank.nearest(to: progress.level, in: offered) ?? .a1)
         }
     }
 
@@ -119,7 +103,7 @@ struct PictureCardsView: View {
                     .foregroundStyle(allLevels ? Theme.background : Theme.cream)
                     .background(allLevels ? Theme.amber : Theme.surfaceHigh, in: Capsule())
             }
-            ForEach(WordBank.levels(with: section, category: category)) { item in
+            ForEach(WordBank.pictureLevels) { item in
                 Button {
                     allLevels = false; level = item; index = 0; flipped = false
                 } label: {
@@ -151,7 +135,7 @@ struct PictureCardsView: View {
     private func front(_ word: Word) -> some View {
         VStack(spacing: 14) {
             Spacer(minLength: 10)
-            Text(word.e ?? "📖").font(.system(size: 130))
+            Text(word.p ?? word.e ?? "📖").font(.system(size: 130))
             Text(word.w).font(.system(size: 44, weight: .bold, design: .serif)).foregroundStyle(Theme.cream)
                 .minimumScaleFactor(0.5).lineLimit(1)
             HStack(spacing: 12) {
@@ -169,7 +153,7 @@ struct PictureCardsView: View {
     private func back(_ word: Word) -> some View {
         VStack(alignment: .leading, spacing: 16) {
             HStack {
-                Text(word.e ?? "📖").font(.system(size: 44))
+                Text(word.p ?? word.e ?? "📖").font(.system(size: 44))
                 Text(word.w).font(.system(size: 30, weight: .bold, design: .serif)).foregroundStyle(Theme.cream)
             }
             if language.current.hasMeanings {

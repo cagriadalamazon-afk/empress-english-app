@@ -3102,7 +3102,8 @@
 "uk": "Порожній і зруйнований."
 },
 "e": "🏚️",
-"c": "moreEveryday"
+"c": "moreEveryday",
+"p": "🏚️"
 },
 {
 "id": "c2-derision",
@@ -12552,7 +12553,8 @@
 "uk": "Машина, що тягне потяг."
 },
 "e": "🚂",
-"c": "moreEveryday"
+"c": "moreEveryday",
+"p": "🚂"
 },
 {
 "id": "c2-lyricist",
@@ -14361,7 +14363,8 @@
 "uk": "Згорнутий рукопис."
 },
 "e": "📜",
-"c": "college"
+"c": "college",
+"p": "📜"
 },
 {
 "id": "c2-self-aggrandizement",
