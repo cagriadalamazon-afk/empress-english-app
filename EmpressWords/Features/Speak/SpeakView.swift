@@ -11,14 +11,20 @@ struct SpeakView: View {
     @State private var word: Word?
     @State private var streak = 0
     @State private var lastResult: Bool?
+    /// Level being practised; starts at the learner's level from Settings / the placement test.
+    @State private var level: WordLevel?
 
-    private var pool: [Word] {
-        let premium = store.isPremium(progress)
-        let levels: ClosedRange<WordLevel> = premium ? .a1 ... .c2 : FreeTier.levels
-        // Start around the learner's level when it is allowed.
-        let start = min(max(progress.level, levels.lowerBound), levels.upperBound)
-        return WordBank.words(levels: start...levels.upperBound)
+    private func allowed(_ item: WordLevel) -> Bool { FreeTier.allows(item) || store.isPremium(progress) }
+
+    /// The chosen level, or the nearest allowed one.
+    private var currentLevel: WordLevel {
+        let wanted = level ?? progress.level
+        if allowed(wanted) { return wanted }
+        return min(max(wanted, FreeTier.levels.lowerBound), FreeTier.levels.upperBound)
     }
+
+    /// Only words of the current level, so practice matches the learner's level.
+    private var pool: [Word] { WordBank.words(levels: currentLevel...currentLevel) }
 
     var body: some View {
         ScrollView {
@@ -27,6 +33,7 @@ struct SpeakView: View {
                     scoreTile(icon: "flame.fill", title: language.t("speak.current"), value: streak)
                     scoreTile(icon: "trophy.fill", title: language.t("speak.best"), value: progress.bestSpeakStreak)
                 }
+                levelPicker
                 if playing, let word {
                     challenge(word)
                 } else {
@@ -39,6 +46,33 @@ struct SpeakView: View {
         .navigationTitle(language.t("tab.speak"))
         .navigationBarTitleDisplayMode(.inline)
         .appToolbar()
+        .onChange(of: progress.level) { _, newLevel in level = newLevel; nextWordIfPlaying() }
+    }
+
+    private var levelPicker: some View {
+        HStack(spacing: 6) {
+            ForEach(WordLevel.allCases) { item in
+                Button {
+                    level = item
+                    nextWordIfPlaying()
+                } label: {
+                    HStack(spacing: 4) {
+                        if !allowed(item) { Image(systemName: "lock.fill").font(.caption2) }
+                        Text(item.rawValue).font(.subheadline.weight(.bold))
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 38)
+                    .foregroundStyle(currentLevel == item ? Theme.background : Theme.cream)
+                    .background(currentLevel == item ? Theme.amber : Theme.surfaceHigh, in: Capsule())
+                }
+                .disabled(!allowed(item))
+            }
+        }
+    }
+
+    private func nextWordIfPlaying() {
+        guard playing else { return }
+        word = pool.randomElement()
+        lastResult = nil
     }
 
     private func scoreTile(icon: String, title: String, value: Int) -> some View {
