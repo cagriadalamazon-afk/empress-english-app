@@ -25,7 +25,15 @@ struct QuizQuestion: Identifiable, Hashable {
         var sameLevel = pool.filter { $0.lvl == word.lvl && $0.id != word.id }
         if sameLevel.count < 3 { sameLevel = pool.filter { $0.id != word.id } }
         var wrong: [String] = []
-        for candidate in sameLevel.shuffled(using: &rng) {
+        // Listening: wrong options sound like the answer (minimal pairs), so the ear does the work.
+        if kind == .listen {
+            for candidate in SoundAlike.closest(to: word, in: pool) {
+                let text = candidate.w
+                if text.lowercased() != answer.lowercased(), !wrong.contains(text) { wrong.append(text) }
+                if wrong.count == 3 { break }
+            }
+        }
+        for candidate in sameLevel.shuffled(using: &rng) where wrong.count < 3 {
             let text = label(candidate)
             if text.lowercased() != answer.lowercased(), !wrong.contains(text) { wrong.append(text) }
             if wrong.count == 3 { break }
@@ -398,5 +406,53 @@ struct SavedWordsView: View {
             }
         }
         .navigationTitle(language.t("practice.saved"))
+    }
+}
+
+/// Finds words that sound like a given word, by comparing their IPA.
+enum SoundAlike {
+    /// IPA without slashes, stress marks, syllable dots or length marks.
+    static func sounds(_ ipa: String) -> [Character] {
+        Array(ipa.filter { !"/'ˈˌ.ːˑ ()".contains($0) })
+    }
+
+    /// Edit distance between two sound strings.
+    static func distance(_ a: [Character], _ b: [Character]) -> Int {
+        if a.isEmpty { return b.count }
+        if b.isEmpty { return a.count }
+        var previous = Array(0...b.count)
+        var current = [Int](repeating: 0, count: b.count + 1)
+        for i in 1...a.count {
+            current[0] = i
+            for j in 1...b.count {
+                current[j] = min(previous[j] + 1, current[j - 1] + 1,
+                                 previous[j - 1] + (a[i - 1] == b[j - 1] ? 0 : 1))
+            }
+            swap(&previous, &current)
+        }
+        return previous[b.count]
+    }
+
+    /// Up to `count` single words that sound closest to `word` but not the same.
+    /// Homophones (same sounds) are left out, since no one could tell them apart by ear.
+    static func closest(to word: Word, in pool: [Word], count: Int = 3) -> [Word] {
+        let target = sounds(word.ipa)
+        guard !target.isEmpty, !word.w.contains(" ") else { return [] }
+        let limit = max(2, target.count / 2)
+        var scored: [(word: Word, score: Double)] = []
+        var seen: Set<String> = [word.w.lowercased()]
+        for candidate in pool where !candidate.w.contains(" ") {
+            let text = candidate.w.lowercased()
+            guard !seen.contains(text) else { continue }
+            let other = sounds(candidate.ipa)
+            guard !other.isEmpty else { continue }
+            let d = distance(target, other)
+            guard d > 0, d <= limit else { continue }
+            // Prefer words the learner may know: a small penalty for each level above the answer's.
+            let above = max(0, candidate.lvl.rank - word.lvl.rank - 1)
+            scored.append((candidate, Double(d) + 0.4 * Double(above) + Double(abs(other.count - target.count)) * 0.2))
+            seen.insert(text)
+        }
+        return scored.sorted { $0.score < $1.score }.prefix(count).map(\.word)
     }
 }
