@@ -47,6 +47,15 @@ final class LanguageStore: ObservableObject {
 
     func meaning(of word: Word) -> String { word.meaning(in: current) }
 
+    /// "adjective · прилагательное": the English part of speech with its name in the learner's language.
+    func posLabel(_ pos: String) -> String {
+        let english = WordBank.posLabel(pos)
+        let key = "pos.\(pos)"
+        let local = t(key)
+        guard current.hasMeanings, local != key, local.lowercased() != english else { return english }
+        return "\(english) · \(local)"
+    }
+
     private static func bundle(for language: NativeLanguage) -> Bundle? {
         guard let path = Bundle.main.path(forResource: language.rawValue, ofType: "lproj") else { return nil }
         return Bundle(path: path)

@@ -180,6 +180,14 @@
 "picture.translate" = "Çevir";
 "picture.translateAll" = "Yazıyı çevir";
 "picture.wordsInText" = "Bu yazıdaki uygulama kelimeleri";
+"pos.adj" = "sıfat";
+"pos.adv" = "zarf";
+"pos.conj" = "bağlaç";
+"pos.n" = "isim";
+"pos.phr" = "deyim, kalıp";
+"pos.prep" = "edat";
+"pos.pv" = "deyimsel fiil (phrasal verb)";
+"pos.v" = "fiil";
 "practice.mistakes" = "Hatalarını tekrar et";
 "practice.noMistakes" = "Tekrar edilecek hata yok. Testlerde yanlış yaptığın kelimeler burada görünür.";
 "practice.noReview" = "Şu an tekrar edilecek kelime yok. Sonra tekrar gel!";

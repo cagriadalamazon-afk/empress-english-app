@@ -130,7 +130,7 @@ struct PictureCardsView: View {
                 Text("/\(word.ipa)/").font(.title3.monospaced()).foregroundStyle(Theme.muted)
                 ListenButtons(text: word.w)
             }
-            Text(WordBank.posLabel(word.pos)).font(.subheadline).foregroundStyle(Theme.muted)
+            Text(language.posLabel(word.pos)).font(.subheadline).foregroundStyle(Theme.muted)
             Spacer(minLength: 6)
             Label(language.t("picture.tapToFlip"), systemImage: "hand.tap.fill")
                 .font(.footnote).foregroundStyle(Theme.muted)

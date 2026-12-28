@@ -180,6 +180,14 @@
 "picture.translate" = "Translate";
 "picture.translateAll" = "Translate the text";
 "picture.wordsInText" = "App words in this text";
+"pos.adj" = "adjective";
+"pos.adv" = "adverb";
+"pos.conj" = "conjunction";
+"pos.n" = "noun";
+"pos.phr" = "phrase";
+"pos.prep" = "preposition";
+"pos.pv" = "phrasal verb";
+"pos.v" = "verb";
 "practice.mistakes" = "Review mistakes";
 "practice.noMistakes" = "No mistakes to review. Words you get wrong in a quiz will appear here.";
 "practice.noReview" = "No words to review right now. Come back later!";

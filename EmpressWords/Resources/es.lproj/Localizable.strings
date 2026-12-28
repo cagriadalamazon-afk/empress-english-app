@@ -180,6 +180,14 @@
 "picture.translate" = "Traducir";
 "picture.translateAll" = "Traducir el texto";
 "picture.wordsInText" = "Palabras de la app en este texto";
+"pos.adj" = "adjetivo";
+"pos.adv" = "adverbio";
+"pos.conj" = "conjunción";
+"pos.n" = "sustantivo";
+"pos.phr" = "expresión";
+"pos.prep" = "preposición";
+"pos.pv" = "verbo frasal";
+"pos.v" = "verbo";
 "practice.mistakes" = "Repasar errores";
 "practice.noMistakes" = "No hay errores que repasar. Las palabras que falles aparecerán aquí.";
 "practice.noReview" = "No hay palabras para repasar ahora. ¡Vuelve más tarde!";

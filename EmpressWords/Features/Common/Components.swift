@@ -133,7 +133,7 @@ struct WordCardView: View {
             HStack {
                 Text(word.lvl.rawValue).font(.caption.weight(.heavy)).padding(.horizontal, 8).padding(.vertical, 4)
                     .background(Theme.magenta.opacity(0.85), in: Capsule())
-                Text(WordBank.posLabel(word.pos)).font(.caption.weight(.semibold)).foregroundStyle(Theme.muted)
+                Text(language.posLabel(word.pos)).font(.caption.weight(.semibold)).foregroundStyle(Theme.muted)
                 Spacer()
             }
             VStack(alignment: .leading, spacing: 6) {
