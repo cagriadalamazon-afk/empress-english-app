@@ -7,6 +7,7 @@ struct OnboardingFlow: View {
     @EnvironmentObject private var language: LanguageStore
     @EnvironmentObject private var progress: ProgressStore
     @EnvironmentObject private var store: SubscriptionStore
+    @EnvironmentObject private var router: AppRouter
     @State private var step: Step = .language
     @State private var finished: PlacementEngine?
     @State private var trialDays: Int?
@@ -21,7 +22,12 @@ struct OnboardingFlow: View {
                     step = progress.hasOnboarded ? .language : .welcome
                 }
             case .welcome:
-                WelcomeStep(onTest: { step = .test }, onChoose: { step = .choose })
+                WelcomeStep(onTest: { step = .test }, onChoose: { step = .choose }, onBeginner: {
+                    // A complete beginner starts at A1 with the first lessons.
+                    progress.level = .a1
+                    router.tab = .lessons
+                    step = .counter
+                })
             case .test:
                 PlacementTestView(language: language.current) { engine in
                     finished = engine
@@ -62,6 +68,7 @@ struct PlacementRetakeFlow: View {
     @Environment(\.dismiss) private var dismiss
     @EnvironmentObject private var language: LanguageStore
     @EnvironmentObject private var progress: ProgressStore
+    @EnvironmentObject private var router: AppRouter
     @State private var step: Step = .welcome
     @State private var finished: PlacementEngine?
 
@@ -71,7 +78,11 @@ struct PlacementRetakeFlow: View {
             Group {
                 switch step {
                 case .welcome:
-                    WelcomeStep(onTest: { step = .test }, onChoose: { step = .choose })
+                    WelcomeStep(onTest: { step = .test }, onChoose: { step = .choose }, onBeginner: {
+                        progress.level = .a1
+                        router.tab = .lessons
+                        dismiss()
+                    })
                 case .test:
                     PlacementTestView(language: language.current) { engine in
                         finished = engine
@@ -140,6 +151,7 @@ struct WelcomeStep: View {
     @EnvironmentObject private var language: LanguageStore
     let onTest: () -> Void
     let onChoose: () -> Void
+    let onBeginner: () -> Void
 
     var body: some View {
         VStack(spacing: 0) {
@@ -174,6 +186,10 @@ struct WelcomeStep: View {
             .scrollBounceBehavior(.basedOnSize)
             VStack(spacing: 10) {
                 Button(language.t("onb.welcome.start"), action: onTest).buttonStyle(PrimaryButtonStyle())
+                Button(action: onBeginner) {
+                    Label(language.t("onb.welcome.beginner"), systemImage: "leaf.fill")
+                }
+                .buttonStyle(SecondaryButtonStyle())
                 Button(language.t("onb.welcome.choose"), action: onChoose)
                     .font(.headline).foregroundStyle(Theme.muted)
             }

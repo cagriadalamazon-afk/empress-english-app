@@ -157,6 +157,7 @@
 "onb.trial.days" = "%ld gün";
 "onb.trial.free" = "Ücretsiz!";
 "onb.welcome.banner" = "Her kelime önemli! Günde birkaç dakika ve ne kadar ilerlediğine şaşıracaksın. Sen yaparsın!";
+"onb.welcome.beginner" = "Sıfırdan başlıyorum";
 "onb.welcome.body" = "Empress English ekibinden gerçek İngilizce kelimeler: kilit ekranında, sesli ve konuşma pratiğiyle, A1'den C2'ye.";
 "onb.welcome.choose" = "Seviyemi kendim seçeceğim";
 "onb.welcome.start" = "Seviyemi bul";

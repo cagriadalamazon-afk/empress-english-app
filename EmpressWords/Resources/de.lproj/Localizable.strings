@@ -157,6 +157,7 @@
 "onb.trial.days" = "%ld Tage";
 "onb.trial.free" = "Gratis!";
 "onb.welcome.banner" = "Jedes Wort zählt! Ein paar Minuten am Tag, und du wirst staunen, wie weit du kommst. Du schaffst das!";
+"onb.welcome.beginner" = "Ich fange bei null an";
 "onb.welcome.body" = "Echte englische Wörter vom Empress-English-Team, auf deinem Sperrbildschirm, mit Audio und Sprechübungen, von A1 bis C2.";
 "onb.welcome.choose" = "Ich wähle mein Niveau selbst";
 "onb.welcome.start" = "Mein Niveau finden";

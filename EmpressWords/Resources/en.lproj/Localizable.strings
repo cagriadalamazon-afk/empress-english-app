@@ -157,6 +157,7 @@
 "onb.trial.days" = "%ld days";
 "onb.trial.free" = "Free!";
 "onb.welcome.banner" = "Every word counts! A few minutes a day and you'll be amazed how far you go. You've got this!";
+"onb.welcome.beginner" = "I'm a complete beginner";
 "onb.welcome.body" = "Real English words from the Empress English team, on your lock screen, with audio and speaking practice, from A1 to C2.";
 "onb.welcome.choose" = "I'll choose my level";
 "onb.welcome.start" = "Find my level";

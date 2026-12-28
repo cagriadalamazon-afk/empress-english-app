@@ -324,6 +324,7 @@ S = {
 "pos.prep": ("preposition", "edat", "preposición", "preposição", "Präposition", "предлог", "прийменник"),
 "pos.pron": ("pronoun", "zamir", "pronombre", "pronome", "Pronomen", "местоимение", "займенник"),
 "pos.conj": ("conjunction", "bağlaç", "conjunción", "conjunção", "Konjunktion", "союз", "сполучник"),
+"onb.welcome.beginner": ("I'm a complete beginner", "Sıfırdan başlıyorum", "Empiezo desde cero", "Estou começando do zero", "Ich fange bei null an", "Я начинаю с нуля", "Я починаю з нуля"),
 "tab.lessons": ("Lessons", "Dersler", "Lecciones", "Lições", "Lektionen", "Уроки", "Уроки"),
 "lessons.subtitle": ("Short lessons: words, a dialogue, the rule, practice and speaking. About 5–7 minutes each.", "Kısa dersler: kelimeler, diyalog, kural, alıştırma ve konuşma. Her biri 5–7 dakika.", "Lecciones cortas: palabras, diálogo, regla, práctica y conversación. Unos 5–7 minutos cada una.", "Lições curtas: palavras, diálogo, regra, prática e fala. Cerca de 5–7 minutos cada.", "Kurze Lektionen: Wörter, Dialog, Regel, Übung und Sprechen. Je etwa 5–7 Minuten.", "Короткие уроки: слова, диалог, правило, практика и речь. Примерно 5–7 минут каждый.", "Короткі уроки: слова, діалог, правило, практика й мовлення. Приблизно 5–7 хвилин кожен."),
 "lessons.soon": ("Lessons for your level are coming soon.", "Seviyene uygun dersler yakında geliyor.", "Pronto habrá lecciones para tu nivel.", "Em breve haverá lições para o seu nível.", "Lektionen für dein Niveau kommen bald.", "Уроки для твоего уровня скоро появятся.", "Уроки для твого рівня скоро з'являться."),
