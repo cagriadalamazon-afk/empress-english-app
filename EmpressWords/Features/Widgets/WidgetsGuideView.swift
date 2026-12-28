@@ -93,3 +93,37 @@ struct WidgetsGuideView: View {
         .presentationDetents([.medium, .large])
     }
 }
+
+
+/// A one-time tip on Home: add the word of the day to the lock screen. Hidden for good with ✕.
+struct WidgetTipCard: View {
+    @EnvironmentObject private var language: LanguageStore
+    @AppStorage("ee.widgetTipHidden") private var hidden = false
+    @State private var showGuide = false
+
+    var body: some View {
+        if !hidden {
+            HStack(alignment: .top, spacing: 12) {
+                Text("📱").font(.largeTitle)
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(language.t("widgetTip.title")).font(.headline).foregroundStyle(Theme.cream)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Button(language.t("widgetTip.how")) { showGuide = true }
+                        .font(.subheadline.weight(.bold)).foregroundStyle(Theme.amber)
+                }
+                Spacer(minLength: 0)
+                Button {
+                    withAnimation { hidden = true }
+                } label: {
+                    Image(systemName: "xmark").font(.subheadline.weight(.bold)).foregroundStyle(Theme.muted)
+                        .frame(width: 32, height: 32)
+                }
+                .accessibilityLabel(language.t("common.close"))
+            }
+            .cardStyle()
+            .sheet(isPresented: $showGuide) {
+                NavigationStack { WidgetsGuideView() }
+            }
+        }
+    }
+}

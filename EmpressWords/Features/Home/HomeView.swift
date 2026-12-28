@@ -24,6 +24,7 @@ struct HomeView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 18) {
+                WidgetTipCard()
                 LevelProgressCard()
                 TopicSelector(section: $section, category: $category, levels: levels, count: deck.count)
                     .onChange(of: section) { _, _ in

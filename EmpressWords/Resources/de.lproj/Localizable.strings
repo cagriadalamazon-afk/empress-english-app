@@ -299,6 +299,8 @@
 "topic.change" = "Ändern";
 "topic.choose" = "Thema wählen";
 "topic.words" = "%d Wörter";
+"widgetTip.how" = "Wie? →";
+"widgetTip.title" = "Füge das Wort des Tages zum Sperrbildschirm hinzu";
 "widgets.configure" = "Halte das Widget gedrückt und tippe auf Widget bearbeiten, um Sprache und Niveau zu wählen.";
 "widgets.home" = "Home-Bildschirm-Widgets";
 "widgets.home.1" = "Halte eine freie Stelle auf dem Home-Bildschirm gedrückt.";

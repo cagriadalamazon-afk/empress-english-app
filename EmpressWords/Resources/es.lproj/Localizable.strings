@@ -299,6 +299,8 @@
 "topic.change" = "Cambiar";
 "topic.choose" = "Elige un tema";
 "topic.words" = "%d palabras";
+"widgetTip.how" = "¿Cómo? →";
+"widgetTip.title" = "Añade la palabra del día a tu pantalla de bloqueo";
 "widgets.configure" = "Mantén pulsado el widget y toca Editar widget para elegir idioma y nivel.";
 "widgets.home" = "Widgets de inicio";
 "widgets.home.1" = "Mantén pulsado un espacio vacío de la pantalla de inicio.";
