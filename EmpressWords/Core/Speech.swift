@@ -64,9 +64,53 @@ final class Voice: NSObject, ObservableObject {
     }
 
     func stop() {
+        request += 1
         synthesizer.stopSpeaking(at: .immediate)
         isSpeaking = false
     }
+
+    /// Reads a dialogue line by line, each speaker with a male or female voice.
+    func sayDialogue(_ lines: [(text: String, female: Bool)]) {
+        request += 1
+        let current = request
+        let wasBusy = synthesizer.isSpeaking || synthesizer.isPaused
+        if wasBusy { synthesizer.stopSpeaking(at: .immediate) }
+        Task { @MainActor in
+            if wasBusy { try? await Task.sleep(for: .milliseconds(150)) }
+            guard current == self.request else { return }
+            let session = AVAudioSession.sharedInstance()
+            if session.category != .playAndRecord { AudioSessionConfigurator.configure() }
+            try? session.setActive(true)
+            let rate = Float(Double(AVSpeechUtteranceDefaultSpeechRate) * 0.88)
+            for line in lines {
+                let utterance = AVSpeechUtterance(string: line.text)
+                utterance.voice = line.female ? Self.femaleVoice : Self.maleVoice
+                utterance.rate = rate
+                utterance.postUtteranceDelay = 0.35
+                self.synthesizer.speak(utterance)
+            }
+            self.isSpeaking = true
+        }
+    }
+
+    /// Says one line in a given speaker's voice.
+    func say(_ text: String, female: Bool) {
+        sayDialogue([(text: text, female: female)])
+    }
+
+    private static func best(_ gender: AVSpeechSynthesisVoiceGender) -> AVSpeechSynthesisVoice? {
+        let voices = AVSpeechSynthesisVoice.speechVoices().filter { $0.language == "en-US" && $0.gender == gender }
+        func rank(_ v: AVSpeechSynthesisVoice) -> Int {
+            switch v.quality {
+            case .premium: return 3
+            case .enhanced: return 2
+            default: return 0
+            }
+        }
+        return voices.max { rank($0) < rank($1) }
+    }
+    static let femaleVoice: AVSpeechSynthesisVoice? = best(.female) ?? bestVoice
+    static let maleVoice: AVSpeechSynthesisVoice? = best(.male) ?? bestVoice
 
     /// The most natural installed American English voice (premium > enhanced > default).
     static let bestVoice: AVSpeechSynthesisVoice? = {

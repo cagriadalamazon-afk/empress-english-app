@@ -7,6 +7,7 @@ struct EmpressWordsApp: App {
     @StateObject private var store = SubscriptionStore()
     @StateObject private var voice = Voice()
     @StateObject private var router = AppRouter()
+    @StateObject private var lessons = LessonStore()
 
     var body: some Scene {
         WindowGroup {
@@ -16,6 +17,7 @@ struct EmpressWordsApp: App {
                 .environmentObject(store)
                 .environmentObject(voice)
                 .environmentObject(router)
+                .environmentObject(lessons)
                 .preferredColorScheme(.dark)
                 .tint(Theme.amber)
                 .task { await store.load() }
@@ -27,7 +29,7 @@ struct EmpressWordsApp: App {
 /// Tab selection and deep links from the widget (empresswords://word/<id>).
 @MainActor
 final class AppRouter: ObservableObject {
-    enum Tab: Hashable { case home, speak, practice, picture, widgets }
+    enum Tab: Hashable { case home, lessons, speak, practice, picture }
     @Published var tab: Tab = .home
     @Published var focusWordID: String?
 
@@ -66,6 +68,9 @@ struct MainTabView: View {
             NavigationStack { HomeView() }
                 .tabItem { Label(language.t("tab.home"), systemImage: "house.fill") }
                 .tag(AppRouter.Tab.home)
+            NavigationStack { LessonsView() }
+                .tabItem { Label(language.t("tab.lessons"), systemImage: "graduationcap.fill") }
+                .tag(AppRouter.Tab.lessons)
             NavigationStack { SpeakView() }
                 .tabItem { Label(language.t("tab.speak"), systemImage: "mic.fill") }
                 .tag(AppRouter.Tab.speak)
@@ -75,9 +80,6 @@ struct MainTabView: View {
             NavigationStack { PictureView() }
                 .tabItem { Label(language.t("tab.picture"), systemImage: "camera.fill") }
                 .tag(AppRouter.Tab.picture)
-            NavigationStack { WidgetsGuideView() }
-                .tabItem { Label(language.t("tab.widgets"), systemImage: "square.grid.2x2.fill") }
-                .tag(AppRouter.Tab.widgets)
         }
         .task {
             progress.markActiveToday()

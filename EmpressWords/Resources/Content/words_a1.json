@@ -12218,6 +12218,465 @@
 "c": "everyday"
 },
 {
+"id": "a1-hi",
+"w": "hi",
+"ipa": "haɪ",
+"pos": "phr",
+"lvl": "A1",
+"def": "A short, friendly way to say hello.",
+"ex": "Hi, Tom! How are you?",
+"m": {
+"tr": "selam",
+"es": "hola (informal)",
+"pt": "oi",
+"de": "hi, hallo (locker)",
+"ru": "привет (неформально)",
+"uk": "привіт (неформально)"
+},
+"d": {
+"tr": "\"Merhaba\" demenin kısa ve samimi hali.",
+"es": "Una forma corta y amistosa de saludar.",
+"pt": "Um jeito curto e simpático de cumprimentar.",
+"de": "Eine kurze, freundliche Begrüßung.",
+"ru": "Короткое дружеское приветствие.",
+"uk": "Коротке дружнє привітання."
+},
+"e": "👋",
+"c": "everyday"
+},
+{
+"id": "a1-bye",
+"w": "bye",
+"ipa": "baɪ",
+"pos": "phr",
+"lvl": "A1",
+"def": "A short, friendly way to say goodbye.",
+"ex": "Bye! See you tomorrow.",
+"m": {
+"tr": "görüşürüz, bay bay",
+"es": "chao",
+"pt": "tchauzinho",
+"de": "tschüss",
+"ru": "пока",
+"uk": "бувай"
+},
+"d": {
+"tr": "\"Hoşça kal\" demenin kısa ve samimi hali.",
+"es": "Una forma corta y amistosa de despedirse.",
+"pt": "Um jeito curto e simpático de se despedir.",
+"de": "Eine kurze, freundliche Verabschiedung.",
+"ru": "Короткое дружеское прощание.",
+"uk": "Коротке дружнє прощання."
+},
+"e": "👋",
+"c": "everyday"
+},
+{
+"id": "a1-good-evening",
+"w": "good evening",
+"ipa": "ˌɡʊd ˈivnɪŋ",
+"pos": "phr",
+"lvl": "A1",
+"def": "What you say when you meet someone in the evening.",
+"ex": "Good evening, Mrs. Brown.",
+"m": {
+"tr": "iyi akşamlar",
+"es": "buenas tardes (al anochecer)",
+"pt": "boa noite (ao chegar)",
+"de": "guten Abend",
+"ru": "добрый вечер",
+"uk": "добрий вечір"
+},
+"d": {
+"tr": "Akşam biriyle karşılaşınca söylenir.",
+"es": "Saludo para la tarde-noche.",
+"pt": "Cumprimento ao encontrar alguém à noite.",
+"de": "Gruß am Abend.",
+"ru": "Приветствие вечером.",
+"uk": "Привітання ввечері."
+},
+"e": "🌆",
+"c": "everyday"
+},
+{
+"id": "a1-how-are-you",
+"w": "how are you",
+"ipa": "ˌhaʊ ˈɑr ju",
+"pos": "phr",
+"lvl": "A1",
+"def": "A question to ask if someone is well.",
+"ex": "Hi, Anna! How are you? – I'm fine, thanks.",
+"m": {
+"tr": "nasılsın",
+"es": "¿cómo estás?",
+"pt": "como vai?",
+"de": "wie geht's?",
+"ru": "как дела?",
+"uk": "як справи?"
+},
+"d": {
+"tr": "Birinin iyi olup olmadığını sormak için kullanılır.",
+"es": "Pregunta para saber si alguien está bien.",
+"pt": "Pergunta para saber se alguém está bem.",
+"de": "Frage, ob es jemandem gut geht.",
+"ru": "Вопрос о том, как у человека дела.",
+"uk": "Питання про те, як у людини справи."
+},
+"e": "🙂",
+"c": "everyday"
+},
+{
+"id": "a1-nice-to-meet-you",
+"w": "nice to meet you",
+"ipa": "ˌnaɪs tə ˈmit ju",
+"pos": "phr",
+"lvl": "A1",
+"def": "What you say when you meet someone for the first time.",
+"ex": "I'm Anna. – Nice to meet you, Anna.",
+"m": {
+"tr": "tanıştığıma memnun oldum",
+"es": "encantado de conocerte",
+"pt": "prazer em te conhecer",
+"de": "freut mich",
+"ru": "приятно познакомиться",
+"uk": "приємно познайомитися"
+},
+"d": {
+"tr": "Biriyle ilk kez tanışınca söylenir.",
+"es": "Se dice al conocer a alguien.",
+"pt": "Diz-se ao conhecer alguém.",
+"de": "Sagt man beim ersten Treffen.",
+"ru": "Говорят при знакомстве.",
+"uk": "Кажуть під час знайомства."
+},
+"e": "🤝",
+"c": "everyday"
+},
+{
+"id": "a1-see-you-later",
+"w": "see you later",
+"ipa": "ˌsi ju ˈleɪtər",
+"pos": "phr",
+"lvl": "A1",
+"def": "A friendly way to say goodbye when you will meet again soon.",
+"ex": "I have to go. See you later!",
+"m": {
+"tr": "sonra görüşürüz",
+"es": "hasta luego",
+"pt": "até mais",
+"de": "bis später",
+"ru": "до встречи, увидимся",
+"uk": "до зустрічі, побачимося"
+},
+"d": {
+"tr": "Yakında tekrar görüşeceğin biriyle vedalaşırken söylenir.",
+"es": "Despedida cuando os veréis pronto.",
+"pt": "Despedida quando vão se ver logo.",
+"de": "Abschied, wenn man sich bald wiedersieht.",
+"ru": "Прощание, когда скоро увидитесь снова.",
+"uk": "Прощання, коли скоро побачитеся знову."
+},
+"e": "⏳",
+"c": "everyday"
+},
+{
+"id": "a1-thanks",
+"w": "thanks",
+"ipa": "θæŋks",
+"pos": "phr",
+"lvl": "A1",
+"def": "A short, friendly way to say thank you.",
+"ex": "Thanks for the coffee!",
+"m": {
+"tr": "sağ ol",
+"es": "gracias (informal)",
+"pt": "valeu",
+"de": "danke dir",
+"ru": "спасибки, спасибо (неформально)",
+"uk": "дякс, дякую (неформально)"
+},
+"d": {
+"tr": "\"Teşekkür ederim\" demenin kısa, samimi hali.",
+"es": "Forma corta e informal de dar las gracias.",
+"pt": "Forma curta e informal de agradecer.",
+"de": "Kurze, lockere Art, danke zu sagen.",
+"ru": "Короткое неформальное «спасибо».",
+"uk": "Коротке неформальне «дякую»."
+},
+"e": "🙏",
+"c": "everyday"
+},
+{
+"id": "a1-you-re-welcome",
+"w": "you're welcome",
+"ipa": "jʊr ˈwɛlkəm",
+"pos": "phr",
+"lvl": "A1",
+"def": "What you say when someone thanks you.",
+"ex": "Thank you! – You're welcome.",
+"m": {
+"tr": "rica ederim",
+"es": "de nada",
+"pt": "de nada",
+"de": "gern geschehen",
+"ru": "пожалуйста (в ответ на спасибо)",
+"uk": "будь ласка (у відповідь на дякую)"
+},
+"d": {
+"tr": "Biri sana teşekkür edince söylenir.",
+"es": "Se dice cuando alguien te da las gracias.",
+"pt": "Diz-se quando alguém agradece.",
+"de": "Sagt man, wenn sich jemand bedankt.",
+"ru": "Говорят, когда тебя благодарят.",
+"uk": "Кажуть, коли тобі дякують."
+},
+"e": "😊",
+"c": "everyday"
+},
+{
+"id": "a1-i",
+"w": "I",
+"ipa": "aɪ",
+"pos": "pron",
+"lvl": "A1",
+"def": "The word you use for yourself.",
+"ex": "I am a student.",
+"m": {
+"tr": "ben",
+"es": "yo",
+"pt": "eu",
+"de": "ich",
+"ru": "я",
+"uk": "я"
+},
+"d": {
+"tr": "Kendinden söz ederken kullandığın kelime.",
+"es": "La palabra que usas para hablar de ti.",
+"pt": "A palavra que você usa para falar de si.",
+"de": "Das Wort für dich selbst.",
+"ru": "Слово, которым говоришь о себе.",
+"uk": "Слово, яким говориш про себе."
+},
+"e": "🙋",
+"c": "everyday"
+},
+{
+"id": "a1-you",
+"w": "you",
+"ipa": "ju",
+"pos": "pron",
+"lvl": "A1",
+"def": "The person or people you are talking to.",
+"ex": "You are my friend.",
+"m": {
+"tr": "sen, siz",
+"es": "tú, usted",
+"pt": "você",
+"de": "du, Sie",
+"ru": "ты, вы",
+"uk": "ти, ви"
+},
+"d": {
+"tr": "Konuştuğun kişi ya da kişiler.",
+"es": "La persona o personas con quien hablas.",
+"pt": "A pessoa ou pessoas com quem você fala.",
+"de": "Die Person oder Personen, mit denen du sprichst.",
+"ru": "Человек или люди, с которыми ты говоришь.",
+"uk": "Людина чи люди, з якими ти говориш."
+},
+"e": "🫵",
+"c": "everyday"
+},
+{
+"id": "a1-he",
+"w": "he",
+"ipa": "hi",
+"pos": "pron",
+"lvl": "A1",
+"def": "A man or boy you are talking about.",
+"ex": "He is my brother.",
+"m": {
+"tr": "o (erkek)",
+"es": "él",
+"pt": "ele",
+"de": "er",
+"ru": "он",
+"uk": "він"
+},
+"d": {
+"tr": "Hakkında konuştuğun erkek ya da oğlan.",
+"es": "Un hombre o niño del que hablas.",
+"pt": "Um homem ou menino de quem você fala.",
+"de": "Ein Mann oder Junge, über den du sprichst.",
+"ru": "Мужчина или мальчик, о котором говоришь.",
+"uk": "Чоловік чи хлопчик, про якого говориш."
+},
+"e": "👨",
+"c": "everyday"
+},
+{
+"id": "a1-she",
+"w": "she",
+"ipa": "ʃi",
+"pos": "pron",
+"lvl": "A1",
+"def": "A woman or girl you are talking about.",
+"ex": "She is a teacher.",
+"m": {
+"tr": "o (kadın)",
+"es": "ella",
+"pt": "ela",
+"de": "sie (eine Frau)",
+"ru": "она",
+"uk": "вона"
+},
+"d": {
+"tr": "Hakkında konuştuğun kadın ya da kız.",
+"es": "Una mujer o niña de la que hablas.",
+"pt": "Uma mulher ou menina de quem você fala.",
+"de": "Eine Frau oder ein Mädchen, über die du sprichst.",
+"ru": "Женщина или девочка, о которой говоришь.",
+"uk": "Жінка чи дівчинка, про яку говориш."
+},
+"e": "👩",
+"c": "everyday"
+},
+{
+"id": "a1-it",
+"w": "it",
+"ipa": "ɪt",
+"pos": "pron",
+"lvl": "A1",
+"def": "A thing or animal you are talking about.",
+"ex": "It is a big dog.",
+"m": {
+"tr": "o (nesne, hayvan)",
+"es": "eso, ello",
+"pt": "ele, ela (coisa, animal)",
+"de": "es",
+"ru": "оно, это",
+"uk": "воно, це"
+},
+"d": {
+"tr": "Hakkında konuştuğun bir şey ya da hayvan.",
+"es": "Una cosa o un animal del que hablas.",
+"pt": "Uma coisa ou animal de que você fala.",
+"de": "Eine Sache oder ein Tier, über das du sprichst.",
+"ru": "Вещь или животное, о котором говоришь.",
+"uk": "Річ чи тварина, про яку говориш."
+},
+"e": "📦",
+"c": "everyday"
+},
+{
+"id": "a1-we",
+"w": "we",
+"ipa": "wi",
+"pos": "pron",
+"lvl": "A1",
+"def": "You and other people together.",
+"ex": "We are from Turkey.",
+"m": {
+"tr": "biz",
+"es": "nosotros",
+"pt": "nós",
+"de": "wir",
+"ru": "мы",
+"uk": "ми"
+},
+"d": {
+"tr": "Sen ve başka insanlar birlikte.",
+"es": "Tú y otras personas juntas.",
+"pt": "Você e outras pessoas juntas.",
+"de": "Du und andere Menschen zusammen.",
+"ru": "Ты и другие люди вместе.",
+"uk": "Ти та інші люди разом."
+},
+"e": "👫",
+"c": "everyday"
+},
+{
+"id": "a1-they",
+"w": "they",
+"ipa": "ðeɪ",
+"pos": "pron",
+"lvl": "A1",
+"def": "Other people or things you are talking about.",
+"ex": "They are my parents.",
+"m": {
+"tr": "onlar",
+"es": "ellos, ellas",
+"pt": "eles, elas",
+"de": "sie (mehrere)",
+"ru": "они",
+"uk": "вони"
+},
+"d": {
+"tr": "Hakkında konuştuğun başka insanlar ya da şeyler.",
+"es": "Otras personas o cosas de las que hablas.",
+"pt": "Outras pessoas ou coisas de que você fala.",
+"de": "Andere Menschen oder Dinge, über die du sprichst.",
+"ru": "Другие люди или вещи, о которых говоришь.",
+"uk": "Інші люди чи речі, про які говориш."
+},
+"e": "👨‍👩‍👧",
+"c": "everyday"
+},
+{
+"id": "a1-what",
+"w": "what",
+"ipa": "wʌt",
+"pos": "pron",
+"lvl": "A1",
+"def": "A question word for things and information.",
+"ex": "What is your name?",
+"m": {
+"tr": "ne",
+"es": "qué",
+"pt": "o que, qual",
+"de": "was",
+"ru": "что, какой",
+"uk": "що, який"
+},
+"d": {
+"tr": "Şeyler ve bilgi sormak için soru kelimesi.",
+"es": "Palabra para preguntar por cosas o información.",
+"pt": "Palavra para perguntar sobre coisas ou informações.",
+"de": "Fragewort für Dinge und Informationen.",
+"ru": "Вопросительное слово о вещах и информации.",
+"uk": "Питальне слово про речі та інформацію."
+},
+"e": "❓",
+"c": "everyday"
+},
+{
+"id": "a1-who",
+"w": "who",
+"ipa": "hu",
+"pos": "pron",
+"lvl": "A1",
+"def": "A question word for people.",
+"ex": "Who is that man?",
+"m": {
+"tr": "kim",
+"es": "quién",
+"pt": "quem",
+"de": "wer",
+"ru": "кто",
+"uk": "хто"
+},
+"d": {
+"tr": "İnsanları sormak için soru kelimesi.",
+"es": "Palabra para preguntar por personas.",
+"pt": "Palavra para perguntar sobre pessoas.",
+"de": "Fragewort für Personen.",
+"ru": "Вопросительное слово о людях.",
+"uk": "Питальне слово про людей."
+},
+"e": "🕵️",
+"c": "everyday"
+},
+{
 "id": "a1-ship",
 "w": "ship",
 "ipa": "ʃɪp",

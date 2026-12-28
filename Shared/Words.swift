@@ -148,6 +148,7 @@ enum WordBank {
         case "pv": return "phrasal verb"
         case "prep": return "preposition"
         case "conj": return "conjunction"
+        case "pron": return "pronoun"
         default: return pos
         }
     }

@@ -25,6 +25,9 @@ struct SettingsView: View {
                     Button { showPlacement = true } label: {
                         Label(language.t("settings.retakeTest"), systemImage: "sparkles")
                     }
+                    NavigationLink { WidgetsGuideView() } label: {
+                        Label(language.t("tab.widgets"), systemImage: "square.grid.2x2.fill")
+                    }
                 }
                 Section(language.t("settings.reminder")) {
                     Toggle(language.t("settings.reminderOn"), isOn: Binding(
