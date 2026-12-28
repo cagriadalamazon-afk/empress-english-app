@@ -25,6 +25,7 @@ struct OnboardingFlow: View {
                 WelcomeStep(onTest: { step = .test }, onChoose: { step = .choose }, onBeginner: {
                     // A complete beginner starts at A1 with the first lessons.
                     progress.level = .a1
+                    progress.isBeginner = true
                     router.tab = .lessons
                     step = .counter
                 })
@@ -32,11 +33,13 @@ struct OnboardingFlow: View {
                 PlacementTestView(language: language.current) { engine in
                     finished = engine
                     progress.level = engine.result
+                    progress.isBeginner = false
                     step = .result
                 }
             case .choose:
                 ChooseLevelView { level in
                     progress.level = level
+                    progress.isBeginner = false
                     step = .counter
                 }
             case .result:
@@ -80,6 +83,7 @@ struct PlacementRetakeFlow: View {
                 case .welcome:
                     WelcomeStep(onTest: { step = .test }, onChoose: { step = .choose }, onBeginner: {
                         progress.level = .a1
+                        progress.isBeginner = true
                         router.tab = .lessons
                         dismiss()
                     })
@@ -87,11 +91,13 @@ struct PlacementRetakeFlow: View {
                     PlacementTestView(language: language.current) { engine in
                         finished = engine
                         progress.level = engine.result
+                        progress.isBeginner = false
                         step = .result
                     }
                 case .choose:
                     ChooseLevelView { level in
                         progress.level = level
+                        progress.isBeginner = false
                         dismiss()
                     }
                 case .result:

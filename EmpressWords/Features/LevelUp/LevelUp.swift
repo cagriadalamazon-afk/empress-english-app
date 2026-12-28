@@ -4,6 +4,7 @@ import SwiftUI
 struct LevelProgressCard: View {
     @EnvironmentObject private var language: LanguageStore
     @EnvironmentObject private var progress: ProgressStore
+    @EnvironmentObject private var router: AppRouter
     @State private var showTest = false
 
     private var level: WordLevel { progress.level }
@@ -14,14 +15,20 @@ struct LevelProgressCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Text(language.t("levelup.progress", level.rawValue))
+                Text(language.t("levelup.progress", progress.levelName))
                     .font(.headline).foregroundStyle(Theme.cream)
                 Spacer()
                 Text(language.t("levelup.learned", learned, total))
                     .font(.subheadline.weight(.semibold)).foregroundStyle(Theme.amber).monospacedDigit()
             }
             ProgressView(value: Double(learned), total: Double(max(total, 1))).tint(Theme.amber)
-            if let next = level.next {
+            if progress.isBeginner {
+                // A0: the Start lessons come first, then A1.
+                Button { router.tab = .lessons } label: {
+                    Text(language.t("levelup.beginner")).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.amber)
+                        .multilineTextAlignment(.leading)
+                }
+            } else if let next = level.next {
                 if ready {
                     Button(language.t("levelup.ready", next.rawValue)) { showTest = true }
                         .buttonStyle(PrimaryButtonStyle())

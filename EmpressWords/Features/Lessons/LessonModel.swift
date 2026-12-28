@@ -30,6 +30,8 @@ struct Lesson: Codable, Identifiable, Hashable {
     let level: WordLevel
     let number: Int
     let emoji: String
+    /// "A0" for the Start lessons of complete beginners; nil for the level itself.
+    var block: String? = nil
     let title: LocalizedText
     let words: [String]
     let dialogue: [Line]

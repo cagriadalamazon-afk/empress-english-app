@@ -2,6 +2,7 @@
  {
   "id": "a1-01",
   "level": "A1",
+  "block": "A0",
   "number": 1,
   "emoji": "👋",
   "title": {
@@ -258,6 +259,7 @@
  {
   "id": "a1-02",
   "level": "A1",
+  "block": "A0",
   "number": 2,
   "emoji": "🙏",
   "title": {
@@ -503,6 +505,7 @@
  {
   "id": "a1-03",
   "level": "A1",
+  "block": "A0",
   "number": 3,
   "emoji": "👫",
   "title": {
@@ -759,6 +762,7 @@
  {
   "id": "a1-04",
   "level": "A1",
+  "block": "A0",
   "number": 4,
   "emoji": "🪪",
   "title": {

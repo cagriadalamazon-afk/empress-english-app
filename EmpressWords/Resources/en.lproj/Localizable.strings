@@ -119,6 +119,7 @@
 "lesson.task.match" = "Match each word with its meaning";
 "lesson.wrong" = "Not quite – the right answer is in green.";
 "lessons.soon" = "Lessons for your level are coming soon.";
+"lessons.start" = "Start · from zero";
 "lessons.subtitle" = "Short lessons: words, a dialogue, the rule, practice and speaking. About 5–7 minutes each.";
 "lessons.unit" = "LESSON %ld";
 "level.a1" = "Beginner";
@@ -127,6 +128,7 @@
 "level.b2" = "Upper intermediate";
 "level.c1" = "Advanced";
 "level.c2" = "Proficient";
+"levelup.beginner" = "Finish the A0 Start lessons in Lessons to move on to A1 →";
 "levelup.early" = "Already know these words? Take the %@ test to move up →";
 "levelup.fail.body" = "You got %ld of %ld right. You need %ld. Practice the words below and try again.";
 "levelup.fail.title" = "Almost there!";

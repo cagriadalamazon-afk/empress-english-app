@@ -119,6 +119,7 @@
 "lesson.task.match" = "Une cada palabra con su significado";
 "lesson.wrong" = "No del todo: la respuesta correcta está en verde.";
 "lessons.soon" = "Pronto habrá lecciones para tu nivel.";
+"lessons.start" = "Inicio · desde cero";
 "lessons.subtitle" = "Lecciones cortas: palabras, diálogo, regla, práctica y conversación. Unos 5–7 minutos cada una.";
 "lessons.unit" = "LECCIÓN %ld";
 "level.a1" = "Principiante";
@@ -127,6 +128,7 @@
 "level.b2" = "Intermedio alto";
 "level.c1" = "Avanzado";
 "level.c2" = "Experto";
+"levelup.beginner" = "Termina las lecciones de inicio A0 en Lecciones para pasar a A1 →";
 "levelup.early" = "¿Ya conoces estas palabras? Haz la prueba de %@ para subir →";
 "levelup.fail.body" = "Acertaste %ld de %ld. Necesitas %ld. Practica las palabras de abajo y vuelve a intentarlo.";
 "levelup.fail.title" = "¡Casi lo logras!";

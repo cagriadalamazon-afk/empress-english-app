@@ -30,6 +30,10 @@ final class ProgressStore: ObservableObject {
     }
 
     @Published var hasOnboarded: Bool { didSet { defaults.set(hasOnboarded, forKey: Key.onboarded) } }
+    /// A complete beginner (A0): starts with the A0 "Start" lessons, then moves on to A1.
+    @Published var isBeginner: Bool { didSet { defaults.set(isBeginner, forKey: "ee.beginner") } }
+    /// The level shown to the learner: A0 for a complete beginner.
+    var levelName: String { isBeginner ? "A0" : level.rawValue }
     /// Starting level from the placement test; the Home deck starts here.
     @Published var level: WordLevel {
         didSet {
@@ -75,6 +79,7 @@ final class ProgressStore: ObservableObject {
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
         hasOnboarded = defaults.bool(forKey: Key.onboarded)
+        isBeginner = defaults.bool(forKey: "ee.beginner")
         let storedLevel = WordLevel(rawValue: defaults.string(forKey: Key.level) ?? "") ?? .a1
         reachedLevel = max(storedLevel, WordLevel(rawValue: defaults.string(forKey: "ee.reachedLevel") ?? "") ?? .a1)
         level = storedLevel

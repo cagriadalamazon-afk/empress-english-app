@@ -15,8 +15,11 @@ struct LessonsView: View {
             VStack(alignment: .leading, spacing: 14) {
                 Text(language.t("lessons.subtitle")).font(.subheadline).foregroundStyle(Theme.muted)
                 ForEach(levels) { level in
-                    Text(level.rawValue).font(.title2.weight(.heavy)).foregroundStyle(Theme.amber).padding(.top, 6)
-                    ForEach(Lesson.lessons(at: level)) { lesson in
+                    let list = Lesson.lessons(at: level)
+                    ForEach(Array(list.enumerated()), id: \.element.id) { i, lesson in
+                        if i == 0 || list[i - 1].block != lesson.block {
+                            header(lesson.block ?? level.rawValue, start: lesson.block == "A0")
+                        }
                         row(lesson)
                     }
                 }
@@ -30,6 +33,16 @@ struct LessonsView: View {
         .navigationTitle(language.t("tab.lessons"))
         .navigationBarTitleDisplayMode(.inline)
         .appToolbar()
+    }
+
+    private func header(_ name: String, start: Bool) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 8) {
+            Text(name).font(.title2.weight(.heavy)).foregroundStyle(Theme.amber)
+            if start {
+                Text(language.t("lessons.start")).font(.headline).foregroundStyle(Theme.cream)
+            }
+        }
+        .padding(.top, 6)
     }
 
     @ViewBuilder
@@ -108,6 +121,11 @@ struct LessonFlowView: View {
         guard let following = Step(rawValue: step.rawValue + 1) else { return }
         if following == .done {
             lessons.finish(lesson, stars: stars)
+            // Finishing every A0 Start lesson moves a complete beginner on to A1.
+            if lesson.block == "A0", progress.isBeginner,
+               Lesson.all.filter({ $0.block == "A0" }).allSatisfy({ lessons.stars[$0.id] != nil }) {
+                progress.isBeginner = false
+            }
             for word in lesson.lessonWords { progress.record(word, correct: true) }
             progress.markActiveToday()
         }

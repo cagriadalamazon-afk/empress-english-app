@@ -1,4 +1,4 @@
-"""A1 · Start block: greetings, polite words, pronouns, to be."""
+"""A0 · Start block (shown before A1): greetings, polite words, pronouns, to be."""
 
 
 def L(en, tr, es, pt, de, ru, uk):
@@ -8,7 +8,7 @@ def L(en, tr, es, pt, de, ru, uk):
 LESSONS = [
 # ─────────────────────────────── 1. Hello ───────────────────────────────
 {
- "id": "a1-01", "level": "A1", "number": 1, "emoji": "👋",
+ "id": "a1-01", "level": "A1", "block": "A0", "number": 1, "emoji": "👋",
  "title": L("Hello!", "Merhaba!", "¡Hola!", "Olá!", "Hallo!", "Привет!", "Привіт!"),
  "words": ["a1-hello", "a1-hi", "a1-good-morning", "a1-good-afternoon", "a1-good-evening", "a1-good-night",
            "a1-goodbye", "a1-bye", "a1-how-are-you", "a1-see-you-later"],
@@ -64,7 +64,7 @@ LESSONS = [
 },
 # ─────────────────────────────── 2. Polite words ───────────────────────────────
 {
- "id": "a1-02", "level": "A1", "number": 2, "emoji": "🙏",
+ "id": "a1-02", "level": "A1", "block": "A0", "number": 2, "emoji": "🙏",
  "title": L("Polite words", "Kibar sözler", "Palabras amables", "Palavras educadas", "Höfliche Wörter",
             "Вежливые слова", "Ввічливі слова"),
  "words": ["a1-please", "a1-thank-you", "a1-thanks", "a1-you-re-welcome", "a1-sorry", "a1-excuse-me", "a1-yes", "a1-no"],
@@ -121,7 +121,7 @@ LESSONS = [
 },
 # ─────────────────────────────── 3. Pronouns ───────────────────────────────
 {
- "id": "a1-03", "level": "A1", "number": 3, "emoji": "👫",
+ "id": "a1-03", "level": "A1", "block": "A0", "number": 3, "emoji": "👫",
  "title": L("I, you, he, she…", "Ben, sen, o…", "Yo, tú, él, ella…", "Eu, você, ele, ela…", "Ich, du, er, sie…",
             "Я, ты, он, она…", "Я, ти, він, вона…"),
  "words": ["a1-i", "a1-you", "a1-he", "a1-she", "a1-it", "a1-we", "a1-they"],
@@ -175,7 +175,7 @@ LESSONS = [
 },
 # ─────────────────────────────── 4. To be ───────────────────────────────
 {
- "id": "a1-04", "level": "A1", "number": 4, "emoji": "🪪",
+ "id": "a1-04", "level": "A1", "block": "A0", "number": 4, "emoji": "🪪",
  "title": L("Who are you? (to be)", "Sen kimsin? (to be)", "¿Quién eres? (to be)", "Quem é você? (to be)",
             "Wer bist du? (to be)", "Кто ты? (to be)", "Хто ти? (to be)"),
  "words": ["a1-name", "a1-from", "a1-student", "a1-teacher", "a1-friend", "a1-what", "a1-where", "a1-who", "a1-nice-to-meet-you"],
