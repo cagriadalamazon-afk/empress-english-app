@@ -25,6 +25,8 @@ struct AppToolbar: ViewModifier {
     @State private var showSettings = false
     @State private var showPaywall = false
     @State private var showDictionary = false
+    @State private var showProfile = false
+    @AppStorage("ee.profileCharacter") private var characterID = ""
 
     func body(content: Content) -> some View {
         content
@@ -32,10 +34,13 @@ struct AppToolbar: ViewModifier {
             .toolbarBackground(.visible, for: .navigationBar)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
-                    HStack(spacing: 8) {
-                        CrownMark(size: 18)
-                        Text("Empress Words").font(.system(.headline, design: .serif)).foregroundStyle(Theme.cream)
+                    Button { showProfile = true } label: {
+                        HStack(spacing: 8) {
+                            ProfileAvatar(character: ProfileCharacter.find(characterID), size: 34)
+                            Text("Empress Words").font(.system(.headline, design: .serif)).foregroundStyle(Theme.cream)
+                        }
                     }
+                    .accessibilityLabel(language.t("profile.title"))
                 }
                 ToolbarItemGroup(placement: .topBarTrailing) {
                     let streak = progress.visibleDayStreak()
@@ -59,6 +64,7 @@ struct AppToolbar: ViewModifier {
                 }
             }
             .sheet(isPresented: $showSettings) { SettingsView() }
+            .sheet(isPresented: $showProfile) { ProfileView() }
             .sheet(isPresented: $showPaywall) { PaywallView() }
             .fullScreenCover(isPresented: $showDictionary) { DictionaryView() }
     }

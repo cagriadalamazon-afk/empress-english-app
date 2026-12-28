@@ -757,7 +757,8 @@ private struct LessonStoryStep: View {
         }
         .onAppear {
             if answers.count != lesson.story.count {
-                answers = Array(repeating: "", count: lesson.story.count)
+                let name = UserDefaults.standard.string(forKey: "ee.profileName") ?? ""
+                answers = lesson.story.map { $0.text.contains("name is ___") ? name : "" }
             }
             if lesson.story.isEmpty { next() }
         }
