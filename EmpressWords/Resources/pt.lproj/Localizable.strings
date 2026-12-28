@@ -122,6 +122,7 @@
 "lessons.start" = "Início · do zero";
 "lessons.subtitle" = "Lições curtas: palavras, diálogo, regra, prática e fala. Cerca de 5–7 minutos cada.";
 "lessons.unit" = "LIÇÃO %ld";
+"level.a0" = "Do zero";
 "level.a1" = "Iniciante";
 "level.a2" = "Básico";
 "level.b1" = "Intermediário";
@@ -235,12 +236,19 @@
 "practice.saved" = "Palavras salvas";
 "practice.stage" = "Etapa %ld";
 "practice.words" = "%ld palavras";
+"profile.activity" = "Últimos 7 dias";
+"profile.best" = "Melhor sequência: %ld dias";
 "profile.character" = "Escolha seu personagem";
+"profile.goal" = "Meta diária: 20 pontos. Cada resposta, palavra falada e lição vale pontos.";
+"profile.goalDone" = "Meta diária cumprida! 🎉";
 "profile.lessons" = "lições feitas";
 "profile.levelLine" = "Nível %@";
 "profile.name" = "Seu nome";
 "profile.namePlaceholder" = "Qual é o seu nome?";
 "profile.noStories" = "Seus textos das lições vão aparecer aqui.";
+"profile.path" = "Meu caminho";
+"profile.pathLessons" = "%ld de %ld lições de início feitas";
+"profile.pathWords" = "%ld de %ld palavras aprendidas";
 "profile.stars" = "estrelas";
 "profile.stats" = "Meu progresso";
 "profile.stories" = "Meus textos";

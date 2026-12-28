@@ -127,7 +127,7 @@ struct LessonFlowView: View {
                 progress.isBeginner = false
             }
             for word in lesson.lessonWords { progress.record(word, correct: true) }
-            progress.markActiveToday()
+            progress.addPoints(15)
         }
         withAnimation(.easeInOut(duration: 0.2)) { step = following }
     }

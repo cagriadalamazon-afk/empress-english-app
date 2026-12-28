@@ -122,6 +122,7 @@
 "lessons.start" = "Старт · з нуля";
 "lessons.subtitle" = "Короткі уроки: слова, діалог, правило, практика й мовлення. Приблизно 5–7 хвилин кожен.";
 "lessons.unit" = "УРОК %ld";
+"level.a0" = "З нуля";
 "level.a1" = "Початковий";
 "level.a2" = "Елементарний";
 "level.b1" = "Середній";
@@ -235,12 +236,19 @@
 "practice.saved" = "Збережені слова";
 "practice.stage" = "Етап %ld";
 "practice.words" = "%ld слів";
+"profile.activity" = "Останні 7 днів";
+"profile.best" = "Рекорд: %ld днів поспіль";
 "profile.character" = "Обери персонажа";
+"profile.goal" = "Мета дня: 20 балів. Бали дають відповіді, сказані слова й уроки.";
+"profile.goalDone" = "Мету дня виконано! 🎉";
 "profile.lessons" = "уроків пройдено";
 "profile.levelLine" = "Рівень %@";
 "profile.name" = "Твоє ім'я";
 "profile.namePlaceholder" = "Як тебе звати?";
 "profile.noStories" = "Тут з'являться твої розповіді з уроків.";
+"profile.path" = "Мій шлях";
+"profile.pathLessons" = "Пройдено %ld з %ld уроків «Старт»";
+"profile.pathWords" = "Вивчено %ld з %ld слів";
 "profile.stars" = "зірок";
 "profile.stats" = "Мої успіхи";
 "profile.stories" = "Мої розповіді";

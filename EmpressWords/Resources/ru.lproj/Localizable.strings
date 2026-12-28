@@ -122,6 +122,7 @@
 "lessons.start" = "Старт · с нуля";
 "lessons.subtitle" = "Короткие уроки: слова, диалог, правило, практика и речь. Примерно 5–7 минут каждый.";
 "lessons.unit" = "УРОК %ld";
+"level.a0" = "С нуля";
 "level.a1" = "Начальный";
 "level.a2" = "Элементарный";
 "level.b1" = "Средний";
@@ -235,12 +236,19 @@
 "practice.saved" = "Сохранённые слова";
 "practice.stage" = "Этап %ld";
 "practice.words" = "%ld слов";
+"profile.activity" = "Последние 7 дней";
+"profile.best" = "Рекорд: %ld дней подряд";
 "profile.character" = "Выбери персонажа";
+"profile.goal" = "Цель дня: 20 очков. Очки дают ответы, сказанные слова и уроки.";
+"profile.goalDone" = "Цель дня выполнена! 🎉";
 "profile.lessons" = "уроков пройдено";
 "profile.levelLine" = "Уровень %@";
 "profile.name" = "Твоё имя";
 "profile.namePlaceholder" = "Как тебя зовут?";
 "profile.noStories" = "Здесь появятся твои рассказы из уроков.";
+"profile.path" = "Мой путь";
+"profile.pathLessons" = "Пройдено %ld из %ld уроков «Старт»";
+"profile.pathWords" = "Выучено %ld из %ld слов";
 "profile.stars" = "звёзд";
 "profile.stats" = "Мои успехи";
 "profile.stories" = "Мои рассказы";

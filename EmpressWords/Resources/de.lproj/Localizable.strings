@@ -122,6 +122,7 @@
 "lessons.start" = "Start · bei null";
 "lessons.subtitle" = "Kurze Lektionen: Wörter, Dialog, Regel, Übung und Sprechen. Je etwa 5–7 Minuten.";
 "lessons.unit" = "LEKTION %ld";
+"level.a0" = "Ganz am Anfang";
 "level.a1" = "Anfänger";
 "level.a2" = "Grundstufe";
 "level.b1" = "Mittelstufe";
@@ -235,12 +236,19 @@
 "practice.saved" = "Gemerkte Wörter";
 "practice.stage" = "Stufe %ld";
 "practice.words" = "%ld Wörter";
+"profile.activity" = "Letzte 7 Tage";
+"profile.best" = "Beste Serie: %ld Tage";
 "profile.character" = "Wähle deine Figur";
+"profile.goal" = "Tagesziel: 20 Punkte. Jede Antwort, jedes gesprochene Wort und jede Lektion bringt Punkte.";
+"profile.goalDone" = "Tagesziel erreicht! 🎉";
 "profile.lessons" = "Lektionen geschafft";
 "profile.levelLine" = "Niveau %@";
 "profile.name" = "Dein Name";
 "profile.namePlaceholder" = "Wie heißt du?";
 "profile.noStories" = "Hier erscheinen deine Texte aus den Lektionen.";
+"profile.path" = "Mein Lernweg";
+"profile.pathLessons" = "%ld von %ld Startlektionen geschafft";
+"profile.pathWords" = "%ld von %ld Wörtern gelernt";
 "profile.stars" = "Sterne";
 "profile.stats" = "Mein Fortschritt";
 "profile.stories" = "Meine Texte";

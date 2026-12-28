@@ -122,6 +122,7 @@
 "lessons.start" = "Start · from zero";
 "lessons.subtitle" = "Short lessons: words, a dialogue, the rule, practice and speaking. About 5–7 minutes each.";
 "lessons.unit" = "LESSON %ld";
+"level.a0" = "Complete beginner";
 "level.a1" = "Beginner";
 "level.a2" = "Elementary";
 "level.b1" = "Intermediate";
@@ -235,12 +236,19 @@
 "practice.saved" = "Saved words";
 "practice.stage" = "Stage %ld";
 "practice.words" = "%ld words";
+"profile.activity" = "Last 7 days";
+"profile.best" = "Best streak: %ld days";
 "profile.character" = "Choose your character";
+"profile.goal" = "Daily goal: 20 points. Every answer, spoken word and lesson gives points.";
+"profile.goalDone" = "Daily goal reached! 🎉";
 "profile.lessons" = "lessons done";
 "profile.levelLine" = "Level %@";
 "profile.name" = "Your name";
 "profile.namePlaceholder" = "What's your name?";
 "profile.noStories" = "Your texts from the lessons will appear here.";
+"profile.path" = "My learning path";
+"profile.pathLessons" = "%ld of %ld Start lessons done";
+"profile.pathWords" = "%ld of %ld words learned";
 "profile.stars" = "stars";
 "profile.stats" = "My progress";
 "profile.stories" = "My stories";

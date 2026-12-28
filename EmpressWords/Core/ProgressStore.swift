@@ -55,6 +55,11 @@ final class ProgressStore: ObservableObject {
     @Published private(set) var knownWords: Set<String> { didSet { defaults.set(Array(knownWords), forKey: Key.known) } }
     @Published private(set) var spokenWords: Set<String> { didSet { defaults.set(Array(spokenWords), forKey: Key.spoken) } }
     @Published private(set) var dayStreak: Int { didSet { defaults.set(dayStreak, forKey: Key.dayStreak) } }
+    @Published private(set) var bestDayStreak: Int { didSet { defaults.set(bestDayStreak, forKey: "ee.bestDayStreak") } }
+    /// Points earned per day ("yyyy-MM-dd"): answers, spoken words and finished lessons.
+    @Published private(set) var activity: [String: Int] { didSet { defaults.set(activity, forKey: "ee.activity") } }
+    /// Points for a full day (the daily goal ring).
+    static let dailyGoal = 20
     @Published private(set) var bestSpeakStreak: Int { didSet { defaults.set(bestSpeakStreak, forKey: Key.bestSpeak) } }
     @Published var reminderOn: Bool { didSet { defaults.set(reminderOn, forKey: Key.reminderOn) } }
     @Published var reminderHour: Int { didSet { defaults.set(reminderHour, forKey: Key.reminderHour) } }
@@ -89,6 +94,8 @@ final class ProgressStore: ObservableObject {
         knownWords = Set(defaults.stringArray(forKey: Key.known) ?? [])
         spokenWords = Set(defaults.stringArray(forKey: Key.spoken) ?? [])
         dayStreak = defaults.integer(forKey: Key.dayStreak)
+        bestDayStreak = defaults.integer(forKey: "ee.bestDayStreak")
+        activity = defaults.dictionary(forKey: "ee.activity") as? [String: Int] ?? [:]
         bestSpeakStreak = defaults.integer(forKey: Key.bestSpeak)
         reminderOn = defaults.object(forKey: Key.reminderOn) as? Bool ?? false
         reminderHour = defaults.object(forKey: Key.reminderHour) as? Int ?? 20
@@ -174,7 +181,7 @@ final class ProgressStore: ObservableObject {
 
     /// Records a quiz or speaking result. A right answer clears the word from Mistakes.
     func record(_ word: Word, correct: Bool) {
-        markActiveToday()
+        addPoints(correct ? 2 : 1)
         scheduleReview(word, correct: correct)
         if correct {
             knownWords.insert(word.id)
@@ -186,7 +193,7 @@ final class ProgressStore: ObservableObject {
 
     func recordSpoken(_ word: Word) {
         spokenWords.insert(word.id)
-        markActiveToday()
+        addPoints(2)
     }
 
     func passStage(_ stage: Stage) { passedStages.insert(stage.number) }
@@ -232,8 +239,17 @@ final class ProgressStore: ObservableObject {
         guard lastActiveDay != today else { return }
         let yesterday = calendar.date(byAdding: .day, value: -1, to: now).map { Self.dayKey($0, calendar: calendar) }
         dayStreak = (lastActiveDay == yesterday) ? dayStreak + 1 : 1
+        if dayStreak > bestDayStreak { bestDayStreak = dayStreak }
         lastActiveDay = today
     }
+
+    /// Adds activity points for today (and counts today for the streak).
+    func addPoints(_ points: Int, now: Date = Date()) {
+        activity[Self.dayKey(now), default: 0] += points
+        markActiveToday(now: now)
+    }
+
+    func points(on date: Date) -> Int { activity[Self.dayKey(date)] ?? 0 }
 
     /// The streak shown today: it resets to 0 if the learner missed yesterday.
     func visibleDayStreak(now: Date = Date(), calendar: Calendar = .current) -> Int {
@@ -244,7 +260,7 @@ final class ProgressStore: ObservableObject {
 
     func resetProgress() {
         savedWords = []; mistakes = []; passedStages = []; knownWords = []; spokenWords = []
-        dayStreak = 0; bestSpeakStreak = 0; lastActiveDay = nil
+        dayStreak = 0; bestSpeakStreak = 0; lastActiveDay = nil; bestDayStreak = 0; activity = [:]
         reviewBox = [:]; reviewDue = [:]
         recentSearches = []; savedLookups = []
     }

@@ -122,6 +122,7 @@
 "lessons.start" = "Başlangıç · sıfırdan";
 "lessons.subtitle" = "Kısa dersler: kelimeler, diyalog, kural, alıştırma ve konuşma. Her biri 5–7 dakika.";
 "lessons.unit" = "DERS %ld";
+"level.a0" = "Sıfırdan başlangıç";
 "level.a1" = "Başlangıç";
 "level.a2" = "Temel";
 "level.b1" = "Orta";
@@ -235,12 +236,19 @@
 "practice.saved" = "Kaydettiğin kelimeler";
 "practice.stage" = "Seviye %ld";
 "practice.words" = "%ld kelime";
+"profile.activity" = "Son 7 gün";
+"profile.best" = "En iyi seri: %ld gün";
 "profile.character" = "Karakterini seç";
+"profile.goal" = "Günlük hedef: 20 puan. Her cevap, söylenen kelime ve ders puan kazandırır.";
+"profile.goalDone" = "Günlük hedefe ulaştın! 🎉";
 "profile.lessons" = "tamamlanan ders";
 "profile.levelLine" = "Seviye %@";
 "profile.name" = "Adın";
 "profile.namePlaceholder" = "Adın ne?";
 "profile.noStories" = "Derslerdeki yazıların burada görünecek.";
+"profile.path" = "Öğrenme yolum";
+"profile.pathLessons" = "%ld/%ld Başlangıç dersi bitti";
+"profile.pathWords" = "%ld/%ld kelime öğrenildi";
 "profile.stars" = "yıldız";
 "profile.stats" = "İlerlemem";
 "profile.stories" = "Hikâyelerim";

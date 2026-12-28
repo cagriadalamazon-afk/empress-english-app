@@ -63,6 +63,9 @@ struct ProfileView: View {
             ScrollView {
                 VStack(spacing: 18) {
                     card
+                    StreakSection()
+                    LearningPathSection()
+                    stats
                     VStack(alignment: .leading, spacing: 8) {
                         Text(language.t("profile.name")).font(.headline).foregroundStyle(Theme.cream)
                         TextField(language.t("profile.namePlaceholder"), text: $name)
@@ -87,7 +90,6 @@ struct ProfileView: View {
                         }
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    stats
                     storiesSection
                 }
                 .padding(20)
@@ -171,5 +173,158 @@ struct ProfileView: View {
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
+
+/// Streak, today's goal and the last 7 days of activity.
+private struct StreakSection: View {
+    @EnvironmentObject private var language: LanguageStore
+    @EnvironmentObject private var progress: ProgressStore
+
+    private var days: [Date] {
+        let today = Calendar.current.startOfDay(for: Date())
+        return (0..<7).reversed().compactMap { Calendar.current.date(byAdding: .day, value: -$0, to: today) }
+    }
+
+    var body: some View {
+        let streak = progress.visibleDayStreak()
+        let today = progress.points(on: Date())
+        let goal = ProgressStore.dailyGoal
+        let maxPoints = max(goal, days.map { progress.points(on: $0) }.max() ?? 0)
+        VStack(alignment: .leading, spacing: 16) {
+            HStack(spacing: 16) {
+                VStack(alignment: .leading, spacing: 2) {
+                    HStack(spacing: 6) {
+                        Text("🔥").font(.system(size: 40))
+                        Text("\(streak)").font(.system(size: 44, weight: .heavy)).foregroundStyle(Theme.amber)
+                    }
+                    Text(language.t("profile.streak")).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.cream)
+                    Text(language.t("profile.best", progress.bestDayStreak)).font(.caption).foregroundStyle(Theme.muted)
+                }
+                Spacer()
+                ZStack {
+                    Circle().stroke(Theme.surfaceHigh, lineWidth: 10)
+                    Circle().trim(from: 0, to: min(1, Double(today) / Double(goal)))
+                        .stroke(today >= goal ? Theme.good : Theme.amber, style: StrokeStyle(lineWidth: 10, lineCap: .round))
+                        .rotationEffect(.degrees(-90))
+                    VStack(spacing: 0) {
+                        Text("\(min(today, 999))").font(.title3.weight(.heavy)).foregroundStyle(Theme.cream)
+                        Text("/ \(goal)").font(.caption2.weight(.bold)).foregroundStyle(Theme.muted)
+                    }
+                }
+                .frame(width: 84, height: 84)
+            }
+            Text(today >= goal ? language.t("profile.goalDone") : language.t("profile.goal"))
+                .font(.footnote.weight(.semibold)).foregroundStyle(today >= goal ? Theme.good : Theme.muted)
+            Text(language.t("profile.activity")).font(.headline).foregroundStyle(Theme.cream)
+            HStack(alignment: .bottom, spacing: 8) {
+                ForEach(days, id: \.self) { day in
+                    let points = progress.points(on: day)
+                    VStack(spacing: 6) {
+                        Text(points > 0 ? "\(points)" : "").font(.caption2.weight(.bold)).foregroundStyle(Theme.muted)
+                        RoundedRectangle(cornerRadius: 6)
+                            .fill(points >= goal ? Theme.good : (points > 0 ? Theme.amber : Theme.surfaceHigh))
+                            .frame(height: max(8, 90 * CGFloat(points) / CGFloat(maxPoints)))
+                        Text(weekday(day)).font(.caption2.weight(.semibold))
+                            .foregroundStyle(Calendar.current.isDateInToday(day) ? Theme.amber : Theme.muted)
+                    }
+                    .frame(maxWidth: .infinity)
+                }
+            }
+            .frame(height: 130, alignment: .bottom)
+        }
+        .cardStyle()
+    }
+
+    private func weekday(_ date: Date) -> String {
+        let formatter = DateFormatter()
+        formatter.locale = language.current.locale
+        formatter.setLocalizedDateFormatFromTemplate("EEEEE")
+        return formatter.string(from: date)
+    }
+}
+
+/// The learning path: A0 → A1 → … → C2, with the current stop and how far the learner is in it.
+private struct LearningPathSection: View {
+    @EnvironmentObject private var language: LanguageStore
+    @EnvironmentObject private var progress: ProgressStore
+    @EnvironmentObject private var lessons: LessonStore
+
+    private enum StopState { case done, current, locked }
+
+    private struct Stop: Identifiable {
+        let id: String
+        let name: String
+        let state: StopState
+        let detail: String?
+        let share: Double
+    }
+
+    private var stops: [Stop] {
+        var list: [Stop] = []
+        let startLessons = Lesson.all.filter { $0.block == "A0" }
+        let startDone = startLessons.filter { lessons.stars[$0.id] != nil }.count
+        list.append(Stop(id: "A0", name: "A0", state: progress.isBeginner ? .current : .done,
+                         detail: progress.isBeginner ? language.t("profile.pathLessons", startDone, startLessons.count) : nil,
+                         share: startLessons.isEmpty ? 0 : Double(startDone) / Double(startLessons.count)))
+        for level in WordLevel.allCases {
+            let state: StopState
+            if progress.isBeginner { state = .locked }
+            else if level < progress.level { state = .done }
+            else if level == progress.level { state = .current }
+            else { state = .locked }
+            let total = WordBank.words(levels: level...level).count
+            let learned = progress.learnedCount(at: level)
+            list.append(Stop(id: level.rawValue, name: level.rawValue, state: state,
+                             detail: state == .current ? language.t("profile.pathWords", learned, total) : nil,
+                             share: total == 0 ? 0 : Double(learned) / Double(total)))
+        }
+        return list
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            Text(language.t("profile.path")).font(.headline).foregroundStyle(Theme.cream).padding(.bottom, 12)
+            ForEach(Array(stops.enumerated()), id: \.element.id) { index, stop in
+                HStack(alignment: .top, spacing: 14) {
+                    VStack(spacing: 0) {
+                        node(stop)
+                        if index < stops.count - 1 {
+                            Rectangle().fill(stop.state == .done ? Theme.amber : Theme.surfaceHigh)
+                                .frame(width: 4, height: stop.state == .current ? 44 : 22)
+                        }
+                    }
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("\(stop.name) · " + language.t("level.\(stop.id.lowercased())"))
+                            .font(.subheadline.weight(.bold))
+                            .foregroundStyle(stop.state == .locked ? Theme.muted : Theme.cream)
+                        if let detail = stop.detail {
+                            Text(detail).font(.caption.weight(.semibold)).foregroundStyle(Theme.amber)
+                            ProgressView(value: stop.share).tint(Theme.amber)
+                        }
+                    }
+                    .padding(.top, 10)
+                    Spacer(minLength: 0)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cardStyle()
+    }
+
+    private func node(_ stop: Stop) -> some View {
+        ZStack {
+            Circle().fill(stop.state == .done ? Theme.amber : (stop.state == .current ? Theme.magenta : Theme.surfaceHigh))
+            if stop.state == .done {
+                Image(systemName: "checkmark").font(.headline.weight(.heavy)).foregroundStyle(Theme.background)
+            } else if stop.state == .locked {
+                Image(systemName: "lock.fill").font(.caption).foregroundStyle(Theme.muted)
+            } else {
+                Text(stop.name).font(.caption.weight(.heavy)).foregroundStyle(Theme.cream)
+            }
+        }
+        .frame(width: 44, height: 44)
+        .overlay(Circle().stroke(stop.state == .current ? Theme.amber : .clear, lineWidth: 3))
     }
 }
