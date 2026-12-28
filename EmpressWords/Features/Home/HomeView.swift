@@ -60,20 +60,28 @@ struct HomeView: View {
                         .task(id: word.id) { await autoPlay(word) }
                     if isLocked(word) {
                         LockedCard(message: language.t("home.locked", word.lvl.rawValue))
-                    } else {
-                        HStack(spacing: 14) {
-                            arrow("chevron.left") { move(-1) }
-                            SayItPanel(word: word) { ok in
-                                if ok { advance(after: word) }
-                            }
-                            arrow("chevron.right") { move(1) }
-                        }
                     }
                 } else {
                     EmptyLevelNote()
                 }
             }
             .padding(20)
+        }
+        // Back / Say it / Next stay pinned above the tab bar, however long the card is.
+        .safeAreaInset(edge: .bottom) {
+            if let word = deck[safe: index], !isLocked(word) {
+                HStack(spacing: 14) {
+                    arrow("chevron.left") { move(-1) }
+                    SayItPanel(word: word) { ok in
+                        if ok { advance(after: word) }
+                    }
+                    arrow("chevron.right") { move(1) }
+                }
+                .padding(.horizontal, 20)
+                .padding(.top, 10)
+                .padding(.bottom, 6)
+                .background(.ultraThinMaterial)
+            }
         }
         .screenBackground()
         .navigationTitle(language.t("tab.home"))
