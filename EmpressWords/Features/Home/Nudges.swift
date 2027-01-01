@@ -17,7 +17,8 @@ struct ContinueLessonButton: View {
             Button { router.tab = .lessons } label: {
                 HStack(spacing: 12) {
                     Text(next.emoji).font(.title)
-                    Text(language.t("home.continueLesson", next.number, next.title.text(in: language.current)))
+                    Text(next.isReview ? next.title.text(in: language.current)
+                         : language.t("home.continueLesson", next.number, next.title.text(in: language.current)))
                         .multilineTextAlignment(.leading)
                     Spacer(minLength: 0)
                     Image(systemName: "play.fill")

@@ -336,3 +336,8 @@ LESSONS = [
  ],
 },
 ]
+
+import importlib.util as _u, pathlib as _p
+_s = _u.spec_from_file_location("review_a1", _p.Path(__file__).with_name("review_a1.py"))
+_r = _u.module_from_spec(_s); _s.loader.exec_module(_r)
+LESSONS.insert([l["id"] for l in LESSONS].index("a1-08") + 1, _r.REVIEW_2)

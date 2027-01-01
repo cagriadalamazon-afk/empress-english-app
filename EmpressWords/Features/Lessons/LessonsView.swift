@@ -54,7 +54,8 @@ struct LessonsView: View {
                 .frame(width: 58, height: 58)
                 .background(Theme.surfaceHigh, in: RoundedRectangle(cornerRadius: 16))
             VStack(alignment: .leading, spacing: 4) {
-                Text(language.t("lessons.unit", lesson.number)).font(.caption.weight(.heavy)).foregroundStyle(Theme.muted)
+                Text(lesson.isReview ? language.t("lessons.review") : language.t("lessons.unit", lesson.number))
+                    .font(.caption.weight(.heavy)).foregroundStyle(lesson.isReview ? Theme.amber : Theme.muted)
                 Text(lesson.title.text(in: language.current)).font(.headline).foregroundStyle(Theme.cream)
                     .multilineTextAlignment(.leading)
                 if let stars {
@@ -89,6 +90,8 @@ struct LessonFlowView: View {
 
     @EnvironmentObject private var store: SubscriptionStore
     @State private var step: Step = .words
+    /// Review tests skip straight to the practice tasks.
+    private var steps: [Step] { lesson.isReview ? [.tasks, .done] : Step.allCases }
     @State private var mistakes = 0
     @State private var runID = 0
     @State private var startPoints = 0
@@ -96,7 +99,7 @@ struct LessonFlowView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            ProgressView(value: Double(step.rawValue), total: Double(Step.allCases.count - 1))
+            ProgressView(value: Double(steps.firstIndex(of: step) ?? 0), total: Double(max(steps.count - 1, 1)))
                 .tint(Theme.amber).padding(.horizontal, 20).padding(.vertical, 10)
             Group {
                 switch step {
@@ -116,14 +119,18 @@ struct LessonFlowView: View {
         .screenBackground()
         .navigationTitle(lesson.title.text(in: language.current))
         .navigationBarTitleDisplayMode(.inline)
-        .onAppear { startPoints = progress.points(on: Date()) }
+        .onAppear {
+            startPoints = progress.points(on: Date())
+            if lesson.isReview, step == .words { step = .tasks }
+        }
         .onDisappear { voice.stop() }
         .sheet(isPresented: $showTrialOffer) { TrialOfferSheet() }
     }
 
     private func next() {
         voice.stop()
-        guard let following = Step(rawValue: step.rawValue + 1) else { return }
+        guard let i = steps.firstIndex(of: step), i + 1 < steps.count else { return }
+        let following = steps[i + 1]
         if following == .done {
             lessons.finish(lesson, stars: stars)
             // Finishing every A0 Start lesson moves a complete beginner on to A1.
@@ -189,7 +196,7 @@ struct LessonFlowView: View {
                     Button(language.t("lesson.again")) {
                         mistakes = 0
                         runID += 1
-                        step = .words
+                        step = steps[0]
                     }
                     .buttonStyle(SecondaryButtonStyle())
                 }

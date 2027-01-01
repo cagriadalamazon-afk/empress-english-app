@@ -39,7 +39,10 @@ def main():
         if lid in seen: sys.exit(f"duplicate lesson id {lid}")
         seen.add(lid)
         check_loc(lesson["title"], f"{lid} title")
-        check_loc(lesson["rule"], f"{lid} rule")
+        if not lesson.get("review"):
+            check_loc(lesson["rule"], f"{lid} rule")
+        elif len(lesson["tasks"]) < 8:
+            sys.exit(f"{lid}: a review needs at least 8 tasks")
         for w in lesson["words"]:
             if w not in words: sys.exit(f"{lid}: unknown word id {w}")
         for i, q in enumerate(lesson["check"]):

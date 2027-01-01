@@ -121,6 +121,7 @@
 "lesson.task.listen" = "Hör zu und wähle, was du hörst";
 "lesson.task.match" = "Verbinde jedes Wort mit seiner Bedeutung";
 "lesson.wrong" = "Nicht ganz – die richtige Antwort ist grün.";
+"lessons.review" = "WIEDERHOLUNGSTEST";
 "lessons.soon" = "Lektionen für dein Niveau kommen bald.";
 "lessons.start" = "Start · bei null";
 "lessons.subtitle" = "Kurze Lektionen: Wörter, Dialog, Regel, Übung und Sprechen. Je etwa 5–7 Minuten.";

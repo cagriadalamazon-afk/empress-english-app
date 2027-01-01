@@ -32,6 +32,9 @@ struct Lesson: Codable, Identifiable, Hashable {
     let emoji: String
     /// "A0" for the Start lessons of complete beginners; nil for the level itself.
     var block: String? = nil
+    /// A review test: practice tasks only, over the units before it.
+    var review: Bool? = nil
+    var isReview: Bool { review == true }
     let title: LocalizedText
     let words: [String]
     let dialogue: [Line]
@@ -49,7 +52,8 @@ struct Lesson: Codable, Identifiable, Hashable {
         guard let url = Bundle.main.url(forResource: "lessons", withExtension: "json"),
               let data = try? Data(contentsOf: url),
               let lessons = try? JSONDecoder().decode([Lesson].self, from: data) else { return [] }
-        return lessons.sorted { ($0.level, $0.number) < ($1.level, $1.number) }
+        // Keep the order of lessons.json inside a level (review tests sit between units).
+        return lessons.enumerated().sorted { ($0.element.level, $0.offset) < ($1.element.level, $1.offset) }.map(\.element)
     }()
 
     static func lessons(at level: WordLevel) -> [Lesson] { all.filter { $0.level == level } }
