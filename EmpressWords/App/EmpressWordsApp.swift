@@ -62,6 +62,7 @@ struct MainTabView: View {
     @EnvironmentObject private var language: LanguageStore
     @EnvironmentObject private var router: AppRouter
     @EnvironmentObject private var progress: ProgressStore
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         TabView(selection: $router.tab) {
@@ -81,6 +82,10 @@ struct MainTabView: View {
                 .tabItem { Label(language.t("tab.picture"), systemImage: "camera.fill") }
                 .tag(AppRouter.Tab.picture)
         }
+        .onChange(of: scenePhase) { _, phase in
+            // Leaving the app: queue the evening streak reminder for the right day.
+            if phase == .background { Task { await scheduleStreakReminder() } }
+        }
         .task {
             progress.markActiveToday()
             // Keep a week of daily-word reminders queued ahead.
@@ -89,5 +94,11 @@ struct MainTabView: View {
                                          language: language.current, title: language.t("reminder.title"))
             }
         }
+    }
+
+    private func scheduleStreakReminder() async {
+        let streak = progress.visibleDayStreak()
+        await Reminders.scheduleStreakReminder(streak: streak, activeToday: progress.isActiveToday,
+                                               title: "Empress Words", body: language.t("streak.reminder", streak))
     }
 }

@@ -83,6 +83,7 @@
 "dict.translate" = "Translate";
 "dict.translating" = "Translating…";
 "home.card" = "%ld of %ld";
+"home.continueLesson" = "Continue: Lesson %ld · %@";
 "home.locked" = "%@ words are part of Premium. Unlock them to see every card and practice speaking.";
 "home.next" = "Next word";
 "home.previous" = "Previous word";
@@ -92,6 +93,8 @@
 "lesson.again" = "Do the lesson again";
 "lesson.correct" = "Correct!";
 "lesson.done.mistakes" = "Mistakes in practice: %ld";
+"lesson.done.points" = "+%ld points";
+"lesson.done.streak" = "🔥 %ld days in a row";
 "lesson.done.title" = "Lesson complete!";
 "lesson.examples" = "Examples";
 "lesson.finish" = "Done";
@@ -198,6 +201,7 @@
 "paywall.unlock" = "Unlock Premium";
 "paywall.weekly" = "Weekly";
 "paywall.weeklySub" = "billed every week";
+"paywall.weeksFree" = "= %ld weeks free";
 "paywall.yearly" = "Yearly";
 "picture.cards" = "Picture cards";
 "picture.choosePhoto" = "Choose photo";
@@ -239,6 +243,8 @@
 "profile.activity" = "Last 7 days";
 "profile.best" = "Best streak: %ld days";
 "profile.character" = "Choose your character";
+"profile.freezeReady" = "❄️ Streak freeze: 1 missed day this week is OK";
+"profile.freezeUsed" = "❄️ Streak freeze used this week";
 "profile.goal" = "Daily goal: 20 points. Every answer, spoken word and lesson gives points.";
 "profile.goalDone" = "Daily goal reached! 🎉";
 "profile.lessons" = "lessons done";
@@ -308,7 +314,14 @@
 "speak.step3" = "Check";
 "speak.step3.sub" = "Did you say it right?";
 "speak.title" = "How many words can you say right in a row?";
+"starter.language" = "Choose your language";
+"starter.lesson" = "Finish your first lesson";
+"starter.level" = "Find your level: %@";
+"starter.profile" = "Add your name and character";
+"starter.title" = "Getting started: %ld/%ld";
+"starter.widget" = "Put the word of the day on your lock screen";
 "streak.days" = "%ld-day streak";
+"streak.reminder" = "🔥 Your %ld-day streak ends tonight! 2 minutes are enough to save it.";
 "tab.home" = "Home";
 "tab.lessons" = "Lessons";
 "tab.picture" = "Camera";

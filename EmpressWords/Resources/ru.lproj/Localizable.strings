@@ -83,6 +83,7 @@
 "dict.translate" = "Перевести";
 "dict.translating" = "Переводим…";
 "home.card" = "%ld из %ld";
+"home.continueLesson" = "Продолжить: урок %ld · %@";
 "home.locked" = "Слова уровня %@ входят в Premium. Открой их, чтобы видеть все карточки и тренировать произношение.";
 "home.next" = "Следующее слово";
 "home.previous" = "Предыдущее слово";
@@ -92,6 +93,8 @@
 "lesson.again" = "Пройти ещё раз";
 "lesson.correct" = "Верно!";
 "lesson.done.mistakes" = "Ошибок в практике: %ld";
+"lesson.done.points" = "+%ld очков";
+"lesson.done.streak" = "🔥 %ld дней подряд";
 "lesson.done.title" = "Урок пройден!";
 "lesson.examples" = "Примеры";
 "lesson.finish" = "Готово";
@@ -198,6 +201,7 @@
 "paywall.unlock" = "Открыть Premium";
 "paywall.weekly" = "Недельная";
 "paywall.weeklySub" = "оплата каждую неделю";
+"paywall.weeksFree" = "= %ld недель бесплатно";
 "paywall.yearly" = "Годовая";
 "picture.cards" = "Карточки";
 "picture.choosePhoto" = "Выбрать фото";
@@ -239,6 +243,8 @@
 "profile.activity" = "Последние 7 дней";
 "profile.best" = "Рекорд: %ld дней подряд";
 "profile.character" = "Выбери персонажа";
+"profile.freezeReady" = "❄️ Заморозка серии: на этой неделе можно пропустить 1 день";
+"profile.freezeUsed" = "❄️ Заморозка серии на этой неделе использована";
 "profile.goal" = "Цель дня: 20 очков. Очки дают ответы, сказанные слова и уроки.";
 "profile.goalDone" = "Цель дня выполнена! 🎉";
 "profile.lessons" = "уроков пройдено";
@@ -308,7 +314,14 @@
 "speak.step3" = "Проверь";
 "speak.step3.sub" = "Правильно ли ты сказал(а)?";
 "speak.title" = "Сколько слов подряд ты произнесёшь правильно?";
+"starter.language" = "Выбрать язык";
+"starter.lesson" = "Пройти первый урок";
+"starter.level" = "Узнать уровень: %@";
+"starter.profile" = "Добавить имя и персонажа";
+"starter.title" = "Начало: %ld/%ld";
+"starter.widget" = "Слово дня на экран блокировки";
 "streak.days" = "Серия: %ld дн.";
+"streak.reminder" = "🔥 Твоя серия %ld дней сгорит сегодня вечером! Хватит 2 минут, чтобы её спасти.";
 "tab.home" = "Главная";
 "tab.lessons" = "Уроки";
 "tab.picture" = "Камера";

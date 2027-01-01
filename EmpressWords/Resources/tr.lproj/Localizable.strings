@@ -83,6 +83,7 @@
 "dict.translate" = "Çevir";
 "dict.translating" = "Çevriliyor…";
 "home.card" = "%ld / %ld";
+"home.continueLesson" = "Devam et: Ders %ld · %@";
 "home.locked" = "%@ kelimeleri Premium'da. Tüm kartları görmek ve telaffuz çalışmak için kilidi aç.";
 "home.next" = "Sonraki kelime";
 "home.previous" = "Önceki kelime";
@@ -92,6 +93,8 @@
 "lesson.again" = "Dersi tekrar yap";
 "lesson.correct" = "Doğru!";
 "lesson.done.mistakes" = "Alıştırmadaki hata: %ld";
+"lesson.done.points" = "+%ld puan";
+"lesson.done.streak" = "🔥 %ld gün üst üste";
 "lesson.done.title" = "Ders tamamlandı!";
 "lesson.examples" = "Örnekler";
 "lesson.finish" = "Bitti";
@@ -198,6 +201,7 @@
 "paywall.unlock" = "Premium'u aç";
 "paywall.weekly" = "Haftalık";
 "paywall.weeklySub" = "her hafta ödenir";
+"paywall.weeksFree" = "= %ld hafta bedava";
 "paywall.yearly" = "Yıllık";
 "picture.cards" = "Resimli kartlar";
 "picture.choosePhoto" = "Fotoğraf seç";
@@ -239,6 +243,8 @@
 "profile.activity" = "Son 7 gün";
 "profile.best" = "En iyi seri: %ld gün";
 "profile.character" = "Karakterini seç";
+"profile.freezeReady" = "❄️ Seri dondurma: bu hafta 1 gün kaçırabilirsin";
+"profile.freezeUsed" = "❄️ Bu haftanın seri dondurması kullanıldı";
 "profile.goal" = "Günlük hedef: 20 puan. Her cevap, söylenen kelime ve ders puan kazandırır.";
 "profile.goalDone" = "Günlük hedefe ulaştın! 🎉";
 "profile.lessons" = "tamamlanan ders";
@@ -308,7 +314,14 @@
 "speak.step3" = "Kontrol et";
 "speak.step3.sub" = "Doğru söyledin mi?";
 "speak.title" = "Kaç kelimeyi art arda doğru telaffuz edebilirsin?";
+"starter.language" = "Dilini seç";
+"starter.lesson" = "İlk dersini bitir";
+"starter.level" = "Seviyeni bul: %@";
+"starter.profile" = "İsmini ve karakterini ekle";
+"starter.title" = "Başlangıç: %ld/%ld";
+"starter.widget" = "Günün kelimesini kilit ekranına ekle";
 "streak.days" = "%ld günlük seri";
+"streak.reminder" = "🔥 %ld günlük serin bu akşam sönecek! Kurtarmak için 2 dakika yeter.";
 "tab.home" = "Ana Sayfa";
 "tab.lessons" = "Dersler";
 "tab.picture" = "Kamera";

@@ -118,16 +118,23 @@ struct PaywallView: View {
                 if let yearly = store.yearly {
                     planCard(yearly, title: language.t("paywall.yearly"),
                              detail: language.t("paywall.perWeek", (yearly.price / 52).formatted(yearly.priceFormatStyle)),
-                             badge: language.t("paywall.best"))
+                             badge: language.t("paywall.best"), extra: weeksFree(yearly))
                 }
                 if let weekly = store.weekly {
-                    planCard(weekly, title: language.t("paywall.weekly"), detail: language.t("paywall.weeklySub"), badge: nil)
+                    planCard(weekly, title: language.t("paywall.weekly"), detail: language.t("paywall.weeklySub"), badge: nil, extra: nil)
                 }
             }
         }
     }
 
-    private func planCard(_ product: Product, title: String, detail: String, badge: String?) -> some View {
+    /// Real saving of the yearly plan against 52 weekly payments, said as free weeks ("= 30 weeks free").
+    private func weeksFree(_ yearly: Product) -> String? {
+        guard let weekly = store.weekly, weekly.price > 0 else { return nil }
+        let free = NSDecimalNumber(decimal: (weekly.price * 52 - yearly.price) / weekly.price).intValue
+        return free >= 2 ? language.t("paywall.weeksFree", free) : nil
+    }
+
+    private func planCard(_ product: Product, title: String, detail: String, badge: String?, extra: String?) -> some View {
         let isSelected = selected == product.id
         return Button { selected = product.id } label: {
             HStack {
@@ -137,6 +144,9 @@ struct PaywallView: View {
                             .padding(.horizontal, 10).padding(.vertical, 4).background(Theme.amber, in: Capsule())
                     }
                     Text(title).font(.title3.weight(.bold)).foregroundStyle(Theme.cream)
+                    if let extra {
+                        Text(extra).font(.subheadline.weight(.heavy)).foregroundStyle(Theme.good)
+                    }
                 }
                 Spacer()
                 VStack(alignment: .trailing, spacing: 4) {

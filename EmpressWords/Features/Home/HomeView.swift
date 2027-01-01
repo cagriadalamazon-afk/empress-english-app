@@ -7,6 +7,7 @@ struct HomeView: View {
     @EnvironmentObject private var store: SubscriptionStore
     @EnvironmentObject private var router: AppRouter
     @EnvironmentObject private var voice: Voice
+    @State private var showTrialOffer = false
 
     @State private var level: WordLevel = .a1
     /// "All levels": every level at once (Everyday English starts this way).
@@ -24,7 +25,8 @@ struct HomeView: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 18) {
-                WidgetTipCard()
+                ContinueLessonButton()
+                StarterChecklistCard()
                 LevelProgressCard()
                 TopicSelector(section: $section, category: $category, levels: levels, count: deck.count)
                     .onChange(of: section) { _, _ in
@@ -82,6 +84,15 @@ struct HomeView: View {
                 .padding(.top, 10)
                 .padding(.bottom, 6)
                 .background(.ultraThinMaterial)
+            }
+        }
+        .sheet(isPresented: $showTrialOffer) { TrialOfferSheet() }
+        .onAppear {
+            // Offer the trial once, after the learner has learned some words (value first).
+            if progress.knownWords.count >= 15, !store.isPremium(progress),
+               !UserDefaults.standard.bool(forKey: TrialOfferSheet.shownKey) {
+                UserDefaults.standard.set(true, forKey: TrialOfferSheet.shownKey)
+                showTrialOffer = true
             }
         }
         .screenBackground()

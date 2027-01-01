@@ -83,6 +83,7 @@
 "dict.translate" = "Übersetzen";
 "dict.translating" = "Wird übersetzt…";
 "home.card" = "%ld von %ld";
+"home.continueLesson" = "Weiter: Lektion %ld · %@";
 "home.locked" = "%@-Wörter gehören zu Premium. Schalte sie frei, um alle Karten zu sehen und zu üben.";
 "home.next" = "Nächstes Wort";
 "home.previous" = "Vorheriges Wort";
@@ -92,6 +93,8 @@
 "lesson.again" = "Lektion wiederholen";
 "lesson.correct" = "Richtig!";
 "lesson.done.mistakes" = "Fehler in der Übung: %ld";
+"lesson.done.points" = "+%ld Punkte";
+"lesson.done.streak" = "🔥 %ld Tage in Folge";
 "lesson.done.title" = "Lektion geschafft!";
 "lesson.examples" = "Beispiele";
 "lesson.finish" = "Fertig";
@@ -198,6 +201,7 @@
 "paywall.unlock" = "Premium freischalten";
 "paywall.weekly" = "Wöchentlich";
 "paywall.weeklySub" = "wöchentlich berechnet";
+"paywall.weeksFree" = "= %ld Wochen gratis";
 "paywall.yearly" = "Jährlich";
 "picture.cards" = "Bildkarten";
 "picture.choosePhoto" = "Foto wählen";
@@ -239,6 +243,8 @@
 "profile.activity" = "Letzte 7 Tage";
 "profile.best" = "Beste Serie: %ld Tage";
 "profile.character" = "Wähle deine Figur";
+"profile.freezeReady" = "❄️ Serienschutz: diese Woche darfst du 1 Tag auslassen";
+"profile.freezeUsed" = "❄️ Serienschutz diese Woche schon genutzt";
 "profile.goal" = "Tagesziel: 20 Punkte. Jede Antwort, jedes gesprochene Wort und jede Lektion bringt Punkte.";
 "profile.goalDone" = "Tagesziel erreicht! 🎉";
 "profile.lessons" = "Lektionen geschafft";
@@ -308,7 +314,14 @@
 "speak.step3" = "Prüfe";
 "speak.step3.sub" = "Hast du es richtig gesagt?";
 "speak.title" = "Wie viele Wörter schaffst du hintereinander richtig?";
+"starter.language" = "Sprache wählen";
+"starter.lesson" = "Erste Lektion abschließen";
+"starter.level" = "Niveau finden: %@";
+"starter.profile" = "Name und Figur hinzufügen";
+"starter.title" = "Erste Schritte: %ld/%ld";
+"starter.widget" = "Wort des Tages auf den Sperrbildschirm";
 "streak.days" = "%ld Tage in Folge";
+"streak.reminder" = "🔥 Deine %ld-Tage-Serie endet heute Abend! 2 Minuten reichen, um sie zu retten.";
 "tab.home" = "Start";
 "tab.lessons" = "Lektionen";
 "tab.picture" = "Kamera";

@@ -87,9 +87,12 @@ struct LessonFlowView: View {
     @Environment(\.dismiss) private var dismiss
     let lesson: Lesson
 
+    @EnvironmentObject private var store: SubscriptionStore
     @State private var step: Step = .words
     @State private var mistakes = 0
     @State private var runID = 0
+    @State private var startPoints = 0
+    @State private var showTrialOffer = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -113,7 +116,9 @@ struct LessonFlowView: View {
         .screenBackground()
         .navigationTitle(lesson.title.text(in: language.current))
         .navigationBarTitleDisplayMode(.inline)
+        .onAppear { startPoints = progress.points(on: Date()) }
         .onDisappear { voice.stop() }
+        .sheet(isPresented: $showTrialOffer) { TrialOfferSheet() }
     }
 
     private func next() {
@@ -128,11 +133,32 @@ struct LessonFlowView: View {
             }
             for word in lesson.lessonWords { progress.record(word, correct: true) }
             progress.addPoints(15)
+            celebrate()
         }
         withAnimation(.easeInOut(duration: 0.2)) { step = following }
     }
 
     private var stars: Int { mistakes == 0 ? 3 : (mistakes <= 2 ? 2 : 1) }
+
+    /// The best moment of the lesson: sound, then the trial offer (first lesson) or a reminder permission (second).
+    private func celebrate() {
+        Feedback.play(correct: true)
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(250))
+            Feedback.play(correct: true)
+            try? await Task.sleep(for: .seconds(2))
+            let defaults = UserDefaults.standard
+            if !store.isPremium(progress), !defaults.bool(forKey: TrialOfferSheet.shownKey) {
+                defaults.set(true, forKey: TrialOfferSheet.shownKey)
+                showTrialOffer = true
+            } else if lessons.stars.count >= 2, !defaults.bool(forKey: "ee.askedNotifications") {
+                defaults.set(true, forKey: "ee.askedNotifications")
+                if await Reminders.requestPermission() {
+                    progress.reminderOn = true
+                }
+            }
+        }
+    }
 
     private var doneView: some View {
         ScrollView {
@@ -141,6 +167,14 @@ struct LessonFlowView: View {
                 Text(language.t("lesson.done.title")).font(.title.weight(.heavy)).foregroundStyle(Theme.cream)
                 Text(String(repeating: "★", count: stars) + String(repeating: "☆", count: 3 - stars))
                     .font(.largeTitle).foregroundStyle(Theme.amber)
+                HStack(spacing: 12) {
+                    Text(language.t("lesson.done.points", max(0, progress.points(on: Date()) - startPoints)))
+                        .font(.headline).foregroundStyle(Theme.background)
+                        .padding(.horizontal, 14).padding(.vertical, 8).background(Theme.amber, in: Capsule())
+                    Text(language.t("lesson.done.streak", progress.visibleDayStreak()))
+                        .font(.headline).foregroundStyle(Theme.cream)
+                        .padding(.horizontal, 14).padding(.vertical, 8).background(Theme.surfaceHigh, in: Capsule())
+                }
                 Text(language.t("lesson.done.mistakes", mistakes)).foregroundStyle(Theme.muted)
                 if let story = lessons.stories[lesson.id] {
                     VStack(alignment: .leading, spacing: 8) {
@@ -162,6 +196,7 @@ struct LessonFlowView: View {
             }
             .padding(20)
         }
+        .overlay { ConfettiView() }
     }
 }
 

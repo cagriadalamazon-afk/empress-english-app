@@ -201,6 +201,8 @@ private struct StreakSection: View {
                     }
                     Text(language.t("profile.streak")).font(.subheadline.weight(.semibold)).foregroundStyle(Theme.cream)
                     Text(language.t("profile.best", progress.bestDayStreak)).font(.caption).foregroundStyle(Theme.muted)
+                    Text(progress.freezeAvailable ? language.t("profile.freezeReady") : language.t("profile.freezeUsed"))
+                        .font(.caption.weight(.semibold)).foregroundStyle(Theme.amber)
                 }
                 Spacer()
                 ZStack {

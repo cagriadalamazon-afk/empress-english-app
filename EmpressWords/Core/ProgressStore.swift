@@ -58,6 +58,11 @@ final class ProgressStore: ObservableObject {
     @Published private(set) var bestDayStreak: Int { didSet { defaults.set(bestDayStreak, forKey: "ee.bestDayStreak") } }
     /// Points earned per day ("yyyy-MM-dd"): answers, spoken words and finished lessons.
     @Published private(set) var activity: [String: Int] { didSet { defaults.set(activity, forKey: "ee.activity") } }
+    /// The week ("yyyy-ww") in which the weekly streak freeze was last used.
+    @Published private(set) var freezeWeek: String { didSet { defaults.set(freezeWeek, forKey: "ee.freezeWeek") } }
+    /// One missed day a week does not break the streak.
+    var freezeAvailable: Bool { freezeWeek != Self.weekKey(Date()) }
+    var isActiveToday: Bool { lastActiveDay == Self.dayKey(Date()) }
     /// Points for a full day (the daily goal ring).
     static let dailyGoal = 20
     @Published private(set) var bestSpeakStreak: Int { didSet { defaults.set(bestSpeakStreak, forKey: Key.bestSpeak) } }
@@ -96,6 +101,7 @@ final class ProgressStore: ObservableObject {
         dayStreak = defaults.integer(forKey: Key.dayStreak)
         bestDayStreak = defaults.integer(forKey: "ee.bestDayStreak")
         activity = defaults.dictionary(forKey: "ee.activity") as? [String: Int] ?? [:]
+        freezeWeek = defaults.string(forKey: "ee.freezeWeek") ?? ""
         bestSpeakStreak = defaults.integer(forKey: Key.bestSpeak)
         reminderOn = defaults.object(forKey: Key.reminderOn) as? Bool ?? false
         reminderHour = defaults.object(forKey: Key.reminderHour) as? Int ?? 20
@@ -229,6 +235,11 @@ final class ProgressStore: ObservableObject {
 
     // MARK: Daily streak
 
+    static func weekKey(_ date: Date, calendar: Calendar = .current) -> String {
+        let c = calendar.dateComponents([.yearForWeekOfYear, .weekOfYear], from: date)
+        return String(format: "%04d-%02d", c.yearForWeekOfYear ?? 0, c.weekOfYear ?? 0)
+    }
+
     static func dayKey(_ date: Date, calendar: Calendar = .current) -> String {
         let c = calendar.dateComponents([.year, .month, .day], from: date)
         return String(format: "%04d-%02d-%02d", c.year ?? 0, c.month ?? 0, c.day ?? 0)
@@ -238,7 +249,16 @@ final class ProgressStore: ObservableObject {
         let today = Self.dayKey(now, calendar: calendar)
         guard lastActiveDay != today else { return }
         let yesterday = calendar.date(byAdding: .day, value: -1, to: now).map { Self.dayKey($0, calendar: calendar) }
-        dayStreak = (lastActiveDay == yesterday) ? dayStreak + 1 : 1
+        let twoDaysAgo = calendar.date(byAdding: .day, value: -2, to: now).map { Self.dayKey($0, calendar: calendar) }
+        if lastActiveDay == yesterday {
+            dayStreak += 1
+        } else if lastActiveDay != nil, lastActiveDay == twoDaysAgo, freezeWeek != Self.weekKey(now, calendar: calendar) {
+            // One missed day: the weekly streak freeze keeps the streak alive.
+            freezeWeek = Self.weekKey(now, calendar: calendar)
+            dayStreak += 1
+        } else {
+            dayStreak = 1
+        }
         if dayStreak > bestDayStreak { bestDayStreak = dayStreak }
         lastActiveDay = today
     }
@@ -255,7 +275,10 @@ final class ProgressStore: ObservableObject {
     func visibleDayStreak(now: Date = Date(), calendar: Calendar = .current) -> Int {
         let today = Self.dayKey(now, calendar: calendar)
         let yesterday = calendar.date(byAdding: .day, value: -1, to: now).map { Self.dayKey($0, calendar: calendar) }
-        return (lastActiveDay == today || lastActiveDay == yesterday) ? dayStreak : 0
+        let twoDaysAgo = calendar.date(byAdding: .day, value: -2, to: now).map { Self.dayKey($0, calendar: calendar) }
+        if lastActiveDay == today || lastActiveDay == yesterday { return dayStreak }
+        if lastActiveDay != nil, lastActiveDay == twoDaysAgo, freezeWeek != Self.weekKey(now, calendar: calendar) { return dayStreak }
+        return 0
     }
 
     func resetProgress() {

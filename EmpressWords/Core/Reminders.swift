@@ -37,6 +37,25 @@ enum Reminders {
         center.removePendingNotificationRequests(withIdentifiers: pending.map(\.identifier).filter { $0.hasPrefix(prefix) })
     }
 
+    /// Evening reminder when the streak would be lost: today if the learner hasn't studied yet, else tomorrow.
+    static func scheduleStreakReminder(streak: Int, activeToday: Bool, title: String, body: String, now: Date = Date()) async {
+        let center = UNUserNotificationCenter.current()
+        center.removePendingNotificationRequests(withIdentifiers: ["ee.streak"])
+        let settings = await center.notificationSettings()
+        guard settings.authorizationStatus == .authorized, streak > 0 else { return }
+        let calendar = Calendar.current
+        let day = activeToday ? (calendar.date(byAdding: .day, value: 1, to: now) ?? now) : now
+        guard var fire = calendar.date(bySettingHour: 20, minute: 0, second: 0, of: day) else { return }
+        if fire <= now { fire = calendar.date(byAdding: .day, value: 1, to: fire) ?? fire }
+        let content = UNMutableNotificationContent()
+        content.title = title
+        content.body = body
+        content.sound = .default
+        let parts = calendar.dateComponents([.year, .month, .day, .hour, .minute], from: fire)
+        try? await center.add(UNNotificationRequest(identifier: "ee.streak", content: content,
+                                                    trigger: UNCalendarNotificationTrigger(dateMatching: parts, repeats: false)))
+    }
+
     /// Reminder two days before a free trial ends, as promised on the paywall.
     static func scheduleTrialReminder(trialDays: Int, title: String, body: String) async {
         guard trialDays > 2 else { return }

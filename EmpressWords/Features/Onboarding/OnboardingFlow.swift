@@ -47,12 +47,8 @@ struct OnboardingFlow: View {
                     PlacementResultView(engine: finished) { step = .counter }
                 }
             case .counter:
-                WordCounterView {
-                    Task {
-                        trialDays = await store.trialDays()
-                        step = trialDays == nil ? .paywall : .trial
-                    }
-                }
+                // No paywall here: the learner tries the app first; the trial is offered after the first lesson.
+                WordCounterView { finish() }
             case .trial:
                 TrialIntroView(days: trialDays ?? 7) { step = .paywall }
             case .paywall:

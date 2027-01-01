@@ -83,6 +83,7 @@
 "dict.translate" = "Traducir";
 "dict.translating" = "Traduciendo…";
 "home.card" = "%ld de %ld";
+"home.continueLesson" = "Continuar: lección %ld · %@";
 "home.locked" = "Las palabras %@ son parte de Premium. Desbloquéalas para ver todas las tarjetas y practicar.";
 "home.next" = "Siguiente palabra";
 "home.previous" = "Palabra anterior";
@@ -92,6 +93,8 @@
 "lesson.again" = "Repetir la lección";
 "lesson.correct" = "¡Correcto!";
 "lesson.done.mistakes" = "Errores en la práctica: %ld";
+"lesson.done.points" = "+%ld puntos";
+"lesson.done.streak" = "🔥 %ld días seguidos";
 "lesson.done.title" = "¡Lección completada!";
 "lesson.examples" = "Ejemplos";
 "lesson.finish" = "Terminar";
@@ -198,6 +201,7 @@
 "paywall.unlock" = "Desbloquear Premium";
 "paywall.weekly" = "Semanal";
 "paywall.weeklySub" = "se cobra cada semana";
+"paywall.weeksFree" = "= %ld semanas gratis";
 "paywall.yearly" = "Anual";
 "picture.cards" = "Tarjetas";
 "picture.choosePhoto" = "Elegir foto";
@@ -239,6 +243,8 @@
 "profile.activity" = "Últimos 7 días";
 "profile.best" = "Mejor racha: %ld días";
 "profile.character" = "Elige tu personaje";
+"profile.freezeReady" = "❄️ Protector de racha: esta semana puedes saltarte 1 día";
+"profile.freezeUsed" = "❄️ Protector de racha usado esta semana";
 "profile.goal" = "Meta diaria: 20 puntos. Cada respuesta, palabra dicha y lección suma puntos.";
 "profile.goalDone" = "¡Meta diaria cumplida! 🎉";
 "profile.lessons" = "lecciones hechas";
@@ -308,7 +314,14 @@
 "speak.step3" = "Comprueba";
 "speak.step3.sub" = "¿Lo dijiste bien?";
 "speak.title" = "¿Cuántas palabras puedes pronunciar bien seguidas?";
+"starter.language" = "Elige tu idioma";
+"starter.lesson" = "Termina tu primera lección";
+"starter.level" = "Encuentra tu nivel: %@";
+"starter.profile" = "Añade tu nombre y personaje";
+"starter.title" = "Primeros pasos: %ld/%ld";
+"starter.widget" = "Pon la palabra del día en tu pantalla de bloqueo";
 "streak.days" = "Racha de %ld días";
+"streak.reminder" = "🔥 ¡Tu racha de %ld días se acaba esta noche! Bastan 2 minutos para salvarla.";
 "tab.home" = "Inicio";
 "tab.lessons" = "Lecciones";
 "tab.picture" = "Cámara";
