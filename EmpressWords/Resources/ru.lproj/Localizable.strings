@@ -98,6 +98,7 @@
 "lesson.done.title" = "Урок пройден!";
 "lesson.examples" = "Примеры";
 "lesson.finish" = "Готово";
+"lesson.levelUp" = "🎓 Уровень пройден! Открыты новые уроки: %@";
 "lesson.myStory" = "Мой рассказ";
 "lesson.next" = "Дальше";
 "lesson.playDialogue" = "Слушать диалог";

@@ -98,6 +98,7 @@
 "lesson.done.title" = "Ders tamamlandı!";
 "lesson.examples" = "Örnekler";
 "lesson.finish" = "Bitti";
+"lesson.levelUp" = "🎓 Bu seviyeyi bitirdin! Yeni dersler açıldı: %@";
 "lesson.myStory" = "Benim hikâyem";
 "lesson.next" = "İleri";
 "lesson.playDialogue" = "Diyaloğu oynat";

@@ -96,6 +96,7 @@ struct LessonFlowView: View {
     @State private var runID = 0
     @State private var startPoints = 0
     @State private var showTrialOffer = false
+    @State private var newLevel: WordLevel?
 
     var body: some View {
         VStack(spacing: 0) {
@@ -137,6 +138,13 @@ struct LessonFlowView: View {
             if lesson.block == "A0", progress.isBeginner,
                Lesson.all.filter({ $0.block == "A0" }).allSatisfy({ lessons.stars[$0.id] != nil }) {
                 progress.isBeginner = false
+            }
+            // Finishing every lesson of your level (A1, A2 …) moves you on to the next level's lessons.
+            let levelLessons = Lesson.lessons(at: lesson.level).filter { $0.block == nil }
+            if !progress.isBeginner, progress.level == lesson.level, !levelLessons.isEmpty,
+               levelLessons.allSatisfy({ lessons.stars[$0.id] != nil }), let next = lesson.level.next {
+                progress.level = next
+                newLevel = next
             }
             for word in lesson.lessonWords { progress.record(word, correct: true) }
             progress.addPoints(15)
@@ -183,6 +191,10 @@ struct LessonFlowView: View {
                         .padding(.horizontal, 14).padding(.vertical, 8).background(Theme.surfaceHigh, in: Capsule())
                 }
                 Text(language.t("lesson.done.mistakes", mistakes)).foregroundStyle(Theme.muted)
+                if let newLevel {
+                    Text(language.t("lesson.levelUp", newLevel.rawValue))
+                        .font(.title3.weight(.heavy)).foregroundStyle(Theme.amber).multilineTextAlignment(.center)
+                }
                 if let story = lessons.stories[lesson.id] {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(language.t("lesson.myStory")).font(.headline).foregroundStyle(Theme.amber)

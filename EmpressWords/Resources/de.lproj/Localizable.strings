@@ -98,6 +98,7 @@
 "lesson.done.title" = "Lektion geschafft!";
 "lesson.examples" = "Beispiele";
 "lesson.finish" = "Fertig";
+"lesson.levelUp" = "🎓 Level geschafft! Neue Lektionen: %@";
 "lesson.myStory" = "Mein Text";
 "lesson.next" = "Weiter";
 "lesson.playDialogue" = "Dialog abspielen";
