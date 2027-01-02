@@ -26,6 +26,57 @@ def check_loc(value, where):
         sys.exit(f"{where}: needs text in {', '.join(LANGS)}")
 
 
+# Words a learner can read without having met them in a lesson.
+BASE = set("""a an the and or but so because to of for with from at in on by up out about than then too very not no yes
+i you he she it we they me him her us them my your his its our their this that these those here there what who where when
+why how which whose be am is are was were been being have has had got do does did done can could will would should must
+let lets oh ok okay well just also only all some any many much more most one two three four five six seven eight nine ten
+eleven twelve fifteen twenty thirty forty fifty eighty hundred first last next again really now look wow great mr mrs ms s m re
+ve ll d t""".split())
+NAMES = {"tom", "anna", "kate", "sam", "leo", "mia", "zoe", "max", "baker", "smith", "elif", "brazil", "canada", "turkey",
+         "istanbul", "antalya", "london", "mexico", "italy", "rome", "japan", "china", "spanish", "english"}
+
+
+def tokens(text):
+    import re
+    text = text.lower().replace("’", "'")
+    text = text.replace("won't", "will not").replace("can't", "can not")
+    text = re.sub(r"n't\b", " not", text)
+    text = re.sub(r"'(s|m|re|ve|ll|d)\b", " ", text)
+    return re.findall(r"[a-z]+", text)
+
+
+def known(token, vocab):
+    if token in vocab or len(token) == 1: return True
+    for cut, add in (("ies", "y"), ("es", ""), ("s", ""), ("ing", ""), ("ing", "e"), ("ed", ""), ("ed", "e"), ("d", ""),
+                     ("ren", ""), ("er", ""), ("est", ""), ("ier", "y"), ("iest", "y")):
+        if token.endswith(cut) and token[: len(token) - len(cut)] + add in vocab: return True
+    if len(token) > 3 and token[-1] == token[-2] == token[-1]:
+        pass
+    # doubled consonant: running, stopped, sitting
+    for cut in ("ing", "ed"):
+        if token.endswith(cut) and len(token) > 5 and token[-len(cut) - 1] == token[-len(cut) - 2] and token[: -len(cut) - 1] in vocab:
+            return True
+    return False
+
+
+def check_vocabulary(lessons, words):
+    """A1 lessons from number 5 may use only words from earlier lessons (plus BASE). A few new ones per lesson are allowed."""
+    vocab = set(BASE) | NAMES
+    for lesson in lessons:
+        for w in lesson["words"]:
+            vocab.update(tokens(words[w]["w"]))
+        vocab.update(lesson.get("extra_words", []))
+        if lesson["level"] != "A1" or lesson.get("review") or lesson["number"] < 5 or lesson.get("block"):
+            continue
+        texts = [l["text"] for l in lesson["dialogue"]] + [e for c in lesson.get("cards", []) for e in c["examples"]]
+        unknown = sorted({t for x in texts for t in tokens(x) if not known(t, vocab)})
+        if unknown: print(f"  new in {lesson['id']}: {', '.join(unknown)}")
+        if len(unknown) > 3:
+            sys.exit(f"{lesson['id']}: too many words the learner hasn't met yet: {', '.join(unknown)}")
+        vocab.update(unknown)
+
+
 def main():
     words = load_words()
     lessons = []
@@ -40,7 +91,15 @@ def main():
         if lid in seen: sys.exit(f"duplicate lesson id {lid}")
         seen.add(lid)
         check_loc(lesson["title"], f"{lid} title")
-        if not lesson.get("review"):
+        if lesson.get("cards"):
+            for ci, card in enumerate(lesson["cards"]):
+                check_loc(card["rule"], f"{lid} card {ci}")
+                if not card.get("examples"): sys.exit(f"{lid} card {ci}: needs examples")
+                q = card.get("quiz")
+                if q:
+                    if "___" not in q["prompt"]: sys.exit(f"{lid} card {ci}: quiz needs ___")
+                    if not 0 <= q["answer"] < len(q["options"]): sys.exit(f"{lid} card {ci}: bad quiz answer")
+        elif not lesson.get("review"):
             check_loc(lesson["rule"], f"{lid} rule")
         elif len(lesson["tasks"]) < 8:
             sys.exit(f"{lid}: a review needs at least 8 tasks")
@@ -82,7 +141,16 @@ def main():
         for ex in lesson["examples"]:
             if ex in tr: lesson["exampleTranslations"].append(tr[ex])
             else: missing.append(ex)
-    if missing: sys.exit("No translation for:\n" + "\n".join(missing))
+        for card in lesson.get("cards", []):
+            card["exampleTranslations"] = []
+            for ex in card["examples"]:
+                if ex in tr: card["exampleTranslations"].append(tr[ex])
+                else: missing.append(ex)
+    check_vocabulary(lessons, words)
+    if missing:
+        seen_missing = list(dict.fromkeys(missing))
+        Path("/tmp/missing_translations.txt").write_text("\n".join(seen_missing))
+        sys.exit(f"No translation for {len(seen_missing)} sentences:\n" + "\n".join(seen_missing))
     out = ROOT / "EmpressWords/Resources/Content/lessons.json"
     out.write_text(json.dumps(lessons, ensure_ascii=False, indent=1))
     print(f"OK: {len(lessons)} lessons")

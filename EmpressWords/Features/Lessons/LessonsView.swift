@@ -363,7 +363,61 @@ private struct LessonRuleStep: View {
     let lesson: Lesson
     let next: () -> Void
 
+    @State private var cardIndex = 0
+    @State private var picked: Int?
+    @State private var solved = false
+
     var body: some View {
+        if let cards = lesson.cards, !cards.isEmpty {
+            cardsView(cards)
+        } else {
+            singleRule
+        }
+    }
+
+    // One small card at a time: rule, examples, a quick question that must be answered right.
+    private func cardsView(_ cards: [Lesson.Card]) -> some View {
+        let card = cards[min(cardIndex, cards.count - 1)]
+        let canGo = card.quiz == nil || solved
+        return StepScaffold(title: language.t("lesson.step.rule") + "  \(cardIndex + 1)/\(cards.count)",
+                            button: canGo ? language.t("lesson.next") : nil) {
+            if cardIndex + 1 < cards.count {
+                withAnimation { cardIndex += 1 }
+                picked = nil
+                solved = false
+            } else {
+                next()
+            }
+        } content: {
+            RichText(card.rule.text(in: language.current))
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .cardStyle()
+            if let table = card.table, !table.isEmpty { RuleTable(rows: table) }
+            ForEach(Array(card.examples.enumerated()), id: \.offset) { i, example in
+                ExampleRow(text: example, translation: card.exampleTranslations.flatMap { $0.indices.contains(i) ? $0[i] : nil })
+            }
+            if let quiz = card.quiz, let options = quiz.options, let answer = quiz.answer {
+                Text(language.t("lesson.quickCheck")).font(.headline).foregroundStyle(Theme.amber).padding(.top, 6)
+                Text((quiz.prompt ?? "").replacingOccurrences(of: "___", with: picked.map { options[$0] } ?? "___"))
+                    .font(.title3.weight(.bold)).foregroundStyle(Theme.cream)
+                OptionButtons(options: options, answer: answer, picked: Binding(get: { picked }, set: { value in
+                    picked = value
+                    guard let value else { return }
+                    let ok = value == answer
+                    Feedback.play(correct: ok)
+                    if ok {
+                        solved = true
+                    } else {
+                        // Show the mistake for a moment, then let the learner try again.
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) { if !solved { picked = nil } }
+                    }
+                }))
+                .id("\(cardIndex)-quiz")
+            }
+        }
+    }
+
+    private var singleRule: some View {
         StepScaffold(title: language.t("lesson.step.rule"), button: language.t("lesson.next"), action: next) {
             RichText(lesson.rule.text(in: language.current))
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -401,6 +455,47 @@ private struct LessonRuleStep: View {
                 .background(Theme.surface, in: RoundedRectangle(cornerRadius: 14))
             }
         }
+    }
+}
+
+private struct RuleTable: View {
+    let rows: [[String]]
+    var body: some View {
+        VStack(spacing: 0) {
+            ForEach(Array(rows.enumerated()), id: \.offset) { row, cells in
+                HStack(spacing: 8) {
+                    ForEach(Array(cells.enumerated()), id: \.offset) { column, cell in
+                        Text(cell)
+                            .font(column == 0 ? .subheadline.weight(.semibold) : .subheadline)
+                            .foregroundStyle(column == 0 ? Theme.muted : Theme.cream)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                }
+                .padding(.vertical, 10).padding(.horizontal, 12)
+                .background(row % 2 == 0 ? Theme.surface : Theme.surfaceHigh)
+            }
+        }
+        .clipShape(RoundedRectangle(cornerRadius: 16))
+    }
+}
+
+private struct ExampleRow: View {
+    @EnvironmentObject private var language: LanguageStore
+    let text: String
+    let translation: LocalizedText?
+    var body: some View {
+        HStack {
+            VStack(alignment: .leading, spacing: 3) {
+                Text(text).foregroundStyle(Theme.cream)
+                if language.current.hasMeanings, let translation {
+                    Text(translation.text(in: language.current)).font(.footnote).foregroundStyle(Theme.muted)
+                }
+            }
+            Spacer()
+            ListenButtons(text: text)
+        }
+        .padding(12)
+        .background(Theme.surface, in: RoundedRectangle(cornerRadius: 14))
     }
 }
 

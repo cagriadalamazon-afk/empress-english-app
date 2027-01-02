@@ -19,6 +19,14 @@ struct Lesson: Codable, Identifiable, Hashable {
     }
     struct Check: Codable, Hashable { let q: LocalizedText; let options: [String]; let answer: Int }
     struct Turn: Codable, Hashable { let who: String; let say: String; let hint: String; let keys: [String] }
+    struct Card: Codable, Hashable {
+        let rule: LocalizedText
+        var table: [[String]]? = nil
+        let examples: [String]
+        var exampleTranslations: [LocalizedText]? = nil
+        /// A gap sentence ("___") with options; the right option is `answer`.
+        var quiz: Exercise? = nil
+    }
     struct Frame: Codable, Hashable { let text: String; var placeholder: String? = nil }
     struct Exercise: Codable, Hashable {
         let kind: String
@@ -45,6 +53,8 @@ struct Lesson: Codable, Identifiable, Hashable {
     let dialogue: [Line]
     let check: [Check]
     let rule: LocalizedText
+    /// Small rule cards shown one by one: one idea, a few examples and a quick question each.
+    var cards: [Card]? = nil
     let table: [[String]]
     let examples: [String]
     /// Translations of `examples`, in the same order.
