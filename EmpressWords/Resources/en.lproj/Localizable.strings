@@ -91,6 +91,7 @@
 "home.saved" = "Saved";
 "home.wordOfHour" = "Word of the hour";
 "lesson.again" = "Do the lesson again";
+"lesson.build.tryAgain" = "Not quite – try again.";
 "lesson.correct" = "Correct!";
 "lesson.done.mistakes" = "Mistakes in practice: %ld";
 "lesson.done.points" = "+%ld points";
@@ -98,7 +99,9 @@
 "lesson.done.title" = "Lesson complete!";
 "lesson.examples" = "Examples";
 "lesson.finish" = "Done";
+"lesson.hint" = "Hint: %@";
 "lesson.levelUp" = "🎓 You finished this level! New lessons unlocked: %@";
+"lesson.mistakes.title" = "Your mistakes – the right answers";
 "lesson.myStory" = "My story";
 "lesson.next" = "Next";
 "lesson.playDialogue" = "Play the dialogue";
@@ -122,6 +125,7 @@
 "lesson.task.listen" = "Listen and choose what you hear";
 "lesson.task.match" = "Match each word with its meaning";
 "lesson.wrong" = "Not quite – the right answer is in green.";
+"lesson.yourAnswer" = "Your answer: %@";
 "lessons.review" = "REVIEW TEST";
 "lessons.soon" = "Lessons for your level are coming soon.";
 "lessons.start" = "Start · from zero";

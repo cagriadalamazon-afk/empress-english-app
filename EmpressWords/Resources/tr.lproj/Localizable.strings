@@ -91,6 +91,7 @@
 "home.saved" = "Kaydedildi";
 "home.wordOfHour" = "Saatin kelimesi";
 "lesson.again" = "Dersi tekrar yap";
+"lesson.build.tryAgain" = "Tam değil – tekrar dene.";
 "lesson.correct" = "Doğru!";
 "lesson.done.mistakes" = "Alıştırmadaki hata: %ld";
 "lesson.done.points" = "+%ld puan";
@@ -98,7 +99,9 @@
 "lesson.done.title" = "Ders tamamlandı!";
 "lesson.examples" = "Örnekler";
 "lesson.finish" = "Bitti";
+"lesson.hint" = "İpucu: %@";
 "lesson.levelUp" = "🎓 Bu seviyeyi bitirdin! Yeni dersler açıldı: %@";
+"lesson.mistakes.title" = "Hataların – doğru cevaplar";
 "lesson.myStory" = "Benim hikâyem";
 "lesson.next" = "İleri";
 "lesson.playDialogue" = "Diyaloğu oynat";
@@ -122,6 +125,7 @@
 "lesson.task.listen" = "Dinle ve duyduğunu seç";
 "lesson.task.match" = "Her kelimeyi anlamıyla eşleştir";
 "lesson.wrong" = "Tam değil – doğru cevap yeşil.";
+"lesson.yourAnswer" = "Senin cevabın: %@";
 "lessons.review" = "TEKRAR TESTİ";
 "lessons.soon" = "Seviyene uygun dersler yakında geliyor.";
 "lessons.start" = "Başlangıç · sıfırdan";

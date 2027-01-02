@@ -91,6 +91,7 @@
 "home.saved" = "Сохранено";
 "home.wordOfHour" = "Слово часа";
 "lesson.again" = "Пройти ещё раз";
+"lesson.build.tryAgain" = "Не совсем – попробуй ещё раз.";
 "lesson.correct" = "Верно!";
 "lesson.done.mistakes" = "Ошибок в практике: %ld";
 "lesson.done.points" = "+%ld очков";
@@ -98,7 +99,9 @@
 "lesson.done.title" = "Урок пройден!";
 "lesson.examples" = "Примеры";
 "lesson.finish" = "Готово";
+"lesson.hint" = "Подсказка: %@";
 "lesson.levelUp" = "🎓 Уровень пройден! Открыты новые уроки: %@";
+"lesson.mistakes.title" = "Твои ошибки – правильные ответы";
 "lesson.myStory" = "Мой рассказ";
 "lesson.next" = "Дальше";
 "lesson.playDialogue" = "Слушать диалог";
@@ -122,6 +125,7 @@
 "lesson.task.listen" = "Послушай и выбери, что услышал";
 "lesson.task.match" = "Соедини каждое слово с переводом";
 "lesson.wrong" = "Не совсем – правильный ответ зелёным.";
+"lesson.yourAnswer" = "Твой ответ: %@";
 "lessons.review" = "ПОВТОРЕНИЕ";
 "lessons.soon" = "Уроки для твоего уровня скоро появятся.";
 "lessons.start" = "Старт · с нуля";

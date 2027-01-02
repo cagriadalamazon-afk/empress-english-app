@@ -91,6 +91,7 @@
 "home.saved" = "Збережено";
 "home.wordOfHour" = "Слово години";
 "lesson.again" = "Пройти ще раз";
+"lesson.build.tryAgain" = "Не зовсім – спробуй ще раз.";
 "lesson.correct" = "Правильно!";
 "lesson.done.mistakes" = "Помилок у практиці: %ld";
 "lesson.done.points" = "+%ld балів";
@@ -98,7 +99,9 @@
 "lesson.done.title" = "Урок пройдено!";
 "lesson.examples" = "Приклади";
 "lesson.finish" = "Готово";
+"lesson.hint" = "Підказка: %@";
 "lesson.levelUp" = "🎓 Рівень пройдено! Відкрито нові уроки: %@";
+"lesson.mistakes.title" = "Твої помилки – правильні відповіді";
 "lesson.myStory" = "Моя розповідь";
 "lesson.next" = "Далі";
 "lesson.playDialogue" = "Слухати діалог";
@@ -122,6 +125,7 @@
 "lesson.task.listen" = "Послухай і обери, що почув";
 "lesson.task.match" = "З'єднай кожне слово з перекладом";
 "lesson.wrong" = "Не зовсім – правильна відповідь зеленим.";
+"lesson.yourAnswer" = "Твоя відповідь: %@";
 "lessons.review" = "ПОВТОРЕННЯ";
 "lessons.soon" = "Уроки для твого рівня скоро з'являться.";
 "lessons.start" = "Старт · з нуля";

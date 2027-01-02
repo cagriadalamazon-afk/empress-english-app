@@ -4,6 +4,7 @@
 Each lesson file defines LESSONS = [...]. Localized texts are dicts with the keys
 en, tr, es, pt, de, ru, uk. Run from the repo root: python3 scripts/lessons/build_lessons.py
 """
+from pathlib import Path
 import importlib.util, json, pathlib, sys
 
 HERE = pathlib.Path(__file__).parent
@@ -63,6 +64,25 @@ def main():
                     if w not in words: sys.exit(f"{lid} task {i}: unknown word id {w}")
         for i, turn in enumerate(lesson["roleplay"]):
             if not turn["keys"]: sys.exit(f"{lid} roleplay {i}: needs keys")
+    # Translations of dialogue lines and examples: translations_*.psv, en|tr|es|pt|de|ru|uk
+    langs = ["en", "tr", "es", "pt", "de", "ru", "uk"]
+    tr = {}
+    for f in sorted(Path(__file__).parent.glob("translations_*.psv")):
+        for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip(): continue
+            parts = line.split("|")
+            if len(parts) != 7 or not all(x.strip() for x in parts): sys.exit(f"{f.name}:{n}: needs 7 fields")
+            tr[parts[0]] = dict(zip(langs, parts))
+    missing = []
+    for lesson in lessons:
+        for line in lesson["dialogue"]:
+            if line["text"] in tr: line["t"] = tr[line["text"]]
+            else: missing.append(line["text"])
+        lesson["exampleTranslations"] = []
+        for ex in lesson["examples"]:
+            if ex in tr: lesson["exampleTranslations"].append(tr[ex])
+            else: missing.append(ex)
+    if missing: sys.exit("No translation for:\n" + "\n".join(missing))
     out = ROOT / "EmpressWords/Resources/Content/lessons.json"
     out.write_text(json.dumps(lessons, ensure_ascii=False, indent=1))
     print(f"OK: {len(lessons)} lessons")

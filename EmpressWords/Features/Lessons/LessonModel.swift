@@ -11,7 +11,12 @@ extension Dictionary where Key == String, Value == String {
 
 /// One mini lesson (unit) built from lessons.json.
 struct Lesson: Codable, Identifiable, Hashable {
-    struct Line: Codable, Hashable { let who: String; let text: String }
+    struct Line: Codable, Hashable {
+        let who: String
+        let text: String
+        /// Translation of the line into the app languages.
+        var t: LocalizedText? = nil
+    }
     struct Check: Codable, Hashable { let q: LocalizedText; let options: [String]; let answer: Int }
     struct Turn: Codable, Hashable { let who: String; let say: String; let hint: String; let keys: [String] }
     struct Frame: Codable, Hashable { let text: String; var placeholder: String? = nil }
@@ -42,6 +47,8 @@ struct Lesson: Codable, Identifiable, Hashable {
     let rule: LocalizedText
     let table: [[String]]
     let examples: [String]
+    /// Translations of `examples`, in the same order.
+    var exampleTranslations: [LocalizedText]? = nil
     let tasks: [Exercise]
     let roleplay: [Turn]
     let story: [Frame]
@@ -91,4 +98,34 @@ final class LessonStore: ObservableObject {
         guard let index = list.firstIndex(of: lesson), index > 0 else { return true }
         return stars[list[index - 1].id] != nil
     }
+}
+
+
+/// A task the learner got wrong, shown again at the end of the lesson.
+struct LessonMistake: Identifiable {
+    let id = UUID()
+    let task: Lesson.Exercise
+    let given: String
+
+    /// The right answer as a full sentence.
+    var correctText: String {
+        switch task.kind {
+        case "choose":
+            let options = task.options ?? []
+            let right = task.answer.flatMap { options.indices.contains($0) ? options[$0] : nil } ?? ""
+            return (task.prompt ?? "").replacingOccurrences(of: "___", with: right)
+        case "listen", "build":
+            return task.sentence ?? ""
+        case "fix":
+            var parts = (task.sentence ?? "").split(separator: " ").map(String.init)
+            if let wrong = task.wrong, parts.indices.contains(wrong), let fix = task.fix { parts[wrong] = fix }
+            return parts.joined(separator: " ")
+        case "match":
+            return (task.words ?? []).compactMap { WordBank.word(id: $0)?.w }.joined(separator: " · ")
+        default:
+            return ""
+        }
+    }
+
+    var canListen: Bool { task.kind != "match" }
 }

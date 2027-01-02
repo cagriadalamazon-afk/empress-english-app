@@ -91,6 +91,7 @@
 "home.saved" = "Gemerkt";
 "home.wordOfHour" = "Wort der Stunde";
 "lesson.again" = "Lektion wiederholen";
+"lesson.build.tryAgain" = "Nicht ganz – versuch es noch mal.";
 "lesson.correct" = "Richtig!";
 "lesson.done.mistakes" = "Fehler in der Übung: %ld";
 "lesson.done.points" = "+%ld Punkte";
@@ -98,7 +99,9 @@
 "lesson.done.title" = "Lektion geschafft!";
 "lesson.examples" = "Beispiele";
 "lesson.finish" = "Fertig";
+"lesson.hint" = "Tipp: %@";
 "lesson.levelUp" = "🎓 Level geschafft! Neue Lektionen: %@";
+"lesson.mistakes.title" = "Deine Fehler – die richtigen Antworten";
 "lesson.myStory" = "Mein Text";
 "lesson.next" = "Weiter";
 "lesson.playDialogue" = "Dialog abspielen";
@@ -122,6 +125,7 @@
 "lesson.task.listen" = "Hör zu und wähle, was du hörst";
 "lesson.task.match" = "Verbinde jedes Wort mit seiner Bedeutung";
 "lesson.wrong" = "Nicht ganz – die richtige Antwort ist grün.";
+"lesson.yourAnswer" = "Deine Antwort: %@";
 "lessons.review" = "WIEDERHOLUNGSTEST";
 "lessons.soon" = "Lektionen für dein Niveau kommen bald.";
 "lessons.start" = "Start · bei null";

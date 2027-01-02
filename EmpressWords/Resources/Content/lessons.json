@@ -29,27 +29,81 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Good morning, Tom!"
+    "text": "Good morning, Tom!",
+    "t": {
+     "en": "Good morning, Tom!",
+     "tr": "Günaydın, Tom!",
+     "es": "¡Buenos días, Tom!",
+     "pt": "Bom dia, Tom!",
+     "de": "Guten Morgen, Tom!",
+     "ru": "Доброе утро, Том!",
+     "uk": "Доброго ранку, Томе!"
+    }
    },
    {
     "who": "Tom",
-    "text": "Hi, Anna! How are you?"
+    "text": "Hi, Anna! How are you?",
+    "t": {
+     "en": "Hi, Anna! How are you?",
+     "tr": "Selam Anna! Nasılsın?",
+     "es": "¡Hola, Anna! ¿Cómo estás?",
+     "pt": "Oi, Anna! Como você está?",
+     "de": "Hallo, Anna! Wie geht's?",
+     "ru": "Привет, Анна! Как дела?",
+     "uk": "Привіт, Анно! Як справи?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I'm fine, thanks. And you?"
+    "text": "I'm fine, thanks. And you?",
+    "t": {
+     "en": "I'm fine, thanks. And you?",
+     "tr": "İyiyim, teşekkürler. Ya sen?",
+     "es": "Bien, gracias. ¿Y tú?",
+     "pt": "Estou bem, obrigada. E você?",
+     "de": "Gut, danke. Und dir?",
+     "ru": "Хорошо, спасибо. А у тебя?",
+     "uk": "Добре, дякую. А в тебе?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I'm great. Have a nice day!"
+    "text": "I'm great. Have a nice day!",
+    "t": {
+     "en": "I'm great. Have a nice day!",
+     "tr": "Harikayım. İyi günler!",
+     "es": "Genial. ¡Que tengas un buen día!",
+     "pt": "Ótimo. Tenha um bom dia!",
+     "de": "Super. Einen schönen Tag noch!",
+     "ru": "Отлично. Хорошего дня!",
+     "uk": "Чудово. Гарного дня!"
+    }
    },
    {
     "who": "Anna",
-    "text": "Thanks! Bye!"
+    "text": "Thanks! Bye!",
+    "t": {
+     "en": "Thanks! Bye!",
+     "tr": "Teşekkürler! Hoşça kal!",
+     "es": "¡Gracias! ¡Adiós!",
+     "pt": "Obrigado! Tchau!",
+     "de": "Danke! Tschüss!",
+     "ru": "Спасибо! Пока!",
+     "uk": "Дякую! Бувай!"
+    }
    },
    {
     "who": "Tom",
-    "text": "See you later!"
+    "text": "See you later!",
+    "t": {
+     "en": "See you later!",
+     "tr": "Sonra görüşürüz!",
+     "es": "¡Hasta luego!",
+     "pt": "Até mais!",
+     "de": "Bis später!",
+     "ru": "До встречи!",
+     "uk": "До зустрічі!"
+    }
    }
   ],
   "check": [
@@ -254,6 +308,35 @@
    {
     "text": "Bye! See you later!"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "Hello! Nice to meet you.",
+    "tr": "Merhaba! Tanıştığıma memnun oldum.",
+    "es": "¡Hola! Mucho gusto.",
+    "pt": "Olá! Prazer em conhecer você.",
+    "de": "Hallo! Freut mich.",
+    "ru": "Здравствуйте! Приятно познакомиться.",
+    "uk": "Привіт! Приємно познайомитися."
+   },
+   {
+    "en": "Good afternoon, Mr. Smith.",
+    "tr": "İyi günler, Bay Smith.",
+    "es": "Buenas tardes, señor Smith.",
+    "pt": "Boa tarde, senhor Smith.",
+    "de": "Guten Tag, Herr Smith.",
+    "ru": "Добрый день, мистер Смит.",
+    "uk": "Добрий день, пане Сміт."
+   },
+   {
+    "en": "Bye! See you later.",
+    "tr": "Hoşça kal! Sonra görüşürüz.",
+    "es": "¡Adiós! Hasta luego.",
+    "pt": "Tchau! Até mais.",
+    "de": "Tschüss! Bis später.",
+    "ru": "Пока! До встречи.",
+    "uk": "Бувай! До зустрічі."
+   }
   ]
  },
  {
@@ -284,27 +367,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Excuse me. A coffee, please."
+    "text": "Excuse me. A coffee, please.",
+    "t": {
+     "en": "Excuse me. A coffee, please.",
+     "tr": "Affedersiniz. Bir kahve, lütfen.",
+     "es": "Disculpe. Un café, por favor.",
+     "pt": "Com licença. Um café, por favor.",
+     "de": "Entschuldigung. Einen Kaffee, bitte.",
+     "ru": "Извините. Кофе, пожалуйста.",
+     "uk": "Вибачте. Каву, будь ласка."
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, of course. Here you are."
+    "text": "Yes, of course. Here you are.",
+    "t": {
+     "en": "Yes, of course. Here you are.",
+     "tr": "Tabii ki. Buyurun.",
+     "es": "Sí, claro. Aquí tiene.",
+     "pt": "Sim, claro. Aqui está.",
+     "de": "Ja, natürlich. Bitte schön.",
+     "ru": "Да, конечно. Пожалуйста.",
+     "uk": "Так, звісно. Прошу."
+    }
    },
    {
     "who": "Tom",
-    "text": "Thank you!"
+    "text": "Thank you!",
+    "t": {
+     "en": "Thank you!",
+     "tr": "Teşekkür ederim!",
+     "es": "¡Gracias!",
+     "pt": "Obrigado!",
+     "de": "Danke!",
+     "ru": "Спасибо!",
+     "uk": "Дякую!"
+    }
    },
    {
     "who": "Anna",
-    "text": "You're welcome."
+    "text": "You're welcome.",
+    "t": {
+     "en": "You're welcome.",
+     "tr": "Rica ederim.",
+     "es": "De nada.",
+     "pt": "De nada.",
+     "de": "Gern geschehen.",
+     "ru": "Пожалуйста.",
+     "uk": "Будь ласка."
+    }
    },
    {
     "who": "Tom",
-    "text": "Oh, sorry! My coffee is on your bag."
+    "text": "Oh, sorry! My coffee is on your bag.",
+    "t": {
+     "en": "Oh, sorry! My coffee is on your bag.",
+     "tr": "Ah, pardon! Kahvem çantanın üstünde.",
+     "es": "¡Ay, perdón! Mi café está en tu bolso.",
+     "pt": "Ah, desculpe! Meu café está na sua bolsa.",
+     "de": "Oh, Entschuldigung! Mein Kaffee ist auf deiner Tasche.",
+     "ru": "Ой, извините! Мой кофе на вашей сумке.",
+     "uk": "Ой, вибачте! Моя кава на вашій сумці."
+    }
    },
    {
     "who": "Anna",
-    "text": "No problem!"
+    "text": "No problem!",
+    "t": {
+     "en": "No problem!",
+     "tr": "Sorun değil!",
+     "es": "¡No pasa nada!",
+     "pt": "Sem problema!",
+     "de": "Kein Problem!",
+     "ru": "Ничего страшного!",
+     "uk": "Нічого страшного!"
+    }
    }
   ],
   "check": [
@@ -500,6 +637,35 @@
     "text": "Sorry, I'm ___.",
     "placeholder": "late"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "A tea, please.",
+    "tr": "Bir çay, lütfen.",
+    "es": "Un té, por favor.",
+    "pt": "Um chá, por favor.",
+    "de": "Einen Tee, bitte.",
+    "ru": "Чай, пожалуйста.",
+    "uk": "Чай, будь ласка."
+   },
+   {
+    "en": "Excuse me, where is the bus stop?",
+    "tr": "Affedersiniz, otobüs durağı nerede?",
+    "es": "Disculpe, ¿dónde está la parada de autobús?",
+    "pt": "Com licença, onde fica o ponto de ônibus?",
+    "de": "Entschuldigung, wo ist die Bushaltestelle?",
+    "ru": "Извините, где автобусная остановка?",
+    "uk": "Вибачте, де автобусна зупинка?"
+   },
+   {
+    "en": "Sorry, I'm late.",
+    "tr": "Pardon, geç kaldım.",
+    "es": "Perdón, llego tarde.",
+    "pt": "Desculpe, estou atrasado.",
+    "de": "Entschuldigung, ich bin spät.",
+    "ru": "Извините, я опоздал.",
+    "uk": "Вибачте, я запізнився."
+   }
   ]
  },
  {
@@ -529,31 +695,94 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Who is this?"
+    "text": "Who is this?",
+    "t": {
+     "en": "Who is this?",
+     "tr": "Bu kim?",
+     "es": "¿Quién es?",
+     "pt": "Quem é?",
+     "de": "Wer ist das?",
+     "ru": "Кто это?",
+     "uk": "Хто це?"
+    }
    },
    {
     "who": "Anna",
-    "text": "She is my sister, Kate."
+    "text": "She is my sister, Kate.",
+    "t": {
+     "en": "She is my sister, Kate.",
+     "tr": "O benim kız kardeşim, Kate.",
+     "es": "Es mi hermana, Kate.",
+     "pt": "É minha irmã, Kate.",
+     "de": "Das ist meine Schwester Kate.",
+     "ru": "Это моя сестра, Кейт.",
+     "uk": "Це моя сестра, Кейт."
+    }
    },
    {
     "who": "Tom",
-    "text": "And who is he?"
+    "text": "And who is he?",
+    "t": {
+     "en": "And who is he?",
+     "tr": "Peki o kim?",
+     "es": "¿Y quién es él?",
+     "pt": "E quem é ele?",
+     "de": "Und wer ist er?",
+     "ru": "А кто он?",
+     "uk": "А хто він?"
+    }
    },
    {
     "who": "Anna",
-    "text": "He is my friend, Sam."
+    "text": "He is my friend, Sam.",
+    "t": {
+     "en": "He is my friend, Sam.",
+     "tr": "O benim arkadaşım, Sam.",
+     "es": "Es mi amigo, Sam.",
+     "pt": "É meu amigo, Sam.",
+     "de": "Das ist mein Freund Sam.",
+     "ru": "Это мой друг, Сэм.",
+     "uk": "Це мій друг, Сем."
+    }
    },
    {
     "who": "Tom",
-    "text": "And the dog?"
+    "text": "And the dog?",
+    "t": {
+     "en": "And the dog?",
+     "tr": "Ya köpek?",
+     "es": "¿Y el perro?",
+     "pt": "E o cachorro?",
+     "de": "Und der Hund?",
+     "ru": "А собака?",
+     "uk": "А собака?"
+    }
    },
    {
     "who": "Anna",
-    "text": "It is Max. We love it!"
+    "text": "It is Max. We love it!",
+    "t": {
+     "en": "It is Max. We love it!",
+     "tr": "O Max. Onu çok seviyoruz!",
+     "es": "Es Max. ¡Lo queremos mucho!",
+     "pt": "É o Max. Nós o amamos!",
+     "de": "Das ist Max. Wir lieben ihn!",
+     "ru": "Это Макс. Мы его любим!",
+     "uk": "Це Макс. Ми його любимо!"
+    }
    },
    {
     "who": "Tom",
-    "text": "They are very nice!"
+    "text": "They are very nice!",
+    "t": {
+     "en": "They are very nice!",
+     "tr": "Çok iyiler!",
+     "es": "¡Son muy simpáticos!",
+     "pt": "Eles são muito legais!",
+     "de": "Sie sind sehr nett!",
+     "ru": "Они очень милые!",
+     "uk": "Вони дуже милі!"
+    }
    }
   ],
   "check": [
@@ -757,6 +986,35 @@
     "text": "We are ___.",
     "placeholder": "friends"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "She is a teacher.",
+    "tr": "O bir öğretmen.",
+    "es": "Ella es profesora.",
+    "pt": "Ela é professora.",
+    "de": "Sie ist Lehrerin.",
+    "ru": "Она учитель.",
+    "uk": "Вона вчителька."
+   },
+   {
+    "en": "We are friends.",
+    "tr": "Biz arkadaşız.",
+    "es": "Somos amigos.",
+    "pt": "Nós somos amigos.",
+    "de": "Wir sind Freunde.",
+    "ru": "Мы друзья.",
+    "uk": "Ми друзі."
+   },
+   {
+    "en": "It is a small cat.",
+    "tr": "O küçük bir kedi.",
+    "es": "Es un gato pequeño.",
+    "pt": "É um gato pequeno.",
+    "de": "Das ist eine kleine Katze.",
+    "ru": "Это маленькая кошка.",
+    "uk": "Це маленька кішка."
+   }
   ]
  },
  {
@@ -788,27 +1046,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Hi! I'm Tom. What's your name?"
+    "text": "Hi! I'm Tom. What's your name?",
+    "t": {
+     "en": "Hi! I'm Tom. What's your name?",
+     "tr": "Selam! Ben Tom. Senin adın ne?",
+     "es": "¡Hola! Soy Tom. ¿Cómo te llamas?",
+     "pt": "Oi! Eu sou o Tom. Qual é o seu nome?",
+     "de": "Hallo! Ich bin Tom. Wie heißt du?",
+     "ru": "Привет! Я Том. Как тебя зовут?",
+     "uk": "Привіт! Я Том. Як тебе звати?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Hello, Tom. I'm Anna. Nice to meet you."
+    "text": "Hello, Tom. I'm Anna. Nice to meet you.",
+    "t": {
+     "en": "Hello, Tom. I'm Anna. Nice to meet you.",
+     "tr": "Merhaba Tom. Ben Anna. Tanıştığıma memnun oldum.",
+     "es": "Hola, Tom. Soy Anna. Mucho gusto.",
+     "pt": "Olá, Tom. Eu sou a Anna. Prazer.",
+     "de": "Hallo, Tom. Ich bin Anna. Freut mich.",
+     "ru": "Привет, Том. Я Анна. Приятно познакомиться.",
+     "uk": "Привіт, Томе. Я Анна. Приємно познайомитися."
+    }
    },
    {
     "who": "Tom",
-    "text": "Nice to meet you too. Where are you from?"
+    "text": "Nice to meet you too. Where are you from?",
+    "t": {
+     "en": "Nice to meet you too. Where are you from?",
+     "tr": "Ben de memnun oldum. Nerelisin?",
+     "es": "Igualmente. ¿De dónde eres?",
+     "pt": "O prazer é meu. De onde você é?",
+     "de": "Mich auch. Woher kommst du?",
+     "ru": "Мне тоже. Откуда ты?",
+     "uk": "Мені теж. Звідки ти?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I'm from Brazil. And you?"
+    "text": "I'm from Brazil. And you?",
+    "t": {
+     "en": "I'm from Brazil. And you?",
+     "tr": "Brezilyalıyım. Ya sen?",
+     "es": "Soy de Brasil. ¿Y tú?",
+     "pt": "Sou do Brasil. E você?",
+     "de": "Ich komme aus Brasilien. Und du?",
+     "ru": "Я из Бразилии. А ты?",
+     "uk": "Я з Бразилії. А ти?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I'm from Canada. Are you a student?"
+    "text": "I'm from Canada. Are you a student?",
+    "t": {
+     "en": "I'm from Canada. Are you a student?",
+     "tr": "Kanadalıyım. Öğrenci misin?",
+     "es": "Soy de Canadá. ¿Eres estudiante?",
+     "pt": "Sou do Canadá. Você é estudante?",
+     "de": "Ich komme aus Kanada. Bist du Student?",
+     "ru": "Я из Канады. Ты студентка?",
+     "uk": "Я з Канади. Ти студентка?"
+    }
    },
    {
     "who": "Anna",
-    "text": "No, I'm not. I'm a teacher!"
+    "text": "No, I'm not. I'm a teacher!",
+    "t": {
+     "en": "No, I'm not. I'm a teacher!",
+     "tr": "Hayır, değilim. Öğretmenim!",
+     "es": "No. ¡Soy profesora!",
+     "pt": "Não. Sou professora!",
+     "de": "Nein. Ich bin Lehrerin!",
+     "ru": "Нет. Я учитель!",
+     "uk": "Ні. Я вчителька!"
+    }
    }
   ],
   "check": [
@@ -1012,6 +1324,35 @@
     "text": "I'm ___ today.",
     "placeholder": "happy"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I'm Anna. I'm from Brazil.",
+    "tr": "Ben Anna. Brezilyalıyım.",
+    "es": "Soy Anna. Soy de Brasil.",
+    "pt": "Eu sou a Anna. Sou do Brasil.",
+    "de": "Ich bin Anna. Ich komme aus Brasilien.",
+    "ru": "Я Анна. Я из Бразилии.",
+    "uk": "Я Анна. Я з Бразилії."
+   },
+   {
+    "en": "He isn't a teacher.",
+    "tr": "O öğretmen değil.",
+    "es": "Él no es profesor.",
+    "pt": "Ele não é professor.",
+    "de": "Er ist kein Lehrer.",
+    "ru": "Он не учитель.",
+    "uk": "Він не вчитель."
+   },
+   {
+    "en": "Are you a student? – Yes, I am.",
+    "tr": "Öğrenci misin? – Evet, öyleyim.",
+    "es": "¿Eres estudiante? – Sí.",
+    "pt": "Você é estudante? – Sim, sou.",
+    "de": "Bist du Student? – Ja.",
+    "ru": "Ты студент? – Да.",
+    "uk": "Ти студент? – Так."
+   }
   ]
  },
  {
@@ -1138,7 +1479,8 @@
   ],
   "roleplay": [],
   "story": [],
-  "block": "A0"
+  "block": "A0",
+  "exampleTranslations": []
  },
  {
   "id": "a1-05",
@@ -1171,35 +1513,107 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Hello! What's your name, please?"
+    "text": "Hello! What's your name, please?",
+    "t": {
+     "en": "Hello! What's your name, please?",
+     "tr": "Merhaba! Adınız nedir lütfen?",
+     "es": "¡Hola! ¿Cómo se llama, por favor?",
+     "pt": "Olá! Qual é o seu nome, por favor?",
+     "de": "Hallo! Wie ist Ihr Name, bitte?",
+     "ru": "Здравствуйте! Как вас зовут?",
+     "uk": "Добрий день! Як вас звати?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Tom Baker."
+    "text": "Tom Baker.",
+    "t": {
+     "en": "Tom Baker.",
+     "tr": "Tom Baker.",
+     "es": "Tom Baker.",
+     "pt": "Tom Baker.",
+     "de": "Tom Baker.",
+     "ru": "Том Бейкер.",
+     "uk": "Том Бейкер."
+    }
    },
    {
     "who": "Anna",
-    "text": "How do you spell Baker?"
+    "text": "How do you spell Baker?",
+    "t": {
+     "en": "How do you spell Baker?",
+     "tr": "Baker nasıl yazılıyor?",
+     "es": "¿Cómo se escribe Baker?",
+     "pt": "Como se soletra Baker?",
+     "de": "Wie schreibt man Baker?",
+     "ru": "Как пишется Бейкер?",
+     "uk": "Як пишеться Бейкер?"
+    }
    },
    {
     "who": "Tom",
-    "text": "B, A, K, E, R."
+    "text": "B, A, K, E, R.",
+    "t": {
+     "en": "B, A, K, E, R.",
+     "tr": "B, A, K, E, R.",
+     "es": "B, A, K, E, R.",
+     "pt": "B, A, K, E, R.",
+     "de": "B, A, K, E, R.",
+     "ru": "B, A, K, E, R.",
+     "uk": "B, A, K, E, R."
+    }
    },
    {
     "who": "Anna",
-    "text": "Thank you. How old are you?"
+    "text": "Thank you. How old are you?",
+    "t": {
+     "en": "Thank you. How old are you?",
+     "tr": "Teşekkürler. Kaç yaşındasınız?",
+     "es": "Gracias. ¿Cuántos años tiene?",
+     "pt": "Obrigada. Quantos anos o senhor tem?",
+     "de": "Danke. Wie alt sind Sie?",
+     "ru": "Спасибо. Сколько вам лет?",
+     "uk": "Дякую. Скільки вам років?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I'm thirty-two."
+    "text": "I'm thirty-two.",
+    "t": {
+     "en": "I'm thirty-two.",
+     "tr": "Otuz iki yaşındayım.",
+     "es": "Tengo treinta y dos.",
+     "pt": "Tenho trinta e dois.",
+     "de": "Ich bin zweiunddreißig.",
+     "ru": "Мне тридцать два.",
+     "uk": "Мені тридцять два."
+    }
    },
    {
     "who": "Anna",
-    "text": "And what's your phone number?"
+    "text": "And what's your phone number?",
+    "t": {
+     "en": "And what's your phone number?",
+     "tr": "Telefon numaranız nedir?",
+     "es": "¿Y cuál es su número de teléfono?",
+     "pt": "E qual é o seu telefone?",
+     "de": "Und wie ist Ihre Telefonnummer?",
+     "ru": "А какой у вас номер телефона?",
+     "uk": "А який у вас номер телефону?"
+    }
    },
    {
     "who": "Tom",
-    "text": "It's five, five, five, oh, one, four, two."
+    "text": "It's five, five, five, oh, one, four, two.",
+    "t": {
+     "en": "It's five, five, five, oh, one, four, two.",
+     "tr": "Beş, beş, beş, sıfır, bir, dört, iki.",
+     "es": "Es cinco, cinco, cinco, cero, uno, cuatro, dos.",
+     "pt": "É cinco, cinco, cinco, zero, um, quatro, dois.",
+     "de": "Fünf, fünf, fünf, null, eins, vier, zwei.",
+     "ru": "Пять, пять, пять, ноль, один, четыре, два.",
+     "uk": "П'ять, п'ять, п'ять, нуль, один, чотири, два."
+    }
    }
   ],
   "check": [
@@ -1412,6 +1826,35 @@
     "text": "My favorite number is ___.",
     "placeholder": "seven"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I'm twenty-one years old.",
+    "tr": "Yirmi bir yaşındayım.",
+    "es": "Tengo veintiún años.",
+    "pt": "Tenho vinte e um anos.",
+    "de": "Ich bin einundzwanzig Jahre alt.",
+    "ru": "Мне двадцать один год.",
+    "uk": "Мені двадцять один рік."
+   },
+   {
+    "en": "How do you spell your name?",
+    "tr": "Adın nasıl yazılıyor?",
+    "es": "¿Cómo se escribe tu nombre?",
+    "pt": "Como se soletra o seu nome?",
+    "de": "Wie schreibt man deinen Namen?",
+    "ru": "Как пишется твоё имя?",
+    "uk": "Як пишеться твоє ім'я?"
+   },
+   {
+    "en": "My phone number is five, five, five, one, two, three.",
+    "tr": "Telefon numaram beş, beş, beş, bir, iki, üç.",
+    "es": "Mi número es cinco, cinco, cinco, uno, dos, tres.",
+    "pt": "Meu telefone é cinco, cinco, cinco, um, dois, três.",
+    "de": "Meine Nummer ist fünf, fünf, fünf, eins, zwei, drei.",
+    "ru": "Мой номер: пять, пять, пять, один, два, три.",
+    "uk": "Мій номер: п'ять, п'ять, п'ять, один, два, три."
+   }
   ]
  },
  {
@@ -1445,27 +1888,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Is this your family, Anna?"
+    "text": "Is this your family, Anna?",
+    "t": {
+     "en": "Is this your family, Anna?",
+     "tr": "Bu senin ailen mi, Anna?",
+     "es": "¿Esta es tu familia, Anna?",
+     "pt": "Essa é a sua família, Anna?",
+     "de": "Ist das deine Familie, Anna?",
+     "ru": "Это твоя семья, Анна?",
+     "uk": "Це твоя родина, Анно?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes! This is my mother and this is my father."
+    "text": "Yes! This is my mother and this is my father.",
+    "t": {
+     "en": "Yes! This is my mother and this is my father.",
+     "tr": "Evet! Bu annem, bu da babam.",
+     "es": "¡Sí! Esta es mi madre y este es mi padre.",
+     "pt": "Sim! Essa é minha mãe e esse é meu pai.",
+     "de": "Ja! Das ist meine Mutter und das ist mein Vater.",
+     "ru": "Да! Это моя мама, а это мой папа.",
+     "uk": "Так! Це моя мама, а це мій тато."
+    }
    },
    {
     "who": "Tom",
-    "text": "Have you got any brothers or sisters?"
+    "text": "Have you got any brothers or sisters?",
+    "t": {
+     "en": "Have you got any brothers or sisters?",
+     "tr": "Kardeşin var mı?",
+     "es": "¿Tienes hermanos?",
+     "pt": "Você tem irmãos?",
+     "de": "Hast du Geschwister?",
+     "ru": "У тебя есть братья или сёстры?",
+     "uk": "У тебе є брати чи сестри?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I've got one brother. His name is Leo."
+    "text": "I've got one brother. His name is Leo.",
+    "t": {
+     "en": "I've got one brother. His name is Leo.",
+     "tr": "Bir erkek kardeşim var. Adı Leo.",
+     "es": "Tengo un hermano. Se llama Leo.",
+     "pt": "Tenho um irmão. O nome dele é Leo.",
+     "de": "Ich habe einen Bruder. Er heißt Leo.",
+     "ru": "У меня есть брат. Его зовут Лео.",
+     "uk": "У мене є брат. Його звати Лео."
+    }
    },
    {
     "who": "Tom",
-    "text": "Has he got children?"
+    "text": "Has he got children?",
+    "t": {
+     "en": "Has he got children?",
+     "tr": "Onun çocukları var mı?",
+     "es": "¿Él tiene hijos?",
+     "pt": "Ele tem filhos?",
+     "de": "Hat er Kinder?",
+     "ru": "У него есть дети?",
+     "uk": "У нього є діти?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, he has. He's got two daughters. Their names are Mia and Zoe."
+    "text": "Yes, he has. He's got two daughters. Their names are Mia and Zoe.",
+    "t": {
+     "en": "Yes, he has. He's got two daughters. Their names are Mia and Zoe.",
+     "tr": "Evet, var. İki kızı var. Adları Mia ve Zoe.",
+     "es": "Sí. Tiene dos hijas. Se llaman Mia y Zoe.",
+     "pt": "Sim. Ele tem duas filhas. Os nomes delas são Mia e Zoe.",
+     "de": "Ja. Er hat zwei Töchter. Sie heißen Mia und Zoe.",
+     "ru": "Да. У него две дочери. Их зовут Миа и Зои.",
+     "uk": "Так. У нього дві доньки. Їх звати Міа і Зої."
+    }
    }
   ],
   "check": [
@@ -1676,6 +2173,35 @@
     "text": "My family is very ___.",
     "placeholder": "big"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I've got two sisters.",
+    "tr": "İki kız kardeşim var.",
+    "es": "Tengo dos hermanas.",
+    "pt": "Tenho duas irmãs.",
+    "de": "Ich habe zwei Schwestern.",
+    "ru": "У меня две сестры.",
+    "uk": "У мене дві сестри."
+   },
+   {
+    "en": "Her husband is a doctor.",
+    "tr": "Kocası doktor.",
+    "es": "Su marido es médico.",
+    "pt": "O marido dela é médico.",
+    "de": "Ihr Mann ist Arzt.",
+    "ru": "Её муж врач.",
+    "uk": "Її чоловік лікар."
+   },
+   {
+    "en": "Their children are very young.",
+    "tr": "Çocukları çok küçük.",
+    "es": "Sus hijos son muy pequeños.",
+    "pt": "Os filhos deles são muito pequenos.",
+    "de": "Ihre Kinder sind sehr jung.",
+    "ru": "Их дети очень маленькие.",
+    "uk": "Їхні діти дуже маленькі."
+   }
   ]
  },
  {
@@ -1707,27 +2233,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Who is your best friend?"
+    "text": "Who is your best friend?",
+    "t": {
+     "en": "Who is your best friend?",
+     "tr": "En iyi arkadaşın kim?",
+     "es": "¿Quién es tu mejor amiga?",
+     "pt": "Quem é a sua melhor amiga?",
+     "de": "Wer ist deine beste Freundin?",
+     "ru": "Кто твоя лучшая подруга?",
+     "uk": "Хто твоя найкраща подруга?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Her name is Kate. She's tall and very funny."
+    "text": "Her name is Kate. She's tall and very funny.",
+    "t": {
+     "en": "Her name is Kate. She's tall and very funny.",
+     "tr": "Adı Kate. Uzun boylu ve çok komik.",
+     "es": "Se llama Kate. Es alta y muy divertida.",
+     "pt": "O nome dela é Kate. Ela é alta e muito engraçada.",
+     "de": "Sie heißt Kate. Sie ist groß und sehr lustig.",
+     "ru": "Её зовут Кейт. Она высокая и очень смешная.",
+     "uk": "Її звати Кейт. Вона висока і дуже смішна."
+    }
    },
    {
     "who": "Tom",
-    "text": "Is she young?"
+    "text": "Is she young?",
+    "t": {
+     "en": "Is she young?",
+     "tr": "Genç mi?",
+     "es": "¿Es joven?",
+     "pt": "Ela é jovem?",
+     "de": "Ist sie jung?",
+     "ru": "Она молодая?",
+     "uk": "Вона молода?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, she's twenty-five. I see her every day."
+    "text": "Yes, she's twenty-five. I see her every day.",
+    "t": {
+     "en": "Yes, she's twenty-five. I see her every day.",
+     "tr": "Evet, yirmi beş yaşında. Onu her gün görüyorum.",
+     "es": "Sí, tiene veinticinco años. La veo todos los días.",
+     "pt": "Sim, ela tem vinte e cinco anos. Eu a vejo todo dia.",
+     "de": "Ja, sie ist fünfundzwanzig. Ich sehe sie jeden Tag.",
+     "ru": "Да, ей двадцать пять. Я вижу её каждый день.",
+     "uk": "Так, їй двадцять п'ять. Я бачу її щодня."
+    }
    },
    {
     "who": "Tom",
-    "text": "And who is that man?"
+    "text": "And who is that man?",
+    "t": {
+     "en": "And who is that man?",
+     "tr": "Peki şu adam kim?",
+     "es": "¿Y quién es ese hombre?",
+     "pt": "E quem é aquele homem?",
+     "de": "Und wer ist der Mann dort?",
+     "ru": "А кто тот мужчина?",
+     "uk": "А хто той чоловік?"
+    }
    },
    {
     "who": "Anna",
-    "text": "That's her husband, Sam. He's short and quiet. I like him!"
+    "text": "That's her husband, Sam. He's short and quiet. I like him!",
+    "t": {
+     "en": "That's her husband, Sam. He's short and quiet. I like him!",
+     "tr": "O, kocası Sam. Kısa boylu ve sessiz. Onu seviyorum!",
+     "es": "Es su marido, Sam. Es bajo y callado. ¡Me cae bien!",
+     "pt": "É o marido dela, Sam. Ele é baixo e quieto. Eu gosto dele!",
+     "de": "Das ist ihr Mann Sam. Er ist klein und ruhig. Ich mag ihn!",
+     "ru": "Это её муж, Сэм. Он невысокий и тихий. Он мне нравится!",
+     "uk": "Це її чоловік, Сем. Він невисокий і тихий. Він мені подобається!"
+    }
    }
   ],
   "check": [
@@ -1935,6 +2515,35 @@
     "text": "I see her every ___.",
     "placeholder": "day"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "My brother is very tall.",
+    "tr": "Erkek kardeşim çok uzun boylu.",
+    "es": "Mi hermano es muy alto.",
+    "pt": "Meu irmão é muito alto.",
+    "de": "Mein Bruder ist sehr groß.",
+    "ru": "Мой брат очень высокий.",
+    "uk": "Мій брат дуже високий."
+   },
+   {
+    "en": "She is a beautiful woman.",
+    "tr": "O güzel bir kadın.",
+    "es": "Es una mujer guapa.",
+    "pt": "Ela é uma mulher bonita.",
+    "de": "Sie ist eine schöne Frau.",
+    "ru": "Она красивая женщина.",
+    "uk": "Вона гарна жінка."
+   },
+   {
+    "en": "I see them every weekend.",
+    "tr": "Onları her hafta sonu görüyorum.",
+    "es": "Los veo todos los fines de semana.",
+    "pt": "Eu os vejo todo fim de semana.",
+    "de": "Ich sehe sie jedes Wochenende.",
+    "ru": "Я вижу их каждые выходные.",
+    "uk": "Я бачу їх щовихідних."
+   }
   ]
  },
  {
@@ -1968,27 +2577,81 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Is this your new apartment?"
+    "text": "Is this your new apartment?",
+    "t": {
+     "en": "Is this your new apartment?",
+     "tr": "Bu senin yeni dairen mi?",
+     "es": "¿Este es tu nuevo apartamento?",
+     "pt": "Esse é o seu apartamento novo?",
+     "de": "Ist das deine neue Wohnung?",
+     "ru": "Это твоя новая квартира?",
+     "uk": "Це твоя нова квартира?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Yes! There's a big living room and a small kitchen."
+    "text": "Yes! There's a big living room and a small kitchen.",
+    "t": {
+     "en": "Yes! There's a big living room and a small kitchen.",
+     "tr": "Evet! Büyük bir salon ve küçük bir mutfak var.",
+     "es": "¡Sí! Hay una sala grande y una cocina pequeña.",
+     "pt": "Sim! Tem uma sala grande e uma cozinha pequena.",
+     "de": "Ja! Es gibt ein großes Wohnzimmer und eine kleine Küche.",
+     "ru": "Да! Здесь большая гостиная и маленькая кухня.",
+     "uk": "Так! Тут велика вітальня і маленька кухня."
+    }
    },
    {
     "who": "Anna",
-    "text": "Are there any windows?"
+    "text": "Are there any windows?",
+    "t": {
+     "en": "Are there any windows?",
+     "tr": "Pencere var mı?",
+     "es": "¿Hay ventanas?",
+     "pt": "Tem janelas?",
+     "de": "Gibt es Fenster?",
+     "ru": "Здесь есть окна?",
+     "uk": "Тут є вікна?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Yes, there are three windows. Look, my cat is on the couch!"
+    "text": "Yes, there are three windows. Look, my cat is on the couch!",
+    "t": {
+     "en": "Yes, there are three windows. Look, my cat is on the couch!",
+     "tr": "Evet, üç pencere var. Bak, kedim kanepenin üstünde!",
+     "es": "Sí, hay tres ventanas. ¡Mira, mi gato está en el sofá!",
+     "pt": "Sim, tem três janelas. Olha, meu gato está no sofá!",
+     "de": "Ja, es gibt drei Fenster. Schau, meine Katze ist auf dem Sofa!",
+     "ru": "Да, здесь три окна. Смотри, мой кот на диване!",
+     "uk": "Так, тут три вікна. Дивись, мій кіт на дивані!"
+    }
    },
    {
     "who": "Anna",
-    "text": "Where is your bed?"
+    "text": "Where is your bed?",
+    "t": {
+     "en": "Where is your bed?",
+     "tr": "Yatağın nerede?",
+     "es": "¿Dónde está tu cama?",
+     "pt": "Onde fica a sua cama?",
+     "de": "Wo ist dein Bett?",
+     "ru": "Где твоя кровать?",
+     "uk": "Де твоє ліжко?"
+    }
    },
    {
     "who": "Tom",
-    "text": "It's in the bedroom, next to the window."
+    "text": "It's in the bedroom, next to the window.",
+    "t": {
+     "en": "It's in the bedroom, next to the window.",
+     "tr": "Yatak odasında, pencerenin yanında.",
+     "es": "Está en el dormitorio, al lado de la ventana.",
+     "pt": "Fica no quarto, ao lado da janela.",
+     "de": "Es ist im Schlafzimmer, neben dem Fenster.",
+     "ru": "Она в спальне, рядом с окном.",
+     "uk": "Воно в спальні, біля вікна."
+    }
    }
   ],
   "check": [
@@ -2195,6 +2858,35 @@
     "text": "My favorite room is the ___.",
     "placeholder": "kitchen"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "There's a big kitchen.",
+    "tr": "Büyük bir mutfak var.",
+    "es": "Hay una cocina grande.",
+    "pt": "Tem uma cozinha grande.",
+    "de": "Es gibt eine große Küche.",
+    "ru": "Здесь большая кухня.",
+    "uk": "Тут велика кухня."
+   },
+   {
+    "en": "There are two bedrooms.",
+    "tr": "İki yatak odası var.",
+    "es": "Hay dos dormitorios.",
+    "pt": "Tem dois quartos.",
+    "de": "Es gibt zwei Schlafzimmer.",
+    "ru": "Здесь две спальни.",
+    "uk": "Тут дві спальні."
+   },
+   {
+    "en": "The keys are on the table.",
+    "tr": "Anahtarlar masanın üstünde.",
+    "es": "Las llaves están en la mesa.",
+    "pt": "As chaves estão na mesa.",
+    "de": "Die Schlüssel sind auf dem Tisch.",
+    "ru": "Ключи на столе.",
+    "uk": "Ключі на столі."
+   }
   ]
  },
  {
@@ -2324,7 +3016,8 @@
    }
   ],
   "roleplay": [],
-  "story": []
+  "story": [],
+  "exampleTranslations": []
  },
  {
   "id": "a1-09",
@@ -2353,23 +3046,68 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Excuse me, is this your bag?"
+    "text": "Excuse me, is this your bag?",
+    "t": {
+     "en": "Excuse me, is this your bag?",
+     "tr": "Affedersiniz, bu sizin çantanız mı?",
+     "es": "Disculpe, ¿este es su bolso?",
+     "pt": "Com licença, essa bolsa é sua?",
+     "de": "Entschuldigung, ist das Ihre Tasche?",
+     "ru": "Извините, это ваша сумка?",
+     "uk": "Вибачте, це ваша сумка?"
+    }
    },
    {
     "who": "Tom",
-    "text": "No, it isn't. My bag is black. That's my bag, over there."
+    "text": "No, it isn't. My bag is black. That's my bag, over there.",
+    "t": {
+     "en": "No, it isn't. My bag is black. That's my bag, over there.",
+     "tr": "Hayır, değil. Benim çantam siyah. Şuradaki benim çantam.",
+     "es": "No. Mi bolso es negro. Ese de allí es mi bolso.",
+     "pt": "Não. Minha bolsa é preta. Aquela ali é a minha.",
+     "de": "Nein. Meine Tasche ist schwarz. Die dort drüben ist meine.",
+     "ru": "Нет. Моя сумка чёрная. Вон та — моя.",
+     "uk": "Ні. Моя сумка чорна. Он та — моя."
+    }
    },
    {
     "who": "Anna",
-    "text": "Oh! And whose keys are these?"
+    "text": "Oh! And whose keys are these?",
+    "t": {
+     "en": "Oh! And whose keys are these?",
+     "tr": "Ah! Peki bu anahtarlar kimin?",
+     "es": "¡Oh! ¿Y de quién son estas llaves?",
+     "pt": "Ah! E de quem são essas chaves?",
+     "de": "Oh! Und wem gehören diese Schlüssel?",
+     "ru": "О! А чьи это ключи?",
+     "uk": "О! А чиї це ключі?"
+    }
    },
    {
     "who": "Tom",
-    "text": "They're Kate's keys. And those glasses are Sam's."
+    "text": "They're Kate's keys. And those glasses are Sam's.",
+    "t": {
+     "en": "They're Kate's keys. And those glasses are Sam's.",
+     "tr": "Kate'in anahtarları. Şu gözlükler de Sam'in.",
+     "es": "Son las llaves de Kate. Y esas gafas son de Sam.",
+     "pt": "São as chaves da Kate. E aqueles óculos são do Sam.",
+     "de": "Das sind Kates Schlüssel. Und die Brille dort ist von Sam.",
+     "ru": "Это ключи Кейт. А те очки — Сэма.",
+     "uk": "Це ключі Кейт. А ті окуляри — Сема."
+    }
    },
    {
     "who": "Anna",
-    "text": "Thank you!"
+    "text": "Thank you!",
+    "t": {
+     "en": "Thank you!",
+     "tr": "Teşekkür ederim!",
+     "es": "¡Gracias!",
+     "pt": "Obrigado!",
+     "de": "Danke!",
+     "ru": "Спасибо!",
+     "uk": "Дякую!"
+    }
    }
   ],
   "check": [
@@ -2571,6 +3309,35 @@
     "text": "These are my ___.",
     "placeholder": "books"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "This is my phone.",
+    "tr": "Bu benim telefonum.",
+    "es": "Este es mi teléfono.",
+    "pt": "Este é o meu celular.",
+    "de": "Das ist mein Handy.",
+    "ru": "Это мой телефон.",
+    "uk": "Це мій телефон."
+   },
+   {
+    "en": "Those shoes are very nice.",
+    "tr": "Şu ayakkabılar çok güzel.",
+    "es": "Esos zapatos son muy bonitos.",
+    "pt": "Aqueles sapatos são muito bonitos.",
+    "de": "Die Schuhe dort sind sehr schön.",
+    "ru": "Те туфли очень красивые.",
+    "uk": "Ті туфлі дуже гарні."
+   },
+   {
+    "en": "Whose umbrella is that?",
+    "tr": "Şu şemsiye kimin?",
+    "es": "¿De quién es ese paraguas?",
+    "pt": "De quem é aquele guarda-chuva?",
+    "de": "Wem gehört der Regenschirm dort?",
+    "ru": "Чей это зонт?",
+    "uk": "Чия то парасолька?"
+   }
   ]
  },
  {
@@ -2603,23 +3370,68 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "What time do you get up, Anna?"
+    "text": "What time do you get up, Anna?",
+    "t": {
+     "en": "What time do you get up, Anna?",
+     "tr": "Saat kaçta kalkıyorsun, Anna?",
+     "es": "¿A qué hora te levantas, Anna?",
+     "pt": "Que horas você acorda, Anna?",
+     "de": "Wann stehst du auf, Anna?",
+     "ru": "Во сколько ты встаёшь, Анна?",
+     "uk": "О котрій ти встаєш, Анно?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I usually get up at seven o'clock."
+    "text": "I usually get up at seven o'clock.",
+    "t": {
+     "en": "I usually get up at seven o'clock.",
+     "tr": "Genelde saat yedide kalkarım.",
+     "es": "Normalmente me levanto a las siete.",
+     "pt": "Normalmente eu acordo às sete horas.",
+     "de": "Ich stehe normalerweise um sieben Uhr auf.",
+     "ru": "Обычно я встаю в семь часов.",
+     "uk": "Зазвичай я встаю о сьомій."
+    }
    },
    {
     "who": "Tom",
-    "text": "Do you have breakfast?"
+    "text": "Do you have breakfast?",
+    "t": {
+     "en": "Do you have breakfast?",
+     "tr": "Kahvaltı yapar mısın?",
+     "es": "¿Desayunas?",
+     "pt": "Você toma café da manhã?",
+     "de": "Frühstückst du?",
+     "ru": "Ты завтракаешь?",
+     "uk": "Ти снідаєш?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, I always have coffee and eggs. Then I go to work."
+    "text": "Yes, I always have coffee and eggs. Then I go to work.",
+    "t": {
+     "en": "Yes, I always have coffee and eggs. Then I go to work.",
+     "tr": "Evet, her zaman kahve içip yumurta yerim. Sonra işe giderim.",
+     "es": "Sí, siempre tomo café y huevos. Luego voy al trabajo.",
+     "pt": "Sim, sempre tomo café e como ovos. Depois vou para o trabalho.",
+     "de": "Ja, ich trinke immer Kaffee und esse Eier. Dann gehe ich zur Arbeit.",
+     "ru": "Да, я всегда пью кофе и ем яйца. Потом иду на работу.",
+     "uk": "Так, я завжди п'ю каву і їм яйця. Потім іду на роботу."
+    }
    },
    {
     "who": "Tom",
-    "text": "My sister never has breakfast. She gets up at eight and runs to work!"
+    "text": "My sister never has breakfast. She gets up at eight and runs to work!",
+    "t": {
+     "en": "My sister never has breakfast. She gets up at eight and runs to work!",
+     "tr": "Kız kardeşim hiç kahvaltı yapmaz. Sekizde kalkar ve işe koşar!",
+     "es": "Mi hermana nunca desayuna. ¡Se levanta a las ocho y corre al trabajo!",
+     "pt": "Minha irmã nunca toma café da manhã. Ela acorda às oito e corre para o trabalho!",
+     "de": "Meine Schwester frühstückt nie. Sie steht um acht auf und rennt zur Arbeit!",
+     "ru": "Моя сестра никогда не завтракает. Она встаёт в восемь и бежит на работу!",
+     "uk": "Моя сестра ніколи не снідає. Вона встає о восьмій і біжить на роботу!"
+    }
    }
   ],
   "check": [
@@ -2837,6 +3649,35 @@
     "text": "I go to bed at ___.",
     "placeholder": "11"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I usually get up at seven.",
+    "tr": "Genelde yedide kalkarım.",
+    "es": "Normalmente me levanto a las siete.",
+    "pt": "Normalmente acordo às sete.",
+    "de": "Ich stehe normalerweise um sieben auf.",
+    "ru": "Обычно я встаю в семь.",
+    "uk": "Зазвичай я встаю о сьомій."
+   },
+   {
+    "en": "She goes to work by bus.",
+    "tr": "İşe otobüsle gider.",
+    "es": "Va al trabajo en autobús.",
+    "pt": "Ela vai para o trabalho de ônibus.",
+    "de": "Sie fährt mit dem Bus zur Arbeit.",
+    "ru": "Она ездит на работу на автобусе.",
+    "uk": "Вона їздить на роботу автобусом."
+   },
+   {
+    "en": "We never watch TV in the morning.",
+    "tr": "Sabahları hiç televizyon izlemeyiz.",
+    "es": "Nunca vemos la tele por la mañana.",
+    "pt": "Nunca vemos TV de manhã.",
+    "de": "Wir sehen morgens nie fern.",
+    "ru": "Мы никогда не смотрим телевизор утром.",
+    "uk": "Ми ніколи не дивимося телевізор зранку."
+   }
   ]
  },
  {
@@ -2869,27 +3710,81 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Hi! Are you ready to order?"
+    "text": "Hi! Are you ready to order?",
+    "t": {
+     "en": "Hi! Are you ready to order?",
+     "tr": "Merhaba! Sipariş vermeye hazır mısınız?",
+     "es": "¡Hola! ¿Listos para pedir?",
+     "pt": "Oi! Já querem pedir?",
+     "de": "Hallo! Möchten Sie bestellen?",
+     "ru": "Здравствуйте! Готовы заказать?",
+     "uk": "Вітаю! Готові замовити?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Yes. I'd like a cheese sandwich, please."
+    "text": "Yes. I'd like a cheese sandwich, please.",
+    "t": {
+     "en": "Yes. I'd like a cheese sandwich, please.",
+     "tr": "Evet. Peynirli sandviç istiyorum, lütfen.",
+     "es": "Sí. Quisiera un sándwich de queso, por favor.",
+     "pt": "Sim. Eu queria um sanduíche de queijo, por favor.",
+     "de": "Ja. Ich hätte gern ein Käsesandwich, bitte.",
+     "ru": "Да. Я бы хотела сэндвич с сыром, пожалуйста.",
+     "uk": "Так. Я б хотіла сендвіч із сиром, будь ласка."
+    }
    },
    {
     "who": "Anna",
-    "text": "Would you like a drink?"
+    "text": "Would you like a drink?",
+    "t": {
+     "en": "Would you like a drink?",
+     "tr": "İçecek ister misiniz?",
+     "es": "¿Quiere algo de beber?",
+     "pt": "Gostaria de uma bebida?",
+     "de": "Möchten Sie etwas trinken?",
+     "ru": "Хотите что-нибудь выпить?",
+     "uk": "Бажаєте щось випити?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Yes, an orange juice and some water, please."
+    "text": "Yes, an orange juice and some water, please.",
+    "t": {
+     "en": "Yes, an orange juice and some water, please.",
+     "tr": "Evet, bir portakal suyu ve biraz su, lütfen.",
+     "es": "Sí, un jugo de naranja y agua, por favor.",
+     "pt": "Sim, um suco de laranja e uma água, por favor.",
+     "de": "Ja, einen Orangensaft und etwas Wasser, bitte.",
+     "ru": "Да, апельсиновый сок и воды, пожалуйста.",
+     "uk": "Так, апельсиновий сік і води, будь ласка."
+    }
    },
    {
     "who": "Anna",
-    "text": "Sorry, we haven't got any orange juice today. We've got apple juice."
+    "text": "Sorry, we haven't got any orange juice today. We've got apple juice.",
+    "t": {
+     "en": "Sorry, we haven't got any orange juice today. We've got apple juice.",
+     "tr": "Üzgünüm, bugün portakal suyumuz yok. Elma suyumuz var.",
+     "es": "Lo siento, hoy no tenemos jugo de naranja. Tenemos jugo de manzana.",
+     "pt": "Desculpe, hoje não temos suco de laranja. Temos suco de maçã.",
+     "de": "Tut mir leid, wir haben heute keinen Orangensaft. Wir haben Apfelsaft.",
+     "ru": "Извините, сегодня нет апельсинового сока. Есть яблочный.",
+     "uk": "Вибачте, сьогодні немає апельсинового соку. Є яблучний."
+    }
    },
    {
     "who": "Tom",
-    "text": "OK, an apple juice, please. And can I have the check, please?"
+    "text": "OK, an apple juice, please. And can I have the check, please?",
+    "t": {
+     "en": "OK, an apple juice, please. And can I have the check, please?",
+     "tr": "Tamam, bir elma suyu, lütfen. Hesabı alabilir miyim?",
+     "es": "Vale, un jugo de manzana, por favor. ¿Y me trae la cuenta, por favor?",
+     "pt": "Tá, um suco de maçã, por favor. E a conta, por favor?",
+     "de": "Okay, einen Apfelsaft, bitte. Und die Rechnung, bitte?",
+     "ru": "Хорошо, яблочный сок, пожалуйста. И можно счёт?",
+     "uk": "Добре, яблучний сік, будь ласка. І можна рахунок?"
+    }
    }
   ],
   "check": [
@@ -3098,6 +3993,35 @@
     "text": "I never drink ___.",
     "placeholder": "milk"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I'd like a coffee, please.",
+    "tr": "Bir kahve istiyorum, lütfen.",
+    "es": "Quisiera un café, por favor.",
+    "pt": "Eu queria um café, por favor.",
+    "de": "Ich hätte gern einen Kaffee, bitte.",
+    "ru": "Я бы хотел кофе, пожалуйста.",
+    "uk": "Я б хотів каву, будь ласка."
+   },
+   {
+    "en": "Would you like some cake?",
+    "tr": "Biraz kek ister misin?",
+    "es": "¿Quieres un poco de pastel?",
+    "pt": "Quer um pedaço de bolo?",
+    "de": "Möchtest du etwas Kuchen?",
+    "ru": "Хочешь торта?",
+    "uk": "Хочеш торта?"
+   },
+   {
+    "en": "We haven't got any milk.",
+    "tr": "Hiç sütümüz yok.",
+    "es": "No tenemos leche.",
+    "pt": "Não temos leite.",
+    "de": "Wir haben keine Milch.",
+    "ru": "У нас нет молока.",
+    "uk": "У нас немає молока."
+   }
   ]
  },
  {
@@ -3131,27 +4055,81 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Hello! Can I help you?"
+    "text": "Hello! Can I help you?",
+    "t": {
+     "en": "Hello! Can I help you?",
+     "tr": "Merhaba! Yardımcı olabilir miyim?",
+     "es": "¡Hola! ¿Puedo ayudarle?",
+     "pt": "Olá! Posso ajudar?",
+     "de": "Hallo! Kann ich Ihnen helfen?",
+     "ru": "Здравствуйте! Чем могу помочь?",
+     "uk": "Вітаю! Чим можу допомогти?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Yes, please. How much is this jacket?"
+    "text": "Yes, please. How much is this jacket?",
+    "t": {
+     "en": "Yes, please. How much is this jacket?",
+     "tr": "Evet, lütfen. Bu ceket ne kadar?",
+     "es": "Sí, por favor. ¿Cuánto cuesta esta chaqueta?",
+     "pt": "Sim, por favor. Quanto custa esta jaqueta?",
+     "de": "Ja, bitte. Was kostet diese Jacke?",
+     "ru": "Да, пожалуйста. Сколько стоит эта куртка?",
+     "uk": "Так, будь ласка. Скільки коштує ця куртка?"
+    }
    },
    {
     "who": "Anna",
-    "text": "It's eighty dollars."
+    "text": "It's eighty dollars.",
+    "t": {
+     "en": "It's eighty dollars.",
+     "tr": "Seksen dolar.",
+     "es": "Cuesta ochenta dólares.",
+     "pt": "Custa oitenta dólares.",
+     "de": "Sie kostet achtzig Dollar.",
+     "ru": "Восемьдесят долларов.",
+     "uk": "Вісімдесят доларів."
+    }
    },
    {
     "who": "Tom",
-    "text": "Can I try it on? I'm a size medium."
+    "text": "Can I try it on? I'm a size medium.",
+    "t": {
+     "en": "Can I try it on? I'm a size medium.",
+     "tr": "Deneyebilir miyim? Bedenim M.",
+     "es": "¿Puedo probármela? Soy talla M.",
+     "pt": "Posso experimentar? Meu tamanho é M.",
+     "de": "Kann ich sie anprobieren? Ich habe Größe M.",
+     "ru": "Можно примерить? У меня размер M.",
+     "uk": "Можна приміряти? У мене розмір M."
+    }
    },
    {
     "who": "Anna",
-    "text": "Of course. And these shirts are on sale, only twenty dollars."
+    "text": "Of course. And these shirts are on sale, only twenty dollars.",
+    "t": {
+     "en": "Of course. And these shirts are on sale, only twenty dollars.",
+     "tr": "Tabii. Bu gömlekler de indirimde, sadece yirmi dolar.",
+     "es": "Claro. Y estas camisas están en oferta, solo veinte dólares.",
+     "pt": "Claro. E estas camisas estão em promoção, só vinte dólares.",
+     "de": "Natürlich. Und diese Hemden sind im Angebot, nur zwanzig Dollar.",
+     "ru": "Конечно. А эти рубашки со скидкой, всего двадцать долларов.",
+     "uk": "Звісно. А ці сорочки зі знижкою, лише двадцять доларів."
+    }
    },
    {
     "who": "Tom",
-    "text": "Great! I'll take the jacket and a blue shirt. Can I pay by card?"
+    "text": "Great! I'll take the jacket and a blue shirt. Can I pay by card?",
+    "t": {
+     "en": "Great! I'll take the jacket and a blue shirt. Can I pay by card?",
+     "tr": "Harika! Ceketi ve mavi bir gömleği alacağım. Kartla ödeyebilir miyim?",
+     "es": "¡Genial! Me llevo la chaqueta y una camisa azul. ¿Puedo pagar con tarjeta?",
+     "pt": "Ótimo! Vou levar a jaqueta e uma camisa azul. Posso pagar com cartão?",
+     "de": "Super! Ich nehme die Jacke und ein blaues Hemd. Kann ich mit Karte zahlen?",
+     "ru": "Отлично! Возьму куртку и синюю рубашку. Можно оплатить картой?",
+     "uk": "Чудово! Візьму куртку і синю сорочку. Можна оплатити карткою?"
+    }
    }
   ],
   "check": [
@@ -3357,6 +4335,35 @@
     "text": "I usually pay by ___.",
     "placeholder": "card"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "How much is this shirt?",
+    "tr": "Bu gömlek ne kadar?",
+    "es": "¿Cuánto cuesta esta camisa?",
+    "pt": "Quanto custa esta camisa?",
+    "de": "Was kostet dieses Hemd?",
+    "ru": "Сколько стоит эта рубашка?",
+    "uk": "Скільки коштує ця сорочка?"
+   },
+   {
+    "en": "These shoes are very expensive.",
+    "tr": "Bu ayakkabılar çok pahalı.",
+    "es": "Estos zapatos son muy caros.",
+    "pt": "Estes sapatos são muito caros.",
+    "de": "Diese Schuhe sind sehr teuer.",
+    "ru": "Эти туфли очень дорогие.",
+    "uk": "Ці туфлі дуже дорогі."
+   },
+   {
+    "en": "Can I pay by card, please?",
+    "tr": "Kartla ödeyebilir miyim, lütfen?",
+    "es": "¿Puedo pagar con tarjeta, por favor?",
+    "pt": "Posso pagar com cartão, por favor?",
+    "de": "Kann ich bitte mit Karte zahlen?",
+    "ru": "Можно оплатить картой, пожалуйста?",
+    "uk": "Можна оплатити карткою, будь ласка?"
+   }
   ]
  },
  {
@@ -3486,7 +4493,8 @@
    }
   ],
   "roleplay": [],
-  "story": []
+  "story": [],
+  "exampleTranslations": []
  },
  {
   "id": "a1-13",
@@ -3519,23 +4527,68 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "What do you like doing on the weekend?"
+    "text": "What do you like doing on the weekend?",
+    "t": {
+     "en": "What do you like doing on the weekend?",
+     "tr": "Hafta sonu ne yapmaktan hoşlanırsın?",
+     "es": "¿Qué te gusta hacer el fin de semana?",
+     "pt": "O que você gosta de fazer no fim de semana?",
+     "de": "Was machst du gern am Wochenende?",
+     "ru": "Что ты любишь делать в выходные?",
+     "uk": "Що ти любиш робити на вихідних?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I love dancing and I like reading. What about you?"
+    "text": "I love dancing and I like reading. What about you?",
+    "t": {
+     "en": "I love dancing and I like reading. What about you?",
+     "tr": "Dans etmeye bayılırım, okumayı da severim. Ya sen?",
+     "es": "Me encanta bailar y me gusta leer. ¿Y tú?",
+     "pt": "Eu amo dançar e gosto de ler. E você?",
+     "de": "Ich tanze sehr gern und lese gern. Und du?",
+     "ru": "Я обожаю танцевать и люблю читать. А ты?",
+     "uk": "Я обожнюю танцювати і люблю читати. А ти?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I like playing soccer. Can you play soccer?"
+    "text": "I like playing soccer. Can you play soccer?",
+    "t": {
+     "en": "I like playing soccer. Can you play soccer?",
+     "tr": "Futbol oynamayı severim. Sen futbol oynayabilir misin?",
+     "es": "Me gusta jugar al fútbol. ¿Sabes jugar al fútbol?",
+     "pt": "Eu gosto de jogar futebol. Você sabe jogar futebol?",
+     "de": "Ich spiele gern Fußball. Kannst du Fußball spielen?",
+     "ru": "Я люблю играть в футбол. Ты умеешь играть в футбол?",
+     "uk": "Я люблю грати у футбол. Ти вмієш грати у футбол?"
+    }
    },
    {
     "who": "Anna",
-    "text": "No, I can't. But I can swim and I can play the piano."
+    "text": "No, I can't. But I can swim and I can play the piano.",
+    "t": {
+     "en": "No, I can't. But I can swim and I can play the piano.",
+     "tr": "Hayır, oynayamam. Ama yüzebilirim ve piyano çalabilirim.",
+     "es": "No, no sé. Pero sé nadar y tocar el piano.",
+     "pt": "Não, não sei. Mas sei nadar e tocar piano.",
+     "de": "Nein. Aber ich kann schwimmen und Klavier spielen.",
+     "ru": "Нет, не умею. Но я умею плавать и играть на пианино.",
+     "uk": "Ні, не вмію. Але я вмію плавати і грати на піаніно."
+    }
    },
    {
     "who": "Tom",
-    "text": "Wow! I can't play the piano. I don't like swimming."
+    "text": "Wow! I can't play the piano. I don't like swimming.",
+    "t": {
+     "en": "Wow! I can't play the piano. I don't like swimming.",
+     "tr": "Vay! Ben piyano çalamam. Yüzmeyi de sevmem.",
+     "es": "¡Guau! Yo no sé tocar el piano. No me gusta nadar.",
+     "pt": "Uau! Eu não sei tocar piano. Não gosto de nadar.",
+     "de": "Wow! Ich kann nicht Klavier spielen. Ich schwimme nicht gern.",
+     "ru": "Ого! Я не умею играть на пианино. Я не люблю плавать.",
+     "uk": "Ого! Я не вмію грати на піаніно. Я не люблю плавати."
+    }
    }
   ],
   "check": [
@@ -3744,6 +4797,35 @@
     "text": "I can't ___.",
     "placeholder": "play the piano"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I love listening to music.",
+    "tr": "Müzik dinlemeye bayılırım.",
+    "es": "Me encanta escuchar música.",
+    "pt": "Eu amo ouvir música.",
+    "de": "Ich höre sehr gern Musik.",
+    "ru": "Я обожаю слушать музыку.",
+    "uk": "Я обожнюю слухати музику."
+   },
+   {
+    "en": "Can you play the guitar?",
+    "tr": "Gitar çalabilir misin?",
+    "es": "¿Sabes tocar la guitarra?",
+    "pt": "Você sabe tocar violão?",
+    "de": "Kannst du Gitarre spielen?",
+    "ru": "Ты умеешь играть на гитаре?",
+    "uk": "Ти вмієш грати на гітарі?"
+   },
+   {
+    "en": "My sister can't swim.",
+    "tr": "Kız kardeşim yüzemez.",
+    "es": "Mi hermana no sabe nadar.",
+    "pt": "Minha irmã não sabe nadar.",
+    "de": "Meine Schwester kann nicht schwimmen.",
+    "ru": "Моя сестра не умеет плавать.",
+    "uk": "Моя сестра не вміє плавати."
+   }
   ]
  },
  {
@@ -3779,27 +4861,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Excuse me, where is the train station?"
+    "text": "Excuse me, where is the train station?",
+    "t": {
+     "en": "Excuse me, where is the train station?",
+     "tr": "Affedersiniz, tren istasyonu nerede?",
+     "es": "Disculpe, ¿dónde está la estación de tren?",
+     "pt": "Com licença, onde fica a estação de trem?",
+     "de": "Entschuldigung, wo ist der Bahnhof?",
+     "ru": "Извините, где вокзал?",
+     "uk": "Вибачте, де вокзал?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Go straight and turn left at the traffic lights."
+    "text": "Go straight and turn left at the traffic lights.",
+    "t": {
+     "en": "Go straight and turn left at the traffic lights.",
+     "tr": "Düz gidin ve trafik ışıklarından sola dönün.",
+     "es": "Siga recto y gire a la izquierda en el semáforo.",
+     "pt": "Siga em frente e vire à esquerda no semáforo.",
+     "de": "Gehen Sie geradeaus und an der Ampel links.",
+     "ru": "Идите прямо и поверните налево у светофора.",
+     "uk": "Ідіть прямо і поверніть ліворуч біля світлофора."
+    }
    },
    {
     "who": "Tom",
-    "text": "Is it far?"
+    "text": "Is it far?",
+    "t": {
+     "en": "Is it far?",
+     "tr": "Uzak mı?",
+     "es": "¿Está lejos?",
+     "pt": "É longe?",
+     "de": "Ist es weit?",
+     "ru": "Это далеко?",
+     "uk": "Це далеко?"
+    }
    },
    {
     "who": "Anna",
-    "text": "No, it's near. It's next to the park, opposite the bank."
+    "text": "No, it's near. It's next to the park, opposite the bank.",
+    "t": {
+     "en": "No, it's near. It's next to the park, opposite the bank.",
+     "tr": "Hayır, yakın. Parkın yanında, bankanın karşısında.",
+     "es": "No, está cerca. Está al lado del parque, enfrente del banco.",
+     "pt": "Não, é perto. Fica ao lado do parque, em frente ao banco.",
+     "de": "Nein, es ist nah. Es ist neben dem Park, gegenüber der Bank.",
+     "ru": "Нет, близко. Рядом с парком, напротив банка.",
+     "uk": "Ні, близько. Біля парку, навпроти банку."
+    }
    },
    {
     "who": "Tom",
-    "text": "Thank you! Is there a supermarket near here?"
+    "text": "Thank you! Is there a supermarket near here?",
+    "t": {
+     "en": "Thank you! Is there a supermarket near here?",
+     "tr": "Teşekkürler! Buralarda süpermarket var mı?",
+     "es": "¡Gracias! ¿Hay un supermercado cerca?",
+     "pt": "Obrigada! Tem um supermercado aqui perto?",
+     "de": "Danke! Gibt es hier in der Nähe einen Supermarkt?",
+     "ru": "Спасибо! Здесь рядом есть супермаркет?",
+     "uk": "Дякую! Тут поруч є супермаркет?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, there's one on the corner."
+    "text": "Yes, there's one on the corner.",
+    "t": {
+     "en": "Yes, there's one on the corner.",
+     "tr": "Evet, köşede bir tane var.",
+     "es": "Sí, hay uno en la esquina.",
+     "pt": "Sim, tem um na esquina.",
+     "de": "Ja, an der Ecke ist einer.",
+     "ru": "Да, есть один на углу.",
+     "uk": "Так, є один на розі."
+    }
    }
   ],
   "check": [
@@ -4010,6 +5146,35 @@
     "text": "I go to work by ___.",
     "placeholder": "bus"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "Excuse me, where is the bank?",
+    "tr": "Affedersiniz, banka nerede?",
+    "es": "Disculpe, ¿dónde está el banco?",
+    "pt": "Com licença, onde fica o banco?",
+    "de": "Entschuldigung, wo ist die Bank?",
+    "ru": "Извините, где банк?",
+    "uk": "Вибачте, де банк?"
+   },
+   {
+    "en": "Turn right at the traffic lights.",
+    "tr": "Trafik ışıklarından sağa dönün.",
+    "es": "Gire a la derecha en el semáforo.",
+    "pt": "Vire à direita no semáforo.",
+    "de": "Biegen Sie an der Ampel rechts ab.",
+    "ru": "Поверните направо у светофора.",
+    "uk": "Поверніть праворуч біля світлофора."
+   },
+   {
+    "en": "The hospital is opposite the park.",
+    "tr": "Hastane parkın karşısında.",
+    "es": "El hospital está enfrente del parque.",
+    "pt": "O hospital fica em frente ao parque.",
+    "de": "Das Krankenhaus ist gegenüber dem Park.",
+    "ru": "Больница напротив парка.",
+    "uk": "Лікарня навпроти парку."
+   }
   ]
  },
  {
@@ -4043,27 +5208,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Hi, Anna! What are you doing?"
+    "text": "Hi, Anna! What are you doing?",
+    "t": {
+     "en": "Hi, Anna! What are you doing?",
+     "tr": "Selam Anna! Ne yapıyorsun?",
+     "es": "¡Hola, Anna! ¿Qué estás haciendo?",
+     "pt": "Oi, Anna! O que você está fazendo?",
+     "de": "Hallo, Anna! Was machst du gerade?",
+     "ru": "Привет, Анна! Что делаешь?",
+     "uk": "Привіт, Анно! Що робиш?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I'm cooking dinner. And you?"
+    "text": "I'm cooking dinner. And you?",
+    "t": {
+     "en": "I'm cooking dinner. And you?",
+     "tr": "Akşam yemeği pişiriyorum. Ya sen?",
+     "es": "Estoy haciendo la cena. ¿Y tú?",
+     "pt": "Estou fazendo o jantar. E você?",
+     "de": "Ich koche Abendessen. Und du?",
+     "ru": "Готовлю ужин. А ты?",
+     "uk": "Готую вечерю. А ти?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I'm sitting in a café. I'm drinking coffee and reading a book."
+    "text": "I'm sitting in a café. I'm drinking coffee and reading a book.",
+    "t": {
+     "en": "I'm sitting in a café. I'm drinking coffee and reading a book.",
+     "tr": "Bir kafede oturuyorum. Kahve içip kitap okuyorum.",
+     "es": "Estoy en un café. Estoy tomando café y leyendo un libro.",
+     "pt": "Estou sentado num café. Estou tomando café e lendo um livro.",
+     "de": "Ich sitze in einem Café. Ich trinke Kaffee und lese ein Buch.",
+     "ru": "Я сижу в кафе. Пью кофе и читаю книгу.",
+     "uk": "Я сиджу в кафе. П'ю каву і читаю книжку."
+    }
    },
    {
     "who": "Anna",
-    "text": "Nice! Is it raining there?"
+    "text": "Nice! Is it raining there?",
+    "t": {
+     "en": "Nice! Is it raining there?",
+     "tr": "Güzel! Orada yağmur yağıyor mu?",
+     "es": "¡Qué bien! ¿Está lloviendo allí?",
+     "pt": "Legal! Está chovendo aí?",
+     "de": "Schön! Regnet es dort?",
+     "ru": "Здорово! Там идёт дождь?",
+     "uk": "Чудово! Там іде дощ?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Yes, it's raining a lot. Is your brother at home?"
+    "text": "Yes, it's raining a lot. Is your brother at home?",
+    "t": {
+     "en": "Yes, it's raining a lot. Is your brother at home?",
+     "tr": "Evet, çok yağıyor. Kardeşin evde mi?",
+     "es": "Sí, llueve mucho. ¿Tu hermano está en casa?",
+     "pt": "Sim, está chovendo muito. Seu irmão está em casa?",
+     "de": "Ja, es regnet stark. Ist dein Bruder zu Hause?",
+     "ru": "Да, сильный дождь. Твой брат дома?",
+     "uk": "Так, сильний дощ. Твій брат удома?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, but he isn't talking. He's sleeping on the couch!"
+    "text": "Yes, but he isn't talking. He's sleeping on the couch!",
+    "t": {
+     "en": "Yes, but he isn't talking. He's sleeping on the couch!",
+     "tr": "Evet, ama konuşmuyor. Kanepede uyuyor!",
+     "es": "Sí, pero no habla. ¡Está durmiendo en el sofá!",
+     "pt": "Sim, mas ele não está falando. Está dormindo no sofá!",
+     "de": "Ja, aber er redet nicht. Er schläft auf dem Sofa!",
+     "ru": "Да, но он не разговаривает. Он спит на диване!",
+     "uk": "Так, але він не розмовляє. Він спить на дивані!"
+    }
    }
   ],
   "check": [
@@ -4271,6 +5490,35 @@
     "text": "Outside it's ___.",
     "placeholder": "raining"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I'm listening to music now.",
+    "tr": "Şu an müzik dinliyorum.",
+    "es": "Ahora estoy escuchando música.",
+    "pt": "Estou ouvindo música agora.",
+    "de": "Ich höre gerade Musik.",
+    "ru": "Сейчас я слушаю музыку.",
+    "uk": "Зараз я слухаю музику."
+   },
+   {
+    "en": "She's doing her homework.",
+    "tr": "Ödevini yapıyor.",
+    "es": "Está haciendo los deberes.",
+    "pt": "Ela está fazendo a lição de casa.",
+    "de": "Sie macht ihre Hausaufgaben.",
+    "ru": "Она делает домашнее задание.",
+    "uk": "Вона робить домашнє завдання."
+   },
+   {
+    "en": "Look! It's raining.",
+    "tr": "Bak! Yağmur yağıyor.",
+    "es": "¡Mira! Está lloviendo.",
+    "pt": "Olha! Está chovendo.",
+    "de": "Schau! Es regnet.",
+    "ru": "Смотри! Идёт дождь.",
+    "uk": "Дивись! Іде дощ."
+   }
   ]
  },
  {
@@ -4302,27 +5550,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Hi, Anna! Where were you yesterday?"
+    "text": "Hi, Anna! Where were you yesterday?",
+    "t": {
+     "en": "Hi, Anna! Where were you yesterday?",
+     "tr": "Selam Anna! Dün neredeydin?",
+     "es": "¡Hola, Anna! ¿Dónde estuviste ayer?",
+     "pt": "Oi, Anna! Onde você estava ontem?",
+     "de": "Hallo, Anna! Wo warst du gestern?",
+     "ru": "Привет, Анна! Где ты была вчера?",
+     "uk": "Привіт, Анно! Де ти була вчора?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I was at my grandmother's house. We had lunch and watched a movie."
+    "text": "I was at my grandmother's house. We had lunch and watched a movie.",
+    "t": {
+     "en": "I was at my grandmother's house. We had lunch and watched a movie.",
+     "tr": "Büyükannemin evindeydim. Öğle yemeği yedik ve film izledik.",
+     "es": "Estuve en casa de mi abuela. Almorzamos y vimos una película.",
+     "pt": "Eu estava na casa da minha avó. Almoçamos e vimos um filme.",
+     "de": "Ich war bei meiner Oma. Wir haben zu Mittag gegessen und einen Film gesehen.",
+     "ru": "Я была у бабушки. Мы пообедали и посмотрели фильм.",
+     "uk": "Я була в бабусі. Ми пообідали й подивилися фільм."
+    }
    },
    {
     "who": "Tom",
-    "text": "Nice! I went shopping and cooked dinner for my friends."
+    "text": "Nice! I went shopping and cooked dinner for my friends.",
+    "t": {
+     "en": "Nice! I went shopping and cooked dinner for my friends.",
+     "tr": "Güzel! Ben alışverişe gittim ve arkadaşlarıma akşam yemeği yaptım.",
+     "es": "¡Qué bien! Yo fui de compras y preparé la cena para mis amigos.",
+     "pt": "Legal! Eu fui fazer compras e fiz o jantar para os meus amigos.",
+     "de": "Schön! Ich war einkaufen und habe für meine Freunde gekocht.",
+     "ru": "Здорово! А я ходил по магазинам и приготовил ужин для друзей.",
+     "uk": "Чудово! А я ходив по магазинах і приготував вечерю для друзів."
+    }
    },
    {
     "who": "Anna",
-    "text": "What will you do tomorrow?"
+    "text": "What will you do tomorrow?",
+    "t": {
+     "en": "What will you do tomorrow?",
+     "tr": "Yarın ne yapacaksın?",
+     "es": "¿Qué harás mañana?",
+     "pt": "O que você vai fazer amanhã?",
+     "de": "Was machst du morgen?",
+     "ru": "Что ты будешь делать завтра?",
+     "uk": "Що ти робитимеш завтра?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I'll visit my parents. Maybe I'll stay there for the weekend."
+    "text": "I'll visit my parents. Maybe I'll stay there for the weekend.",
+    "t": {
+     "en": "I'll visit my parents. Maybe I'll stay there for the weekend.",
+     "tr": "Ailemi ziyaret edeceğim. Belki hafta sonu orada kalırım.",
+     "es": "Visitaré a mis padres. Quizás me quede allí el fin de semana.",
+     "pt": "Vou visitar meus pais. Talvez eu fique lá no fim de semana.",
+     "de": "Ich besuche meine Eltern. Vielleicht bleibe ich übers Wochenende dort.",
+     "ru": "Я навещу родителей. Может, останусь у них на выходные.",
+     "uk": "Я відвідаю батьків. Може, залишуся в них на вихідні."
+    }
    },
    {
     "who": "Anna",
-    "text": "Have a great weekend! I'll see you next week."
+    "text": "Have a great weekend! I'll see you next week.",
+    "t": {
+     "en": "Have a great weekend! I'll see you next week.",
+     "tr": "İyi hafta sonları! Haftaya görüşürüz.",
+     "es": "¡Buen fin de semana! Nos vemos la semana que viene.",
+     "pt": "Bom fim de semana! Até a semana que vem.",
+     "de": "Schönes Wochenende! Wir sehen uns nächste Woche.",
+     "ru": "Хороших выходных! Увидимся на следующей неделе.",
+     "uk": "Гарних вихідних! Побачимося наступного тижня."
+    }
    }
   ],
   "check": [
@@ -4534,6 +5836,35 @@
     "text": "Tomorrow I'll ___.",
     "placeholder": "visit my friends"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I was at home last night.",
+    "tr": "Dün gece evdeydim.",
+    "es": "Anoche estuve en casa.",
+    "pt": "Ontem à noite eu estava em casa.",
+    "de": "Gestern Abend war ich zu Hause.",
+    "ru": "Вчера вечером я был дома.",
+    "uk": "Учора ввечері я був удома."
+   },
+   {
+    "en": "We went shopping yesterday.",
+    "tr": "Dün alışverişe gittik.",
+    "es": "Ayer fuimos de compras.",
+    "pt": "Ontem fomos fazer compras.",
+    "de": "Wir waren gestern einkaufen.",
+    "ru": "Вчера мы ходили по магазинам.",
+    "uk": "Учора ми ходили по магазинах."
+   },
+   {
+    "en": "I'll call you tomorrow.",
+    "tr": "Yarın seni ararım.",
+    "es": "Te llamo mañana.",
+    "pt": "Eu te ligo amanhã.",
+    "de": "Ich rufe dich morgen an.",
+    "ru": "Я позвоню тебе завтра.",
+    "uk": "Я подзвоню тобі завтра."
+   }
   ]
  },
  {
@@ -4663,7 +5994,8 @@
    }
   ],
   "roleplay": [],
-  "story": []
+  "story": [],
+  "exampleTranslations": []
  },
  {
   "id": "a2-01",
@@ -4696,27 +6028,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Hi, Anna! Did you have a good vacation?"
+    "text": "Hi, Anna! Did you have a good vacation?",
+    "t": {
+     "en": "Hi, Anna! Did you have a good vacation?",
+     "tr": "Selam Anna! Tatilin güzel geçti mi?",
+     "es": "¡Hola, Anna! ¿Qué tal las vacaciones?",
+     "pt": "Oi, Anna! Suas férias foram boas?",
+     "de": "Hallo, Anna! Hattest du einen schönen Urlaub?",
+     "ru": "Привет, Анна! Хорошо отдохнула?",
+     "uk": "Привіт, Анно! Гарно відпочила?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, I did! I went to Italy with my sister."
+    "text": "Yes, I did! I went to Italy with my sister.",
+    "t": {
+     "en": "Yes, I did! I went to Italy with my sister.",
+     "tr": "Evet! Kız kardeşimle İtalya'ya gittim.",
+     "es": "¡Sí! Fui a Italia con mi hermana.",
+     "pt": "Sim! Fui para a Itália com a minha irmã.",
+     "de": "Ja! Ich war mit meiner Schwester in Italien.",
+     "ru": "Да! Я ездила в Италию с сестрой.",
+     "uk": "Так! Я їздила до Італії із сестрою."
+    }
    },
    {
     "who": "Tom",
-    "text": "Did you stay in a hotel?"
+    "text": "Did you stay in a hotel?",
+    "t": {
+     "en": "Did you stay in a hotel?",
+     "tr": "Otelde mi kaldınız?",
+     "es": "¿Se quedaron en un hotel?",
+     "pt": "Vocês ficaram num hotel?",
+     "de": "Habt ihr im Hotel gewohnt?",
+     "ru": "Вы жили в отеле?",
+     "uk": "Ви жили в готелі?"
+    }
    },
    {
     "who": "Anna",
-    "text": "No, we didn't. We stayed in a small apartment near the beach."
+    "text": "No, we didn't. We stayed in a small apartment near the beach.",
+    "t": {
+     "en": "No, we didn't. We stayed in a small apartment near the beach.",
+     "tr": "Hayır. Plajın yakınında küçük bir dairede kaldık.",
+     "es": "No. Nos quedamos en un apartamento pequeño cerca de la playa.",
+     "pt": "Não. Ficamos num apartamento pequeno perto da praia.",
+     "de": "Nein. Wir haben in einer kleinen Wohnung am Strand gewohnt.",
+     "ru": "Нет. Мы жили в маленькой квартире у пляжа.",
+     "uk": "Ні. Ми жили в маленькій квартирі біля пляжу."
+    }
    },
    {
     "who": "Tom",
-    "text": "What did you do there?"
+    "text": "What did you do there?",
+    "t": {
+     "en": "What did you do there?",
+     "tr": "Orada ne yaptınız?",
+     "es": "¿Qué hicieron allí?",
+     "pt": "O que vocês fizeram lá?",
+     "de": "Was habt ihr dort gemacht?",
+     "ru": "Что вы там делали?",
+     "uk": "Що ви там робили?"
+    }
    },
    {
     "who": "Anna",
-    "text": "We went sightseeing and ate a lot of pizza. But the flight home was terrible. We arrived at 3 a.m.!"
+    "text": "We went sightseeing and ate a lot of pizza. But the flight home was terrible. We arrived at 3 a.m.!",
+    "t": {
+     "en": "We went sightseeing and ate a lot of pizza. But the flight home was terrible. We arrived at 3 a.m.!",
+     "tr": "Gezdik ve bol bol pizza yedik. Ama dönüş uçuşu berbattı. Gece üçte vardık!",
+     "es": "Hicimos turismo y comimos mucha pizza. Pero el vuelo de vuelta fue horrible. ¡Llegamos a las 3 de la mañana!",
+     "pt": "Passeamos e comemos muita pizza. Mas o voo de volta foi horrível. Chegamos às 3 da manhã!",
+     "de": "Wir haben Sehenswürdigkeiten besichtigt und viel Pizza gegessen. Aber der Rückflug war schrecklich. Wir kamen um 3 Uhr nachts an!",
+     "ru": "Мы гуляли по городу и ели много пиццы. Но обратный рейс был ужасный. Мы прилетели в 3 часа ночи!",
+     "uk": "Ми гуляли містом і їли багато піци. Але зворотний рейс був жахливий. Ми прилетіли о третій ночі!"
+    }
    }
   ],
   "check": [
@@ -4935,6 +6321,35 @@
     "text": "I didn't ___.",
     "placeholder": "want to go home"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "We flew to Rome last July.",
+    "tr": "Geçen temmuz Roma'ya uçtuk.",
+    "es": "Volamos a Roma el julio pasado.",
+    "pt": "Voamos para Roma em julho passado.",
+    "de": "Wir sind letzten Juli nach Rom geflogen.",
+    "ru": "Прошлым июлем мы летали в Рим.",
+    "uk": "Минулого липня ми летіли до Рима."
+   },
+   {
+    "en": "I didn't buy any souvenirs.",
+    "tr": "Hiç hediyelik eşya almadım.",
+    "es": "No compré ningún recuerdo.",
+    "pt": "Não comprei nenhuma lembrancinha.",
+    "de": "Ich habe keine Souvenirs gekauft.",
+    "ru": "Я не купила никаких сувениров.",
+    "uk": "Я не купила жодних сувенірів."
+   },
+   {
+    "en": "Where did you stay?",
+    "tr": "Nerede kaldın?",
+    "es": "¿Dónde te quedaste?",
+    "pt": "Onde você ficou?",
+    "de": "Wo hast du gewohnt?",
+    "ru": "Где ты жил?",
+    "uk": "Де ти жив?"
+   }
   ]
  },
  {
@@ -4966,27 +6381,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Anna, what happened to your phone? The screen is broken!"
+    "text": "Anna, what happened to your phone? The screen is broken!",
+    "t": {
+     "en": "Anna, what happened to your phone? The screen is broken!",
+     "tr": "Anna, telefonuna ne oldu? Ekranı kırık!",
+     "es": "Anna, ¿qué le pasó a tu teléfono? ¡La pantalla está rota!",
+     "pt": "Anna, o que aconteceu com o seu celular? A tela está quebrada!",
+     "de": "Anna, was ist mit deinem Handy passiert? Der Bildschirm ist kaputt!",
+     "ru": "Анна, что с твоим телефоном? Экран разбит!",
+     "uk": "Анно, що з твоїм телефоном? Екран розбитий!"
+    }
    },
    {
     "who": "Anna",
-    "text": "I was walking to work when a boy ran into me."
+    "text": "I was walking to work when a boy ran into me.",
+    "t": {
+     "en": "I was walking to work when a boy ran into me.",
+     "tr": "İşe yürüyordum, bir çocuk bana çarptı.",
+     "es": "Iba caminando al trabajo cuando un chico chocó conmigo.",
+     "pt": "Eu estava indo a pé para o trabalho quando um menino esbarrou em mim.",
+     "de": "Ich ging zur Arbeit, als ein Junge in mich hineinlief.",
+     "ru": "Я шла на работу, и тут в меня врезался мальчик.",
+     "uk": "Я йшла на роботу, і тут у мене врізався хлопчик."
+    }
    },
    {
     "who": "Tom",
-    "text": "Oh no! What were you doing?"
+    "text": "Oh no! What were you doing?",
+    "t": {
+     "en": "Oh no! What were you doing?",
+     "tr": "Olamaz! Ne yapıyordun?",
+     "es": "¡Oh, no! ¿Qué estabas haciendo?",
+     "pt": "Ah, não! O que você estava fazendo?",
+     "de": "Oh nein! Was hast du gerade gemacht?",
+     "ru": "О нет! А что ты делала?",
+     "uk": "О ні! А що ти робила?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I was talking to my mom on the phone. I dropped it."
+    "text": "I was talking to my mom on the phone. I dropped it.",
+    "t": {
+     "en": "I was talking to my mom on the phone. I dropped it.",
+     "tr": "Annemle telefonda konuşuyordum. Telefonu düşürdüm.",
+     "es": "Estaba hablando por teléfono con mi mamá. Se me cayó.",
+     "pt": "Eu estava falando com a minha mãe no telefone. Deixei cair.",
+     "de": "Ich habe mit meiner Mama telefoniert. Es ist mir runtergefallen.",
+     "ru": "Я говорила по телефону с мамой. Я его уронила.",
+     "uk": "Я говорила по телефону з мамою. Я його впустила."
+    }
    },
    {
     "who": "Tom",
-    "text": "Were you hurt?"
+    "text": "Were you hurt?",
+    "t": {
+     "en": "Were you hurt?",
+     "tr": "Yaralandın mı?",
+     "es": "¿Te hiciste daño?",
+     "pt": "Você se machucou?",
+     "de": "Hast du dich verletzt?",
+     "ru": "Ты не ушиблась?",
+     "uk": "Ти не забилася?"
+    }
    },
    {
     "who": "Anna",
-    "text": "No, I wasn't. But while I was picking up my phone, the boy disappeared!"
+    "text": "No, I wasn't. But while I was picking up my phone, the boy disappeared!",
+    "t": {
+     "en": "No, I wasn't. But while I was picking up my phone, the boy disappeared!",
+     "tr": "Hayır. Ama ben telefonumu alırken çocuk ortadan kayboldu!",
+     "es": "No. ¡Pero mientras recogía el teléfono, el chico desapareció!",
+     "pt": "Não. Mas enquanto eu pegava o celular, o menino sumiu!",
+     "de": "Nein. Aber während ich mein Handy aufhob, war der Junge verschwunden!",
+     "ru": "Нет. Но пока я поднимала телефон, мальчик исчез!",
+     "uk": "Ні. Але поки я піднімала телефон, хлопчик зник!"
+    }
    }
   ],
   "check": [
@@ -5194,6 +6663,35 @@
     "text": "At midnight I was ___.",
     "placeholder": "sleeping"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I was sleeping when you called.",
+    "tr": "Sen aradığında uyuyordum.",
+    "es": "Estaba durmiendo cuando llamaste.",
+    "pt": "Eu estava dormindo quando você ligou.",
+    "de": "Ich habe geschlafen, als du angerufen hast.",
+    "ru": "Я спал, когда ты позвонил.",
+    "uk": "Я спав, коли ти подзвонив."
+   },
+   {
+    "en": "What were you doing at 9 p.m.?",
+    "tr": "Akşam dokuzda ne yapıyordun?",
+    "es": "¿Qué estabas haciendo a las 9 de la noche?",
+    "pt": "O que você estava fazendo às 9 da noite?",
+    "de": "Was hast du um 21 Uhr gemacht?",
+    "ru": "Что ты делал в 9 вечера?",
+    "uk": "Що ти робив о 9 вечора?"
+   },
+   {
+    "en": "While we were driving, it started to rain.",
+    "tr": "Biz araba sürerken yağmur başladı.",
+    "es": "Mientras conducíamos, empezó a llover.",
+    "pt": "Enquanto dirigíamos, começou a chover.",
+    "de": "Während wir fuhren, fing es an zu regnen.",
+    "ru": "Пока мы ехали, начался дождь.",
+    "uk": "Поки ми їхали, почався дощ."
+   }
   ]
  },
  {
@@ -5225,27 +6723,81 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "What are you going to do this weekend?"
+    "text": "What are you going to do this weekend?",
+    "t": {
+     "en": "What are you going to do this weekend?",
+     "tr": "Bu hafta sonu ne yapacaksın?",
+     "es": "¿Qué vas a hacer este fin de semana?",
+     "pt": "O que você vai fazer neste fim de semana?",
+     "de": "Was hast du dieses Wochenende vor?",
+     "ru": "Что ты собираешься делать в эти выходные?",
+     "uk": "Що ти збираєшся робити цими вихідними?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I'm going to visit my grandparents. And you?"
+    "text": "I'm going to visit my grandparents. And you?",
+    "t": {
+     "en": "I'm going to visit my grandparents. And you?",
+     "tr": "Büyükannemle büyükbabamı ziyaret edeceğim. Ya sen?",
+     "es": "Voy a visitar a mis abuelos. ¿Y tú?",
+     "pt": "Vou visitar meus avós. E você?",
+     "de": "Ich besuche meine Großeltern. Und du?",
+     "ru": "Я собираюсь навестить бабушку и дедушку. А ты?",
+     "uk": "Я збираюся відвідати бабусю й дідуся. А ти?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I'm going to start a new course. I'm going to learn Spanish!"
+    "text": "I'm going to start a new course. I'm going to learn Spanish!",
+    "t": {
+     "en": "I'm going to start a new course. I'm going to learn Spanish!",
+     "tr": "Yeni bir kursa başlayacağım. İspanyolca öğreneceğim!",
+     "es": "Voy a empezar un curso nuevo. ¡Voy a aprender español!",
+     "pt": "Vou começar um curso novo. Vou aprender espanhol!",
+     "de": "Ich fange einen neuen Kurs an. Ich lerne Spanisch!",
+     "ru": "Я собираюсь начать новый курс. Буду учить испанский!",
+     "uk": "Я збираюся почати новий курс. Вчитиму іспанську!"
+    }
    },
    {
     "who": "Tom",
-    "text": "Great! Why?"
+    "text": "Great! Why?",
+    "t": {
+     "en": "Great! Why?",
+     "tr": "Harika! Neden?",
+     "es": "¡Genial! ¿Por qué?",
+     "pt": "Ótimo! Por quê?",
+     "de": "Super! Warum?",
+     "ru": "Отлично! Зачем?",
+     "uk": "Чудово! Навіщо?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Because I'm going to travel to Mexico next summer. I'm saving money for the trip."
+    "text": "Because I'm going to travel to Mexico next summer. I'm saving money for the trip.",
+    "t": {
+     "en": "Because I'm going to travel to Mexico next summer. I'm saving money for the trip.",
+     "tr": "Çünkü gelecek yaz Meksika'ya gideceğim. Yolculuk için para biriktiriyorum.",
+     "es": "Porque voy a viajar a México el próximo verano. Estoy ahorrando para el viaje.",
+     "pt": "Porque vou viajar para o México no próximo verão. Estou economizando para a viagem.",
+     "de": "Weil ich nächsten Sommer nach Mexiko reise. Ich spare Geld für die Reise.",
+     "ru": "Потому что следующим летом я поеду в Мексику. Я коплю деньги на поездку.",
+     "uk": "Бо наступного літа я поїду до Мексики. Я збираю гроші на подорож."
+    }
    },
    {
     "who": "Tom",
-    "text": "Look at those clouds. I think it's going to rain!"
+    "text": "Look at those clouds. I think it's going to rain!",
+    "t": {
+     "en": "Look at those clouds. I think it's going to rain!",
+     "tr": "Şu bulutlara bak. Bence yağmur yağacak!",
+     "es": "Mira esas nubes. ¡Creo que va a llover!",
+     "pt": "Olha aquelas nuvens. Acho que vai chover!",
+     "de": "Schau dir die Wolken an. Ich glaube, es wird regnen!",
+     "ru": "Посмотри на эти тучи. Кажется, будет дождь!",
+     "uk": "Подивись на ці хмари. Здається, буде дощ!"
+    }
    }
   ],
   "check": [
@@ -5456,6 +7008,35 @@
     "text": "Someday I'll ___.",
     "placeholder": "speak English very well"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "We're going to move to a new apartment.",
+    "tr": "Yeni bir daireye taşınacağız.",
+    "es": "Nos vamos a mudar a un apartamento nuevo.",
+    "pt": "Vamos nos mudar para um apartamento novo.",
+    "de": "Wir ziehen in eine neue Wohnung.",
+    "ru": "Мы собираемся переехать в новую квартиру.",
+    "uk": "Ми збираємося переїхати в нову квартиру."
+   },
+   {
+    "en": "Are you going to watch the game tonight?",
+    "tr": "Bu akşam maçı izleyecek misin?",
+    "es": "¿Vas a ver el partido esta noche?",
+    "pt": "Você vai assistir ao jogo hoje à noite?",
+    "de": "Schaust du heute Abend das Spiel?",
+    "ru": "Ты будешь смотреть матч сегодня вечером?",
+    "uk": "Ти дивитимешся матч сьогодні ввечері?"
+   },
+   {
+    "en": "I'm thirsty. I'll get some water.",
+    "tr": "Susadım. Biraz su alayım.",
+    "es": "Tengo sed. Voy por agua.",
+    "pt": "Estou com sede. Vou pegar água.",
+    "de": "Ich habe Durst. Ich hole mir Wasser.",
+    "ru": "Я хочу пить. Возьму воды.",
+    "uk": "Я хочу пити. Візьму води."
+   }
   ]
  },
  {
@@ -5485,27 +7066,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Do you prefer the city or the countryside?"
+    "text": "Do you prefer the city or the countryside?",
+    "t": {
+     "en": "Do you prefer the city or the countryside?",
+     "tr": "Şehri mi tercih edersin, kırsalı mı?",
+     "es": "¿Prefieres la ciudad o el campo?",
+     "pt": "Você prefere a cidade ou o campo?",
+     "de": "Magst du lieber die Stadt oder das Land?",
+     "ru": "Ты предпочитаешь город или деревню?",
+     "uk": "Ти віддаєш перевагу місту чи селу?"
+    }
    },
    {
     "who": "Anna",
-    "text": "The countryside. It's quieter and cheaper than the city."
+    "text": "The countryside. It's quieter and cheaper than the city.",
+    "t": {
+     "en": "The countryside. It's quieter and cheaper than the city.",
+     "tr": "Kırsalı. Şehirden daha sakin ve daha ucuz.",
+     "es": "El campo. Es más tranquilo y más barato que la ciudad.",
+     "pt": "O campo. É mais tranquilo e mais barato que a cidade.",
+     "de": "Das Land. Es ist ruhiger und billiger als die Stadt.",
+     "ru": "Деревню. Там тише и дешевле, чем в городе.",
+     "uk": "Село. Там тихіше й дешевше, ніж у місті."
+    }
    },
    {
     "who": "Tom",
-    "text": "But the city is more interesting! There are more cafés and museums."
+    "text": "But the city is more interesting! There are more cafés and museums.",
+    "t": {
+     "en": "But the city is more interesting! There are more cafés and museums.",
+     "tr": "Ama şehir daha ilginç! Daha çok kafe ve müze var.",
+     "es": "¡Pero la ciudad es más interesante! Hay más cafés y museos.",
+     "pt": "Mas a cidade é mais interessante! Tem mais cafés e museus.",
+     "de": "Aber die Stadt ist interessanter! Es gibt mehr Cafés und Museen.",
+     "ru": "Но в городе интереснее! Там больше кафе и музеев.",
+     "uk": "Але в місті цікавіше! Там більше кафе й музеїв."
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, but it's also noisier and more crowded."
+    "text": "Yes, but it's also noisier and more crowded.",
+    "t": {
+     "en": "Yes, but it's also noisier and more crowded.",
+     "tr": "Evet, ama aynı zamanda daha gürültülü ve daha kalabalık.",
+     "es": "Sí, pero también es más ruidosa y está más llena de gente.",
+     "pt": "Sim, mas também é mais barulhenta e mais cheia.",
+     "de": "Ja, aber sie ist auch lauter und voller.",
+     "ru": "Да, но там и шумнее, и людей больше.",
+     "uk": "Так, але там і шумніше, і людей більше."
+    }
    },
    {
     "who": "Tom",
-    "text": "That's true. And the air in the village is better."
+    "text": "That's true. And the air in the village is better.",
+    "t": {
+     "en": "That's true. And the air in the village is better.",
+     "tr": "Doğru. Köyde hava da daha iyi.",
+     "es": "Es verdad. Y el aire en el pueblo es mejor.",
+     "pt": "É verdade. E o ar no interior é melhor.",
+     "de": "Das stimmt. Und die Luft im Dorf ist besser.",
+     "ru": "Это правда. И воздух в деревне лучше.",
+     "uk": "Це правда. І повітря в селі краще."
+    }
    },
    {
     "who": "Anna",
-    "text": "Exactly! Life is slower, but it's happier."
+    "text": "Exactly! Life is slower, but it's happier.",
+    "t": {
+     "en": "Exactly! Life is slower, but it's happier.",
+     "tr": "Aynen! Hayat daha yavaş ama daha mutlu.",
+     "es": "¡Exacto! La vida es más lenta, pero más feliz.",
+     "pt": "Exatamente! A vida é mais lenta, mas é mais feliz.",
+     "de": "Genau! Das Leben ist langsamer, aber glücklicher.",
+     "ru": "Именно! Жизнь медленнее, но счастливее.",
+     "uk": "Саме так! Життя повільніше, але щасливіше."
+    }
    }
   ],
   "check": [
@@ -5714,6 +7349,35 @@
     "text": "I think summer is ___ than winter.",
     "placeholder": "better"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "Istanbul is bigger than Antalya.",
+    "tr": "İstanbul Antalya'dan daha büyük.",
+    "es": "Estambul es más grande que Antalya.",
+    "pt": "Istambul é maior que Antalya.",
+    "de": "Istanbul ist größer als Antalya.",
+    "ru": "Стамбул больше, чем Анталья.",
+    "uk": "Стамбул більший за Анталію."
+   },
+   {
+    "en": "My new job is more interesting.",
+    "tr": "Yeni işim daha ilginç.",
+    "es": "Mi nuevo trabajo es más interesante.",
+    "pt": "Meu novo trabalho é mais interessante.",
+    "de": "Mein neuer Job ist interessanter.",
+    "ru": "Моя новая работа интереснее.",
+    "uk": "Моя нова робота цікавіша."
+   },
+   {
+    "en": "The weather today is worse than yesterday.",
+    "tr": "Bugün hava dünden daha kötü.",
+    "es": "Hoy el tiempo está peor que ayer.",
+    "pt": "O tempo hoje está pior que ontem.",
+    "de": "Das Wetter ist heute schlechter als gestern.",
+    "ru": "Погода сегодня хуже, чем вчера.",
+    "uk": "Погода сьогодні гірша, ніж учора."
+   }
   ]
  },
  {
@@ -5843,7 +7507,8 @@
    }
   ],
   "roleplay": [],
-  "story": []
+  "story": [],
+  "exampleTranslations": []
  },
  {
   "id": "a2-05",
@@ -5874,27 +7539,81 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Let's do a quiz! What's the longest river in the world?"
+    "text": "Let's do a quiz! What's the longest river in the world?",
+    "t": {
+     "en": "Let's do a quiz! What's the longest river in the world?",
+     "tr": "Hadi bilgi yarışması yapalım! Dünyanın en uzun nehri hangisi?",
+     "es": "¡Hagamos un concurso! ¿Cuál es el río más largo del mundo?",
+     "pt": "Vamos fazer um quiz! Qual é o rio mais longo do mundo?",
+     "de": "Lass uns ein Quiz machen! Was ist der längste Fluss der Welt?",
+     "ru": "Давай викторину! Какая самая длинная река в мире?",
+     "uk": "Давай вікторину! Яка найдовша річка у світі?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I think it's the Nile. Or maybe the Amazon."
+    "text": "I think it's the Nile. Or maybe the Amazon.",
+    "t": {
+     "en": "I think it's the Nile. Or maybe the Amazon.",
+     "tr": "Bence Nil. Ya da belki Amazon.",
+     "es": "Creo que es el Nilo. O quizás el Amazonas.",
+     "pt": "Acho que é o Nilo. Ou talvez o Amazonas.",
+     "de": "Ich glaube, der Nil. Oder vielleicht der Amazonas.",
+     "ru": "Думаю, Нил. Или, может, Амазонка.",
+     "uk": "Думаю, Ніл. Або, може, Амазонка."
+    }
    },
    {
     "who": "Anna",
-    "text": "Good! And what's the highest mountain?"
+    "text": "Good! And what's the highest mountain?",
+    "t": {
+     "en": "Good! And what's the highest mountain?",
+     "tr": "Güzel! Peki en yüksek dağ hangisi?",
+     "es": "¡Bien! ¿Y cuál es la montaña más alta?",
+     "pt": "Boa! E qual é a montanha mais alta?",
+     "de": "Gut! Und was ist der höchste Berg?",
+     "ru": "Хорошо! А какая самая высокая гора?",
+     "uk": "Добре! А яка найвища гора?"
+    }
    },
    {
     "who": "Tom",
-    "text": "That's easy – Everest! It's the most famous mountain in the world."
+    "text": "That's easy – Everest! It's the most famous mountain in the world.",
+    "t": {
+     "en": "That's easy – Everest! It's the most famous mountain in the world.",
+     "tr": "Bu kolay – Everest! Dünyanın en ünlü dağı.",
+     "es": "Eso es fácil: ¡el Everest! Es la montaña más famosa del mundo.",
+     "pt": "Essa é fácil: o Everest! É a montanha mais famosa do mundo.",
+     "de": "Das ist leicht – der Everest! Er ist der berühmteste Berg der Welt.",
+     "ru": "Это легко – Эверест! Это самая известная гора в мире.",
+     "uk": "Це легко – Еверест! Це найвідоміша гора у світі."
+    }
    },
    {
     "who": "Anna",
-    "text": "Right! Last question: what's the best city for food?"
+    "text": "Right! Last question: what's the best city for food?",
+    "t": {
+     "en": "Right! Last question: what's the best city for food?",
+     "tr": "Doğru! Son soru: yemek için en iyi şehir hangisi?",
+     "es": "¡Correcto! Última pregunta: ¿cuál es la mejor ciudad para comer?",
+     "pt": "Certo! Última pergunta: qual é a melhor cidade para comer?",
+     "de": "Richtig! Letzte Frage: Welche Stadt hat das beste Essen?",
+     "ru": "Верно! Последний вопрос: какой город лучший для еды?",
+     "uk": "Правильно! Останнє питання: яке місто найкраще для їжі?"
+    }
    },
    {
     "who": "Tom",
-    "text": "For me, the best city is Istanbul. It has the most delicious kebabs!"
+    "text": "For me, the best city is Istanbul. It has the most delicious kebabs!",
+    "t": {
+     "en": "For me, the best city is Istanbul. It has the most delicious kebabs!",
+     "tr": "Bence en iyi şehir İstanbul. En lezzetli kebaplar orada!",
+     "es": "Para mí, la mejor ciudad es Estambul. ¡Tiene los kebabs más ricos!",
+     "pt": "Para mim, a melhor cidade é Istambul. Tem os kebabs mais gostosos!",
+     "de": "Für mich ist Istanbul die beste Stadt. Dort gibt es die leckersten Kebabs!",
+     "ru": "Для меня лучший город – Стамбул. Там самые вкусные кебабы!",
+     "uk": "Для мене найкраще місто – Стамбул. Там найсмачніші кебаби!"
+    }
    }
   ],
   "check": [
@@ -6098,6 +7817,35 @@
     "text": "The tallest person in my family is ___.",
     "placeholder": "my brother"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "Everest is the highest mountain in the world.",
+    "tr": "Everest dünyanın en yüksek dağıdır.",
+    "es": "El Everest es la montaña más alta del mundo.",
+    "pt": "O Everest é a montanha mais alta do mundo.",
+    "de": "Der Everest ist der höchste Berg der Welt.",
+    "ru": "Эверест – самая высокая гора в мире.",
+    "uk": "Еверест – найвища гора у світі."
+   },
+   {
+    "en": "This is the best day of my life!",
+    "tr": "Bu hayatımın en güzel günü!",
+    "es": "¡Es el mejor día de mi vida!",
+    "pt": "Este é o melhor dia da minha vida!",
+    "de": "Das ist der beste Tag meines Lebens!",
+    "ru": "Это лучший день в моей жизни!",
+    "uk": "Це найкращий день у моєму житті!"
+   },
+   {
+    "en": "She's the most famous singer in Turkey.",
+    "tr": "O, Türkiye'nin en ünlü şarkıcısı.",
+    "es": "Es la cantante más famosa de Turquía.",
+    "pt": "Ela é a cantora mais famosa da Turquia.",
+    "de": "Sie ist die berühmteste Sängerin der Türkei.",
+    "ru": "Она самая известная певица в Турции.",
+    "uk": "Вона найвідоміша співачка в Туреччині."
+   }
   ]
  },
  {
@@ -6131,31 +7879,94 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Hello, Mr. Baker. What's the matter?"
+    "text": "Hello, Mr. Baker. What's the matter?",
+    "t": {
+     "en": "Hello, Mr. Baker. What's the matter?",
+     "tr": "Merhaba Bay Baker. Neyiniz var?",
+     "es": "Hola, señor Baker. ¿Qué le pasa?",
+     "pt": "Olá, senhor Baker. O que o senhor tem?",
+     "de": "Hallo, Herr Baker. Was fehlt Ihnen?",
+     "ru": "Здравствуйте, мистер Бейкер. Что случилось?",
+     "uk": "Добрий день, пане Бейкер. Що сталося?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I feel terrible. I have a headache and a sore throat."
+    "text": "I feel terrible. I have a headache and a sore throat.",
+    "t": {
+     "en": "I feel terrible. I have a headache and a sore throat.",
+     "tr": "Kendimi berbat hissediyorum. Başım ağrıyor ve boğazım ağrıyor.",
+     "es": "Me siento fatal. Me duele la cabeza y la garganta.",
+     "pt": "Estou me sentindo péssimo. Estou com dor de cabeça e dor de garganta.",
+     "de": "Mir geht es schlecht. Ich habe Kopfschmerzen und Halsschmerzen.",
+     "ru": "Я ужасно себя чувствую. У меня болит голова и горло.",
+     "uk": "Я жахливо почуваюся. У мене болить голова і горло."
+    }
    },
    {
     "who": "Anna",
-    "text": "Do you have a fever?"
+    "text": "Do you have a fever?",
+    "t": {
+     "en": "Do you have a fever?",
+     "tr": "Ateşiniz var mı?",
+     "es": "¿Tiene fiebre?",
+     "pt": "O senhor está com febre?",
+     "de": "Haben Sie Fieber?",
+     "ru": "У вас температура?",
+     "uk": "У вас температура?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Yes, a little. And I can't sleep because I'm coughing."
+    "text": "Yes, a little. And I can't sleep because I'm coughing.",
+    "t": {
+     "en": "Yes, a little. And I can't sleep because I'm coughing.",
+     "tr": "Evet, biraz. Öksürdüğüm için uyuyamıyorum.",
+     "es": "Sí, un poco. Y no puedo dormir porque toso.",
+     "pt": "Sim, um pouco. E não consigo dormir porque estou tossindo.",
+     "de": "Ja, ein bisschen. Und ich kann nicht schlafen, weil ich huste.",
+     "ru": "Да, немного. И я не могу спать, потому что кашляю.",
+     "uk": "Так, трохи. І я не можу спати, бо кашляю."
+    }
    },
    {
     "who": "Anna",
-    "text": "You have a cold. You should stay in bed and drink a lot of water. You shouldn't go to work this week."
+    "text": "You have a cold. You should stay in bed and drink a lot of water. You shouldn't go to work this week.",
+    "t": {
+     "en": "You have a cold. You should stay in bed and drink a lot of water. You shouldn't go to work this week.",
+     "tr": "Soğuk algınlığınız var. Yatakta kalmalı ve bol su içmelisiniz. Bu hafta işe gitmemelisiniz.",
+     "es": "Tiene un resfriado. Debería quedarse en cama y beber mucha agua. No debería ir a trabajar esta semana.",
+     "pt": "O senhor está resfriado. Deve ficar de cama e beber muita água. Não deve ir trabalhar esta semana.",
+     "de": "Sie sind erkältet. Sie sollten im Bett bleiben und viel Wasser trinken. Sie sollten diese Woche nicht arbeiten gehen.",
+     "ru": "У вас простуда. Вам стоит лежать в постели и пить много воды. На этой неделе вам не стоит ходить на работу.",
+     "uk": "У вас застуда. Вам варто лежати в ліжку і пити багато води. Цього тижня вам не варто йти на роботу."
+    }
    },
    {
     "who": "Tom",
-    "text": "Should I take any medicine?"
+    "text": "Should I take any medicine?",
+    "t": {
+     "en": "Should I take any medicine?",
+     "tr": "İlaç almalı mıyım?",
+     "es": "¿Debo tomar algún medicamento?",
+     "pt": "Devo tomar algum remédio?",
+     "de": "Soll ich Medikamente nehmen?",
+     "ru": "Мне нужно принимать лекарства?",
+     "uk": "Мені треба пити ліки?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Take these tablets twice a day, after meals. You'll feel better soon."
+    "text": "Take these tablets twice a day, after meals. You'll feel better soon.",
+    "t": {
+     "en": "Take these tablets twice a day, after meals. You'll feel better soon.",
+     "tr": "Bu tabletleri günde iki kez, yemekten sonra alın. Yakında daha iyi hissedeceksiniz.",
+     "es": "Tome estas pastillas dos veces al día, después de las comidas. Pronto se sentirá mejor.",
+     "pt": "Tome estes comprimidos duas vezes por dia, depois das refeições. Logo vai se sentir melhor.",
+     "de": "Nehmen Sie diese Tabletten zweimal am Tag nach dem Essen. Es geht Ihnen bald besser.",
+     "ru": "Принимайте эти таблетки два раза в день после еды. Скоро вам станет лучше.",
+     "uk": "Приймайте ці таблетки двічі на день після їжі. Скоро вам стане краще."
+    }
    }
   ],
   "check": [
@@ -6369,6 +8180,35 @@
     "text": "You shouldn't ___ before bed.",
     "placeholder": "drink coffee"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "You should see a doctor.",
+    "tr": "Doktora görünmelisin.",
+    "es": "Deberías ir al médico.",
+    "pt": "Você deveria ir ao médico.",
+    "de": "Du solltest zum Arzt gehen.",
+    "ru": "Тебе стоит сходить к врачу.",
+    "uk": "Тобі варто піти до лікаря."
+   },
+   {
+    "en": "I have a terrible headache.",
+    "tr": "Başım çok kötü ağrıyor.",
+    "es": "Tengo un dolor de cabeza terrible.",
+    "pt": "Estou com uma dor de cabeça terrível.",
+    "de": "Ich habe schreckliche Kopfschmerzen.",
+    "ru": "У меня ужасно болит голова.",
+    "uk": "У мене жахливо болить голова."
+   },
+   {
+    "en": "You shouldn't eat so much junk food.",
+    "tr": "Bu kadar abur cubur yememelisin.",
+    "es": "No deberías comer tanta comida chatarra.",
+    "pt": "Você não deveria comer tanta porcaria.",
+    "de": "Du solltest nicht so viel Junkfood essen.",
+    "ru": "Тебе не стоит есть столько фастфуда.",
+    "uk": "Тобі не варто їсти стільки фастфуду."
+   }
   ]
  },
  {
@@ -6400,31 +8240,94 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Welcome to your first day, Tom! Here are the rules."
+    "text": "Welcome to your first day, Tom! Here are the rules.",
+    "t": {
+     "en": "Welcome to your first day, Tom! Here are the rules.",
+     "tr": "İlk gününe hoş geldin, Tom! İşte kurallar.",
+     "es": "¡Bienvenido a tu primer día, Tom! Estas son las reglas.",
+     "pt": "Bem-vindo ao seu primeiro dia, Tom! Aqui estão as regras.",
+     "de": "Willkommen an deinem ersten Tag, Tom! Hier sind die Regeln.",
+     "ru": "Добро пожаловать в твой первый день, Том! Вот правила.",
+     "uk": "Ласкаво просимо в перший день, Томе! Ось правила."
+    }
    },
    {
     "who": "Tom",
-    "text": "OK. Do I have to wear a uniform?"
+    "text": "OK. Do I have to wear a uniform?",
+    "t": {
+     "en": "OK. Do I have to wear a uniform?",
+     "tr": "Tamam. Üniforma giymek zorunda mıyım?",
+     "es": "Vale. ¿Tengo que llevar uniforme?",
+     "pt": "Tá. Eu tenho que usar uniforme?",
+     "de": "Okay. Muss ich eine Uniform tragen?",
+     "ru": "Хорошо. Мне нужно носить форму?",
+     "uk": "Добре. Мені треба носити форму?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, you have to wear a uniform and a helmet in the factory. You must be careful."
+    "text": "Yes, you have to wear a uniform and a helmet in the factory. You must be careful.",
+    "t": {
+     "en": "Yes, you have to wear a uniform and a helmet in the factory. You must be careful.",
+     "tr": "Evet, fabrikada üniforma ve kask giymek zorundasın. Dikkatli olmalısın.",
+     "es": "Sí, tienes que llevar uniforme y casco en la fábrica. Debes tener cuidado.",
+     "pt": "Sim, você tem que usar uniforme e capacete na fábrica. Você precisa ter cuidado.",
+     "de": "Ja, in der Fabrik musst du eine Uniform und einen Helm tragen. Du musst vorsichtig sein.",
+     "ru": "Да, на заводе нужно носить форму и каску. Ты должен быть осторожен.",
+     "uk": "Так, на заводі треба носити форму і каску. Ти маєш бути обережним."
+    }
    },
    {
     "who": "Tom",
-    "text": "Do I have to come at 8?"
+    "text": "Do I have to come at 8?",
+    "t": {
+     "en": "Do I have to come at 8?",
+     "tr": "Saat sekizde gelmek zorunda mıyım?",
+     "es": "¿Tengo que venir a las 8?",
+     "pt": "Tenho que chegar às 8?",
+     "de": "Muss ich um 8 kommen?",
+     "ru": "Мне нужно приходить к 8?",
+     "uk": "Мені треба приходити о 8?"
+    }
    },
    {
     "who": "Anna",
-    "text": "You have to be on time, but you don't have to come on Saturdays."
+    "text": "You have to be on time, but you don't have to come on Saturdays.",
+    "t": {
+     "en": "You have to be on time, but you don't have to come on Saturdays.",
+     "tr": "Zamanında gelmek zorundasın ama cumartesi gelmek zorunda değilsin.",
+     "es": "Tienes que ser puntual, pero no tienes que venir los sábados.",
+     "pt": "Você tem que ser pontual, mas não precisa vir aos sábados.",
+     "de": "Du musst pünktlich sein, aber samstags musst du nicht kommen.",
+     "ru": "Нужно приходить вовремя, но по субботам приходить не нужно.",
+     "uk": "Треба приходити вчасно, але по суботах приходити не треба."
+    }
    },
    {
     "who": "Tom",
-    "text": "Great! Can I use my phone?"
+    "text": "Great! Can I use my phone?",
+    "t": {
+     "en": "Great! Can I use my phone?",
+     "tr": "Harika! Telefonumu kullanabilir miyim?",
+     "es": "¡Genial! ¿Puedo usar el teléfono?",
+     "pt": "Ótimo! Posso usar o celular?",
+     "de": "Super! Darf ich mein Handy benutzen?",
+     "ru": "Отлично! Можно пользоваться телефоном?",
+     "uk": "Чудово! Можна користуватися телефоном?"
+    }
    },
    {
     "who": "Anna",
-    "text": "No, you mustn't use your phone in the factory. It's dangerous."
+    "text": "No, you mustn't use your phone in the factory. It's dangerous.",
+    "t": {
+     "en": "No, you mustn't use your phone in the factory. It's dangerous.",
+     "tr": "Hayır, fabrikada telefon kullanmamalısın. Tehlikeli.",
+     "es": "No, no debes usar el teléfono en la fábrica. Es peligroso.",
+     "pt": "Não, você não pode usar o celular na fábrica. É perigoso.",
+     "de": "Nein, in der Fabrik darfst du dein Handy nicht benutzen. Das ist gefährlich.",
+     "ru": "Нет, на заводе нельзя пользоваться телефоном. Это опасно.",
+     "uk": "Ні, на заводі не можна користуватися телефоном. Це небезпечно."
+    }
    }
   ],
   "check": [
@@ -6629,6 +8532,35 @@
     "text": "In my home you mustn't ___.",
     "placeholder": "wear shoes"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I have to get up early tomorrow.",
+    "tr": "Yarın erken kalkmak zorundayım.",
+    "es": "Mañana tengo que levantarme temprano.",
+    "pt": "Amanhã eu tenho que acordar cedo.",
+    "de": "Ich muss morgen früh aufstehen.",
+    "ru": "Завтра мне нужно рано встать.",
+    "uk": "Завтра мені треба рано встати."
+   },
+   {
+    "en": "You don't have to wear a tie.",
+    "tr": "Kravat takmak zorunda değilsin.",
+    "es": "No tienes que llevar corbata.",
+    "pt": "Você não precisa usar gravata.",
+    "de": "Du musst keine Krawatte tragen.",
+    "ru": "Тебе не обязательно носить галстук.",
+    "uk": "Тобі не обов'язково носити краватку."
+   },
+   {
+    "en": "You mustn't park here.",
+    "tr": "Buraya park etmemelisin.",
+    "es": "No debes estacionar aquí.",
+    "pt": "Você não pode estacionar aqui.",
+    "de": "Du darfst hier nicht parken.",
+    "ru": "Здесь нельзя парковаться.",
+    "uk": "Тут не можна паркуватися."
+   }
   ]
  },
  {
@@ -6660,27 +8592,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Have you ever been to Japan?"
+    "text": "Have you ever been to Japan?",
+    "t": {
+     "en": "Have you ever been to Japan?",
+     "tr": "Hiç Japonya'ya gittin mi?",
+     "es": "¿Alguna vez has estado en Japón?",
+     "pt": "Você já foi ao Japão?",
+     "de": "Warst du schon mal in Japan?",
+     "ru": "Ты когда-нибудь был в Японии?",
+     "uk": "Ти колись був у Японії?"
+    }
    },
    {
     "who": "Anna",
-    "text": "No, I haven't. But I've been to China twice!"
+    "text": "No, I haven't. But I've been to China twice!",
+    "t": {
+     "en": "No, I haven't. But I've been to China twice!",
+     "tr": "Hayır, gitmedim. Ama Çin'e iki kez gittim!",
+     "es": "No. ¡Pero he estado en China dos veces!",
+     "pt": "Não. Mas já fui à China duas vezes!",
+     "de": "Nein. Aber ich war schon zweimal in China!",
+     "ru": "Нет. Но я был в Китае дважды!",
+     "uk": "Ні. Але я двічі був у Китаї!"
+    }
    },
    {
     "who": "Tom",
-    "text": "Wow! Have you ever eaten sushi?"
+    "text": "Wow! Have you ever eaten sushi?",
+    "t": {
+     "en": "Wow! Have you ever eaten sushi?",
+     "tr": "Vay! Hiç suşi yedin mi?",
+     "es": "¡Guau! ¿Alguna vez has comido sushi?",
+     "pt": "Uau! Você já comeu sushi?",
+     "de": "Wow! Hast du schon mal Sushi gegessen?",
+     "ru": "Ого! Ты когда-нибудь ел суши?",
+     "uk": "Ого! Ти колись їв суші?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, I have. I've eaten it many times. Have you?"
+    "text": "Yes, I have. I've eaten it many times. Have you?",
+    "t": {
+     "en": "Yes, I have. I've eaten it many times. Have you?",
+     "tr": "Evet, yedim. Birçok kez yedim. Sen?",
+     "es": "Sí. Lo he comido muchas veces. ¿Y tú?",
+     "pt": "Sim. Já comi muitas vezes. E você?",
+     "de": "Ja. Schon oft. Und du?",
+     "ru": "Да. Много раз. А ты?",
+     "uk": "Так. Багато разів. А ти?"
+    }
    },
    {
     "who": "Tom",
-    "text": "No, never. I've never tried it."
+    "text": "No, never. I've never tried it.",
+    "t": {
+     "en": "No, never. I've never tried it.",
+     "tr": "Hayır, hiç. Hiç denemedim.",
+     "es": "No, nunca. Nunca lo he probado.",
+     "pt": "Não, nunca. Nunca experimentei.",
+     "de": "Nein, nie. Ich habe es nie probiert.",
+     "ru": "Нет, никогда. Я ни разу не пробовал.",
+     "uk": "Ні, ніколи. Я ні разу не пробував."
+    }
    },
    {
     "who": "Anna",
-    "text": "Let's go to the new Japanese restaurant. I've just seen it on the corner!"
+    "text": "Let's go to the new Japanese restaurant. I've just seen it on the corner!",
+    "t": {
+     "en": "Let's go to the new Japanese restaurant. I've just seen it on the corner!",
+     "tr": "Hadi yeni Japon restoranına gidelim. Az önce köşede gördüm!",
+     "es": "Vamos al nuevo restaurante japonés. ¡Acabo de verlo en la esquina!",
+     "pt": "Vamos ao novo restaurante japonês. Acabei de vê-lo na esquina!",
+     "de": "Lass uns in das neue japanische Restaurant gehen. Ich habe es gerade an der Ecke gesehen!",
+     "ru": "Пойдём в новый японский ресторан. Я только что видел его на углу!",
+     "uk": "Ходімо в новий японський ресторан. Я щойно бачив його на розі!"
+    }
    }
   ],
   "check": [
@@ -6892,6 +8878,35 @@
     "text": "I've just ___.",
     "placeholder": "finished this lesson"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I've been to London twice.",
+    "tr": "Londra'ya iki kez gittim.",
+    "es": "He estado en Londres dos veces.",
+    "pt": "Já fui a Londres duas vezes.",
+    "de": "Ich war schon zweimal in London.",
+    "ru": "Я был в Лондоне дважды.",
+    "uk": "Я двічі був у Лондоні."
+   },
+   {
+    "en": "Have you ever seen snow?",
+    "tr": "Hiç kar gördün mü?",
+    "es": "¿Alguna vez has visto la nieve?",
+    "pt": "Você já viu neve?",
+    "de": "Hast du schon mal Schnee gesehen?",
+    "ru": "Ты когда-нибудь видел снег?",
+    "uk": "Ти колись бачив сніг?"
+   },
+   {
+    "en": "She has never eaten sushi.",
+    "tr": "O hiç suşi yemedi.",
+    "es": "Ella nunca ha comido sushi.",
+    "pt": "Ela nunca comeu sushi.",
+    "de": "Sie hat noch nie Sushi gegessen.",
+    "ru": "Она никогда не ела суши.",
+    "uk": "Вона ніколи не їла суші."
+   }
   ]
  },
  {
@@ -7021,7 +9036,8 @@
    }
   ],
   "roleplay": [],
-  "story": []
+  "story": [],
+  "exampleTranslations": []
  },
  {
   "id": "a2-09",
@@ -7053,27 +9069,81 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Let's make a cake. How much flour do we need?"
+    "text": "Let's make a cake. How much flour do we need?",
+    "t": {
+     "en": "Let's make a cake. How much flour do we need?",
+     "tr": "Hadi kek yapalım. Ne kadar una ihtiyacımız var?",
+     "es": "Hagamos un pastel. ¿Cuánta harina necesitamos?",
+     "pt": "Vamos fazer um bolo. Quanta farinha a gente precisa?",
+     "de": "Lass uns einen Kuchen backen. Wie viel Mehl brauchen wir?",
+     "ru": "Давай испечём торт. Сколько нужно муки?",
+     "uk": "Давай спечемо торт. Скільки треба борошна?"
+    }
    },
    {
     "who": "Tom",
-    "text": "The recipe says 500 grams. We haven't got much flour."
+    "text": "The recipe says 500 grams. We haven't got much flour.",
+    "t": {
+     "en": "The recipe says 500 grams. We haven't got much flour.",
+     "tr": "Tarif 500 gram diyor. Fazla unumuz yok.",
+     "es": "La receta dice 500 gramos. No tenemos mucha harina.",
+     "pt": "A receita diz 500 gramas. Não temos muita farinha.",
+     "de": "Im Rezept steht 500 Gramm. Wir haben nicht viel Mehl.",
+     "ru": "В рецепте 500 граммов. У нас мало муки.",
+     "uk": "У рецепті 500 грамів. У нас мало борошна."
+    }
    },
    {
     "who": "Anna",
-    "text": "And how many eggs?"
+    "text": "And how many eggs?",
+    "t": {
+     "en": "And how many eggs?",
+     "tr": "Peki kaç yumurta?",
+     "es": "¿Y cuántos huevos?",
+     "pt": "E quantos ovos?",
+     "de": "Und wie viele Eier?",
+     "ru": "А сколько яиц?",
+     "uk": "А скільки яєць?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Four. We've got a lot of eggs, but we have only a little sugar."
+    "text": "Four. We've got a lot of eggs, but we have only a little sugar.",
+    "t": {
+     "en": "Four. We've got a lot of eggs, but we have only a little sugar.",
+     "tr": "Dört. Çok yumurtamız var ama sadece biraz şekerimiz var.",
+     "es": "Cuatro. Tenemos muchos huevos, pero solo un poco de azúcar.",
+     "pt": "Quatro. Temos muitos ovos, mas só um pouco de açúcar.",
+     "de": "Vier. Wir haben viele Eier, aber nur ein bisschen Zucker.",
+     "ru": "Четыре. Яиц у нас много, но сахара совсем немного.",
+     "uk": "Чотири. Яєць у нас багато, але цукру зовсім трохи."
+    }
    },
    {
     "who": "Anna",
-    "text": "OK, let's go to the grocery store. Do we need any butter?"
+    "text": "OK, let's go to the grocery store. Do we need any butter?",
+    "t": {
+     "en": "OK, let's go to the grocery store. Do we need any butter?",
+     "tr": "Tamam, markete gidelim. Tereyağına ihtiyacımız var mı?",
+     "es": "Vale, vamos a la tienda. ¿Necesitamos mantequilla?",
+     "pt": "Tá, vamos ao mercado. A gente precisa de manteiga?",
+     "de": "Okay, lass uns einkaufen gehen. Brauchen wir Butter?",
+     "ru": "Хорошо, пойдём в магазин. Нам нужно масло?",
+     "uk": "Добре, ходімо в магазин. Нам треба масло?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Yes, and a few lemons too."
+    "text": "Yes, and a few lemons too.",
+    "t": {
+     "en": "Yes, and a few lemons too.",
+     "tr": "Evet, birkaç limon da.",
+     "es": "Sí, y también unos limones.",
+     "pt": "Sim, e alguns limões também.",
+     "de": "Ja, und auch ein paar Zitronen.",
+     "ru": "Да, и ещё несколько лимонов.",
+     "uk": "Так, і ще кілька лимонів."
+    }
    }
   ],
   "check": [
@@ -7280,6 +9350,35 @@
     "text": "My favorite recipe is ___.",
     "placeholder": "lentil soup"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "How many apples do we need?",
+    "tr": "Kaç elmaya ihtiyacımız var?",
+    "es": "¿Cuántas manzanas necesitamos?",
+    "pt": "Quantas maçãs a gente precisa?",
+    "de": "Wie viele Äpfel brauchen wir?",
+    "ru": "Сколько нам нужно яблок?",
+    "uk": "Скільки нам треба яблук?"
+   },
+   {
+    "en": "There isn't much milk in the fridge.",
+    "tr": "Buzdolabında fazla süt yok.",
+    "es": "No hay mucha leche en el refrigerador.",
+    "pt": "Não tem muito leite na geladeira.",
+    "de": "Im Kühlschrank ist nicht viel Milch.",
+    "ru": "В холодильнике мало молока.",
+    "uk": "У холодильнику мало молока."
+   },
+   {
+    "en": "I'd like a kilogram of tomatoes, please.",
+    "tr": "Bir kilo domates istiyorum, lütfen.",
+    "es": "Quisiera un kilo de tomates, por favor.",
+    "pt": "Eu queria um quilo de tomates, por favor.",
+    "de": "Ich hätte gern ein Kilo Tomaten, bitte.",
+    "ru": "Килограмм помидоров, пожалуйста.",
+    "uk": "Кілограм помідорів, будь ласка."
+   }
   ]
  },
  {
@@ -7312,27 +9411,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Let's go to the park. It's sunny!"
+    "text": "Let's go to the park. It's sunny!",
+    "t": {
+     "en": "Let's go to the park. It's sunny!",
+     "tr": "Hadi parka gidelim. Hava güneşli!",
+     "es": "Vamos al parque. ¡Hace sol!",
+     "pt": "Vamos ao parque. Está ensolarado!",
+     "de": "Lass uns in den Park gehen. Es ist sonnig!",
+     "ru": "Пойдём в парк. Солнечно!",
+     "uk": "Ходімо в парк. Сонячно!"
+    }
    },
    {
     "who": "Anna",
-    "text": "It's sunny, but it's too cold. It's only two degrees."
+    "text": "It's sunny, but it's too cold. It's only two degrees.",
+    "t": {
+     "en": "It's sunny, but it's too cold. It's only two degrees.",
+     "tr": "Güneşli ama çok soğuk. Sadece iki derece.",
+     "es": "Hace sol, pero hace demasiado frío. Solo hay dos grados.",
+     "pt": "Está ensolarado, mas está frio demais. Está só dois graus.",
+     "de": "Es ist sonnig, aber zu kalt. Es sind nur zwei Grad.",
+     "ru": "Солнечно, но слишком холодно. Всего два градуса.",
+     "uk": "Сонячно, але занадто холодно. Лише два градуси."
+    }
    },
    {
     "who": "Tom",
-    "text": "Put on your coat and a scarf. Is your coat warm enough?"
+    "text": "Put on your coat and a scarf. Is your coat warm enough?",
+    "t": {
+     "en": "Put on your coat and a scarf. Is your coat warm enough?",
+     "tr": "Montunu ve atkını giy. Montun yeterince sıcak mı?",
+     "es": "Ponte el abrigo y una bufanda. ¿Tu abrigo es lo bastante caliente?",
+     "pt": "Põe o casaco e um cachecol. O seu casaco é quente o bastante?",
+     "de": "Zieh deinen Mantel und einen Schal an. Ist dein Mantel warm genug?",
+     "ru": "Надень пальто и шарф. Твоё пальто достаточно тёплое?",
+     "uk": "Вдягни пальто і шарф. Твоє пальто достатньо тепле?"
+    }
    },
    {
     "who": "Anna",
-    "text": "No, it isn't. It's too thin for winter."
+    "text": "No, it isn't. It's too thin for winter.",
+    "t": {
+     "en": "No, it isn't. It's too thin for winter.",
+     "tr": "Hayır, değil. Kış için çok ince.",
+     "es": "No. Es demasiado fino para el invierno.",
+     "pt": "Não. É fino demais para o inverno.",
+     "de": "Nein. Er ist zu dünn für den Winter.",
+     "ru": "Нет. Оно слишком тонкое для зимы.",
+     "uk": "Ні. Воно занадто тонке для зими."
+    }
    },
    {
     "who": "Tom",
-    "text": "Take my old jacket. It's big, but it's very warm."
+    "text": "Take my old jacket. It's big, but it's very warm.",
+    "t": {
+     "en": "Take my old jacket. It's big, but it's very warm.",
+     "tr": "Benim eski ceketimi al. Büyük ama çok sıcak.",
+     "es": "Toma mi chaqueta vieja. Es grande, pero muy caliente.",
+     "pt": "Pega a minha jaqueta velha. É grande, mas é muito quente.",
+     "de": "Nimm meine alte Jacke. Sie ist groß, aber sehr warm.",
+     "ru": "Возьми мою старую куртку. Она большая, но очень тёплая.",
+     "uk": "Візьми мою стару куртку. Вона велика, але дуже тепла."
+    }
    },
    {
     "who": "Anna",
-    "text": "Thanks! The weather app says it will rain later, so let's go now."
+    "text": "Thanks! The weather app says it will rain later, so let's go now.",
+    "t": {
+     "en": "Thanks! The weather app says it will rain later, so let's go now.",
+     "tr": "Teşekkürler! Hava durumu uygulaması sonra yağmur yağacak diyor, o yüzden şimdi gidelim.",
+     "es": "¡Gracias! La app del tiempo dice que lloverá más tarde, así que vamos ya.",
+     "pt": "Obrigado! O app do tempo diz que vai chover mais tarde, então vamos agora.",
+     "de": "Danke! Die Wetter-App sagt, dass es später regnet, also lass uns jetzt gehen.",
+     "ru": "Спасибо! Приложение погоды говорит, что позже будет дождь, так что пойдём сейчас.",
+     "uk": "Дякую! Застосунок погоди каже, що пізніше буде дощ, тож ходімо зараз."
+    }
    }
   ],
   "check": [
@@ -7546,6 +9699,35 @@
     "text": "Tomorrow I'll wear ___.",
     "placeholder": "my new jacket"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "This tea is too hot to drink.",
+    "tr": "Bu çay içilemeyecek kadar sıcak.",
+    "es": "Este té está demasiado caliente para beberlo.",
+    "pt": "Este chá está quente demais para beber.",
+    "de": "Dieser Tee ist zu heiß zum Trinken.",
+    "ru": "Этот чай слишком горячий, чтобы пить.",
+    "uk": "Цей чай занадто гарячий, щоб пити."
+   },
+   {
+    "en": "Are you old enough to drive?",
+    "tr": "Araba kullanacak yaşta mısın?",
+    "es": "¿Tienes edad suficiente para conducir?",
+    "pt": "Você tem idade suficiente para dirigir?",
+    "de": "Bist du alt genug, um Auto zu fahren?",
+    "ru": "Ты достаточно взрослый, чтобы водить?",
+    "uk": "Ти достатньо дорослий, щоб водити?"
+   },
+   {
+    "en": "Take a raincoat. It will rain this afternoon.",
+    "tr": "Yağmurluk al. Öğleden sonra yağmur yağacak.",
+    "es": "Lleva un impermeable. Lloverá esta tarde.",
+    "pt": "Leva uma capa de chuva. Vai chover hoje à tarde.",
+    "de": "Nimm eine Regenjacke mit. Heute Nachmittag regnet es.",
+    "ru": "Возьми дождевик. Днём будет дождь.",
+    "uk": "Візьми дощовик. Вдень буде дощ."
+   }
   ]
  },
  {
@@ -7576,27 +9758,81 @@
   "dialogue": [
    {
     "who": "Anna",
-    "text": "Tom, could you help me with my new phone?"
+    "text": "Tom, could you help me with my new phone?",
+    "t": {
+     "en": "Tom, could you help me with my new phone?",
+     "tr": "Tom, yeni telefonumla ilgili bana yardım edebilir misin?",
+     "es": "Tom, ¿podrías ayudarme con mi teléfono nuevo?",
+     "pt": "Tom, você poderia me ajudar com o meu celular novo?",
+     "de": "Tom, könntest du mir mit meinem neuen Handy helfen?",
+     "ru": "Том, не мог бы ты помочь мне с новым телефоном?",
+     "uk": "Томе, не міг би ти допомогти мені з новим телефоном?"
+    }
    },
    {
     "who": "Tom",
-    "text": "Sure. What's the problem?"
+    "text": "Sure. What's the problem?",
+    "t": {
+     "en": "Sure. What's the problem?",
+     "tr": "Tabii. Sorun ne?",
+     "es": "Claro. ¿Cuál es el problema?",
+     "pt": "Claro. Qual é o problema?",
+     "de": "Klar. Was ist das Problem?",
+     "ru": "Конечно. В чём проблема?",
+     "uk": "Звісно. У чому проблема?"
+    }
    },
    {
     "who": "Anna",
-    "text": "I can't download this app. Could you show me how?"
+    "text": "I can't download this app. Could you show me how?",
+    "t": {
+     "en": "I can't download this app. Could you show me how?",
+     "tr": "Bu uygulamayı indiremiyorum. Nasıl yapıldığını gösterebilir misin?",
+     "es": "No puedo descargar esta app. ¿Podrías enseñarme cómo?",
+     "pt": "Não consigo baixar este app. Você poderia me mostrar como?",
+     "de": "Ich kann diese App nicht herunterladen. Könntest du mir zeigen, wie das geht?",
+     "ru": "Я не могу скачать это приложение. Покажешь как?",
+     "uk": "Я не можу завантажити цей застосунок. Покажеш як?"
+    }
    },
    {
     "who": "Tom",
-    "text": "You need to sign up first. Can I use your phone for a minute?"
+    "text": "You need to sign up first. Can I use your phone for a minute?",
+    "t": {
+     "en": "You need to sign up first. Can I use your phone for a minute?",
+     "tr": "Önce kaydolman gerekiyor. Telefonunu bir dakika kullanabilir miyim?",
+     "es": "Primero tienes que registrarte. ¿Puedo usar tu teléfono un minuto?",
+     "pt": "Você precisa se cadastrar primeiro. Posso usar o seu celular um minuto?",
+     "de": "Du musst dich zuerst registrieren. Darf ich kurz dein Handy benutzen?",
+     "ru": "Сначала нужно зарегистрироваться. Можно твой телефон на минутку?",
+     "uk": "Спочатку треба зареєструватися. Можна твій телефон на хвилинку?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Of course. When I was a child, I couldn't use computers at all!"
+    "text": "Of course. When I was a child, I couldn't use computers at all!",
+    "t": {
+     "en": "Of course. When I was a child, I couldn't use computers at all!",
+     "tr": "Tabii. Ben çocukken bilgisayar hiç kullanamazdım!",
+     "es": "Claro. ¡Cuando era niña, no sabía usar computadoras para nada!",
+     "pt": "Claro. Quando eu era criança, não sabia usar computador de jeito nenhum!",
+     "de": "Natürlich. Als Kind konnte ich überhaupt keine Computer benutzen!",
+     "ru": "Конечно. В детстве я совсем не умела пользоваться компьютером!",
+     "uk": "Звісно. У дитинстві я зовсім не вміла користуватися комп'ютером!"
+    }
    },
    {
     "who": "Tom",
-    "text": "Me neither. But my grandmother could fix anything!"
+    "text": "Me neither. But my grandmother could fix anything!",
+    "t": {
+     "en": "Me neither. But my grandmother could fix anything!",
+     "tr": "Ben de. Ama büyükannem her şeyi tamir edebilirdi!",
+     "es": "Yo tampoco. ¡Pero mi abuela podía arreglar cualquier cosa!",
+     "pt": "Nem eu. Mas a minha avó conseguia consertar qualquer coisa!",
+     "de": "Ich auch nicht. Aber meine Oma konnte alles reparieren!",
+     "ru": "Я тоже. Но моя бабушка могла починить что угодно!",
+     "uk": "Я теж. Але моя бабуся могла полагодити що завгодно!"
+    }
    }
   ],
   "check": [
@@ -7801,6 +10037,35 @@
     "text": "Could you ___, please?",
     "placeholder": "help me"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "Could you open the window, please?",
+    "tr": "Pencereyi açabilir misin, lütfen?",
+    "es": "¿Podrías abrir la ventana, por favor?",
+    "pt": "Você poderia abrir a janela, por favor?",
+    "de": "Könntest du bitte das Fenster öffnen?",
+    "ru": "Не мог бы ты открыть окно, пожалуйста?",
+    "uk": "Чи не міг би ти відчинити вікно, будь ласка?"
+   },
+   {
+    "en": "Can I borrow your laptop?",
+    "tr": "Dizüstü bilgisayarını ödünç alabilir miyim?",
+    "es": "¿Me prestas tu portátil?",
+    "pt": "Posso pegar o seu notebook emprestado?",
+    "de": "Kann ich deinen Laptop ausleihen?",
+    "ru": "Можно взять твой ноутбук?",
+    "uk": "Можна позичити твій ноутбук?"
+   },
+   {
+    "en": "I couldn't sleep last night.",
+    "tr": "Dün gece uyuyamadım.",
+    "es": "Anoche no pude dormir.",
+    "pt": "Não consegui dormir ontem à noite.",
+    "de": "Ich konnte letzte Nacht nicht schlafen.",
+    "ru": "Я не мог уснуть прошлой ночью.",
+    "uk": "Я не міг заснути минулої ночі."
+   }
   ]
  },
  {
@@ -7832,27 +10097,81 @@
   "dialogue": [
    {
     "who": "Tom",
-    "text": "Do you enjoy working as a nurse?"
+    "text": "Do you enjoy working as a nurse?",
+    "t": {
+     "en": "Do you enjoy working as a nurse?",
+     "tr": "Hemşire olarak çalışmaktan keyif alıyor musun?",
+     "es": "¿Te gusta trabajar de enfermera?",
+     "pt": "Você gosta de trabalhar como enfermeira?",
+     "de": "Arbeitest du gern als Krankenschwester?",
+     "ru": "Тебе нравится работать медсестрой?",
+     "uk": "Тобі подобається працювати медсестрою?"
+    }
    },
    {
     "who": "Anna",
-    "text": "Yes, I love helping people. But I'd like to work fewer hours."
+    "text": "Yes, I love helping people. But I'd like to work fewer hours.",
+    "t": {
+     "en": "Yes, I love helping people. But I'd like to work fewer hours.",
+     "tr": "Evet, insanlara yardım etmeyi çok seviyorum. Ama daha az saat çalışmak isterim.",
+     "es": "Sí, me encanta ayudar a la gente. Pero me gustaría trabajar menos horas.",
+     "pt": "Sim, eu amo ajudar as pessoas. Mas gostaria de trabalhar menos horas.",
+     "de": "Ja, ich helfe sehr gern Menschen. Aber ich würde gern weniger Stunden arbeiten.",
+     "ru": "Да, я люблю помогать людям. Но я бы хотела работать меньше часов.",
+     "uk": "Так, я люблю допомагати людям. Але я б хотіла працювати менше годин."
+    }
    },
    {
     "who": "Tom",
-    "text": "I want to change my job. I'm tired of sitting at a computer all day."
+    "text": "I want to change my job. I'm tired of sitting at a computer all day.",
+    "t": {
+     "en": "I want to change my job. I'm tired of sitting at a computer all day.",
+     "tr": "İşimi değiştirmek istiyorum. Bütün gün bilgisayar başında oturmaktan yoruldum.",
+     "es": "Quiero cambiar de trabajo. Estoy cansado de estar sentado frente a la computadora todo el día.",
+     "pt": "Quero mudar de emprego. Estou cansado de ficar sentado no computador o dia todo.",
+     "de": "Ich will meinen Job wechseln. Ich habe es satt, den ganzen Tag am Computer zu sitzen.",
+     "ru": "Я хочу сменить работу. Я устал целый день сидеть за компьютером.",
+     "uk": "Я хочу змінити роботу. Я втомився цілий день сидіти за комп'ютером."
+    }
    },
    {
     "who": "Anna",
-    "text": "What would you like to do?"
+    "text": "What would you like to do?",
+    "t": {
+     "en": "What would you like to do?",
+     "tr": "Ne yapmak isterdin?",
+     "es": "¿Qué te gustaría hacer?",
+     "pt": "O que você gostaria de fazer?",
+     "de": "Was würdest du gern machen?",
+     "ru": "А чем бы ты хотел заниматься?",
+     "uk": "А чим би ти хотів займатися?"
+    }
    },
    {
     "who": "Tom",
-    "text": "I'd like to be a chef because I enjoy cooking. So I'm going to take a cooking course."
+    "text": "I'd like to be a chef because I enjoy cooking. So I'm going to take a cooking course.",
+    "t": {
+     "en": "I'd like to be a chef because I enjoy cooking. So I'm going to take a cooking course.",
+     "tr": "Aşçı olmak isterim çünkü yemek yapmayı seviyorum. Bu yüzden bir yemek kursuna gideceğim.",
+     "es": "Me gustaría ser chef porque disfruto cocinando. Así que voy a hacer un curso de cocina.",
+     "pt": "Eu gostaria de ser chef porque gosto de cozinhar. Então vou fazer um curso de culinária.",
+     "de": "Ich wäre gern Koch, weil ich gern koche. Deshalb mache ich einen Kochkurs.",
+     "ru": "Я хотел бы стать поваром, потому что люблю готовить. Поэтому я пойду на курсы кулинарии.",
+     "uk": "Я хотів би стати кухарем, бо люблю готувати. Тому я піду на кулінарні курси."
+    }
    },
    {
     "who": "Anna",
-    "text": "Great idea! Good luck with the interview!"
+    "text": "Great idea! Good luck with the interview!",
+    "t": {
+     "en": "Great idea! Good luck with the interview!",
+     "tr": "Harika fikir! Mülakatta bol şans!",
+     "es": "¡Buena idea! ¡Suerte con la entrevista!",
+     "pt": "Ótima ideia! Boa sorte na entrevista!",
+     "de": "Tolle Idee! Viel Glück beim Vorstellungsgespräch!",
+     "ru": "Отличная идея! Удачи на собеседовании!",
+     "uk": "Чудова ідея! Успіху на співбесіді!"
+    }
    }
   ],
   "check": [
@@ -8061,6 +10380,35 @@
     "text": "In the future I'd like to ___.",
     "placeholder": "open my own café"
    }
+  ],
+  "exampleTranslations": [
+   {
+    "en": "I'd like to be a pilot.",
+    "tr": "Pilot olmak isterim.",
+    "es": "Me gustaría ser piloto.",
+    "pt": "Eu gostaria de ser piloto.",
+    "de": "Ich wäre gern Pilot.",
+    "ru": "Я хотел бы стать пилотом.",
+    "uk": "Я хотів би стати пілотом."
+   },
+   {
+    "en": "She enjoys working with children.",
+    "tr": "Çocuklarla çalışmaktan keyif alıyor.",
+    "es": "Le gusta trabajar con niños.",
+    "pt": "Ela gosta de trabalhar com crianças.",
+    "de": "Sie arbeitet gern mit Kindern.",
+    "ru": "Ей нравится работать с детьми.",
+    "uk": "Їй подобається працювати з дітьми."
+   },
+   {
+    "en": "He studied hard, so he passed the interview.",
+    "tr": "Çok çalıştı, bu yüzden mülakatı geçti.",
+    "es": "Estudió mucho, así que pasó la entrevista.",
+    "pt": "Ele estudou muito, então passou na entrevista.",
+    "de": "Er hat viel gelernt, deshalb hat er das Vorstellungsgespräch bestanden.",
+    "ru": "Он усердно готовился, поэтому прошёл собеседование.",
+    "uk": "Він старанно готувався, тому пройшов співбесіду."
+   }
   ]
  },
  {
@@ -8190,6 +10538,7 @@
    }
   ],
   "roleplay": [],
-  "story": []
+  "story": [],
+  "exampleTranslations": []
  }
 ]

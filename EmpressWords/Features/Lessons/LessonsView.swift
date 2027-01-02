@@ -97,6 +97,7 @@ struct LessonFlowView: View {
     @State private var startPoints = 0
     @State private var showTrialOffer = false
     @State private var newLevel: WordLevel?
+    @State private var mistakeList: [LessonMistake] = []
 
     var body: some View {
         VStack(spacing: 0) {
@@ -108,7 +109,11 @@ struct LessonFlowView: View {
                 case .dialogue: LessonDialogueStep(lesson: lesson, next: next)
                 case .check: LessonCheckStep(lesson: lesson, next: next)
                 case .rule: LessonRuleStep(lesson: lesson, next: next)
-                case .tasks: LessonTasksStep(lesson: lesson) { wrong in mistakes = wrong; next() }
+                case .tasks: LessonTasksStep(lesson: lesson) { wrong, list in
+                    mistakes = wrong
+                    mistakeList = list
+                    next()
+                }
                 case .roleplay: LessonRoleplayStep(lesson: lesson, next: next)
                 case .story: LessonStoryStep(lesson: lesson, next: next)
                 case .done: doneView
@@ -195,6 +200,30 @@ struct LessonFlowView: View {
                     Text(language.t("lesson.levelUp", newLevel.rawValue))
                         .font(.title3.weight(.heavy)).foregroundStyle(Theme.amber).multilineTextAlignment(.center)
                 }
+                if !mistakeList.isEmpty {
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text(language.t("lesson.mistakes.title")).font(.headline).foregroundStyle(Theme.amber)
+                        ForEach(mistakeList) { item in
+                            VStack(alignment: .leading, spacing: 6) {
+                                HStack(alignment: .top) {
+                                    Label(item.correctText, systemImage: "checkmark.circle.fill")
+                                        .font(.subheadline.weight(.semibold)).foregroundStyle(Theme.good)
+                                    Spacer()
+                                    if item.canListen { ListenButtons(text: item.correctText) }
+                                }
+                                if !item.given.isEmpty {
+                                    Label(language.t("lesson.yourAnswer", item.given), systemImage: "xmark.circle")
+                                        .font(.footnote).foregroundStyle(Theme.bad)
+                                }
+                            }
+                            .padding(12)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .background(Theme.surface, in: RoundedRectangle(cornerRadius: 14))
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .cardStyle()
+                }
                 if let story = lessons.stories[lesson.id] {
                     VStack(alignment: .leading, spacing: 8) {
                         Text(language.t("lesson.myStory")).font(.headline).foregroundStyle(Theme.amber)
@@ -207,6 +236,7 @@ struct LessonFlowView: View {
                 if mistakes > 2 {
                     Button(language.t("lesson.again")) {
                         mistakes = 0
+                        mistakeList = []
                         runID += 1
                         step = steps[0]
                     }
@@ -272,6 +302,10 @@ private struct LessonDialogueStep: View {
                             Text(line.who).font(.caption.weight(.heavy))
                                 .foregroundStyle(female ? Theme.magenta : Theme.amber)
                             Text(line.text).font(.body).foregroundStyle(Theme.cream).multilineTextAlignment(.leading)
+                            if language.current.hasMeanings, let t = line.t {
+                                Text(t.text(in: language.current)).font(.footnote).foregroundStyle(Theme.muted)
+                                    .multilineTextAlignment(.leading)
+                            }
                         }
                         .padding(12)
                         .background(female ? Theme.surfaceHigh : Theme.surface, in: RoundedRectangle(cornerRadius: 16))
@@ -352,9 +386,14 @@ private struct LessonRuleStep: View {
                 .clipShape(RoundedRectangle(cornerRadius: 16))
             }
             Text(language.t("lesson.examples")).font(.headline).foregroundStyle(Theme.amber)
-            ForEach(lesson.examples, id: \.self) { example in
+            ForEach(Array(lesson.examples.enumerated()), id: \.offset) { i, example in
                 HStack {
-                    Text(example).foregroundStyle(Theme.cream)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(example).foregroundStyle(Theme.cream)
+                        if language.current.hasMeanings, let list = lesson.exampleTranslations, list.indices.contains(i) {
+                            Text(list[i].text(in: language.current)).font(.footnote).foregroundStyle(Theme.muted)
+                        }
+                    }
                     Spacer()
                     ListenButtons(text: example)
                 }
@@ -370,9 +409,10 @@ private struct LessonRuleStep: View {
 private struct LessonTasksStep: View {
     @EnvironmentObject private var language: LanguageStore
     let lesson: Lesson
-    let finished: (Int) -> Void
+    let finished: (Int, [LessonMistake]) -> Void
 
     @State private var queue: [Int] = []
+    @State private var wrongList: [LessonMistake] = []
     @State private var position = 0
     @State private var mistakes = 0
     @State private var retried: Set<Int> = []
@@ -384,12 +424,13 @@ private struct LessonTasksStep: View {
         StepScaffold(title: language.t("lesson.step.tasks") + "  \(min(position + 1, max(queue.count, 1)))/\(max(queue.count, 1))",
                      button: result == nil ? nil : language.t("lesson.next"), action: advance) {
             if let task {
-                LessonTaskView(task: task) { ok in
+                LessonTaskView(task: task) { ok, given in
                     guard result == nil else { return }
                     result = ok
                     Feedback.play(correct: ok)
                     if !ok {
                         mistakes += 1
+                        wrongList.append(LessonMistake(task: task, given: given))
                         // A wrong task comes back once at the end.
                         if !retried.contains(taskIndex) {
                             retried.insert(taskIndex)
@@ -413,7 +454,7 @@ private struct LessonTasksStep: View {
         if position + 1 < queue.count {
             position += 1
         } else {
-            finished(mistakes)
+            finished(mistakes, wrongList)
         }
     }
 }
@@ -423,7 +464,10 @@ private struct LessonTaskView: View {
     @EnvironmentObject private var language: LanguageStore
     @EnvironmentObject private var voice: Voice
     let task: Lesson.Exercise
-    let done: (Bool) -> Void
+    /// Called once: right on the first try or not, and what the learner answered.
+    let done: (Bool, String) -> Void
+    @State private var buildTries = 0
+    @State private var firstWrongBuild: String?
 
     @State private var picked: Int?
     @State private var built: [Int] = []
@@ -457,7 +501,7 @@ private struct LessonTaskView: View {
             OptionButtons(options: shuffledOptions.map { $0.text }, answer: shuffledOptions.firstIndex { $0.correct } ?? 0,
                           picked: Binding(get: { picked }, set: { value in
                               picked = value
-                              if let value { done(shuffledOptions[value].correct) }
+                              if let value { done(shuffledOptions[value].correct, shuffledOptions[value].text) }
                           }))
         }
     }
@@ -486,7 +530,7 @@ private struct LessonTaskView: View {
             OptionButtons(options: shuffledOptions.map { $0.text }, answer: shuffledOptions.firstIndex { $0.correct } ?? 0,
                           picked: Binding(get: { picked }, set: { value in
                               picked = value
-                              if let value { done(shuffledOptions[value].correct) }
+                              if let value { done(shuffledOptions[value].correct, shuffledOptions[value].text) }
                           }))
         }
         .task {
@@ -517,6 +561,13 @@ private struct LessonTaskView: View {
                     .opacity(built.contains(i) ? 0.25 : 1)
                 }
             }
+            if !checked, buildTries > 0 {
+                Label(language.t("lesson.build.tryAgain"), systemImage: "arrow.counterclockwise.circle.fill")
+                    .font(.headline).foregroundStyle(Theme.bad)
+                if buildTries >= 2, let sentence = task.sentence {
+                    Text(language.t("lesson.hint", sentence)).font(.subheadline).foregroundStyle(Theme.muted)
+                }
+            }
             if checked, let sentence = task.sentence {
                 HStack {
                     Text(sentence).font(.headline).foregroundStyle(Theme.good)
@@ -535,12 +586,20 @@ private struct LessonTaskView: View {
         }
     }
 
+    /// A wrong order clears the row and the learner tries again; the task only ends when the sentence is right.
     private func checkBuilt() {
-        checked = true
         let answer = built.map { tiles[$0] }.joined(separator: " ")
-        let ok = answer == task.sentence
-        if ok { voice.say(task.sentence ?? "") }
-        done(ok)
+        if answer == task.sentence {
+            checked = true
+            voice.say(task.sentence ?? "")
+            done(buildTries == 0, firstWrongBuild ?? answer)
+        } else {
+            if firstWrongBuild == nil { firstWrongBuild = answer }
+            buildTries += 1
+            Feedback.play(correct: false)
+            // Leave the wrong order on screen for a moment, then clear it.
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { withAnimation { built = [] } }
+        }
     }
 
     // Tap the wrong word.
@@ -557,7 +616,7 @@ private struct LessonTaskView: View {
                         tappedWrong = i
                         let ok = isWrong
                         if ok { voice.say(correctedSentence(parts)) }
-                        done(ok)
+                        done(ok, parts[i])
                     } label: {
                         Text(shown).font(.title3.weight(.semibold))
                             .padding(.horizontal, 12).padding(.vertical, 8)
@@ -600,7 +659,7 @@ private struct LessonTaskView: View {
                             if left == word.id {
                                 matched.insert(word.id)
                                 matchLeft = nil
-                                if matched.count == words.count { done(matchErrors <= 1) }
+                                if matched.count == words.count { done(matchErrors <= 1, "") }
                             } else {
                                 matchErrors += 1
                                 flash = word.id
@@ -643,7 +702,7 @@ private struct LessonTaskView: View {
         return indices.map { (text: options[$0], correct: $0 == task.answer) }
     }
 
-    init(task: Lesson.Exercise, done: @escaping (Bool) -> Void) {
+    init(task: Lesson.Exercise, done: @escaping (Bool, String) -> Void) {
         self.task = task
         self.done = done
         _order = State(initialValue: Array((task.options ?? []).indices).shuffled())

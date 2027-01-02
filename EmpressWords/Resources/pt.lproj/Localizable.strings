@@ -91,6 +91,7 @@
 "home.saved" = "Salva";
 "home.wordOfHour" = "Palavra da hora";
 "lesson.again" = "Refazer a lição";
+"lesson.build.tryAgain" = "Quase – tente de novo.";
 "lesson.correct" = "Correto!";
 "lesson.done.mistakes" = "Erros na prática: %ld";
 "lesson.done.points" = "+%ld pontos";
@@ -98,7 +99,9 @@
 "lesson.done.title" = "Lição concluída!";
 "lesson.examples" = "Exemplos";
 "lesson.finish" = "Concluir";
+"lesson.hint" = "Dica: %@";
 "lesson.levelUp" = "🎓 Você terminou este nível! Novas lições: %@";
+"lesson.mistakes.title" = "Seus erros – as respostas certas";
 "lesson.myStory" = "Meu texto";
 "lesson.next" = "Próximo";
 "lesson.playDialogue" = "Ouvir o diálogo";
@@ -122,6 +125,7 @@
 "lesson.task.listen" = "Ouça e escolha o que você ouviu";
 "lesson.task.match" = "Ligue cada palavra ao seu significado";
 "lesson.wrong" = "Quase – a resposta certa está em verde.";
+"lesson.yourAnswer" = "Sua resposta: %@";
 "lessons.review" = "TESTE DE REVISÃO";
 "lessons.soon" = "Em breve haverá lições para o seu nível.";
 "lessons.start" = "Início · do zero";
