@@ -30,11 +30,12 @@ def check_loc(value, where):
 BASE = set("""a an the and or but so because to of for with from at in on by up out about than then too very not no yes
 i you he she it we they me him her us them my your his its our their this that these those here there what who where when
 why how which whose be am is are was were been being have has had got do does did done can could will would should must
-let lets oh ok okay well just also only all some any many much more most one two three four five six seven eight nine ten
+let lets need oh ok okay well just also only all some any many much more most one two three four five six seven eight nine ten
 eleven twelve fifteen twenty thirty forty fifty eighty hundred first last next again really now look wow great mr mrs ms s m re
 ve ll d t""".split())
 NAMES = {"tom", "anna", "kate", "sam", "leo", "mia", "zoe", "max", "baker", "smith", "elif", "brazil", "canada", "turkey",
-         "istanbul", "antalya", "london", "mexico", "italy", "rome", "japan", "china", "spanish", "english"}
+         "istanbul", "antalya", "london", "mexico", "italy", "rome", "japan", "china", "spanish", "english",
+         "amazon", "everest", "nile", "paris"}
 
 
 def tokens(text):
@@ -46,15 +47,23 @@ def tokens(text):
     return re.findall(r"[a-z]+", text)
 
 
+IRREGULAR = {"went": "go", "gone": "go", "ate": "eat", "eaten": "eat", "flew": "fly", "ran": "run", "stole": "steal", "saw": "see",
+             "seen": "see", "bought": "buy", "took": "take", "taken": "take", "made": "make", "came": "come", "gave": "give",
+             "met": "meet", "sat": "sit", "wrote": "write", "drank": "drink", "slept": "sleep", "found": "find", "told": "tell",
+             "said": "say", "thought": "think", "knew": "know", "felt": "feel", "left": "leave", "rang": "ring", "dropped": "drop",
+             "better": "good", "best": "good", "worse": "bad", "worst": "bad", "children": "child", "men": "man", "women": "woman"}
+
+
 def known(token, vocab):
     if token in vocab or len(token) == 1: return True
+    if IRREGULAR.get(token) in vocab or token + "s" in vocab: return True
     for cut, add in (("ies", "y"), ("es", ""), ("s", ""), ("ing", ""), ("ing", "e"), ("ed", ""), ("ed", "e"), ("d", ""),
                      ("ren", ""), ("er", ""), ("est", ""), ("ier", "y"), ("iest", "y")):
         if token.endswith(cut) and token[: len(token) - len(cut)] + add in vocab: return True
     if len(token) > 3 and token[-1] == token[-2] == token[-1]:
         pass
     # doubled consonant: running, stopped, sitting
-    for cut in ("ing", "ed"):
+    for cut in ("ing", "ed", "er", "est"):
         if token.endswith(cut) and len(token) > 5 and token[-len(cut) - 1] == token[-len(cut) - 2] and token[: -len(cut) - 1] in vocab:
             return True
     return False
@@ -63,11 +72,18 @@ def known(token, vocab):
 def check_vocabulary(lessons, words):
     """A1 lessons from number 5 may use only words from earlier lessons (plus BASE). A few new ones per lesson are allowed."""
     vocab = set(BASE) | NAMES
+    a1_added = False
     for lesson in lessons:
+        if lesson["level"] == "A2" and not a1_added:
+            # By A2 the learner knows the whole A1 word list.
+            for w in words.values():
+                if w["id"].startswith("a1-"): vocab.update(tokens(w["w"]))
+            a1_added = True
         for w in lesson["words"]:
             vocab.update(tokens(words[w]["w"]))
         vocab.update(lesson.get("extra_words", []))
-        if lesson["level"] != "A1" or lesson.get("review") or lesson["number"] < 5 or lesson.get("block"):
+        if lesson["level"] not in ("A1", "A2") or lesson.get("review") or lesson.get("block") \
+                or (lesson["level"] == "A1" and lesson["number"] < 5):
             continue
         texts = [l["text"] for l in lesson["dialogue"]] + [e for c in lesson.get("cards", []) for e in c["examples"]]
         unknown = sorted({t for x in texts for t in tokens(x) if not known(t, vocab)})
